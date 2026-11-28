@@ -37,7 +37,7 @@ class FakeClient:
 
 def make(script, **kw):
     sleeps = []
-    llm = LLM(backend="github", client=FakeClient(script), sleep=sleeps.append, **kw)
+    llm = LLM(backend="openai", model="test-model", client=FakeClient(script), sleep=sleeps.append, **kw)
     return llm, sleeps
 
 
@@ -95,11 +95,40 @@ def test_client_4xx_is_not_retried():
     assert sleeps == []
 
 
-def test_missing_token_disables(monkeypatch):
-    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
-    llm = LLM(backend="github")
+def test_default_backend_is_none(monkeypatch):
+    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    llm = LLM()
+    assert llm.backend == "none"
+    assert not llm.enabled
     with pytest.raises(LLMUnavailable):
         llm.complete("s", "u")
+    assert llm.requests == 0
+
+
+def test_openai_backend_missing_config_disables(monkeypatch):
+    for var in ("LLM_BASE_URL", "LLM_API_KEY", "LLM_MODEL"):
+        monkeypatch.delenv(var, raising=False)
+    llm = LLM(backend="openai")
+    assert not llm.enabled
+    with pytest.raises(LLMUnavailable):
+        llm.complete("s", "u")
+
+
+def test_non_completion_response_stops_cleanly():
+    class StrClient(FakeClient):
+        def create(self, **kwargs):
+            self.calls.append(kwargs)
+            return "OK"  # what the SDK returns for a text/plain body
+
+    llm = LLM(backend="openai", model="m", client=StrClient([]))
+    with pytest.raises(LLMUnavailable):
+        llm.complete("s", "u")
+    assert not llm.enabled
+
+
+def test_unknown_backend_raises():
+    with pytest.raises(ValueError):
+        LLM(backend="github")
 
 
 def test_complete_json_parses_and_strips_fences():

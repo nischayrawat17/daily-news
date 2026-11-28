@@ -1,13 +1,21 @@
-"""Shared LLM client: GitHub Models (default) or a local Ollama fallback.
+"""Optional shared LLM client.
+
+The pipeline works without any LLM: with LLM_BACKEND=none (the default) news
+uses the sources' own snippets and lessons are built from Wikipedia. An LLM
+only adds AI summaries and generated lessons on top.
+
+(GitHub Models, the original plan, was retired on 2026-07-30.)
 
 Env vars:
-    LLM_BACKEND   github (default) | ollama
-    LLM_MODEL     model id for GitHub Models (default openai/gpt-4.1-mini)
-    OLLAMA_MODEL  model for Ollama (default qwen3:8b)
+    LLM_BACKEND   none (default) | openai | ollama
+    LLM_BASE_URL  openai backend: any OpenAI-compatible endpoint
+    LLM_API_KEY   openai backend: key (store as a GitHub Actions secret, never commit)
+    LLM_MODEL     openai backend: model id
+    OLLAMA_MODEL  ollama backend: model (default qwen3:8b)
     MAX_REQUESTS  hard cap on HTTP attempts per run (default 40)
-    GITHUB_TOKEN  auth for GitHub Models
 
-Callers should catch LLMUnavailable to stop cleanly and publish partial work.
+Callers check `llm.enabled`, and catch LLMUnavailable to stop cleanly and
+publish partial work.
 """
 from __future__ import annotations
 
@@ -24,9 +32,7 @@ from openai import OpenAI
 
 log = logging.getLogger(__name__)
 
-GITHUB_BASE_URL = "https://models.github.ai/inference"
 OLLAMA_BASE_URL = "http://localhost:11434/v1"
-DEFAULT_GITHUB_MODEL = "openai/gpt-4.1-mini"
 DEFAULT_OLLAMA_MODEL = "qwen3:8b"
 
 MAX_TRIES = 4
@@ -62,30 +68,42 @@ class LLM:
         client: Any = None,
         sleep: Callable[[float], None] = time.sleep,
     ) -> None:
-        self.backend = (backend or os.environ.get("LLM_BACKEND") or "github").lower()
+        self.backend = (backend or os.environ.get("LLM_BACKEND") or "none").lower()
         self.max_requests = max_requests or int(os.environ.get("MAX_REQUESTS", "40"))
         self.requests = 0
         self.exhausted = False
+        self.model: str | None = None
+        self.client: Any = None
         self._sleep = sleep
 
+        if self.backend == "none":
+            self.exhausted = True
+            log.info("LLM disabled (LLM_BACKEND=none): publishing without AI text")
+            return
         if self.backend == "ollama":
             self.model = model or os.environ.get("OLLAMA_MODEL") or DEFAULT_OLLAMA_MODEL
             self.client = client or OpenAI(base_url=OLLAMA_BASE_URL, api_key="ollama", max_retries=0)
-        elif self.backend == "github":
-            self.model = model or os.environ.get("LLM_MODEL") or DEFAULT_GITHUB_MODEL
-            token = os.environ.get("GITHUB_TOKEN")
+        elif self.backend == "openai":
+            self.model = model or os.environ.get("LLM_MODEL")
+            base_url = os.environ.get("LLM_BASE_URL")
+            api_key = os.environ.get("LLM_API_KEY")
             if client is not None:
                 self.client = client
-            elif token:
-                self.client = OpenAI(base_url=GITHUB_BASE_URL, api_key=token, max_retries=0)
-            else:
-                log.error("GITHUB_TOKEN is not set; LLM calls are disabled for this run")
-                self.client = None
+            elif self.model and base_url and api_key:
+                self.client = OpenAI(base_url=base_url, api_key=api_key, max_retries=0)
+            if self.client is None or not self.model:
+                log.error("openai backend needs LLM_BASE_URL, LLM_API_KEY and LLM_MODEL; LLM disabled")
                 self.exhausted = True
+                return
         else:
-            raise ValueError(f"Unknown LLM_BACKEND: {self.backend!r}")
+            raise ValueError(f"Unknown LLM_BACKEND: {self.backend!r} (use none, openai or ollama)")
 
         log.info("LLM backend=%s model=%s cap=%d", self.backend, self.model, self.max_requests)
+
+    @property
+    def enabled(self) -> bool:
+        """False when there is no backend or it has given up for this run."""
+        return not self.exhausted
 
     # ------------------------------------------------------------------ core
     def complete(
@@ -114,7 +132,11 @@ class LLM:
             self._take_budget()
             try:
                 resp = self.client.chat.completions.create(**kwargs)
-                text = resp.choices[0].message.content or ""
+                choices = getattr(resp, "choices", None)
+                if not choices:
+                    # e.g. a non-JSON body, which the SDK hands back as a plain str
+                    self._give_up(f"backend returned a non-completion response: {str(resp)[:80]!r}")
+                text = choices[0].message.content or ""
                 return _THINK_RE.sub("", text).strip()
             except openai.RateLimitError as err:
                 wait = _retry_after(err)
@@ -176,8 +198,10 @@ def _parse_json(text: str) -> Any:
 
 
 if __name__ == "__main__":
-    # Live smoke test: GITHUB_TOKEN=$(gh auth token) python -m pipeline.common.llm
+    # Live smoke test: LLM_BACKEND=ollama python -m pipeline.common.llm
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     llm = LLM(max_requests=3)
+    if not llm.enabled:
+        raise SystemExit("LLM is disabled; set LLM_BACKEND=ollama or openai to test")
     print(llm.complete_json("You are a test.", "Give one fact about qubits.", '{"fact": "string"}'))
     print(f"requests used: {llm.requests}")
