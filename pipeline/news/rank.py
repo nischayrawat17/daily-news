@@ -26,6 +26,7 @@ WINDOWS_H = (36, 72, 168)
 ARXIV_MAX_SHARE = 0.5
 TOP_N = 10
 TOP_PER_OUTLET = 3
+TOP_MIN_TITLE_WORDS = 4  # "Farewell" alone tells the reader nothing
 # per-bucket top caps follow the split: robotics 4, ai-ml 4, quantum 2, general 2
 TOP_PER_BUCKET = {b: max(2, math.ceil(TOP_N * s)) for b, s in FIELD_SHARE.items()}
 UNKNOWN_AGE_H = 48
@@ -42,7 +43,9 @@ FLUFF = re.compile(
     r"\b(receives?|awarded|wins?) \$?[\d,.]+[kmb]?\b.*\bgrant|\bgrant\b|\bholds? (a )?(forum|summit|event|webinar)|"
     r"\bselected (to|for)\b|\bpartners? with\b|\bpartnership\b|\bappoints?\b|\bjoins\b.*\bboard\b|"
     r"\bguest post\b|\bopinion\b|\bpoetry\b|\bpodcast\b|\bvideo friday\b|\b101\b|\bwebinar\b|"
-    r"\bsponsored\b|\bpress release\b|\bfunding round\b|\braises \$",
+    r"\bsponsored\b|\bpress release\b|\bfunding round\b|\braises \$|"
+    r"\bepisode \d+|^the download\b|\bnominations?\b|\bis now open\b|^how [\w.]+ uses\b|"
+    r"\bcelebrat\w+|\banniversary\b",
     re.I,
 )
 
@@ -52,6 +55,14 @@ JUNK_TITLE = re.compile(
     r"news at a glance|research highlights?|this week in)\b",
     re.I,
 )
+# Shopping/deals content is advertising, not news: excluded entirely.
+DEALS = re.compile(
+    r"\b(deals?|black friday|cyber monday|prime day|gift guide|gifts? for|coupons?|promo codes?|"
+    r"\d+ ?% off|save \$\d+|on sale|discount)\b",
+    re.I,
+)
+HN_POINTS_PER_BONUS = 300  # +1 per 300 HN points
+HN_POINTS_MAX_BONUS = 2.0
 _INTERSECTIONS = [
     (re.compile(r"robot|humanoid|manipulat|locomotion|drone", re.I),
      re.compile(r"learn|neural|policy|foundation model|language model|\bllm|\bvla\b|transformer|diffusion", re.I)),
@@ -90,6 +101,8 @@ def score(item: dict, now: datetime) -> float:
     s = float(item["weight"])
     s += RECENCY_MAX * 0.5 ** (age_hours(item, now) / RECENCY_HALF_LIFE_H)
     s += COVERAGE_BOOST * (item.get("coverage", 1) - 1)
+    if item.get("points"):
+        s += min(HN_POINTS_MAX_BONUS, item["points"] / HN_POINTS_PER_BONUS)
     if is_intersection(item):
         s += INTERSECTION_BOOST
     if not item["snippet"]:
@@ -100,7 +113,11 @@ def score(item: dict, now: datetime) -> float:
 
 
 def eligible(item: dict) -> bool:
-    return item.get("on_topic", True) and not JUNK_TITLE.match(item["title"])
+    return (
+        item.get("on_topic", True)
+        and not JUNK_TITLE.match(item["title"])
+        and not DEALS.search(item["title"])
+    )
 
 
 def rank(items: list[dict], now: datetime | None = None, total: int = TOTAL) -> list[dict]:
@@ -163,6 +180,7 @@ def rank(items: list[dict], now: datetime | None = None, total: int = TOTAL) -> 
         top_ok = (
             (it["source_type"] != "arxiv" or it.get("coverage", 1) > 1)
             and not it["_fluff"]
+            and len(it["title"].split()) >= TOP_MIN_TITLE_WORDS
             and n_top < TOP_N
             and per_bucket.get(it["bucket"], 0) < TOP_PER_BUCKET[it["bucket"]]
             and per_outlet.get(outlet, 0) < TOP_PER_OUTLET

@@ -15,6 +15,7 @@ from pipeline.common.fetchers import canonical_url, clean_snippet, clean_text
     ("Insider Brief PRESS RELEASE — The Gyeonggi Quantum Innovation Forum was hosted this week",
      "The Gyeonggi Quantum Innovation Forum was hosted this week"),
     ("Generative AI", ""),
+    ("Article URL: https://x.com/a Comments URL: https://news.ycombinator.com/item?id=1 Points: 247 # Comments: 90", ""),
     ("Detailed estimate going back to 1800 shows how much carbon is being liberated.",
      "Detailed estimate going back to 1800 shows how much carbon is being liberated."),
 ])

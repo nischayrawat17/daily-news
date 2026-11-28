@@ -73,6 +73,7 @@ def normalize(raw: dict, source: dict) -> dict:
         "snippet": raw["snippet"],
         "fields": fields,
         "on_topic": is_on_topic(text, fields, source),
+        "points": raw.get("points"),
     }
 
 

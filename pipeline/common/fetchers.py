@@ -53,7 +53,9 @@ _SNIPPET_JUNK = [
     re.compile(r"^Science(?: \w+)*, Volume \d+.*$"),                        # Science eTOC: citation only
     re.compile(r"\s*The post .* (?:first )?appeared (?:first )?on .*$"),    # WordPress footer (Quanta)
     re.compile(r"^Insider Brief\s*(?:PRESS RELEASE\s*[—–-]\s*)?"),         # Quantum Insider
+    re.compile(r"^Article URL: .*$"),                                       # hnrss: links/points only
 ]
+_HN_POINTS = re.compile(r"Points: (\d+)")
 MIN_SNIPPET_WORDS = 6  # shorter is a category label (e.g. Google Research "Generative AI")
 
 
@@ -80,11 +82,14 @@ def fetch_rss(url: str) -> list[dict]:
             continue
         ts = e.get("published_parsed") or e.get("updated_parsed")
         published = datetime.fromtimestamp(calendar.timegm(ts), timezone.utc) if ts else None
+        raw_summary = e.get("summary") or e.get("description") or ""
+        points = _HN_POINTS.search(raw_summary)
         out.append({
             "title": title,
             "url": link,
             "published": published,
-            "snippet": clean_snippet(e.get("summary") or e.get("description")),
+            "snippet": clean_snippet(raw_summary),
+            "points": int(points.group(1)) if points else None,
         })
     return out
 

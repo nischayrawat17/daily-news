@@ -108,6 +108,26 @@ def test_top_tier_caps_per_outlet():
     assert sum(i["tier"] == "top" and i["outlet"] == "Nature" for i in out) == 3
 
 
+def test_vague_title_not_top():
+    out = rank([item(["ai"], weight=5, title="Farewell"), item(["ai"], title="A clear four word title")], now=NOW)
+    assert {i["title"]: i["tier"] for i in out} == {"Farewell": "more", "A clear four word title": "top"}
+
+
+def test_deals_excluded():
+    out = rank([item(["general-tech"], title="2026's Best Black Friday Deals"),
+                item(["general-tech"], title="You can save $20 on a power bank"),
+                item(["general-tech"], title="Samsung tests photo angle feature")], now=NOW)
+    assert [i["title"] for i in out] == ["Samsung tests photo angle feature"]
+
+
+def test_hn_points_boost_capped():
+    a = dict(item(["general-tech"]), points=900)
+    b = dict(item(["general-tech"]), points=None)
+    out = rank([a, b], now=NOW)
+    assert out[0]["id"] == a["id"]
+    assert out[0]["score"] - out[1]["score"] == 2.0
+
+
 def test_coverage_boosts_score():
     a, b = item(["ai"], coverage=3), item(["ai"], coverage=1)
     out = rank([a, b], now=NOW)

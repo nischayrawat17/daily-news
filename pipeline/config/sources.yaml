@@ -33,3 +33,17 @@ sources:
 
   - {name: "Ars Technica Science", outlet: Ars Technica, type: rss, url: "https://feeds.arstechnica.com/arstechnica/science", weight: 3, fields: [general-tech], topic_filter: true}
   - {name: "Ars Technica Tech", outlet: Ars Technica, type: rss, url: "https://feeds.arstechnica.com/arstechnica/technology-lab", weight: 3, fields: [general-tech]}
+
+  # General tech
+  - {name: "MIT Technology Review", type: rss, url: "https://www.technologyreview.com/feed/", weight: 4, fields: [general-tech]}
+  - {name: "The Verge", type: rss, url: "https://www.theverge.com/rss/index.xml", weight: 3, fields: [general-tech], topic_filter: true}
+  - {name: "TechCrunch", type: rss, url: "https://techcrunch.com/feed/", weight: 3, fields: [general-tech]}
+  - {name: "Wired", type: rss, url: "https://www.wired.com/feed/rss", weight: 3, fields: [general-tech], topic_filter: true}
+  - {name: "Hacker News (200+ pts)", outlet: Hacker News, type: rss, url: "https://hnrss.org/frontpage?points=200", weight: 3, fields: [general-tech]}
+
+  # More robotics + AI
+  - {name: "The Robot Report", type: rss, url: "https://www.therobotreport.com/feed/", weight: 3, fields: [robotics]}
+  - {name: "Robohub", type: rss, url: "https://robohub.org/feed/", weight: 3, fields: [robotics]}
+  - {name: "OpenAI News", type: rss, url: "https://openai.com/news/rss.xml", weight: 4, fields: [ai, ml]}
+  - {name: "Hugging Face Blog", type: rss, url: "https://huggingface.co/blog/feed.xml", weight: 3, fields: [ml]}
+  - {name: "BAIR Blog", type: rss, url: "https://bair.berkeley.edu/blog/feed.xml", weight: 4, fields: [ai, ml, robotics]}
