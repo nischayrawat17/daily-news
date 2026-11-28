@@ -45,6 +45,7 @@ def normalize(raw: dict, source: dict) -> dict:
         "url": url if source["type"] == "arxiv" else raw["url"],
         "canonical_url": url,
         "source": source["name"],
+        "outlet": source.get("outlet", source["name"]),
         "source_type": source["type"],
         "weight": source["weight"],
         "published": raw["published"].isoformat() if raw["published"] else None,
