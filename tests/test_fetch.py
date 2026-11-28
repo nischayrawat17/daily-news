@@ -45,6 +45,18 @@ def test_tag_fields_adds_keyword_fields_and_drops_general():
     assert tag_fields("Humanoid robot learns via reinforcement learning", []) == ["ml", "robotics"]
 
 
+def test_topic_filter_drops_non_tech_science_only():
+    nature = {"name": "Nature", "type": "rss", "weight": 5, "fields": ["general-tech"], "topic_filter": True}
+    raw = lambda t: {"title": t, "url": "https://n.com/x", "snippet": "", "published": None}
+    assert not normalize(raw("The haunting loveliness of boglands"), nature)["on_topic"]
+    assert normalize(raw("A new semiconductor for faster chips"), nature)["on_topic"]
+    assert normalize(raw("Qubits that last longer"), nature)["on_topic"]  # field match
+    assert not normalize(raw("Site scaffolding in biopolymers with RFdiffusion3"), nature)["on_topic"]
+    assert not normalize(raw("An engineered cohesion system in mammalian eggs"), nature)["on_topic"]
+    ars_tech = {"name": "Ars", "type": "rss", "weight": 3, "fields": ["general-tech"]}
+    assert normalize(raw("The haunting loveliness of boglands"), ars_tech)["on_topic"]  # no filter
+
+
 def test_normalize_shape():
     raw = {"title": "T", "url": "https://x.com/a?utm_medium=x", "snippet": "s",
            "published": datetime(2026, 11, 27, tzinfo=timezone.utc)}

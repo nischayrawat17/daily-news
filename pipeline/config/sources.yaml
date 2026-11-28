@@ -3,6 +3,7 @@
 # weight: 1-5 trust/importance
 # fields: ai, ml, robotics, quantum, general-tech
 # outlet: publisher, when several feeds share one (coverage counts distinct outlets)
+# topic_filter: broad-science source; untagged items must match a tech keyword to count
 
 sources:
   - {name: "arXiv cs.AI", outlet: arXiv, type: arxiv, url: "cat:cs.AI", weight: 2, fields: [ai]}
@@ -10,15 +11,15 @@ sources:
   - {name: "arXiv cs.RO", outlet: arXiv, type: arxiv, url: "cat:cs.RO", weight: 2, fields: [robotics]}
   - {name: "arXiv quant-ph", outlet: arXiv, type: arxiv, url: "cat:quant-ph", weight: 2, fields: [quantum]}
 
-  - {name: "Nature", type: rss, url: "https://www.nature.com/nature.rss", weight: 5, fields: [general-tech]}
-  - {name: "Science", type: rss, url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science", weight: 5, fields: [general-tech]}
+  - {name: "Nature", type: rss, url: "https://www.nature.com/nature.rss", weight: 5, fields: [general-tech], topic_filter: true}
+  - {name: "Science", type: rss, url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science", weight: 5, fields: [general-tech], topic_filter: true}
   - {name: "Science Robotics", type: rss, url: "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=scirobotics", weight: 5, fields: [robotics]}
 
   - {name: "IEEE Spectrum Robotics", outlet: IEEE Spectrum, type: rss, url: "https://spectrum.ieee.org/feeds/topic/robotics.rss", weight: 4, fields: [robotics]}
   - {name: "IEEE Spectrum AI", outlet: IEEE Spectrum, type: rss, url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", weight: 4, fields: [ai, ml]}
   - {name: "IEEE Spectrum Computing", outlet: IEEE Spectrum, type: rss, url: "https://spectrum.ieee.org/feeds/topic/computing.rss", weight: 4, fields: [general-tech, quantum]}
 
-  - {name: "Quanta Magazine", type: rss, url: "https://www.quantamagazine.org/feed/", weight: 4, fields: [general-tech]}
+  - {name: "Quanta Magazine", type: rss, url: "https://www.quantamagazine.org/feed/", weight: 4, fields: [general-tech], topic_filter: true}
 
   - {name: "MIT News AI", outlet: MIT News, type: rss, url: "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml", weight: 4, fields: [ai, ml]}
   - {name: "MIT News Robotics", outlet: MIT News, type: rss, url: "https://news.mit.edu/topic/mitrobotics-rss.xml", weight: 4, fields: [robotics]}
@@ -30,5 +31,5 @@ sources:
   - {name: "IBM Research", type: rss, url: "https://research.ibm.com/rss", weight: 4, fields: [quantum, ai]}
   - {name: "The Quantum Insider", type: rss, url: "https://thequantuminsider.com/feed/", weight: 3, fields: [quantum]}
 
-  - {name: "Ars Technica Science", outlet: Ars Technica, type: rss, url: "https://feeds.arstechnica.com/arstechnica/science", weight: 3, fields: [general-tech]}
+  - {name: "Ars Technica Science", outlet: Ars Technica, type: rss, url: "https://feeds.arstechnica.com/arstechnica/science", weight: 3, fields: [general-tech], topic_filter: true}
   - {name: "Ars Technica Tech", outlet: Ars Technica, type: rss, url: "https://feeds.arstechnica.com/arstechnica/technology-lab", weight: 3, fields: [general-tech]}

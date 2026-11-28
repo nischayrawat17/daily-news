@@ -26,6 +26,19 @@ FIELD_KEYWORDS = {
 }
 _FIELD_RES = {f: re.compile(p, re.I) for f, p in FIELD_KEYWORDS.items()}
 
+# For broad-science sources (topic_filter: true), an item with no field keyword
+# must match one of these to count as tech; otherwise it's off-topic.
+GENERAL_TECH_KEYWORDS = re.compile(
+    r"\b(comput\w*|software|algorithms?|chips?|semiconductors?|transistors?|processors?|gpus?|"
+    r"data.?cent(er|re)s?|internet|wireless|5g|6g|satellites?|rockets?|spacecraft|"
+    r"batter(y|ies)|solar cells?|fusion (energy|power|reactor)|power grid|electric vehicles?|evs?|"
+    r"cyber\w*|hack(s|ers?|ed)?|encrypt\w*|cryptograph\w*|engineering|engineers?|"
+    r"electronics?|sensors?|lasers?|photonics?|graphene|3d.print\w*|nanotech\w*|wearables?|"
+    r"smartphones?|apple|google|microsoft|amazon|nvidia|intel|amd|tsmc|startups?|"
+    r"technolog\w*|digital|automation|supercomput\w*)\b",
+    re.I,
+)
+
 
 def tag_fields(text: str, base: list[str]) -> list[str]:
     fields = set(base)
@@ -37,8 +50,16 @@ def tag_fields(text: str, base: list[str]) -> list[str]:
     return sorted(fields)
 
 
+def is_on_topic(text: str, fields: list[str], source: dict) -> bool:
+    if not source.get("topic_filter") or fields != ["general-tech"]:
+        return True
+    return bool(GENERAL_TECH_KEYWORDS.search(text))
+
+
 def normalize(raw: dict, source: dict) -> dict:
     url = canonical_url(raw["url"])
+    text = f"{raw['title']} {raw['snippet']}"
+    fields = tag_fields(text, source["fields"])
     return {
         "id": hashlib.sha1(url.encode()).hexdigest(),
         "title": raw["title"],
@@ -50,7 +71,8 @@ def normalize(raw: dict, source: dict) -> dict:
         "weight": source["weight"],
         "published": raw["published"].isoformat() if raw["published"] else None,
         "snippet": raw["snippet"],
-        "fields": tag_fields(f"{raw['title']} {raw['snippet']}", source["fields"]),
+        "fields": fields,
+        "on_topic": is_on_topic(text, fields, source),
     }
 
 
