@@ -7,6 +7,7 @@ export default defineConfig({
   plugins: [
     VitePWA({
       registerType: "autoUpdate",
+      injectRegister: false, // registered in main.ts so a new version reloads the app once
       includeAssets: ["icons/apple-touch-icon.png"],
       manifest: {
         name: "Daily News",

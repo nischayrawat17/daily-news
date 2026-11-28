@@ -1,0 +1,89 @@
+{
+ "id": "degrees-of-freedom-mechanics",
+ "title": "Degrees of freedom (mechanics)",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-28T22:52:16+00:00",
+ "tldr": "In physics, the number of degrees of freedom (DOF) of a mechanical system is the number of independent parameters required to completely specify its configuration or state. That number is an important property in the analysis of systems of bodies in mechanical engineering, structural engineering, aerospace engineering, robotics, and other fields.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "As an example, the position of a train has one degree of freedom because it can be completely specified by a single value expressing the locomotive's distance along the track. Meanwhile, a basic automobile has three DOF as its position can be defined by forward-reverse drive, side-to-side inertia, and rotation. A rigid body has at most six DOF, three of translation and three of rotation. The traditional humanoid arm can be expressed as a kinematic chain with seven DOF, consisting of the three rotation axes of both the shoulder and wrist, as well as the single axis of the elbow.\n\n### Overview\n\nAs an example, the position of a train has one degree of freedom because it can be completely specified by a single value expressing the locomotive's distance along the track—which in turn controls the distance of its dependents, the attached cars.\n\nFor a second example, an automobile with a very stiff suspension can be considered to be a rigid body traveling on a plane (a flat, two-dimensional space). This body has three independent DOF consisting of two components of translation (i.e. drive and inertia) which together specify its position and one angle of rotation specifying its orientation. Drifting is an example of all three independent DOF of an automobile being used.\n\n### Motions and dimensions\n\nThe position of an *n*-dimensional rigid body is defined by the rigid transformation, [*T*] = [*A*, *d*], where *d* is an *n*-dimensional translation and *A* is an *n* × *n* rotation matrix, which has *n* translational degrees of freedom and *n*(*n* − 1)/2 rotational degrees of freedom. The number of rotational degrees of freedom comes from the dimension of the rotation group SO(n).\n\nA non-rigid or deformable body may be thought of as a collection of many minute particles (infinite number of DOFs), this is often approximated by a finite DOF system. When motion involving large displacements is the main objective of study (e.g. for analyzing the motion of satellites), a deformable body may be approximated as a rigid body (or even a particle) in order to simplify the analysis.\n\n### Rigid bodies\n\nA single rigid body has at most six degrees of freedom (6 DOF) *3T3R* consisting of three translations *3T* and three rotations *3R*.\n\nFor example, the motion of a ship at sea has the six degrees of freedom of a rigid body, and is described as:\n\nTranslation and rotation:\n\n- Walking (or surging): Moving forward and backward;\n- Strafing (or swaying): Moving left and right;\n- Elevating (or heaving): Moving up and down;\n- Roll rotation: Pivots side to side;\n- Pitch rotation: Tilts forward and backward;\n- Yaw rotation: Swivels left and right;\n\nFor example, the trajectory of an airplane in flight has three degrees of freedom and its attitude along the trajectory has three degrees of freedom, for a total of six degrees of freedom.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Six degrees of freedom",
+  "Robotics",
+  "Kinematic chain"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Degrees of freedom?",
+   "back": "In physics, the number of degrees of freedom (DOF) of a mechanical system is the number of independent parameters required to completely specify its configuration or state. That number is an important property in the analysis of systems of bodies in mechanical engineering, structural engineering, aerospace engineering, robotics, and other fields."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Degrees of Freedom in Deep Neural Networks",
+   "url": "https://arxiv.org/abs/1603.09260",
+   "summary": "In this paper, we explore degrees of freedom in deep sigmoidal neural networks. We show that the degrees of freedom in these models is related to the expected optimism, which is the expected difference between test error and training error. We provide an efficient Monte-Carlo method to estimate the degrees of freedom for multi-class classification methods. We show degrees of freedom are lower than the parameter count in a simple XOR network. We extend these results to neural nets trained on synthetic and real data, and investigate impact of network's architecture and different regularization choices. The degrees of freedom in deep networks are dramatically smaller than the number of…",
+   "published": "2016-03-30",
+   "authors": [
+    "Tianxiang Gao",
+    "Vladimir Jojic"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "On two-degrees-of-freedom agreement protocols",
+   "url": "https://arxiv.org/abs/2511.12632",
+   "summary": "We propose a distributed two-degrees-of-freedom (2DOF) architecture for driving autonomous, possibly heterogeneous, agents to agreement. The scheme mirrors classical servo structures, separating local feedback from network filtering. This separation enables independent network-filter design for prescribed noise attenuation and allows controller heterogeneity to reject local disturbances, including disturbances exciting unstable agreement poles -- which is known to be impossible via standard diffusive couplings. The potential of the framework is illustrated via two numerical examples.",
+   "published": "2025-11-16",
+   "authors": [
+    "Gal Barkai",
+    "Leonid Mirkin",
+    "Daniel Zelazo"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Iris Recognition: Inherent Binomial Degrees of Freedom",
+   "url": "https://arxiv.org/abs/2006.16107",
+   "summary": "The distinctiveness of the human iris has been measured by first extracting a set of features from the iris, an encoding, and then comparing these encoded feature sets to determine how distinct they are from one another. For example, John Daugman measures the distinctiveness of the human iris at 244 degrees of freedom, that is, Daugman's encoding maps irises into the equivalent of 2 ^ 244 distinct possibilities [2]. This paper shows by direct pixel-by-pixel comparison of high-quality iris images that the inherent number of degrees of freedom embodied in the human iris, independent of any encoding, is at least 536. When the resolution of these images is gradually reduced, the number of…",
+   "published": "2020-06-29",
+   "authors": [
+    "J. Michael Rozmus"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Degrees of freedom (mechanics)",
+   "url": "https://en.wikipedia.org/wiki/Degrees_of_freedom_(mechanics)"
+  },
+  {
+   "title": "Degrees of Freedom in Deep Neural Networks",
+   "url": "https://arxiv.org/abs/1603.09260"
+  },
+  {
+   "title": "On two-degrees-of-freedom agreement protocols",
+   "url": "https://arxiv.org/abs/2511.12632"
+  },
+  {
+   "title": "Iris Recognition: Inherent Binomial Degrees of Freedom",
+   "url": "https://arxiv.org/abs/2006.16107"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Degrees of freedom (mechanics)\" (revision 1378612019), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Degrees_of_freedom_(mechanics)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

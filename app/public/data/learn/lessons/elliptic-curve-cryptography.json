@@ -1,0 +1,104 @@
+{
+ "id": "elliptic-curve-cryptography",
+ "title": "Elliptic-curve cryptography",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-28T22:52:11+00:00",
+ "tldr": "Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. ECC allows smaller keys to provide equivalent security, compared to cryptosystems based on modular exponentiation in finite fields, such as the RSA cryptosystem and ElGamal cryptosystem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Elliptic curves are applicable for key agreement, digital signatures, pseudo-random generators and other tasks. Indirectly, they can be used for encryption by combining the key agreement with a symmetric encryption scheme. They are also used in several integer factorization algorithms that have applications in cryptography, such as Lenstra elliptic-curve factorization.\n\n### Elliptic curve theory\n\nFor the purposes of this article, an *elliptic curve* is a plane curve over a finite field (rather than the real numbers). A common form for curves over finite fields of characteristic not equal to 2 or 3 consists of the points satisfying the equation\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><msup><mi>x</mi><mrow><mn>3</mn></mrow></msup><mo stretchy=\"false\">+</mo><mi>a</mi><mi>x</mi><mo stretchy=\"false\">+</mo><mi>b</mi><mo>,</mo></mstyle></mrow></math>\n\nalong with a distinguished point at infinity, denoted <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">∞</mi></mstyle></mrow></math>. Curves over fields of characteristic 2 or 3, and curves used in other representations such as Montgomery or Edwards form, are written differently.\n\nThis set of points, together with the group operation of elliptic curves, is an abelian group, with the point at infinity as an identity element. The structure of the group is inherited from the divisor group of the underlying algebraic variety:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi mathvariant=\"normal\">Div</mi><mrow><mn>0</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">→</mo><msup><mi mathvariant=\"normal\">Pic</mi><mrow><mn>0</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≃</mo><mi>E</mi><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nApplication to cryptography.\n\n### Implementation\n\nSome common implementation considerations include:\n\nDomain parameters. To use ECC, all parties must agree on all the elements defining the elliptic curve, that is, the *domain parameters* of the scheme. The underlying finite field is typically either a prime field, denoted <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝔽</mi></mrow><mrow><mi>p</mi></mrow></msub></mstyle></mrow></math>, or a binary field, denoted <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝔽</mi></mrow><mrow><msup><mn>2</mn><mrow><mi>m</mi></mrow></msup></mrow></msub></mstyle></mrow></math>. In the binary case, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> and an irreducible reduction polynomial <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> specify the field representation; <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is not an auxiliary curve. The elliptic curve is defined by the coefficients in its defining equation. Finally, the cyclic subgroup is defined by its generator (a.k.a. *base point*) *G*. For cryptographic application, the order of *G*, that is the smallest positive number *n* such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mi>G</mi><mo stretchy=\"false\">=</mo><mrow><mi>𝒪</mi></mrow></mstyle></mrow></math> (the point at infinity of the curve, and the identity element), is normally prime.\n\n### Security\n\nSide-channel attacks. Unlike most other discrete logarithm problem (DLP) systems (where it is possible to use the same procedure for squaring and multiplication), the EC addition is significantly different for doubling (*P* = *Q*) and general addition (*P* ≠ *Q*) depending on the coordinate system used. Consequently, it is important to counteract side-channel attacks (e.g., timing or simple/differential power analysis attacks) using, for example, fixed pattern window (a.k.a. comb) methods (note that this does not increase computation time). Alternatively one can use an Edwards curve; this is a special family of elliptic curves for which doubling and addition can be done with the same operation. Another concern for ECC-systems is the danger of fault attacks, especially when running on smart cards.\n\nBackdoors.",
+ "history": "The use of elliptic curves in cryptography was suggested independently by Neal Koblitz and Victor S. Miller in 1985. Elliptic curve cryptography algorithms entered wide use starting in 2004.\n\nIn 1999, U.S. NIST recommended fifteen elliptic curves for use in the Digital Signature Standard. These curves were later specified in FIPS 186-4, which was superseded by FIPS 186-5 in 2023 and withdrawn in 2024. NIST moved its recommended elliptic-curve domain parameters to Special Publication 800-186. SP 800-186 includes previously recommended Weierstrass curves and two Edwards curves for EdDSA; it also deprecates binary-field curves and strongly recommends use of prime curves.\n\nAt the RSA Conference 2005, the National Security Agency (NSA) announced Suite B, which used ECC for digital signature generation and key exchange.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Post-quantum cryptography",
+  "Public-key cryptography",
+  "Quantum cryptography",
+  "RSA cryptosystem",
+  "McEliece cryptosystem"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Elliptic-curve cryptography?",
+   "back": "Elliptic-curve cryptography (ECC) is an approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields. ECC allows smaller keys to provide equivalent security, compared to cryptosystems based on modular exponentiation in finite fields, such as the RSA cryptosystem and ElGamal cryptosystem."
+  }
+ ],
+ "figure": {
+  "file": "Elliptic_curve_simple.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Elliptic_curve_simple.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Elliptic_curve_simple.png",
+  "description": "A no-frills picture of a nonsingular elliptic curve.",
+  "author": "Created by Sean κ. + 23:33, 27 May 2005 (UTC)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "A Review on Elliptic Curve Cryptography for Embedded Systems",
+   "url": "https://arxiv.org/abs/1107.3631",
+   "summary": "Importance of Elliptic Curves in Cryptography was independently proposed by Neal Koblitz and Victor Miller in 1985.Since then, Elliptic curve cryptography or ECC has evolved as a vast field for public key cryptography (PKC) systems. In PKC system, we use separate keys to encode and decode the data. Since one of the keys is distributed publicly in PKC systems, the strength of security depends on large key size. The mathematical problems of prime factorization and discrete logarithm are previously used in PKC systems. ECC has proved to provide same level of security with relatively small key sizes. The research in the field of ECC is mostly focused on its implementation on application…",
+   "published": "2011-07-19",
+   "authors": [
+    "Rahat Afreen",
+    "S. C. Mehrotra"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Duffing oscillator and elliptic curve cryptography",
+   "url": "https://arxiv.org/abs/1801.01255",
+   "summary": "A new approach to discretization of the Duffing equation is presented. Integrable discrete maps are obtained by using well-studied encrypting operations in elliptic curve cryptography and, therefore, they do not depend upon standard small parameter assumption.",
+   "published": "2018-01-04",
+   "authors": [
+    "A. V. Tsiganov"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Homomorphic Hashing Based on Elliptic Curve Cryptography",
+   "url": "https://arxiv.org/abs/2302.03290",
+   "summary": "For avoiding the exposure of plaintexts in cloud environments, some homomorphic hashing algorithms have been proposed to generate the hash value of each plaintext, and cloud environments only store the hash values and calculate the hash values for future needs. However, longer hash value generation time and longer hash value summary time may be required by these homomorphic hashing algorithms with higher security strengths. Therefore, this study proposes a homomorphic hashing based on elliptic curve cryptography (ECC) to provide a homomorphic hashing function in accordance with the characteristics of ECC. Furthermore, mathematical models and practical cases have been given to prove the…",
+   "published": "2023-02-07",
+   "authors": [
+    "Abel C. H. Chen"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Elliptic-curve cryptography",
+   "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"
+  },
+  {
+   "title": "Wikimedia Commons: Elliptic_curve_simple.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Elliptic_curve_simple.png"
+  },
+  {
+   "title": "A Review on Elliptic Curve Cryptography for Embedded Systems",
+   "url": "https://arxiv.org/abs/1107.3631"
+  },
+  {
+   "title": "Duffing oscillator and elliptic curve cryptography",
+   "url": "https://arxiv.org/abs/1801.01255"
+  },
+  {
+   "title": "Homomorphic Hashing Based on Elliptic Curve Cryptography",
+   "url": "https://arxiv.org/abs/2302.03290"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Elliptic-curve cryptography\" (revision 1383454865), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Elliptic-curve_cryptography",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

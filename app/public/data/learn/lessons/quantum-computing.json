@@ -1,0 +1,106 @@
+{
+ "id": "quantum-computing",
+ "title": "Quantum computing",
+ "field": "quantum",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-28T22:52:05+00:00",
+ "tldr": "A quantum computer is a computer that represents and processes information using quantum states. Quantum computations exploit phenomena such as superposition, interference, and entanglement.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Quantum computers have the potential to complete some calculations exponentially faster than classical computers. For example, a large-scale quantum computer could break widely used encryption schemes and aid physicists in performing physical simulations. However, current hardware implementations of quantum computation are largely experimental and suitable for only certain specialized tasks. The basic unit of information in quantum computing, the qubit (quantum bit), serves a similar function as the bit in ordinary or \"classical\" computing. Unlike a classical bit, which can be in one of two states (a binary), a qubit can exist in a linear combination of states known as a quantum superposition. The result of measuring a qubit is one of the two states, given by a probabilistic rule. If a quantum computer manipulates the qubit in a particular way, wave interference effects amplify the probability of the desired measurement result.\n\n### Quantum information processing\n\nComputer engineers typically describe a modern computer's operation in terms of classical electrodynamics. In these computers, components, such as semiconductors and random number generators, may rely on quantum behavior; however, because they are not isolated from their environment, any quantum information eventually quickly decoheres. While programmers may depend on probability theory when designing a randomized algorithm, quantum-mechanical notions such as superposition and wave interference are largely irrelevant in program analysis.\n\nThe \"classical\" in *classical computation* thus refers to the computational model, not to whether the microscopic physics of the hardware is ultimately quantum-mechanical.\n\n### Communication\n\nQuantum cryptography enables methods for secure data transmission; for example, quantum key distribution uses entangled quantum states to establish secure cryptographic keys. When a sender and receiver exchange quantum states, they can guarantee that an adversary does not intercept the message, as any eavesdropper would disturb the delicate quantum system and introduce a detectable change. With appropriate cryptographic protocols, the sender and receiver can privately share information resistant to eavesdropping.\n\nModern fiber-optic cables can transmit quantum information over relatively short distances. Ongoing experimental research aims to develop more reliable hardware (such as quantum repeaters), hoping to scale this technology to long-distance quantum networks with end-to-end entanglement.\n\n### Algorithms\n\nProgress in finding quantum algorithms typically focuses on the quantum circuit model, though exceptions such as the quantum adiabatic algorithm exist. Quantum algorithms can be roughly categorized by the type of speedup achieved over corresponding classical algorithms.\n\nQuantum algorithms that offer more than a polynomial speedup over the best-known classical algorithm include Shor's algorithm for factoring and the related quantum algorithms for computing discrete logarithms, solving Pell's equation, and, more generally, solving the hidden subgroup problem for abelian finite groups. These algorithms depend on the primitive of the quantum Fourier transform. No mathematical proof has been found that shows that an equally fast classical algorithm cannot be discovered, but evidence suggests that this is unlikely.",
+ "history": "Quantum mechanics and computer science formed distinct academic communities until the advent of quantum computing. Quantum theory was developed in the 1920s to explain perplexing physical phenomena. Computers emerged decades later.\n\nAs physicists applied quantum mechanical models to computational problems and swapped bits for qubits, quantum mechanics and computer science began to converge. In 1980, Paul Benioff introduced the quantum Turing machine, which used quantum theory to describe a simplified computer. As digital computers became faster, physicists faced an exponential increase in overhead when simulating quantum dynamics, prompting Yuri Manin and Richard Feynman to independently suggest that hardware based on quantum phenomena might be more efficient for computer simulation.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer",
+  "Trapped-ion quantum computer",
+  "Quantum superposition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum computing?",
+   "back": "A quantum computer is a computer that represents and processes information using quantum states. Quantum computations exploit phenomena such as superposition, interference, and entanglement."
+  }
+ ],
+ "figure": {
+  "file": "IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/IBM_Quantum_Computer_Demo_at_ITUWTSA_2024%2C_Delhi_2.jpg/960px-IBM_Quantum_Computer_Demo_at_ITUWTSA_2024%2C_Delhi_2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg",
+  "description": "IBM Quantum Computer Demo at ITUWTSA 2024, Delhi",
+  "author": "Dev Jadiya",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "One-way Quantum Computation - a tutorial introduction",
+   "url": "https://arxiv.org/abs/quant-ph/0603226v2",
+   "summary": "In this book chapter, we provide a tutorial introduction to one-way quantum computation and many of the techniques one can use to understand it. The techniques which are described include the stabilizer formalism and the logical Heisenberg picture. We highlight ways in which it is useful to understand one-way computation beyond simple equivalence with the quantum circuit model. We briefly review current proposals of implementations and experimental progress and summarize some recent related theoretical developments. Although the chapter is primarily didactic in focus, we include a number of new methods and observations. These include: a simpler and more compact formulation of one-way…",
+   "published": "2006-03-24",
+   "authors": [
+    "Dan E. Browne",
+    "Hans J. Briegel"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum computing through the lens of control: A tutorial introduction",
+   "url": "https://arxiv.org/abs/2310.12571",
+   "summary": "Quantum computing is a fascinating interdisciplinary research field that promises to revolutionize computing by efficiently solving previously intractable problems. Recent years have seen tremendous progress on both the experimental realization of quantum computing devices as well as the development and implementation of quantum algorithms. Yet, realizing computational advantages of quantum computers in practice remains a widely open problem due to numerous fundamental challenges. Interestingly, many of these challenges are connected to performance, robustness, scalability, optimization, or feedback, all of which are central concepts in control theory. This paper provides a tutorial…",
+   "published": "2023-10-19",
+   "authors": [
+    "Julian Berberich",
+    "Daniel Fink"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey and Tutorial on Security and Resilience of Quantum Computing",
+   "url": "https://arxiv.org/abs/2106.06081",
+   "summary": "Present-day quantum computers suffer from various noises or errors such as gate error, relaxation, dephasing, readout error, and crosstalk. Besides, they offer a limited number of qubits with restrictive connectivity. Therefore, quantum programs running these computers face resilience issues and low output fidelities. The noise in the cloud-based access of quantum computers also introduces new modes of security and privacy issues. Furthermore, quantum computers face several threat models from insider and outsider adversaries including input tampering, program misallocation, fault injection, Reverse Engineering (RE), and Cloning. This paper provides an overview of various assets embedded in…",
+   "published": "2021-06-10",
+   "authors": [
+    "Abdullah Ash Saki",
+    "Mahabubul Alam",
+    "Koustubh Phalak",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum computing",
+   "url": "https://en.wikipedia.org/wiki/Quantum_computing"
+  },
+  {
+   "title": "Wikimedia Commons: IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo_at_ITUWTSA_2024,_Delhi_2.jpg"
+  },
+  {
+   "title": "One-way Quantum Computation - a tutorial introduction",
+   "url": "https://arxiv.org/abs/quant-ph/0603226v2"
+  },
+  {
+   "title": "Quantum computing through the lens of control: A tutorial introduction",
+   "url": "https://arxiv.org/abs/2310.12571"
+  },
+  {
+   "title": "A Survey and Tutorial on Security and Resilience of Quantum Computing",
+   "url": "https://arxiv.org/abs/2106.06081"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum computing\" (revision 1388396641), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_computing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

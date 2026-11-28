@@ -1,6 +1,10 @@
 // Router: #/news | #/learn | #/lesson/<id> | #/review | #/progress
 import "./styles.css";
+import { registerSW } from "virtual:pwa-register";
 import { persist } from "./store";
+
+// autoUpdate: when a deploy ships a new app shell, activate it and reload once
+registerSW({ immediate: true });
 
 export type View = (el: HTMLElement, arg?: string) => Promise<void> | void;
 

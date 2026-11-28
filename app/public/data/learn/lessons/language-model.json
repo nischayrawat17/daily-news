@@ -1,0 +1,98 @@
+{
+ "id": "language-model",
+ "title": "Language model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-28T22:54:00+00:00",
+ "tldr": "A language model is a computational model that predicts sequences in natural language. Language models are useful for a variety of tasks, including speech recognition, machine translation, natural language generation (generating more human-like text), optical character recognition, route optimization, handwriting recognition, grammar induction, information retrieval and disaster response.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Large language models (LLMs) are currently based on large transformers trained on large datasets (using texts scraped from the public internet, as well as any and all other text that can be obtained legally or illegally). They have superseded recurrent neural network-based models, which had previously superseded the purely statistical models, such as the word *n*-gram language model.\n\n### Pure statistical models\n\nIn 1980, the first significant statistical language model was proposed, and during the decade IBM performed 'Shannon-style' experiments, in which potential sources for language modeling improvement were identified by observing and analyzing the performance of human subjects in predicting or correcting text.\n\nExponential. Maximum entropy language models encode the relationship between a word and the *n*-gram history using feature functions. The equation is\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">∣</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>w</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mi>Z</mi><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>w</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mi>exp</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msup><mi>a</mi><mrow><mi>T</mi></mrow></msup><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>w</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>w</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the partition function, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> is the parameter vector, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>w</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the feature function. In the simplest case, the feature function is just an indicator of the presence of a certain *n*-gram. It is helpful to use a prior on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> or some form of regularization.\n\n### Neural models\n\nRecurrent neural network. Continuous representations or embeddings of words are produced in recurrent neural network-based language models (known also as *continuous space language models*). Such continuous space embeddings help to alleviate the curse of dimensionality, which is the consequence of the number of possible sequences of words increasing exponentially with the size of the vocabulary, further causing a data sparsity problem. Neural networks avoid this problem by representing words as non-linear combinations of weights in a neural net.\n\nLarge language models. Although sometimes matching human performance, it is not clear whether they are plausible cognitive models.\n\n### Evaluation and benchmarks\n\nEvaluation of the quality of language models is mostly done by comparison to human created sample benchmarks created from typical language-oriented tasks. Other, less established, quality tests examine the intrinsic character of a language model or compare two such models. Since language models are typically intended to be dynamic and to learn from data they see, some proposed models investigate the rate of learning, e.g., through inspection of learning curves.\n\nVarious data sets have been developed for use in evaluating language processing systems.",
+ "history": "During the 1950s, Noam Chomsky developed influential formal approaches to describing language, including models based on formal grammar.\n\nIn the 1970s, Frederick Jelinek and colleagues at IBM Research developed statistical approaches to language modeling as part of their work on speech recognition. The group used probabilistic n-gram models of word sequences and introduced perplexity as an information-theoretic measure of the uncertainty of a language model. Jelinek became a leading proponent of statistical language modeling.\n\nNeural language models became increasingly important in the 2000s, with Yoshua Bengio and co-authors introducing a probabilistic neural network language model that learned distributed word representations while estimating the probability of word sequences.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Large language model",
+  "Retrieval-augmented generation",
+  "Recurrent neural network",
+  "Convolutional neural network",
+  "Graph neural network"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Language model?",
+   "back": "A language model is a computational model that predicts sequences in natural language. Language models are useful for a variety of tasks, including speech recognition, machine translation, natural language generation (generating more human-like text), optical character recognition, route optimization, handwriting recognition, grammar induction, information retrieval and disaster response."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Large language models for automated scholarly paper review: A survey",
+   "url": "https://arxiv.org/abs/2501.10326",
+   "summary": "Large language models (LLMs) have significantly impacted human society, influencing various domains. Among them, academia is not simply a domain affected by LLMs, but it is also the pivotal force in the development of LLMs. In academic publication, this phenomenon is represented during the incorporation of LLMs into the peer review mechanism for reviewing manuscripts. LLMs hold transformative potential for the full-scale implementation of automated scholarly paper review (ASPR), but they also pose new issues and challenges that need to be addressed. In this survey paper, we aim to provide a holistic view of ASPR in the era of LLMs. We begin with a survey to find out which LLMs are used to…",
+   "published": "2025-01-17",
+   "authors": [
+    "Zhenzhen Zhuang",
+    "Jiandong Chen",
+    "Hongfeng Xu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Can Large Language Model Agents Learn by Watching Tutorial Videos?",
+   "url": "https://arxiv.org/abs/2611.01460",
+   "summary": "Humans continuously acquire knowledge from carefully crafted materials such as books and tutorial videos, carrying that understanding into future tasks. Millions of such instructional videos are uploaded online every day, yet LLM agents remain unable to exploit this ever-expanding wealth of human teaching. Their capabilities are frozen after training, while parameter updates at scale remain prohibitively expensive. This raises the central question: can LLM agents learn from this vast instructional resource without parameter updates? We introduce Tutorial Agentic Learning (TAL), a nonparametric continual-learning paradigm that consolidates tutorial videos into a persistent, structured…",
+   "published": "2026-11-01",
+   "authors": [
+    "Haoyu Zhao",
+    "Zafeirios Fountas",
+    "Jun Wang"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Large Language Model-Assisted UAV Operations and Communications: A Multifaceted Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2602.19534",
+   "summary": "Uncrewed Aerial Vehicles (UAVs) are widely deployed across diverse applications due to their mobility and agility. Recent advances in Large Language Models (LLMs) offer a transformative opportunity to enhance UAV intelligence beyond conventional optimization-based and learning-based approaches. By integrating LLMs into UAV systems, advanced environmental understanding, swarm coordination, mobility optimization, and high-level task reasoning can be achieved, thereby allowing more adaptive and context-aware aerial operations. This survey systematically explores the intersection of LLMs and UAV technologies and proposes a unified framework that consolidates existing architectures,…",
+   "published": "2026-02-23",
+   "authors": [
+    "Yousef Emami",
+    "Hao Zhou",
+    "Radha Reddy",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Language model",
+   "url": "https://en.wikipedia.org/wiki/Language_model"
+  },
+  {
+   "title": "Large language models for automated scholarly paper review: A survey",
+   "url": "https://arxiv.org/abs/2501.10326"
+  },
+  {
+   "title": "Can Large Language Model Agents Learn by Watching Tutorial Videos?",
+   "url": "https://arxiv.org/abs/2611.01460"
+  },
+  {
+   "title": "Large Language Model-Assisted UAV Operations and Communications: A Multifaceted Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2602.19534"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Language model\" (revision 1388426769), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Language_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "robotics",
+ "title": "Robotics",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-28T22:51:47+00:00",
+ "tldr": "Robotics is the interdisciplinary study and practice of the design, construction, operation, and use of robots. A roboticist is someone who specializes in robotics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Robotics usually combines four aspects of design work: a power source (e.g. a battery), mechanical construction, a control system (electrical circuits), and software (run by remote control or artificial intelligence). The goal of most robotics is to design machines that can assist humans in various fields, such as agriculture, construction, domestic work, food processing, inventory management, manufacturing, medicine, military, mining, space exploration, and transportation. Since the 1960s, robots have increasingly displaced workers, leading to the proposal of basic income as an economic solution. Humanoid robots have been developed, but are primarily teleoperated while collecting data for eventual autonomy. Robots reduce occupational health hazards but safe interaction with humans is preliminary. Robotics is a growing industry that creates careers, especially for postgraduates.\n\n### Design\n\nRobotics usually combines four aspects of design work to create a robot:\n\n- Power source: Potential energy sources include wired electricity, a battery, and/or petrol.\n- Mechanical construction: A physical form or combination of forms is designed to functionally achieve tasks within a given range of environments. This can include locomotive elements such as wheels and caterpillar tracks, as well as hydraulic limbs and manipulators (e.g. hands).\n- Control system: Electrical circuits (utilizing components such as diodes and transistors) are used to run software, govern motor movement, and read sensors.\n- Software: A program is how a robot decides when or how to do something. Robotic programs can be run by remote control, artificial intelligence (AI), or a hybrid of the two.\n\n### Employment concerns\n\nThe incorporation of robots into industries has increased efficiency and productivity. It is typically seen as a long-term investment for benefactors and perhaps even an essential component of manufacturing. According to a 2017 study, most human jobs can be automated, eventually putting 47% of US jobs at risk, besides those taken by humanoid robots. Robots are thus often used as an argument for basic income to replace lost wages. In 2016, scientist Stephen Hawking observed:\n\nThe automation of factories has already decimated jobs in traditional manufacturing, and the rise of artificial intelligence is likely to extend this job destruction deep into the middle classes, with only the most caring, creative or supervisory roles remaining.\n\n### Research\n\nMuch of the research in robotics focuses not on specific industrial tasks, but on investigations into new types of robots, alternative ways to think about or design robots, and new ways to manufacture them. In 1997, Professor Hans Moravec, principal research scientist at the Carnegie's Robotics Institute, predicted that robot intelligence would reach the capacity of a lizard by 2010, a mouse by 2020, then a monkey and finally a human by around 2045.\n\nThe study of motion can be divided into kinematics and dynamics. Kinematics studies motion independent of natural forces, incorporating predictable solutions such as collision avoidance.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Current and potential applications of robots include: - Agriculture, closely linked to the concept of AI-assisted precision agriculture and drone usage - AI art creation - Construction, utilizing humanoid robots, robotic arms, or robotic exoskeletons - Domestic work such as lawn mowing, vacuum cleaning, and (via humanoid robots) baking and dishwasher operation - Education about programming, often as early as middle school - Electric resistance welding - Energy applications including cleanup of nuclear contaminated areas and cleaning solar panel arrays - Food and beverage processing, as well as commercial dishwashing - Industrial robots for manufacturing and assembly - Logistics and inventory management including palletizing, operating pallet jacks and forklifts, opening and breaking down boxes, and stocking shelves - Medical robots and robot-assisted surgery designed and used in clinics…",
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Cognitive robotics",
+  "Developmental robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotics?",
+   "back": "Robotics is the interdisciplinary study and practice of the design, construction, operation, and use of robots. A roboticist is someone who specializes in robotics."
+  }
+ ],
+ "figure": {
+  "file": "Puma_Robotic_Arm_-_GPN-2000-001817.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Puma_Robotic_Arm_-_GPN-2000-001817.jpg/960px-Puma_Robotic_Arm_-_GPN-2000-001817.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puma_Robotic_Arm_-_GPN-2000-001817.jpg",
+  "description": "The Puma Robotic Sensor Arm for use in Virtual Reality development and studies at the NASA Ames Research Center, Mountain View, California",
+  "author": "NASA / Dominic Hart",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Dynamic Movement Primitives in Robotics: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2102.03861",
+   "summary": "Biological systems, including human beings, have the innate ability to perform complex tasks in versatile and agile manner. Researchers in sensorimotor control have tried to understand and formally define this innate property. The idea, supported by several experimental findings, that biological systems are able to combine and adapt basic units of motion into complex tasks finally lead to the formulation of the motor primitives theory. In this respect, Dynamic Movement Primitives (DMPs) represent an elegant mathematical formulation of the motor primitives as stable dynamical systems, and are well suited to generate motor commands for artificial systems like robots. In the last decades, DMPs…",
+   "published": "2021-02-07",
+   "authors": [
+    "Matteo Saveriano",
+    "Fares J. Abu-Dakka",
+    "Aljaz Kramberger",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "SE(3)-Equivariant Robot Learning and Control: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2503.09829",
+   "summary": "Recent advances in deep learning and Transformers have driven major breakthroughs in robotics by employing techniques such as imitation learning, reinforcement learning, and LLM-based multimodal perception and decision-making. However, conventional deep learning and Transformer models often struggle to process data with inherent symmetries and invariances, typically relying on large datasets or extensive data augmentation. Equivariant neural networks overcome these limitations by explicitly integrating symmetry and invariance into their architectures, leading to improved efficiency and generalization. This tutorial survey reviews a wide range of equivariant deep learning and control methods…",
+   "published": "2025-03-12",
+   "authors": [
+    "Joohwan Seo",
+    "Soochul Yoo",
+    "Junwoo Chang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial",
+   "url": "https://arxiv.org/abs/2609.13295",
+   "summary": "Diffusion learning leverages the statistical mechanism of diffusion processes for learning, reasoning, and inferring complex distributions from data. Recent advances in diffusion learning have been transformative, with robot learning emerging as a key opportunity area, with applications spanning perception, control, and decision-making. At the same time, the statistical mechanism of diffusion processes can be controlled to shape the temporal evolution of the state distribution underlying robot trajectories, inducing ergodic behavior in robotic systems. The frameworks of controlled diffusion and ergodic control were developed around the same time as diffusion learning, and their theories and…",
+   "published": "2026-09-09",
+   "authors": [
+    "Max Muchen Sun",
+    "Cem Bilaloglu",
+    "Ananya Rao",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotics",
+   "url": "https://en.wikipedia.org/wiki/Robotics"
+  },
+  {
+   "title": "Wikimedia Commons: Puma_Robotic_Arm_-_GPN-2000-001817.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Puma_Robotic_Arm_-_GPN-2000-001817.jpg"
+  },
+  {
+   "title": "Dynamic Movement Primitives in Robotics: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2102.03861"
+  },
+  {
+   "title": "SE(3)-Equivariant Robot Learning and Control: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2503.09829"
+  },
+  {
+   "title": "Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial",
+   "url": "https://arxiv.org/abs/2609.13295"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotics\" (revision 1388502384), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "forward-kinematics",
+ "title": "Forward kinematics",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-28T22:53:12+00:00",
+ "tldr": "In robot kinematics, forward kinematics refers to the use of the kinematic equations of a robot to compute the position of the end-effector from specified values for the joint parameters. The kinematics equations of the robot are used in robotics, computer games, and animation.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The reverse process, that computes the joint parameters that achieve a specified position of the end-effector, is known as inverse kinematics.\n\n### Kinematics equations\n\nThe kinematics equations for the series chain of a robot are obtained using a rigid transformation [Z] to characterize the relative movement allowed at each joint and separate rigid transformation [X] to define the dimensions of each link. The result is a sequence of rigid transformations alternating joint and link transformations from the base of the chain to its end link, which is equated to the specified position for the end link,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>T</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">…</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo>,</mo><mspace width=\"-0.167em\"></mspace></mstyle></mrow></math>\n\nwhere [T] is the transformation locating the end-link. These matrix equations are called the kinematics equations of the serial chain.\n\n### Link transformations\n\nIn 1955, Jacques Denavit and Richard Hartenberg introduced a convention for the definition of the joint matrices [Z] and link matrices [X] to standardize the coordinate frame for spatial linkages. This convention positions the joint frame so that it consists of a screw displacement along the Z-axis\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><msub><mi mathvariant=\"normal\">Trans</mi><mrow><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>d</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi mathvariant=\"normal\">Rot</mi><mrow><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>θ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nand it positions the link frame so it consists of a screw displacement along the X-axis,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><msub><mi mathvariant=\"normal\">Trans</mi><mrow><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi mathvariant=\"normal\">Rot</mi><mrow><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>α</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nUsing this notation, each transformation-link goes along a serial chain robot, and can be described by the coordinate transformation,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi></mi><mrow><mrow><mi>i</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><msub><mi>T</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><msub><mi mathvariant=\"normal\">Trans</mi><mrow><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>d</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi mathvariant=\"normal\">Rot</mi><mrow><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>θ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi mathvariant=\"normal\">Trans</mi><mrow><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>a</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi mathvariant=\"normal\">Rot</mi><mrow><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>α</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere *θi*, *di*, *αi,i+1* and *ai,i+1* are known as the Denavit-Hartenberg parameters.\n\nKinematics equations revisited.\n\n### Computer animation\n\nThe forward kinematic equations can be used as a method in 3D computer graphics for animating models.\n\nThe essential concept of forward kinematic animation is that the positions of particular parts of the model at a specified time are calculated from the position and orientation of the object, together with any information on the joints of an articulated model. So for example if the object to be animated is an arm with the shoulder remaining at a fixed location, the location of the tip of the thumb would be calculated from the angles of the shoulder, elbow, wrist, thumb and knuckle joints. Three of these joints (the shoulder, wrist and the base of the thumb) have more than one degree of freedom, all of which must be taken into account.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Inverse kinematics",
+  "Denavit–Hartenberg parameters",
+  "Robotics",
+  "3D computer graphics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Forward kinematics?",
+   "back": "In robot kinematics, forward kinematics refers to the use of the kinematic equations of a robot to compute the position of the end-effector from specified values for the joint parameters. The kinematics equations of the robot are used in robotics, computer games, and animation."
+  }
+ ],
+ "figure": {
+  "file": "Robot_arm_model_1.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Robot_arm_model_1.png/960px-Robot_arm_model_1.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Robot_arm_model_1.png",
+  "description": "3D model of robotic arm",
+  "author": "NeD80",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "On Forward Kinematics of a 3SPR Parallel Manipulator",
+   "url": "https://arxiv.org/abs/2205.15518",
+   "summary": "In this paper, a new numerical method to solve the forward kinematics (FK) of a parallel manipulator with three-limb spherical-prismatic-revolute (3SPR) structure is presented. Unlike the existing numerical approaches that rely on computation of the manipulator's Jacobian matrix and its inverse at each iteration, the proposed algorithm requires much less computations to estimate the FK parameters. A cost function is introduced that measures the difference of the estimates from the actual FK values. At each iteration, the problem is decomposed into two steps. First, the estimates of the platform orientation from the heave estimates are obtained. Then, heave estimates are updated by moving in…",
+   "published": "2022-05-31",
+   "authors": [
+    "Masoud Roudneshin",
+    "Kamran Ghaffari",
+    "Amir G. Aghdam"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Differentiable Forward Kinematics for TensorFlow 2",
+   "url": "https://arxiv.org/abs/2301.09954",
+   "summary": "Robotic systems are often complex and depend on the integration of a large number of software components. One important component in robotic systems provides the calculation of forward kinematics, which is required by both motion-planning and perception related components. End-to-end learning systems based on deep learning require passing gradients across component boundaries.Typical software implementations of forward kinematics are not differentiable, and thus prevent the construction of gradient-based, end-to-end learning systems. In this paper we present a library compatible with ROS-URDF that computes forward kinematics while simultaneously giving access to the gradients w.r.t. joint…",
+   "published": "2023-01-24",
+   "authors": [
+    "Lukas Mölschl",
+    "Jakob J. Hollenstein",
+    "Justus Piater"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Forward Kinematics Kernel for Improved Proxy Collision Checking",
+   "url": "https://arxiv.org/abs/1910.06451",
+   "summary": "Kernel functions may be used in robotics for comparing different poses of a robot, such as in collision checking, inverse kinematics, and motion planning. These comparisons provide distance metrics often based on joint space measurements and are performed hundreds or thousands of times a second, continuously for changing environments. Few examples exist in creating new kernels, despite their significant effect on computational performance and robustness in robot control and planning. We introduce a new kernel function based on forward kinematics (FK) to compare robot manipulator configurations. We integrate our new FK kernel into our proxy collision checker, Fastron, that previously showed…",
+   "published": "2019-10-14",
+   "authors": [
+    "Nikhil Das",
+    "Michael C. Yip"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Forward kinematics",
+   "url": "https://en.wikipedia.org/wiki/Forward_kinematics"
+  },
+  {
+   "title": "Wikimedia Commons: Robot_arm_model_1.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Robot_arm_model_1.png"
+  },
+  {
+   "title": "On Forward Kinematics of a 3SPR Parallel Manipulator",
+   "url": "https://arxiv.org/abs/2205.15518"
+  },
+  {
+   "title": "Differentiable Forward Kinematics for TensorFlow 2",
+   "url": "https://arxiv.org/abs/2301.09954"
+  },
+  {
+   "title": "Forward Kinematics Kernel for Improved Proxy Collision Checking",
+   "url": "https://arxiv.org/abs/1910.06451"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Forward kinematics\" (revision 1384651947), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Forward_kinematics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -158,7 +158,8 @@ input[type="search"] {
 .diagram svg { max-width: 100%; height: auto; }
 details.diagram-error { color: var(--muted); font-size: 14px; }
 figure { margin: 8px 0 16px; }
-figure img { border-radius: 10px; background: #fff; display: block; margin: 0 auto; }
+figure img { border-radius: 10px; background: #fff; display: block; margin: 0 auto;
+  max-height: 55vh; width: auto; object-fit: contain; }
 figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
 
 .sources { font-size: 14px; padding-left: 18px; margin: 8px 0 0; }

@@ -1,0 +1,107 @@
+{
+ "id": "neural-network-machine-learning",
+ "title": "Neural network (machine learning)",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-28T22:53:05+00:00",
+ "tldr": "In machine learning, a neural network (NN) or artificial neural network (ANN) is a computational model inspired by the structure and functions of biological neural networks. A neural network consists of connected units or nodes called *artificial neurons*, which loosely model the neurons in the brain.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These are connected by *edges*, which model the synapses in the brain. Each artificial neuron receives signals from connected neurons, then processes them and sends a signal to other connected neurons. The \"signal\" is a real number, and the output of each neuron is computed by some non-linear function of the totality of its inputs, called the *activation function*. The strength of the signal at each connection is determined by a *weight*, which adjusts as part of the training process. Groups of neurons are aggregated into layers. Each layer performs a transformation on its inputs. Signals travel from the first layer (the *input layer*) to the last layer (the *output layer*), typically passing through multiple intermediate layers (*hidden layers*). A network is typically called a deep neural network if it has at least two hidden layers.\n\n### Elements\n\nNNs began as an attempt to replicate the architecture of the brain in the digital realm. It immediately showed promise for handling non-linear relationships, but encountered obstacles. Models soon reoriented to applying mathematical insights to improve empirical results, at the expense of biological fidelity.\n\nNeuron. NNs are composed of digital neurons, conceptually derived from biological neurons. Each neuron has one or more numerical inputs and produces a single numerical output. An input (e.g., an image) is typically parceled across the set of input neurons (each getting a piece of the image). Each neuron's inputs, weighted by the weights of the connections from each of those inputs are summed. A bias term is added to this sum.\n\n### Learning\n\nTraining/learning involves adjusting the weights of the network to improve the accuracy of the result. NNs typically require vast numbers of sample inputs (far more than biological brains) to achieve a given level of function. This is done by minimizing the observed errors among sample observations. Training takes place before a network is deployed, and (unlike brains) does not continue thereafter. Instead, the network may be retrained from scratch as more sample data becomes available.\n\nEmpirical risk minimization adjusts node and link weights to minimize the difference (empirical risk), between the predicted output and the known values in the training samples. A defined loss function measures the degree of error.\n\n### Network design\n\nThe choice of model depends on the data and the application. Models that work well with textual data are typically not the best choice for image data, etc. An important element is which training/learning the model uses.\n\nNeural architecture search (NAS) uses machine learning to automate NN design. NAS has yielded networks that compare well with hand-designed systems. The basic algorithm is to propose a candidate model, evaluate it against a dataset, and use the results as feedback to teach the NAS network. Efforts include AutoML and AutoKeras. scikit-learn library provides functions to help with building a deep network from scratch.\n\nHyperparameters are design choices (they are not learned).",
+ "history": "Mathematical foundations. Deep neural networks are based on statistics developed over 200 years ago. The simplest kind of feedforward neural network (FNN) is a linear network, which consists of a single layer of output nodes with linear activation functions; the inputs are fed directly to the outputs via weights. The sum of the products of the weights and the inputs is calculated at each node. The mean squared errors between these calculated outputs and the given target values are minimized by adjusting to the weights. This technique is the method of least squares or linear regression. It was used to find a rough linear fit to a set of points by Legendre (1805) and Gauss (1795) for the prediction of planetary movement.\n\nPerceptrons. Computers are based on John von Neumann's model. They execute explicit lists of instructions with access to memory to record their changing state.",
+ "researcher_talk": null,
+ "real_world": "Neural networks support a broad range of applications in image processing, speech recognition, natural language processing, finance, and medicine. Because of their ability to model and reproduce nonlinear processes, neural networks have found applications in many disciplines.",
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Neural network?",
+   "back": "In machine learning, a neural network (NN) or artificial neural network (ANN) is a computational model inspired by the structure and functions of biological neural networks. A neural network consists of connected units or nodes called *artificial neurons*, which loosely model the neurons in the brain."
+  }
+ ],
+ "figure": {
+  "file": "Colored_neural_network.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Colored_neural_network.svg/960px-Colored_neural_network.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg",
+  "description": "Artificial neural network with layer coloring",
+  "author": "Glosser.ca",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Bayesian Neural Networks: An Introduction and Survey",
+   "url": "https://arxiv.org/abs/2006.12024",
+   "summary": "Neural Networks (NNs) have provided state-of-the-art results for many challenging machine learning tasks such as detection, regression and classification across the domains of computer vision, speech recognition and natural language processing. Despite their success, they are often implemented in a frequentist scheme, meaning they are unable to reason about uncertainty in their predictions. This article introduces Bayesian Neural Networks (BNNs) and the seminal research regarding their implementation. Different approximate inference methods are compared, and used to highlight where future research can improve on current methods.",
+   "published": "2020-06-22",
+   "authors": [
+    "Ethan Goan",
+    "Clinton Fookes"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Efficient Processing of Deep Neural Networks: A Tutorial and Survey",
+   "url": "https://arxiv.org/abs/1703.09039",
+   "summary": "Deep neural networks (DNNs) are currently widely used for many artificial intelligence (AI) applications including computer vision, speech recognition, and robotics. While DNNs deliver state-of-the-art accuracy on many AI tasks, it comes at the cost of high computational complexity. Accordingly, techniques that enable efficient processing of DNNs to improve energy efficiency and throughput without sacrificing application accuracy or increasing hardware cost are critical to the wide deployment of DNNs in AI systems. This article aims to provide a comprehensive tutorial and survey about the recent advances towards the goal of enabling efficient processing of DNNs. Specifically, it will…",
+   "published": "2017-03-27",
+   "authors": [
+    "Vivienne Sze",
+    "Yu-Hsin Chen",
+    "Tien-Ju Yang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Neural Network Classifiers: A Tutorial",
+   "url": "https://arxiv.org/abs/2206.02806",
+   "summary": "Machine learning has achieved dramatic success over the past decade, with applications ranging from face recognition to natural language processing. Meanwhile, rapid progress has been made in the field of quantum computation including developing both powerful quantum algorithms and advanced quantum devices. The interplay between machine learning and quantum physics holds the intriguing potential for bringing practical applications to the modern society. Here, we focus on quantum neural networks in the form of parameterized quantum circuits. We will mainly discuss different structures and encoding strategies of quantum neural networks for supervised learning tasks, and benchmark their…",
+   "published": "2022-06-06",
+   "authors": [
+    "Weikang Li",
+    "Zhide Lu",
+    "Dong-Ling Deng"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Neural network (machine learning)",
+   "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)"
+  },
+  {
+   "title": "Wikimedia Commons: Colored_neural_network.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Colored_neural_network.svg"
+  },
+  {
+   "title": "Bayesian Neural Networks: An Introduction and Survey",
+   "url": "https://arxiv.org/abs/2006.12024"
+  },
+  {
+   "title": "Efficient Processing of Deep Neural Networks: A Tutorial and Survey",
+   "url": "https://arxiv.org/abs/1703.09039"
+  },
+  {
+   "title": "Quantum Neural Network Classifiers: A Tutorial",
+   "url": "https://arxiv.org/abs/2206.02806"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Neural network (machine learning)\" (revision 1388486748), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Neural_network_(machine_learning)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
