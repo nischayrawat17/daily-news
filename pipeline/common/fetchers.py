@@ -1,0 +1,99 @@
+"""Network fetchers: RSS, arXiv, article text. (Wikipedia comes in Step 5a.)"""
+from __future__ import annotations
+
+import calendar
+import html
+import logging
+import re
+from datetime import datetime, timezone
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+
+import arxiv
+import feedparser
+import requests
+
+log = logging.getLogger(__name__)
+
+USER_AGENT = "daily-news-feed-reader/0.1"
+TIMEOUT = 20
+
+_TRACKING_PARAMS = re.compile(r"^(utm_|fbclid$|gclid$|mc_|ref$|source$|rss$|cmpid$)", re.I)
+_TAG_RE = re.compile(r"<[^>]+>")
+_WS_RE = re.compile(r"\s+")
+
+
+def http_get(url: str) -> requests.Response:
+    return requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=TIMEOUT)
+
+
+def canonical_url(url: str) -> str:
+    """Normalize a URL so the same article always hashes the same."""
+    parts = urlsplit(url.strip())
+    host = parts.netloc.lower().removeprefix("www.")
+    query = urlencode([(k, v) for k, v in parse_qsl(parts.query) if not _TRACKING_PARAMS.match(k)])
+    path = parts.path.rstrip("/") or "/"
+    if host == "arxiv.org":  # abs/2401.01234v2 and pdf/2401.01234 -> abs/2401.01234
+        m = re.search(r"(\d{4}\.\d{4,5})", path)
+        if m:
+            path = f"/abs/{m.group(1)}"
+    return urlunsplit(("https", host, path, query, ""))
+
+
+def clean_text(raw: str | None, limit: int = 400) -> str:
+    """Strip HTML and whitespace, trim to `limit` chars on a word boundary."""
+    text = _WS_RE.sub(" ", html.unescape(_TAG_RE.sub(" ", raw or ""))).strip()
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0] + "…"
+
+
+def fetch_rss(url: str) -> list[dict]:
+    """Return raw entries as {title, url, published (aware dt|None), snippet}."""
+    r = http_get(url)
+    r.raise_for_status()
+    feed = feedparser.parse(r.content)
+    out = []
+    for e in feed.entries:
+        link = e.get("link")
+        title = clean_text(e.get("title"), 300)
+        if not link or not title:
+            continue
+        ts = e.get("published_parsed") or e.get("updated_parsed")
+        published = datetime.fromtimestamp(calendar.timegm(ts), timezone.utc) if ts else None
+        out.append({
+            "title": title,
+            "url": link,
+            "published": published,
+            "snippet": clean_text(e.get("summary") or e.get("description")),
+        })
+    return out
+
+
+_arxiv_client = arxiv.Client(page_size=50, delay_seconds=3, num_retries=3)
+
+
+def fetch_arxiv(query: str, max_results: int = 50) -> list[dict]:
+    search = arxiv.Search(query=query, max_results=max_results, sort_by=arxiv.SortCriterion.SubmittedDate)
+    out = []
+    for p in _arxiv_client.results(search):
+        out.append({
+            "title": clean_text(p.title, 300),
+            "url": p.entry_id,
+            "published": p.published,
+            "snippet": clean_text(p.summary),
+        })
+    return out
+
+
+def fetch_article_text(url: str, limit: int = 1500) -> str | None:
+    """Main text for summarizing only. Never store this in published output."""
+    import trafilatura  # slow import; only needed when an LLM is enabled
+
+    try:
+        r = http_get(url)
+        r.raise_for_status()
+    except requests.RequestException as err:
+        log.info("article fetch failed %s: %s", url, type(err).__name__)
+        return None
+    text = trafilatura.extract(r.text, include_comments=False, include_tables=False)
+    return clean_text(text, limit) if text else None
