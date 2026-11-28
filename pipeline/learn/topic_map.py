@@ -102,6 +102,7 @@ def _now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 
 
+FILTER_RETRY_WAIT_S = 60
 MIN_INTERVAL_S = 1.0   # Wikimedia rate-limit etiquette: ~1 request/second, sequential
 MAX_RETRY_WAIT_S = 120
 _last_call = 0.0
@@ -291,10 +292,17 @@ def wiki_candidates() -> tuple[list[dict], bool]:
             crawled = crawl_category(cat["title"])
         except CrawlIncomplete as partial:
             crawled, complete = partial.args[0], False
-        try:
-            keep = set(filter_concepts([t for t, _ in crawled]))
-        except requests.RequestException as err:
-            log.warning("concept filter failed for %s (%s); skipping its pages", cat["title"], type(err).__name__)
+        keep = None
+        for attempt in range(2):  # Wikidata's query service sometimes refuses right after a big batch
+            try:
+                keep = set(filter_concepts([t for t, _ in crawled]))
+                break
+            except requests.RequestException as err:
+                log.warning("concept filter failed for %s (%s)%s", cat["title"], type(err).__name__,
+                            "; retrying in 60s" if attempt == 0 else "; skipping its pages")
+                if attempt == 0:
+                    time.sleep(FILTER_RETRY_WAIT_S)
+        if keep is None:
             keep, complete = set(), False
         for title, depth in crawled:
             if title in keep:
