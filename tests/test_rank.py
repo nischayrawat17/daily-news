@@ -10,7 +10,7 @@ def item(fields, source_type="rss", weight=3, age_h=1, title=None, coverage=1, o
     global _n
     _n += 1
     return {
-        "id": f"id{_n}", "title": title or f"Story {_n}", "snippet": "a real snippet of text here",
+        "id": f"id{_n}", "title": title or f"Test story number {_n}", "snippet": "a real snippet of text here",
         "fields": fields, "source": "arXiv" if source_type == "arxiv" else "Src", "source_type": source_type,
         "weight": weight, "coverage": coverage, "on_topic": on_topic,
         "published": (NOW - timedelta(hours=age_h)).isoformat(),
