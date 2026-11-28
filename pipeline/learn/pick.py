@@ -4,14 +4,14 @@
   AI/ML first). Soft: a field with nothing queued gives its turn away.
 - Within a field: curated topics (seed/news/connection) before the Wikipedia
   long tail, and foundations first (intro -> intermediate -> advanced).
-- Every SPECIAL_EVERY-th pick is an intersection / niche / history topic when
-  one is available.
+- Every SPECIAL_EVERY-th pick is a special topic when one is available:
+  trending (from the news) first, then intersection / niche / history.
 """
 from __future__ import annotations
 
 FIELD_SHARE = {"robotics": 0.35, "ai-ml": 0.35, "quantum": 0.15, "general-tech": 0.15}
 SPECIAL_EVERY = 4
-SPECIAL_TAGS = {"intersection", "niche", "history"}
+SPECIAL_TAGS = {"trending", "intersection", "niche", "history"}  # trending = found in today's news
 LEVEL_RANK = {"intro": 0, "intermediate": 1, "advanced": 2}
 ORIGIN_RANK = {"seed": 0, "connection": 0, "news": 0, "wiki": 1}
 
@@ -41,8 +41,9 @@ def pick(topics: list[dict], n: int) -> list[dict]:
         credit[field] -= 1
         q = queues[field]
         want_special = (len(chosen) + 1) % SPECIAL_EVERY == 0
-        # special turns take the first special topic; regular turns the first regular one
-        idx = next((i for i, t in enumerate(q) if _is_special(t) == want_special), 0)
+        # special turns take a trending topic first, then any special; regular turns the first regular one
+        idx = next((i for i, t in enumerate(q) if want_special and "trending" in (t.get("tags") or [])),
+                   next((i for i, t in enumerate(q) if _is_special(t) == want_special), 0))
         chosen.append(q.pop(idx))
     return chosen
 

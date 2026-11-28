@@ -6,8 +6,9 @@ Topic: {id, title, field, level, status, origin, tags, added}
   status: queued | written | skipped
   origin: seed | wiki | news | connection
 
-Sources: hand-written seeds, Wikipedia category crawl (2 levels, every
-RECRAWL_DAYS), news key_terms, and lesson connections (add_topics()).
+Sources: hand-written seeds, Wikipedia category crawl (2 levels, weekly),
+trending concepts found in each day's news (headline phrases + LLM
+key_terms, checked against Wikipedia), and lesson connections (add_topics()).
 Non-concepts (people, companies, software, works...) are filtered with
 Wikidata "instance of" lookups -- exact, batched and free.
 """
@@ -34,8 +35,8 @@ USER_AGENT = "daily-news-learn/0.1"
 TIMEOUT = 30
 
 CRAWL_DEPTH = 2
-MAX_PAGES_PER_ROOT = 200
-RECRAWL_DAYS = 30
+MAX_PAGES_PER_ROOT = 300
+RECRAWL_DAYS = 7   # weekly: Wikipedia keeps gaining pages in these categories
 LEVELS = ("intro", "intermediate", "advanced")
 FIELDS = ("robotics", "ai-ml", "quantum", "general-tech")
 
@@ -48,7 +49,7 @@ SKIP_SUBCAT = re.compile(
     r"individual|specific|models of|robots by|startups|museums|events|websites",
     re.I,
 )
-SKIP_TITLE = re.compile(r"^(list|outline|timeline|glossary|index|comparison) of\b|^(category|template|portal|draft|wikipedia|file|help):", re.I)
+SKIP_TITLE = re.compile(r"^(list|outline|timeline|glossary|index|comparison) of\b|^progress in\b|^(category|template|portal|draft|wikipedia|file|help):", re.I)
 
 # Wikidata classes that are not concepts. Matched through the subclass
 # hierarchy (instance of / subclass of*), so "research centre" counts as an
@@ -303,12 +304,142 @@ def wiki_candidates() -> tuple[list[dict], bool]:
     return out, complete
 
 
-def news_candidates() -> list[dict]:
-    news = read_json(NEWS_FILE, default={"items": []})
+# ------------------------------------------------------------------ news terms
+# New concepts surface in the news before anyone curates them. Every run,
+# phrases from today's headlines (plus LLM key_terms when available) are
+# looked up on Wikipedia; real concept pages about our fields become topics.
+_WORD = re.compile(r"[A-Za-z][A-Za-z0-9]*(?:[-'][A-Za-z0-9]+)*")
+PHRASE_STOP = set(
+    "a an the of for and or to in on at by with from as is are was were be been its it this that these "
+    "how why what when who new says said can will could may might more most than into over after about "
+    "first using use uses used based via vs we our your their his her not no now just up out has have had "
+    "do does make makes made get gets one two three year years week day today amid could would should".split()
+)
+MAX_PHRASE_WORDS = 4
+MAX_LOOKUPS = 600            # phrases sent to Wikipedia per run (50 per request)
+# Concept names are mostly 2-3 words ("flow matching", "surface code");
+# 4-word n-grams are usually sentence fragments, so they go last.
+LENGTH_PREF = {2: 0, 3: 1, 1: 2, 4: 3}
+MAX_EXTRACTS = 60            # pages whose intro is checked for relevance (20 per request)
+NEWS_TERMS_PER_RUN = 6       # new trending topics accepted per run
+INTRO_CHARS = 600
+
+
+def _phrases(text: str) -> set[str]:
+    """1-4 word n-grams not starting/ending on a stopword. Single words only if acronyms (LLM, VLA)."""
+    words = _WORD.findall(text)
+    out = set()
+    for n in range(1, MAX_PHRASE_WORDS + 1):
+        for i in range(len(words) - n + 1):
+            g = words[i:i + n]
+            if g[0].lower() in PHRASE_STOP or g[-1].lower() in PHRASE_STOP:
+                continue
+            if n == 1 and not (len(g[0]) >= 3 and g[0].isupper()):
+                continue
+            out.add(" ".join(g))
+    return out
+
+
+def _variants(phrase: str) -> list[str]:
+    """Wikipedia titles are case-sensitive after the first letter: also try sentence case."""
+    words = phrase.split()
+    sentence = " ".join([words[0][:1].upper() + words[0][1:]] +
+                        [w if w.isupper() else w.lower() for w in words[1:]])
+    return list(dict.fromkeys([phrase, sentence]))
+
+
+def _resolve(titles: list[str]) -> dict[str, tuple[str, str]]:
+    """lookup title -> (canonical article title, Q-id). Missing and disambiguation pages are dropped."""
+    out = {}
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        data = _get(WIKI_API, {"action": "query", "prop": "pageprops", "ppprop": "wikibase_item|disambiguation",
+                               "titles": "|".join(chunk), "redirects": 1, "format": "json"})
+        q = data.get("query", {})
+        hop = {r["from"]: r["to"] for r in q.get("normalized", []) + q.get("redirects", [])}
+        pages = {p["title"]: p for p in q.get("pages", {}).values()}
+        for t in chunk:
+            final = t
+            for _ in range(3):  # normalized -> redirect chains are short
+                final = hop.get(final, final)
+            page = pages.get(final)
+            if not page or "missing" in page or page.get("ns", 0) != 0:
+                continue
+            props = page.get("pageprops", {})
+            if "disambiguation" in props or "wikibase_item" not in props:
+                continue
+            out[t] = (final, props["wikibase_item"])
+    return out
+
+
+def _extracts(titles: list[str]) -> dict[str, str]:
+    """Plain-text intros (20 per request -- the API's limit for exintro)."""
+    out = {}
+    for i in range(0, len(titles), 20):
+        chunk = titles[i:i + 20]
+        data = _get(WIKI_API, {"action": "query", "prop": "extracts", "exintro": 1, "explaintext": 1,
+                               "exlimit": 20, "titles": "|".join(chunk), "redirects": 1, "format": "json"})
+        for page in data.get("query", {}).get("pages", {}).values():
+            if page.get("extract"):
+                out[page["title"]] = page["extract"][:INTRO_CHARS]
+    return out
+
+
+def field_of(intro: str) -> str | None:
+    """Field from a page intro, using the news keyword tagger; None = not one of ours."""
+    from pipeline.news.fetch import GENERAL_TECH_KEYWORDS, tag_fields
+    from pipeline.news.rank import bucket
+
+    fields = tag_fields(intro, [])
+    if fields:
+        return bucket({"fields": fields})
+    # general tech needs two distinct tech words -- one "technology" is not enough
+    if len({m.group(0).lower() for m in GENERAL_TECH_KEYWORDS.finditer(intro)}) >= 2:
+        return "general-tech"
+    return None
+
+
+def news_term_candidates(doc: dict, news: dict | None = None) -> list[dict]:
+    """Trending concepts from today's news that we don't have yet."""
+    news = news if news is not None else read_json(NEWS_FILE, default={"items": []})
+    known = {norm_key(t["title"]) for t in doc["topics"]}
+    score: dict[str, float] = {}
+    for it in news.get("items", []):
+        boost = 2.0 if it.get("tier") == "top" else 1.0
+        phrases = _phrases(it.get("title") or "")
+        phrases |= {p for p in _phrases(it.get("summary") or "") if len(p.split()) >= 2}
+        for p in phrases:
+            score[p] = score.get(p, 0) + boost
+        for term in it.get("key_terms") or []:  # LLM-chosen concepts rank first
+            score[term] = score.get(term, 0) + 5
+    phrases = [p for p in sorted(score, key=lambda p: (-score[p], LENGTH_PREF[len(p.split())], p))
+               if norm_key(p) not in known][:MAX_LOOKUPS]
+    if not phrases:
+        return []
+
+    lookups = list(dict.fromkeys(v for p in phrases for v in _variants(p)))
+    resolved = _resolve(lookups)
+    pages: dict[str, tuple[str, float]] = {}  # canonical title -> (qid, best score)
+    for p in phrases:
+        hit = next((resolved[v] for v in _variants(p) if v in resolved), None)
+        if hit and norm_key(hit[0]) not in known and not SKIP_TITLE.match(hit[0]):
+            title, qid = hit
+            pages[title] = (qid, max(score[p], pages.get(title, (qid, 0))[1]))
+    if not pages:
+        return []
+
+    bad, typed = _classify(sorted({q for q, _ in pages.values()}))
+    concepts = sorted((t for t, (q, _) in pages.items() if q in typed and q not in bad),
+                      key=lambda t: -pages[t][1])[:MAX_EXTRACTS]
+    intros = _extracts(concepts)
     out = []
-    for it in news["items"]:
-        for term in it.get("key_terms") or []:
-            out.append({"title": term, "field": it.get("bucket"), "level": it.get("level"), "origin": "news"})
+    for title in concepts:
+        field = field_of(intros.get(title, ""))
+        if field:
+            out.append({"title": title, "field": field, "level": "intermediate",
+                        "origin": "news", "tags": ["trending"]})
+        if len(out) >= NEWS_TERMS_PER_RUN:
+            break
     return out
 
 
@@ -326,7 +457,11 @@ def grow(crawl: bool | None = None) -> dict:
             doc["wiki_crawled_at"] = _now()
         else:
             log.warning("wiki crawl incomplete; will retry next run")
-    n_news = add_topics(doc, news_candidates())
+    try:
+        n_news = add_topics(doc, news_term_candidates(doc))
+    except requests.RequestException as err:  # trending terms can wait a day
+        log.warning("news term discovery failed (%s); retrying next run", type(err).__name__)
+        n_news = 0
     save(doc)
     log.info("topics: +%d seed, +%d wiki, +%d news -> %d total", n_seed, n_wiki, n_news, len(doc["topics"]))
     return doc

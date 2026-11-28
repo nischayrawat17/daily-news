@@ -52,6 +52,12 @@ def test_regular_turns_avoid_special_and_keep_file_order():
     assert [t["id"] for t in out] == [topics[1]["id"], topics[2]["id"], topics[3]["id"], topics[0]["id"]]
 
 
+def test_special_turn_prefers_trending():
+    topics = many("ai-ml", 5) + [topic("ai-ml", tags=["history"]), topic("ai-ml", origin="news", tags=["trending"])]
+    out = pick(topics, 4)
+    assert out[3]["tags"] == ["trending"]
+
+
 def test_skips_non_queued():
     topics = [topic("ai-ml", status="written"), topic("ai-ml", status="skipped"), topic("ai-ml")]
     assert len(pick(topics, 5)) == 1
