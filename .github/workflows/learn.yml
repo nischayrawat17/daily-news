@@ -1,0 +1,57 @@
+name: learn
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"  # every 3 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45     # the weekly Wikipedia recrawl is slow on purpose (1 request/s)
+    env:
+      LLM_BACKEND: ${{ vars.LLM_BACKEND || 'none' }}
+      LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+      LLM_MODEL: ${{ vars.LLM_MODEL }}
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      LESSONS_PER_RUN: ${{ vars.LESSONS_PER_RUN || '8' }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      # Mermaid diagrams only come from LLM lessons, so mermaid-cli is only needed then.
+      - if: env.LLM_BACKEND != 'none'
+        uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+      - if: env.LLM_BACKEND != 'none'
+        name: Install mermaid-cli
+        run: |
+          npm install -g @mermaid-js/mermaid-cli@11
+          # Ubuntu runners block Chromium's sandbox (AppArmor userns restriction)
+          echo '{"args": ["--no-sandbox"]}' > "$RUNNER_TEMP/puppeteer.json"
+          echo "MMDC=$(command -v mmdc)" >> "$GITHUB_ENV"
+          echo "MMDC_PUPPETEER_CONFIG=$RUNNER_TEMP/puppeteer.json" >> "$GITHUB_ENV"
+
+      - run: python -m pipeline.learn.build
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app/public/data/learn
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "[data] learn $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase origin main
+          git push

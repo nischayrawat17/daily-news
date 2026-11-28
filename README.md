@@ -54,6 +54,25 @@ npm run preview   # serve the production build
 | `MAX_REQUESTS` | `40` | Hard cap on LLM requests per run |
 | `LESSONS_PER_RUN` | `8` | Lessons generated per Learn run |
 
+## GitHub Actions
+
+| Workflow | When | What |
+|---|---|---|
+| `news` | daily 11:00 UTC (6 AM ET) | builds `data/news`, commits `[data] news …` |
+| `learn` | every 3 hours | refreshes topics, writes lessons, commits `[data] learn …` |
+| `deploy` | push to `main`, and after each `news`/`learn` run | builds `app/` and publishes it to GitHub Pages |
+
+One-time repo settings:
+
+- **Pages:** Settings → Pages → Source = **GitHub Actions**.
+- **Workflow permissions:** Settings → Actions → General → Workflow permissions = **Read and write**.
+- **Optional LLM:**
+  - Add repo *variables* `LLM_BACKEND=openai`, `LLM_BASE_URL` and `LLM_MODEL`.
+  - Add the *secret* `LLM_API_KEY`.
+  - Without them everything runs with no LLM.
+
 ## Copyright
 
-Summaries are written in our own words and link to the original articles. Full article text is never republished. Images are Wikimedia Commons / CC-BY only, with attribution.
+- **News:** summaries are written in our own words and link to the original articles. Full article text is never republished.
+- **Lesson text without an LLM:** excerpted and trimmed from Wikipedia (CC BY-SA 4.0). Each lesson names and links the article and revision, and shows the licence.
+- **Images:** Wikimedia Commons, free licences only, always shown with author and licence.

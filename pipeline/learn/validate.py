@@ -54,8 +54,10 @@ def check_mermaid(src: str) -> str | None:
         inp, out = Path(d, "d.mmd"), Path(d, "d.svg")
         inp.write_text(src, encoding="utf-8")
         try:
-            r = subprocess.run([mmdc, "-i", str(inp), "-o", str(out), "-q"], capture_output=True, text=True,
-                               timeout=MMDC_TIMEOUT_S)
+            cmd = [mmdc, "-i", str(inp), "-o", str(out), "-q"]
+            if os.environ.get("MMDC_PUPPETEER_CONFIG"):  # CI: Chromium needs --no-sandbox
+                cmd += ["-p", os.environ["MMDC_PUPPETEER_CONFIG"]]
+            r = subprocess.run(cmd, capture_output=True, text=True, timeout=MMDC_TIMEOUT_S)
         except subprocess.TimeoutExpired:
             return "mermaid-cli timed out"
         if r.returncode != 0 or not out.exists():
