@@ -2,12 +2,24 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + TS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Daily News" />
+    <link rel="apple-touch-icon" href="/daily-news/icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="/daily-news/icons/icon-192.png" />
+    <title>Daily News</title>
   </head>
   <body>
-    <div id="app"></div>
+    <main id="view" tabindex="-1"></main>
+    <nav id="tabs" aria-label="Sections">
+      <a href="#/news" data-tab="news"><span class="ico" aria-hidden="true">◧</span><span>News</span></a>
+      <a href="#/learn" data-tab="learn"><span class="ico" aria-hidden="true">◎</span><span>Learn</span></a>
+    </nav>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
