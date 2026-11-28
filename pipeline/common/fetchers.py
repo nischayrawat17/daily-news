@@ -47,6 +47,26 @@ def clean_text(raw: str | None, limit: int = 400) -> str:
     return text[:limit].rsplit(" ", 1)[0] + "…"
 
 
+# Publisher boilerplate seen in real feeds (checked 2026-11-28).
+_SNIPPET_JUNK = [
+    re.compile(r"^Nature, Published online: [^;]*; doi:\S+\s*"),           # Nature prefix
+    re.compile(r"^Science(?: \w+)*, Volume \d+.*$"),                        # Science eTOC: citation only
+    re.compile(r"\s*The post .* (?:first )?appeared (?:first )?on .*$"),    # WordPress footer (Quanta)
+    re.compile(r"^Insider Brief\s*(?:PRESS RELEASE\s*[—–-]\s*)?"),         # Quantum Insider
+]
+MIN_SNIPPET_WORDS = 6  # shorter is a category label (e.g. Google Research "Generative AI")
+
+
+def clean_snippet(raw: str | None, limit: int = 400) -> str:
+    """clean_text plus removal of publisher boilerplate. May return ''."""
+    text = clean_text(raw, limit=2000)
+    for rx in _SNIPPET_JUNK:
+        text = rx.sub("", text).strip()
+    if len(text.split()) < MIN_SNIPPET_WORDS:
+        return ""
+    return clean_text(text, limit)
+
+
 def fetch_rss(url: str) -> list[dict]:
     """Return raw entries as {title, url, published (aware dt|None), snippet}."""
     r = http_get(url)
@@ -64,7 +84,7 @@ def fetch_rss(url: str) -> list[dict]:
             "title": title,
             "url": link,
             "published": published,
-            "snippet": clean_text(e.get("summary") or e.get("description")),
+            "snippet": clean_snippet(e.get("summary") or e.get("description")),
         })
     return out
 

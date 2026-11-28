@@ -1,6 +1,25 @@
 from datetime import datetime, timezone
 
-from pipeline.common.fetchers import canonical_url, clean_text
+import pytest
+
+from pipeline.common.fetchers import canonical_url, clean_snippet, clean_text
+
+
+@pytest.mark.parametrize("raw, expected", [
+    ("Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-x Wernicke's area is known for processing spoken words",
+     "Wernicke's area is known for processing spoken words"),
+    ("Science, Volume 394, Issue 6827, Page 945-945, November 2026.", ""),
+    ("Science Robotics, Volume 11, Issue 120, November 2026.", ""),
+    ("Scientists are inventing new ways to search for dark matter. The post Novel Experiments first appeared on Quanta Magazine.",
+     "Scientists are inventing new ways to search for dark matter."),
+    ("Insider Brief PRESS RELEASE — The Gyeonggi Quantum Innovation Forum was hosted this week",
+     "The Gyeonggi Quantum Innovation Forum was hosted this week"),
+    ("Generative AI", ""),
+    ("Detailed estimate going back to 1800 shows how much carbon is being liberated.",
+     "Detailed estimate going back to 1800 shows how much carbon is being liberated."),
+])
+def test_clean_snippet_removes_publisher_boilerplate(raw, expected):
+    assert clean_snippet(raw) == expected
 from pipeline.news.fetch import normalize, tag_fields
 
 
