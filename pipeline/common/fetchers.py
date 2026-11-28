@@ -110,6 +110,37 @@ def fetch_arxiv(query: str, max_results: int = 50) -> list[dict]:
     return out
 
 
+_DOI_RE = re.compile(r"\b(10\.\d{4,9}/[^\s?#]+)")
+
+
+def fetch_crossref_abstract(url: str) -> str:
+    """Abstract from Crossref's public metadata API, for links that contain a DOI."""
+    m = _DOI_RE.search(url)
+    if not m:
+        return ""
+    try:
+        r = http_get(f"https://api.crossref.org/works/{m.group(1)}")
+        r.raise_for_status()
+        return clean_snippet(r.json()["message"].get("abstract"))
+    except Exception as err:
+        log.info("crossref lookup failed %s: %s", m.group(1), type(err).__name__)
+        return ""
+
+
+def fetch_page_description(url: str) -> str:
+    """The publisher's own teaser (og:/meta description), for items whose feed has none."""
+    from trafilatura.metadata import extract_metadata
+
+    try:
+        r = http_get(url)
+        r.raise_for_status()
+        meta = extract_metadata(r.text)
+    except Exception as err:  # network, bot walls, parse errors: just go without
+        log.info("description fetch failed %s: %s", url, type(err).__name__)
+        return ""
+    return clean_snippet(meta.description if meta else None)
+
+
 def fetch_article_text(url: str, limit: int = 1500) -> str | None:
     """Main text for summarizing only. Never store this in published output."""
     import trafilatura  # slow import; only needed when an LLM is enabled
