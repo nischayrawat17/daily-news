@@ -63,3 +63,4 @@ export function toast(msg: string, ms = 2200): void {
 addEventListener("hashchange", route);
 route();
 persist();
+import("./review").then((m) => m.updateBadge()).catch(() => {});
