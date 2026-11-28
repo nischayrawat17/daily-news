@@ -134,6 +134,11 @@ input[type="search"] {
 .field-tag.ai-ml { color: var(--ai-ml); }
 .field-tag.quantum { color: var(--quantum); }
 .field-tag.general-tech { color: var(--general-tech); }
+.card .summary { margin: 0 0 8px; }
+.card .chips { padding: 6px 0 2px; flex-wrap: wrap; overflow: visible; }
+.card-foot { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-top: 4px; }
+.card-foot details { flex: 1; min-width: 0; }
+.card-foot summary { min-height: 44px; display: flex; align-items: center; color: var(--muted); font-size: 14px; cursor: pointer; }
 .section-label {
   margin: 24px 0 10px; font-size: 13px; font-weight: 700; text-transform: uppercase;
   letter-spacing: 0.06em; color: var(--muted);
