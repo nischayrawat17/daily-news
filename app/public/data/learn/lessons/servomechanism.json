@@ -1,0 +1,94 @@
+{
+ "id": "servomechanism",
+ "title": "Servomechanism",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T06:57:17+00:00",
+ "tldr": "In mechanical and control engineering, a servomechanism (also called servo system, or simply servo) is a control system for the position and its time derivatives, such as velocity, of a mechanical system. It often includes a servomotor, and uses closed-loop control to reduce steady-state error and improve dynamic response.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In closed-loop control, error-sensing negative feedback is used to correct the action of the mechanism. In displacement-controlled applications, it usually includes a built-in encoder or other position feedback mechanism to ensure the output is achieving the desired effect. Following a specified motion trajectory is called servoing, where \"servo\" is used as a verb. The *servo* prefix originates from the Latin word *servus* meaning 'slave'. The term correctly applies only to systems where the feedback or error-correction signals help control mechanical position, speed, attitude or any other measurable variables. For example, an automotive power window control is not a servomechanism, as there is no automatic feedback that controls position—the operator does this by observation.\n\n### Servomotor\n\nA *servomotor* is a specific type of motor that is combined with a rotary encoder or a potentiometer to form a servomechanism. This assembly may in turn form part of another servomechanism. A potentiometer provides a simple analog signal to indicate position, while an encoder provides position and usually speed feedback, which by the use of a PID controller allow more precise control of position and thus faster achievement of a stable position (for a given motor power). Potentiometers are subject to drift when the temperature changes whereas encoders are more stable and accurate.\n\nServomotors are used for both high-end and low-end applications. On the high end are precision industrial components that use a rotary encoder.\n\n### Types of performances\n\nServos can be classified by means of their feedback control systems:\n\n- type 0 servos: under steady-state conditions they produce a constant value of the output with a constant error signal;\n- type 1 servos: under steady-state conditions they produce a constant value of the output with null error signal, but a constant rate of change of the reference implies a constant error in tracking the reference;\n- type 2 servos: under steady-state conditions they produce a constant value of the output with null error signal. A constant rate of change of the reference implies a null error in tracking the reference. A constant rate of acceleration of the reference implies a constant error in tracking the reference.\n\nThe servo bandwidth indicates the capability of the servo to follow rapid changes in the commanded input.",
+ "history": "James Watt's steam engine governor is generally considered the first powered feedback system. The windmill fantail is an earlier example of automatic control, but since it does not have an amplifier or gain, it is not usually considered a servomechanism.\n\nThe first feedback position control device was the ship steering engine, used to position the rudder of large ships based on the position of the ship's wheel. John McFarlane Gray was a pioneer. His patented design was used on the SS *Great Eastern* in 1866. Joseph Farcot may deserve equal credit for the feedback concept, with several patents between 1862 and 1868.\n\nThe telemotor was invented around 1872 by Andrew Betts Brown, allowing elaborate mechanisms between the control room and the engine to be greatly simplified.",
+ "researcher_talk": null,
+ "real_world": "Position control. A common type of servo provides *position control*. Commonly, servos are electric, hydraulic, or pneumatic. They operate on the principle of negative feedback, where the control input is compared to the actual position of the mechanical system as measured by some type of transducer at the output. Any positive or negative difference between the actual and wanted values (an \"error signal\") is amplified (and converted) and used to drive the system's motor in the direction necessary to reduce or eliminate the error, e.g. through an H-bridge controller. This procedure is one widely used application of control theory. Typical servos can give a rotary (angular) or linear output.\n\nSpeed control. Speed control via a governor is another type of servomechanism. The steam engine uses mechanical governors; another early application was to govern the speed of water wheels.",
+ "connections": [
+  "Control system",
+  "Frequency response",
+  "Negative feedback",
+  "Feedback",
+  "PID controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Servomechanism?",
+   "back": "In mechanical and control engineering, a servomechanism (also called servo system, or simply servo) is a control system for the position and its time derivatives, such as velocity, of a mechanical system. It often includes a servomotor, and uses closed-loop control to reduce steady-state error and improve dynamic response."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "ServoLNN: Lagrangian Neural Networks Driven by Servomechanisms",
+   "url": "https://arxiv.org/abs/2502.19802",
+   "summary": "Combining deep learning with classical physics facilitates the efficient creation of accurate dynamical models. In a recent class of neural network, Lagrangian mechanics is hard-coded into the architecture, and training the network learns the given system. However, the current architectures do not facilitate the modelling of dynamical systems that are driven by servomechanisms (e.g. servomotors, stepper motors, current sources, volumetric pumps). This article presents ServoLNN, a new architecture to model dynamical systems that are driven by servomechanisms. ServoLNN is compatible for use in real-time applications, where the driving motion is known only just-in-time. A PyTorch…",
+   "published": "2025-02-27",
+   "authors": [
+    "Brandon Johns",
+    "Zhuomin Zhou",
+    "Elahe Abdi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "2-DOF block pole placement control application to: have-dash-II missile",
+   "url": "https://arxiv.org/abs/1604.03424",
+   "summary": "In a multivariable servomechanism design, it is required that the output vector tracks a certain reference vector while satisfying some desired transient specifications, for this purpose a 2DOF control law consisting of state feedback gain and feedforward scaling gain is proposed. The control law is designed using block pole placement technique by assigning a set of desired Block poles in different canonical forms. The resulting control is simulated for linearized model of the HAVE DASH II BTT missile, numerical results are analyzed and compared in terms of transient response, gain magnitude, performance robustness, stability robustness and tracking. The suitable structure for this case…",
+   "published": "2016-04-08",
+   "authors": [
+    "Belkacem Bekhiti",
+    "Abdelhakim Dahimene",
+    "Bachir Nail",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A New Type of Nonlinear Disturbance Rejection",
+   "url": "https://arxiv.org/abs/2410.05490",
+   "summary": "Asymptotic disturbance rejection (equivalently tracking) for nonlinear systems has been studied only in qualitative terms (the state is asymptotically stable under bounded disturbances). We show how to prove quantitative performance guarantees for the nonlinear servomechanism problem. Our technique originates by applying a gain inequalities point of view to an ad fontes reexamination of the linear problem: what is the nonlinear equivalent of a sensitivity transfer function with a zero at the origin? We answer: a nonlinear input-output system is high-pass if its output is stable with respect to the \\emph{derivative} of the input. We first show that definition generalizes high-pass…",
+   "published": "2024-10-07",
+   "authors": [
+    "Simon Kuang",
+    "Xinfan Lin"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Servomechanism",
+   "url": "https://en.wikipedia.org/wiki/Servomechanism"
+  },
+  {
+   "title": "ServoLNN: Lagrangian Neural Networks Driven by Servomechanisms",
+   "url": "https://arxiv.org/abs/2502.19802"
+  },
+  {
+   "title": "2-DOF block pole placement control application to: have-dash-II missile",
+   "url": "https://arxiv.org/abs/1604.03424"
+  },
+  {
+   "title": "A New Type of Nonlinear Disturbance Rejection",
+   "url": "https://arxiv.org/abs/2410.05490"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Servomechanism\" (revision 1377070722), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Servomechanism",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

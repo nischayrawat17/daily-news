@@ -1,0 +1,88 @@
+{
+ "id": "actuator",
+ "title": "Actuator",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T06:57:04+00:00",
+ "tldr": "An actuator is a component of a machine that produces force, torque, or displacement, when an electrical, pneumatic or hydraulic input is supplied to it in a system (called an actuating system). The effect is usually produced in a controlled way.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "An actuator translates a stimulus such as an input signal into the required form of mechanical energy. It is a type of transducer. In simple terms, it is a \"mover\". An actuator requires a control device (which provides control signal) and a source of energy. The control signal is relatively low in energy and may be voltage, electric current, pneumatic, or hydraulic fluid pressure, or even human power. In the electric, hydraulic, and pneumatic sense, it is a form of automation or automatic control. The displacement achieved is commonly linear or rotational, as exemplified by linear motors and rotary motors, respectively. Rotary motion is more natural for small machines making large displacements. By means of a leadscrew, ball screw, or roller screw, rotary motion can be adapted to function as a linear actuator (which produces a linear motion, but is not a linear motor).\n\n### Types of actuators\n\nMechanical. An actuator can be just a mechanism that is directly driven by the motions or forces of other parts of the system. An example is the camshafts that drive the intake and exhaust valves in internal combustion engines, driven by the engine itself. Another example is the mechanism that strikes the hours in a traditional grandfather clock or cuckoo clock.\n\nHydraulic. A hydraulic actuator typically uses the pressure of a liquid (usually oil) to cause a piston to slide inside a hollow cylindrical tube into linear, rotary, or oscillatory motion. In a *single acting* actuator the fluid pressure is applied to just one side of the piston, so that it applies useful force in only one direction. The opposite motion may be affected by a spring, by gravity, or by other forces present in the system.\n\n### Performance metrics\n\nPerformance metrics for actuators include speed, acceleration, and force (alternatively, angular speed, angular acceleration, and torque), as well as energy efficiency and considerations such as mass, volume, operating conditions, and durability, among others.\n\nForce. When considering force in actuators for applications, two main metrics should be considered. These two are static and dynamic loads. Static load is the force capability of the actuator while not in motion. Conversely, the dynamic load of the actuator is the force capability while in motion.\n\nSpeed. Speed should be considered primarily at a no-load pace, since the speed will invariably decrease as the load amount increases. The rate the speed will decrease will directly correlate with the amount of force and the initial speed.\n\nOperating conditions.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In engineering, actuators are frequently used as mechanisms to introduce motion, or to clamp an object so as to prevent motion. In electronic engineering, actuators are a subdivision of transducers. They are devices which transform an input signal (mainly an electrical signal) into some form of motion.\n\nExamples of actuators. - Comb drive\n- Digital micromirror device\n- Electric motor\n- Electroactive polymer\n- Hydraulic cylinder\n- Piezoelectric actuator\n- Plasma actuator\n- Pneumatic actuator\n- Screw jack\n- Servomechanism\n- Solenoid\n- Stepper motor\n- Shape-memory alloy\n- Thermal bimorph\n- Hydraulic actuators\n- Trim actuator, in aircraft design\n\nRotary to linear conversion. Rotary motors are primarily used when rotational motion is required, but can also be used for linear applications by transforming rotary motion into linear motion with a lead screw or similar mechanism.",
+ "connections": [
+  "Energy (signal processing)",
+  "Automation",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Actuator?",
+   "back": "An actuator is a component of a machine that produces force, torque, or displacement, when an electrical, pneumatic or hydraulic input is supplied to it in a system (called an actuating system). The effect is usually produced in a controlled way."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Actuator Fault-Tolerant Vehicle Motion Control: A Survey",
+   "url": "https://arxiv.org/abs/2103.13671",
+   "summary": "The advent of automated vehicles operating at SAE levels 4 and 5 poses high fault tolerance demands for all functions contributing to the driving task. At the actuator level, fault-tolerant vehicle motion control, which exploits functional redundancies among the actuators, is one means to achieve the required degree of fault tolerance. Therefore, we give a comprehensive overview of the state of the art in actuator fault-tolerant vehicle motion control with a focus on drive, brake, and steering degradations, as well as tire blowouts. This review shows that actuator fault-tolerant vehicle motion is a widely studied field; yet, the presented approaches differ with respect to many aspects. To…",
+   "published": "2021-03-25",
+   "authors": [
+    "Torben Stolte"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Modeling, Control and Self-sensing of Dielectric Elastomer Soft Actuators: A Review",
+   "url": "https://arxiv.org/abs/2604.17199",
+   "summary": "Dielectric elastomer actuators (DEAs) have garnered extensive attention especially in soft robotic applications over the past few decades owing to the advantages of lightweight, large strain, fast response and high energy density. However, because the DEAs suffer from nonlinear elasticity, inherent viscoelastic creep, hysteresis and vibrational dynamics, the modeling, control and self-sensing of DEAs are challenging, thereby hindering the practical applications of DEAs. In order to address these challenges, numerous studies have been conducted. In this review, various physics-based modeling methods and phenomenological modeling methods for predicting the electromechanical response of DEAs…",
+   "published": "2026-04-19",
+   "authors": [
+    "Y. Zhao",
+    "G. Meng"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Robotic Prosthetics: Neuroprosthetics, Soft Actuators, and Control Strategies",
+   "url": "https://arxiv.org/abs/2408.01729",
+   "summary": "The field of robotics is a quickly evolving feat of technology that accepts contributions from various genres of science. Neuroscience, Physiology, Chemistry, Material science, Computer science, and the wide umbrella of mechatronics have all simultaneously contributed to many innovations in the prosthetic applications of robotics. This review begins with a discussion of the scope of the term robotic prosthetics and discusses the evolving domain of Neuroprosthetics. The discussion is then constrained to focus on various actuation and control strategies for robotic prosthetic limbs. This review discusses various soft robotic actuators such as EAP, SMA, FFA, etc., and the merits of such…",
+   "published": "2024-08-03",
+   "authors": [
+    "Kumar J. Jyothish",
+    "Subhankar Mishra"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Actuator",
+   "url": "https://en.wikipedia.org/wiki/Actuator"
+  },
+  {
+   "title": "Actuator Fault-Tolerant Vehicle Motion Control: A Survey",
+   "url": "https://arxiv.org/abs/2103.13671"
+  },
+  {
+   "title": "Modeling, Control and Self-sensing of Dielectric Elastomer Soft Actuators: A Review",
+   "url": "https://arxiv.org/abs/2604.17199"
+  },
+  {
+   "title": "A Survey on Robotic Prosthetics: Neuroprosthetics, Soft Actuators, and Control Strategies",
+   "url": "https://arxiv.org/abs/2408.01729"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Actuator\" (revision 1358579741), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Actuator",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

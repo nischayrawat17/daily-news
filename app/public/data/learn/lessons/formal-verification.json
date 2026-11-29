@@ -1,0 +1,91 @@
+{
+ "id": "formal-verification",
+ "title": "Formal verification",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-29T06:57:02+00:00",
+ "tldr": "In the context of hardware and software systems, formal verification is the act of proving or disproving the correctness of a system with respect to a certain formal specification or property, using formal methods of mathematics. Formal verification is a key incentive for formal specification of systems, and is at the core of formal methods.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It represents an important dimension of analysis and verification in electronic design automation and is one approach to software verification. The use of formal verification enables the highest Evaluation Assurance Level (EAL7) in the framework of common criteria for computer security certification. Formal verification can be helpful in proving the correctness of systems such as: cryptographic protocols, combinational circuits, digital circuits with internal memory, and software expressed as source code in a programming language. Prominent examples of verified software systems include the CompCert verified C compiler and the seL4 high-assurance operating system kernel. The verification of these systems is done by ensuring the existence of a formal proof of a mathematical model of the system.\n\n### Approaches\n\nModel checking. Model checking involves a systematic and exhaustive exploration of the mathematical model. Such exploration is possible for finite models, but also for some infinite models, where infinite sets of states can be effectively represented finitely by using abstraction or taking advantage of symmetry. Usually, this consists of exploring all states and transitions in the model, by using smart and domain-specific abstraction techniques to consider whole groups of states in a single operation and reduce computing time. Implementation techniques include state space enumeration, symbolic state space enumeration, abstract interpretation, symbolic simulation, abstraction refinement.\n\n### Verification and validation\n\nVerification is one aspect of testing a product's fitness for purpose. Validation is the complementary aspect. Often one refers to the overall checking process as V &amp; V.\n\n- Validation: \"Are we trying to make the right thing?\", i.e., is the product specified to the user's actual needs?\n- Verification: \"Have we made what we were trying to make?\", i.e., does the product conform to the specifications?\n\nThe verification process consists of static/structural and dynamic/behavioral aspects. E.g., for a software product one can inspect the source code (static) and run against specific test cases (dynamic). Validation usually can be done only dynamically, i.e., the product is tested by putting it through typical and atypical usages (\"Does it satisfactorily meet all use cases?\").\n\n### Automated program repair\n\nProgram repair is performed with respect to an oracle, encompassing the desired functionality of the program which is used for validation of the generated fix. A simple example is a test-suite—the input/output pairs specify the functionality of the program. A variety of techniques are employed, most notably using satisfiability modulo theories (SMT) solvers, and genetic programming, using evolutionary computing to generate and evaluate possible candidates for fixes. The former method is deterministic, while the latter is randomized. For example, the Nopol tool encodes the repair of buggy conditional statements as an SMT instance to determinstically generate patches for if conditions and missing preconditions.\n\nProgram repair combines techniques from formal verification and program synthesis.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Compiler",
+  "Spark (mathematics)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Formal verification?",
+   "back": "In the context of hardware and software systems, formal verification is the act of proving or disproving the correctness of a system with respect to a certain formal specification or property, using formal methods of mathematics. Formal verification is a key incentive for formal specification of systems, and is at the core of formal methods."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Smart Contracts Formal Verification: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2510.17865",
+   "summary": "Formal verification entails testing software to ensure it operates as specified. Smart contracts are self-executing contracts with the terms of the agreement directly written into lines of code. They run on blockchain platforms and automatically enforce and execute the terms of an agreement when meeting predefined conditions. However, Smart Contracts, as software models, often contain notable errors in their operation or specifications. This observation prompts us to conduct a focused study examining related works published across various sources. These publications detail specifications, verification tools, and relevant experiments. Subsequently, this survey proposes an alternative formal…",
+   "published": "2025-10-15",
+   "authors": [
+    "Rene Davila",
+    "Everardo Barcenas",
+    "Rocio Aldeco-Perez"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Formal Verification Approaches for Dependable Systems",
+   "url": "https://arxiv.org/abs/2204.12913",
+   "summary": "The complexity of digital embedded systems has been increasing in different safety-critical applications such as industrial automation, process control, transportation, and medical digital devices. The correct operation of these systems relies too heavily on the behavior of the embedded digital device. As a result, any mistake or error made during the design stage of the embedded device can change the overall functionality of the critical system and cause catastrophic consequences. To detect these errors and eliminate their effects on the system, new error detection approaches must be innovated and used in the design of the digital system. However, these methods require enormous costs and…",
+   "published": "2022-04-26",
+   "authors": [
+    "Fayhaa Hameedi Khlaif",
+    "Shawkat Sabah Khairullah"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "What is Formal Verification without Specifications? A Survey on mining LTL Specifications",
+   "url": "https://arxiv.org/abs/2501.16274",
+   "summary": "Virtually all verification techniques using formal methods rely on the availability of a formal specification, which describes the design requirements precisely. However, formulating specifications remains a manual task that is notoriously challenging and error-prone. To address this bottleneck in formal verification, recent research has thus focussed on automatically generating specifications for formal verification from examples of (desired and undesired) system behavior. In this survey, we list and compare recent advances in mining specifications in Linear Temporal Logic (LTL), the de facto standard specification language for reactive systems. Several approaches have been designed for…",
+   "published": "2025-01-27",
+   "authors": [
+    "Daniel Neider",
+    "Rajarshi Roy"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Formal verification",
+   "url": "https://en.wikipedia.org/wiki/Formal_verification"
+  },
+  {
+   "title": "Smart Contracts Formal Verification: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2510.17865"
+  },
+  {
+   "title": "A Survey on Formal Verification Approaches for Dependable Systems",
+   "url": "https://arxiv.org/abs/2204.12913"
+  },
+  {
+   "title": "What is Formal Verification without Specifications? A Survey on mining LTL Specifications",
+   "url": "https://arxiv.org/abs/2501.16274"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Formal verification\" (revision 1377238699), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Formal_verification",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

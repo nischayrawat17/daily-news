@@ -1,0 +1,93 @@
+{
+ "id": "pid-controller",
+ "title": "PID controller",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T06:56:11+00:00",
+ "tldr": "A proportional–integral–derivative (PID) controller, or three-term controller, is a feedback-based control loop mechanism commonly used to manage machines and processes that require continuous control and automatic adjustment. It is typically used in industrial control systems and various other applications where constant control through modulation is necessary without human intervention.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The PID controller automatically compares the desired target value (setpoint or SP) with the actual value of the system (process variable or PV). The difference between these two values is called the *error value*, denoted as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>e</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. It then applies corrective actions automatically to bring the PV to the same value as the SP using three methods: The proportional (P) component responds to the current error value by producing an output that is directly proportional to the magnitude of the error. This provides immediate correction based on how far the system is from the desired setpoint. The integral (I) component, in turn, considers the cumulative sum of past errors to address any residual steady-state errors that persist over time, eliminating lingering discrepancies.\n\n### Fundamental operation\n\nThe most distinguishing feature of the PID controller is the ability to use the three *control terms* of proportional, integral and derivative influence on the controller output to apply accurate and optimal control. The block diagram on the right shows the principles of how these terms are generated and applied. It shows a PID controller, which continuously calculates an *error value* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>e</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> as the difference between a desired setpoint <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>SP</mtext></mrow><mo stretchy=\"false\">=</mo><mi>r</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and a measured process variable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>PV</mtext></mrow><mo stretchy=\"false\">=</mo><mi>y</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>e</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>r</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><mi>y</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, and applies a correction based on proportional, integral, and derivative terms. The controller attempts to minimize the error over time by adjusting a *control variable* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, such as the opening of a control valve, to a new value determined by a weighted sum of the control terms.\n\n### Control loop example\n\nConsider a robotic arm that can be moved and positioned by a control loop. An electric motor may lift or lower the arm, depending on forward or reverse power applied, but power cannot be a simple function of position because of the inertial mass of the arm, forces due to gravity, and external forces on the arm, such as a load to lift or work to be done on an external object.\n\n- The sensed position is the process variable (PV).\n- The desired position is called the setpoint (SP).\n- The difference between the PV and SP is the error (e), which quantifies whether the arm is too low or too high and by how much.\n- The input to the process (the electric current in the motor) is the output from the PID controller. It is called either the manipulated variable (MV) or the control variable (CV).\n\n### Controller theory\n\n*This section describes the parallel or non-interacting form of the PID controller. For other forms please see § Alternative nomenclature and forms.*\n\nThe PID control scheme is named after its three correcting terms, whose sum constitutes the manipulated variable (MV). The proportional, integral, and derivative terms are summed to calculate the output of the PID controller.",
+ "history": "Origins. The centrifugal governor was invented by Christiaan Huygens in the 17th century to regulate the gap between millstones in windmills depending on the speed of rotation, and thereby compensate for the variable speed of grain feed.\n\nWith the invention of the low-pressure stationary steam engine, there was a need for automatic speed control, and James Watt's \"conical pendulum\" governor, a set of revolving steel balls attached to a vertical spindle by link arms, came to be an industry standard. This was based on the millstone-gap control concept.\n\nRotating-governor speed control, however, was still variable under conditions of varying load, where the shortcoming of what is now known as proportional control alone was evident. The error between the desired speed and the actual speed would increase with increasing load.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Closed-loop controller",
+  "Feedback",
+  "Negative feedback",
+  "Process variable",
+  "Optimal control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is PID controller?",
+   "back": "A proportional–integral–derivative (PID) controller, or three-term controller, is a feedback-based control loop mechanism commonly used to manage machines and processes that require continuous control and automatic adjustment. It is typically used in industrial control systems and various other applications where constant control through modulation is necessary without human intervention."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Review of PID Controller Applications for UAVs",
+   "url": "https://arxiv.org/abs/2311.06809",
+   "summary": "Unmanned Aerial Vehicles (UAVs) have gained widespread recognition for their diverse applications, ranging from surveillance to delivery services. Among the various control algorithms employed to stabilize and navigate UAVs, the Proportional-Integral-Derivative (PID) controller stands out as a classical yet robust solution. This review provides a comprehensive examination of PID controller applications in the context of UAVs, addressing their fundamental principles, dynamics modeling, stability control, navigation tasks, parameter tuning methods, challenges, and future directions.",
+   "published": "2023-11-12",
+   "authors": [
+    "Hans Oersted",
+    "Yudong Ma"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review of meta-heuristic optimization algorithms to tune the PID controller parameters for automatic voltage regulator",
+   "url": "https://arxiv.org/abs/2409.00538",
+   "summary": "A Proportional- Integral- Derivative (PID) controller is required to bring a system back to the stable operating region as soon as possible following a disturbance or discrepancy. For successful operation of the PID controller, it is necessary to design the controller parameters in a manner that will render low optimization complexity, less memory for operation, fast convergence, and should be able to operate dynamically. Recent investigations have postulated many different meta-heuristic algorithms for efficient tuning of PID controller under various system milieus. However, researchers have seldom compared their custom made objective functions with previous investigations while proposing…",
+   "published": "2024-08-31",
+   "authors": [
+    "Md. Rayid Hasan Mojumder",
+    "Naruttam Kumar Roy"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Anti-Windup in PID Control: Review, Analysis, and New Tuning Directions",
+   "url": "https://arxiv.org/abs/2606.01959",
+   "summary": "Actuator saturation is a fundamental nonlinearity that significantly degrades the performance of PID-controlled systems by inducing integrator windup, leading to overshoot, slow recovery, and even instability. Although numerous anti-windup strategies have been proposed, their practical tuning remains largely heuristic and suboptimal in many industrial scenarios. This paper presents a comprehensive comparative study of classical and advanced anti-windup techniques for PI-controlled first-order-plus-dead-time (FOPDT) processes under a wide range of operating conditions. The analysis includes dynamic and instantaneous back-calculation, conditional integration, and adapted schemes. In addition,…",
+   "published": "2026-06-01",
+   "authors": [
+    "Malena Caparroz",
+    "Kristina Soltesz",
+    "Tore Hägglund",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: PID controller",
+   "url": "https://en.wikipedia.org/wiki/PID_controller"
+  },
+  {
+   "title": "Review of PID Controller Applications for UAVs",
+   "url": "https://arxiv.org/abs/2311.06809"
+  },
+  {
+   "title": "Review of meta-heuristic optimization algorithms to tune the PID controller parameters for automatic voltage regulator",
+   "url": "https://arxiv.org/abs/2409.00538"
+  },
+  {
+   "title": "Anti-Windup in PID Control: Review, Analysis, and New Tuning Directions",
+   "url": "https://arxiv.org/abs/2606.01959"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"PID controller\" (revision 1385048010), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/PID_controller",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

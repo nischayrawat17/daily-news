@@ -1,0 +1,108 @@
+{
+ "id": "supervised-learning",
+ "title": "Supervised learning",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T06:56:14+00:00",
+ "tldr": "In machine learning, supervised learning (SL) is a type of machine learning paradigm where an algorithm learns to map input data to a specific output based on example input-output pairs. This process involves training a statistical model using labeled data, meaning each piece of input data is provided with the correct output.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term \"supervised\" refers to the role of a teacher or supervisor who provides this training data, guiding the algorithm towards correct predictions. For instance, if you want a model to identify cats in images, supervised learning would involve feeding it many images of cats (inputs) that are explicitly labeled \"cat\" (outputs). The goal of supervised learning is for the trained model to accurately predict the output for new, unseen data. This requires the algorithm to effectively generalize from the training examples, a quality measured by its *generalization error*.\n\n### Steps to follow\n\nTo solve a given problem of supervised learning, the following steps must be performed:\n\n- Determine the type of training samples. Before doing anything else, the user should decide what kind of data is to be used as a training set. In the case of handwriting analysis, for example, this might be a single handwritten character, an entire handwritten word, an entire sentence of handwriting, or a full paragraph of handwriting.\n- Gather a training set. The training set needs to be representative of the real-world use of the function. Thus, a set of input objects is gathered together with corresponding outputs, either from human experts or from measurements.\n- Determine the input feature representation of the learned function. The accuracy of the learned function depends strongly on how the input object is represented.\n\n### Algorithm choice\n\nA wide range of supervised learning algorithms are available, each with its strengths and weaknesses. There is no single learning algorithm that works best on all supervised learning problems (see the No free lunch theorem).\n\nThere are four major issues to consider in supervised learning:\n\nBias–variance tradeoff. A first issue is the tradeoff between *bias* and *variance*. Imagine that we have available several different, but equally good, training data sets. A learning algorithm is biased for a particular input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> if, when trained on each of these data sets, it is systematically incorrect when predicting the correct output for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>. A learning algorithm has high variance for a particular input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> if it predicts different output values when trained on different training sets.\n\n### How supervised learning algorithms work\n\nGiven a set of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> training examples of the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mi>...</mi><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>N</mi></mrow></msub><mo>,</mo><mspace width=\"0.278em\"></mspace><msub><mi>y</mi><mrow><mi>N</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> is the feature vector of the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>-th example and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> is its label (i.e., class), a learning algorithm seeks a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">:</mo><mi>X</mi><mo stretchy=\"false\">→</mo><mi>Y</mi></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> is the input space and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Y</mi></mstyle></mrow></math> is the output space. The function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi></mstyle></mrow></math> is an element of some space of possible functions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>, usually called the *hypothesis space*. It is sometimes convenient to represent <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi></mstyle></mrow></math> using a scoring function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mi>X</mi><mo stretchy=\"false\">×</mo><mi>Y</mi><mo stretchy=\"false\">→</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi></mstyle></mrow></math> is defined as returning the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math> value that gives the highest score: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><munder><mrow><mi>arg</mi><mo>⁡</mo><mo>max</mo></mrow><mi>y</mi></munder></mrow><mspace width=\"0.278em\"></mspace><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> denote the space of scoring functions.\n\nAlthough <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> can be any space of functions, many learning algorithms are probabilistic models where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi></mstyle></mrow></math> takes the form of a conditional probability model <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><munder><mrow><mi>arg</mi><mo>⁡</mo><mo>max</mo></mrow><mi>y</mi></munder></mrow><mspace width=\"0.278em\"></mspace><mi>P</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> takes the form of a joint probability model <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Bioinformatics\n- Cheminformatics\n\n- Quantitative structure–activity relationship\n- Database marketing\n- Handwriting recognition\n- Information retrieval\n\n- Learning to rank\n- Information extraction\n- Object recognition in computer vision\n- Optical character recognition\n- Spam detection\n- Pattern recognition\n- Speech recognition\n- Supervised learning is a special case of downward causation in biological systems\n- Landform classification using satellite imagery\n- Spend classification in procurement processes",
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Supervised learning?",
+   "back": "In machine learning, supervised learning (SL) is a type of machine learning paradigm where an algorithm learns to map input data to a specific output based on example input-output pairs. This process involves training a statistical model using labeled data, meaning each piece of input data is provided with the correct output."
+  }
+ ],
+ "figure": {
+  "file": "Supervised_and_unsupervised_learning.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Supervised_and_unsupervised_learning.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Supervised_and_unsupervised_learning.png",
+  "description": "Difference between supervised and unsupervised learning",
+  "author": "Balkiss.hamad",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "An Introduction to Lifelong Supervised Learning",
+   "url": "https://arxiv.org/abs/2207.04354",
+   "summary": "This primer is an attempt to provide a detailed summary of the different facets of lifelong learning. We start with Chapter 2 which provides a high-level overview of lifelong learning systems. In this chapter, we discuss prominent scenarios in lifelong learning (Section 2.4), provide 8 Introduction a high-level organization of different lifelong learning approaches (Section 2.5), enumerate the desiderata for an ideal lifelong learning system (Section 2.6), discuss how lifelong learning is related to other learning paradigms (Section 2.7), describe common metrics used to evaluate lifelong learning systems (Section 2.8). This chapter is more useful for readers who are new to lifelong learning…",
+   "published": "2022-07-10",
+   "authors": [
+    "Shagun Sodhani",
+    "Mojtaba Faramarzi",
+    "Sanket Vaibhav Mehta",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Tutorial about Random Neural Networks in Supervised Learning",
+   "url": "https://arxiv.org/abs/1609.04846",
+   "summary": "Random Neural Networks (RNNs) are a class of Neural Networks (NNs) that can also be seen as a specific type of queuing network. They have been successfully used in several domains during the last 25 years, as queuing networks to analyze the performance of resource sharing in many engineering areas, as learning tools and in combinatorial optimization, where they are seen as neural systems, and also as models of neurological aspects of living beings. In this article we focus on their learning capabilities, and more specifically, we present a practical guide for using the RNN to solve supervised learning problems. We give a general description of these models using almost indistinctly the…",
+   "published": "2016-09-15",
+   "authors": [
+    "Sebastián Basterrech",
+    "Gerardo Rubino"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "From Weakly Supervised Learning to Biquality Learning: an Introduction",
+   "url": "https://arxiv.org/abs/2012.09632",
+   "summary": "The field of Weakly Supervised Learning (WSL) has recently seen a surge of popularity, with numerous papers addressing different types of \"supervision deficiencies\". In WSL use cases, a variety of situations exists where the collected \"information\" is imperfect. The paradigm of WSL attempts to list and cover these problems with associated solutions. In this paper, we review the research progress on WSL with the aim to make it as a brief introduction to this field. We present the three axis of WSL cube and an overview of most of all the elements of their facets. We propose three measurable quantities that acts as coordinates in the previously defined cube namely: Quality, Adaptability and…",
+   "published": "2020-12-16",
+   "authors": [
+    "Pierre Nodet",
+    "Vincent Lemaire",
+    "Alexis Bondu",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Supervised learning",
+   "url": "https://en.wikipedia.org/wiki/Supervised_learning"
+  },
+  {
+   "title": "Wikimedia Commons: Supervised_and_unsupervised_learning.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Supervised_and_unsupervised_learning.png"
+  },
+  {
+   "title": "An Introduction to Lifelong Supervised Learning",
+   "url": "https://arxiv.org/abs/2207.04354"
+  },
+  {
+   "title": "A Tutorial about Random Neural Networks in Supervised Learning",
+   "url": "https://arxiv.org/abs/1609.04846"
+  },
+  {
+   "title": "From Weakly Supervised Learning to Biquality Learning: an Introduction",
+   "url": "https://arxiv.org/abs/2012.09632"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Supervised learning\" (revision 1384517798), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Supervised_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

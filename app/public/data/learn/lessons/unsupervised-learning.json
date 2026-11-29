@@ -1,0 +1,94 @@
+{
+ "id": "unsupervised-learning",
+ "title": "Unsupervised learning",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T06:57:07+00:00",
+ "tldr": "Unsupervised learning is a framework in machine learning where, in contrast to supervised learning, algorithms learn patterns exclusively from unlabeled data. Other frameworks in the spectrum of supervisions include weak- or semi-supervision, where a small portion of the data is tagged, and self-supervision.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some researchers consider self-supervised learning a form of unsupervised learning. Conceptually, unsupervised learning divides into the aspects of data, training, algorithm, and downstream applications. Typically, the dataset is harvested cheaply \"in the wild\", such as massive text corpus obtained by web crawling, with only minor filtering (such as Common Crawl). This compares favorably to supervised learning, where the dataset (such as the ImageNet1000) is typically constructed manually, which is much more expensive. There are algorithms designed specifically for unsupervised learning, such as clustering algorithms like k-means, dimensionality reduction techniques like principal component analysis (PCA), Boltzmann machine learning, and autoencoders.\n\n### Tasks\n\nTasks are often categorized as discriminative (recognition) or generative (imagination). Often but not always, discriminative tasks use supervised methods and generative tasks use unsupervised (see Venn diagram); however, the separation is very hazy. For example, object recognition favors supervised learning but unsupervised learning can also cluster objects into groups. Furthermore, as progress marches onward, some tasks employ both methods, and some tasks swing from one to another. For example, image recognition started off as heavily supervised, but became hybrid by employing unsupervised pre-training, and then moved towards supervision again with the advent of dropout, ReLU, and adaptive learning rates.\n\nA typical generative task is as follows.\n\n### Neural network architectures\n\nTraining. During the learning phase, an unsupervised network tries to mimic the data it is given and uses the error in its mimicked output to correct itself (i.e. correct its weights and biases). Sometimes the error is expressed as a low probability that the erroneous output occurs, or it might be expressed as an unstable high energy state in the network.\n\nIn contrast to supervised methods' dominant use of backpropagation, unsupervised learning also employs other methods including: Hopfield learning rule, Boltzmann learning rule, Contrastive Divergence, Wake Sleep, Variational Inference, Maximum Likelihood, Maximum A Posteriori, Gibbs Sampling, and backpropagating reconstruction errors or hidden state reparameterizations. See the table below for more details.\n\nEnergy.\n\n### Probabilistic methods\n\nTwo of the main methods used in unsupervised learning are principal component and cluster analysis. Cluster analysis is used in unsupervised learning to group, or segment, datasets with shared attributes in order to extrapolate algorithmic relationships. Cluster analysis is a branch of machine learning that groups the data that has not been labelled, classified or categorized. Instead of responding to feedback, cluster analysis identifies commonalities in the data and reacts based on the presence or absence of such commonalities in each new piece of data. This approach helps detect anomalous data points that do not fit into either group.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Unsupervised learning?",
+   "back": "Unsupervised learning is a framework in machine learning where, in contrast to supervised learning, algorithms learn patterns exclusively from unlabeled data. Other frameworks in the spectrum of supervisions include weak- or semi-supervision, where a small portion of the data is tagged, and self-supervision."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A review of unsupervised learning in astronomy",
+   "url": "https://arxiv.org/abs/2406.17316",
+   "summary": "This review summarizes popular unsupervised learning methods, and gives an overview of their past, current, and future uses in astronomy. Unsupervised learning aims to organise the information content of a dataset, in such a way that knowledge can be extracted. Traditionally this has been achieved through dimensionality reduction techniques that aid the ranking of a dataset, for example through principal component analysis or by using auto-encoders, or simpler visualisation of a high dimensional space, for example through the use of a self organising map. Other desirable properties of unsupervised learning include the identification of clusters, i.e. groups of similar objects, which has…",
+   "published": "2024-06-25",
+   "authors": [
+    "Sotiria Fotopoulou"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A survey on Semi-, Self- and Unsupervised Learning for Image Classification",
+   "url": "https://arxiv.org/abs/2002.08721",
+   "summary": "While deep learning strategies achieve outstanding results in computer vision tasks, one issue remains: The current strategies rely heavily on a huge amount of labeled data. In many real-world problems, it is not feasible to create such an amount of labeled training data. Therefore, it is common to incorporate unlabeled data into the training process to reach equal results with fewer labels. Due to a lot of concurrent research, it is difficult to keep track of recent developments. In this survey, we provide an overview of often used ideas and methods in image classification with fewer labels. We compare 34 methods in detail based on their performance and their commonly used ideas rather…",
+   "published": "2020-02-20",
+   "authors": [
+    "Lars Schmarje",
+    "Monty Santarossa",
+    "Simon-Martin Schröder",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Physicist's Journeys Through the AI World - A Topical Review. There is no royal road to unsupervised learning",
+   "url": "https://arxiv.org/abs/1905.01023",
+   "summary": "Artificial Intelligence (AI), defined in its most simple form, is a technological tool that makes machines intelligent. Since learning is at the core of intelligence, machine learning poses itself as a core sub-field of AI. Then there comes a subclass of machine learning, known as deep learning, to address the limitations of their predecessors. AI has generally acquired its prominence over the past few years due to its considerable progress in various fields. AI has vastly invaded the realm of research. This has led physicists to attentively direct their research towards implementing AI tools. Their central aim has been to gain better understanding and enrich their intuition. This review…",
+   "published": "2019-05-02",
+   "authors": [
+    "Imad Alhousseini",
+    "Wissam Chemissany",
+    "Fatima Kleit",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Unsupervised learning",
+   "url": "https://en.wikipedia.org/wiki/Unsupervised_learning"
+  },
+  {
+   "title": "A review of unsupervised learning in astronomy",
+   "url": "https://arxiv.org/abs/2406.17316"
+  },
+  {
+   "title": "A survey on Semi-, Self- and Unsupervised Learning for Image Classification",
+   "url": "https://arxiv.org/abs/2002.08721"
+  },
+  {
+   "title": "Physicist's Journeys Through the AI World - A Topical Review. There is no royal road to unsupervised learning",
+   "url": "https://arxiv.org/abs/1905.01023"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Unsupervised learning\" (revision 1364965375), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Unsupervised_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
