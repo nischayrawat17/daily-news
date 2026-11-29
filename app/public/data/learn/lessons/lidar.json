@@ -1,0 +1,108 @@
+{
+ "id": "lidar",
+ "title": "Lidar",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T11:37:10+00:00",
+ "tldr": "Lidar (, an acronym of *light detection and ranging* or *laser imaging, detection, and ranging*, often stylized LiDAR) is a method for determining ranges by targeting an object or a surface with a laser and measuring the time for the reflected light to return to the optical receiver. Lidar may operate in a fixed direction (e.g., vertical) or it may scan directions, in a special combination of 3D scanning and laser scanning.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Lidar is used within terrestrial, airborne, and mobile equipment around the globe. It is commonly used to make high-resolution maps, with uses in surveying, geodesy, geomatics, archaeology, geography, geology, geomorphology, seismology, forestry, atmospheric physics, and laser guidance. It is used to make digital 3D representations of areas on the Earth's surface and ocean bottom of the intertidal and near coastal zone by varying the wavelength of light. It has also been increasingly used in control and navigation for autonomous cars and for the helicopter *Ingenuity* on its record-setting flights over the terrain of Mars. Lidar has since been used extensively for atmospheric research and meteorology.\n\n### Principles\n\nLidar uses ultraviolet, visible, or near infrared light to image objects. It can target a wide range of materials, including non-metallic objects, rocks, rain, chemical compounds, aerosols, clouds and even single molecules. A narrow laser beam can map physical features with very high resolutions; for example, an aircraft can map terrain at 30-centimetre (12 in) resolution or better.\n\nWavelengths vary to suit the target: from about 10 micrometers (infrared) to approximately 250 nanometers (ultraviolet). Typically, light is reflected via backscattering, as opposed to pure reflection one might find with a mirror. Different types of scattering are used for different lidar applications: most commonly Rayleigh scattering, Mie scattering, Raman scattering, and fluorescence.\n\n### Components\n\nLaser. 600–1,000 nm lasers are most common for non-scientific applications. The maximum power of the laser is limited, or an automatic shut-off system which turns the laser off at specific altitudes is used in order to make it eye-safe for the people on the ground.\n\nOne common alternative, 1,550 nm lasers, are eye-safe at relatively high power levels since this wavelength is strongly absorbed by water and barely reaches the retina, though camera sensors can still get damaged. A trade-off though is that current detector technology is less advanced, so these wavelengths are generally used at longer ranges with lower accuracies. They are also used for military applications because 1,550 nm is not visible in night vision goggles, unlike the shorter 1,000 nm infrared laser.\n\n### Platform\n\nA lidar platform can be oriented to nadir, zenith, or laterally. For example, lidar altimeters look down, an atmospheric lidar looks up, and lidar-based collision avoidance systems are side-looking.\n\nLaser projections of lidars can be manipulated using various methods and mechanisms to produce a scanning effect: the standard spindle-type, which spins to give a 360-degree view; solid-state lidar, which has a fixed field of view, but no moving parts, and can use either MEMS or optical phased arrays to steer the beams; and flash lidar, which spreads a flash of light over a large field of view before the signal bounces back to a detector.\n\nLidar operation can be divided into airborne and terrestrial types.",
+ "history": "The essential concept of lidar was originated by E. H. Synge in 1930, who envisaged the use of powerful searchlights to probe the atmosphere.\n\nUnder the direction of Malcolm Stitch, the Hughes Aircraft Company introduced the first lidar-like system in 1961, shortly after the invention of the laser. Intended for satellite tracking, this system combined laser-focused imaging with the ability to calculate distances by measuring the time for a signal to return using appropriate sensors and data acquisition electronics. It was originally called \"Colidar\" an acronym for \"coherent light detecting and ranging\", derived from the term \"radar\", itself an acronym for \"radio detection and ranging\". All laser rangefinders, laser altimeters and lidar units are derived from the early colidar systems.",
+ "researcher_talk": null,
+ "real_world": "There are a wide variety of lidar applications, in addition to the applications listed below, as it is often mentioned in national lidar dataset programs. These applications are largely determined by the range of effective object detection; resolution, which is how accurately the lidar identifies and classifies objects; and reflectance confusion, meaning how well the lidar can see something in the presence of bright objects, like reflective signs or bright sun.\n\nCompanies are working to cut the cost of lidar sensors, currently anywhere from about US$1,200 to more than $12,000. Lower prices will make lidar more attractive for new markets.\n\nSolar photovoltaic deployment optimization. Lidar can be used to assist planners and developers in optimizing solar photovoltaic systems at the city level by determining appropriate roof tops and for determining shading losses.",
+ "connections": [
+  "3D scanning",
+  "Laser guidance",
+  "3D modeling"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Lidar?",
+   "back": "Lidar (, an acronym of *light detection and ranging* or *laser imaging, detection, and ranging*, often stylized LiDAR) is a method for determining ranges by targeting an object or a surface with a laser and measuring the time for the reflected light to return to the optical receiver. Lidar may operate in a fixed direction (e.g., vertical) or it may scan directions, in a special combination of 3D scanning and laser scanning."
+  }
+ ],
+ "figure": {
+  "file": "Starfire_Optical_Range_-_sodium_laser.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Starfire_Optical_Range_-_sodium_laser.jpg/960px-Starfire_Optical_Range_-_sodium_laser.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Starfire_Optical_Range_-_sodium_laser.jpg",
+  "description": "",
+  "author": "Unknown",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Survey on LiDAR Perception in Adverse Weather Conditions",
+   "url": "https://arxiv.org/abs/2304.06312",
+   "summary": "Autonomous vehicles rely on a variety of sensors to gather information about their surrounding. The vehicle's behavior is planned based on the environment perception, making its reliability crucial for safety reasons. The active LiDAR sensor is able to create an accurate 3D representation of a scene, making it a valuable addition for environment perception for autonomous vehicles. Due to light scattering and occlusion, the LiDAR's performance change under adverse weather conditions like fog, snow or rain. This limitation recently fostered a large body of research on approaches to alleviate the decrease in perception performance. In this survey, we gathered, analyzed, and discussed different…",
+   "published": "2023-04-13",
+   "authors": [
+    "Mariella Dreissig",
+    "Dominik Scheuble",
+    "Florian Piewak",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "3D ToF LiDAR in Mobile Robotics: A Review",
+   "url": "https://arxiv.org/abs/2202.11025",
+   "summary": "In the past ten years, the use of 3D Time-of-Flight (ToF) LiDARs in mobile robotics has grown rapidly. Based on our accumulation of relevant research, this article systematically reviews and analyzes the use 3D ToF LiDARs in research and industrial applications. The former includes object detection, robot localization, long-term autonomy, LiDAR data processing under adverse weather conditions, and sensor fusion. The latter encompasses service robots, assisted and autonomous driving, and recent applications performed in response to public health crises. We hope that our efforts can effectively provide readers with relevant references and promote the deployment of existing mature technologies…",
+   "published": "2022-02-22",
+   "authors": [
+    "Tao Yang",
+    "You Li",
+    "Cheng Zhao",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Deep Domain Adaptation for LiDAR Perception",
+   "url": "https://arxiv.org/abs/2106.02377",
+   "summary": "Scalable systems for automated driving have to reliably cope with an open-world setting. This means, the perception systems are exposed to drastic domain shifts, like changes in weather conditions, time-dependent aspects, or geographic regions. Covering all domains with annotated data is impossible because of the endless variations of domains and the time-consuming and expensive annotation process. Furthermore, fast development cycles of the system additionally introduce hardware changes, such as sensor types and vehicle setups, and the required knowledge transfer from simulation. To enable scalable automated driving, it is therefore crucial to address these domain shifts in a robust and…",
+   "published": "2021-06-04",
+   "authors": [
+    "Larissa T. Triess",
+    "Mariella Dreissig",
+    "Christoph B. Rist",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Lidar",
+   "url": "https://en.wikipedia.org/wiki/Lidar"
+  },
+  {
+   "title": "Wikimedia Commons: Starfire_Optical_Range_-_sodium_laser.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Starfire_Optical_Range_-_sodium_laser.jpg"
+  },
+  {
+   "title": "Survey on LiDAR Perception in Adverse Weather Conditions",
+   "url": "https://arxiv.org/abs/2304.06312"
+  },
+  {
+   "title": "3D ToF LiDAR in Mobile Robotics: A Review",
+   "url": "https://arxiv.org/abs/2202.11025"
+  },
+  {
+   "title": "A Survey on Deep Domain Adaptation for LiDAR Perception",
+   "url": "https://arxiv.org/abs/2106.02377"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Lidar\" (revision 1388433816), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Lidar",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

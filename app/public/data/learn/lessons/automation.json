@@ -1,0 +1,105 @@
+{
+ "id": "automation",
+ "title": "Automation",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-29T11:38:08+00:00",
+ "tldr": "Automation describes a wide range of technologies that reduce human intervention in processes, mainly by predetermining decision criteria, subprocess relationships, and related actions, as well as embodying those predeterminations in machines. Automation has been achieved by various means including mechanical, hydraulic, pneumatic, electrical, electronic devices, and computers, usually in combination.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Complicated systems, such as modern factories, airplanes, and ships typically use combinations of all of these techniques. The benefits of automation includes labor savings, reducing waste, savings in electricity costs, savings in material costs, and improvements to quality, accuracy, and precision. Automation includes the use of various equipment and control systems such as machinery, processes in factories, boilers, and heat-treating ovens, switching on telephone networks, steering, stabilization of ships, aircraft and other applications and vehicles with reduced human intervention. Examples range from a household thermostat controlling a boiler to a large industrial control system with tens of thousands of input measurements and output control signals.\n\n### Advantages, disadvantages, and limitations\n\nPerhaps the most cited advantage of automation in industry is that it is associated with faster production and cheaper labor costs. Another benefit could be that it replaces hard, physical, or monotonous work. Additionally, tasks that take place in hazardous environments or that are otherwise beyond human capabilities can be done by machines, as machines can operate even under extreme temperatures or in atmospheres that are radioactive or toxic. They can also be maintained with simple quality checks. However, at the time being, not all tasks can be automated, and some tasks are more expensive to automate than others. Initial costs of installing the machinery in factory settings are high, and failure to maintain a system could result in the loss of the product itself.\n\n### Lights-out manufacturing\n\nLights-out manufacturing is a production system with no human workers, to eliminate labor costs. It grew in popularity in the U.S. when General Motors in 1982 implemented humans \"hands-off\" manufacturing to \"replace risk-averse bureaucracy with automation and robots\". However, the factory never reached full \"lights out\" status.\n\nThe expansion of lights out manufacturing requires:\n\n- Reliability of equipment\n- Long-term mechanic capabilities\n- Planned preventive maintenance\n- Commitment from the staff\n\n### Health and environment\n\nThe costs of automation to the environment are different depending on the technology, product or engine automated. There are automated engines that consume more energy resources from the Earth in comparison with previous engines and vice versa. Hazardous operations, such as oil refining, the manufacturing of industrial chemicals, and all forms of metal working, were always early contenders for automation.\n\nThe automation of vehicles could prove to have a substantial impact on the environment, although the nature of this impact could be beneficial or harmful depending on several factors.",
+ "history": "Early history. It was a preoccupation of the Greeks and Arabs (in the period between about 300 BC and about 1200 AD) to keep an accurate track of time. In Ptolemaic Egypt, about 270 BC, Ctesibius described a float regulator for a water clock, a device not unlike the ball and cock in a modern flush toilet. This was the earliest feedback-controlled mechanism. The appearance of the mechanical clock in the 14th century made the water clock and its feedback control system obsolete.\n\nThe Persian Banū Mūsā brothers, in their *Book of Ingenious Devices* (850 AD), described a number of automatic controls. Two-step level controls for fluids, a form of discontinuous variable structure controls, were developed by the Banu Musa brothers. They also described a feedback controller.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Intelligent automation",
+  "Laboratory automation",
+  "Control system",
+  "Data-driven control system"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Automation?",
+   "back": "Automation describes a wide range of technologies that reduce human intervention in processes, mainly by predetermining decision criteria, subprocess relationships, and related actions, as well as embodying those predeterminations in machines. Automation has been achieved by various means including mechanical, hydraulic, pneumatic, electrical, electronic devices, and computers, usually in combination."
+  }
+ ],
+ "figure": {
+  "file": "Control_room_pt_tupper.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Control_room_pt_tupper.jpg/960px-Control_room_pt_tupper.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg",
+  "description": "Control room in Fossil fuel power plant in Point Tupper, Nova Scotia. There are large openings beneath each cabinet, right through the 2 hour fire-resistance rated concrete slab. These were firestopped many years after the plant was commissioned.",
+  "author": "Achim Hering",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Introduction to Automated Negotiation",
+   "url": "https://arxiv.org/abs/2511.08659",
+   "summary": "This book is an introductory textbook targeted towards computer science students who are completely new to the topic of automated negotiation. It does not require any prerequisite knowledge, except for elementary mathematics and basic programming skills. This book comes with an simple toy-world negotiation framework implemented in Python that can be used by the readers to implement their own negotiation algorithms and perform experiments with them. This framework is small and simple enough that any reader who does not like to work in Python should be able to re-implement it very quickly in any other programming language of their choice.",
+   "published": "2025-11-11",
+   "authors": [
+    "Dave de Jonge"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Large language models for automated scholarly paper review: A survey",
+   "url": "https://arxiv.org/abs/2501.10326",
+   "summary": "Large language models (LLMs) have significantly impacted human society, influencing various domains. Among them, academia is not simply a domain affected by LLMs, but it is also the pivotal force in the development of LLMs. In academic publication, this phenomenon is represented during the incorporation of LLMs into the peer review mechanism for reviewing manuscripts. LLMs hold transformative potential for the full-scale implementation of automated scholarly paper review (ASPR), but they also pose new issues and challenges that need to be addressed. In this survey paper, we aim to provide a holistic view of ASPR in the era of LLMs. We begin with a survey to find out which LLMs are used to…",
+   "published": "2025-01-17",
+   "authors": [
+    "Zhenzhen Zhuang",
+    "Jiandong Chen",
+    "Hongfeng Xu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Automated stellar classification for large surveys: a review of methods and results",
+   "url": "https://arxiv.org/abs/astro-ph/0102223v1",
+   "summary": "Current and future large astronomical surveys will yield multiparameter databases on millions or even billions of objects. The scientific exploitation of these will require powerful, robust, and automated classification tools tailored to the specific survey. Partly motivated by this, the past five to ten years has seen a significant increase in the amount of work focused on automated classification and its application to astronomical data. In this article, I review this work and assess the current status of automated stellar classification, with particular regard to its potential application to large astronomical surveys. I examine both the strengths and weaknesses of the various techniques…",
+   "published": "2001-02-13",
+   "authors": [
+    "C. A. L. Bailer-Jones"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Automation",
+   "url": "https://en.wikipedia.org/wiki/Automation"
+  },
+  {
+   "title": "Wikimedia Commons: Control_room_pt_tupper.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Control_room_pt_tupper.jpg"
+  },
+  {
+   "title": "Introduction to Automated Negotiation",
+   "url": "https://arxiv.org/abs/2511.08659"
+  },
+  {
+   "title": "Large language models for automated scholarly paper review: A survey",
+   "url": "https://arxiv.org/abs/2501.10326"
+  },
+  {
+   "title": "Automated stellar classification for large surveys: a review of methods and results",
+   "url": "https://arxiv.org/abs/astro-ph/0102223v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Automation\" (revision 1384715424), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Automation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

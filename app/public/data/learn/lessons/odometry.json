@@ -1,0 +1,105 @@
+{
+ "id": "odometry",
+ "title": "Odometry",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T11:38:12+00:00",
+ "tldr": "Odometry is the use of data from motion sensors to estimate change in position over time. It is used in robotics by some legged or wheeled robots to estimate their position relative to a starting location.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This method is sensitive to errors due to the integration of velocity measurements over time to give position estimates. Rapid and accurate data collection, instrument calibration, and processing are required in most cases for odometry to be used effectively. The word *odometry* is composed of the Greek words *odos* (meaning \"route\") and *metron* (meaning \"measure\").\n\n### More sophisticated example\n\nSuppose a simple robot has two wheels, both capable of moving forward or in reverse, positioned parallel to each other and equidistant from the robot's center. Additionally, each motor has a rotary encoder, allowing determination of whether either wheel has traveled one \"unit\" forward or reverse along the floor. This unit is defined as the ratio of the wheel's circumference to the encoder's resolution.\n\nIf the left wheel were to move forward one unit while the right wheel remained stationary, then the right wheel acts as a pivot, and the left wheel traces a circular arc in the clockwise direction. Since one's unit of distance is usually tiny, one can approximate by assuming that this arc is a line.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Suppose a robot has rotary encoders on its wheels or on its legged joints. It drives forward for some time and then would like to know how far it has traveled. It can measure how far the wheels have rotated, and if it knows the circumference of its wheels, compute the distance.\n\nTrain operations are also frequent users of odometrics. Typically, a train gets an absolute position by passing over stationary sensors in the tracks, while odometry is used to calculate relative position while the train is between the sensors.",
+ "connections": [
+  "Visual odometry",
+  "Robotics",
+  "Robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Odometry?",
+   "back": "Odometry is the use of data from motion sensors to estimate change in position over time. It is used in robotics by some legged or wheeled robots to estimate their position relative to a starting location."
+  }
+ ],
+ "figure": {
+  "file": "Odometer.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Odometer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Odometer.jpg",
+  "description": "Five digit odometer of a Citroën Acadiane, 1986.",
+  "author": "Georg Wiora Dr. Schorsch",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "LiDAR Odometry Methodologies for Autonomous Driving: A Survey",
+   "url": "https://arxiv.org/abs/2109.06120",
+   "summary": "Vehicle odometry is an essential component of an automated driving system as it computes the vehicle's position and orientation. The odometry module has a higher demand and impact in urban areas where the global navigation satellite system (GNSS) signal is weak and noisy. Traditional visual odometry methods suffer from the diverse illumination status and get disparities during pose estimation, which results in significant errors as the error accumulates. Odometry using light detection and ranging (LiDAR) devices has attracted increasing research interest as LiDAR devices are robust to illumination variations. In this survey, we examine the existing LiDAR odometry methods and summarize the…",
+   "published": "2021-09-13",
+   "authors": [
+    "Nikhil Jonnavithula",
+    "Yecheng Lyu",
+    "Ziming Zhang"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "LiDAR Odometry Survey: Recent Advancements and Remaining Challenges",
+   "url": "https://arxiv.org/abs/2312.17487",
+   "summary": "Odometry is crucial for robot navigation, particularly in situations where global positioning methods like global positioning system (GPS) are unavailable. The main goal of odometry is to predict the robot's motion and accurately determine its current location. Various sensors, such as wheel encoder, inertial measurement unit (IMU), camera, radar, and Light Detection and Ranging (LiDAR), are used for odometry in robotics. LiDAR, in particular, has gained attention for its ability to provide rich three-dimensional (3D) data and immunity to light variations. This survey aims to examine advancements in LiDAR odometry thoroughly. We start by exploring LiDAR technology and then scrutinize LiDAR…",
+   "published": "2023-12-29",
+   "authors": [
+    "Dongjae Lee",
+    "Minwoo Jung",
+    "Wooseong Yang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Review of Visual Odometry Methods and Its Applications for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2009.09193",
+   "summary": "The research into autonomous driving applications has observed an increase in computer vision-based approaches in recent years. In attempts to develop exclusive vision-based systems, visual odometry is often considered as a key element to achieve motion estimation and self-localisation, in place of wheel odometry or inertial measurements. This paper presents a recent review to methods that are pertinent to visual odometry with an emphasis on autonomous driving. This review covers visual odometry in their monocular, stereoscopic and visual-inertial form, individually presenting them with analyses related to their applications. Discussions are drawn to outline the problems faced in the…",
+   "published": "2020-09-19",
+   "authors": [
+    "Kai Li Lim",
+    "Thomas Bräunl"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Odometry",
+   "url": "https://en.wikipedia.org/wiki/Odometry"
+  },
+  {
+   "title": "Wikimedia Commons: Odometer.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Odometer.jpg"
+  },
+  {
+   "title": "LiDAR Odometry Methodologies for Autonomous Driving: A Survey",
+   "url": "https://arxiv.org/abs/2109.06120"
+  },
+  {
+   "title": "LiDAR Odometry Survey: Recent Advancements and Remaining Challenges",
+   "url": "https://arxiv.org/abs/2312.17487"
+  },
+  {
+   "title": "A Review of Visual Odometry Methods and Its Applications for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2009.09193"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Odometry\" (revision 1234883259), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Odometry",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

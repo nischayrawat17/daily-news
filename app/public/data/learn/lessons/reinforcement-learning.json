@@ -1,0 +1,104 @@
+{
+ "id": "reinforcement-learning",
+ "title": "Reinforcement learning",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T11:37:15+00:00",
+ "tldr": "In machine learning and optimal control, reinforcement learning (RL) (*also known as approximate dynamic programming*) is concerned with how an intelligent agent should take actions in a dynamic environment in order to maximize a reward signal. Reinforcement learning is one of the three basic machine learning paradigms, alongside supervised learning and unsupervised learning.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "While supervised learning and unsupervised learning algorithms respectively attempt to discover patterns in labeled and unlabeled data, reinforcement learning involves training an agent through interactions with its environment. To learn to maximize rewards from these interactions, the agent makes decisions between trying new actions to learn more about the environment (exploration), or using current knowledge of the environment to take the best action (exploitation). The search for the optimal balance between these two strategies is known as the exploration–exploitation dilemma. The environment is typically stated in the form of a Markov decision process, as many reinforcement learning algorithms use dynamic programming techniques.\n\n### Principles\n\nDue to its generality, reinforcement learning is studied in many disciplines, such as game theory, control theory, operations research, information theory, simulation-based optimization, multi-agent systems, swarm intelligence, and statistics. In the operations research and control literature, RL is called *approximate dynamic programming*, or *neuro-dynamic programming.* The problems of interest in RL have also been studied in the theory of optimal control, which is concerned mostly with the existence and characterization of optimal solutions, and algorithms for their exact computation, and less with learning or approximation (particularly in the absence of a mathematical model of the environment).\n\n### Exploration\n\nThe trade-off between exploration and exploitation has been most thoroughly studied through the multi-armed bandit problem and for finite state space Markov decision processes in Burnetas and Katehakis (1997).\n\nReinforcement learning requires clever exploration mechanisms; randomly selecting actions, without reference to an estimated probability distribution, shows poor performance. The case of (small) finite Markov decision processes is relatively well understood. However, due to the lack of algorithms that scale well with the number of states (or scale to problems with infinite state spaces), simple exploration methods are the most practical.\n\nOne such method is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ε</mi></mstyle></mrow></math>-greedy, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn><mo>&lt;</mo><mi>ε</mi><mo>&lt;</mo><mn>1</mn></mstyle></mrow></math> is a parameter controlling the amount of exploration vs. exploitation.\n\n### Algorithms for control learning\n\nEven if the issue of exploration is disregarded and even if the state was observable (assumed hereafter), the problem remains to use past experience to find out which actions lead to higher cumulative rewards.\n\nPolicy. The agent's action selection is modeled as a map called *policy*: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd></mtd><mtd><mi>π</mi><mo stretchy=\"false\">:</mo><mrow><mi>𝒜</mi></mrow><mo stretchy=\"false\">×</mo><mrow><mi>𝒮</mi></mrow><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd></mtd><mtd><mi>π</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo>,</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>A</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">=</mo><mi>a</mi><mo stretchy=\"false\">∣</mo><msub><mi>S</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">=</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nThe policy map gives the probability of taking action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> when in state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>. There are also deterministic policies <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi></mstyle></mrow></math> for which <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> denotes the action that should be played at state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>.\n\nState-value function. The state-value function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>V</mi><mrow><mi>π</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is defined as, *expected discounted return* starting with state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>, i.e. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>S</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">=</mo><mi>s</mi></mstyle></mrow></math>, and successively following policy <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi></mstyle></mrow></math>. Hence, roughly speaking, the value function estimates \"how good\" it is to be in a given state.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Reinforcement learning?",
+   "back": "In machine learning and optimal control, reinforcement learning (RL) (*also known as approximate dynamic programming*) is concerned with how an intelligent agent should take actions in a dynamic environment in order to maximize a reward signal. Reinforcement learning is one of the three basic machine learning paradigms, alongside supervised learning and unsupervised learning."
+  }
+ ],
+ "figure": {
+  "file": "Reinforcement_learning_diagram.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Reinforcement_learning_diagram.svg/960px-Reinforcement_learning_diagram.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg",
+  "description": "Diagram showing the components in a typical Reinforcement Learning (RL) system. An agent takes actions in an environment which is interpreted into a reward and a representation of the state which is fed back into the agent. Incorporates other CC0 work:…",
+  "author": "Megajuice",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A Tutorial Introduction to Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2304.00803",
+   "summary": "In this paper, we present a brief survey of Reinforcement Learning (RL), with particular emphasis on Stochastic Approximation (SA) as a unifying theme. The scope of the paper includes Markov Reward Processes, Markov Decision Processes, Stochastic Approximation algorithms, and widely used algorithms such as Temporal Difference Learning and $Q$-learning.",
+   "published": "2023-04-03",
+   "authors": [
+    "Mathukumalli Vidyasagar"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Reinforcement Learning and Control as Probabilistic Inference: Tutorial and Review",
+   "url": "https://arxiv.org/abs/1805.00909",
+   "summary": "The framework of reinforcement learning or optimal control provides a mathematical formalization of intelligent decision making that is powerful and broadly applicable. While the general form of the reinforcement learning problem enables effective reasoning about uncertainty, the connection between reinforcement learning and inference in probabilistic models is not immediately obvious. However, such a connection has considerable value when it comes to algorithm design: formalizing a problem as probabilistic inference in principle allows us to bring to bear a wide array of approximate inference tools, extend the model in flexible and powerful ways, and reason about compositionality and…",
+   "published": "2018-05-02",
+   "authors": [
+    "Sergey Levine"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems",
+   "url": "https://arxiv.org/abs/2005.01643",
+   "summary": "In this tutorial article, we aim to provide the reader with the conceptual tools needed to get started on research on offline reinforcement learning algorithms: reinforcement learning algorithms that utilize previously collected data, without additional online data collection. Offline reinforcement learning algorithms hold tremendous promise for making it possible to turn large datasets into powerful decision making engines. Effective offline reinforcement learning methods would be able to extract policies with the maximum possible utility out of the available data, thereby allowing automation of a wide range of decision-making domains, from healthcare and education to robotics. However,…",
+   "published": "2020-05-04",
+   "authors": [
+    "Sergey Levine",
+    "Aviral Kumar",
+    "George Tucker",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Reinforcement learning",
+   "url": "https://en.wikipedia.org/wiki/Reinforcement_learning"
+  },
+  {
+   "title": "Wikimedia Commons: Reinforcement_learning_diagram.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Reinforcement_learning_diagram.svg"
+  },
+  {
+   "title": "A Tutorial Introduction to Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2304.00803"
+  },
+  {
+   "title": "Reinforcement Learning and Control as Probabilistic Inference: Tutorial and Review",
+   "url": "https://arxiv.org/abs/1805.00909"
+  },
+  {
+   "title": "Offline Reinforcement Learning: Tutorial, Review, and Perspectives on Open Problems",
+   "url": "https://arxiv.org/abs/2005.01643"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Reinforcement learning\" (revision 1388569630), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

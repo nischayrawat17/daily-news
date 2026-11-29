@@ -1,0 +1,89 @@
+{
+ "id": "quantum-superposition",
+ "title": "Quantum superposition",
+ "field": "quantum",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T11:38:04+00:00",
+ "tldr": "Quantum superposition is a fundamental principle of quantum mechanics that states that linear combinations of solutions to the Schrödinger equation are also solutions of the Schrödinger equation. This follows from the fact that the Schrödinger equation is a linear differential equation in time and position.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "More precisely, the state of a system is given by a linear combination of all the eigenfunctions of the Schrödinger equation governing that system. An example is a qubit used in quantum information processing. A qubit state is most generally a superposition of the basis states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi mathvariant=\"normal\">Ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><msub><mi>c</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><msub><mi>c</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi mathvariant=\"normal\">Ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> is the quantum state of the qubit, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> denote particular solutions to the Schrödinger equation in Dirac notation weighted by the two probability amplitudes <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> that both are complex numbers. Here <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> corresponds to the classical 0 bit, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> to the classical 1 bit. The probabilities of measuring the system in the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> state are given by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>c</mi><mrow><mn>0</mn></mrow></msub><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>c</mi><mrow><mn>1</mn></mrow></msub><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math> respectively (see the Born rule). Before the measurement occurs the qubit is in a superposition of both states.\n\n### Wave postulate\n\nThe theory of quantum mechanics postulates that a wave equation completely describes the state of a quantum system at all times. Furthermore, this differential equation is restricted to be linear and homogeneous. These conditions mean that for any two solutions of the wave equation, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi mathvariant=\"normal\">Ψ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi mathvariant=\"normal\">Ψ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, a linear combination of those solutions also solve the wave equation: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ψ</mi><mo stretchy=\"false\">=</mo><msub><mi>c</mi><mrow><mn>1</mn></mrow></msub><msub><mi mathvariant=\"normal\">Ψ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>c</mi><mrow><mn>2</mn></mrow></msub><msub><mi mathvariant=\"normal\">Ψ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> for arbitrary complex coefficients <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>. If the wave equation has more than two solutions, combinations of all such solutions are again valid solutions.\n\n### Transformation\n\nThe quantum wave equation can be solved using functions of position, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ψ</mi><mo stretchy=\"false\">(</mo><mover><mi>r</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, or using functions of momentum, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Φ</mi><mo stretchy=\"false\">(</mo><mover><mi>p</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and consequently the superposition of momentum functions are also solutions: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Φ</mi><mo stretchy=\"false\">(</mo><mover><mi>p</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>d</mi><mrow><mn>1</mn></mrow></msub><msub><mi mathvariant=\"normal\">Φ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">(</mo><mover><mi>p</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>d</mi><mrow><mn>2</mn></mrow></msub><msub><mi mathvariant=\"normal\">Φ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">(</mo><mover><mi>p</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">)</mo></mstyle></mrow></math> The position and momentum solutions are related by a linear transformation, a Fourier transformation. This transformation is itself a quantum superposition and every position wave function can be represented as a superposition of momentum wave functions and vice versa. These superpositions involve an infinite number of component waves.\n\n### Generalization to basis states\n\nOther transformations express a quantum solution as a superposition of eigenvectors, each corresponding to a possible result of a measurement on the quantum system. An eigenvector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ψ</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> for a mathematical operator, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math>, has the equation <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover><msub><mi>ψ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>λ</mi><mrow><mi>i</mi></mrow></msub><msub><mi>ψ</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>λ</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> is one possible measured quantum value for the observable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math>. A superposition of these eigenvectors can represent any solution: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ψ</mi><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>n</mi></mrow></munder><msub><mi>a</mi><mrow><mi>i</mi></mrow></msub><msub><mi>ψ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math> The states like <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ψ</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> are called basis states.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Qubit",
+  "Bra–ket notation",
+  "Density matrix"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum superposition?",
+   "back": "Quantum superposition is a fundamental principle of quantum mechanics that states that linear combinations of solutions to the Schrödinger equation are also solutions of the Schrödinger equation. This follows from the fact that the Schrödinger equation is a linear differential equation in time and position."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Macroscopicity of quantum superposition",
+   "url": "https://arxiv.org/abs/2506.14458",
+   "summary": "In this paper, we define a universal measure of macroscopicity $β$ in the form of, ({\\em experimentally observed coherence time})/({\\em characteristic time required to repeatably distinguish the components of a quantum superposition state}), to divide the quantum/classical (Q-C) boundary. The analysis shows that, for a matter-wave interferometer, covering systems from electron to macromolecular, the measure of its macroscopicity is expressed by $β=pθd/8\\hbar$, and it consistently yields $β<1$ by investigating the coherence data reported in the literature. The result implies that limited advancement has been made toward exploring the Q-C boundary in such experiments. Additionally, for a…",
+   "published": "2025-06-17",
+   "authors": [
+    "Xiao-Fu Peng"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Relativity of quantum superpositions",
+   "url": "https://arxiv.org/abs/1809.04999",
+   "summary": "In modern physics only relative quantities are considered to have physical significance. For example, position assigned to a system depends on the choice of coordinates, and only relative distances between different systems have physical relevance. On the other hand, in quantum theory the scenario where one system, A, is localised around certain position while another system B is in a spatial superposition is considered to be physically different from the scenario where A is in a superposition, while B is localised. Different physical effects are anticipated in the two scenarios especially when the two systems have widely different masses. Here we show that for any superposed amplitudes…",
+   "published": "2018-09-13",
+   "authors": [
+    "Magdalena Zych",
+    "Fabio Costa",
+    "Timothy C. Ralph"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Superposition of Two Temperatures",
+   "url": "https://arxiv.org/abs/2112.10701",
+   "summary": "In the classical world, temperature is a measure of how hot or cold a physical object is. We never find a physical system which can be both hot and cold at the same time. Here, we show that for a quantum system, it is possible to have superposition of two temperatures which can lead to a situation that it can be found both in hot and cold state. We propose a physical mechanism for how to create a quantum state which is superposition of two temperatures. Furthermore, we define an operator for the inverse temperature and show that the thermal state is, in fact, an eigenstate of this operator. The quantum state which represents superposition of two temperatures is not an eigenstate of the…",
+   "published": "2021-12-20",
+   "authors": [
+    "Arun Kumar Pati",
+    "Avijit Misra"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum superposition",
+   "url": "https://en.wikipedia.org/wiki/Quantum_superposition"
+  },
+  {
+   "title": "Macroscopicity of quantum superposition",
+   "url": "https://arxiv.org/abs/2506.14458"
+  },
+  {
+   "title": "Relativity of quantum superpositions",
+   "url": "https://arxiv.org/abs/1809.04999"
+  },
+  {
+   "title": "Quantum Superposition of Two Temperatures",
+   "url": "https://arxiv.org/abs/2112.10701"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum superposition\" (revision 1383426501), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_superposition",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

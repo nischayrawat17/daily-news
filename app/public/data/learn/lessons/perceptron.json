@@ -1,0 +1,96 @@
+{
+ "id": "perceptron",
+ "title": "Perceptron",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [
+  "history"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-29T11:39:16+00:00",
+ "tldr": "In machine learning, the perceptron is an algorithm for supervised learning of binary classifiers. A binary classifier is a function that can decide whether or not an input, represented by a vector of numbers, belongs to some specific class.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is a type of linear classifier, i.e. a classification algorithm that makes its predictions based on a linear predictor function combining a set of weights with the feature vector.\n\n### Definition\n\nIn the modern sense, the perceptron is an algorithm for learning a binary classifier called a threshold function: a function that maps its input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math> (a real-valued vector) to an output value <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> (a single binary value):\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>h</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐰</mi></mrow><mo stretchy=\"false\">⋅</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">+</mo><mi>b</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math> is the Heaviside step-function (where an input of <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math> outputs 1; otherwise 0 is the output ), <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐰</mi></mrow></mstyle></mrow></math> is a vector of real-valued weights, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐰</mi></mrow><mo stretchy=\"false\">⋅</mo><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math> is the dot product <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msubsup><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></msubsup><msub><mi>w</mi><mrow><mi>i</mi></mrow></msub><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>, where m is the number of inputs to the perceptron, and b is the *bias*. The bias shifts the decision boundary away from the origin and does not depend on any input value.\n\n### Power of representation\n\nInformation theory. From an information theory point of view, a single perceptron with *K* inputs has a capacity of *2K* bits of information. This result is due to Thomas Cover.\n\nSpecifically let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">(</mo><mi>N</mi><mo>,</mo><mi>K</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> be the number of ways to linearly separate *N* points in *K* dimensions, then<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">(</mo><mi>N</mi><mo>,</mo><mi>K</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><mtable displaystyle=\"true\"><mtr><mtd><msup><mn>2</mn><mrow><mi>N</mi></mrow></msup></mtd><mtd><mi>K</mi><mo stretchy=\"false\">≥</mo><mi>N</mi></mtd></mtr><mtr><mtd><mn>2</mn><msubsup><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>K</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msubsup><mrow><mo>(</mo><mtable displaystyle=\"true\"><mtr><mtd><mi>N</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mtd></mtr><mtr><mtd><mi>k</mi></mtd></mtr></mtable><mo>)</mo></mrow></mtd><mtd><mi>K</mi><mo>&lt;</mo><mi>N</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow></mstyle></mrow></math>When *K* is large, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">(</mo><mi>N</mi><mo>,</mo><mi>K</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><msup><mn>2</mn><mrow><mi>N</mi></mrow></msup></mstyle></mrow></math> is very close to one when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">≤</mo><mn>2</mn><mi>K</mi></mstyle></mrow></math>, but very close to zero when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo>&gt;</mo><mn>2</mn><mi>K</mi></mstyle></mrow></math>. In words, one perceptron unit can almost certainly memorize a random assignment of binary labels on N points when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">≤</mo><mn>2</mn><mi>K</mi></mstyle></mrow></math>, but almost certainly not when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo>&gt;</mo><mn>2</mn><mi>K</mi></mstyle></mrow></math>.\n\nBoolean function. When operating on only binary inputs, a perceptron is called a linearly separable Boolean function, or threshold Boolean function. The sequence of numbers of threshold Boolean functions on n inputs is OEIS A000609.\n\n### Learning algorithm for a single-layer perceptron\n\nBelow is an example of a learning algorithm for a single-layer perceptron with a single output unit. For a single-layer perceptron with multiple output units, since the weights of one output unit are completely separate from all the others', the same algorithm can be run for each output unit.\n\nFor multilayer perceptrons, where a hidden layer exists, more sophisticated algorithms such as backpropagation must be used. If the activation function or the underlying process being modeled by the perceptron is nonlinear, alternative learning algorithms such as the delta rule can be used as long as the activation function is differentiable. Nonetheless, the learning algorithm described in the steps below will often work, even for multilayer perceptrons with nonlinear activation functions.",
+ "history": "The artificial neuron and artificial neural network were invented in 1943 by Warren McCulloch and Walter Pitts in their seminal paper \"A Logical Calculus of the Ideas Immanent in Nervous Activity\".\n\nIn 1957, Frank Rosenblatt was at the Cornell Aeronautical Laboratory. He simulated the perceptron on an IBM 704. Being more interested in hardware implementations, he obtained funding by the Information Systems Branch of the United States Office of Naval Research and the Rome Air Development Center, to build a custom-made analog computer, the Mark I Perceptron. Rosenblatt's team assembled and tested it at the Cornell Aeronautical Laboratory (CAL) in Buffalo, NY, USA between June 1959 and December 14, 1959. Its first public demonstration took place on 23 June 1960.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Perceptron?",
+   "back": "In machine learning, the perceptron is an algorithm for supervised learning of binary classifiers. A binary classifier is a function that can decide whether or not an input, represented by a vector of numbers, belongs to some specific class."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Applications of Artificial Neural Networks in Microorganism Image Analysis: A Comprehensive Review from Conventional Multilayer Perceptron to Popular Convolutional Neural Network and Potential Visual Transformer",
+   "url": "https://arxiv.org/abs/2108.00358",
+   "summary": "Microorganisms are widely distributed in the human daily living environment. They play an essential role in environmental pollution control, disease prevention and treatment, and food and drug production. The analysis of microorganisms is essential for making full use of different microorganisms. The conventional analysis methods are laborious and time-consuming. Therefore, the automatic image analysis based on artificial neural networks is introduced to optimize it. However, the automatic microorganism image analysis faces many challenges, such as the requirement of a robust algorithm caused by various application occasions, insignificant features and easy under-segmentation caused by the…",
+   "published": "2021-08-01",
+   "authors": [
+    "Jinghua Zhang",
+    "Chen Li",
+    "Yimin Yin",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The Strategic Perceptron",
+   "url": "https://arxiv.org/abs/2008.01710",
+   "summary": "The classical Perceptron algorithm provides a simple and elegant procedure for learning a linear classifier. In each step, the algorithm observes the sample's position and label and updates the current predictor accordingly if it makes a mistake. However, in presence of strategic agents that desire to be classified as positive and that are able to modify their position by a limited amount, the classifier may not be able to observe the true position of agents but rather a position where the agent pretends to be. Unlike the original setting with perfect knowledge of positions, in this situation the Perceptron algorithm fails to achieve its guarantees, and we illustrate examples with the…",
+   "published": "2020-08-04",
+   "authors": [
+    "Saba Ahmadi",
+    "Hedyeh Beyhaghi",
+    "Avrim Blum",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "More Consideration for the Perceptron",
+   "url": "https://arxiv.org/abs/2409.13854",
+   "summary": "In this paper, we introduce the gated perceptron, an enhancement of the conventional perceptron, which incorporates an additional input computed as the product of the existing inputs. This allows the perceptron to capture non-linear interactions between features, significantly improving its ability to classify and regress on complex datasets. We explore its application in both linear and non-linear regression tasks using the Iris dataset, as well as binary and multi-class classification problems, including the PIMA Indian dataset and Breast Cancer Wisconsin dataset. Our results demonstrate that the gated perceptron can generate more distinct decision regions compared to traditional…",
+   "published": "2024-09-20",
+   "authors": [
+    "Slimane Larabi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Perceptron",
+   "url": "https://en.wikipedia.org/wiki/Perceptron"
+  },
+  {
+   "title": "Applications of Artificial Neural Networks in Microorganism Image Analysis: A Comprehensive Review from Conventional Multilayer Perceptron to Popular Convolutional Neural Network and Potential Visual Transformer",
+   "url": "https://arxiv.org/abs/2108.00358"
+  },
+  {
+   "title": "The Strategic Perceptron",
+   "url": "https://arxiv.org/abs/2008.01710"
+  },
+  {
+   "title": "More Consideration for the Perceptron",
+   "url": "https://arxiv.org/abs/2409.13854"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Perceptron\" (revision 1387461587), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Perceptron",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

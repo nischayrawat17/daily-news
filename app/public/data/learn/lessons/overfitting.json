@@ -1,0 +1,103 @@
+{
+ "id": "overfitting",
+ "title": "Overfitting",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T11:39:04+00:00",
+ "tldr": "In mathematical modeling, overfitting is the production of an analysis that corresponds too closely or exactly to a particular set of data and may therefore fail to fit to additional data or predict future observations reliably. An overfitted model is a mathematical model that contains more parameters than can be justified by the data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In the special case of a model that consists of a polynomial function, these parameters represent the degree of a polynomial. The essence of overfitting is to unknowingly extract some of the residual variation (i.e., noise) as if that variation represents the underlying model structure. Underfitting occurs when a mathematical model cannot adequately capture the underlying structure of the data. An under-fitted model is a model that is missing some parameters or terms that would appear in a correctly specified model. Underfitting would occur, for example, when fitting a linear model to nonlinear data. Such a model will tend to have poor predictive performance. The possibility of over-fitting exists when the criterion used for selecting the model is not the same as the criterion used to judge the suitability of a model.\n\n### Statistical inference\n\nIn statistics, an inference is drawn from a statistical model, which has been selected via some procedure. Burnham &amp; Anderson, in their much-cited text on model selection, argue that to avoid overfitting, one should adhere to the \"Principle of Parsimony\". The authors also state the following.\n\nOverfitted models ... are often free of bias in the parameter estimators, but have estimated (and actual) sampling variances that are needlessly large (the precision of the estimators is poor, relative to what could have been accomplished with a more parsimonious model). False treatment effects tend to be identified, and false variables are included with overfitted models. ... A best approximating model is achieved by properly balancing the errors of underfitting and overfitting.\n\n### Machine learning\n\nUsually, a learning algorithm is trained using some set of \"training data\": exemplary situations for which the desired output is known. The goal is that the algorithm will also perform well on predicting the output when fed \"validation data\" that was not encountered during its training.\n\nThe term overfitting has been used in machine learning at least since 1980's to describe models or procedures that violate Occam's razor, for example by including more adjustable parameters than are ultimately optimal, or by using a more complicated approach than is ultimately optimal. For an example where there are too many adjustable parameters, consider a dataset where training data for y can be adequately predicted by a linear function of two independent variables.\n\n### Underfitting\n\nUnderfitting is the inverse of overfitting, meaning that the statistical model or machine learning algorithm is too simplistic to accurately capture the patterns in the data. A sign of underfitting is that there is a high bias and low variance detected in the current model or algorithm used (the inverse of overfitting: low bias and high variance). This can be gathered from the Bias-variance tradeoff, which is the method of analyzing a model or algorithm for bias error, variance error, and irreducible error. With a high bias and low variance, the result of the model is that it will inaccurately represent the data points and thus insufficiently be able to predict future data results (see Generalization error).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Overfitting?",
+   "back": "In mathematical modeling, overfitting is the production of an analysis that corresponds too closely or exactly to a particular set of data and may therefore fail to fit to additional data or predict future observations reliably. An overfitted model is a mathematical model that contains more parameters than can be justified by the data."
+  }
+ ],
+ "figure": {
+  "file": "Overfitting.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Overfitting.svg/960px-Overfitting.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Overfitting.svg",
+  "description": "diagram showing overfitting of a classifier",
+  "author": "Chabacano",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "The Theory Behind Overfitting, Cross Validation, Regularization, Bagging, and Boosting: Tutorial",
+   "url": "https://arxiv.org/abs/1905.12787",
+   "summary": "In this tutorial paper, we first define mean squared error, variance, covariance, and bias of both random variables and classification/predictor models. Then, we formulate the true and generalization errors of the model for both training and validation/test instances where we make use of the Stein's Unbiased Risk Estimator (SURE). We define overfitting, underfitting, and generalization using the obtained true and generalization errors. We introduce cross validation and two well-known examples which are $K$-fold and leave-one-out cross validations. We briefly introduce generalized cross validation and then move on to regularization where we use the SURE again. We work on both $\\ell_2$ and…",
+   "published": "2019-05-28",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Mark Crowley"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Avoiding Overfitting: A Survey on Regularization Methods for Convolutional Neural Networks",
+   "url": "https://arxiv.org/abs/2201.03299",
+   "summary": "Several image processing tasks, such as image classification and object detection, have been significantly improved using Convolutional Neural Networks (CNN). Like ResNet and EfficientNet, many architectures have achieved outstanding results in at least one dataset by the time of their creation. A critical factor in training concerns the network's regularization, which prevents the structure from overfitting. This work analyzes several regularization methods developed in the last few years, showing significant improvements for different CNN models. The works are classified into three main areas: the first one is called \"data augmentation\", where all the techniques focus on performing…",
+   "published": "2022-01-10",
+   "authors": [
+    "Claudio Filipi Gonçalves dos Santos",
+    "João Paulo Papa"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantifying Overfitting: Introducing the Overfitting Index",
+   "url": "https://arxiv.org/abs/2308.08682",
+   "summary": "In the rapidly evolving domain of machine learning, ensuring model generalizability remains a quintessential challenge. Overfitting, where a model exhibits superior performance on training data but falters on unseen data, is a recurrent concern. This paper introduces the Overfitting Index (OI), a novel metric devised to quantitatively assess a model's tendency to overfit. Through extensive experiments on the Breast Ultrasound Images Dataset (BUS) and the MNIST dataset using architectures such as MobileNet, U-Net, ResNet, Darknet, and ViT-32, we illustrate the utility and discernment of the OI. Our results underscore the variable overfitting behaviors across architectures and highlight the…",
+   "published": "2023-08-16",
+   "authors": [
+    "Sanad Aburass"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Overfitting",
+   "url": "https://en.wikipedia.org/wiki/Overfitting"
+  },
+  {
+   "title": "Wikimedia Commons: Overfitting.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Overfitting.svg"
+  },
+  {
+   "title": "The Theory Behind Overfitting, Cross Validation, Regularization, Bagging, and Boosting: Tutorial",
+   "url": "https://arxiv.org/abs/1905.12787"
+  },
+  {
+   "title": "Avoiding Overfitting: A Survey on Regularization Methods for Convolutional Neural Networks",
+   "url": "https://arxiv.org/abs/2201.03299"
+  },
+  {
+   "title": "Quantifying Overfitting: Introducing the Overfitting Index",
+   "url": "https://arxiv.org/abs/2308.08682"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Overfitting\" (revision 1374396766), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Overfitting",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

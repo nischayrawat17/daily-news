@@ -1,0 +1,105 @@
+{
+ "id": "robot-operating-system",
+ "title": "Robot Operating System",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T11:39:11+00:00",
+ "tldr": "Robot Operating System (ROS or ros) is an open-source robotics middleware suite. Although ROS is not an operating system (OS) but a set of software frameworks for robot software development, it provides services designed for a heterogeneous computer cluster such as hardware abstraction, low-level device control, implementation of commonly used functionality, message-passing between processes, and package management.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Running sets of ROS-based processes are represented in a graph architecture where processing takes place in nodes that may receive, post, and multiplex sensor data, control, state, planning, actuator, and other messages.\n\n### Overview\n\nDespite the importance of reactivity and low latency in robot control, ROS is not a real-time operating system (RTOS). However, it is possible to integrate ROS with real-time computing code. The lack of support for real-time systems has been addressed in the creation of ROS 2, a major revision of the ROS API which will take advantage of modern libraries and technologies for core ROS functions and add support for real-time code and embedded system hardware.\n\nSoftware in the ROS ecosystem can be separated into three groups:\n\n- language- and platform-independent tools used for building and distributing ROS-based software;\n- ROS client library implementations such as roscpp, rospy, and roslisp;\n- packages containing application-related code that uses one or more ROS client libraries.\n\n### Design\n\nPhilosophy. ROS was designed to be open source, intending that users would be able to choose the configuration of tools and libraries that interacted with the core of ROS so that users could shift their software stacks to fit their robot and application area. As such, there is very little which is core to ROS, beyond the general structure within which programs must exist and communicate. In one sense, ROS is the underlying plumbing behind nodes and message passing. However, in reality, ROS is not only plumbing, but a rich and mature set of tools, a wide-ranging set of robot-agnostic abilities provided by packages, and a greater ecosystem of additions to ROS.\n\nComputation graph model. ROS processes are represented as nodes in a graph structure, connected by edges called topics.\n\n### Tools\n\nROS's core functionality is augmented by a variety of tools that allow developers to visualize and record data, easily navigate the ROS package structures, and create scripts automating complex configuration and setup processes. The addition of these tools greatly increases the abilities of systems using ROS by simplifying and providing solutions to several common robotics development problems. These tools are provided in packages like any other algorithm, but rather than providing implementations of hardware drivers or algorithms for various robotic tasks, these packages provide task and robot-agnostic tools that come with the core of most modern ROS installations.\n\nrviz. rviz (Robot Visualization tool) is a three-dimensional visualizer used to visualize robots, the environments they work in, and sensor data.",
+ "history": "Early days at Stanford (2007 and earlier). Sometime before 2007, the first pieces of what eventually would become ROS began coalescing at Stanford University. Eric Berger and Keenan Wyrobek, PhD students working in Kenneth Salisbury's The Robotics laboratory at Stanford, were leading the Personal Robotics Program. While working on robots to do manipulation tasks in human environments, the two students noticed that many of their colleagues were held back by the diverse nature of robotics: an excellent software developer might not have the hardware knowledge required, someone developing state of the art path planning might not know how to do the computer vision required. In an attempt to remedy this situation, the two students set out to make a baseline system that would provide a starting place for others in academia to build upon.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Android (robot)",
+  "Computer vision",
+  "Monte Carlo localization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robot Operating System?",
+   "back": "Robot Operating System (ROS or ros) is an open-source robotics middleware suite. Although ROS is not an operating system (OS) but a set of software frameworks for robot software development, it provides services designed for a heterogeneous computer cluster such as hardware abstraction, low-level device control, implementation of commonly used functionality, message-passing between processes, and package management."
+  }
+ ],
+ "figure": {
+  "file": "Cart_pushing_rviz_holonomic.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cart_pushing_rviz_holonomic.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cart_pushing_rviz_holonomic.jpg",
+  "description": "Simulation in RVIZ",
+  "author": "Open Source Robotics Foundation",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A RoboStack Tutorial: Using the Robot Operating System Alongside the Conda and Jupyter Data Science Ecosystems",
+   "url": "https://arxiv.org/abs/2104.12910",
+   "summary": "We argue that it is beneficial to tightly couple the widely-used Robot Operating System with Conda, a cross-platform, language-agnostic package manager, and Jupyter, a web-based interactive computational environment affording scientific computing. We provide new ROS packages for Conda, enabling the installation of ROS alongside data-science and machine-learning packages with ease. Multiple ROS versions (currently ROS1 Melodic and Noetic, as well as ROS2 Foxy and Galactic) can run simultaneously on one machine, with pre-compiled binaries available for Linux, Windows and OSX, and the ARM architecture (e.g. the Raspberry Pi and the new Apple Silicon). To deal with the large size of the ROS…",
+   "published": "2021-04-26",
+   "authors": [
+    "Tobias Fischer",
+    "Wolf Vollprecht",
+    "Silvio Traversaro",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "From the Desks of ROS Maintainers: A Survey of Modern & Capable Mobile Robotics Algorithms in the Robot Operating System 2",
+   "url": "https://arxiv.org/abs/2307.15236",
+   "summary": "The Robot Operating System 2 (ROS 2) is rapidly impacting the intelligent machines sector -- on space missions, large agriculture equipment, multi-robot fleets, and more. Its success derives from its focused design and improved capabilities targeting product-grade and modern robotic systems. Following ROS 2's example, the mobile robotics ecosystem has been fully redesigned based on the transformed needs of modern robots and is experiencing active development not seen since its inception. This paper comes from the desks of the key ROS Navigation maintainers to review and analyze the state of the art of robotics navigation in ROS 2. This includes new systems without parallel in ROS 1 or other…",
+   "published": "2023-07-28",
+   "authors": [
+    "Steve Macenski",
+    "Tom Moore",
+    "David Lu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Software Quality Assessment for Robot Operating System",
+   "url": "https://arxiv.org/abs/2012.07196",
+   "summary": "Robot Operating System (ROS) is widely used in academia and industry, and importantly is leveraged in safety-critical robotic systems. The quality of ROS software can affect the safety and security properties of robotics systems; therefore, reliability and quality are imperative to guarantee. Source code static analysis is a key approach to formally perform software verification. We address two concerns in this paper: (1) conducting a systematic literature review study to provide a complete picture of the existing methods that analyze different aspects of ROS software, (2) performing empirical study to evaluate software properties that can influence the functionality of ROS. We leverage…",
+   "published": "2020-12-14",
+   "authors": [
+    "Mohannad Alhanahnah"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robot Operating System",
+   "url": "https://en.wikipedia.org/wiki/Robot_Operating_System"
+  },
+  {
+   "title": "Wikimedia Commons: Cart_pushing_rviz_holonomic.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cart_pushing_rviz_holonomic.jpg"
+  },
+  {
+   "title": "A RoboStack Tutorial: Using the Robot Operating System Alongside the Conda and Jupyter Data Science Ecosystems",
+   "url": "https://arxiv.org/abs/2104.12910"
+  },
+  {
+   "title": "From the Desks of ROS Maintainers: A Survey of Modern & Capable Mobile Robotics Algorithms in the Robot Operating System 2",
+   "url": "https://arxiv.org/abs/2307.15236"
+  },
+  {
+   "title": "Software Quality Assessment for Robot Operating System",
+   "url": "https://arxiv.org/abs/2012.07196"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robot Operating System\" (revision 1388558977), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robot_Operating_System",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
