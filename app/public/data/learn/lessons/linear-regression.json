@@ -1,0 +1,106 @@
+{
+ "id": "linear-regression",
+ "title": "Linear regression",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T20:03:02+00:00",
+ "tldr": "In statistics, linear regression is a model that estimates the relationship between a scalar response (dependent variable) and one or more explanatory variables (*regressor* or independent variable) related via a linear combination. A linear model with exactly one explanatory variable is a *simple linear regression*; a model with two or more explanatory variables is a *multiple linear regression*.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In linear regression, the relationships are modeled using linear predictor functions whose unknown model parameters are estimated from the data. Most commonly, the conditional mean of the response given the values of the explanatory variables (or predictors) is assumed to be an affine function of those values; less commonly, the conditional median or some other quantile is used. Like all forms of regression analysis, linear regression focuses on the conditional probability distribution of the response given the values of the predictors, rather than on the joint probability distribution of all of these variables, which is the domain of multivariate analysis. A generalization of linear regression is found in nonlinear regression.\n\n### Simple and multiple linear regression\n\nThe simplest case of a single scalar predictor variable *x* and a single scalar response variable *y* is known as *simple linear regression*. The extension to multiple and/or vector-valued predictor variables (denoted with a capital *X*) is known as *multiple linear regression*.\n\nAssumptions. When estimating the parameters of linear regression models with standard estimation techniques such as ordinary least squares, it is necessary to make a number of assumptions about the predictor variables, the response variable and their relationship, to get estimators that are unbiased in finite sample. Numerous extensions have been developed that allow each of these assumptions to be relaxed (reduced to a weaker form), and in some cases eliminated entirely.\n\n### Estimation methods\n\nA large number of procedures have been developed for parameter estimation and inference in linear regression. These methods differ in computational simplicity of algorithms, presence of a closed-form solution, robustness with respect to heavy-tailed distributions, and theoretical assumptions needed to validate desirable statistical properties such as consistency and asymptotic efficiency.\n\nSome of the more common estimation techniques for linear regression are summarized below.\n\nLeast-squares estimation and related techniques. Assuming that the independent variables are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><msubsup><mi>x</mi><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup><mo>,</mo><msubsup><mi>x</mi><mrow><mn>2</mn></mrow><mrow><mi>i</mi></mrow></msubsup><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msubsup><mi>x</mi><mrow><mi>m</mi></mrow><mrow><mi>i</mi></mrow></msubsup><mo>]</mo></mrow></mstyle></mrow></math> and the model's parameters are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>β</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><msub><mi>β</mi><mrow><mn>0</mn></mrow></msub><mo>,</mo><msub><mi>β</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>β</mi><mrow><mi>m</mi></mrow></msub><mo>]</mo></mrow></mstyle></mrow></math>, then the model's prediction would be\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">≈</mo><msub><mi>β</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><msub><mi>β</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">×</mo><msubsup><mi>x</mi><mrow><mi>j</mi></mrow><mrow><mi>i</mi></mrow></msubsup></mstyle></mrow></math>.\n\nIf <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">→</mo></mover></mstyle></mrow></math> is extended to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mn>1</mn><mo>,</mo><msubsup><mi>x</mi><mrow><mn>1</mn></mrow><mrow><mi>i</mi></mrow></msubsup><mo>,</mo><msubsup><mi>x</mi><mrow><mn>2</mn></mrow><mrow><mi>i</mi></mrow></msubsup><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msubsup><mi>x</mi><mrow><mi>m</mi></mrow><mrow><mi>i</mi></mrow></msubsup><mo>]</mo></mrow></mstyle></mrow></math> then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> would become a dot product of the parameter and the independent vectors, i.e.\n\n### Extensions\n\nNumerous extensions of linear regression have been developed, which allow some or all of the assumptions underlying the basic model to be relaxed.\n\nGeneral linear models. The general linear model considers the situation when the response variable is not a scalar (for each observation) but a vector, y***i*. Conditional linearity of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">∣</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msubsup><mrow><mi>𝐱</mi></mrow><mrow><mi>i</mi></mrow><mrow><mrow><mi>𝖳</mi></mrow></mrow></msubsup><mi>B</mi></mstyle></mrow></math> is still assumed, with a matrix *B* replacing the vector ***β*** of the classical linear regression model. Multivariate analogues of ordinary least squares (OLS) and generalized least squares (GLS) have been developed. \"General linear models\" are also called \"multivariate linear models\". These are not the same as multivariable linear models (also called \"multiple linear models\").\n\nHeteroscedastic models. Various models have been created that allow for heteroscedasticity, i.e.",
+ "history": "Isaac Newton is credited with inventing \"a certain technique known today as *linear regression analysis*\" in his work on equinoxes in 1700, and wrote down the first of the two normal equations of the ordinary least squares method. The Least squares linear regression, as a means of finding a good rough linear fit to a set of points was performed by Legendre (1805) and Gauss (1809) for the prediction of planetary movement. Quetelet was responsible for making the procedure well-known and for using it extensively in the social sciences.",
+ "researcher_talk": null,
+ "real_world": "Linear regression is widely used in biological, behavioral and social sciences to describe possible relationships between variables. It ranks as one of the most important tools used in these disciplines.\n\nTrend line. A trend line represents a trend, the long-term movement in time series data after other components have been accounted for. It tells whether a particular data set (say GDP, oil prices or stock prices) have increased or decreased over the period of time. A trend line could simply be drawn by eye through a set of data points, but more properly their position and slope is calculated using statistical techniques like linear regression. Trend lines typically are straight lines, although some variations use higher degree polynomials depending on the degree of curvature desired in the line.\n\nTrend lines are sometimes used in business analytics to show changes in data over time.",
+ "connections": [
+  "Logistic regression",
+  "Probability distribution",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Linear regression?",
+   "back": "In statistics, linear regression is a model that estimates the relationship between a scalar response (dependent variable) and one or more explanatory variables (*regressor* or independent variable) related via a linear combination. A linear model with exactly one explanatory variable is a *simple linear regression*; a model with two or more explanatory variables is a *multiple linear regression*."
+  }
+ ],
+ "figure": {
+  "file": "Linear_least_squares_example2.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Linear_least_squares_example2.svg/960px-Linear_least_squares_example2.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Linear_least_squares_example2.svg",
+  "description": "Illustration of least squares fitting. The data (red dots) are at co-ordinates (1,6), (2,5), (3,7) and (4,10). A linear approximation is obtained using least-squares estimation (blue line). Created using python.",
+  "author": "Krishnavedala",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Neural Networks as Linear Regression: An Introduction for Statisticians",
+   "url": "https://arxiv.org/abs/2606.23601",
+   "summary": "Neural networks are a commonly used prediction tool in computer science and statistics. However, the barrier to entry of this interesting field remains high, particularly for classical statisticians trained in a frequentist perspective. In this letter, we demystify neural networks by describing networks that approximate a linear regression and describe common customizations that provide a foundation for further study.",
+   "published": "2026-06-22",
+   "authors": [
+    "Abigail Loe",
+    "Susan Murray",
+    "Zhenke Wu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Causal Strategic Linear Regression",
+   "url": "https://arxiv.org/abs/2002.10066",
+   "summary": "In many predictive decision-making scenarios, such as credit scoring and academic testing, a decision-maker must construct a model that accounts for agents' propensity to \"game\" the decision rule by changing their features so as to receive better decisions. Whereas the strategic classification literature has previously assumed that agents' outcomes are not causally affected by their features (and thus that strategic agents' goal is deceiving the decision-maker), we join concurrent work in modeling agents' outcomes as a function of their changeable attributes. As our main contribution, we provide efficient algorithms for learning decision rules that optimize three distinct decision-maker…",
+   "published": "2020-02-24",
+   "authors": [
+    "Yonadav Shavit",
+    "Benjamin Edelman",
+    "Brian Axelrod"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Conditional Linear Regression",
+   "url": "https://arxiv.org/abs/1806.02326",
+   "summary": "Work in machine learning and statistics commonly focuses on building models that capture the vast majority of data, possibly ignoring a segment of the population as outliers. However, there does not often exist a good model on the whole dataset, so we seek to find a small subset where there exists a useful model. We are interested in finding a linear rule capable of achieving more accurate predictions for just a segment of the population. We give an efficient algorithm with theoretical analysis for the conditional linear regression task, which is the joint task of identifying a significant segment of the population, described by a k-DNF, along with its linear regression fit.",
+   "published": "2018-06-06",
+   "authors": [
+    "Diego Calderon",
+    "Brendan Juba",
+    "Sirui Li",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Linear regression",
+   "url": "https://en.wikipedia.org/wiki/Linear_regression"
+  },
+  {
+   "title": "Wikimedia Commons: Linear_least_squares_example2.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Linear_least_squares_example2.svg"
+  },
+  {
+   "title": "Neural Networks as Linear Regression: An Introduction for Statisticians",
+   "url": "https://arxiv.org/abs/2606.23601"
+  },
+  {
+   "title": "Causal Strategic Linear Regression",
+   "url": "https://arxiv.org/abs/2002.10066"
+  },
+  {
+   "title": "Conditional Linear Regression",
+   "url": "https://arxiv.org/abs/1806.02326"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Linear regression\" (revision 1386889287), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Linear_regression",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

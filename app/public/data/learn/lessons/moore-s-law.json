@@ -1,0 +1,106 @@
+{
+ "id": "moore-s-law",
+ "title": "Moore's law",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [
+  "history"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-29T20:02:08+00:00",
+ "tldr": "Moore's law is the observation that the number of transistors in an integrated circuit (IC) doubles about every two years, with minimal increase in cost. Despite the name, Moore's law describes an empirical relationship, not a scientific law.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This type of observation, an experience curve effect, quantifies efficiency gains from learned experience in production. The observation is named after Gordon Moore, the co-founder of Fairchild Semiconductor and Intel and former Chief Executive Officer of the latter, who in 1965 noted that the number of components per integrated circuit had been doubling every year, and projected that this rate of growth would continue for at least another decade. In 1975, looking forward to the next decade, he revised the forecast to doubling every two years, a compound annual growth rate (CAGR) of 41%. Moore's empirical evidence did not imply that the historical trend would continue; nevertheless, his prediction has held since 1975 and has since become known as a *law*. Moore's prediction has been used in the semiconductor industry to guide long-term planning and to set targets for research and development (R&amp;D).\n\n### Major enabling factors\n\nNumerous innovations by scientists and engineers have sustained Moore's law since the beginning of the IC era. Some of the key innovations are listed below, as examples of breakthroughs that have advanced integrated circuit and semiconductor device fabrication technology, allowing transistor counts to grow by more than seven orders of magnitude in less than five decades.\n\n- Integrated circuit (IC): The *raison d'être* for Moore's law. The germanium hybrid IC was invented by Jack Kilby at Texas Instruments in 1958, followed by the invention of the silicon monolithic IC chip by Robert Noyce at Fairchild Semiconductor in 1959.\n- Complementary metal–oxide–semiconductor (CMOS): The CMOS process was invented by Chih-Tang Sah and Frank Wanlass at Fairchild Semiconductor in 1963.\n\n### Forecasts and roadmaps\n\nIn April 2005, Gordon Moore stated in an interview that the projection cannot be sustained indefinitely: \"It can't continue forever. The nature of exponentials is that you push them out and eventually disaster happens.\" He also noted that transistors eventually would reach the limits of miniaturization at atomic levels:\n\nIn terms of size [of transistors] you can see that we're approaching the size of atoms which is a fundamental barrier, but it'll be two or three generations before we get that far—but that's as far out as we've ever been able to see. We have another 10 to 20 years before we reach a fundamental limit. By then they'll be able to make bigger chips and have transistor budgets in the billions.\n\n### Consequences\n\nDigital electronics have contributed to world economic growth in the late twentieth and early twenty-first centuries. The primary driving force of economic growth is the growth of productivity, which Moore's law factors into. Moore (1995) expected that \"the rate of technological progress is going to be controlled from financial realities\". The reverse could and did occur around the late 1990s, however, with economists reporting that \"Productivity growth is the key economic indicator of innovation.\" Moore's law describes a driving force of technological and social change, productivity, and economic growth.\n\nAn acceleration in the rate of semiconductor progress contributed to a surge in U.S. productivity growth, which reached 3.4% per year in 1997–2004, outpacing the 1.6% per year during both 1972–1996 and 2005–2013.",
+ "history": "In 1959, Douglas Engelbart studied the projected downscaling of integrated circuit (IC) size, publishing his results in the article \"Microelectronics, and the Art of Similitude\". Engelbart presented his findings at the 1960 International Solid-State Circuits Conference, where Moore was present in the audience.\n\nIn 1965, Gordon Moore, who at the time was working as the director of research and development at Fairchild Semiconductor, was asked to contribute to the thirty-fifth-anniversary issue of *Electronics* magazine with a prediction on the future of the semiconductor components industry over the next ten years. His response was a brief article entitled \"Cramming more components onto integrated circuits\". Within his editorial, he speculated that by 1975 it would be possible to contain as many as 65000 components on a single quarter-square-inch (~ 1.6 cm2) semiconductor.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Integrated circuit",
+  "Semiconductor device fabrication",
+  "Automation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Moore's law?",
+   "back": "Moore's law is the observation that the number of transistors in an integrated circuit (IC) doubles about every two years, with minimal increase in cost. Despite the name, Moore's law describes an empirical relationship, not a scientific law."
+  }
+ ],
+ "figure": {
+  "file": "Moore's_Law_Transistor_Count_1970-2020.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Moore%27s_Law_Transistor_Count_1970-2020.png/960px-Moore%27s_Law_Transistor_Count_1970-2020.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Moore%27s_Law_Transistor_Count_1970-2020.png",
+  "description": "A logarithmic graph showing the timeline of how transistor counts in microchips are almost doubling every two years from 1970 to 2020; Moore's law.",
+  "author": "Max Roser, Hannah Ritchie",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Moore's Law is dead, long live Moore's Law!",
+   "url": "https://arxiv.org/abs/2205.15011",
+   "summary": "Moore's Law has been used by semiconductor industry as predicative indicators of the industry and it has become a self-fulfilling prophecy. Now more people tend to agree that the original Moore's Law started to falter. This paper proposes a possible quantitative modification to Moore's Law. It can cover other derivative laws of Moore's Law as well. It intends to more accurately predict the roadmap of chip's performance and energy consumption.",
+   "published": "2022-05-27",
+   "authors": [
+    "Nick Zhang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Moore's Law in CLEAR Light",
+   "url": "https://arxiv.org/abs/1612.02898",
+   "summary": "The inability of Moore's Law and other figure-of-merits (FOMs) to accurately explain the technology development of the semiconductor industry demands a holistic merit to guide the industry. Here we introduce a FOM termed CLEAR that accurately postdicts technology developments since the 1940's until today, and predicts photonics as a logical extension to keep-up the pace of information-handling machines. We show that CLEAR (Capability-to-Latency-Energy-Amount-Resistance) is multi-hierarchical applying to the device, interconnect, and system level. Being a holistic FOM, we show that empirical trends such as Moore's Law and the Makimoto's wave are special cases of the universal CLEAR merit.…",
+   "published": "2016-12-09",
+   "authors": [
+    "Shuai Sun",
+    "Vikram K. Narayana",
+    "Tarek El-Ghazawi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Sustaining Moore's Law Through Inexactness",
+   "url": "https://arxiv.org/abs/1705.01497",
+   "summary": "Inexact computing aims to compute good solutions that require considerably less resource -- typically energy -- compared to computing exact solutions. While inexactness is motivated by concerns derived from technology scaling and Moore's law, there is no formal or foundational framework for reasoning about this novel approach to designing algorithms. In this work, we present a fundamental relationship between the quality of computing the value of a boolean function and the energy needed to compute it in a mathematically rigorous and general setting. On this basis, one can study the tradeoff between the quality of the solution to a problem and the amount of energy that is consumed. We…",
+   "published": "2017-05-03",
+   "authors": [
+    "John Augustine",
+    "Krishna Palem",
+    " Parishkrati"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Moore's law",
+   "url": "https://en.wikipedia.org/wiki/Moore%27s_law"
+  },
+  {
+   "title": "Wikimedia Commons: Moore's_Law_Transistor_Count_1970-2020.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Moore%27s_Law_Transistor_Count_1970-2020.png"
+  },
+  {
+   "title": "Moore's Law is dead, long live Moore's Law!",
+   "url": "https://arxiv.org/abs/2205.15011"
+  },
+  {
+   "title": "Moore's Law in CLEAR Light",
+   "url": "https://arxiv.org/abs/1612.02898"
+  },
+  {
+   "title": "Sustaining Moore's Law Through Inexactness",
+   "url": "https://arxiv.org/abs/1705.01497"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Moore's law\" (revision 1388243340), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Moore%27s_law",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

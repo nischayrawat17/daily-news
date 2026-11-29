@@ -1,0 +1,109 @@
+{
+ "id": "industrial-robot",
+ "title": "Industrial robot",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T20:02:14+00:00",
+ "tldr": "An industrial robot is a robot used for manufacturing. Industrial robots are automated, programmable and capable of movement on three or more axes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Typical applications of robots include welding, painting, assembly, disassembly, pick and place for printed circuit boards, packaging and labeling, palletizing, product inspection, and testing; all accomplished with high endurance, speed, and precision. They can assist in material handling. In the year 2024, an estimated 4,663,698 industrial robots were in operation worldwide according to the International Federation of Robotics (IFR).\n\n### Types and features\n\nThere are six types of industrial robots.\n\nArticulated robots. Articulated robots are the most common industrial robots. They look like a human arm, which is why they are also called robotic arm or manipulator arm. Their articulations with several degrees of freedom allow the articulated arms a wide range of movements.\n\nAutonomous robot. An autonomous robot is a robot that acts without recourse to human control. The first autonomous robots were known as Elmer and Elsie and constructed in the late 1940s by W. Grey Walter. They were the first robots that were programmed to \"think\" the way biological brains do, intended to have free will. Elmer and Elsie were often labeled as tortoises because of how they were shaped and the manner in which they moved.\n\n### Lower mobility parallel manipulators and concomitant motion\n\nA full parallel manipulator can move an object with up to 6 degrees of freedom (DoF), determined by 3 translation *3T* and 3 rotation *3R* coordinates for full *3T3R m*obility. However, when a manipulation task requires less than 6 DoF, the use of lower mobility manipulators, with fewer than 6 DoF, may bring advantages in terms of simpler architecture, easier control, faster motion and lower cost. For example, the 3 DoF Delta robot has lower *3T* mobility and has proven to be very successful for rapid pick-and-place translational positioning applications. The workspace of lower mobility manipulators may be decomposed into 'motion' and 'constraint' subspaces. For example, 3 position coordinates constitute the motion subspace of the 3 DoF Delta robot and the 3 orientation coordinates are in the constraint subspace.\n\n### Autonomy\n\nRobots exhibit varying degrees of autonomy. Some robots are programmed to faithfully carry out specific actions over and over again (repetitive actions) without variation and with a high degree of accuracy. These actions are determined by programmed routines that specify the direction, acceleration, velocity, deceleration, and distance of a series of coordinated motions.\n\nOther robots are much more flexible as to the orientation of the object on which they are operating or even the task that has to be performed on the object itself, which the robot may even need to identify. For example, for more precise guidance, robots often contain machine vision sub-systems acting as their visual sensors, linked to powerful computers or controllers.",
+ "history": "The earliest known industrial robot conforming to the ISO definition was completed by \"Bill\" Griffith P. Taylor in 1937 and published in *Meccano Magazine*, March 1938. The crane-like device was built almost entirely using Meccano parts, and powered by a single electric motor. Five axes of movement were possible, including *grab* and *grab rotation*. Automation was achieved using punched paper tape to energise solenoids, which would facilitate the movement of the crane's control levers. The robot could stack wooden blocks in pre-programmed patterns. The number of motor revolutions required for each desired movement was first plotted on graph paper. This information was then transferred to the paper tape, which was also driven by the robot's single motor. Chris Shute built a complete replica of the robot in 1997.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Geography of robotics",
+  "Laws of robotics",
+  "Adaptable robotics",
+  "BEAM robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Industrial robot?",
+   "back": "An industrial robot is a robot used for manufacturing. Industrial robots are automated, programmable and capable of movement on three or more axes."
+  }
+ ],
+ "figure": {
+  "file": "Automation_of_foundry_with_robot.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Automation_of_foundry_with_robot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Automation_of_foundry_with_robot.jpg",
+  "description": "Factory Automation with industrial robots for metal die casting in foundry industry, robotics in metal manufacturing",
+  "author": "KUKA Roboter GmbH, Bachmann",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Capability-based Frameworks for Industrial Robot Skills: a Survey",
+   "url": "https://arxiv.org/abs/2203.00538",
+   "summary": "The research community is puzzled with words like skill, action, atomic unit and others when describing robots' capabilities. However, for giving the possibility to integrate capabilities in industrial scenarios, a standardization of these descriptions is necessary. This work uses a structured review approach to identify commonalities and differences in the research community of robots' skill frameworks. Through this method, 210 papers were analyzed and three main results were obtained. First, the vast majority of authors agree on a taxonomy based on task, skill and primitive. Second, the most investigated robots' capabilities are pick and place. Third, industrial oriented applications…",
+   "published": "2022-03-01",
+   "authors": [
+    "Matteo Pantano",
+    "Thomas Eiband",
+    "Dongheui Lee"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Productive Multitasking for Industrial Robots",
+   "url": "https://arxiv.org/abs/2108.11471",
+   "summary": "The application of robotic solutions to small-batch production is challenging: economical constraints tend to dramatically limit the time for setting up new batches. Organizing robot tasks into modular software components, called skills, and allowing the assignment of multiple concurrent tasks to a single robot is potentially game-changing. However, due to cycle time constraints, it may be necessary for a skill to take over without waiting on another to terminate, and the available literature lacks a systematic approach in this case. In the present article, we fill the gap by (a) establishing the specifications of skills that can be sequenced with partial executions, (b) proposing an…",
+   "published": "2021-08-25",
+   "authors": [
+    "D. Wuthier",
+    "F. Rovida",
+    "M. Fumagalli",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Lubricant Temperature Observer for Gearboxes in Industrial Robots",
+   "url": "https://arxiv.org/abs/2610.23881",
+   "summary": "The position and path accuracy of industrial robots is strongly affected by temperature. In particular, temperature-dependent friction and altered hysteresis and transmission errors in the gearboxes are the main causes of these deviations. Since standard industrial robots lack temperature sensors, it is proposed to estimate the gearbox lubricant temperature using observer structures. It is planned to apply the proposed lubricant temperature observer to provide the input for temperature-dependent error compensation for gearboxes in industrial robots. First, a two-state heat transfer model describing the heat transfer from the lubricant through the gearbox housing to the environment is…",
+   "published": "2026-09-24",
+   "authors": [
+    "Christian J. E. Bauer",
+    "Markus Neher",
+    "Valentin Kamm",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Industrial robot",
+   "url": "https://en.wikipedia.org/wiki/Industrial_robot"
+  },
+  {
+   "title": "Wikimedia Commons: Automation_of_foundry_with_robot.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Automation_of_foundry_with_robot.jpg"
+  },
+  {
+   "title": "Capability-based Frameworks for Industrial Robot Skills: a Survey",
+   "url": "https://arxiv.org/abs/2203.00538"
+  },
+  {
+   "title": "Productive Multitasking for Industrial Robots",
+   "url": "https://arxiv.org/abs/2108.11471"
+  },
+  {
+   "title": "Lubricant Temperature Observer for Gearboxes in Industrial Robots",
+   "url": "https://arxiv.org/abs/2610.23881"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Industrial robot\" (revision 1388217466), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Industrial_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

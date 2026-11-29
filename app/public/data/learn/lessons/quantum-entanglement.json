@@ -1,0 +1,92 @@
+{
+ "id": "quantum-entanglement",
+ "title": "Quantum entanglement",
+ "field": "quantum",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T20:02:01+00:00",
+ "tldr": "Quantum entanglement is the phenomenon in which the quantum state of each particle in a group cannot be described independently of the state of the others, even when the particles are separated by a large distance. The topic of quantum entanglement is at the heart of the disparity between classical physics and quantum physics: entanglement is a primary feature of quantum mechanics not present in classical mechanics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Measurements of physical properties such as position, momentum, spin, and polarization performed on entangled particles can, in some cases, be found to be perfectly correlated. For example, if a pair of entangled particles is generated such that their total spin is known to be zero, and one particle is found to have clockwise spin on a first axis, then the spin of the other particle, measured on the same axis, is found to be counterclockwise. This behavior gives rise to seemingly paradoxical effects: any measurement of a particle's properties results in an apparent and irreversible wave function collapse of that particle and changes the original quantum state. With entangled particles, such measurements affect the entangled system as a whole.\n\n### Concept\n\nMeaning of entanglement. Just as energy is a resource that facilitates mechanical operations, entanglement is a resource that facilitates performing tasks that involve communication and computation. The mathematical definition of entanglement can be paraphrased as saying that maximal knowledge about the whole of a system does not imply maximal knowledge about the individual parts of that system. If the quantum state that describes a pair of particles is entangled, then the results of measurements upon one half of the pair can be strongly correlated with the results of measurements upon the other. However, entanglement is not the same as \"correlation\" as understood in classical probability theory and in daily life.\n\n### Nonlocality and entanglement\n\nAs discussed above, entanglement is necessary to produce a violation of a Bell inequality. However, the mere presence of entanglement alone is insufficient, as Bell himself noted in his 1964 paper. This is demonstrated, for example, by Werner states, which are a family of states describing pairs of particles. For some values of their defining parameter, Werner states are entangled but admit a local hidden-variable model for projective measurements. These measurements therefore cannot violate a Bell inequality, despite the entanglement. This can be generalized from pairs of particles to larger collections as well.\n\nThe violation of Bell inequalities is often called *quantum nonlocality.* This term is not without controversy.\n\n### Mathematical details\n\nThe following subsections use the formalism and theoretical framework developed in the articles bra–ket notation and mathematical formulation of quantum mechanics.\n\nPure states. Consider two arbitrary quantum systems A and B, with respective Hilbert spaces HA and HB. The Hilbert space of the composite system is the tensor product\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">⊗</mo><msub><mi>H</mi><mrow><mi>B</mi></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nIf the first system is in state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> and the second in state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math>, the state of the composite system is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nStates of the composite system that can be represented in this form are called separable states, or product states. However, not all states of the composite system are separable. Fix a basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mi>i</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">}</mo></mstyle></mrow></math> for HA and a basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mi>j</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub><mo stretchy=\"false\">}</mo></mstyle></mrow></math> for HB. The most general state in *HA* ⊗ *HB* is of the form\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mrow><mi>A</mi><mi>B</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></mrow></munder><msub><mi>c</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">|</mo><mi>i</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><mi>j</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math>.",
+ "history": "Albert Einstein and Niels Bohr engaged in a long-running collegial dispute over the interpretation of quantum mechanics, now known as the Bohr–Einstein debates. During these debates, Einstein introduced a thought experiment involving a box that emits a photon. He noted that the experimenter's choice of which measurement to make on the box would change what can be predicted about the photon, even when the photon is very far away. This argument, which Einstein had formulated by 1931, was an early recognition of what would later be called entanglement. That same year, Hermann Weyl observed in his textbook on group theory and quantum mechanics that quantum systems composed of multiple interacting parts exhibit a kind of *Gestalt,* in which \"the whole is greater than the sum of its parts\".",
+ "researcher_talk": null,
+ "real_world": "Entanglement has many applications in quantum information theory. With the aid of entanglement, otherwise impossible tasks may be achieved. Among the best-known applications of entanglement are superdense coding and quantum teleportation. Most researchers believe that entanglement is necessary to realize quantum computing (although this is disputed by some). Entanglement is used in some protocols of quantum cryptography, but to prove the security of quantum key distribution (QKD) under standard assumptions does not require entanglement; however, the *device independent* security of QKD is shown exploiting entanglement between the communication partners.",
+ "connections": [
+  "Bound entanglement",
+  "Multipartite entanglement",
+  "Squashed entanglement",
+  "Monogamy of entanglement",
+  "Energy (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum entanglement?",
+   "back": "Quantum entanglement is the phenomenon in which the quantum state of each particle in a group cannot be described independently of the state of the others, even when the particles are separated by a large distance. The topic of quantum entanglement is at the heart of the disparity between classical physics and quantum physics: entanglement is a primary feature of quantum mechanics not present in classical mechanics."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to Quantum Entanglement Geometry",
+   "url": "https://arxiv.org/abs/2601.19111",
+   "summary": "This article is an expository account aimed at viewing entanglement in finite-dimensional quantum many-body systems as a phenomenon of global geometry. While the mathematics of general quantum states has been studied extensively, this article focuses specifically on their entanglement. When a quantum system varies over a classical parameter space, each fiber may look like the same Hilbert space, yet there may be no global identification because of twisting in the gluing data. Describing this situation by an Azumaya algebra, one always obtains the family of pure-state spaces as a Severi-Brauer scheme. The main focus is to characterize the condition under which the subsystem decomposition…",
+   "published": "2026-01-27",
+   "authors": [
+    "Kazuki Ikeda"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Quantum Entanglement: a Geometric Approach",
+   "url": "https://arxiv.org/abs/quant-ph/0606228v1",
+   "summary": "We present a concise introduction to quantum entanglement. Concentrating on bipartite systems we review the separability criteria and measures of entanglement. We focus our attention on geometry of the sets of separable and maximally entangled states. We treat in detail the two-qubit system and emphasise in what respect this case is a special one.",
+   "published": "2006-06-27",
+   "authors": [
+    "Karol Zyczkowski",
+    "Ingemar Bengtsson"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to quantum entanglement in many-body systems",
+   "url": "https://arxiv.org/abs/2402.09523",
+   "summary": "The quantum mechanics formalism introduced new revolutionary concepts challenging our everyday perceptions. Arguably, quantum entanglement, which explains correlations that cannot be reproduced classically, is the most notable of them. Besides its fundamental aspect, entanglement is also a resource, fueling emergent technologies such as quantum simulators and computers. The purpose of this chapter is to give a pedagogical introduction to the topic with a special emphasis on the multipartite scenario, i.e., entanglement distributed among many degrees of freedom. Due to the combinatorial complexity of this setting, particles can interact and become entangled in a plethora of ways, which we…",
+   "published": "2024-02-14",
+   "authors": [
+    "Anubhav Kumar Srivastava",
+    "Guillem Müller-Rigat",
+    "Maciej Lewenstein",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum entanglement",
+   "url": "https://en.wikipedia.org/wiki/Quantum_entanglement"
+  },
+  {
+   "title": "Introduction to Quantum Entanglement Geometry",
+   "url": "https://arxiv.org/abs/2601.19111"
+  },
+  {
+   "title": "An Introduction to Quantum Entanglement: a Geometric Approach",
+   "url": "https://arxiv.org/abs/quant-ph/0606228v1"
+  },
+  {
+   "title": "Introduction to quantum entanglement in many-body systems",
+   "url": "https://arxiv.org/abs/2402.09523"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum entanglement\" (revision 1386974994), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_entanglement",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

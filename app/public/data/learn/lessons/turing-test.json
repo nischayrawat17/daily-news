@@ -1,0 +1,104 @@
+{
+ "id": "turing-test",
+ "title": "Turing test",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [
+  "history"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-29T20:03:13+00:00",
+ "tldr": "The Turing test was designed by Alan Turing to assess a machine's ability to exhibit intelligent behaviour equivalent to that of a human by imitating interactive dialogue. In the modern version, a human evaluator judges a text transcript of a natural-language conversation between a human and a machine.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The evaluator tries to identify the machine, and the machine passes if the evaluator cannot reliably tell them apart. The results would not depend on the machine's ability to answer questions correctly, only on how closely its answers resembled those of a human. Since the Turing test is a test of indistinguishability in performance capacity, the original (verbal) version generalises naturally to all of human performance capacity, including nonverbal (robotic). The test was introduced as the imitation game by Turing in his 1950 paper \"Computing Machinery and Intelligence\" while working at the University of Manchester. It opens with the words: \"I propose to consider the question, 'Can machines think?'.\" Because \"thinking\" is difficult to define, Turing chooses to \"replace the question by another, which is closely related to it and is expressed in relatively unambiguous words\".\n\n### Attempts\n\nSeveral early symbolic AI programs were controversially claimed to pass the Turing test, either by limiting themselves to scripted situations or by presenting \"excuses\" for poor reasoning and conversational abilities, such as mental illness or a poor grasp of English.\n\nIn 1966, Joseph Weizenbaum created a program called ELIZA, which mimicked a Rogerian psychotherapist. The program would search the user's sentence for keywords before repeating them back to the user, providing the impression of a program listening and paying attention. Weizenbaum thus succeeded by designing a context where a chatbot could mimic a person despite \"knowing almost nothing of the real world\". Weizenbaum's program was able to fool some people into believing that they were talking to a real person.\n\n### Versions\n\nSaul Traiger argues that there are at least three primary versions of the Turing test, two of which are offered in \"Computing Machinery and Intelligence\" and one that he describes as the \"Standard Interpretation\". While there is some debate regarding whether the \"Standard Interpretation\" is that described by Turing or, instead, based on a misreading of his paper, these three versions are not regarded as equivalent, and their strengths and weaknesses are distinct.\n\nTuring's original article describes a simple party game involving three players. Player A is a man, player B is a woman and player C (who plays the role of the interrogator) is of either sex. In the imitation game, player C is unable to see either player A or player B, and can communicate with them only through written notes.\n\n### Interpretations\n\nControversy has arisen over which of the alternative formulations of the test Turing intended. Sterrett argues that two distinct tests can be extracted from his 1950 paper and that, despite Turing's remark, they are not equivalent. The test that employs the party game and compares frequencies of success is referred to as the \"Original Imitation Game Test\", whereas the test consisting of a human judge conversing with a human and a machine is referred to as the \"Standard Turing Test\", noting that Sterrett equates this with the \"standard interpretation\" rather than the second version of the imitation game.",
+ "history": "Philosophical background. The question of whether it is possible for machines to think has a long history, which is firmly entrenched in the distinction between dualist and materialist views of the mind. René Descartes prefigures aspects of the Turing test in his 1637 *Discourse on the Method* when he writes:\n\n[H]ow many different automata or moving machines could be made by the industry of man ... For we can easily understand a machine's being constituted so that it can utter words, and even emit some responses to action on it of a corporeal kind, which brings about a change in its organs; for instance, if touched in a particular part it may ask what we wish to say to it; if in another part it may exclaim that it is being hurt, and so on.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "AI-assisted software development",
+  "AI agent"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Turing test?",
+   "back": "The Turing test was designed by Alan Turing to assess a machine's ability to exhibit intelligent behaviour equivalent to that of a human by imitating interactive dialogue. In the modern version, a human evaluator judges a text transcript of a natural-language conversation between a human and a machine."
+  }
+ ],
+ "figure": {
+  "file": "Turing_test_diagram.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Turing_test_diagram.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Turing_test_diagram.png",
+  "description": "Diagram of the Turing test. This file was derived from: Test de Turing.jpg:",
+  "author": "Juan Alberto Sánchez Margallo",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Normality and the Turing Test",
+   "url": "https://arxiv.org/abs/2508.21382",
+   "summary": "This paper proposes to revisit the Turing test through the concept of normality. Its core argument is that the Turing test is a test of normal intelligence as assessed by a normal judge. First, in the sense that the Turing test targets normal/average rather than exceptional human intelligence, so that successfully passing the test requires machines to \"make mistakes\" and display imperfect behavior just like normal/average humans. Second, in the sense that the Turing test is a statistical test where judgments of intelligence are never carried out by a single \"average\" judge (understood as non-expert) but always by a full jury. As such, the notion of \"average human interrogator\" that Turing…",
+   "published": "2025-08-29",
+   "authors": [
+    "Alexandre Kabbach"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Visual Personalization Turing Test",
+   "url": "https://arxiv.org/abs/2601.22680",
+   "summary": "We introduce the Visual Personalization Turing Test (VPTT), a new paradigm for evaluating contextual visual personalization based on perceptual indistinguishability, rather than identity replication. A model passes the VPTT if its output (image, video, 3D asset, etc.) is indistinguishable to a human or calibrated VLM judge from content a given person might plausibly create or share. To operationalize VPTT, we present the VPTT Framework, integrating a 10k-persona benchmark (VPTT-Bench), a visual retrieval-augmented generator (VPRAG), and the VPTT Score, a text-only metric calibrated against human and VLM judgments. We show high correlation across human, VLM, and VPTT evaluations, validating…",
+   "published": "2026-01-30",
+   "authors": [
+    "Rameen Abdal",
+    "James Burgess",
+    "Sergey Tulyakov",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Meta-Turing Test",
+   "url": "https://arxiv.org/abs/2205.05268",
+   "summary": "We propose an alternative to the Turing test that removes the inherent asymmetry between humans and machines in Turing's original imitation game. In this new test, both humans and machines judge each other. We argue that this makes the test more robust against simple deceptions. We also propose a small number of refinements to improve further the test. These refinements could be applied also to Turing's original imitation game.",
+   "published": "2022-05-11",
+   "authors": [
+    "Toby Walsh"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Turing test",
+   "url": "https://en.wikipedia.org/wiki/Turing_test"
+  },
+  {
+   "title": "Wikimedia Commons: Turing_test_diagram.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Turing_test_diagram.png"
+  },
+  {
+   "title": "Normality and the Turing Test",
+   "url": "https://arxiv.org/abs/2508.21382"
+  },
+  {
+   "title": "Visual Personalization Turing Test",
+   "url": "https://arxiv.org/abs/2601.22680"
+  },
+  {
+   "title": "The Meta-Turing Test",
+   "url": "https://arxiv.org/abs/2205.05268"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Turing test\" (revision 1388652778), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Turing_test",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "mobile-robot",
+ "title": "Mobile robot",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T20:01:09+00:00",
+ "tldr": "A mobile robot is an automatic machine that is capable of locomotion. Mobile robotics is usually considered to be a subfield of robotics and information engineering.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Mobile robots have the capability to move around in their environment and are not fixed to one physical location. Mobile robots can be \"autonomous\" (AMR - autonomous mobile robot) which means they are capable of navigating an uncontrolled environment without the need for physical or electro-mechanical guidance devices. Alternatively, mobile robots can rely on guidance devices that allow them to travel a pre-defined navigation route in relatively controlled space. By contrast, industrial robots are usually more-or-less stationary, consisting of a jointed arm (multi-linked manipulator) and gripper assembly (or end effector), attached to a fixed surface. Mobile robots have become more commonplace in commercial and industrial settings. Hospitals have been using autonomous mobile robots to move materials for many years. Warehouses have installed mobile robotic systems to efficiently move materials from stocking shelves to order fulfillment zones.\n\n### Classification\n\nMobile robots may be classified by:\n\n- The environment in which they travel:\n\n-\n\n- Land or home robots are usually referred to as unmanned ground vehicles (UGVs). They are most commonly wheeled or tracked, but also include legged robots with two or more legs (humanoid, or resembling animals or insects).\n- Delivery and transportation robots can move materials and supplies through a work environment\n- Aerial robots are usually referred to as unmanned aerial vehicles (UAVs)\n- Underwater robots are usually called autonomous underwater vehicles (AUVs)\n- Polar robots, designed to navigate icy, crevasse filled environments\n- The device they use to move, mainly:\n\n- Legged robot: human-like legs (i.e., an android) or animal-like legs.\n- Wheeled robot.\n- Tracks.\n\n### Mobile robot navigation\n\nThere are many types of mobile robot navigation:\n\nManual remote or tele-op. A manually teleoperated robot is totally under control of a driver with a joystick or other control device. The device may be plugged directly into the robot, may be a wireless joystick, or may be an accessory to a wireless computer or other controller. A tele-op'd robot is typically used to keep the operator out of harm's way. Examples of manual remote robots include Robotics Design's ANATROLLER ARI-100 and ARI-50, Foster-Miller's Talon, iRobot's PackBot, and KumoTek's MK-705 Roosterbot.\n\nGuarded tele-op. A guarded tele-op robot has the ability to sense and avoid obstacles but will otherwise navigate as driven, like a robot under manual tele-op. Few if any mobile robots offer only guarded tele-op.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Robot locomotion",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mobile robot?",
+   "back": "A mobile robot is an automatic machine that is capable of locomotion. Mobile robotics is usually considered to be a subfield of robotics and information engineering."
+  }
+ ],
+ "figure": {
+  "file": "Building_Fairs_Brno_2011_(217).jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Building_Fairs_Brno_2011_%28217%29.jpg/960px-Building_Fairs_Brno_2011_%28217%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Building_Fairs_Brno_2011_(217).jpg",
+  "description": "Automatic vacuum cleaner Ecovacs, Building Fairs Brno 2011",
+  "author": "I would appreciate being notified if you use my work outside Wikimedia. Do not copy this image illegally by ignoring the terms of the license below, as it is…",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Tutorial on Modeling and Control of Slippage in Wheeled Mobile Robots",
+   "url": "https://arxiv.org/abs/2306.14074",
+   "summary": "This tutorial intends to present a deep insight of the slip and skid problem in WMRs. Specifically, we present a brief introduction to slippage and the limitations it imposes on WMR's applications. In addition, we shed some light on state of the art review on modeling methodologies and controlling mechanisms for slip and skid in WMRs. This paper also discusses the future trends in the use of WMRs and possibility of new domains in their use in modern world.",
+   "published": "2023-06-24",
+   "authors": [
+    "Khuram Naveed"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review of control algorithms for mobile robotics",
+   "url": "https://arxiv.org/abs/2310.06006",
+   "summary": "This article presents a comprehensive review of control algorithms used in mobile robotics, a field in constant evolution. Mobile robotics has seen significant advances in recent years, driven by the demand for applications in various sectors, such as industrial automation, space exploration, and medical care. The review focuses on control algorithms that address specific challenges in navigation, localization, mapping, and path planning in changing and unknown environments. Classical approaches, such as PID control and methods based on classical control theory, as well as modern techniques, including deep learning and model-based planning, are discussed in detail. In addition, practical…",
+   "published": "2023-10-09",
+   "authors": [
+    "Andres-David Suarez-Gomez",
+    "Andres A. Hernandez Ortega"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Task Allocation in Mobile Robot Fleets: A review",
+   "url": "https://arxiv.org/abs/2501.08726",
+   "summary": "Mobile robot fleets are currently used in different scenarios such as medical environments or logistics. The management of these systems provides different challenges that vary from the control of the movement of each robot to the allocation of tasks to be performed. Task Allocation (TA) problem is a key topic for the proper management of mobile robot fleets to ensure the minimization of energy consumption and quantity of necessary robots. Solutions on this aspect are essential to reach economic and environmental sustainability of robot fleets, mainly in industry applications such as warehouse logistics. The minimization of energy consumption introduces TA problem as an optimization issue…",
+   "published": "2025-01-15",
+   "authors": [
+    "Andrés Meseguer Valenzuela",
+    "Francisco Blanes Noguera"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mobile robot",
+   "url": "https://en.wikipedia.org/wiki/Mobile_robot"
+  },
+  {
+   "title": "Wikimedia Commons: Building_Fairs_Brno_2011_(217).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Building_Fairs_Brno_2011_(217).jpg"
+  },
+  {
+   "title": "A Tutorial on Modeling and Control of Slippage in Wheeled Mobile Robots",
+   "url": "https://arxiv.org/abs/2306.14074"
+  },
+  {
+   "title": "Review of control algorithms for mobile robotics",
+   "url": "https://arxiv.org/abs/2310.06006"
+  },
+  {
+   "title": "Task Allocation in Mobile Robot Fleets: A review",
+   "url": "https://arxiv.org/abs/2501.08726"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mobile robot\" (revision 1388389852), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Mobile_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

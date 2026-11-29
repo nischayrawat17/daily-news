@@ -1,0 +1,106 @@
+{
+ "id": "humanoid-robot",
+ "title": "Humanoid robot",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-29T20:03:07+00:00",
+ "tldr": "A humanoid robot is a robot resembling the human body in shape. The design may be aimed at functional purposes, such as interacting with human tools and environments and working alongside humans, for experimental purposes, such as the study of bipedal locomotion, or for other purposes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In general, humanoid robots are characterized by their anthropomorphic design, which includes a torso, a head, two arms, and two legs. Some humanoid robots may have a more limited range of body replicas, comprising only a subset of the above-mentioned components. The term *android* can refer to humanoid robots designed to closely resemble the human physique. The term *gynoid* is sometimes used to refer to robots with a feminine appearance.\n\n### Sensors\n\nA sensor is a device that measures some attribute of the world. Being one of the three primitives of robotics (besides planning and control), sensing plays an important role in robotic paradigms.\n\nSensors can be classified according to the physical process with which they work or according to the type of measurement information that they give as output. In this case, the second approach was used.\n\nProprioceptive. Proprioceptive sensors sense the position, orientation, and speed of the humanoid's body and joints, along with other internal values.\n\nIn human beings, the otoliths and semi-circular canals (in the inner ear) are used to maintain balance and orientation. Additionally, humans use their own proprioceptive sensors (e.g. touch, muscle extension, limb position) to help with their orientation.\n\n### Actuators\n\nActuators are the motors responsible for motion in the robot. The most popular example of a humanoid robot using hydraulic actuators was the original Atlas robot made by Boston Dynamics (retired in 2024).\n\nHumanoid robots are constructed in such a way that they mimic the human body. They use actuators that perform like muscles and joints, though with a different structure. The actuators of humanoid robots can be either electric, pneumatic, or hydraulic. It is ideal for these actuators to have high power, low mass, and small dimensions.\n\nElectric. Electric actuators are the most popular types of actuators in humanoid robots. These actuators are smaller in size, and a single electric actuator may not produce enough power for a human-sized joint.\n\n### Planning and control\n\nPlanning in robots is the process of planning out motions and trajectories for the robot to carry out. Control is the actual execution of these planned motions and trajectories. In humanoid robots, the planning must carry out biped motions, meaning that robots should plan motions similar to a human. Since one of the main uses of humanoid robots is to interact with humans, it is important for the planning and control mechanisms of humanoid robots to work in a variety of terrain and environments.\n\nThe question of walking biped robots stabilization on the surface is of great importance. Maintenance of the robot's gravity center over the center of bearing area for providing a stable position can be chosen as a goal of control.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Medical and research. Humanoid robots are a valuable resource in the world of medicine and biotechnology, as well as other fields of research such as biomechanics and cognitive science. Humanoid robots are being used to develop complex prosthetics for individuals with physical disabilities such as missing limbs. The WABIAN-2 is a new medical humanoid robot created to help patients in the rehabilitation of their lower limbs.\n\nAlthough the initial aim of humanoid research was to build better orthosis and prosthesis for human beings, knowledge has been transferred between both disciplines. A few examples are powered leg prosthesis for the neuromuscularly impaired, ankle-foot orthosis, biological realistic leg prosthesis, and forearm prosthesis.",
+ "connections": [
+  "Robot",
+  "Robot locomotion",
+  "Android (robot)",
+  "Geography of robotics",
+  "Laws of robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Humanoid robot?",
+   "back": "A humanoid robot is a robot resembling the human body in shape. The design may be aimed at functional purposes, such as interacting with human tools and environments and working alongside humans, for experimental purposes, such as the study of bipedal locomotion, or for other purposes."
+  }
+ ],
+ "figure": {
+  "file": "Valkyrie-robot-3.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Valkyrie-robot-3.jpg/960px-Valkyrie-robot-3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg",
+  "description": "NASA's R5 robot, nicknamed Valkyrie, is NASA's newest humanoid robot and was built to compete in the DARPA Robotics Challenge and advance the state of the art of robotics within the agency. Location: Bldg. 32B - Valkyrie Lab",
+  "author": "NASA/Bill Stafford, James Blair, Regan Geeseman",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Teleoperation of Humanoid Robots: A Survey",
+   "url": "https://arxiv.org/abs/2301.04317",
+   "summary": "Teleoperation of humanoid robots enables the integration of the cognitive skills and domain expertise of humans with the physical capabilities of humanoid robots. The operational versatility of humanoid robots makes them the ideal platform for a wide range of applications when teleoperating in a remote environment. However, the complexity of humanoid robots imposes challenges for teleoperation, particularly in unstructured dynamic environments with limited communication. Many advancements have been achieved in the last decades in this area, but a comprehensive overview is still missing. This survey paper gives an extensive overview of humanoid robot teleoperation, presenting the general…",
+   "published": "2023-01-11",
+   "authors": [
+    "Kourosh Darvish",
+    "Luigi Penco",
+    "Joao Ramos",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Humanoid Robots and Humanoid AI: Review, Perspectives and Directions",
+   "url": "https://arxiv.org/abs/2405.15775",
+   "summary": "In the approximately century-long journey of robotics, humanoid robots made their debut around six decades ago. While current humanoids bear human-like appearances, none have embodied true humaneness, remaining distant from achieving human-like to human-level intelligence. The rapid recent advancements in generative AI and (multimodal) large language models have further reignited and escalated interest in humanoids towards real-time, interactive, and multimodal designs and applications, such as fostering humanoid workers, advisers, educators, medical professionals, caregivers, and receptionists. These unveil boundless opportunities of transforming 1) AI robotics into a research era of…",
+   "published": "2024-03-19",
+   "authors": [
+    "Longbing Cao"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Systematic Literature Review of Experiments in Socially Assistive Robotics using Humanoid Robots",
+   "url": "https://arxiv.org/abs/1711.05379",
+   "summary": "We perform a Systematic Literature Review to discover how Humanoid robots are being applied in Socially Assistive Robotics experiments. Our search returned 24 papers, from which 16 were included for closer analysis. To do this analysis we used a conceptual framework inspired by Behavior-based Robotics. We were interested in finding out which robot was used (most use the robot NAO), what the goals of the application were (teaching, assisting, playing, instructing), how the robot was controlled (manually in most of the experiments), what kind of behaviors the robot exhibited (reacting to touch, pointing at body parts, singing a song, dancing, among others), what kind of actuators the robot…",
+   "published": "2017-11-15",
+   "authors": [
+    "Floris Erich",
+    "Masakazu Hirokawa",
+    "Kenji Suzuki"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Humanoid robot",
+   "url": "https://en.wikipedia.org/wiki/Humanoid_robot"
+  },
+  {
+   "title": "Wikimedia Commons: Valkyrie-robot-3.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg"
+  },
+  {
+   "title": "Teleoperation of Humanoid Robots: A Survey",
+   "url": "https://arxiv.org/abs/2301.04317"
+  },
+  {
+   "title": "Humanoid Robots and Humanoid AI: Review, Perspectives and Directions",
+   "url": "https://arxiv.org/abs/2405.15775"
+  },
+  {
+   "title": "A Systematic Literature Review of Experiments in Socially Assistive Robotics using Humanoid Robots",
+   "url": "https://arxiv.org/abs/1711.05379"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Humanoid robot\" (revision 1387380863), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Humanoid_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
