@@ -1,57 +1,229 @@
 {
- "generated_at": "2026-11-29T19:02:51+00:00",
- "date": "2026-11-29",
+ "generated_at": "2026-11-30T23:57:29+00:00",
+ "date": "2026-11-30",
  "llm": "none",
  "counts": {
-  "general-tech": 6,
-  "ai-ml": 14,
+  "robotics": 14,
   "quantum": 6,
-  "robotics": 14
+  "general-tech": 6,
+  "ai-ml": 14
  },
  "items": [
   {
-   "id": "b48e4b0df7f3aa2679aa211368bfba0e5854c072",
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "url": "https://tinysfo.com/",
-   "source": "tinysfo.com via HN",
-   "published": "2026-11-28T20:19:37+00:00",
+   "id": "671e5f5fefd5e5403182cc8c9fb77e8828820c58",
+   "title": "Fisheries are smarter — but will they be sustainable?",
+   "url": "https://www.nature.com/articles/d41586-026-03886-3",
+   "source": "Nature",
+   "published": "2026-11-30T00:00:00+00:00",
    "fields": [
-    "general-tech"
+    "ai",
+    "robotics"
    ],
-   "bucket": "general-tech",
+   "bucket": "robotics",
    "tier": "top",
-   "score": 5.881,
+   "score": 7.501,
    "coverage": 1,
-   "intersection": false,
-   "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home. I welcome feedback, and hope you have fun…",
+   "intersection": true,
+   "summary": "Use of AI, satellite Internet and robotics can boost catches and protect species in a warming climate, if a balance is struck.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "tinysfo.com via HN",
-     "url": "https://tinysfo.com/"
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03886-3"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "319c1a1713244bb261af59a9234cf6def6b80600",
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "source": "github.com via HN",
-   "published": "2026-11-29T10:46:31+00:00",
+   "id": "69ded46489a99d5d49b4d2c4de03a832328426fe",
+   "title": "Biologists are learning to love quantum computers. Here’s why",
+   "url": "https://www.nature.com/articles/d41586-026-03882-7",
+   "source": "Nature",
+   "published": "2026-11-30T00:00:00+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "top",
+   "score": 7.501,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03882-7"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "d14ffd10da2f94c8a19c5ff3dc82de5b98999add",
+   "title": "New Granite models help agents put documents to work",
+   "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work?utm_medium=rss&utm_source=rss",
+   "source": "IBM Research",
+   "published": "2026-11-30T15:00:00+00:00",
+   "fields": [
+    "ai",
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "top",
+   "score": 7.044,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Granite Docling V2 500M & 2B, Granite Vision 5.0 4B, and Granite Embedding 748M Vision R2 convert, read, and retrieve documents directly from the page.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "IBM Research",
+     "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work?utm_medium=rss&utm_source=rss"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "b627dad8f3a79d8034f2fe2ddf7da276e66e89fa",
+   "title": "Greater Zurich: A frontier lab for physical AI",
+   "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+   "source": "MIT Technology Review",
+   "published": "2026-11-30T13:00:00+00:00",
+   "fields": [
+    "ai",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "top",
+   "score": 6.957,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c04e16f4bc96046db4f403f3b4c4cade86806ce8",
+   "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+   "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+   "source": "The Robot Report",
+   "published": "2026-11-30T21:27:48+00:00",
+   "fields": [
+    "ai",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "top",
+   "score": 6.361,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Robot Report",
+     "url": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "a034944dd9a6b9c7691fe221bdad33b7e57d9668",
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "source": "twitter.com via HN",
+   "published": "2026-11-30T15:41:36+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "top",
+   "score": 6.209,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic... https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50701252 Points: 490 # Comments: 678",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "twitter.com via HN",
+     "url": "https://twitter.com/justalexoki/status/2127397764250456277"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "87868993e6c05fc82fa018a29976dd6f384fdde0",
+   "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+   "url": "https://www.nature.com/articles/d41586-026-03898-z",
+   "source": "Nature",
+   "published": "2026-11-30T00:00:00+00:00",
    "fields": [
     "ai"
    ],
    "bucket": "ai-ml",
    "tier": "top",
-   "score": 5.735,
+   "score": 6.001,
    "coverage": 1,
    "intersection": false,
-   "summary": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
+   "summary": "Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03898-z"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "bb62c582697b91f8522974f4db870c7cce73d454",
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "source": "github.com via HN",
+   "published": "2026-11-30T12:24:47+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "top",
+   "score": 5.933,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
@@ -59,113 +231,84 @@
    "sources": [
     {
      "title": "github.com via HN",
-     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+     "url": "https://github.com/QuixiAI/nvdriver"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "61dcf1169479ac822b31a5cef7d46fd39c77927b",
-   "title": "Finding faster quantum algorithms with agents and formal verification",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "source": "Google DeepMind",
-   "published": "2026-11-23T16:59:40+00:00",
+   "id": "2c22c277e8043683786b0343b2bd88d06603a7cd",
+   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+   "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+   "source": "MIT News AI",
+   "published": "2026-11-30T21:00:00+00:00",
    "fields": [
     "ai",
-    "ml",
-    "quantum"
+    "ml"
    ],
-   "bucket": "quantum",
+   "bucket": "ai-ml",
    "tier": "top",
-   "score": 5.529,
+   "score": 5.836,
    "coverage": 1,
-   "intersection": true,
-   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "intersection": false,
+   "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Google DeepMind",
-     "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+     "title": "MIT News AI",
+     "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "249a840e38785dc75405dfb66acf9136caf01826",
-   "title": "Why the incoming US Congress should ban the development of self-improving AI",
-   "url": "https://www.nature.com/articles/d41586-026-03849-8",
-   "source": "Nature",
-   "published": "2026-11-27T00:00:00+00:00",
+   "id": "3f01dd2ef14acfcd9fa09f690111f8be2f3dd1ed",
+   "title": "AI has helped crack the No. 1 problem in math. What now?",
+   "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+   "source": "MIT Technology Review",
+   "published": "2026-11-30T18:19:07+00:00",
    "fields": [
     "ai"
    ],
    "bucket": "ai-ml",
    "tier": "top",
-   "score": 5.288,
+   "score": 5.699,
    "coverage": 1,
    "intersection": false,
-   "summary": "Voters are demanding greater control over this new technology. Political leaders must respond by keeping humans in charge of AI development.",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03849-8"
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "8c2f4fcb20bb4d2bee9efd365ac01cb9672e62d2",
-   "title": "Attention Kmart shoppers – music played over the store PA",
-   "url": "https://www.attentionshoppers.net/",
-   "source": "attentionshoppers.net via HN",
-   "published": "2026-11-29T02:24:23+00:00",
+   "id": "a9db4c89656b1a999d39607d5b6e9afab898b3a1",
+   "title": "Science spies: researchers have long been at the centre of espionage",
+   "url": "https://www.nature.com/articles/d41586-026-03771-z",
+   "source": "Nature",
+   "published": "2026-11-30T00:00:00+00:00",
    "fields": [
     "general-tech"
    ],
    "bucket": "general-tech",
-   "tier": "top",
-   "score": 5.227,
+   "tier": "more",
+   "score": 6.001,
    "coverage": 1,
    "intersection": false,
-   "summary": "The music Kmart played over the store PA, 1973–1992. 33 in-store tapes, streamed from the Internet Archive.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "attentionshoppers.net via HN",
-     "url": "https://www.attentionshoppers.net/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "a63082a713149f79bf1db5ac21f5dbd2e510286a",
-   "title": "Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists",
-   "url": "https://www.nature.com/articles/d41586-026-03875-6",
-   "source": "Nature",
-   "published": "2026-11-26T00:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "top",
-   "score": 5.144,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "AI-generated algorithms could be about to break public-key cryptography, the technology central to commerce, banking and privacy.",
+   "summary": "Doubt has been cast on accusations regarding Nvidia, but theft of scientific knowledge has shaped wars, industries and global rivalries for centuries.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
@@ -173,56 +316,508 @@
    "sources": [
     {
      "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03875-6"
+     "url": "https://www.nature.com/articles/d41586-026-03771-z"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "08cca5914313733a15a812f47cdf1e729124608c",
-   "title": "Dual proofs of legendary Riemann hypothesis stun mathematicians",
-   "url": "https://www.nature.com/articles/d41586-026-03853-y",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
+   "id": "634c2ce0d7b8a6b88ffe11c9364c04eda55726a5",
+   "title": "Here’s what you need to know about AI’s potential threat to encryption",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+   "source": "MIT Technology Review",
+   "published": "2026-11-30T16:40:30+00:00",
    "fields": [
     "ai"
    ],
    "bucket": "ai-ml",
-   "tier": "top",
-   "score": 5.072,
+   "tier": "more",
+   "score": 5.621,
    "coverage": 1,
    "intersection": false,
-   "summary": "Experts say the AI and human-written proofs will need careful checking — plus, the fallout from the COP31 climate conference.",
+   "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03853-y"
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "14f700725628eca7dc50c2ecc90708cb9ba6cd21",
-   "title": "Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security",
-   "url": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/",
-   "source": "The Quantum Insider",
-   "published": "2026-11-27T10:51:41+00:00",
+   "id": "e357eaaae9c80a4cc11c1f2ee94a57db81671150",
+   "title": "We Must Pace the Frontier, Part 2",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "source": "darioamodei.com via HN",
+   "published": "2026-11-30T13:35:52+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.586,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-model... Comments URL: https://news.ycombinator.com/item?id=50699609 Points: 331 # Comments: 627",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "darioamodei.com via HN",
+     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "51db6e13470c6c0cdd3d41e1436cce8403480711",
+   "title": "Does Behavior Emerge From Beyond the Physical World?",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "source": "Quanta Magazine",
+   "published": "2026-11-30T15:14:15+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.555,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Quanta Magazine",
+     "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "aaf7a170ff7e5a106d3a16c7a904fac492a24264",
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "url": "https://weights-as-code.pages.dev/",
+   "source": "weights-as-code.pages.dev via HN",
+   "published": "2026-11-30T13:00:19+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.521,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "An LLM writes 97% of a language model's stored weights as code. 11% lower perplexity at the same size, and continual knowledge updates without training.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "weights-as-code.pages.dev via HN",
+     "url": "https://weights-as-code.pages.dev/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "05d5efe988b7d398e1fd2f8ab78f0384473de455",
+   "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "source": "reddit.com via HN",
+   "published": "2026-11-30T19:15:22+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.396,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "reddit.com via HN",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "eba37f589efb26ebf4d64eefcd83955ebe653765",
+   "title": "Roc version 0.1.0, eight years in the making",
+   "url": "https://rtfeldman.com/roc-0.1.0",
+   "source": "rtfeldman.com via HN",
+   "published": "2026-11-30T12:15:41+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.347,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "rtfeldman.com via HN",
+     "url": "https://rtfeldman.com/roc-0.1.0"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "04b1b170786e834f7fe7779793d3f67efe13a270",
+   "title": "AI learns from us. How can we learn from AI?",
+   "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+   "source": "MIT Technology Review",
+   "published": "2026-11-30T10:00:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.336,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "56ed04547c658dca4b8f5bcd613a244341bac803",
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "url": "https://openai.com/business/customer-stories/netomi-2026",
+   "source": "OpenAI News",
+   "published": "2026-11-30T08:00:00+00:00",
    "fields": [
     "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.261,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "OpenAI News",
+     "url": "https://openai.com/business/customer-stories/netomi-2026"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "1acced75487b5ba9ad2b7e575804680a12bd06ee",
+   "title": "Bringing climate risk into focus with GenFocal",
+   "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+   "source": "Google Research",
+   "published": "2026-11-30T19:25:53+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.255,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Google Research",
+     "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "e775e948d1025c781e971695ea3ea62c9c2e472d",
+   "title": "A 5090 has more transistors than existed on the planet in 1972",
+   "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "source": "piyh.github.io via HN",
+   "published": "2026-11-30T18:28:15+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.21,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "piyh.github.io via HN",
+     "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "02182dc8d46c5a89b4a8527384e5ccba57628236",
+   "title": "A new model helps AI and humans team up effectively",
+   "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "source": "MIT News AI",
+   "published": "2026-11-30T05:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.157,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT News AI",
+     "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c66d4d19a424fb0d150cb6e6e289ae6c359ff5ab",
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "url": "https://www.crowdgpt.net/",
+   "source": "crowdgpt.net via HN",
+   "published": "2026-11-30T19:48:01+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.114,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "crowdgpt.net via HN",
+     "url": "https://www.crowdgpt.net/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
+   "title": "People must remain in control of the future",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "source": "OpenAI News",
+   "published": "2026-11-30T00:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.001,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "OpenAI News",
+     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "e1c113cf7eac76ad208c96511da03cf3b81e804c",
+   "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+   "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+   "source": "OpenAI News",
+   "published": "2026-11-30T00:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.001,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "OpenAI News",
+     "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "22054654714ba39c59ee94336e17b857935f3579",
+   "title": "China imposes export controls on robotics",
+   "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+   "source": "The Robot Report",
+   "published": "2026-11-30T21:04:29+00:00",
+   "fields": [
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 4.84,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Robot Report",
+     "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "ff02f414947f7e30eff22ac95ea650cb94e6070e",
+   "title": "Why humanoids need more than position feedback",
+   "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+   "source": "The Robot Report",
+   "published": "2026-11-30T18:22:07+00:00",
+   "fields": [
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 4.702,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Robot Report",
+     "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "379be78e89acb752b2a020a8e65f75fac66846bb",
+   "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
+   "source": "Wired",
+   "published": "2026-11-30T18:02:03+00:00",
+   "fields": [
     "quantum"
    ],
    "bucket": "quantum",
-   "tier": "top",
-   "score": 4.895,
+   "tier": "more",
+   "score": 4.685,
    "coverage": 1,
-   "intersection": true,
-   "summary": "Ethereum’s core developers are preparing to phase out the elliptic-curve cryptography that secures the network and switch to hash-based signatures, a change meant to protect against attacks powered by quantum computers or by advances in artificial intelligence, Crypto Briefing reported. The plan was set out in a series of blog posts under the […]",
+   "intersection": false,
+   "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Wired",
+     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "347bf06d0fc4ae015a116b4259c0110ceb40e5bd",
+   "title": "SEALSQ to Discuss Quantum Infrastructure at Maxim Group Conference",
+   "url": "https://thequantuminsider.com/2026/11/30/sealsq-maxim-group-emerging-quantum-technology-conference/",
+   "source": "The Quantum Insider",
+   "published": "2026-11-30T17:41:40+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 4.669,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "SEALSQ Corp (NASDAQ: LAES) (“SEALSQ” or “Company”), a company that focuses on developing and selling Semiconductors, PKI, and Post-Quantum technology hardware and software products, today announced that it will participate in Maxim Group’s Emerging Quantum Technology Conference scheduled for Tuesday, December 1, 2026. SEALSQ’s fireside chat is scheduled for 10:00 […]",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
@@ -230,7 +825,35 @@
    "sources": [
     {
      "title": "The Quantum Insider",
-     "url": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/"
+     "url": "https://thequantuminsider.com/2026/11/30/sealsq-maxim-group-emerging-quantum-technology-conference/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "48a1a03cba515974370f5b9fa6ee650c48bddff4",
+   "title": "Can robots help America build nuclear reactors faster?",
+   "url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+   "source": "The Robot Report",
+   "published": "2026-11-30T17:35:20+00:00",
+   "fields": [
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 4.664,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "The U.S. is struggling to build nuclear reactors as quickly as China, but Everstar believes robotics could help close the gap.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Robot Report",
+     "url": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/"
     }
    ],
    "also_covered_by": [],
@@ -247,8 +870,8 @@
     "robotics"
    ],
    "bucket": "robotics",
-   "tier": "top",
-   "score": 4.623,
+   "tier": "more",
+   "score": 4.553,
    "coverage": 1,
    "intersection": true,
    "summary": "Etienne Lacroix explains why AI deployment—not just better models—will define the future of industrial automation.",
@@ -275,8 +898,8 @@
     "robotics"
    ],
    "bucket": "robotics",
-   "tier": "top",
-   "score": 4.591,
+   "tier": "more",
+   "score": 4.539,
    "coverage": 1,
    "intersection": false,
    "summary": "The blood-brain barrier (BBB) represents a major physiological obstacle to systemic delivery of therapeutics for neurological disorders because most nanoparticles rely on passive diffusion or receptor-mediated binding that is frequently counteracted by intracellular recycling and efflux. Here, we introduce a light-activatable, self-propelled nanorobotic system, termed BrainBot, designed to…",
@@ -294,342 +917,6 @@
    "kind": "article"
   },
   {
-   "id": "c2c99a82f15fab256f78ac8f6a0eb0b6cb3bd2a1",
-   "title": "Can Beijing scale up its smart-city ambitions?",
-   "url": "https://www.nature.com/articles/d41586-026-03470-9",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.072,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The world’s leading science city is testing AI and intelligent transport at scale, but linking data across its innovation hubs remains a challenge.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03470-9"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "4f1b170ea3a4a21c5bc1eecb9c6c40066eaf8cf1",
-   "title": "From sketch to publication-ready flowchart: how AI tools can bridge the gap",
-   "url": "https://www.nature.com/articles/d41586-026-03513-1",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.072,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03513-1"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "3a4f1077fb0f74dbdbbe8f1954e1a3621bb43a8f",
-   "title": "China’s AI-powered smart-city model is going global",
-   "url": "https://www.nature.com/articles/d41586-026-03473-6",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.072,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "China is using AI and big data to connect its cities and rural regions. Now, its smart-city technologies are attracting international interest.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03473-6"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "49643102656811996682e7616aeb784a7cdcec5c",
-   "title": "Helsinki puts trust at the heart of its smart-city model",
-   "url": "https://www.nature.com/articles/d41586-026-03469-2",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.072,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Open urban data, recycled data-centre heat and a public AI register are helping the Finnish capital develop responsible urban technology.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03469-2"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "4d7f245ec8c73458bfe5f256e6fd24b9b7836bc1",
-   "title": "Bogong moths can migrate using an internal geomagnetic compass",
-   "url": "https://www.nature.com/articles/d41586-026-03693-w",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
-   "fields": [
-    "quantum"
-   ],
-   "bucket": "quantum",
-   "tier": "more",
-   "score": 5.072,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Australian migratory moths navigate long distances, in part owing to a stellar ‘compass’. It transpires that they have another compass that detects the inclination, or angle, of Earth’s magnetic field lines and that probably relies on a light-dependent quantum-mechanical mechanism similar to the one found in night-migratory songbirds.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03693-w"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "185e7d22f50c684b2bb3022be6d6c88b153df5f7",
-   "title": "Quantum-enhanced sensing with 500 photons via Fock-space confocal focusing",
-   "url": "https://www.nature.com/articles/s41586-026-11353-2",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
-   "fields": [
-    "quantum"
-   ],
-   "bucket": "quantum",
-   "tier": "more",
-   "score": 5.072,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Quantum confocal microscopy enables deterministic preparation of high-photon-number Fock-like states with up to 500 photons, reducing photon-number variance by 21.5 dB and achieving record displacement-sensing precision 19.2 dB beyond the standard quantum limit.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/s41586-026-11353-2"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "c0e1dea8159bfb5f0f2daeada33b0eb04d097ca8",
-   "title": "Augmenting reality with integrated photonics",
-   "url": "https://www.nature.com/articles/s41586-026-11146-7",
-   "source": "Nature",
-   "published": "2026-11-25T00:00:00+00:00",
-   "fields": [
-    "quantum"
-   ],
-   "bucket": "quantum",
-   "tier": "more",
-   "score": 5.072,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Integrated photonics could overcome key size, power and performance trade-offs in augmented-reality glasses, enabling compact, efficient displays while opening opportunities across quantum computing, bioimaging and optical sensing.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/s41586-026-11146-7"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "b0734ff1ebbf3b0ceef5ab22873dde5c66261319",
-   "title": "Trump-backed crypto token takes another dive",
-   "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-   "source": "TechCrunch",
-   "published": "2026-11-29T18:38:49+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 4.977,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The WLFI token has fallen more than 90% from its all-time high.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "4e779ae5351c71d94ce8b75cd3284949dc8c7163",
-   "title": "Your family should have a shared two-factor authentication code",
-   "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-   "source": "shkspr.mobi via HN",
-   "published": "2026-11-29T13:02:00+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 4.954,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "\"Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx\" Despite not being a parent, a surprising number of my imaginary children have suffered phone-related calamities recently. If you're unfamiliar with the scam, that's not my child. It's someone enslaved in a call-centre who will impersonate a relative and gradually extract your money, banking details, or personal…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "shkspr.mobi via HN",
-     "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "6bbe5268dac65fbf84193781c8ae53d3744f1f24",
-   "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
-   "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/",
-   "source": "TechCrunch",
-   "published": "2026-11-29T18:00:00+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 4.94,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "At over $300, the QuietOn are a pricey purchase.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "563a39941fcf71088537c77eb224d6320e8e472a",
-   "title": "How GoPro built a better action camera at the exact right time",
-   "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history",
-   "source": "The Verge",
-   "published": "2026-11-29T17:14:57+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 4.899,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet became a mainstream phenomenon, and as social media caused […]",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Verge",
-     "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "943727133fe67e928ab45d658afb2bebc576d4ea",
-   "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
-   "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
-   "source": "TechCrunch",
-   "published": "2026-11-29T17:06:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 4.891,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
    "id": "78b270e5091ed133bb8e7dacd0c80fdf40bfb606",
    "title": "Universal 3D nanoscale assembly with DNA polycubes",
    "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aeh7974?af=R",
@@ -640,7 +927,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.591,
+   "score": 4.539,
    "coverage": 1,
    "intersection": false,
    "summary": "Building three-dimensional (3D) structures at the nanoscale with control over both their shape and the placement of functional components is a central goal of nanotechnology, yet most fabrication methods remain restricted to flat or simple repetitive geometries. Self-assembly of DNA building blocks offers a route to programmable architectures, but assembling large, arbitrary 3D objects from a…",
@@ -668,7 +955,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.591,
+   "score": 4.539,
    "coverage": 1,
    "intersection": false,
    "summary": "Light-activated nanorobots use self-propulsion to actively cross the blood-brain barrier and improve brain drug delivery.",
@@ -696,7 +983,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.591,
+   "score": 4.539,
    "coverage": 1,
    "intersection": false,
    "summary": "Inverse design finds the fewest DNA cube types needed to self-assemble a target three-dimensional shape.",
@@ -725,7 +1012,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.555,
+   "score": 4.524,
    "coverage": 1,
    "intersection": true,
    "summary": "SoftBank has completed its acquisition of the Robotics and AI Institute from Hyundai Motor Group, expanding its robotics portfolio as the research organization looks to fill 24 open positions in Massachusetts and Switzerland.",
@@ -743,87 +1030,84 @@
    "kind": "article"
   },
   {
-   "id": "00574407bc9558cf1323bb23ebee4fcfe2489c07",
-   "title": "How does Orchard AI fit into John Deere’s technology portfolio?",
-   "url": "https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/",
-   "source": "The Robot Report",
-   "published": "2026-11-23T20:29:55+00:00",
+   "id": "e9d4474d2b6dac7bd3b1b9ef475c1afb445cacbf",
+   "title": "Why do some robots feel creepy? We deliberately built one to find out",
+   "url": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
+   "source": "Robohub",
+   "published": "2026-11-30T09:34:17+00:00",
    "fields": [
-    "ai",
     "robotics"
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.533,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "John Deere said the deal strengthens its ability to help growers make more informed decisions throughout the growing season.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Robot Report",
-     "url": "https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "57a2a6c66b1c2eac54d4530b4be7b71df8267f99",
-   "title": "Special Report: Engineering Focus on Motion Control",
-   "url": "https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/",
-   "source": "The Robot Report",
-   "published": "2026-11-23T15:16:26+00:00",
-   "fields": [
-    "ai",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 4.528,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "The Robot Report looks at recent advances in automation for manufacturing, from improvements in technologies and use cases to the potential of humanoids and AI.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Robot Report",
-     "url": "https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "0f99575864156ade4c325715ff049646e5b12fc1",
-   "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
-   "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-   "source": "IEEE Spectrum AI",
-   "published": "2026-11-27T14:00:01+00:00",
-   "fields": [
-    "ai",
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 4.432,
+   "score": 4.32,
    "coverage": 1,
    "intersection": false,
-   "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job. At the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples,…",
+   "summary": "A robot called Spike: creepy and unsettling or cool and cute? Jessica Turner, CC BY-NC-SA By Jessica Turner, University of Waikato; Jemma König, University of Waikato, and Nicholas Vanderschantz, University of Waikato Robots no longer exist only in popular culture or science fiction. While we might be familiar with the likes of WALL-E, Baymax, the […]",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "IEEE Spectrum AI",
-     "url": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai"
+     "title": "Robohub",
+     "url": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "42ef8cdf53fd1c2b8fad0ba29fc675614a45a75c",
+   "title": "French National Quantum Update: November 2026",
+   "url": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
+   "source": "The Quantum Insider",
+   "published": "2026-11-30T09:25:58+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 4.315,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice & Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and electronics needed to control them. French companies also expanded their research and commercial ties in Europe, the Gulf […]",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "7735298269ba84b6a0c3ae026ee637e95f366917",
+   "title": "Thales Alenia Space Advances Europe’s Quantum Satellite Communications Project",
+   "url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/",
+   "source": "The Quantum Insider",
+   "published": "2026-11-30T09:25:36+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 4.315,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Thales Alenia Space, the joint venture between Thales (67%) and Leonardo (33%), has signed two contract amendments with the European Space Agency (ESA), as prime contractor for the TeQuantS[1] project, aimed at developing quantum communication technologies between Space and Earth. The project is part of the Industrial Competitiveness component of […]",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/11/30/thales-alenia-space-europe-quantum-satellite-communications/"
     }
    ],
    "also_covered_by": [],
@@ -840,10 +1124,10 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.111,
+   "score": 4.048,
    "coverage": 1,
    "intersection": false,
-   "summary": "On 5 November, 10 teams descended upon a 52-acre mock town in College Station, Texas called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado and a nighttime strike on a military base. At stake? US $2.5 million in prize money. The scenarios were the final of the DARPA…",
+   "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a nighttime strike on a military base. At stake? US $2.5 million in prize money. The scenarios were the final of the DARPA…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
@@ -852,291 +1136,6 @@
     {
      "title": "IEEE Spectrum Robotics",
      "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "7441c59b5063247a349c7272a88b2615bbb1673a",
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "source": "TechCrunch",
-   "published": "2026-11-28T20:45:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 4.05,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "3973f080fe72e2589fe0696afb38868187d128db",
-   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-   "source": "TechCrunch",
-   "published": "2026-11-28T14:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.864,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "ee755eec219573c76f4fddd978bc7c03cc0641f4",
-   "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-   "url": "https://arxiv.org/abs/2611.34925",
-   "source": "arXiv cs.RO",
-   "published": "2026-11-25T18:58:56+00:00",
-   "fields": [
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.625,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Simulation is essential for marine robotics, yet existing platforms often trade off between visually realistic worlds, high-throughput experimentation, and ocean-condition realism grounded in real data. We present OneOcean, a data-grounded simulation suite and benchmark built around a unified spatiotemporal ocean-environment product that harmonizes bathymetry with data-driven currents and tides,…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.RO",
-     "url": "https://arxiv.org/abs/2611.34925"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "1811f72aafec7f5af2e835a4315364f828fc9a72",
-   "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
-   "url": "https://arxiv.org/abs/2611.34915",
-   "source": "arXiv cs.RO",
-   "published": "2026-11-25T18:57:52+00:00",
-   "fields": [
-    "ai",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.625,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Vision-language models (VLMs) enable robots to reason about semantic and spatio-temporal context, verify task-relevant objects, and guide sensing and navigation. Persistent memory can reduce redundant search for field robots, but when should a memory continue to guide behavior? Repeated misses may suggest that a memory is stale. Our experiments show why this evidence can remain ambiguous under…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.RO",
-     "url": "https://arxiv.org/abs/2611.34915"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "5e202e90a7d9de01c09d8423ef7b702c87418c82",
-   "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
-   "url": "https://arxiv.org/abs/2611.34914",
-   "source": "arXiv cs.RO",
-   "published": "2026-11-25T18:57:29+00:00",
-   "fields": [
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.625,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts they were trained on: when objects are moved or obstacles block the way, they carry them to the wrong place or into collisions. Fine-tuning on new layouts needs robot data for each one and erodes skills the model already has. We introduce Cairn, which keeps the VLA frozen and…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.RO",
-     "url": "https://arxiv.org/abs/2611.34914"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "a81a318c2340f6276950a3266661ba481dd37d3b",
-   "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
-   "url": "https://arxiv.org/abs/2611.34864",
-   "source": "arXiv cs.AI",
-   "published": "2026-11-25T18:30:43+00:00",
-   "fields": [
-    "ai",
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.623,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Since vision-language-action (VLA) policies can inherit the slow pace of human demonstrations, accelerating these demonstrations before fine-tuning can lead to faster VLA policies without an additional speed-selection module at deployment. Several offline speedup methods have focused on identifying segments that require less precision and assigning predefined speedup factors to the segments.…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.AI",
-     "url": "https://arxiv.org/abs/2611.34864"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "f5f1fa6307e81909a3dcd2536c830f4f52637830",
-   "title": "GXO doubling down on robotics in 2027",
-   "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
-   "source": "The Robot Report",
-   "published": "2026-11-27T13:56:43+00:00",
-   "fields": [
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.431,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "GXO didn't disclose which providers it would increase deployments with, but let's take a look at the existing technologies in its portfolio.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Robot Report",
-     "url": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "470af98e4a04b9b1253d8d135e309f5da50650eb",
-   "title": "Bank of England Urges Firms to Move Faster on Quantum Security",
-   "url": "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/",
-   "source": "The Quantum Insider",
-   "published": "2026-11-27T09:12:21+00:00",
-   "fields": [
-    "quantum"
-   ],
-   "bucket": "quantum",
-   "tier": "more",
-   "score": 3.376,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The Bank of England urged financial firms with the greatest impact on the stability of the U.K. financial system to move faster than the national timetable for adopting quantum-resistant cryptography, warning that delays at a single technology provider could disrupt services at several firms at once. In its November Financial Stability Report, the […]",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Quantum Insider",
-     "url": "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "c881f1e7111092b00f4c9abf2185c653321fe34c",
-   "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-   "source": "TechCrunch",
-   "published": "2026-11-26T20:03:54+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.257,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "2d7f8b4f8454af3138b975bc7f8d7a019ddb5d13",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "url": "https://huggingface.co/blog/video-trainium3",
-   "source": "Hugging Face Blog",
-   "published": "2026-11-27T00:00:00+00:00",
-   "fields": [
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 2.788,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Hugging Face Blog",
-     "url": "https://huggingface.co/blog/video-trainium3"
     }
    ],
    "also_covered_by": [],
