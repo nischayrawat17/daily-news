@@ -1,0 +1,109 @@
+{
+ "id": "large-language-model",
+ "title": "Large language model",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T13:03:12+00:00",
+ "tldr": "A large language model (LLM) is a machine learning model (typically a neural network) trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "They are the basis for many modern chatbots, such as ChatGPT, Claude, Vibe, Gemini, Grok, Qwen and DeepSeek. LLMs are typically based on the transformer neural network architecture. Generative pre-trained transformers (GPTs) are a type of LLM that is pre-trained to predict the next word. GPTs are then often fine-tuned to follow instructions and to behave as assistants. Biased or inaccurate training data can make an LLM's output less reliable. A software harness can provide LLMs with memory and access to tools such as web search. Benchmark evaluations for LLMs attempt to measure model reasoning, factual accuracy, alignment, and safety.\n\n### Dataset preprocessing\n\nTokenization. As machine learning algorithms process numbers rather than text, the text must be converted to numbers. In the first step, a vocabulary is decided upon, then integer indices are arbitrarily but uniquely assigned to each vocabulary entry, and finally, an embedding is associated with the integer index. Algorithms include byte-pair encoding (BPE) and WordPiece. There are also special tokens serving as control characters, such as [MASK] for masked-out token (as used in BERT), and [UNK] (\"unknown\") for characters not appearing in the vocabulary. Also, some special symbols are used to denote special text formatting. For example, \"Ġ\" denotes a preceding whitespace in RoBERTa and GPT and \"##\" denotes continuation of a preceding word in BERT.\n\n### Training\n\nAn LLM is a type of foundation model trained on language. LLMs can be trained in different ways. In particular, GPT models are first pretrained to predict the next word on a large amount of data, before being fine-tuned.\n\nCost. Substantial infrastructure is necessary for training the largest models. The tendency towards larger models is visible in the list of large language models. For example, the training of GPT-2 (i.e. a 1.5-billion-parameter model) in 2019 cost $50,000, while training of the PaLM (i.e. a 540-billion-parameter model) in 2022 cost $8 million, and Megatron-Turing NLG 530B (in 2021) cost around $11 million. The qualifier \"large\" in \"large language model\" is inherently vague, as there is no definitive threshold for the number of parameters required to qualify as \"large\".\n\nFine-tuning.\n\n### Inference\n\nInference is the process of providing input to a trained large language model and receiving generated output, such as text, images, code, or other files.\n\nHosted inference runs a language model on remote AI data centers and makes the output available to users over the Internet.\n\nSome open-weight language models can be downloaded and run locally on a personal computer. The model files are stored on local storage, while during inference the model weights and other data are held in memory for processing.",
+ "history": "Before the emergence of transformer-based models in 2017, some language models were considered large relative to the computational and data constraints of their time. In the 1970s, Frederick Jelinek and his colleagues at IBM applied n-gram language models to automatic speech recognition. In the early 1990s, IBM's statistical models pioneered word alignment techniques for machine translation, laying the groundwork for corpus-based language modeling. In 2001, a smoothed *n*-gram model, such as those employing Kneser–Ney smoothing, trained on 300 million words, achieved state-of-the-art perplexity on benchmark tests. During the 2000s, with the rise of widespread internet access, researchers began compiling massive text datasets from the web (\"web as corpus\") to train statistical language models.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Language model",
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Large language model?",
+   "back": "A large language model (LLM) is a machine learning model (typically a neural network) trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts."
+  }
+ ],
+ "figure": {
+  "file": "The_number_of_publications_about_Large_Language_Models_by_year.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/The_number_of_publications_about_Large_Language_Models_by_year.png/960px-The_number_of_publications_about_Large_Language_Models_by_year.png",
+  "page": "https://commons.wikimedia.org/wiki/File:The_number_of_publications_about_Large_Language_Models_by_year.png",
+  "description": "The number of publications about Large Language Models by year grouped by publication types. The patent data for 2024 and 2025 are incomplete due to Patent Publication Delay.[1]",
+  "author": "ApoieRacional",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Large language models for automated scholarly paper review: A survey",
+   "url": "https://arxiv.org/abs/2501.10326",
+   "summary": "Large language models (LLMs) have significantly impacted human society, influencing various domains. Among them, academia is not simply a domain affected by LLMs, but it is also the pivotal force in the development of LLMs. In academic publication, this phenomenon is represented during the incorporation of LLMs into the peer review mechanism for reviewing manuscripts. LLMs hold transformative potential for the full-scale implementation of automated scholarly paper review (ASPR), but they also pose new issues and challenges that need to be addressed. In this survey paper, we aim to provide a holistic view of ASPR in the era of LLMs. We begin with a survey to find out which LLMs are used to…",
+   "published": "2025-01-17",
+   "authors": [
+    "Zhenzhen Zhuang",
+    "Jiandong Chen",
+    "Hongfeng Xu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Can Large Language Model Agents Learn by Watching Tutorial Videos?",
+   "url": "https://arxiv.org/abs/2611.01460",
+   "summary": "Humans continuously acquire knowledge from carefully crafted materials such as books and tutorial videos, carrying that understanding into future tasks. Millions of such instructional videos are uploaded online every day, yet LLM agents remain unable to exploit this ever-expanding wealth of human teaching. Their capabilities are frozen after training, while parameter updates at scale remain prohibitively expensive. This raises the central question: can LLM agents learn from this vast instructional resource without parameter updates? We introduce Tutorial Agentic Learning (TAL), a nonparametric continual-learning paradigm that consolidates tutorial videos into a persistent, structured…",
+   "published": "2026-11-01",
+   "authors": [
+    "Haoyu Zhao",
+    "Zafeirios Fountas",
+    "Jun Wang"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Large Language Model-Assisted UAV Operations and Communications: A Multifaceted Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2602.19534",
+   "summary": "Uncrewed Aerial Vehicles (UAVs) are widely deployed across diverse applications due to their mobility and agility. Recent advances in Large Language Models (LLMs) offer a transformative opportunity to enhance UAV intelligence beyond conventional optimization-based and learning-based approaches. By integrating LLMs into UAV systems, advanced environmental understanding, swarm coordination, mobility optimization, and high-level task reasoning can be achieved, thereby allowing more adaptive and context-aware aerial operations. This survey systematically explores the intersection of LLMs and UAV technologies and proposes a unified framework that consolidates existing architectures,…",
+   "published": "2026-02-23",
+   "authors": [
+    "Yousef Emami",
+    "Hao Zhou",
+    "Radha Reddy",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Large language model",
+   "url": "https://en.wikipedia.org/wiki/Large_language_model"
+  },
+  {
+   "title": "Wikimedia Commons: The_number_of_publications_about_Large_Language_Models_by_year.png",
+   "url": "https://commons.wikimedia.org/wiki/File:The_number_of_publications_about_Large_Language_Models_by_year.png"
+  },
+  {
+   "title": "Large language models for automated scholarly paper review: A survey",
+   "url": "https://arxiv.org/abs/2501.10326"
+  },
+  {
+   "title": "Can Large Language Model Agents Learn by Watching Tutorial Videos?",
+   "url": "https://arxiv.org/abs/2611.01460"
+  },
+  {
+   "title": "Large Language Model-Assisted UAV Operations and Communications: A Multifaceted Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2602.19534"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Large language model\" (revision 1388790660), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Large_language_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

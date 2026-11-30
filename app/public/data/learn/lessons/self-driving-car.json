@@ -1,0 +1,108 @@
+{
+ "id": "self-driving-car",
+ "title": "Self-driving car",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T13:02:15+00:00",
+ "tldr": "A self-driving car, also known as an autonomous car, driverless car, robotic car, or robo-car, is a car that is capable of operating with reduced or no human input. They are sometimes called robotaxis, though this term refers specifically to self-driving cars operated for a ridesharing company.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "As of 2026, the term \"self-driving\" lacks an agreed standard definition and is also subject to commercial advertising and branding considerations. In 2020, Waymo was the first to offer rides in driverless taxis in the operational design domain (ODD) of limited geographic areas, but as of late 2025, no system has achieved full autonomy in all domains - sometimes referred to as \"Level 5\" on a scale of 0 to 5 levels of automation defined by the global standards organization SAE International, or simply \"no driver\" as given by the classification system proposed by Mobileye in the US. Following a history of experimentation and development of advanced driver assistance systems (ADAS) after World War II, two main technologies are now primarily used: LiDAR (Light Detection and Ranging), and visual sensors (cameras) which capture images and video like human eyes.\n\n### Definitions\n\nOrganizations such as the global standards body SAE International (SAE) have proposed terminology to describe technical capabilities. However, most terms have no standard definition and are employed variously by vendors and others. Proposals to adopt aviation automation terminology for cars has also not prevailed.\n\nThe first consideration is the operational design domain (ODD). The concept presumes that automated systems have limitations. Relating system function to the ODD it supports is important for developers and regulators to establish and communicate safe operating conditions. Systems should operate within those limitations. Some systems recognize the ODD and modify their behavior accordingly. For example, an autonomous car might recognize that traffic is heavy and disable its automated lane change feature.\n\n### Technology\n\nArchitecture. The perception system processes visual and audio data from outside and inside the car to create a local model of the vehicle, the road, traffic, traffic controls and other observable objects, and their relative motion. The control system then takes actions to move the vehicle, considering the local model, road map, and driving regulations. Educational robotics modules, such as the NSDL-hosted \"Thinking Robotics\" activity, show how foundational decision-making and sensor-based navigation concepts are used in autonomous vehicles.\n\nSeveral classifications have been proposed to describe ADAS technology. One proposal is to adopt these categories: navigation, path planning, perception, and car control.\n\n### Challenges\n\nObstacles. The primary obstacle to ACs is the advanced software and mapping required to make them work safely across the wide variety of conditions that drivers experience. In addition to handling day/night driving in good and bad weather on roads of arbitrary quality, ACs must cope with other vehicles, road obstacles, poor/missing traffic controls, flawed maps, and handle endless edge cases, such as following the instructions of a police officer managing traffic at a crash site. Experimental studies show that trust in autonomous vehicles drops sharply after system failures, especially in control‑related scenarios.\n\nOther obstacles include cost, liability, consumer reluctance, ethical dilemmas, security, privacy, and legal/regulatory framework.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automation",
+  "Lidar",
+  "Control system",
+  "BEAM robotics",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Self-driving car?",
+   "back": "A self-driving car, also known as an autonomous car, driverless car, robotic car, or robo-car, is a car that is capable of operating with reduced or no human input. They are sometimes called robotaxis, though this term refers specifically to self-driving cars operated for a ridesharing company."
+  }
+ ],
+ "figure": {
+  "file": "Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Zoox_Self_Driving_Car_Brickell%2C_Miami_April_2026.jpg/960px-Zoox_Self_Driving_Car_Brickell%2C_Miami_April_2026.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg",
+  "description": "Self-driving car, Miami, Florida",
+  "author": "Phillip Pessar",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Self-Driving Cars: A Survey",
+   "url": "https://arxiv.org/abs/1901.04407",
+   "summary": "We survey research on self-driving cars published in the literature focusing on autonomous cars developed since the DARPA challenges, which are equipped with an autonomy system that can be categorized as SAE level 3 or higher. The architecture of the autonomy system of self-driving cars is typically organized into the perception system and the decision-making system. The perception system is generally divided into many subsystems responsible for tasks such as self-driving-car localization, static obstacles mapping, moving obstacles detection and tracking, road mapping, traffic signalization detection and recognition, among others. The decision-making system is commonly partitioned as well…",
+   "published": "2019-01-14",
+   "authors": [
+    "Claudine Badue",
+    "Rânik Guidolini",
+    "Raphael Vivacqua Carneiro",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Motion Prediction on Self-driving Cars: A Review",
+   "url": "https://arxiv.org/abs/2011.03635",
+   "summary": "The autonomous vehicle motion prediction literature is reviewed. Motion prediction is the most challenging task in autonomous vehicles and self-drive cars. These challenges have been discussed. Later on, the state-of-theart has reviewed based on the most recent literature and the current challenges are discussed. The state-of-the-art consists of classical and physical methods, deep learning networks, and reinforcement learning. prons and cons of the methods and gap of the research presented in this review. Finally, the literature surrounding object tracking and motion will be presented. As a result, deep reinforcement learning is the best candidate to tackle self-driving cars.",
+   "published": "2020-11-06",
+   "authors": [
+    "Shahrokh Paravarzar",
+    "Belqes Mohammad"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Simulators for Testing Self-Driving Cars",
+   "url": "https://arxiv.org/abs/2101.05337",
+   "summary": "A rigorous and comprehensive testing plays a key role in training self-driving cars to handle variety of situations that they are expected to see on public roads. The physical testing on public roads is unsafe, costly, and not always reproducible. This is where testing in simulation helps fill the gap, however, the problem with simulation testing is that it is only as good as the simulator used for testing and how representative the simulated scenarios are of the real environment. In this paper, we identify key requirements that a good simulator must have. Further, we provide a comparison of commonly used simulators. Our analysis shows that CARLA and LGSVL simulators are the current…",
+   "published": "2021-01-13",
+   "authors": [
+    "Prabhjot Kaur",
+    "Samira Taghavi",
+    "Zhaofeng Tian",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Self-driving car",
+   "url": "https://en.wikipedia.org/wiki/Self-driving_car"
+  },
+  {
+   "title": "Wikimedia Commons: Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg"
+  },
+  {
+   "title": "Self-Driving Cars: A Survey",
+   "url": "https://arxiv.org/abs/1901.04407"
+  },
+  {
+   "title": "Motion Prediction on Self-driving Cars: A Review",
+   "url": "https://arxiv.org/abs/2011.03635"
+  },
+  {
+   "title": "A Survey on Simulators for Testing Self-Driving Cars",
+   "url": "https://arxiv.org/abs/2101.05337"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Self-driving car\" (revision 1388766260), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Self-driving_car",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "measurement-in-quantum-mechanics",
+ "title": "Measurement in quantum mechanics",
+ "field": "quantum",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T13:02:33+00:00",
+ "tldr": "In quantum physics, a measurement is the testing or manipulation of a physical system to yield a numerical result. A fundamental feature of quantum theory is that the predictions it makes are probabilistic.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The procedure for finding a probability involves combining a quantum state, which mathematically describes a quantum system, with a mathematical representation of the measurement to be performed on that system. The formula for this calculation is known as the Born rule. For example, a quantum particle like an electron can be described by a quantum state that associates to each point in space a complex number called a probability amplitude. Applying the Born rule to these amplitudes gives the probabilities that the electron will be found in one region or another when an experiment is performed to locate it. This is the best the theory can do; it cannot say for certain where the electron will be found. The same quantum state can also be used to make a prediction of how the electron will be *moving,* if an experiment is performed to measure its momentum instead of its position.\n\n### Mathematical formalism\n\n\"Observables\" as self-adjoint operators. In quantum mechanics, each physical system is associated with a Hilbert space, each element of which represents a possible state of the physical system. The approach codified by John von Neumann represents a measurement upon a physical system by a self-adjoint operator on that Hilbert space termed an \"observable\". These observables play the role of measurable quantities familiar from classical physics: position, momentum, energy, angular momentum and so on. The dimension of the Hilbert space may be infinite, as it is for the space of square-integrable functions on a line, which is used to define the quantum physics of a continuous degree of freedom. Alternatively, the Hilbert space may be finite-dimensional, as occurs for spin degrees of freedom.\n\n### Quantum information and computation\n\nQuantum information science studies how information science and its application as technology depend on quantum-mechanical phenomena. Understanding measurement in quantum physics is important for this field in many ways, some of which are briefly surveyed here.\n\nMeasurement, entropy, and distinguishability. The von Neumann entropy is a measure of the statistical uncertainty represented by a quantum state. For a density matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi></mstyle></mrow></math>, the von Neumann entropy is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi></mrow><mo stretchy=\"false\">(</mo><mi>ρ</mi><mi>log</mi><mo>⁡</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo>;</mo></mstyle></mrow></math>\n\nwriting <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi></mstyle></mrow></math> in terms of its basis of eigenvectors,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></munder><msub><mi>λ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mi>i</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mi>i</mi><mo stretchy=\"false\">|</mo><mo>,</mo></mstyle></mrow></math>\n\nthe von Neumann entropy is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></munder><msub><mi>λ</mi><mrow><mi>i</mi></mrow></msub><mi>log</mi><mo>⁡</mo><msub><mi>λ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThis is the Shannon entropy of the set of eigenvalues interpreted as a probability distribution, and so the von Neumann entropy is the Shannon entropy of the random variable defined by measuring in the eigenbasis of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi></mstyle></mrow></math>.\n\n### Laboratory implementations\n\nThe range of physical procedures to which the mathematics of quantum measurement can be applied is very broad. In the early years of the subject, laboratory procedures involved the recording of spectral lines, the darkening of photographic film, the observation of scintillations, finding tracks in cloud chambers, and hearing clicks from Geiger counters. Language from this era persists, such as the description of measurement outcomes in the abstract as \"detector clicks\".\n\nThe double-slit experiment is a prototypical illustration of quantum interference, typically described using electrons or photons. The first interference experiment to be carried out in a regime where both wave-like and particle-like aspects of photon behavior are significant was G. I. Taylor's test in 1909.",
+ "history": "The \"old quantum theory\". The old quantum theory is a collection of results from the years 1900–1925 which predate modern quantum mechanics. The theory was never complete or self-consistent, but was rather a set of heuristic corrections to classical mechanics. The theory is now understood as a semi-classical approximation to modern quantum mechanics. Notable results from this period include Max Planck's calculation of the blackbody radiation spectrum, Albert Einstein's explanation of the photoelectric effect, Einstein and Peter Debye's work on the specific heat of solids, Niels Bohr and Hendrika van Leeuwen's proof that classical physics cannot account for magnetism, Bohr's model of the hydrogen atom and Arnold Sommerfeld's extension of the Bohr model to include relativistic effects.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Observable",
+  "Energy (signal processing)",
+  "Quantum information science",
+  "Density matrix"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Measurement in quantum mechanics?",
+   "back": "In quantum physics, a measurement is the testing or manipulation of a physical system to yield a numerical result. A fundamental feature of quantum theory is that the predictions it makes are probabilistic."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Irreversibility, equilibrium and measurement in quantum mechanics",
+   "url": "https://arxiv.org/abs/2607.19142",
+   "summary": "Quantum mechanics is widely recognised as being incomplete. It is not consistent with the second law of thermodynamics and does not provide a scientifically credible physical account of the measurement process, the means by which coherence is broken and classically observable states are recorded. This has led to many ad hoc assumptions being used to account for various properties of quantum systems, among which is the coherence time of quantum devices that determines their ability to perform computations. Here, we show that all these properties can be accommodated naturally and consistently in the context of mixing quantum systems which exhibit continuous spectra, as arises in the…",
+   "published": "2026-07-21",
+   "authors": [
+    "Christopher J. N. Coveney",
+    "Peter V. Coveney"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Characterizing mixing and measurement in quantum mechanics",
+   "url": "https://arxiv.org/abs/quant-ph/0008073v1",
+   "summary": "What fundamental constraints characterize the relationship between a mixture $ρ= \\sum_i p_i ρ_i$ of quantum states, the states $ρ_i$ being mixed, and the probabilities $p_i$? What fundamental constraints characterize the relationship between prior and posterior states in a quantum measurement? In this paper we show that there are many surprisingly strong constraints on these mixing and measurement processes that can be expressed simply in terms of the eigenvalues of the quantum states involved. These constraints capture in a succinct fashion what it means to say that a quantum measurement acquires information about the system being measured, and considerably simplify the proofs of many…",
+   "published": "2000-08-16",
+   "authors": [
+    "M. A. Nielsen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Simple Approach To Measurement in Quantum Mechanics",
+   "url": "https://arxiv.org/abs/2003.03413",
+   "summary": "A simple way, accessible to undergraduates, is given to understand measurements in quantum mechanics. The ensemble interpretation of quantum mechanics is natural and provides this simple access to the measurement problem. This paper explains measurement in terms of this relatively young interpretation, first made rigorous by L. Ballentine starting in the 1970's. Its facility is demonstrated through a detailed explication of the Wigner Friend argument using the Stern Gerlach experiment. Following a recent textbook, this approach is developed further through analysis of free particle states as well as the Schrodinger cat paradox. Some pitfalls of the Copenhagen interpretation are drawn out.",
+   "published": "2020-03-04",
+   "authors": [
+    "Anthony Rizzi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Measurement in quantum mechanics",
+   "url": "https://en.wikipedia.org/wiki/Measurement_in_quantum_mechanics"
+  },
+  {
+   "title": "Irreversibility, equilibrium and measurement in quantum mechanics",
+   "url": "https://arxiv.org/abs/2607.19142"
+  },
+  {
+   "title": "Characterizing mixing and measurement in quantum mechanics",
+   "url": "https://arxiv.org/abs/quant-ph/0008073v1"
+  },
+  {
+   "title": "A Simple Approach To Measurement in Quantum Mechanics",
+   "url": "https://arxiv.org/abs/2003.03413"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Measurement in quantum mechanics\" (revision 1383535646), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Measurement_in_quantum_mechanics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "ai-winter",
+ "title": "AI winter",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [
+  "history"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-30T13:04:10+00:00",
+ "tldr": "In the history of artificial intelligence (AI), an AI winter is a period of reduced funding and interest in AI research. The field has experienced several hype cycles, followed by disappointment and criticism, followed by funding cuts, followed by renewed interest years or even decades later.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term first appeared in 1984 as the topic of a panel discussion at the annual meeting of AAAI (then called the \"American Association of Artificial Intelligence\"). Roger Schank and John McDermott—two leading AI researchers who experienced the \"winter\" of the 1970s—warned the business community that enthusiasm for AI had spiraled out of control in the 1980s and that disappointment could certainly follow. They described a chain reaction, similar to a \"nuclear winter\", that would begin with pessimism in the AI community, followed by pessimism in the press, followed by a severe cutback in funding, followed by the end of serious research. Three years later, the billion-dollar AI industry began to collapse.\n\n### Early episodes\n\nMachine translation and the ALPAC report of 1966. Natural language processing (NLP) research has its roots in the early 1930s and began its existence with the work on machine translation (MT). However, significant advancements and applications began to emerge after the publication of Warren Weaver's influential memorandum, *Machine translation of languages: fourteen essays* in 1949. The memorandum generated great excitement within the research community. In the following years, notable events unfolded: IBM embarked on the development of the first machine, MIT appointed its first full-time professor in machine translation, and several conferences dedicated to MT took place. The culmination came with the public demonstration of the Georgetown–IBM machine, which garnered widespread attention in respected newspapers in 1954.\n\n### Setbacks of 1974\n\nLighthill report. In 1973, professor Sir James Lighthill was asked by the UK Parliament to evaluate the state of AI research in the United Kingdom. His report, now called the Lighthill report, criticized the utter failure of AI to achieve its \"grandiose objectives\". He concluded that nothing being done in AI could not be done in other sciences. He specifically mentioned the problem of \"combinatorial explosion\" or \"intractability\", which implied that many of AI's most successful algorithms would grind to a halt on real world problems and were only suitable for solving \"toy\" versions.\n\nThe report was contested in a debate broadcast in the BBC \"Controversy\" series in 1973.\n\n### Setbacks of the late 1980s and early 1990s\n\nCollapse of the LISP machine market. In the 1980s, a form of AI program called an \"expert system\" was adopted by corporations around the world. The first commercial expert system was XCON, developed at Carnegie Mellon for Digital Equipment Corporation, and it was an enormous success: it was estimated to have saved the company 40 million dollars over just six years of operation. Corporations around the world began to develop and deploy expert systems and by 1985 they were spending over a billion dollars on AI, most of it to in-house AI departments. An industry grew up to support them, including software companies like Teknowledge and Intellicorp (KEE), and hardware companies like Symbolics and LISP Machines Inc.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Applications of artificial intelligence",
+  "Artificial intelligence",
+  "Explainable artificial intelligence",
+  "Friendly artificial intelligence",
+  "Open-source artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is AI winter?",
+   "back": "In the history of artificial intelligence (AI), an AI winter is a period of reduced funding and interest in AI research. The field has experienced several hype cycles, followed by disappointment and criticism, followed by funding cuts, followed by renewed interest years or even decades later."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Mathematics of AI Winters: The mathematical Taxonomy of Paradigm Fragility in AI Winter",
+   "url": "https://arxiv.org/abs/2606.12610",
+   "summary": "Two major periods of reduced funding and confidence in artificial intelligence research, commonly called the first and second AI winters, are usually explained through engineering failure, commercial disappointment, and inflated expectations. This article develops a complementary thesis: that the dominant paradigms of those periods also met genuine formal barriers, including limitations of representation, optimisation, computational complexity, statistical learnability, and high-dimensional approximation. The contribution is synthetic rather than archival. We do not claim that particular theorems mechanically caused the winters; rather, we show that several central disappointments of early…",
+   "published": "2026-06-10",
+   "authors": [
+    "Miquel Noguer i Alonso",
+    "David Pacheco Aznar"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The 6-Ds of Creating AI-Enabled Systems",
+   "url": "https://arxiv.org/abs/2202.03172",
+   "summary": "We are entering our tenth year of the current Artificial Intelligence (AI) spring, and, as with previous AI hype cycles, the threat of an AI winter looms. AI winters occurred because of ineffective approaches towards navigating the technology valley of death. The 6-D framework provides an end-to-end framework to successfully navigate this challenge. The 6-D framework starts with problem decomposition to identify potential AI solutions, and ends with considerations for deployment of AI-enabled systems. Each component of the 6-D framework and a precision medicine use case is described in this paper.",
+   "published": "2022-02-04",
+   "authors": [
+    "John Piorkowski"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Artificial Intelligence from Idea to Implementation. How Can AI Reshape the Education Landscape?",
+   "url": "https://arxiv.org/abs/2407.20236",
+   "summary": "This introductory chapter provides an overview of the evolution and impact of Artificial Intelligence technologies in today society. Beginning with a historical context while exploring a few general definitions of AI, the author provides a timeline of the used technologies, highlighting its periods of stagnation, commonly referred to as AI winters, and the subsequent resurgence fueled by relentless enthusiasm and investment. The narrative then transitions to focus on the transformative effects of AI on society at large, with a particular emphasis on educational applications. Through examples, the paper shows how AI technologies have moved from theoretical constructs to practical tools that…",
+   "published": "2024-07-14",
+   "authors": [
+    "Catalin Vrabie"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: AI winter",
+   "url": "https://en.wikipedia.org/wiki/AI_winter"
+  },
+  {
+   "title": "The Mathematics of AI Winters: The mathematical Taxonomy of Paradigm Fragility in AI Winter",
+   "url": "https://arxiv.org/abs/2606.12610"
+  },
+  {
+   "title": "The 6-Ds of Creating AI-Enabled Systems",
+   "url": "https://arxiv.org/abs/2202.03172"
+  },
+  {
+   "title": "Artificial Intelligence from Idea to Implementation. How Can AI Reshape the Education Landscape?",
+   "url": "https://arxiv.org/abs/2407.20236"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"AI winter\" (revision 1387290887), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/AI_winter",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

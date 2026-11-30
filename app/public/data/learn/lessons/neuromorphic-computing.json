@@ -1,0 +1,99 @@
+{
+ "id": "neuromorphic-computing",
+ "title": "Neuromorphic computing",
+ "field": "general-tech",
+ "level": "advanced",
+ "tags": [
+  "intersection"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-30T13:03:01+00:00",
+ "tldr": "Neuromorphic computing is a computing approach inspired by the human brain's structure and function. It uses artificial neurons to perform computations, mimicking neural systems for tasks such as perception, motor control, and multisensory integration.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These systems, implemented in analog, digital, or mixed-mode VLSI, prioritize robustness, adaptability, and learning by emulating the brain’s distributed processing across small computing elements. This interdisciplinary field integrates biology, physics, mathematics, computer science, and electronic engineering to develop systems that emulate the brain’s morphology and computational strategies. Neuromorphic systems aim to enhance energy efficiency and computational power for applications including artificial intelligence, robotics, pattern recognition, and sensory processing.\n\n### Neurological inspiration\n\nNeuromorphic engineering emulates the brain’s structure and operations, focusing on the analog nature of biological computation and the role of neurons in cognition. The brain processes information via neurons using chemical signals, abstracted into mathematical functions. Neuromorphic systems distribute computation across small elements, similar to neurons, using methods guided by anatomical and functional neural maps from electron microscopy and neural connection studies.\n\n### Implementation\n\nNeuromorphic systems employ hardware such as oxide-based memristors, spintronic memories, threshold switches, and transistors. Software implementations train spiking neural networks using error backpropagation.\n\nNeuromemristive systems. Neuromemristive systems use memristors to implement neuroplasticity, focusing on abstract neural network models rather than detailed biological mimicry. These systems could enable applications in speech recognition, face recognition, and object recognition, and can replace conventional digital logic gates. Memristors can be used in neuron circuits for both single-layer and multilayer perceptron based learning algorithms. The Caravelli-Traversa-Di Ventra equation describes memristive memory evolution, revealing tunneling phenomena and Lyapunov functions.\n\nNeuromorphic sensors.\n\n### Ethical considerations\n\nNeuromorphic systems raise the same ethical questions as those for other approaches to artificial intelligence. Daniel Lim argued that advanced neuromorphic systems could lead to machine consciousness, raising concerns about whether civil rights and other protocols should be extended to them. Legal debates, such as in *Acohs Pty Ltd v. Ucorp Pty Ltd*, question ownership of work produced by neuromorphic systems, as non-human-generated outputs may not be copyrightable.",
+ "history": "Carver Mead proposed one of the first applications for neuromorphic engineering in the late 1980s. In 2006, researchers at Georgia Tech developed a field programmable neural array, a silicon-based chip modeling neuron channel-ion characteristics. In 2011, MIT researchers created a chip mimicking synaptic communication using 400 transistors and standard CMOS techniques.\n\nIn 2012 HP Labs researchers reported that Mott memristors exhibit volatile behavior at low temperatures, enabling the creation of neuristors that mimic neuron behavior and support Turing machine components. Also in 2012, Purdue University researchers presented a neuromorphic chip design using lateral spin valves and memristors, noted for energy efficiency.\n\nThe 2013 Blue Brain Project creates detailed digital models of rodent brains.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Neuromorphic computing?",
+   "back": "Neuromorphic computing is a computing approach inspired by the human brain's structure and function. It uses artificial neurons to perform computations, mimicking neural systems for tasks such as perception, motor control, and multisensory integration."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review of Memory Wall for Neuromorphic Computing",
+   "url": "https://arxiv.org/abs/2502.16823",
+   "summary": "This paper reviews memory technologies used in Field-Programmable Gate Arrays (FPGAs) for neuromorphic computing, a brain-inspired approach transforming artificial intelligence with improved efficiency and performance. It focuses on the essential role of memory in FPGA-based neuromorphic systems, evaluating memory types such as Static Random-Access Memory (SRAM), Dynamic Random-Access Memory (DRAM), High-Bandwidth Memory (HBM), and emerging non-volatile memories like Resistive RAM (ReRAM) and Phase-Change Memory (PCM). These technologies are analyzed based on latency, bandwidth, power consumption, density, and scalability to assess their suitability for storing and processing neural network…",
+   "published": "2025-02-24",
+   "authors": [
+    "Dexter Le",
+    "Baran Arig",
+    "Murat Isik",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Bibliometric Review of Neuromorphic Computing and Spiking Neural Networks",
+   "url": "https://arxiv.org/abs/2304.06897",
+   "summary": "Neuromorphic computing and spiking neural networks aim to leverage biological inspiration to achieve greater energy efficiency and computational power beyond traditional von Neumann architectured machines. In particular, spiking neural networks hold the potential to advance artificial intelligence as the basis of third-generation neural networks. Aided by developments in memristive and compute-in-memory technologies, neuromorphic computing hardware is transitioning from laboratory prototype devices to commercial chipsets; ushering in an era of low-power computing. As a nexus of biological, computing, and material sciences, the literature surrounding these concepts is vast, varied, and…",
+   "published": "2023-04-14",
+   "authors": [
+    "Nicholas J. Pritchard",
+    "Andreas Wicenec",
+    "Mohammed Bennamoun",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Neuromorphic Computing and Neural Networks in Hardware",
+   "url": "https://arxiv.org/abs/1705.06963",
+   "summary": "Neuromorphic computing has come to refer to a variety of brain-inspired computers, devices, and models that contrast the pervasive von Neumann computer architecture. This biologically inspired approach has created highly connected synthetic neurons and synapses that can be used to model neuroscience theories as well as solve challenging machine learning problems. The promise of the technology is to create a brain-like ability to learn and adapt, but the technical challenges are significant, starting with an accurate neuroscience model of how the brain works, to finding materials and engineering breakthroughs to build devices to support these models, to creating a programming framework so…",
+   "published": "2017-05-19",
+   "authors": [
+    "Catherine D. Schuman",
+    "Thomas E. Potok",
+    "Robert M. Patton",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Neuromorphic computing",
+   "url": "https://en.wikipedia.org/wiki/Neuromorphic_computing"
+  },
+  {
+   "title": "A Review of Memory Wall for Neuromorphic Computing",
+   "url": "https://arxiv.org/abs/2502.16823"
+  },
+  {
+   "title": "A Bibliometric Review of Neuromorphic Computing and Spiking Neural Networks",
+   "url": "https://arxiv.org/abs/2304.06897"
+  },
+  {
+   "title": "A Survey of Neuromorphic Computing and Neural Networks in Hardware",
+   "url": "https://arxiv.org/abs/1705.06963"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Neuromorphic computing\" (revision 1381885409), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Neuromorphic_computing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "sensor-fusion",
+ "title": "Sensor fusion",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T13:04:02+00:00",
+ "tldr": "Sensor fusion is a process of combining sensor data or data derived from disparate sources so that the resulting information has less uncertainty than would be possible if these sources were used individually. For instance, one could potentially obtain a more accurate location estimate of an indoor object by combining multiple data sources such as video cameras and WiFi localization signals.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term *uncertainty reduction* in this case can mean more accurate, more complete, or more dependable, or refer to the result of an emerging view, such as stereoscopic vision (calculation of depth information by combining two-dimensional images from two cameras at slightly different viewpoints). The data sources for a fusion process are not specified to originate from identical sensors. One can distinguish *direct fusion*, *indirect fusion* and fusion of the outputs of the former two. Direct fusion is the fusion of sensor data from a set of heterogeneous or homogeneous sensors, soft sensors, and history values of sensor data, while indirect fusion uses information sources like *a priori* knowledge about the environment and human input.\n\n### Algorithms\n\nSensor fusion is a term that covers a number of methods and algorithms, including:\n\n- Kalman filter\n- Bayesian networks\n- Dempster–Shafer\n- Convolutional neural network\n- Gaussian processes\n\n### Centralized versus decentralized\n\nIn sensor fusion, centralized versus decentralized refers to where the fusion of the data occurs. In centralized fusion, the clients simply forward all of the data to a central location, and some entity at the central location is responsible for correlating and fusing the data. In decentralized, the clients take full responsibility for fusing the data. \"In this case, every sensor or platform can be viewed as an intelligent asset having some degree of autonomy in decision-making.\"\n\nMultiple combinations of centralized and decentralized systems exist.\n\nAnother classification of sensor configuration refers to the coordination of information flow between sensors. These mechanisms provide a way to resolve conflicts or disagreements and to allow the development of dynamic sensing strategies.\n\n### Levels\n\nThere are several categories or levels of sensor fusion that are commonly used.\n\n- Level 0 – Data alignment\n- Level 1 – Entity assessment (e.g. signal/feature/object).\n\n- Tracking and object detection/recognition/identification\n- Level 2 – Situation assessment\n- Level 3 – Impact assessment\n- Level 4 – Process refinement (i.e. sensor management)\n- Level 5 – User refinement\n\nSensor fusion level can also be defined basing on the kind of information used to feed the fusion algorithm. More precisely, sensor fusion can be performed fusing raw data coming from different sources, extrapolated features or even decision made by single nodes.\n\n- Data level - data level (or early) fusion aims to fuse raw data from multiple sources and represent the fusion technique at the lowest level of abstraction.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Accelerometers\n- Electronic Support Measures (ESM)\n- Flash LIDAR\n- Global Positioning System (GPS)\n- Infrared / thermal imaging camera\n- Magnetic sensors\n- MEMS\n- Phased array\n- Radar\n- Radiotelescopes, such as the proposed Square Kilometre Array, the largest sensor ever to be built\n- Scanning LIDAR\n- Seismic sensors\n- Sonar and other acoustic\n- Sonobuoys\n- TV cameras\n- →Additional List of sensors",
+ "connections": [
+  "Extended Kalman filter",
+  "Kalman filter",
+  "Convolutional neural network",
+  "Neural network (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Sensor fusion?",
+   "back": "Sensor fusion is a process of combining sensor data or data derived from disparate sources so that the resulting information has less uncertainty than would be possible if these sources were used individually. For instance, one could potentially obtain a more accurate location estimate of an indoor object by combining multiple data sources such as video cameras and WiFi localization signals."
+  }
+ ],
+ "figure": {
+  "file": "Eurofighter_sensor_fusion.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Eurofighter_sensor_fusion.png/960px-Eurofighter_sensor_fusion.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Eurofighter_sensor_fusion.png",
+  "description": "Sensor fusion in the Typhoon, from Eurofighter presentation to Norway",
+  "author": "unknown, maybe Chris Worning",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "RGB-D And Thermal Sensor Fusion: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2305.11427",
+   "summary": "In the last decade, the computer vision field has seen significant progress in multimodal data fusion and learning, where multiple sensors, including depth, infrared, and visual, are used to capture the environment across diverse spectral ranges. Despite these advancements, there has been no systematic and comprehensive evaluation of fusing RGB-D and thermal modalities to date. While autonomous driving using LiDAR, radar, RGB, and other sensors has garnered substantial research interest, along with the fusion of RGB and depth modalities, the integration of thermal cameras and, specifically, the fusion of RGB-D and thermal data, has received comparatively less attention. This might be partly…",
+   "published": "2023-05-19",
+   "authors": [
+    "Martin Brenner",
+    "Napoleon H. Reyes",
+    "Teo Susnjak",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Transformer-Based Sensor Fusion for Autonomous Driving: A Survey",
+   "url": "https://arxiv.org/abs/2302.11481",
+   "summary": "Sensor fusion is an essential topic in many perception systems, such as autonomous driving and robotics. Transformers-based detection head and CNN-based feature encoder to extract features from raw sensor-data has emerged as one of the best performing sensor-fusion 3D-detection-framework, according to the dataset leaderboards. In this work we provide an in-depth literature survey of transformer based 3D-object detection task in the recent past, primarily focusing on the sensor fusion. We also briefly go through the Vision transformers (ViT) basics, so that readers can easily follow through the paper. Moreover, we also briefly go through few of the non-transformer based less-dominant methods…",
+   "published": "2023-02-22",
+   "authors": [
+    "Apoorv Singh"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Event-based Sensor Fusion and Application on Odometry: A Survey",
+   "url": "https://arxiv.org/abs/2410.15480",
+   "summary": "Event cameras, inspired by biological vision, are asynchronous sensors that detect changes in brightness, offering notable advantages in environments characterized by high-speed motion, low lighting, or wide dynamic range. These distinctive properties render event cameras particularly effective for sensor fusion in robotics and computer vision, especially in enhancing traditional visual or LiDAR-inertial odometry. Conventional frame-based cameras suffer from limitations such as motion blur and drift, which can be mitigated by the continuous, low-latency data provided by event cameras. Similarly, LiDAR-based odometry encounters challenges related to the loss of geometric information in…",
+   "published": "2024-10-20",
+   "authors": [
+    "Jiaqiang Zhang",
+    "Xianjia Yu",
+    "Ha Sier",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Sensor fusion",
+   "url": "https://en.wikipedia.org/wiki/Sensor_fusion"
+  },
+  {
+   "title": "Wikimedia Commons: Eurofighter_sensor_fusion.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Eurofighter_sensor_fusion.png"
+  },
+  {
+   "title": "RGB-D And Thermal Sensor Fusion: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2305.11427"
+  },
+  {
+   "title": "Transformer-Based Sensor Fusion for Autonomous Driving: A Survey",
+   "url": "https://arxiv.org/abs/2302.11481"
+  },
+  {
+   "title": "Event-based Sensor Fusion and Application on Odometry: A Survey",
+   "url": "https://arxiv.org/abs/2410.15480"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Sensor fusion\" (revision 1382838128), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Sensor_fusion",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

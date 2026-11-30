@@ -1,0 +1,110 @@
+{
+ "id": "inverse-kinematics",
+ "title": "Inverse kinematics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T13:03:08+00:00",
+ "tldr": "In computer animation and robotics, inverse kinematics (IK) is the mathematical process of calculating the variable joint parameters needed to place the end of a kinematic chain, such as a robot manipulator or an animation rig's hand or foot, in a given position and orientation (relative to the start of the chain). IK operations are computationally much more complex than forward kinematics, in which joint parameters are trigonometrically calculated to achieve the position and orientation of the chain's end.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Robotics\n\nIn robotics, inverse kinematics makes use of the kinematics equations to determine the joint parameters that provide a desired configuration (position and rotation) for each of the robot's end effectors. This is important because robot tasks are performed with the end effectors, while control effort applies to the joints. Determining the movement of a robot so that its end effectors move from an initial configuration to a desired configuration is known as motion planning. Inverse kinematics transforms the motion plan into joint actuator trajectories for the robot. Similar formulas determine the positions of the skeleton of an animated character that is to move in a particular way in a film, or of a vehicle such as a car or boat containing the camera which is shooting a scene of a film.\n\n### Kinematic analysis\n\nKinematic analysis is one of the first steps in the design of most industrial robots. Kinematic analysis allows the designer to obtain information on the position of each component within the mechanical system. This information is necessary for subsequent dynamic analysis along with control paths.\n\nInverse kinematics is an example of the kinematic analysis of a constrained system of rigid bodies, or kinematic chain. The kinematic equations of a robot can be used to define the loop equations of a complex articulated system. These loop equations are nonlinear constraints on the configuration parameters of the system. The independent parameters in these equations are known as the degrees of freedom of the system.\n\n### Inverse kinematics and 3D animation\n\nInverse kinematics is important to game programming and 3D animation, where it is used to connect game characters physically to the world, such as feet landing firmly on top of terrain.\n\nAn animated figure is modeled with a skeleton of rigid segments connected with joints, called a kinematic chain. The kinematics equations of the figure define the relationship between the joint angles of the figure and its pose or configuration. The forward kinematic animation problem uses the kinematics equations to determine the pose given the joint angles. The *inverse kinematics problem* computes the joint angles for a desired pose of the figure.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robotics",
+  "Forward kinematics",
+  "Denavit–Hartenberg parameters",
+  "Kinematic chain",
+  "Motion planning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Inverse kinematics?",
+   "back": "In computer animation and robotics, inverse kinematics (IK) is the mathematical process of calculating the variable joint parameters needed to place the end of a kinematic chain, such as a robot manipulator or an animation rig's hand or foot, in a given position and orientation (relative to the start of the chain). IK operations are computationally much more complex than forward kinematics, in which joint parameters are trigonometrically calculated to achieve the position and orientation of the chain's end."
+  }
+ ],
+ "figure": {
+  "file": "FWDvsINV_Kinematics_HighResTransp.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/FWDvsINV_Kinematics_HighResTransp.png",
+  "page": "https://commons.wikimedia.org/wiki/File:FWDvsINV_Kinematics_HighResTransp.png",
+  "description": "Robotkinematics Direct vs Inverse kinematics",
+  "author": "Haendy-freak",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Neural Inverse Kinematics",
+   "url": "https://arxiv.org/abs/2205.10837",
+   "summary": "Inverse kinematic (IK) methods recover the parameters of the joints, given the desired position of selected elements in the kinematic chain. While the problem is well-defined and low-dimensional, it has to be solved rapidly, accounting for multiple possible solutions. In this work, we propose a neural IK method that employs the hierarchical structure of the problem to sequentially sample valid joint angles conditioned on the desired position and on the preceding joints along the chain. In our solution, a hypernetwork $f$ recovers the parameters of multiple primary networks {$g_1,g_2,\\dots,g_N$, where $N$ is the number of joints}, such that each $g_i$ outputs a distribution of possible joint…",
+   "published": "2022-05-22",
+   "authors": [
+    "Raphael Bensadoun",
+    "Shir Gur",
+    "Nitsan Blau",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Convex Optimisation for Inverse Kinematics",
+   "url": "https://arxiv.org/abs/1910.11016",
+   "summary": "We consider the problem of inverse kinematics (IK), where one wants to find the parameters of a given kinematic skeleton that best explain a set of observed 3D joint locations. The kinematic skeleton has a tree structure, where each node is a joint that has an associated geometric transformation that is propagated to all its child nodes. The IK problem has various applications in vision and graphics, for example for tracking or reconstructing articulated objects, such as human hands or bodies. Most commonly, the IK problem is tackled using local optimisation methods. A major downside of these approaches is that, due to the non-convex nature of the problem, such methods are prone to converge…",
+   "published": "2019-10-24",
+   "authors": [
+    "Tarun Yenamandra",
+    "Florian Bernard",
+    "Jiayi Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Generative Graphical Inverse Kinematics",
+   "url": "https://arxiv.org/abs/2209.08812",
+   "summary": "Quickly and reliably finding accurate inverse kinematics (IK) solutions remains a challenging problem for many robot manipulators. Existing numerical solvers are broadly applicable but typically only produce a single solution and rely on local search techniques to minimize nonconvex objective functions. More recent learning-based approaches that approximate the entire feasible set of solutions have shown promise as a means to generate multiple fast and accurate IK results in parallel. However, existing learning-based techniques have a significant drawback: each robot of interest requires a specialized model that must be trained from scratch. To address this key shortcoming, we propose a…",
+   "published": "2022-09-19",
+   "authors": [
+    "Oliver Limoyo",
+    "Filip Marić",
+    "Matthew Giamou",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Inverse kinematics",
+   "url": "https://en.wikipedia.org/wiki/Inverse_kinematics"
+  },
+  {
+   "title": "Wikimedia Commons: FWDvsINV_Kinematics_HighResTransp.png",
+   "url": "https://commons.wikimedia.org/wiki/File:FWDvsINV_Kinematics_HighResTransp.png"
+  },
+  {
+   "title": "Neural Inverse Kinematics",
+   "url": "https://arxiv.org/abs/2205.10837"
+  },
+  {
+   "title": "Convex Optimisation for Inverse Kinematics",
+   "url": "https://arxiv.org/abs/1910.11016"
+  },
+  {
+   "title": "Generative Graphical Inverse Kinematics",
+   "url": "https://arxiv.org/abs/2209.08812"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Inverse kinematics\" (revision 1380700181), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Inverse_kinematics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

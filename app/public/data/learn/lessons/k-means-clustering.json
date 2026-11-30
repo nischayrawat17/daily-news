@@ -1,0 +1,95 @@
+{
+ "id": "k-means-clustering",
+ "title": "K-means clustering",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T13:02:23+00:00",
+ "tldr": "***k*-means clustering is a method of vector quantization, originally from signal processing, that aims to partition *n* observations into *k* clusters in which each observation belongs to the cluster with the nearest mean (cluster centers or cluster centroid). This results in a partitioning of the data space into Voronoi cells.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "*k*-means clustering minimizes within-cluster variances (squared Euclidean distances), but not regular Euclidean distances, which would be the more difficult Weber problem: the mean optimizes squared errors, whereas only the geometric median minimizes Euclidean distances. For instance, better Euclidean solutions can be found using *k*-medians and *k*-medoids. The problem is computationally difficult (NP-hard); however, efficient heuristic algorithms converge quickly to a local optimum. These are usually similar to the expectation–maximization algorithm for mixtures of Gaussian distributions via an iterative refinement approach employed by both *k-means* and *Gaussian mixture modeling*.\n\n### Description\n\nGiven a set of observations (x1, x2, ..., x***n*), where each observation is a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math>-dimensional real vector, *k*-means clustering aims to partition the *n* observations into k (≤ *n*) sets S = {*S*1, *S*2, ..., *Sk*} so as to minimize the within-cluster sum of squares (WCSS) (i.e. variance). Formally, the objective is to find: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mrow><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow></mrow><mrow><mrow><mi>𝐒</mi></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>k</mi></mrow></munderover><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow></munder><msup><mrow><mo>‖</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">−</mo><msub><mrow><mi>𝝁</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>‖</mo></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><munder><mrow><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow></mrow><mrow><mrow><mi>𝐒</mi></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>k</mi></mrow></munderover><mo stretchy=\"false\">|</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mi mathvariant=\"normal\">Var</mi><mo>⁡</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> where ***μi* is the mean (also called centroid) of points in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>, i.e. <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msub><mi>𝝁</mi><mrow><mi>𝒊</mi></mrow></msub></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow></munder><mrow><mi>𝐱</mi></mrow><mo>,</mo></mstyle></mrow></math> <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo></mstyle></mrow></math> is the size of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">‖</mo></mstyle></mrow></math> is the usual *L*2 norm . This is equivalent to minimizing the pairwise squared deviations of points in the same cluster: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mrow><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow></mrow><mrow><mrow><mi>𝐒</mi></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>k</mi></mrow></munderover><mspace width=\"0.167em\"></mspace><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow><mspace width=\"0.167em\"></mspace><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mrow><mi>𝐱</mi></mrow><mo>,</mo><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow></munder><msup><mrow><mo>‖</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐲</mi></mrow><mo>‖</mo></mrow><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math> The equivalence can be deduced from the identity <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow></msub><msup><mrow><mo>‖</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">−</mo><msub><mrow><mi>𝝁</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>‖</mo></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mrow><mi>𝐱</mi></mrow><mo>,</mo><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>S</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow></msub><msup><mrow><mo>‖</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐲</mi></mrow><mo>‖</mo></mrow><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>.\n\n### Algorithms\n\nStandard algorithm (naive k-means). The most common algorithm uses an iterative refinement technique. Due to its ubiquity, it is often called \"the *k*-means algorithm\"; it is also referred to as Lloyd's algorithm, particularly in the computer science community. It is sometimes also referred to as \"naïve *k*-means\", because there exist much faster alternatives.\n\nGiven an initial set of *k* means *m*1(1), ..., *mk*(1) (see below), the algorithm proceeds by alternating between two steps:\n\n- Assignment step: Assign each observation to the cluster with the nearest mean (centroid): that with the least squared Euclidean distance.\n\n### Discussion\n\nThree key features of *k*-means that make it efficient are often regarded as its biggest drawbacks:\n\n- Euclidean distance is used as a metric and variance is used as a measure of cluster scatter.\n- The number of clusters *k* is an input parameter: an inappropriate choice of *k* may yield poor results. That is why, when performing *k*-means, it is important to run diagnostic checks for determining the number of clusters in the data set.\n- Convergence to a local minimum may produce counterintuitive (\"wrong\") results (see example in Fig.).\n\nA key limitation of *k*-means is its cluster model. The concept is based on spherical clusters that are separable so that the mean converges towards the cluster center.",
+ "history": "The term \"*k*-means\" was first used by James MacQueen in 1967, though the idea goes back to Hugo Steinhaus in 1956. The standard algorithm was first proposed by Stuart Lloyd of Bell Labs in 1957 as a technique for pulse-code modulation, although it was not published as a journal article until 1982. In 1965, Edward W. Forgy published essentially the same method, which is why it is sometimes referred to as the Lloyd–Forgy algorithm.\n\nEarly applications of the k-means algorithm were primarily found in signal processing and data compression, particularly in the context of vector quantization. Lloyd's work at Bell Labs focused on representing analog signals using a limited set of discrete values, where clustering was used to reduce the amount of data required while preserving signal quality.",
+ "researcher_talk": null,
+ "real_world": "*k*-means clustering is rather easy to apply to even large data sets, particularly when using heuristics such as Lloyd's algorithm. It has been successfully used in market segmentation, computer vision, and astronomy among many other domains. It often is used as a preprocessing step for other algorithms, for example to find a starting configuration.\n\nBiology. In biological applications, the limitations of standard *k*-means clustering are often addressed by adapting the distance measures used and objective functions to better reflect the structure of experimental data. Rather than relying on Euclidean distance and variance-based measures of cluster scatter, alternative similarity metrics such as the Jaccard index are sometimes used when analyzing genomic datasets with k-means.",
+ "connections": [
+  "Signal processing",
+  "Weber problem",
+  "Geometric median",
+  "Expectation–maximization algorithm",
+  "Actor-critic algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is K-means clustering?",
+   "back": "***k*-means clustering is a method of vector quantization, originally from signal processing, that aims to partition *n* observations into *k* clusters in which each observation belongs to the cluster with the nearest mean (cluster centers or cluster centroid). This results in a partitioning of the data space into Voronoi cells."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Comparative Analysis of Optimization Strategies for K-means Clustering in Big Data Contexts: A Review",
+   "url": "https://arxiv.org/abs/2310.09819",
+   "summary": "This paper presents a comparative analysis of different optimization techniques for the K-means algorithm in the context of big data. K-means is a widely used clustering algorithm, but it can suffer from scalability issues when dealing with large datasets. The paper explores different approaches to overcome these issues, including parallelization, approximation, and sampling methods. The authors evaluate the performance of various clustering techniques on a large number of benchmark datasets, comparing them according to the dominance criterion provided by the \"less is more\" approach (LIMA), i.e., simultaneously along the dimensions of speed, clustering quality, and simplicity. The results…",
+   "published": "2023-10-15",
+   "authors": [
+    "Ravil Mussabayev",
+    "Rustam Mussabayev"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Singapore Soundscape Site Selection Survey (S5): Identification of Characteristic Soundscapes of Singapore via Weighted k-means Clustering",
+   "url": "https://arxiv.org/abs/2206.03112",
+   "summary": "The ecological validity of soundscape studies usually rests on a choice of soundscapes that are representative of the perceptual space under investigation. For example, a soundscape pleasantness study might investigate locations with soundscapes ranging from \"pleasant\" to \"annoying\". The choice of soundscapes is typically researcher-led, but a participant-led process can reduce selection bias and improve result reliability. Hence, we propose a robust participant-led method to pinpoint characteristic soundscapes possessing arbitrary perceptual attributes. We validate our method by identifying Singaporean soundscapes spanning the perceptual quadrants generated from the \"Pleasantness\" and…",
+   "published": "2022-06-07",
+   "authors": [
+    "Kenneth Ooi",
+    "Bhan Lam",
+    "Joo Young Hong",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Online k-means Clustering",
+   "url": "https://arxiv.org/abs/1909.06861",
+   "summary": "We study the problem of online clustering where a clustering algorithm has to assign a new point that arrives to one of $k$ clusters. The specific formulation we use is the $k$-means objective: At each time step the algorithm has to maintain a set of k candidate centers and the loss incurred is the squared distance between the new point and the closest center. The goal is to minimize regret with respect to the best solution to the $k$-means objective ($\\mathcal{C}$) in hindsight. We show that provided the data lies in a bounded region, an implementation of the Multiplicative Weights Update Algorithm (MWUA) using a discretized grid achieves a regret bound of $\\tilde{O}(\\sqrt{T})$ in…",
+   "published": "2019-09-15",
+   "authors": [
+    "Vincent Cohen-Addad",
+    "Benjamin Guedj",
+    "Varun Kanade",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: K-means clustering",
+   "url": "https://en.wikipedia.org/wiki/K-means_clustering"
+  },
+  {
+   "title": "Comparative Analysis of Optimization Strategies for K-means Clustering in Big Data Contexts: A Review",
+   "url": "https://arxiv.org/abs/2310.09819"
+  },
+  {
+   "title": "Singapore Soundscape Site Selection Survey (S5): Identification of Characteristic Soundscapes of Singapore via Weighted k-means Clustering",
+   "url": "https://arxiv.org/abs/2206.03112"
+  },
+  {
+   "title": "Online k-means Clustering",
+   "url": "https://arxiv.org/abs/1909.06861"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"K-means clustering\" (revision 1380990513), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/K-means_clustering",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
