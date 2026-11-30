@@ -1,0 +1,107 @@
+{
+ "id": "teleoperation",
+ "title": "Teleoperation",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T02:33:00+00:00",
+ "tldr": "Teleoperation (or remote operation) is the operation of a system or machine at a distance, e.g. with a remote control device or program. It is most commonly associated with robotics and mobile robots, but can be applied to a range of other circumstances.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Teleoperation of autonomous vehicles\n\nTeleoperation of autonomous vehicles is the ability to remotely drive or assist a self-driving car.\n\nMost leading companies in the industry believe that to bridge the gap between current self-driving capabilities and the requirements needed for widespread adoption of autonomous vehicles, there is a need to have teleoperation capabilities for assisting self-driving cars, in situations of 'edge cases' – where the autonomous vehicle software stack has low confidence level in its ability to perform the correct action, or when the vehicle needs to operate outside of its standard operating parameters. Without remote assistance, in such situations the self-driving car would transition to a minimum risk maneuverer which is usually to stop.",
+ "history": "The 19th century saw many inventors working on remotely operated weapons (torpedoes) including prototypes built by John Louis Lay (1872), John Ericsson (1873), Victor von Scheliha (1873), and the first practical wire guided torpedo, the Brennan torpedo, patented by Louis Brennan in 1877. In 1898, Nikola Tesla demonstrated a remotely controlled boat with a patented wireless radio guidance system that he tried to market to the United States military, but was turned down.\n\nTeleoperation is now moving into the hobby industry with first-person view (FPV) equipment. FPV equipment mounted on hobby cars, planes and helicopters give a TV-style transmission back to the operator, extending the range of the vehicle to greater than line-of-sight range.",
+ "researcher_talk": null,
+ "real_world": "There are several particular types of systems that are often controlled remotely:\n\n- Entertainment systems (i.e. televisions, VCRs, DVD players etc.) are often controlled remotely via a remote control.\n- Industrial machinery is often operated remotely, particularly in hazardous environments. Examples include the construction of the Object Shelter or sarcophagus at Chernobyl after the Chernobyl accident, and removal of debris after hazardous rock slides.\n- Remotely operated vehicles (ROVs) are extensively used in hazardous environments (i.e. radioactive environments, contaminated environments, minefields, deep oceans).\n- Remote surgery\n- Unmanned aerial vehicles, also known as drones",
+ "connections": [
+  "Robotics",
+  "Self-driving car",
+  "Industrial robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Teleoperation?",
+   "back": "Teleoperation (or remote operation) is the operation of a system or machine at a distance, e.g. with a remote control device or program. It is most commonly associated with robotics and mobile robots, but can be applied to a range of other circumstances."
+  }
+ ],
+ "figure": {
+  "file": "IED_detonator.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/IED_detonator.jpg/960px-IED_detonator.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:IED_detonator.jpg",
+  "description": "IED DETONATOR — A U.S. Marine Corps explosive ordnance disposal technician prepares to deploy a device that will detonate a buried improvised explosive device near Camp Fallujah, Iraq, Nov. 27, 2005. The Marine is assigned to Combat Logistics Brigade 8, 2nd Marine Logistics Group. U. S. Marine…",
+  "author": "Lance Cpl. Bobby J. Segovia",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Teleoperation of Humanoid Robots: A Survey",
+   "url": "https://arxiv.org/abs/2301.04317",
+   "summary": "Teleoperation of humanoid robots enables the integration of the cognitive skills and domain expertise of humans with the physical capabilities of humanoid robots. The operational versatility of humanoid robots makes them the ideal platform for a wide range of applications when teleoperating in a remote environment. However, the complexity of humanoid robots imposes challenges for teleoperation, particularly in unstructured dynamic environments with limited communication. Many advancements have been achieved in the last decades in this area, but a comprehensive overview is still missing. This survey paper gives an extensive overview of humanoid robot teleoperation, presenting the general…",
+   "published": "2023-01-11",
+   "authors": [
+    "Kourosh Darvish",
+    "Luigi Penco",
+    "Joao Ramos",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Survey on Teleoperation Concepts for Automated Vehicles",
+   "url": "https://arxiv.org/abs/2208.08876",
+   "summary": "In parallel with the advancement of Automated Driving (AD) functions, teleoperation has grown in popularity over recent years. By enabling remote operation of automated vehicles, teleoperation can be established as a reliable fallback solution for operational design domain limits and edge cases of AD functions. Over the years, a variety of different teleoperation concepts as to how a human operator can remotely support or substitute an AD function have been proposed in the literature. This paper presents the results of a literature survey on teleoperation concepts for road vehicles. Furthermore, due to the increasing interest within the industry, insights on patents and overall company…",
+   "published": "2022-08-18",
+   "authors": [
+    "Domagoj Majstorovic",
+    "Simon Hoffmann",
+    "Florian Pfab",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Discrete-time control of bilateral teleoperation systems: a review",
+   "url": "https://arxiv.org/abs/2008.06685",
+   "summary": "The possibility of operating in remote environments using teleoperation systems has been considered widely in the control literature. This paper presents a review on the discrete-time teleoperation systems, including issues such as stability, passivity and time delays. Using discrete-time methods for a master-slave teleoperation system can simplify control implementation. Varieties of control schemes have been proposed for these systems and major concerns such as passivity, stability and transparency have been studied. Recently, unreliable communication networks affected by packet loss and variable transmission delays have been received much attention. Thus, it is worth considering…",
+   "published": "2020-08-15",
+   "authors": [
+    "Amir Aminzadeh Ghavifekr",
+    "Amir Rikhtehgar Ghiasi",
+    "Mohammad Ali Badamchizadeh"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Teleoperation",
+   "url": "https://en.wikipedia.org/wiki/Teleoperation"
+  },
+  {
+   "title": "Wikimedia Commons: IED_detonator.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:IED_detonator.jpg"
+  },
+  {
+   "title": "Teleoperation of Humanoid Robots: A Survey",
+   "url": "https://arxiv.org/abs/2301.04317"
+  },
+  {
+   "title": "Survey on Teleoperation Concepts for Automated Vehicles",
+   "url": "https://arxiv.org/abs/2208.08876"
+  },
+  {
+   "title": "Discrete-time control of bilateral teleoperation systems: a review",
+   "url": "https://arxiv.org/abs/2008.06685"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Teleoperation\" (revision 1383604559), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Teleoperation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

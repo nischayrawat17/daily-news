@@ -1,0 +1,103 @@
+{
+ "id": "quantum-logic-gate",
+ "title": "Quantum logic gate",
+ "field": "quantum",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T02:32:02+00:00",
+ "tldr": "In quantum computing and specifically the quantum circuit model of computation, a quantum logic gate (or simply quantum gate) is a basic quantum circuit operating on a small number of qubits. Quantum logic gates are the building blocks of quantum circuits, like classical logic gates are for conventional digital circuits.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "According to quantum mechanics, a quantum system can *only either* evolve unitarily according to the Schrödinger equation, or be measured (sometimes called \"Observed\"). Quantum gates describe these unitary transformations, that occur when the system is not being measured. The expression \"quantum gate\" appears in relation to quantum processors, and in this context they are the logical operations that the quantum computer at the assembly language-level of abstraction (e.g. OpenQASM) can perform on the quantum data (qubits or quantum states) that they process. They can also be whole algorithms (e.g. the Quantum Fourier transform) if such algorithms contain no measurement operations. When the quantum data is measured, it is usually transformed into binary bits, which is then sent to a normal (\"classical\") computer.\n\n### Representation\n\nQuantum logic gates are represented by unitary matrices. A gate that acts on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> qubits (a register) is represented by a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">×</mo><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> unitary matrix, and the set of all such gates with the group operation of matrix multiplication is the unitary group U(2*n*). The quantum states that the gates act upon are unit vectors in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> complex dimensions, with the complex Euclidean norm (the 2-norm). The basis vectors (sometimes called *eigenstates*) are the possible outcomes if the state of the qubits is measured, and a quantum state is a linear combination of these outcomes. The most common quantum gates operate on vector spaces of one or two qubits, just like the common classical logic gates operate on one or two bits.\n\n### Notable examples\n\nThere exists an uncountably infinite number of gates. Some of them have been named by various authors, and below follow some of those most often used in the literature.\n\nIdentity gate. The identity gate is the identity matrix, usually written as *I*, and is defined for a single qubit as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>I</mi><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo>,</mo></mstyle></mrow></math>\n\nwhere *I* is basis independent and does not modify the quantum state. The identity gate is most useful when describing mathematically the result of various gate operations or when discussing multi-qubit circuits.\n\nPauli gates (X,Y,Z). The Pauli gates <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo>,</mo><mi>Z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> are the three Pauli matrices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>σ</mi><mrow><mi>x</mi></mrow></msub><mo>,</mo><msub><mi>σ</mi><mrow><mi>y</mi></mrow></msub><mo>,</mo><msub><mi>σ</mi><mrow><mi>z</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and act on a single qubit. The Pauli *X*, *Y* and *Z* equate, respectively, to a rotation around the *x*, *y* and *z* axes of the Bloch sphere by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi></mstyle></mrow></math> radians.\n\n### Universal quantum gates\n\nA set of universal quantum gates is any set of gates to which any operation possible on a quantum computer can be reduced, that is, any other unitary operation can be expressed as a finite sequence of gates from the set. Technically, this is impossible with anything less than an uncountable set of gates since the number of possible quantum gates is uncountable, whereas the number of finite sequences from a finite set is countable. To solve this problem, we only require that any quantum operation can be approximated by a sequence of gates from this finite set. Moreover, for unitaries on a constant number of qubits, the Solovay–Kitaev theorem guarantees that this can be done efficiently. Checking if a set of quantum gates is universal can be done using group theory methods and/or relation to (approximate) unitary t-designs.",
+ "history": "The current notation for quantum gates was developed by many of the founders of quantum information science including Adriano Barenco, Charles Bennett, Richard Cleve, David P. DiVincenzo, Norman Margolus, Peter Shor, Tycho Sleator, John A. Smolin, and Harald Weinfurter, building on notation introduced by Richard Feynman in 1986.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Quantum circuit",
+  "Kane quantum computer",
+  "One-way quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum logic gate?",
+   "back": "In quantum computing and specifically the quantum circuit model of computation, a quantum logic gate (or simply quantum gate) is a basic quantum circuit operating on a small number of qubits. Quantum logic gates are the building blocks of quantum circuits, like classical logic gates are for conventional digital circuits."
+  }
+ ],
+ "figure": {
+  "file": "Quantum_Logic_Gates.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Quantum_Logic_Gates.png/960px-Quantum_Logic_Gates.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Quantum_Logic_Gates.png",
+  "description": "Common quantum logic gates by name, circuit form(s) and matrices",
+  "author": "Rxtreme",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Methodology for quantum logic gate constructions",
+   "url": "https://arxiv.org/abs/quant-ph/0002039v2",
+   "summary": "We present a general method to construct fault-tolerant quantum logic gates with a simple primitive, which is an analog of quantum teleportation. The technique extends previous results based on traditional quantum teleportation (Gottesman and Chuang, Nature {\\bf 402}, 390, 1999) and leads to straightforward and systematic construction of many fault-tolerant encoded operations, including the $π/8$ and Toffoli gates. The technique can also be applied to the construction of remote quantum operations that cannot be directly performed.",
+   "published": "2000-02-14",
+   "authors": [
+    "Xinlan Zhou",
+    "Debbie W. Leung",
+    "Isaac L. Chuang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Holonomic quantum logic gates",
+   "url": "https://arxiv.org/abs/quant-ph/0202106v1",
+   "summary": "This is a brief overview of quantum holonomies in the context of quantum computation. We choose an adequate set of quantum logic gates, namely, a phase gate, the Hadamard gate, and a conditional-phase gate and show how they can be implemented by purely geometric means. Such gates may be more resilient to certain types of errors.",
+   "published": "2002-02-19",
+   "authors": [
+    "Marie Ericsson"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Geometry of Quantum Logic Gates",
+   "url": "https://arxiv.org/abs/2602.15080",
+   "summary": "In this work, we investigate the geometry of quantum logic gates within the holomorphic representation of quantum mechanics. We begin by embedding the physical qubit subspace into the space of holomorphic functions that are homogeneous of degree one in each Schwinger boson pair $(z_{a_j}, z_{b_j})$. Within this framework, we derive explicit closed-form differential operator representations for a universal set of quantum gates, including the Pauli operators, Hadamard, CNOT, CZ, and SWAP, and demonstrate that they preserve the physical subspace exactly. Restricting to unit-magnitude variables ($|z| = 1$) reveals a toroidal space $\\mathbb{T}^{2N}$, on which quantum gates act as canonical…",
+   "published": "2026-02-16",
+   "authors": [
+    "M. W. AlMasri"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum logic gate",
+   "url": "https://en.wikipedia.org/wiki/Quantum_logic_gate"
+  },
+  {
+   "title": "Wikimedia Commons: Quantum_Logic_Gates.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Quantum_Logic_Gates.png"
+  },
+  {
+   "title": "Methodology for quantum logic gate constructions",
+   "url": "https://arxiv.org/abs/quant-ph/0002039v2"
+  },
+  {
+   "title": "Holonomic quantum logic gates",
+   "url": "https://arxiv.org/abs/quant-ph/0202106v1"
+  },
+  {
+   "title": "Geometry of Quantum Logic Gates",
+   "url": "https://arxiv.org/abs/2602.15080"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum logic gate\" (revision 1376542851), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_logic_gate",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

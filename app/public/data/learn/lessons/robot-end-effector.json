@@ -1,0 +1,106 @@
+{
+ "id": "robot-end-effector",
+ "title": "Robot end effector",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T02:31:37+00:00",
+ "tldr": "An end effector or tool head is the device at the end of a robotic arm designed to interact with the environment, typically a gripper or a tool. Its exact nature depends on the application of the robot.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Etymology\n\nIn the strict definition, which originates from serial robotic manipulators, the term denotes the last link (or 'end') of the robot. At this endpoint, the tools are attached. In a wider sense, an end effector can be seen as the part of a robot that interacts with the work environment. This does not refer to the wheels of a mobile robot or the feet of a humanoid robot, which are not end effectors but rather part of a robot's mobility.\n\n### Grippers\n\nCategories. When referring to robotic prehension there are four general categories of robot grippers:\n\n- Impactive: jaws or claws which physically grasp by direct impact upon the object.\n- Ingressive: pins, needles or hackles which physically penetrate the surface of the object (used in textile, carbon, and glass fiber handling).\n- Astrictive: attractive forces applied to the object's surface (whether by pneumatic, magneto-, or electroadhesion).\n- Contigutive: requiring direct contact for adhesion to take place (such as glue, surface tension, or freezing).\n\nThese categories describe the physical effects used to achieve a stable grasp between a gripper and the object to be grasped. Industrial grippers (also known as \"gripsters\") may employ mechanical, suction, or magnetic means.\n\n### Tools\n\nThe end effectors that can be used as tools serve various purposes, including spot-welding in an assembly, spray-painting where uniformity of painting is necessary, and other purposes where the working conditions are dangerous for human beings. Surgical robots have end effectors that are specifically manufactured for the purpose.\n\nThe end effector of an assembly-line robot would typically be a welding head, or a paint spray gun. A surgical robot's end effector could be a scalpel or other tool used in surgery. Other possible end effectors might be machine tools such as a drill or milling cutters. The end effector on the Space Shuttle's robotic arm uses a pattern of wires which close like the aperture of a camera around a handle or other grasping point.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Mobile robot",
+  "Humanoid robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robot end effector?",
+   "back": "An end effector or tool head is the device at the end of a robotic arm designed to interact with the environment, typically a gripper or a tool. Its exact nature depends on the application of the robot."
+  }
+ ],
+ "figure": {
+  "file": "Shadow_Hand_Bulb_large_Alpha.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Shadow_Hand_Bulb_large_Alpha.png/960px-Shadow_Hand_Bulb_large_Alpha.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Shadow_Hand_Bulb_large_Alpha.png",
+  "description": "Shadow Dexterous Robot Hand holding a lightbulb",
+  "author": "Richard Greenhill and Hugo Elias (myself) of the Shadow Robot Company (edited by DooFi upon request on de.wikipedia.org)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Design and Development of Robots End Effector Test Rig",
+   "url": "https://arxiv.org/abs/2101.00875",
+   "summary": "A Test Rig for end-effectors of a robot is designed such that it achieves a prismatic motion in x-y-z axes for grasping an object. It is a structure, designed with a compact combination of sensors and actuators. Sensors are used for detecting presence, position and disturbance of target work piece or any object and actuators with motor driving system meant for controlling and moving the mechanism of the system. Hence, it improves the ergonomics and accuracy of an operation with enhanced repeatability.",
+   "published": "2021-01-04",
+   "authors": [
+    "Josephine Selvarani Ruth D",
+    "Saniya Zeba",
+    "Vibha M R",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Casting Robotic End-effectors To Reach Faraway Moving Objects",
+   "url": "https://arxiv.org/abs/1101.2268",
+   "summary": "In this article we address the problem of catching objects that move at a relatively large distance from the robot, of the order of tens of times the size of the robot itself. To this purpose, we adopt casting manipulation and visual-based feedback control. Casting manipulation is a technique to deploy a robotic end-effector far from the robot's base, by throwing the end-effector and controlling its ballistic flight using forces transmitted through a light tether connected to the end-effector itself. The tether cable can then be used to retrieve the end- effector to exert forces on the robot's environment. In previous work, planar casting manipulation was demon- strated to aptly catch…",
+   "published": "2011-01-12",
+   "authors": [
+    "Adriano Fagiolini",
+    "Hitoshi Arisumi",
+    "Antonio Bicchi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Real-time Data Driven Precision Estimator for RAVEN-II Surgical Robot End Effector Position",
+   "url": "https://arxiv.org/abs/1910.06425",
+   "summary": "Surgical robots have been introduced to operating rooms over the past few decades due to their high sensitivity, small size, and remote controllability. The cable-driven nature of many surgical robots allows the systems to be dexterous and lightweight, with diameters as low as 5mm. However, due to the slack and stretch of the cables and the backlash of the gears, inevitable uncertainties are brought into the kinematics calculation. Since the reported end effector position of surgical robots like RAVEN-II is directly calculated using the motor encoder measurements and forward kinematics, it may contain relatively large error up to 10mm, whereas semi-autonomous functions being introduced into…",
+   "published": "2019-10-14",
+   "authors": [
+    "Haonan Peng",
+    "Xingjian Yang",
+    "Yun-Hsuan Su",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robot end effector",
+   "url": "https://en.wikipedia.org/wiki/Robot_end_effector"
+  },
+  {
+   "title": "Wikimedia Commons: Shadow_Hand_Bulb_large_Alpha.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Shadow_Hand_Bulb_large_Alpha.png"
+  },
+  {
+   "title": "Design and Development of Robots End Effector Test Rig",
+   "url": "https://arxiv.org/abs/2101.00875"
+  },
+  {
+   "title": "Casting Robotic End-effectors To Reach Faraway Moving Objects",
+   "url": "https://arxiv.org/abs/1101.2268"
+  },
+  {
+   "title": "Real-time Data Driven Precision Estimator for RAVEN-II Surgical Robot End Effector Position",
+   "url": "https://arxiv.org/abs/1910.06425"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robot end effector\" (revision 1365772323), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robot_end_effector",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

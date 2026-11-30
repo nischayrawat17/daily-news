@@ -1,0 +1,104 @@
+{
+ "id": "logistic-regression",
+ "title": "Logistic regression",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T02:31:42+00:00",
+ "tldr": "In statistics, a logistic model (or logit model) is a statistical model that models the log-odds of an event as a linear combination of one or more independent variables. In regression analysis, logistic regression (or logit regression) estimates the parameters of a logistic model (the coefficients in the linear or non linear combinations).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In binary logistic regression there is a single binary dependent variable, coded by an indicator variable, where the two values are labeled \"0\" and \"1\", while the independent variables can each be a binary variable (two classes, coded by an indicator variable) or a continuous variable (any real value). The corresponding probability of the value labeled \"1\" can vary between 0 (certainly the value \"0\") and 1 (certainly the value \"1\"), hence the labeling; the function that converts log-odds to probability is the logistic function, hence the name. The unit of measurement for the log-odds scale is called a *logit*, from ***logistic unit***, hence the alternative names. See § Background and § Definition for formal mathematics, and § Example for a worked example.\n\n### Definition\n\nA dataset contains *N* points. Each point *i* consists of a set of *m* input variables *x*1,*i* ... *xm,i* (also called independent variables, explanatory variables, predictor variables, features, or attributes), and a binary outcome variable *Yi* (also known as a dependent variable, response variable, output variable, or class), i.e. it can assume only the two possible values 0 (often meaning \"no\" or \"failure\") or 1 (often meaning \"yes\" or \"success\"). The goal of logistic regression is to use the dataset to create a predictive model of the outcome variable.\n\nAs in linear regression, the outcome variables *Yi* are assumed to depend on the explanatory variables *x*1,*i* ... *xm,i*.\n\nExplanatory variables\n\nThe explanatory variables may be of any type: real-valued, binary, categorical, etc.\n\n### Interpretations\n\nThere are various equivalent specifications and interpretations of logistic regression, which fit into different types of more general models, and allow different generalizations.\n\nAs a generalized linear model.\n\n### Model fitting\n\nMaximum likelihood estimation (MLE). The regression coefficients are usually estimated using maximum likelihood estimation. Unlike linear regression with normally distributed residuals, it is not possible to find a closed-form expression for the coefficient values that maximize the likelihood function so an iterative process must be used instead; for example Newton's method. This process begins with a tentative solution, revises it slightly to see if it can be improved, and repeats this revision until no more improvement is made, at which point the process is said to have converged.\n\nIn some instances, the model may not reach convergence. Non-convergence of a model indicates that the coefficients are not meaningful because the iterative process was unable to find appropriate solutions.",
+ "history": "Definition of the logistic function. An explanation of logistic regression can begin with an explanation of the standard logistic function. The logistic function is a sigmoid function, which takes any real input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, and outputs a value between zero and one. For the logit, this is interpreted as taking input log-odds and having output probability. The *standard* logistic function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>σ</mi><mo stretchy=\"false\">:</mo><mrow><mi>ℝ</mi></mrow><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is defined as follows:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>σ</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><msup><mi>e</mi><mrow><mi>t</mi></mrow></msup></mrow><mrow><mrow><msup><mi>e</mi><mrow><mi>t</mi></mrow></msup><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>t</mi></mrow></mrow></msup></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nA graph of the logistic function on the *t*-interval (−6,6) is shown in Figure 1.\n\nLet us assume that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> is a linear function of a single explanatory variable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> (the case where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> is a *linear combination* of multiple explanatory variables is treated similarly).",
+ "researcher_talk": null,
+ "real_world": "General. Logistic regression is used in various fields, including machine learning, most medical fields, and social sciences. For example, the Trauma and Injury Severity Score (TRISS), which is widely used to predict mortality in injured patients, was originally developed by Boyd *et al.* using logistic regression. Many other medical scales used to assess severity of a patient have been developed using logistic regression. Logistic regression may be used to predict the risk of developing a given disease (e.g. diabetes; coronary heart disease), based on observed characteristics of the patient (age, sex, body mass index, results of various blood tests, etc.). Another example might be to predict whether a Nepalese voter will vote Nepali Congress or Communist Party of Nepal or for any other party, based on age, income, sex, race, state of residence, votes in previous elections, etc.",
+ "connections": [
+  "Linear regression",
+  "Indicator function",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Logistic regression?",
+   "back": "In statistics, a logistic model (or logit model) is a statistical model that models the log-odds of an event as a linear combination of one or more independent variables. In regression analysis, logistic regression (or logit regression) estimates the parameters of a logistic model (the coefficients in the linear or non linear combinations)."
+  }
+ ],
+ "figure": {
+  "file": "Exam_pass_logistic_curve.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Exam_pass_logistic_curve.svg/960px-Exam_pass_logistic_curve.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Exam_pass_logistic_curve.svg",
+  "description": "Graph of a logistic regression curve showing probability of passing an exam versus hours studying",
+  "author": "Canley",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Introduction to logistic regression",
+   "url": "https://arxiv.org/abs/2008.13567",
+   "summary": "For random field theory based multiple comparison corrections In brain imaging, it is often necessary to compute the distribution of the supremum of a random field. Unfortunately, computing the distribution of the supremum of the random field is not easy and requires satisfying many distributional assumptions that may not be true in real data. Thus, there is a need to come up with a different framework that does not use the traditional statistical hypothesis testing paradigm that requires to compute p-values. With this as a motivation, we can use a different approach called the logistic regression that does not require computing the p-value and still be able to localize the regions of brain…",
+   "published": "2020-08-28",
+   "authors": [
+    "Moo K. Chung"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Regularised Text Logistic Regression: Key Word Detection and Sentiment Classification for Online Reviews",
+   "url": "https://arxiv.org/abs/2009.04591",
+   "summary": "Online customer reviews have become important for managers and executives in the hospitality and catering industry who wish to obtain a comprehensive understanding of their customers' demands and expectations. We propose a Regularized Text Logistic (RTL) regression model to perform text analytics and sentiment classification on unstructured text data, which automatically identifies a set of statistically significant and operationally insightful word features, and achieves satisfactory predictive classification accuracy. We apply the RTL model to two online review datasets, Restaurant and Hotel, from TripAdvisor. Our results demonstrate satisfactory classification performance compared with…",
+   "published": "2020-09-09",
+   "authors": [
+    "Ying Chen",
+    "Peng Liu",
+    "Chung Piaw Teo"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Benchmarking Logistic Regression, SVM, and LightGBM Against BiLSTM with Attention for Sentiment Analysis on Indonesian Product Reviews",
+   "url": "https://arxiv.org/abs/2604.25452",
+   "summary": "Sentiment analysis of product reviews on e-commerce platforms plays a critical role in automatically understanding customer satisfaction and providing actionable insights for sellers seeking to improve product quality. This paper presents a comprehensive benchmarking study comparing a Machine Learning (ML) approach via the PyCaret AutoML framework against a Deep Learning (DL) approach based on a Bidirectional Long Short-Term Memory (BiLSTM) architecture with an Attention mechanism for binary sentiment classification on Indonesian product reviews. The dataset comprises 19,728 samples balanced equally between positive and negative reviews. For the ML approach, three prominent algorithms were…",
+   "published": "2026-04-28",
+   "authors": [
+    "Razin Hafid Hamdi",
+    "Ivana Margareth Hutabarat",
+    "Hanna Gresia Sinaga",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Logistic regression",
+   "url": "https://en.wikipedia.org/wiki/Logistic_regression"
+  },
+  {
+   "title": "Wikimedia Commons: Exam_pass_logistic_curve.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Exam_pass_logistic_curve.svg"
+  },
+  {
+   "title": "Introduction to logistic regression",
+   "url": "https://arxiv.org/abs/2008.13567"
+  },
+  {
+   "title": "Regularised Text Logistic Regression: Key Word Detection and Sentiment Classification for Online Reviews",
+   "url": "https://arxiv.org/abs/2009.04591"
+  },
+  {
+   "title": "Benchmarking Logistic Regression, SVM, and LightGBM Against BiLSTM with Attention for Sentiment Analysis on Indonesian Product Reviews",
+   "url": "https://arxiv.org/abs/2604.25452"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Logistic regression\" (revision 1368293703), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Logistic_regression",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

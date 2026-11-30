@@ -1,0 +1,98 @@
+{
+ "id": "post-quantum-cryptography",
+ "title": "Post-quantum cryptography",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "intersection"
+ ],
+ "mode": "extractive",
+ "created": "2026-11-30T02:32:04+00:00",
+ "tldr": "Post-quantum cryptography (PQC), sometimes referred to as quantum-proof, quantum-safe, or quantum-resistant, is the development of cryptographic algorithms (usually public-key algorithms) that are currently thought, but not proven, to be secure against a cryptanalytic attack by a quantum computer. Most widely used public-key algorithms rely on the difficulty of one of three mathematical problems: the integer factorization problem, the discrete logarithm problem, or the elliptic-curve discrete logarithm problem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "All of these problems could be easily solved on a sufficiently powerful quantum computer running Shor's algorithm or possibly alternatives. Researchers try to build confidence in these algorithms in two ways. Some designs come with a security reduction: a proof that breaking the scheme would be at least as hard as solving a well-studied problem, or breaking the hash function it uses. Examples include some lattice-based schemes, hash-based signatures and the McEliece cryptosystem. Other designs, such as the original NTRU and isogeny based schemes, have no such proof and rely on years of failed attacks.\n\n### Preparation\n\nDigital infrastructures require robust cybersecurity. Cryptographic systems are vital to protect the confidentiality and authenticity of data. Quantum computing will be a threat to many of the classical cryptographic algorithms, which are used to achieve these protection goals but are only secure against classical computers. Data that is currently not quantum-safe, whether it is stored or transmitted, and that must remain confidential for a long time, may be compromised in the future by quantum computers (\"harvest now, decrypt later\" attacks). In addition, authenticity will also be jeopardised by quantum computers. The threat that quantum computing poses to cybersecurity can be countered by a timely, comprehensive and coordinated transition to post-quantum cryptography (PQC).\n\n### Algorithms\n\nPost-quantum cryptography research is mostly focused on six different approaches:\n\nLattice-based cryptography. This approach includes cryptographic systems such as learning with errors, ring learning with errors (ring-LWE), the ring learning with errors key exchange and the ring learning with errors signature, the older NTRU or GGH encryption schemes, and the newer NTRU signature and BLISS signatures. Some of these schemes like NTRU encryption have been studied for many years without anyone finding a feasible attack. Others like the ring-LWE algorithms have proofs that their security reduces to a worst-case problem. The Post-Quantum Cryptography Study Group sponsored by the European Commission suggested that the Stehle–Steinfeld variant of NTRU be studied for standardization rather than the NTRU algorithm.\n\n### Security reductions\n\nIn cryptography research, it is desirable to prove the equivalence of a cryptographic algorithm and a known hard mathematical problem. These proofs are often called \"security reductions\", and are used to demonstrate the difficulty of cracking the encryption algorithm.\n\nLattice-based cryptography – Ring-LWE Signature. In some versions of Ring-LWE there is a security reduction to the shortest-vector problem (SVP) in a lattice as a lower bound on the security. The SVP is known to be NP-hard. Specific ring-LWE systems that have provable security reductions include a variant of Lyubashevsky's ring-LWE signatures defined in a paper by Güneysu, Lyubashevsky, and Pöppelmann.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum cryptography",
+  "Public-key cryptography",
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Post-quantum cryptography?",
+   "back": "Post-quantum cryptography (PQC), sometimes referred to as quantum-proof, quantum-safe, or quantum-resistant, is the development of cryptographic algorithms (usually public-key algorithms) that are currently thought, but not proven, to be secure against a cryptanalytic attack by a quantum computer. Most widely used public-key algorithms rely on the difficulty of one of three mathematical problems: the integer factorization problem, the discrete logarithm problem, or the elliptic-curve discrete logarithm problem."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Brief introduction to post-quantum cryptography in industrial applications",
+   "url": "https://arxiv.org/abs/2611.12479",
+   "summary": "The development of Post-Quantum Cryptography (PQC) is directly motivated by the necessity to secure information in the face of the quantum threat. This paper provides an overview of recent developments relevant to PQC adoption across several industrial applications, including IoT, healthcare, civil and infrastructure engineering, and defense. We present a brief, self-contained overview of PQC and its market positioning. We perform implementation experiments on selected quantum-safe methods and quantify several aspects, such as the quantum resources required to break common cryptographic schemes, as well as the performance of the most well-known PQC algorithms. We also discuss the resistance…",
+   "published": "2026-11-09",
+   "authors": [
+    "Mateusz Żarski",
+    "Jarosław Miszczak",
+    "Ilias Cherkaoui",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Post-Quantum Cryptography Support in Cryptographic Libraries",
+   "url": "https://arxiv.org/abs/2508.16078",
+   "summary": "The rapid advancement of quantum computing poses a significant threat to modern cryptographic systems, necessitating the transition to Post-Quantum Cryptography (PQC). This study evaluates the support for PQC algorithms within nine widely used open-source cryptographic libraries -- OpenSSL, wolfSSL, BoringSSL, LibreSSL, Bouncy Castle, libsodium, Crypto++, Botan, and MbedTLS -- focusing on their implementation of the NIST-selected PQC finalists: CRYSTALS-Kyber, CRYSTALS-Dilithium, FALCON, and SPHINCS+. Our analysis, based on the latest available documentation, release notes, and industry reports as of early 2025, reveals a varied state of readiness across these libraries. While some…",
+   "published": "2025-08-22",
+   "authors": [
+    "Nadeem Ahmed",
+    "Lei Zhang",
+    "Aryya Gangopadhyay"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Post-Quantum Cryptography: State-of-the-Art and Challenges",
+   "url": "https://arxiv.org/abs/2312.10430",
+   "summary": "The paper explains that post-quantum cryptography is necessary due to the introduction of quantum computing causing certain algorithms to be broken. We analyze the different types of post-quantum cryptography, quantum cryptography and quantum-resistant cryptography, to provide a thorough understanding of the current solutions to the problems and their limitations. We explain the current state of quantum computing and how it has changed over time while discussing possible attacks on both types of post-quantum cryptography. Next, current post-quantum algorithms are discussed, and implementations are demonstrated. Lastly, we conclude that due to quantum cryptography's present limitations it is…",
+   "published": "2023-12-16",
+   "authors": [
+    "Marel Alvarado",
+    "Luke Gayler",
+    "Alex Seals",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Post-quantum cryptography",
+   "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+  },
+  {
+   "title": "Brief introduction to post-quantum cryptography in industrial applications",
+   "url": "https://arxiv.org/abs/2611.12479"
+  },
+  {
+   "title": "A Survey of Post-Quantum Cryptography Support in Cryptographic Libraries",
+   "url": "https://arxiv.org/abs/2508.16078"
+  },
+  {
+   "title": "A Survey on Post-Quantum Cryptography: State-of-the-Art and Challenges",
+   "url": "https://arxiv.org/abs/2312.10430"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Post-quantum cryptography\" (revision 1387515531), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

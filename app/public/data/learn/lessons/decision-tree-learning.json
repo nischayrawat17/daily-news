@@ -1,0 +1,91 @@
+{
+ "id": "decision-tree-learning",
+ "title": "Decision tree learning",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T02:32:16+00:00",
+ "tldr": "Decision tree learning is a supervised learning approach used in statistics, data mining and machine learning. In this formalism, a classification or regression decision tree is used as a predictive model to draw conclusions about a set of observations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Tree models where the target variable can take a discrete set of values are called classification trees; in these tree structures, leaves represent class labels and branches represent conjunctions of features that lead to those class labels. Decision trees where the target variable can take continuous values (typically real numbers) are called regression trees. More generally, the concept of regression tree can be extended to any kind of object equipped with pairwise dissimilarities such as categorical sequences. Decision trees are among the most popular machine learning algorithms given their intelligibility and simplicity because they produce algorithms that are easy to interpret and visualize, even for users without a statistical background. In decision analysis, a decision tree can be used to visually and explicitly represent decisions and decision making.\n\n### General\n\nDecision tree learning is a method commonly used in data mining. The goal is to create an algorithm that predicts the value of a target variable based on several input variables.\n\nA decision tree is a simple representation for classifying examples. For this section, assume that all of the input features have finite discrete domains, and there is a single target feature called the \"classification\". Each element of the domain of the classification is called a *class*. A decision tree or a classification tree is a tree in which each internal (non-leaf) node is labeled with an input feature. The arcs coming from a node labeled with an input feature are labeled with each of the possible values of the target feature or the arc leads to a subordinate decision node on a different input feature.\n\n### Decision tree types\n\nDecision trees used in data mining are of two main types:\n\n- Classification tree analysis is when the predicted outcome is the class (discrete) to which the data belongs.\n- Regression tree analysis is when the predicted outcome can be considered a real number (e.g. the price of a house, or a patient's length of stay in a hospital).\n\nThe term classification and regression tree (CART) analysis is an umbrella term used to refer to either of the above procedures, first introduced by Breiman et al. (1984). Trees used for regression and trees used for classification have some similarities – but also some differences, such as the procedure used to determine where to split.\n\n### Metrics\n\nAlgorithms for constructing decision trees usually work top-down, by choosing a variable at each step that best splits the set of items. Different algorithms use different metrics for measuring \"best\". These generally measure the homogeneity of the target variable within the subsets. Some examples are given below. These metrics are applied to each candidate subset, and the resulting values are combined (e.g., averaged) to provide a measure of the quality of the split. Depending on the underlying metric, the performance of various heuristic algorithms for decision tree learning may vary significantly.\n\nEstimate of Positive Correctness. A simple and effective metric can be used to identify the degree to which true positives outweigh false positives (see Confusion matrix).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Advantages. Amongst other data mining methods, decision trees have various advantages:\n\n- Simple to understand and interpret. People are able to understand decision tree models after a brief explanation. Trees can also be displayed graphically in a way that is easy for non-experts to interpret.\n- Able to handle both numerical and categorical data. Other techniques are usually specialized in analyzing datasets that have only one type of variable. (For example, relation rules can be used only with nominal variables while neural networks can be used only with numerical variables or categoricals converted to 0-1 values.) Early decision trees were only capable of handling categorical variables, but more recent versions, such as C4.5, do not have this limitation.\n- Requires little data preparation. Other techniques often require data normalization.",
+ "connections": [
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Decision tree learning?",
+   "back": "Decision tree learning is a supervised learning approach used in statistics, data mining and machine learning. In this formalism, a classification or regression decision tree is used as a predictive model to draw conclusions about a set of observations."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review and Analysis of a Parallel Approach for Decision Tree Learning from Large Data Streams",
+   "url": "https://arxiv.org/abs/2505.11780",
+   "summary": "This work studies one of the parallel decision tree learning algorithms, pdsCART, designed for scalable and efficient data analysis. The method incorporates three core capabilities. First, it supports real-time learning from data streams, allowing trees to be constructed incrementally. Second, it enables parallel processing of high-volume streaming data, making it well-suited for large-scale applications. Third, the algorithm integrates seamlessly into the MapReduce framework, ensuring compatibility with distributed computing environments. In what follows, we present the algorithm's key components along with results highlighting its performance and scalability.",
+   "published": "2025-05-17",
+   "authors": [
+    "Zeinab Shiralizadeh"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "LazyBum: Decision tree learning using lazy propositionalization",
+   "url": "https://arxiv.org/abs/1909.05044",
+   "summary": "Propositionalization is the process of summarizing relational data into a tabular (attribute-value) format. The resulting table can next be used by any propositional learner. This approach makes it possible to apply a wide variety of learning methods to relational data. However, the transformation from relational to propositional format is generally not lossless: different relational structures may be mapped onto the same feature vector. At the same time, features may be introduced that are not needed for the learning task at hand. In general, it is hard to define a feature space that contains all and only those features that are needed for the learning task. This paper presents LazyBum, a…",
+   "published": "2019-09-11",
+   "authors": [
+    "Jonas Schouterden",
+    "Jesse Davis",
+    "Hendrik Blockeel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Global Evaluation for Decision Tree Learning",
+   "url": "https://arxiv.org/abs/2208.04828",
+   "summary": "We transfer distances on clusterings to the building process of decision trees, and as a consequence extend the classical ID3 algorithm to perform modifications based on the global distance of the tree to the ground truth--instead of considering single leaves. Next, we evaluate this idea in comparison with the original version and discuss occurring problems, but also strengths of the global approach. On this basis, we finish by identifying other scenarios where global evaluations are worthwhile.",
+   "published": "2022-08-09",
+   "authors": [
+    "Fabian Spaeh",
+    "Sven Kosub"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Decision tree learning",
+   "url": "https://en.wikipedia.org/wiki/Decision_tree_learning"
+  },
+  {
+   "title": "A Review and Analysis of a Parallel Approach for Decision Tree Learning from Large Data Streams",
+   "url": "https://arxiv.org/abs/2505.11780"
+  },
+  {
+   "title": "LazyBum: Decision tree learning using lazy propositionalization",
+   "url": "https://arxiv.org/abs/1909.05044"
+  },
+  {
+   "title": "Global Evaluation for Decision Tree Learning",
+   "url": "https://arxiv.org/abs/2208.04828"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Decision tree learning\" (revision 1388241258), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Decision_tree_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

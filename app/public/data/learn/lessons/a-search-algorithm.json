@@ -1,0 +1,92 @@
+{
+ "id": "a-search-algorithm",
+ "title": "A* search algorithm",
+ "field": "robotics",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-11-30T02:32:09+00:00",
+ "tldr": "A*** (pronounced \"A-star\") is a graph traversal and pathfinding algorithm that is used in many fields of computer science due to its completeness, optimality, and optimal efficiency. Given a weighted graph, a source node and a goal node, the algorithm finds the shortest path (with respect to the given weights) from source to goal.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "One major practical drawback is its <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>b</mi><mrow><mi>d</mi></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> space complexity where d is the depth of the shallowest solution (the length of the shortest path from the source node to any given goal node) and b is the branching factor (the maximum number of successors for any given state). In practical travel-routing systems, it is generally outperformed by algorithms that can pre-process the graph to attain better performance, as well as by memory-bounded approaches; however, A* is still the best solution in many cases. Peter Hart, Nils Nilsson and Bertram Raphael of Stanford Research Institute (now SRI International) first published the algorithm in 1968. It can be seen as an extension of Dijkstra's algorithm. A* achieves better performance by using heuristics to guide its search.\n\n### Description\n\nA* is an informed search algorithm, or a best-first search, meaning that it is formulated in terms of weighted graphs: starting from a specific starting node of a graph, it aims to find a path to the given goal node having the smallest cost (least distance travelled, shortest time, etc.). It does this by maintaining a tree of paths originating at the start node and extending those paths one edge at a time until the goal node is reached.\n\nAt each iteration of its main loop, A* needs to determine which of its paths to extend. It does so based on the cost of the path and an estimate of the cost required to extend the path all the way to the goal.\n\n### Properties\n\nTermination and completeness. On finite graphs with non-negative edge weights A* is guaranteed to terminate and is *complete*, i.e. it will always find a solution (a path from start to goal) if one exists. On infinite graphs with a finite branching factor and edge costs that are bounded away from zero (<math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>d</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo>&gt;</mo><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math> for some fixed <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ε</mi></mstyle></mrow></math>), A* is guaranteed to terminate only if there exists a solution.\n\nAdmissibility. A search algorithm is said to be *admissible* if it is guaranteed to return an optimal solution. If the heuristic function used by A* is admissible, then A* is admissible. An intuitive \"proof\" of this is as follows:\n\nCall a node *closed* if it has been visited and is not in the open set. We *close* a node when we remove it from the open set.\n\n### Bounded relaxation\n\nWhile the admissibility criterion guarantees an optimal solution path, it also means that A* must examine all equally meritorious paths to find the optimal path. To compute approximate shortest paths, it is possible to speed up the search at the expense of optimality by relaxing the admissibility criterion. Oftentimes we want to bound this relaxation, so that we can guarantee that the solution path is no worse than (1 + *ε*) times the optimal solution path. This new guarantee is referred to as *ε*-admissible.\n\nThere are a number of *ε*-admissible algorithms:\n\n- Weighted A*/Static Weighting's.",
+ "history": "A* was created as part of the Shakey project, which had the aim of building a mobile robot that could plan its own actions. Nils Nilsson originally proposed using the Graph Traverser algorithm for Shakey's path planning. Graph Traverser is guided by a heuristic function *h*(*n*), the estimated distance from node n to the goal node: it entirely ignores *g*(*n*), the distance from the start node to n. Bertram Raphael suggested using the sum, *g*(*n*) + *h*(*n*). Peter Hart invented the concepts we now call admissibility and consistency of heuristic functions. A* was originally designed for finding least-cost paths when the cost of a path is the sum of its costs, but it has been shown that A* can be used to find optimal paths for any problem satisfying the conditions of a cost algebra.",
+ "researcher_talk": null,
+ "real_world": "A* is often used for the common pathfinding problem in applications such as video games, but was originally designed as a general graph traversal algorithm. It finds applications in diverse problems, including the problem of parsing using stochastic grammars in NLP. Other cases include an Informational search with online learning.",
+ "connections": [
+  "Actor-critic algorithm",
+  "Bug algorithm",
+  "Dijkstra's algorithm",
+  "Expectation–maximization algorithm",
+  "Linde–Buzo–Gray algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is A* search algorithm?",
+   "back": "A*** (pronounced \"A-star\") is a graph traversal and pathfinding algorithm that is used in many fields of computer science due to its completeness, optimality, and optimal efficiency. Given a weighted graph, a source node and a goal node, the algorithm finds the shortest path (with respect to the given weights) from source to goal."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A survey on policy search algorithms for learning robot controllers in a handful of trials",
+   "url": "https://arxiv.org/abs/1807.02303",
+   "summary": "Most policy search algorithms require thousands of training episodes to find an effective policy, which is often infeasible with a physical robot. This survey article focuses on the extreme other end of the spectrum: how can a robot adapt with only a handful of trials (a dozen) and a few minutes? By analogy with the word \"big-data\", we refer to this challenge as \"micro-data reinforcement learning\". We show that a first strategy is to leverage prior knowledge on the policy structure (e.g., dynamic movement primitives), on the policy parameters (e.g., demonstrations), or on the dynamics (e.g., simulators). A second strategy is to create data-driven surrogate models of the expected reward…",
+   "published": "2018-07-06",
+   "authors": [
+    "Konstantinos Chatzilygeroudis",
+    "Vassilis Vassiliades",
+    "Freek Stulp",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Search Algorithm for Simplicial Complexes",
+   "url": "https://arxiv.org/abs/1607.07009",
+   "summary": "We present the `Basic S*' algorithm for computing shortest path through a metric simplicial complex. In particular, given a metric graph, $G$, which is constructed as a discrete representation of an underlying configuration space (a larger \"continuous\" space/manifold typically of dimension greater than one), we consider the Rips complex, $\\mathcal{R}(G)$, associated with it. Such a complex, and hence shortest paths in it, represent the underlying metric space more closely than what the graph does. While discrete graph representations of continuous spaces is convenient for motion planning in configuration spaces of robotic systems, the metric induced in them by the ambient configuration…",
+   "published": "2016-07-24",
+   "authors": [
+    "Subhrajit Bhattacharya"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Entropy-Based Search Algorithm for Experimental Design",
+   "url": "https://arxiv.org/abs/1008.4973",
+   "summary": "The scientific method relies on the iterated processes of inference and inquiry. The inference phase consists of selecting the most probable models based on the available data; whereas the inquiry phase consists of using what is known about the models to select the most relevant experiment. Optimizing inquiry involves searching the parameterized space of experiments to select the experiment that promises, on average, to be maximally informative. In the case where it is important to learn about each of the model parameters, the relevance of an experiment is quantified by Shannon entropy of the distribution of experimental outcomes predicted by a probable set of models. If the set of…",
+   "published": "2010-08-29",
+   "authors": [
+    "N. K. Malakar",
+    "K. H. Knuth"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: A* search algorithm",
+   "url": "https://en.wikipedia.org/wiki/A*_search_algorithm"
+  },
+  {
+   "title": "A survey on policy search algorithms for learning robot controllers in a handful of trials",
+   "url": "https://arxiv.org/abs/1807.02303"
+  },
+  {
+   "title": "A Search Algorithm for Simplicial Complexes",
+   "url": "https://arxiv.org/abs/1607.07009"
+  },
+  {
+   "title": "Entropy-Based Search Algorithm for Experimental Design",
+   "url": "https://arxiv.org/abs/1008.4973"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"A* search algorithm\" (revision 1374050155), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
