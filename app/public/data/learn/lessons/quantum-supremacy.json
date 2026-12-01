@@ -1,0 +1,88 @@
+{
+ "id": "quantum-supremacy",
+ "title": "Quantum supremacy",
+ "field": "quantum",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-01T05:36:17+00:00",
+ "tldr": "In quantum computing, quantum supremacy or quantum advantage is the goal of demonstrating that a programmable quantum computer can solve a problem that no classical computer can solve in any feasible amount of time, irrespective of the usefulness of the problem. The term was coined by John Preskill in 2011, but the concept dates to Yuri Manin's 1980 and Richard Feynman's 1981 proposals of quantum computing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Conceptually, quantum supremacy involves both the engineering task of building a powerful quantum computer and the computational-complexity-theoretic task of finding a problem that can be solved by that quantum computer and has a superpolynomial speedup over the best known or possible classical algorithm for that task. A notable property of quantum supremacy is that it can be feasibly achieved by near-term quantum computers, since it does not require a quantum computer to perform any useful task or use high-quality quantum error correction, both of which are long-term goals. Consequently, researchers view quantum supremacy as primarily a scientific goal, with relatively little immediate bearing on the future commercial viability of quantum computing.\n\n### Computational complexity\n\nComplexity arguments concern how the amount of some resource needed to solve a problem (generally time or memory) scales with the size of the input. In this setting, a *problem* consists of an inputted problem instance (a binary string) and returned solution (corresponding output string), while *resources* refers to designated elementary operations, memory usage, or communication. A collection of local operations allows for the computer to generate the output string. A circuit model and its corresponding operations are useful in describing both classical and quantum problems; the classical circuit model consists of basic operations such as AND gates, OR gates, and NOT gates while the quantum model consists of classical circuits and the application of unitary operations.\n\n### Experimental motivations\n\nBeyond theoretical interest in classically hard regimes, there are independent experimental motivations. Such experiments can serve as system-level tests of control, calibration, and error characterization on programmable quantum processors.\n\nSampling-based benchmarks can be used to calibrate and validate processors as integrated systems; random circuit sampling has been described as \"a sensitive computational benchmark that fails if just a single component of the computer is not good enough.\"\n\n### Proposed experiments\n\nThe following are proposals for demonstrating quantum computational supremacy using current technology, often called NISQ devices. Such proposals include (1) a well-defined computational problem, (2) a quantum algorithm to solve this problem, (3) a comparison best-case classical algorithm to solve the problem, and (4) a complexity-theoretic argument that, under a reasonable assumption, no classical algorithm can perform significantly better than current algorithms (so the quantum algorithm still provides a superpolynomial speedup).\n\nShor's algorithm for factoring integers. This algorithm finds the prime factorization of an *n*-bit integer in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>O</mi><mo>~</mo></mover><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow><mn>3</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time whereas the best known classical algorithm requires <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mrow><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow><mrow><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mn>3</mn></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mstyle></mrow></math>time and the best upper bound for the complexity of this problem is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mn>2</mn><mrow><mrow><mi>n</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>3</mn><mo stretchy=\"false\">+</mo><mi>o</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+ "history": "Quantum supremacy in the 20th century. In 1936, Alan Turing published his paper, \"On Computable Numbers\", in response to the 1900 Hilbert Problems. Turing's paper described what he called a \"universal computing machine\", which later became known as a Turing machine. In 1980, Paul Benioff used Turing's paper to propose the theoretical feasibility of Quantum Computing. His paper, \"The Computer as a Physical System: A Microscopic Quantum Mechanical Hamiltonian Model of Computers as Represented by Turing Machines\", was the first to demonstrate that it is possible to show the reversible nature of quantum computing as long as the energy dissipated is arbitrarily small. In 1981, Richard Feynman showed that quantum mechanics could not be efficiently simulated on classical devices.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum supremacy?",
+   "back": "In quantum computing, quantum supremacy or quantum advantage is the goal of demonstrating that a programmable quantum computer can solve a problem that no classical computer can solve in any feasible amount of time, irrespective of the usefulness of the problem. The term was coined by John Preskill in 2011, but the concept dates to Yuri Manin's 1980 and Richard Feynman's 1981 proposals of quantum computing."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum supremacy and random circuits",
+   "url": "https://arxiv.org/abs/1909.06210",
+   "summary": "As Moore's law reaches its limits, quantum computers are emerging with the promise of dramatically outperforming classical computers. We have witnessed the advent of quantum processors with over $50$ quantum bits (qubits), which are expected to be beyond the reach of classical simulation. Quantum supremacy is the event at which the old Extended Church-Turing Thesis is overturned: A quantum computer performs a task that is practically impossible for any classical (super)computer. The demonstration requires both a solid theoretical guarantee and an experimental realization. The lead candidate is Random Circuit Sampling (RCS), which is the task of sampling from the output distribution of…",
+   "published": "2019-09-11",
+   "authors": [
+    "Ramis Movassagh"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Digital-Analog-Digital Quantum Supremacy",
+   "url": "https://arxiv.org/abs/2512.07127",
+   "summary": "Quantum supremacy has been explored extensively in gate-model settings. Here, we introduce a quantum-supremacy framework for a hybrid digital-analog-digital quantum computing (DADQC) model. We consider a device that applies an initial layer of single-qubit gates, a single transverse-field Ising analog block, and a final single-qubit layer before $Z$-basis readout. The analog block approximates $Z$-diagonal Ising evolution, and we prove that the resulting output distribution is within constant total-variation (TV) distance of an Instantaneous Quantum Polynomial-time (IQP) circuit. Our bounds and constructions are established for fully connected as well as bounded-degree hardware graphs,…",
+   "published": "2025-12-08",
+   "authors": [
+    "Daniel Lidar"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Quantum Supremacy Tsirelson Inequality",
+   "url": "https://arxiv.org/abs/2008.08721",
+   "summary": "A leading proposal for verifying near-term quantum supremacy experiments on noisy random quantum circuits is linear cross-entropy benchmarking. For a quantum circuit $C$ on $n$ qubits and a sample $z \\in \\{0,1\\}^n$, the benchmark involves computing $|\\langle z|C|0^n \\rangle|^2$, i.e. the probability of measuring $z$ from the output distribution of $C$ on the all zeros input. Under a strong conjecture about the classical hardness of estimating output probabilities of quantum circuits, no polynomial-time classical algorithm given $C$ can output a string $z$ such that $|\\langle z|C|0^n\\rangle|^2$ is substantially larger than $\\frac{1}{2^n}$ (Aaronson and Gunn, 2019). On the other hand, for a…",
+   "published": "2020-08-20",
+   "authors": [
+    "William Kretschmer"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum supremacy",
+   "url": "https://en.wikipedia.org/wiki/Quantum_supremacy"
+  },
+  {
+   "title": "Quantum supremacy and random circuits",
+   "url": "https://arxiv.org/abs/1909.06210"
+  },
+  {
+   "title": "Digital-Analog-Digital Quantum Supremacy",
+   "url": "https://arxiv.org/abs/2512.07127"
+  },
+  {
+   "title": "The Quantum Supremacy Tsirelson Inequality",
+   "url": "https://arxiv.org/abs/2008.08721"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum supremacy\" (revision 1375107053), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_supremacy",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

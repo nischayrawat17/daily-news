@@ -1,0 +1,95 @@
+{
+ "id": "prompt-engineering",
+ "title": "Prompt engineering",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-01T05:36:12+00:00",
+ "tldr": "Prompt engineering is the process of structuring natural language inputs (known as prompts) to produce specified outputs from a generative AI model. Context engineering is the related area of software engineering that focuses on the management of non-prompt and prompt contexts supplied to the GenAI model, such as system instructions, metadata, API tools and tokens.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It can also be defined as the practice of designing and refining input instructions given to a generative AI model to produce more accurate, relevant, or useful outputs. Effective prompt engineering involves understanding how a model interprets language, and may include techniques such as few-shot prompting, chain-of-thought prompting, and role assignment. During the 2020s AI boom, prompt engineering became regarded as a business capability across corporations and industries. Employees with the title prompt engineer were hired to create prompts that would increase productivity and efficacy, although the individual title has since become less common amid AI models that produce better prompts than humans and corporate training in prompting for general employees.\n\n### Terminology\n\nThe Oxford English Dictionary defines prompt engineering as \"The action or process of formulating and refining prompts for an artificial intelligence program, algorithm, etc., in order to optimize its output or to achieve a desired outcome; the discipline or profession concerned with this.\" In 2023, prompt (\"an instruction given to an artificial intelligence program, algorithm, etc., which determines or influences the content it generates\") was the runner-up to Oxford's word of the year.\n\nPrompt. A prompt is some natural language text that describes and prescribes the task that an artificial intelligence (AI) should perform. A prompt for a text-to-text language model can be a query, a command, or a longer statement referencing context, instructions, and conversation history.\n\n### Rationale\n\nResearch has found that the performance of large language models (LLMs) is highly sensitive to choices such as the ordering of examples, the quality of demonstration labels, and even small variations in phrasing. In some cases, reordering examples in a prompt produced accuracy shifts of more than 40 percent.\n\nIn-context learning. A model's ability to temporarily learn from prompts is known as *in-context learning*. In-context learning is an emergent ability of large language models. It is an emergent property of model scale, meaning that breaks in scaling laws occur, leading to its efficacy increasing at a different rate in larger models than in smaller models. Unlike training and fine-tuning, which produce lasting changes, in-context learning is temporary.\n\n### Prompting techniques\n\nMulti-shot. A prompt may include a few examples for a model to learn from in-context, an implementation of few-shot learning for LLMs. For example, the prompt may ask the model to complete \"*maison* → house, *chat* → cat, *chien* →\", with the expected response being *dog.*\n\nChain-of-thought. *Chain-of-thought* (CoT) prompting is a technique that allows large language models (LLMs) to solve a problem as a series of intermediate steps before giving a final answer. In 2022, Google Brain reported that chain-of-thought prompting improves reasoning ability by inducing the model to answer a multi-step problem with steps of reasoning that mimic a train of thought. Chain-of-thought techniques were developed to help LLMs handle multi-step reasoning tasks, such as arithmetic or commonsense reasoning questions.",
+ "history": "Early precedents of structured natural-language interaction with rule-based systems can be traced to ELIZA, a 1966 program by Joseph Weizenbaum that used pattern matching and scripted substitution rules to simulate conversation, most famously imitating a Rogerian psychotherapist. Although ELIZA did not involve neural networks or learned language models, its use of keyword-triggered rules to shape a program's output anticipated later human-in-the-loop approaches to guiding AI systems through carefully structured input. In 2018, researchers first proposed that all previously separate tasks in natural language processing (NLP) could be cast as question-answer problems over a context.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Generative AI",
+  "Artificial intelligence",
+  "Explainable artificial intelligence",
+  "Open-source artificial intelligence",
+  "Symbolic artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Prompt engineering?",
+   "back": "Prompt engineering is the process of structuring natural language inputs (known as prompts) to produce specified outputs from a generative AI model. Context engineering is the related area of software engineering that focuses on the management of non-prompt and prompt contexts supplied to the GenAI model, such as system instructions, metadata, API tools and tokens."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Tutorial on Prompt Engineering: From Messy Thoughts to AI Workflows",
+   "url": "https://arxiv.org/abs/2609.22249",
+   "summary": "This paper treats prompt engineering as a discipline for turning informal human intent into structured AI work specifications. It develops the practice as a sequence of reusable design moves: define the work, construct only the context the answer depends on, choose a role, or a moderated panel of roles, as an attention lens, and state affirmative quality targets, reserving prohibitions for hard boundaries. To keep prompts lean, it adapts two classical principles, Occam's razor and Chekhov's gun, so that every instruction earns its place. For consequential tasks, it adds structured critique through steelmanning and premortems, followed by verification and, where tools or multi-step actions…",
+   "published": "2026-09-05",
+   "authors": [
+    "Erfan Loweimi",
+    "Hadi Daneshvar",
+    "Samira Loveymi",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Privacy Preserving Prompt Engineering: A Survey",
+   "url": "https://arxiv.org/abs/2404.06001",
+   "summary": "Pre-trained language models (PLMs) have demonstrated significant proficiency in solving a wide range of general natural language processing (NLP) tasks. Researchers have observed a direct correlation between the performance of these models and their sizes. As a result, the sizes of these models have notably expanded in recent years, persuading researchers to adopt the term large language models (LLMs) to characterize the larger-sized PLMs. The size expansion comes with a distinct capability called in-context learning (ICL), which represents a special form of prompting and allows the models to be utilized through the presentation of demonstration examples without modifications to the model…",
+   "published": "2024-04-09",
+   "authors": [
+    "Kennedy Edemacu",
+    "Xintao Wu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Exploring Prompt Engineering: A Systematic Review with SWOT Analysis",
+   "url": "https://arxiv.org/abs/2410.12843",
+   "summary": "In this paper, we conduct a comprehensive SWOT analysis of prompt engineering techniques within the realm of Large Language Models (LLMs). Emphasizing linguistic principles, we examine various techniques to identify their strengths, weaknesses, opportunities, and threats. Our findings provide insights into enhancing AI interactions and improving language model comprehension of human prompts. The analysis covers techniques including template-based approaches and fine-tuning, addressing the problems and challenges associated with each. The conclusion offers future research directions aimed at advancing the effectiveness of prompt engineering in optimizing human-machine communication.",
+   "published": "2024-10-09",
+   "authors": [
+    "Aditi Singh",
+    "Abul Ehtesham",
+    "Gaurav Kumar Gupta",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Prompt engineering",
+   "url": "https://en.wikipedia.org/wiki/Prompt_engineering"
+  },
+  {
+   "title": "A Tutorial on Prompt Engineering: From Messy Thoughts to AI Workflows",
+   "url": "https://arxiv.org/abs/2609.22249"
+  },
+  {
+   "title": "Privacy Preserving Prompt Engineering: A Survey",
+   "url": "https://arxiv.org/abs/2404.06001"
+  },
+  {
+   "title": "Exploring Prompt Engineering: A Systematic Review with SWOT Analysis",
+   "url": "https://arxiv.org/abs/2410.12843"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Prompt engineering\" (revision 1388811842), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

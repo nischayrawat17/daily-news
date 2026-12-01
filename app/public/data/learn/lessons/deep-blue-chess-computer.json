@@ -1,0 +1,103 @@
+{
+ "id": "deep-blue-chess-computer",
+ "title": "Deep Blue (chess computer)",
+ "field": "ai-ml",
+ "level": "intro",
+ "tags": [
+  "history"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-01T05:38:16+00:00",
+ "tldr": "Deep Blue was a customized IBM RS/6000 SP supercomputer for chess-playing designed by computer scientist Feng-hsiung Hsu. It was the first computer to win a game, and the first to win a match, against a reigning world champion under regular time controls.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Development began in 1985 at Carnegie Mellon University under the name ChipTest. It then moved to IBM, where it was first renamed Deep Thought, then again in 1989 to Deep Blue. In 1996, it was used to compete against world champion Garry Kasparov in a six-game match, where it won one, drew two, and lost three games. In 1997, it underwent an upgrade, and in a six-game rematch it defeated Kasparov by winning two games and drawing three. Deep Blue's victory is considered a milestone in the history of artificial intelligence and has been the subject of several books and films.\n\n### Deep Blue versus Kasparov\n\nSubsequent to its predecessor Deep Thought's 1989 loss to Garry Kasparov, Deep Blue played Kasparov twice more. In the first game of the first match, which took place from 10 to 17 February 1996, Deep Blue became the first machine to win a chess game against a reigning world champion under regular time controls. However, Kasparov won three and drew two of the following five games, beating Deep Blue by 4–2 at the close of the match.\n\nDeep Blue's hardware was subsequently upgraded, doubling its speed before it faced Kasparov again in May 1997, when it won the six-game rematch 3½–2½. Deep Blue won the deciding game after Kasparov failed to secure his position in the opening, thereby becoming the first computer system to defeat a reigning world champion in a match under standard chess tournament time controls.\n\n### Aftermath\n\nChess. Kasparov initially called Deep Blue an \"alien opponent\", but later belittled it, stating that it was \"as intelligent as your alarm clock\". According to Martin Amis, two grandmasters who played Deep Blue agreed that it was \"like a wall coming at you\". Hsu had the rights to use the Deep Blue design independently of IBM, but also independently declined Kasparov's rematch offer. In 2003, the documentary film *Game Over: Kasparov and the Machine* investigated Kasparov's claims that IBM had cheated. In the film, some interviewees describe IBM's investment in Deep Blue as an effort to boost its stock value.\n\nOther games.\n\n### Design\n\nSoftware. Deep Blue ran under the AIX operating system, and its chess playing program was written in C. Its evaluation function was initially written in a generalized form, with many to-be-determined parameters (e.g., how important is a safe king position compared to a space advantage in the center, etc.). Values for these parameters were determined by analyzing thousands of master games. The evaluation function was then split into 8,000 parts, many of them designed for special positions. The opening book encapsulated more than 4,000 positions and 700,000 grandmaster games, while the endgame database contained many six-piece endgames and all five and fewer piece endgames. An additional database named the \"extended book\" summarizes entire games played by Grandmasters.",
+ "history": "While a doctoral student at Carnegie Mellon University, Feng-hsiung Hsu began development of a chess-playing supercomputer under the name ChipTest. The machine won the North American Computer Chess Championship in 1987 and Hsu and his team followed up with a successor, Deep Thought, in 1988. After receiving his doctorate in 1989, Hsu and Murray Campbell joined IBM Research to continue their project to build a machine that could defeat a world chess champion. Their colleague Thomas Anantharaman briefly joined them at IBM before leaving for the finance industry and being replaced by programmer Arthur Joseph Hoane. Jerry Brody, a long-time employee of IBM Research, subsequently joined the team in 1990.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Alpha–beta pruning",
+  "AlphaGo"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Deep Blue?",
+   "back": "Deep Blue was a customized IBM RS/6000 SP supercomputer for chess-playing designed by computer scientist Feng-hsiung Hsu. It was the first computer to win a game, and the first to win a match, against a reigning world champion under regular time controls."
+  }
+ ],
+ "figure": {
+  "file": "Deep_Blue.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Deep_Blue.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg",
+  "description": "Deep Blue, a computer similar to this one defeated chess world champion Garry Kasparov in May 1997. It is the first computer to win a match against a world champion. Photo taken at the Computer History Museum.",
+  "author": "James the photographer",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Artificial Intelligence as Structural Estimation: Economic Interpretations of Deep Blue, Bonanza, and AlphaGo",
+   "url": "https://arxiv.org/abs/1710.10967",
+   "summary": "Artificial intelligence (AI) has achieved superhuman performance in a growing number of tasks, but understanding and explaining AI remain challenging. This paper clarifies the connections between machine-learning algorithms to develop AIs and the econometrics of dynamic structural models through the case studies of three famous game AIs. Chess-playing Deep Blue is a calibrated value function, whereas shogi-playing Bonanza is an estimated value function via Rust's (1987) nested fixed-point method. AlphaGo's \"supervised-learning policy network\" is a deep neural network implementation of Hotz and Miller's (1993) conditional choice probability estimation; its \"reinforcement-learning value…",
+   "published": "2017-10-30",
+   "authors": [
+    "Mitsuru Igami"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Data level and decision level fusion of satellite multi-sensor AOD retrievals for improving PM2.5 estimations, a study on Tehran",
+   "url": "https://arxiv.org/abs/2302.10278",
+   "summary": "One of the techniques for estimating the surface particle concentration with a diameter of fewer than 2.5 micrometers (PM2.5) is using aerosol optical depth (AOD) products. Different AOD products are retrieved from various satellite sensors, like MODIS and VIIRS, by various algorithms, such as Deep Blue and Dark Target. Therefore, they do not have the same accuracy and spatial resolution. Additionally, the weakness of algorithms in AOD retrieval reduces the spatial coverage of products, particularly in cloudy or snowy areas. Consequently, for the first time, the present study investigated the possibility of fusing AOD products from observations of MODIS and VIIRS sensors retrieved by Deep…",
+   "published": "2023-02-01",
+   "authors": [
+    "Ali Mirzaei",
+    "Hossein Bagheri",
+    "Mehran Sattari"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Chess Pure Strategies are Probably Chaotic",
+   "url": "https://arxiv.org/abs/cs/9808001v1",
+   "summary": "It is odd that chess grandmasters often disagree in their analysis of positions, sometimes even of simple ones, and that a grandmaster can hold his own against an powerful analytic machine such as Deep Blue. The fact that there must exist pure winning strategies for chess is used to construct a control strategy function. It is then shown that chess strategy is equivalent to an autonomous system of differential equations, and conjectured that the system is chaotic. If true the conjecture would explain the forenamed peculiarities and would also imply that there cannot exist a static evaluator for chess.",
+   "published": "1998-08-21",
+   "authors": [
+    "M. Chaves"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Deep Blue (chess computer)",
+   "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
+  },
+  {
+   "title": "Wikimedia Commons: Deep_Blue.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg"
+  },
+  {
+   "title": "Artificial Intelligence as Structural Estimation: Economic Interpretations of Deep Blue, Bonanza, and AlphaGo",
+   "url": "https://arxiv.org/abs/1710.10967"
+  },
+  {
+   "title": "Data level and decision level fusion of satellite multi-sensor AOD retrievals for improving PM2.5 estimations, a study on Tehran",
+   "url": "https://arxiv.org/abs/2302.10278"
+  },
+  {
+   "title": "Chess Pure Strategies are Probably Chaotic",
+   "url": "https://arxiv.org/abs/cs/9808001v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Deep Blue (chess computer)\" (revision 1388536880), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

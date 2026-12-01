@@ -1,0 +1,93 @@
+{
+ "id": "legged-robot",
+ "title": "Legged robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-01T05:36:08+00:00",
+ "tldr": "Legged robots are a type of mobile robot which use articulated limbs, such as leg mechanisms, to provide locomotion. They are more versatile than wheeled robots and can traverse many different terrains, though these advantages require increased complexity and power consumption.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Legged robots often imitate legged animals, such as humans or insects, in an example of biomimicry.\n\n### Gait and support pattern\n\nLegged robots, or walking machines, are designed for locomotion on rough terrain and require control of leg actuators to maintain balance, sensors to determine foot placement and planning algorithms to determine the direction and speed of movement. The periodic contact of the legs of the robot with the ground is called the gait of the walker.\n\nIn order to maintain locomotion the center of gravity of the walker must be supported either statically or dynamically. Static support is provided by ensuring the center of gravity is within the support pattern formed by legs in contact with the ground. Dynamic support is provided by keeping the trajectory of the center of gravity located so that it can be repositioned by forces from one or more of its legs.\n\n### Types\n\nLegged robots can be categorized by the number of limbs they use, which determines gaits available. Many-legged robots tend to be more stable, while fewer legs lends itself to greater maneuverability.\n\nOne-legged. One-legged, or pogo stick robots use a hopping motion for navigation. In the 1980s, Carnegie Mellon University developed a one-legged robot to study balance. Berkeley's SALTO is another example.\n\nTwo-legged. *Bipedal* or two-legged robots exhibit bipedal motion. They face two primary problems:\n\n- *stability control*, which refers to a robot's balance, and\n- *motion control*, which refers to a robot's ability to move.\n\nStability control is particularly difficult for bipedal systems, which must maintain balance in the forward-backward direction even at rest.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Mobile robot",
+  "Robot",
+  "Robot locomotion",
+  "Motion planning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Legged robot?",
+   "back": "Legged robots are a type of mobile robot which use articulated limbs, such as leg mechanisms, to provide locomotion. They are more versatile than wheeled robots and can traverse many different terrains, though these advantages require increased complexity and power consumption."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Legged Robots for Object Manipulation: A Review",
+   "url": "https://arxiv.org/abs/2303.16865",
+   "summary": "Legged robots can have a unique role in manipulating objects in dynamic, human-centric, or otherwise inaccessible environments. Although most legged robotics research to date typically focuses on traversing these challenging environments, many legged platform demonstrations have also included \"moving an object\" as a way of doing tangible work. Legged robots can be designed to manipulate a particular type of object (e.g., a cardboard box, a soccer ball, or a larger piece of furniture), by themselves or collaboratively. The objective of this review is to collect and learn from these examples, to both organize the work done so far in the community and highlight interesting open avenues for…",
+   "published": "2023-03-29",
+   "authors": [
+    "Yifeng Gong",
+    "Ge Sun",
+    "Aditya Nair",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Legged Robotics in Non-Inertial Environments: Past, Present, and Future",
+   "url": "https://arxiv.org/abs/2604.20990",
+   "summary": "Legged robots have demonstrated remarkable agility on rigid, stationary ground, but their locomotion reliability remains limited in non-inertial environments, where the supporting ground moves, tilts, or accelerates. Such conditions arise in ground transportation, maritime platforms, and aerospace settings, and they introduce persistent time-varying disturbances that break the stationary-ground assumptions underlying conventional legged locomotion. This survey reviews the state of the art in modeling, state estimation, and control for legged robots in non-inertial environments. We summarize representative application domains and motion characteristics, analyze the root causes of locomotion…",
+   "published": "2026-04-22",
+   "authors": [
+    "I-Chia Chang",
+    "Xinyan Huang",
+    "Tzu-Yuan Lin",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Real-Time QP Solvers: A Concise Review and Practical Guide Towards Legged Robots",
+   "url": "https://arxiv.org/abs/2510.21773",
+   "summary": "Quadratic programming (QP) underpins real-time robotics by enabling efficient, constrained optimization in state estimation, motion planning, and control. In legged locomotion and manipulation, essential modules like inverse dynamics, Model Predictive Control (MPC), and Whole-Body Control (WBC) are inherently QP-based, demanding reliable solutions amid tight timing, energy, and computational resources on embedded platforms. This paper presents a comprehensive analysis and benchmarking study of QP solvers for legged robotics. We begin by formulating the standard convex QP and classify solvers into principal algorithmic approaches: interior-point methods, active-set strategies,…",
+   "published": "2025-10-17",
+   "authors": [
+    "Van Nam Dinh"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Legged robot",
+   "url": "https://en.wikipedia.org/wiki/Legged_robot"
+  },
+  {
+   "title": "Legged Robots for Object Manipulation: A Review",
+   "url": "https://arxiv.org/abs/2303.16865"
+  },
+  {
+   "title": "A Survey of Legged Robotics in Non-Inertial Environments: Past, Present, and Future",
+   "url": "https://arxiv.org/abs/2604.20990"
+  },
+  {
+   "title": "Real-Time QP Solvers: A Concise Review and Practical Guide Towards Legged Robots",
+   "url": "https://arxiv.org/abs/2510.21773"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Legged robot\" (revision 1376108001), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Legged_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
