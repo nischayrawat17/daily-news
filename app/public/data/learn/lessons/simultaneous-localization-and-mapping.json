@@ -1,0 +1,58 @@
+{
+ "id": "simultaneous-localization-and-mapping",
+ "title": "Simultaneous localization and mapping",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-02T01:27:13+00:00",
+ "tldr": "Simultaneous localization and mapping (SLAM) is a problem in photogrammetry where a computer constructs or updates a map of an unknown environment while simultaneously keeping track of an entity's location within it. While this initially appears to be a chicken or the egg problem, there are several algorithms known to solve it in, at least approximately, tractable time for certain environments.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Popular approximate solution methods include the particle filter, extended Kalman filter, covariance intersection, and GraphSLAM. SLAM algorithms are based on concepts in computational geometry and computer vision, and are used in robot navigation, robotic mapping and odometry for virtual reality or augmented reality. SLAM algorithms are tailored to the available resources and are not aimed at perfection but at operational compliance. Published approaches are employed in self-driving cars, unmanned aerial vehicles, autonomous underwater vehicles, planetary rovers, newer domestic robots and even inside the human body.\n\n### Mathematical description of the problem\n\nGiven a series of controls <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>u</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> and sensor observations <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> over discrete time steps <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, the SLAM problem is to compute an estimate of the agent's state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> and a map of the environment <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>m</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>. All quantities are usually probabilistic, so the objective is to compute\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>m</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>o</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo>,</mo><msub><mi>u</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nApplying Bayes' rule gives a framework for sequentially updating the location posteriors, given a map and a transition function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>x</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>o</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub><mo>,</mo><msub><mi>u</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub><mo>,</mo><msub><mi>m</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><msub><mi>m</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mrow></munder><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo><msub><mi>m</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo><msub><mi>u</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><msub><mi>x</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mrow></munder><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>x</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>m</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo><msub><mi>o</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo>,</mo><msub><mi>u</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mi>Z</mi></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi></mstyle></mrow></math> is the normalization constant, which ensures all the probabilities sum up to 1.\n\n### Algorithms\n\nStatistical techniques used to approximate the above equations include Kalman filters and particle filters (the algorithm behind Monte Carlo Localization). They provide an estimation of the posterior probability distribution for the pose of the robot and for the parameters of the map. Methods which conservatively approximate the above model using covariance intersection are able to avoid reliance on statistical independence assumptions to reduce algorithmic complexity for large-scale applications. Other approximation methods achieve improved computational efficiency by using simple bounded-region representations of uncertainty.\n\nSet-membership techniques are mainly based on interval constraint propagation. They provide a set which encloses the pose of the robot and a set approximation of the map.\n\n### Specialized SLAM methods\n\nAcoustic SLAM. An extension of the common SLAM problem has been applied to the acoustic domain, where environments are represented by the three-dimensional (3D) position of sound sources, termed aSLAM (Acoustic Simultaneous Localization and Mapping). Early implementations of this technique have used direction-of-arrival (DoA) estimates of the sound source location, and rely on principal techniques of sound localization to determine source locations. An observer, or robot must be equipped with a microphone array to enable use of Acoustic SLAM, so that DoA features are properly estimated. Acoustic SLAM has paved foundations for further studies in acoustic scene mapping, and can play an important role in human-robot interaction through speech.",
+ "history": "A seminal work in SLAM is the research of Smith and Cheeseman on the representation and estimation of spatial uncertainty in 1986. Other pioneering work in this field was conducted by the research group of Hugh F. Durrant-Whyte in the early 1990s, which showed that solutions to SLAM exist in the infinite data limit. This finding motivates the search for algorithms which are computationally tractable and approximate the solution. The acronym SLAM was coined in the paper \"Localization of Autonomous Guided Vehicles\", presented at the 1995 International Symposium on Robotics Research.\n\nThe self-driving STANLEY and JUNIOR cars, led by Sebastian Thrun, won the DARPA Grand Challenge and came second in the DARPA Urban Challenge in the 2000s, and included SLAM systems, bringing SLAM to worldwide attention.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Particle filter",
+  "Filter (signal processing)",
+  "Extended Kalman filter",
+  "Kalman filter",
+  "Covariance intersection"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Simultaneous localization and mapping?",
+   "back": "Simultaneous localization and mapping (SLAM) is a problem in photogrammetry where a computer constructs or updates a map of an unknown environment while simultaneously keeping track of an entity's location within it. While this initially appears to be a chicken or the egg problem, there are several algorithms known to solve it in, at least approximately, tractable time for certain environments."
+  }
+ ],
+ "figure": {
+  "file": "Stanley2.JPG",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Stanley2.JPG/960px-Stanley2.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Stanley2.JPG",
+  "description": "",
+  "author": "Unknown",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Simultaneous localization and mapping",
+   "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping"
+  },
+  {
+   "title": "Wikimedia Commons: Stanley2.JPG",
+   "url": "https://commons.wikimedia.org/wiki/File:Stanley2.JPG"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Simultaneous localization and mapping\" (revision 1387994509), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Simultaneous_localization_and_mapping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

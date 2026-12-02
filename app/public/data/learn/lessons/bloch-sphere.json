@@ -1,0 +1,56 @@
+{
+ "id": "bloch-sphere",
+ "title": "Bloch sphere",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-02T01:28:30+00:00",
+ "tldr": "In quantum mechanics and computing, the Bloch sphere is a geometrical representation of the pure state space of a two-level quantum mechanical system (qubit), named after the physicist Felix Bloch. Mathematically each quantum mechanical system is associated with a separable complex Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math>.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A pure state of a quantum system is represented by a non-zero vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ψ</mi></mstyle></mrow></math> in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math>. The vectors <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ψ</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mi>ψ</mi></mstyle></mrow></math> (with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math> a non-zero complex number) represent the same state. A system with *n* mutually orthogonal quantum states can be described by a Hilbert space of dimension *n*. Pure states can be represented as equivalence classes, or, *rays* in a projective Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐏</mi></mrow><mo stretchy=\"false\">(</mo><msub><mi>H</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mi>ℂ</mi></mrow><msup><mrow><mi>𝐏</mi></mrow><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup></mstyle></mrow></math>. For a two-dimensional Hilbert space, the space of all such states is the complex projective line <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℂ</mi></mrow><msup><mrow><mi>𝐏</mi></mrow><mrow><mn>1</mn></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math> This is the Bloch sphere, which can be mapped to the Riemann sphere. The Bloch sphere is a unit 2-sphere, with antipodal points corresponding to a pair of mutually orthogonal state vectors. The north and south poles of the Bloch sphere are typically chosen to correspond to the standard basis vectors <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, respectively, which in turn might correspond e.g. to the spin-up and spin-down states of an electron.\n\n### Definition\n\nGiven an orthonormal basis, any pure state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> of a two-level quantum system can be written as a superposition of the basis vectors <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, where the coefficient of (or contribution from) each of the two basis vectors is a complex number. This means that the state is described by four real numbers. However, only the relative phase between the coefficients of the two basis vectors has any physical meaning (the phase of the quantum system is not directly measurable), so that there is redundancy in this description. The coefficient of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> can therefore be taken to be real and non-negative. This allows the state to be described by only three real numbers, giving rise to the three dimensions of the Bloch sphere.\n\n### u, v, w representation\n\nThe Bloch vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>a</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo>,</mo><mi>w</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> can be represented in the following basis, with reference to the density operator <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">=</mo><msub><mi>ρ</mi><mrow><mn>10</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>ρ</mi><mrow><mn>01</mn></mrow></msub><mo stretchy=\"false\">=</mo><mn>2</mn><mi mathvariant=\"normal\">Re</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>01</mn></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi><mo stretchy=\"false\">=</mo><mi>i</mi><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>01</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>ρ</mi><mrow><mn>10</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>2</mn><mi mathvariant=\"normal\">Im</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>10</mn></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi><mo stretchy=\"false\">=</mo><msub><mi>ρ</mi><mrow><mn>00</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>ρ</mi><mrow><mn>11</mn></mrow></msub></mstyle></mrow></math>\n\nwhere\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><mtable><mtr><mtd><msub><mi>ρ</mi><mrow><mn>00</mn></mrow></msub></mtd><mtd><msub><mi>ρ</mi><mrow><mn>01</mn></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>ρ</mi><mrow><mn>10</mn></mrow></msub></mtd><mtd><msub><mi>ρ</mi><mrow><mn>11</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mrow><mo>(</mo><mtable><mtr><mtd><mn>1</mn><mo stretchy=\"false\">+</mo><mi>w</mi></mtd><mtd><mi>u</mi><mo stretchy=\"false\">−</mo><mi>i</mi><mi>v</mi></mtd></mtr><mtr><mtd><mi>u</mi><mo stretchy=\"false\">+</mo><mi>i</mi><mi>v</mi></mtd><mtd><mn>1</mn><mo stretchy=\"false\">−</mo><mi>w</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThis basis is often used in laser theory, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi></mstyle></mrow></math> is known as the population inversion. In this basis, the values <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo>,</mo><mi>v</mi><mo>,</mo><mi>w</mi></mstyle></mrow></math> are the expectations of the three Pauli matrices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo>,</mo><mi>Y</mi><mo>,</mo><mi>Z</mi></mstyle></mrow></math>, allowing one to identify the three coordinates with x y and z axes.\n\n### Pure states\n\nFor an *n*-level quantum system with Hilbert space *Hn*, the pure states are the rays of *Hn*, i.e. the points of the complex projective space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℂ</mi></mrow><msup><mrow><mi>𝐏</mi></mrow><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup></mstyle></mrow></math>. The unitary group U(*n*) acts transitively on the pure states, and the isotropy group of any given state is isomorphic to U(*n* − 1) × U(1): a unitary operator that leaves the state invariant can only multiply it by a phase, and it acts as an arbitrary unitary on the orthogonal complement. The pure state space can therefore be identified with the compact coset space\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">U</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mrow><mo>(</mo><mi mathvariant=\"normal\">U</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">×</mo><mi mathvariant=\"normal\">U</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>)</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nSince U(*n*) has real dimension *n*2, the pure state space has real dimension <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>n</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">−</mo><mrow><mo>(</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mn>1</mn><mo>)</mo></mrow><mo stretchy=\"false\">=</mo><mn>2</mn><mi>n</mi><mo stretchy=\"false\">−</mo><mn>2</mn></mstyle></mrow></math>. For *n* = 2 this is the two-dimensional Bloch sphere; for an *m*-qubit quantum register, with *n* = 2*m*, the dimension is 2*m*+1 − 2.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Measurement in quantum mechanics",
+  "Quantum computing",
+  "Qubit"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bloch sphere?",
+   "back": "In quantum mechanics and computing, the Bloch sphere is a geometrical representation of the pure state space of a two-level quantum mechanical system (qubit), named after the physicist Felix Bloch. Mathematically each quantum mechanical system is associated with a separable complex Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math>."
+  }
+ ],
+ "figure": {
+  "file": "Bloch_Sphere_representation.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Bloch_Sphere_representation.svg/960px-Bloch_Sphere_representation.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bloch_Sphere_representation.svg",
+  "description": "Bloch Sphere representation",
+  "author": "Notezik",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Bloch sphere",
+   "url": "https://en.wikipedia.org/wiki/Bloch_sphere"
+  },
+  {
+   "title": "Wikimedia Commons: Bloch_Sphere_representation.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bloch_Sphere_representation.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bloch sphere\" (revision 1381941389), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bloch_sphere",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

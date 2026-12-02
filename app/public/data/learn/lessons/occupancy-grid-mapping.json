@@ -1,0 +1,43 @@
+{
+ "id": "occupancy-grid-mapping",
+ "title": "Occupancy grid mapping",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-02T01:31:03+00:00",
+ "tldr": "Occupancy Grid Mapping refers to a family of computer algorithms in probabilistic robotics for mobile robots which address the problem of generating maps from noisy and uncertain sensor measurement data, with the assumption that the robot pose is known. Occupancy grids were first proposed by H. Moravec and A. Elfes in 1985.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The basic idea of the occupancy grid is to represent a map of the environment as an evenly spaced field of binary random variables each representing the presence of an obstacle at that location in the environment. Occupancy grid algorithms compute approximate posterior estimates for these random variables.\n\n### Algorithm outline\n\nThere are four major components of occupancy grid mapping approach. They are:\n\n- Interpretation\n- Integration\n- Position estimation\n- Exploration\n\n### Occupancy grid mapping algorithm\n\nThe goal of an occupancy mapping algorithm is to estimate the posterior probability over maps given the data: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>m</mi><mo stretchy=\"false\">∣</mo><msub><mi>z</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> is the map, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>z</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub></mstyle></mrow></math> is the set of measurements from time 1 to t, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mrow><mn>1</mn><mo stretchy=\"false\">:</mo><mi>t</mi></mrow></mrow></msub></mstyle></mrow></math> is the set of robot poses from time 1 to t. The controls and odometry data play no part in the occupancy grid mapping algorithm since the path is assumed known.\n\nOccupancy grid algorithms represent the map <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> as a fine-grained grid over the continuous space of locations in the environment. The most common type of occupancy grid maps are 2d maps that describe a slice of the 3d world.\n\nIf we let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>m</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> denote the grid cell with index i (often in 2d maps, two indices are used to represent the two dimensions), then the notation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>m</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> represents the probability that cell i is occupied.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Odometry",
+  "Mobile robot",
+  "Robotic mapping"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Occupancy grid mapping?",
+   "back": "Occupancy Grid Mapping refers to a family of computer algorithms in probabilistic robotics for mobile robots which address the problem of generating maps from noisy and uncertain sensor measurement data, with the assumption that the robot pose is known. Occupancy grids were first proposed by H. Moravec and A. Elfes in 1985."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Occupancy grid mapping",
+   "url": "https://en.wikipedia.org/wiki/Occupancy_grid_mapping"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Occupancy grid mapping\" (revision 1323389150), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Occupancy_grid_mapping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

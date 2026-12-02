@@ -1,0 +1,54 @@
+{
+ "id": "device-driver",
+ "title": "Device driver",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-02T01:29:09+00:00",
+ "tldr": "A device driver is software that operates and controls a device attached to a computer. The purpose of device drivers is to provide hardware abstraction, i.e., to provide a standardized interface over which other software can take advantage of hardware without possessing intricate, specialized knowledge of each piece of hardware.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A driver communicates with the device through the computer bus or communications subsystem to which the hardware connects. A calling app can invoke a routine within the driver, which issues commands to the device and returns the resulting data to the calling app. Drivers are hardware-dependent and operating-system–specific. They usually provide the interrupt handling required for any necessary asynchronous time-dependent hardware interface.\n\n### Purpose\n\nThe main purpose of device drivers is to provide hardware abstraction by acting as a translator between a hardware device and the app or operating systems using it. Software developers can write higher-level code independently of whatever specific hardware the end-user is using.\n\nFor example, an app for interacting with a serial port may have two routines to *send data* and *receive data*. At a lower level, a device driver implementing these functions would communicate with the computer's serial port controller. This driver knows the appropriate commands. For instance, the commands needed to control a 16550 UART are different from those of a USB-to-serial adapter, but the device driver abstracts these details into the same (or similar) software interface.\n\n### Privilege levels\n\nDepending on the operating system, device drivers may be permitted to run at various different privilege levels. The choice of which level of privilege the drivers are in is largely decided by the type of kernel an operating system uses. An operating system that uses a monolithic kernel, such as the Linux kernel, will typically run device drivers with the same privilege as all other kernel objects. By contrast, a system designed around a microkernel, such as Minix, will run drivers as processes independent from the kernel but that use drivers for essential input-output functions. On Windows NT, a system with a hybrid kernel, it is common for device drivers to run in either kernel-mode or user-mode.\n\nThe most common mechanism for segregating memory into various privilege levels is via protection rings.\n\n### Virtual device drivers\n\nVirtual device drivers represent a particular variant of device drivers. They are used to emulate a hardware device, particularly in virtualization environments, for example, when a guest operating system is run on a Xen host. Instead of enabling the guest operating system to control the hardware, virtual device drivers emulate a piece of hardware, so that the guest operating system and its drivers running inside a virtual machine can have the illusion of accessing real hardware. Attempts by the guest operating system to access the hardware are routed to the virtual device driver in the host operating system. The virtual device driver can also send simulated hardware-related events like interrupts to the virtual machine.\n\nVirtual devices may also operate in a non-virtualized environment.",
+ "history": "Writing a device driver requires an in-depth understanding of how the hardware and the software work for a given platform function. Because drivers require low-level access to hardware functions in order to operate, drivers typically operate in a highly privileged environment and can cause system operational issues if something goes wrong. (In contrast, misbehavior in most user-level software on modern operating systems can be stopped without greatly affecting the rest of the system.) Even drivers executing in user mode can crash a system if the device is erroneously programmed. These factors make it more difficult and dangerous to diagnose problems.\n\nThe task of writing drivers thus usually falls to software developers or computer engineers who work for hardware vendors because they possess the necessary information at hand.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Device driver?",
+   "back": "A device driver is software that operates and controls a device attached to a computer. The purpose of device drivers is to provide hardware abstraction, i.e., to provide a standardized interface over which other software can take advantage of hardware without possessing intricate, specialized knowledge of each piece of hardware."
+  }
+ ],
+ "figure": {
+  "file": "Operating_system_placement.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg",
+  "description": "Graph of Operating System placement on computer usage",
+  "author": "Golftheman",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Device driver",
+   "url": "https://en.wikipedia.org/wiki/Device_driver"
+  },
+  {
+   "title": "Wikimedia Commons: Operating_system_placement.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Device driver\" (revision 1387775551), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Device_driver",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
