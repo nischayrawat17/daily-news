@@ -273,7 +273,7 @@
    "title": "Visual odometry",
    "field": "robotics",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "seed",
    "tags": [],
    "added": "2026-11-28T19:51:46+00:00"
@@ -303,7 +303,7 @@
    "title": "Motion planning",
    "field": "robotics",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "seed",
    "tags": [],
    "added": "2026-11-28T19:51:46+00:00"
@@ -323,7 +323,7 @@
    "title": "Rapidly exploring random tree",
    "field": "robotics",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "seed",
    "tags": [],
    "added": "2026-11-28T19:51:46+00:00"
@@ -750,7 +750,7 @@
    "title": "Stochastic gradient descent",
    "field": "ai-ml",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "seed",
    "tags": [],
    "added": "2026-11-28T19:51:46+00:00"
@@ -760,7 +760,7 @@
    "title": "Convolutional neural network",
    "field": "ai-ml",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "seed",
    "tags": [],
    "added": "2026-11-28T19:51:46+00:00"
@@ -1278,7 +1278,7 @@
    "title": "No-cloning theorem",
    "field": "quantum",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "seed",
    "tags": [],
    "added": "2026-11-28T19:51:46+00:00"
@@ -1288,7 +1288,7 @@
    "title": "Quantum circuit",
    "field": "quantum",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "seed",
    "tags": [],
    "added": "2026-11-28T19:51:46+00:00"
@@ -15600,12 +15600,13 @@
    "title": "Killer application",
    "field": "general-tech",
    "level": "intermediate",
-   "status": "queued",
+   "status": "skipped",
    "origin": "news",
    "tags": [
     "trending"
    ],
-   "added": "2026-12-01T05:36:06+00:00"
+   "added": "2026-12-01T05:36:06+00:00",
+   "skip_reason": "no valid lesson"
   },
   {
    "id": "satellite-internet-access",
@@ -15642,8 +15643,80 @@
     "trending"
    ],
    "added": "2026-12-01T05:36:06+00:00"
+  },
+  {
+   "id": "web-service",
+   "title": "Web service",
+   "field": "general-tech",
+   "level": "intermediate",
+   "status": "queued",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-03T01:44:11+00:00"
+  },
+  {
+   "id": "cognitive-network",
+   "title": "Cognitive network",
+   "field": "ai-ml",
+   "level": "intermediate",
+   "status": "written",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-03T01:44:11+00:00"
+  },
+  {
+   "id": "database",
+   "title": "Database",
+   "field": "general-tech",
+   "level": "intermediate",
+   "status": "queued",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-03T01:44:11+00:00"
+  },
+  {
+   "id": "molecular-modelling",
+   "title": "Molecular modelling",
+   "field": "general-tech",
+   "level": "intermediate",
+   "status": "queued",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-03T01:44:11+00:00"
+  },
+  {
+   "id": "rule-based-system",
+   "title": "Rule-based system",
+   "field": "ai-ml",
+   "level": "intermediate",
+   "status": "queued",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-03T01:44:11+00:00"
+  },
+  {
+   "id": "software-engineering",
+   "title": "Software engineering",
+   "field": "general-tech",
+   "level": "intermediate",
+   "status": "queued",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-03T01:44:11+00:00"
   }
  ],
  "wiki_crawled_at": "2026-11-29T06:54:43+00:00",
- "updated": "2026-12-02T01:31:41+00:00"
+ "updated": "2026-12-03T01:46:25+00:00"
 }

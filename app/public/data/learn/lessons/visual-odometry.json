@@ -1,0 +1,108 @@
+{
+ "id": "visual-odometry",
+ "title": "Visual odometry",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-03T01:44:17+00:00",
+ "tldr": "In robotics and computer vision, visual odometry is the process of determining the position and orientation of a robot or other computer-based system by analyzing a set of camera images taken by the system of its environment. It has been used in a wide variety of robotic applications, such as on the Mars Exploration Rovers.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Uses for visual odometry include augmented reality and robotics. It is called visual-inertial odometry (VIO) if it uses an inertial measurement unit.\n\n### Overview\n\nIn navigation, odometry is the use of data from the movement of actuators to estimate change in position over time through devices such as rotary encoders to measure wheel rotations. While useful for many wheeled or tracked vehicles, traditional odometry techniques cannot be applied to mobile robots with non-standard locomotion methods, such as legged robots. In addition, odometry universally suffers from precision problems, since wheels tend to slip and slide on the floor creating a non-uniform distance traveled as compared to the wheel rotations. The error is compounded when the vehicle operates on non-smooth surfaces. Odometry readings become increasingly unreliable as these errors accumulate and compound over time.\n\n### Types\n\nThere are various types of VO.\n\nMonocular and stereo. Depending on the camera setup, VO can be categorized as Monocular VO (single camera), Stereo VO (two camera in stereo setup).\n\nFeature-based and direct method. Traditional VO's visual information is obtained by the feature-based method, which extracts the image feature points and tracks them in the image sequence. Recent developments in VO research provided an alternative, called the direct method, which uses pixel intensity in the image sequence directly as visual input. There are also hybrid methods.\n\nVisual inertial odometry. If an inertial measurement unit (IMU) is used within the VO system, it is commonly referred to as Visual Inertial Odometry (VIO).\n\n### Algorithm\n\nMost existing approaches to visual odometry are based on the following stages.\n\n- Acquire input images: using either single cameras., stereo cameras, or omnidirectional cameras.\n- Image correction: apply image processing techniques for lens distortion removal, etc.\n- Feature detection: define interest operators, and match features across frames and construct optical flow field.\n\n- Feature extraction and correlation.\n\n- Use correlation, not long term feature tracking, to establish correspondence of two images.\n- Construct optical flow field (Lucas–Kanade method).\n- Check flow field vectors for potential tracking errors and remove outliers.\n- Estimation of the camera motion from the optical flow.\n\n- Choice 1: Kalman filter for state estimate distribution maintenance.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robotics",
+  "Computer vision",
+  "Odometry",
+  "Augmented reality",
+  "Phase correlation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Visual odometry?",
+   "back": "In robotics and computer vision, visual odometry is the process of determining the position and orientation of a robot or other computer-based system by analyzing a set of camera images taken by the system of its environment. It has been used in a wide variety of robotic applications, such as on the Mars Exploration Rovers."
+  }
+ ],
+ "figure": {
+  "file": "Optical_flow_example_v2.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/Optical_flow_example_v2.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Optical_flow_example_v2.png",
+  "description": "",
+  "author": "Unknown",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "A Review of Visual Odometry Methods and Its Applications for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2009.09193",
+   "summary": "The research into autonomous driving applications has observed an increase in computer vision-based approaches in recent years. In attempts to develop exclusive vision-based systems, visual odometry is often considered as a key element to achieve motion estimation and self-localisation, in place of wheel odometry or inertial measurements. This paper presents a recent review to methods that are pertinent to visual odometry with an emphasis on autonomous driving. This review covers visual odometry in their monocular, stereoscopic and visual-inertial form, individually presenting them with analyses related to their applications. Discussions are drawn to outline the problems faced in the…",
+   "published": "2020-09-19",
+   "authors": [
+    "Kai Li Lim",
+    "Thomas Bräunl"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Deep Event Visual Odometry",
+   "url": "https://arxiv.org/abs/2312.09800",
+   "summary": "Event cameras offer the exciting possibility of tracking the camera's pose during high-speed motion and in adverse lighting conditions. Despite this promise, existing event-based monocular visual odometry (VO) approaches demonstrate limited performance on recent benchmarks. To address this limitation, some methods resort to additional sensors such as IMUs, stereo event cameras, or frame-based cameras. Nonetheless, these additional sensors limit the application of event cameras in real-world devices since they increase cost and complicate system requirements. Moreover, relying on a frame-based camera makes the system susceptible to motion blur and HDR. To remove the dependency on additional…",
+   "published": "2023-12-15",
+   "authors": [
+    "Simon Klenk",
+    "Marvin Motzet",
+    "Lukas Koestler",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "CodedVO: Coded Visual Odometry",
+   "url": "https://arxiv.org/abs/2407.18240",
+   "summary": "Autonomous robots often rely on monocular cameras for odometry estimation and navigation. However, the scale ambiguity problem presents a critical barrier to effective monocular visual odometry. In this paper, we present CodedVO, a novel monocular visual odometry method that overcomes the scale ambiguity problem by employing custom optics to physically encode metric depth information into imagery. By incorporating this information into our odometry pipeline, we achieve state-of-the-art performance in monocular visual odometry with a known scale. We evaluate our method in diverse indoor environments and demonstrate its robustness and adaptability. We achieve a 0.08m average trajectory error…",
+   "published": "2024-07-25",
+   "authors": [
+    "Sachin Shah",
+    "Naitri Rajyaguru",
+    "Chahat Deep Singh",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Visual odometry",
+   "url": "https://en.wikipedia.org/wiki/Visual_odometry"
+  },
+  {
+   "title": "Wikimedia Commons: Optical_flow_example_v2.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Optical_flow_example_v2.png"
+  },
+  {
+   "title": "A Review of Visual Odometry Methods and Its Applications for Autonomous Driving",
+   "url": "https://arxiv.org/abs/2009.09193"
+  },
+  {
+   "title": "Deep Event Visual Odometry",
+   "url": "https://arxiv.org/abs/2312.09800"
+  },
+  {
+   "title": "CodedVO: Coded Visual Odometry",
+   "url": "https://arxiv.org/abs/2407.18240"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Visual odometry\" (revision 1379928275), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Visual_odometry",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

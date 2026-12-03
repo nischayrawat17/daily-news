@@ -1,0 +1,89 @@
+{
+ "id": "no-cloning-theorem",
+ "title": "No-cloning theorem",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-03T01:45:00+00:00",
+ "tldr": "In physics, the no-cloning theorem states that it is impossible to create an independent and identical copy of an arbitrary unknown quantum state, a statement which has profound implications in the field of quantum computing among others. The theorem is an evolution of the 1970 no-go theorem authored by James L. Park, in which he demonstrated that a non-disturbing measurement scheme which is both simple and perfect cannot exist (the same result would be independently derived in 1982 by William Wootters and Wojciech H. Zurek as well as Dennis Dieks the same year).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The aforementioned theorems do not preclude the state of one system becoming entangled with the state of another, as cloning specifically refers to the creation of a separable state with identical factors. For example, one might use the controlled NOT gate and the Walsh–Hadamard gate to entangle two qubits without violating the no-cloning theorem, as no well-defined state may be defined in terms of a subsystem of an entangled state. The no-cloning theorem (as generally understood) concerns only pure states, whereas the generalized statement regarding mixed states is known as the no-broadcast theorem.\n\n### Theorem and proof\n\nSuppose we have two quantum systems *A* and *B* with a common Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">=</mo><msub><mi>H</mi><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>H</mi><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math>. Suppose we want to have a procedure to copy the state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> of quantum system *A*, over the state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>e</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math> of quantum system *B,* for any original state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> (see bra–ket notation). That is, beginning with the state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><mi>e</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math>, we want to end up with the state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math>. To make a \"copy\" of the state *A*, we combine it with system *B* in some unknown initial, or blank, state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>e</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math> independent of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math>, of which we have no prior knowledge.\n\nThe state of the initial composite system is then described by the following tensor product: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><mi>e</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math> (in the following we will omit the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⊗</mo></mstyle></mrow></math> symbol and keep it implicit).\n\n### Generalization\n\nIn the statement of the theorem, two assumptions were made: the state to be copied is a pure state and the proposed copier acts via unitary time evolution. These assumptions cause no loss of generality. If the state to be copied is a mixed state, it can be \"purified,\" i.e. treated as a pure state of a larger system. Alternately, a different proof can be given that works directly with mixed states; in this case, the theorem is often known as the no-broadcast theorem. Similarly, an arbitrary quantum operation can be implemented via introducing an ancilla and performing a suitable unitary evolution. Thus the no-cloning theorem holds in full generality.\n\n### Consequences\n\n- The no-cloning theorem prevents the use of certain classical error correction techniques on quantum states. For example, backup copies of a state in the middle of a quantum computation cannot be created and used for correcting subsequent errors. Error correction is vital for practical quantum computing, and for some time it was unclear whether or not it was possible. In 1995, Shor and Steane showed that it is, by independently devising the first quantum error correcting codes, which circumvent the no-cloning theorem.\n- Similarly, cloning would violate the no-teleportation theorem, which says that it is impossible to convert a quantum state into a sequence of classical bits (even an infinite sequence of bits), copy those bits to some new location, and recreate a copy of the original quantum state in the new location.",
+ "history": "According to Asher Peres and David Kaiser, the publication of the 1982 proof of the no-cloning theorem by Wootters and Zurek and by Dieks was prompted by a proposal of Nick Herbert for a superluminal communication device using quantum entanglement, and Giancarlo Ghirardi had proven the theorem 18 months prior to the published proof by Wootters and Zurek in his referee report to said proposal (as evidenced by a letter from the editor). However, Juan Ortigoso pointed out in 2018 that a complete proof along with an interpretation in terms of the lack of simple nondisturbing measurements in quantum mechanics was already delivered by Park in 1970.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Separable state",
+  "Controlled NOT gate",
+  "Bra–ket notation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is No-cloning theorem?",
+   "back": "In physics, the no-cloning theorem states that it is impossible to create an independent and identical copy of an arbitrary unknown quantum state, a statement which has profound implications in the field of quantum computing among others. The theorem is an evolution of the 1970 no-go theorem authored by James L. Park, in which he demonstrated that a non-disturbing measurement scheme which is both simple and perfect cannot exist (the same result would be independently derived in 1982 by William Wootters and Wojciech H. Zurek as well as Dennis Dieks the same year)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Algorithmic No-Cloning Theorem",
+   "url": "https://arxiv.org/abs/1808.04213",
+   "summary": "We introduce the notions of algorithmic mutual information and rarity of quantum states. These definitions enjoy conservation inequalities over unitary transformations and partial traces. We show that a large majority of pure states have minute self algorithmic information. We provide an algorithmic variant to the no-cloning theorem, by showing that only a small minority of quantum pure states can clone a non negligible amount of algorithmic information. We also provide a chain rule inequality for quantum algorithmic entropy. We show that rarity does not increase under POVM measurements.",
+   "published": "2018-08-09",
+   "authors": [
+    "Samuel Epstein"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A stronger no-cloning theorem",
+   "url": "https://arxiv.org/abs/quant-ph/0204153v2",
+   "summary": "It is well known that (non-orthogonal) pure states cannot be cloned so one may ask: how much or what kind of additional (quantum) information is needed to supplement one copy of a quantum state in order to be able to produce two copies of that state by a physical operation? For classical information, no supplementary information is required. However for pure quantum (non-orthogonal) states, we show that the supplementary information must always be as large as it can possibly be i.e. the clone must be able to be generated from the additional information alone, independently of the first (given) copy.",
+   "published": "2002-04-26",
+   "authors": [
+    "Richard Jozsa"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "No-Cloning Theorem on Quantum Logics",
+   "url": "https://arxiv.org/abs/0904.3229",
+   "summary": "This paper discusses the no-cloning theorem in a logico-algebraic approach. In this approach, an orthoalgebra is considered as a general structure for propositions in a physical theory. We proved that an orthoalgebra admits cloning operation if and only if it is a Boolean algebra. That is, only classical theory admits the cloning of states. If unsharp propositions are to be included in the theory, then a notion of effect algebra is considered. We proved that an atomic Archimedean effect algebra admitting cloning operation is a Boolean algebra. This paper also presents a partial result indicating a relation between cloning on effect algebras and hidden variables.",
+   "published": "2009-04-21",
+   "authors": [
+    "Takayuki Miyadera",
+    "Hideki Imai"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: No-cloning theorem",
+   "url": "https://en.wikipedia.org/wiki/No-cloning_theorem"
+  },
+  {
+   "title": "Algorithmic No-Cloning Theorem",
+   "url": "https://arxiv.org/abs/1808.04213"
+  },
+  {
+   "title": "A stronger no-cloning theorem",
+   "url": "https://arxiv.org/abs/quant-ph/0204153v2"
+  },
+  {
+   "title": "No-Cloning Theorem on Quantum Logics",
+   "url": "https://arxiv.org/abs/0904.3229"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"No-cloning theorem\" (revision 1384626283), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/No-cloning_theorem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

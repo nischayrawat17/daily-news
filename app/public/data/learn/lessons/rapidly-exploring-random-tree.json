@@ -1,0 +1,103 @@
+{
+ "id": "rapidly-exploring-random-tree",
+ "title": "Rapidly exploring random tree",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-03T01:46:00+00:00",
+ "tldr": "A rapidly exploring random tree (RRT) is an algorithm designed to efficiently search nonconvex, high-dimensional spaces by randomly building a space-filling tree. The tree is constructed incrementally from samples drawn randomly from the search space and is inherently biased to grow towards large unsearched areas of the problem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "RRTs were developed by Steven M. LaValle and James J. Kuffner Jr. They easily handle problems with obstacles and differential constraints (nonholonomic and kinodynamic) and have been widely used in autonomous robotic motion planning. RRTs can be viewed as a technique to generate open-loop trajectories for nonlinear systems with state constraints. An RRT can also be considered as a Monte-Carlo method to bias search into the largest Voronoi regions of a graph in a configuration space. Some variations can even be considered stochastic fractals. RRTs can be used to compute approximate control policies to control high dimensional nonlinear systems with state and action constraints.\n\n### Description\n\nAn RRT grows a tree rooted at the starting configuration by using random samples from the search space. As each sample is drawn, a connection is attempted between it and the nearest state in the tree. If the connection is feasible (passes entirely through free space and obeys any constraints), this results in the addition of the new state to the tree. With uniform sampling of the search space, the probability of expanding an existing state is proportional to the size of its Voronoi region. As the largest Voronoi regions belong to the states on the frontier of the search, this means that the tree preferentially expands towards large unsearched areas.\n\nThe length of the connection between the tree and a new state is frequently limited by a growth factor.\n\n### Algorithm\n\nFor a general configuration space *C*, the algorithm in pseudocode is as follows:\n\nIn the algorithm above, \"RAND_CONF\" grabs a random configuration *qrand* in *C*. This may be replaced with a function \"RAND_FREE_CONF\" that uses samples in *Cfree*, while rejecting those in *Cobs* using some collision detection algorithm.\n\n\"NEAREST_VERTEX\" is a function that runs through all vertices *v* in graph *G*, calculates the distance between *qrand* and *v* using some measurement function thereby returning the nearest vertex.\n\n\"NEW_CONF\" selects a new configuration *qnew* by moving an incremental distance *Δq* from *qnear* in the direction of *qrand*. (According to in holonomic problems, this should be omitted and *qrand* used instead of *qnew*.)\n\n### Variants and improvements for motion planning\n\nIt has been shown that, under 'mild technical conditions', the cost of the best path in the RRT converges almost surely to a non-optimal value. For that reason, it is desirable to find variants of the RRT that converges to an optimum, like RRT*. Below follows is a list of RRT*-based methods (starting with RRT* itself). Not all of the derived methods do themselves converge to an optimum, though.\n\n- Rapidly exploring random graph (RRG) and RRT*, a variant of RRT that converges towards an optimal solution\n\n- LQR-RRT, a kinodynamic variant for complex or underactuated dynamics\n\n- RRT+, a family of RRT-based planners aiming to generate solutions for high-dimensional systems in real-time, by progressively searching in lower-dimensional subspaces.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Dijkstra's algorithm",
+  "Motion planning",
+  "Monte Carlo method"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Rapidly exploring random tree?",
+   "back": "A rapidly exploring random tree (RRT) is an algorithm designed to efficiently search nonconvex, high-dimensional spaces by randomly building a space-filling tree. The tree is constructed incrementally from samples drawn randomly from the search space and is inherently biased to grow towards large unsearched areas of the problem."
+  }
+ ],
+ "figure": {
+  "file": "Rapidly-exploring_Random_Tree_(RRT)_500x373.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/62/Rapidly-exploring_Random_Tree_%28RRT%29_500x373.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Rapidly-exploring_Random_Tree_(RRT)_500x373.gif",
+  "description": "An animated GIF file showing a Rapidly-exploring Random Tree.",
+  "author": "Javed Hossain",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "Asymptotic Optimality of Rapidly Exploring Random Tree",
+   "url": "https://arxiv.org/abs/1707.03976",
+   "summary": "In this paper we investigate the asymptotic optimality property of a randomized sampling based motion planner, namely RRT. We prove that a RRT planner is not an asymptotically optimal motion planner. Our result, while being consistent with similar results which exist in the literature, however, brings out an important characteristics of a RRT planner. We show that the degree distribution of the tree vertices follows a power law in an asymptotic sense. A simulation result is presented to support the theoretical claim. Based on these results we also try to establish a simple necessary condition for sampling based motion planners to be asymptotically optimal.",
+   "published": "2017-07-13",
+   "authors": [
+    "Titas Bera",
+    "Debasish Ghose",
+    "Sundaram Suresh"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Parallel Quantum Rapidly-Exploring Random Trees",
+   "url": "https://arxiv.org/abs/2310.15303",
+   "summary": "In this paper, we present the Parallel Quantum Rapidly-Exploring Random Tree (Pq-RRT) algorithm, a parallel version of the Quantum Rapidly-Exploring Random Trees (q-RRT) algorithm. Parallel Quantum RRT is a parallel quantum algorithm formulation of a sampling-based motion planner that uses Quantum Amplitude Amplification to search databases of reachable states for addition to a tree. In this work we investigate how parallel quantum devices can more efficiently search a database, as the quantum measurement process involves the collapse of the superposition to a base state, erasing probability information and therefore the ability to efficiently find multiple solutions. Pq-RRT uses a…",
+   "published": "2023-10-23",
+   "authors": [
+    "Paul Lathrop",
+    "Beth Boardman",
+    "Sonia Martínez"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Motion Primitives based Path Planning with Rapidly-exploring Random Tree",
+   "url": "https://arxiv.org/abs/2210.15784",
+   "summary": "We present an approach that generates kinodynamically feasible paths for robots using Rapidly-exploring Random Tree (RRT). We leverage motion primitives as a way to capture the dynamics of the robot and use these motion primitives to build branches of the tree with RRT. Since every branch is built using the robot's motion primitives that doesn't lead to collision with obstacles, the resulting path is guaranteed to satisfy the robot's kinodynamic constraints and thus be feasible for navigation without any post-processing on the generated trajectory. We demonstrate the effectiveness of our approach in simulated 2D environments using simple robot models with a variety of motion primitives.",
+   "published": "2022-10-27",
+   "authors": [
+    "Abhishek Paudel"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Rapidly exploring random tree",
+   "url": "https://en.wikipedia.org/wiki/Rapidly_exploring_random_tree"
+  },
+  {
+   "title": "Wikimedia Commons: Rapidly-exploring_Random_Tree_(RRT)_500x373.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:Rapidly-exploring_Random_Tree_(RRT)_500x373.gif"
+  },
+  {
+   "title": "Asymptotic Optimality of Rapidly Exploring Random Tree",
+   "url": "https://arxiv.org/abs/1707.03976"
+  },
+  {
+   "title": "Parallel Quantum Rapidly-Exploring Random Trees",
+   "url": "https://arxiv.org/abs/2310.15303"
+  },
+  {
+   "title": "Motion Primitives based Path Planning with Rapidly-exploring Random Tree",
+   "url": "https://arxiv.org/abs/2210.15784"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Rapidly exploring random tree\" (revision 1388563224), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Rapidly_exploring_random_tree",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

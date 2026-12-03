@@ -1,0 +1,92 @@
+{
+ "id": "motion-planning",
+ "title": "Motion planning",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-03T01:45:12+00:00",
+ "tldr": "Motion planning, also path planning (also known as the navigation problem or the piano mover's problem) is a computational problem to find a sequence of valid configurations that moves the object from the source to destination. The term is used in computational geometry, computer animation, robotics and computer games.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, consider navigating a mobile robot inside a building to a distant waypoint. It should execute this task while avoiding walls and not falling down stairs. A motion planning algorithm would take a description of these tasks as input, and produce the speed and turning commands sent to the robot's wheels. Motion planning algorithms might address robots with a larger number of joints (e.g., industrial manipulators), more complex tasks (e.g. manipulation of objects), different constraints (e.g., a car that can only drive forward), and uncertainty (e.g. imperfect models of the environment or robot).\n\n### Concepts\n\nA basic motion planning problem is to compute a continuous path that connects a start configuration S and a goal configuration G, while avoiding collision with known obstacles. The robot and obstacle geometry is described in a 2D or 3D *workspace*, while the motion is represented as a path in (possibly higher-dimensional) configuration space.\n\nConfiguration space. A configuration describes the pose of the robot, and the configuration space C is the set of all possible configurations. For example:\n\n- If the robot is a single point (zero-sized) translating in a 2-dimensional plane (the workspace), C is a plane, and a configuration can be represented using two parameters (x, y).\n- If the robot is a 2D shape that can translate and rotate, the workspace is still 2-dimensional.\n\n### Algorithms\n\nLow-dimensional problems can be solved with grid-based algorithms that overlay a grid on top of configuration space, or geometric algorithms that compute the shape and connectivity of Cfree.\n\nExact motion planning for high-dimensional systems under complex constraints is computationally intractable. Potential-field algorithms are efficient, but fall prey to local minima (an exception is the harmonic potential fields). Sampling-based algorithms avoid the problem of local minima, and solve many problems quite quickly. They are unable to determine that no path exists, but they have a probability of failure that decreases to zero as more time is spent.\n\n### Motion-planning concepts\n\n- Dubins path\n- Velocity obstacle\n- Visibility graph",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Robot navigation\n- Automation\n- The driverless car\n- Robotic surgery\n- Digital character animation\n- Protein folding\n- Safety and accessibility in computer-aided architectural design",
+ "connections": [
+  "Any-angle path planning",
+  "Robot navigation",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Motion planning?",
+   "back": "Motion planning, also path planning (also known as the navigation problem or the piano mover's problem) is a computational problem to find a sequence of valid configurations that moves the object from the source to destination. The term is used in computational geometry, computer animation, robotics and computer games."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Sampling-Based Motion Planning: A Comparative Review",
+   "url": "https://arxiv.org/abs/2309.13119",
+   "summary": "Sampling-based motion planning is one of the fundamental paradigms to generate robot motions, and a cornerstone of robotics research. This comparative review provides an up-to-date guideline and reference manual for the use of sampling-based motion planning algorithms. This includes a history of motion planning, an overview about the most successful planners, and a discussion on their properties. It is also shown how planners can handle special cases and how extensions of motion planning can be accommodated. To put sampling-based motion planning into a larger context, a discussion of alternative motion generation frameworks is presented which highlights their respective differences to…",
+   "published": "2023-09-22",
+   "authors": [
+    "Andreas Orthey",
+    "Constantinos Chamzas",
+    "Lydia E. Kavraki"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Multi-Robot Motion Planning",
+   "url": "https://arxiv.org/abs/2310.08599",
+   "summary": "Multi-robot Motion Planning (MRMP) is an active research field which has gained attention over the years. MRMP has significant roles to improve the efficiency and reliability of multi-robot system in a wide range of applications from delivery robots to collaborative assembly lines. This survey provides an overview of MRMP taxonomy, state-of-the-art algorithms, and approaches which have been developed for multi-robot systems. This study also discusses the strengths and limitations of each algorithm and their applications in various scenarios. Moreover, based on this, we can draw out open problems for future research.",
+   "published": "2023-10-05",
+   "authors": [
+    "Hoang-Dung Bui"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A review of motion planning algorithms for intelligent robotics",
+   "url": "https://arxiv.org/abs/2102.02376",
+   "summary": "We investigate and analyze principles of typical motion planning algorithms. These include traditional planning algorithms, supervised learning, optimal value reinforcement learning, policy gradient reinforcement learning. Traditional planning algorithms we investigated include graph search algorithms, sampling-based algorithms, and interpolating curve algorithms. Supervised learning algorithms include MSVM, LSTM, MCTS and CNN. Optimal value reinforcement learning algorithms include Q learning, DQN, double DQN, dueling DQN. Policy gradient algorithms include policy gradient method, actor-critic algorithm, A3C, A2C, DPG, DDPG, TRPO and PPO. New general criteria are also introduced to…",
+   "published": "2021-02-04",
+   "authors": [
+    "Chengmin Zhou",
+    "Bingding Huang",
+    "Pasi Fränti"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Motion planning",
+   "url": "https://en.wikipedia.org/wiki/Motion_planning"
+  },
+  {
+   "title": "Sampling-Based Motion Planning: A Comparative Review",
+   "url": "https://arxiv.org/abs/2309.13119"
+  },
+  {
+   "title": "A Survey of Multi-Robot Motion Planning",
+   "url": "https://arxiv.org/abs/2310.08599"
+  },
+  {
+   "title": "A review of motion planning algorithms for intelligent robotics",
+   "url": "https://arxiv.org/abs/2102.02376"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Motion planning\" (revision 1378627682), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Motion_planning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

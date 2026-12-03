@@ -1,0 +1,93 @@
+{
+ "id": "stochastic-gradient-descent",
+ "title": "Stochastic gradient descent",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-03T01:44:23+00:00",
+ "tldr": "Stochastic gradient descent (often abbreviated SGD) is an iterative method for optimizing an objective function with suitable smoothness properties (e.g. differentiable or subdifferentiable). It can be regarded as a stochastic approximation of gradient descent optimization, since it replaces the actual gradient (calculated from the entire data set) by an estimate thereof, calculated from a randomly selected subset of the data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Especially in high-dimensional optimization problems this reduces the computational burden, achieving faster iterations in exchange for a lower convergence rate. The basic idea behind stochastic approximation can be traced back to the Robbins–Monro algorithm of the 1950s. Today, stochastic gradient descent has become an important optimization method in machine learning.\n\n### Iterative method\n\nIn stochastic (or \"on-line\") gradient descent, the true gradient of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is approximated by a gradient at a single sample: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi><mo stretchy=\"false\">:=</mo><mi>w</mi><mo stretchy=\"false\">−</mo><mi>η</mi><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">∇</mi><msub><mi>Q</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math> As the algorithm sweeps through the training set, it performs the above update for each training sample. Several passes can be made over the training set until the algorithm converges. If this is done, the data can be shuffled for each pass to prevent cycles. Typical implementations may use an adaptive learning rate so that the algorithm converges.\n\nIn pseudocode, stochastic gradient descent can be presented as :\n\nA compromise between computing the true gradient and the gradient at a single sample is to compute the gradient against more than one training sample (called a \"mini-batch\") at each step.\n\n### Linear regression\n\nSuppose we want to fit a straight line <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub><mi>x</mi></mstyle></mrow></math> to a training set with observations <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and corresponding estimated responses <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> using least squares. The objective function to be minimized is <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>Q</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msup><mrow><mo>(</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msup><mrow><mo>(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math> The last line in the above pseudocode for this specific problem will become: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">←</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">−</mo><mi>η</mi><mrow><mo>[</mo><mtable><mtr><mtd><mrow><mfrac><mrow><mi>∂</mi></mrow><mrow><mrow><mi>∂</mi><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mtd></mtr><mtr><mtd><mrow><mfrac><mrow><mi>∂</mi></mrow><mrow><mrow><mi>∂</mi><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">−</mo><mi>η</mi><mrow><mo>[</mo><mtable><mtr><mtd><mn>2</mn><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><mn>2</mn><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>w</mi><mrow><mn>2</mn></mrow></msub><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>Note that in each iteration or update step, the gradient is only evaluated at a single <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>. This is the key difference between stochastic gradient descent and batched gradient descent.\n\nIn general, given a linear regression <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">∈</mo><mn>1</mn><mo stretchy=\"false\">:</mo><mi>m</mi></mrow></mrow></munder><msub><mi>w</mi><mrow><mi>k</mi></mrow></msub><msub><mi>x</mi><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math> problem, stochastic gradient descent behaves differently when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo>&lt;</mo><mi>n</mi></mstyle></mrow></math> (underparameterized) and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">≥</mo><mi>n</mi></mstyle></mrow></math> (overparameterized).\n\n### Notable applications\n\nStochastic gradient descent is a popular algorithm for training a wide range of models in machine learning, including (linear) support vector machines, logistic regression (see, e.g., Vowpal Wabbit) and graphical models. When combined with the backpropagation algorithm, it is the *de facto* standard algorithm for training artificial neural networks. Its use has been also reported in the Geophysics community, specifically to applications of Full Waveform Inversion (FWI).\n\nStochastic gradient descent competes with the L-BFGS algorithm, which is also widely used. Stochastic gradient descent has been used since at least 1960 for training linear regression models, originally under the name ADALINE.\n\nAnother stochastic gradient descent algorithm is the least mean squares (LMS) adaptive filter.",
+ "history": "Both statistical estimation and machine learning consider the problem of minimizing an objective function that has the form of a sum: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>Q</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> where the parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi></mstyle></mrow></math> that minimizes <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is to be estimated. Each summand function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>Q</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> is typically associated with the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>-th observation in the data set (used for training).\n\nIn classical statistics, sum-minimization problems arise in least squares and in maximum-likelihood estimation (for independent observations). The general class of estimators that arise as minimizers of sums are called M-estimators. However, in statistics, it has been long recognized that requiring even local minimization is too restrictive for some problems of maximum-likelihood estimation.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Gradient descent",
+  "Convex optimization",
+  "Mathematical optimization",
+  "Actor-critic algorithm",
+  "Expectation–maximization algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Stochastic gradient descent?",
+   "back": "Stochastic gradient descent (often abbreviated SGD) is an iterative method for optimizing an objective function with suitable smoothness properties (e.g. differentiable or subdifferentiable). It can be regarded as a stochastic approximation of gradient descent optimization, since it replaces the actual gradient (calculated from the entire data set) by an estimate thereof, calculated from a randomly selected subset of the data."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Survey schemes for stochastic gradient descent with applications to M-estimation",
+   "url": "https://arxiv.org/abs/1501.02218",
+   "summary": "In certain situations that shall be undoubtedly more and more common in the Big Data era, the datasets available are so massive that computing statistics over the full sample is hardly feasible, if not unfeasible. A natural approach in this context consists in using survey schemes and substituting the \"full data\" statistics with their counterparts based on the resulting random samples, of manageable size. It is the main purpose of this paper to investigate the impact of survey sampling with unequal inclusion probabilities on stochastic gradient descent-based M-estimation methods in large-scale statistical and machine-learning problems. Precisely, we prove that, in presence of some a priori…",
+   "published": "2015-01-09",
+   "authors": [
+    "Stéphan Clémençon",
+    "Patrice Bertail",
+    "Emilie Chautru",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Byzantine Stochastic Gradient Descent",
+   "url": "https://arxiv.org/abs/1803.08917",
+   "summary": "This paper studies the problem of distributed stochastic optimization in an adversarial setting where, out of the $m$ machines which allegedly compute stochastic gradients every iteration, an $α$-fraction are Byzantine, and can behave arbitrarily and adversarially. Our main result is a variant of stochastic gradient descent (SGD) which finds $\\varepsilon$-approximate minimizers of convex functions in $T = \\tilde{O}\\big( \\frac{1}{\\varepsilon^2 m} + \\frac{α^2}{\\varepsilon^2} \\big)$ iterations. In contrast, traditional mini-batch SGD needs $T = O\\big( \\frac{1}{\\varepsilon^2 m} \\big)$ iterations, but cannot tolerate Byzantine failures. Further, we provide a lower bound showing that, up to…",
+   "published": "2018-03-23",
+   "authors": [
+    "Dan Alistarh",
+    "Zeyuan Allen-Zhu",
+    "Jerry Li"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Preconditioned Stochastic Gradient Descent",
+   "url": "https://arxiv.org/abs/1512.04202",
+   "summary": "Stochastic gradient descent (SGD) still is the workhorse for many practical problems. However, it converges slow, and can be difficult to tune. It is possible to precondition SGD to accelerate its convergence remarkably. But many attempts in this direction either aim at solving specialized problems, or result in significantly more complicated methods than SGD. This paper proposes a new method to estimate a preconditioner such that the amplitudes of perturbations of preconditioned stochastic gradient match that of the perturbations of parameters to be optimized in a way comparable to Newton method for deterministic optimization. Unlike the preconditioners based on secant equation fitting as…",
+   "published": "2015-12-14",
+   "authors": [
+    "Xi-Lin Li"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Stochastic gradient descent",
+   "url": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent"
+  },
+  {
+   "title": "Survey schemes for stochastic gradient descent with applications to M-estimation",
+   "url": "https://arxiv.org/abs/1501.02218"
+  },
+  {
+   "title": "Byzantine Stochastic Gradient Descent",
+   "url": "https://arxiv.org/abs/1803.08917"
+  },
+  {
+   "title": "Preconditioned Stochastic Gradient Descent",
+   "url": "https://arxiv.org/abs/1512.04202"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Stochastic gradient descent\" (revision 1383580804), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

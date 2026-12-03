@@ -1,0 +1,88 @@
+{
+ "id": "cognitive-network",
+ "title": "Cognitive network",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-03T01:46:05+00:00",
+ "tldr": "In communication networks, cognitive network (CN) is a new type of data network that makes use of cutting edge technology from several research areas (i.e. machine learning, knowledge representation, computer network, network management) to solve some problems current networks are faced with. Cognitive network is different from cognitive radio (CR) as it covers all the layers of the OSI model (not only layers 1 and 2 as with CR ).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Definition\n\nThomas *et al.* define the CN as a network with a cognitive process that can perceive current network conditions, plan, decide, act on those conditions, learn from the consequences of its actions, all while following end-to-end goals. This loop, the cognition loop, senses the environment, plans actions according to input from sensors and network policies, decides which scenario fits best its end-to-end purpose using a reasoning engine, and finally acts on the chosen scenario as discussed in the previous section. The system learns from the past (situations, plans, decisions, actions) and uses this knowledge to improve the decisions in the future.\n\n### Network architecture\n\nThe cross-layer network architecture of CN in is also named as Embedded Wireless Interconnection (EWI) as opposed to Open System Interconnection (OSI) protocol stack. The CN architecture is based on a new definition of wireless linkage. The new abstract wireless links are redefined as arbitrary mutual co-operations among a set of neighboring (proximity) wireless nodes. In comparison, traditional wireless networking relies on point-to-point \"virtual wired-links\" with a predetermined pair of wireless nodes and allotted spectrum.\n\nThis network architecture also has the following three primary principles:\n\n- *Functional Linkage Abstraction*: Based on the definition of abstract wireless linkage, wireless link modules are implemented in individual wireless nodes, which can set up different types of abstract wireless links.",
+ "history": "The first definition of the cognitive network was provided by Theo Kanter in his doctoral research at KTH, The Royal Institute of Technology, Stockholm, including a presentation in June 1998 of the cognitive network as the network with memory. Theo was a student of Chip Maguire who also was advising Joe Mitola, the originator of cognitive radio. Mitola focused on cognition in the nodes, while Kanter focused on cognition in the network. Mitola's Licentiate thesis, published in August, 1999 includes the following quote \"Over time, the [Radio Knowledge Representation Language] RKRL-empowered network can learn to distinguish a feature of the natural environment that does not match the models. It could declare the errors to a cognitive network.\" This is the earliest publication of the concept cognitive network, since Kanter published a bit later.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning",
+  "Artificial intelligence",
+  "Cognition Network Technology"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cognitive network?",
+   "back": "In communication networks, cognitive network (CN) is a new type of data network that makes use of cutting edge technology from several research areas (i.e. machine learning, knowledge representation, computer network, network management) to solve some problems current networks are faced with. Cognitive network is different from cognitive radio (CR) as it covers all the layers of the OSI model (not only layers 1 and 2 as with CR )."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Cognitive network science for understanding online social cognitions: A brief review",
+   "url": "https://arxiv.org/abs/2102.12799",
+   "summary": "Social media are digitalising massive amounts of users' cognitions in terms of timelines and emotional content. Such Big Data opens unprecedented opportunities for investigating cognitive phenomena like perception, personality and information diffusion but requires suitable interpretable frameworks. Since social media data come from users' minds, worthy candidates for this challenge are cognitive networks, models of cognition giving structure to mental conceptual associations. This work outlines how cognitive network science can open new, quantitative ways for understanding cognition through online media, like: (i) reconstructing how users semantically and emotionally frame events with…",
+   "published": "2021-02-25",
+   "authors": [
+    "Massimo Stella"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Network psychometrics and cognitive network science open new ways for detecting, understanding and tackling the complexity of math anxiety: A review",
+   "url": "https://arxiv.org/abs/2108.13800",
+   "summary": "Math anxiety is a clinical pathology impairing cognitive processing in math-related contexts. Originally thought to affect only inexperienced, low-achieving students, recent investigations show how math anxiety is vastly diffused even among high-performing learners. This review of data-informed studies outlines math anxiety as a complex system that: (i) cripples well-being, self-confidence and information processing on both conscious and subconscious levels, (ii) can be transmitted by social interactions, like a pathogen, and worsened by distorted perceptions, (iii) affects roughly 20% of students in 63 out of 64 worldwide educational systems but correlates weakly with academic performance,…",
+   "published": "2021-08-31",
+   "authors": [
+    "Massimo Stella"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "AI Centered on Scene Fitting and Dynamic Cognitive Network",
+   "url": "https://arxiv.org/abs/2010.04551",
+   "summary": "This paper briefly analyzes the advantages and problems of AI mainstream technology and puts forward: To achieve stronger Artificial Intelligence, the end-to-end function calculation must be changed and adopt the technology system centered on scene fitting. It also discusses the concrete scheme named Dynamic Cognitive Network model (DC Net). Discussions : The knowledge and data in the comprehensive domain are uniformly represented by using the rich connection heterogeneous Dynamic Cognitive Network constructed by conceptualized elements; A network structure of two dimensions and multi layers is designed to achieve unified implementation of AI core processing such as combination and…",
+   "published": "2020-10-02",
+   "authors": [
+    "Feng Chen"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cognitive network",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_network"
+  },
+  {
+   "title": "Cognitive network science for understanding online social cognitions: A brief review",
+   "url": "https://arxiv.org/abs/2102.12799"
+  },
+  {
+   "title": "Network psychometrics and cognitive network science open new ways for detecting, understanding and tackling the complexity of math anxiety: A review",
+   "url": "https://arxiv.org/abs/2108.13800"
+  },
+  {
+   "title": "AI Centered on Scene Fitting and Dynamic Cognitive Network",
+   "url": "https://arxiv.org/abs/2010.04551"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cognitive network\" (revision 1375354683), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cognitive_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

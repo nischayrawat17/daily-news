@@ -1,0 +1,107 @@
+{
+ "id": "quantum-circuit",
+ "title": "Quantum circuit",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-03T01:46:25+00:00",
+ "tldr": "In quantum information theory, a quantum circuit is a model for quantum computation, similar to classical circuits, in which a computation is a sequence of quantum gates, measurements, initializations of qubits to known values, and possibly other actions. The minimum set of actions that a circuit needs to be able to perform on the qubits to enable quantum computation is known as DiVincenzo's criteria.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Circuits are written such that the horizontal axis is time, starting at the left hand side and ending at the right. Horizontal lines are qubits, doubled lines represent classical bits. The items that are connected by these lines are operations performed on the qubits, such as measurements or gates. These lines define the sequence of events, and are usually not physical cables. The graphical depiction of quantum circuit elements is described using a variant of the Penrose graphical notation. Richard Feynman used an early version of the quantum circuit notation in 1986.\n\n### Reversible classical logic gates\n\nMost elementary logic gates of a classical computer are not reversible. Thus, for instance, for an AND gate one cannot always recover the two input bits from the output bit; for example, if the output bit is 0, we cannot tell from this whether the input bits are 01 or 10 or 00.\n\nHowever, reversible gates in classical computers are easily constructed for bit strings of any length; moreover, these are actually of practical interest, since irreversible gates must always increase physical entropy. A reversible gate is a reversible function on *n*-bit data that returns *n*-bit data, where an *n*-bit data is a string of bits *x*1,*x*2, ...,*xn* of length *n*. The set of *n*-bit data is the space {0,1}*n*, which consists of 2*n* strings of 0's and 1's.\n\n### Quantum logic gates\n\nThe quantum logic gates are reversible unitary transformations on at least one qubit. Multiple qubits taken together are referred to as quantum registers. To define quantum gates, we first need to specify the quantum replacement of an *n*-bit datum. The *quantized version* of classical *n*-bit space {0,1}*n* is the Hilbert space\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mrow><mi mathvariant=\"normal\">QB</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mo stretchy=\"false\">=</mo><msup><mi>ℓ</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThis is by definition the space of complex-valued functions on {0,1}*n* and is naturally an inner product space. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>ℓ</mi><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math> means the function is a square-integrable function. This space can also be regarded as consisting of linear combinations, or superpositions, of classical bit strings. Note that *H*QB(*n*) is a vector space over the complex numbers of dimension 2*n*. The elements of this vector space are the possible state-vectors of *n*-qubit quantum registers.\n\n### Reversible logic circuits\n\nAgain, we consider first *reversible* classical computation. Conceptually, there is no difference between a reversible *n*-bit circuit and a reversible *n*-bit logic gate: either one is just an invertible function on the space of *n* bit data. However, as mentioned in the previous section, for engineering reasons we would like to have a small number of simple reversible gates, that can be put together to assemble any reversible circuit.\n\nTo explain this assembly process, suppose we have a reversible *n*-bit gate *f* and a reversible *m*-bit gate *g*. Putting them together means producing a new circuit by connecting some set of *k* outputs of *f* to some set of *k* inputs of *g* as in the figure below. In that figure, *n*=5, *k*=3 and *m*=7. The resulting circuit is also reversible and operates on *n*+*m*−*k* bits.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Continuous-variable quantum information",
+  "Adiabatic quantum computation",
+  "Hamiltonian quantum computation",
+  "Bra–ket notation",
+  "Entropy (information theory)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum circuit?",
+   "back": "In quantum information theory, a quantum circuit is a model for quantum computation, similar to classical circuits, in which a computation is a sequence of quantum gates, measurements, initializations of qubits to known values, and possibly other actions. The minimum set of actions that a circuit needs to be able to perform on the qubits to enable quantum computation is known as DiVincenzo's criteria."
+  }
+ ],
+ "figure": {
+  "file": "Quantum_teleportation_circuit.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Quantum_teleportation_circuit.svg/960px-Quantum_teleportation_circuit.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Quantum_teleportation_circuit.svg",
+  "description": "Quantum circuit representation of quantum teleportation.",
+  "author": "Bender2k14",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A tutorial introduction to quantum circuit programming in dependently typed Proto-Quipper",
+   "url": "https://arxiv.org/abs/2005.08396",
+   "summary": "We introduce dependently typed Proto-Quipper, or Proto-Quipper-D for short, an experimental quantum circuit programming language with linear dependent types. We give several examples to illustrate how linear dependent types can help in the construction of correct quantum circuits. Specifically, we show how dependent types enable programming families of circuits, and how dependent types solve the problem of type-safe uncomputation of garbage qubits. We also discuss other language features along the way.",
+   "published": "2020-05-17",
+   "authors": [
+    "Peng Fu",
+    "Kohei Kishida",
+    "Neil J. Ross",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Tutorial on Superconducting Quantum Circuits: From Basics to Applications",
+   "url": "https://arxiv.org/abs/2512.20913",
+   "summary": "As superconducting circuits emerge as a leading platform for scalable quantum information processing, building comprehensive bridges from the foundational principles of macroscopic quantum phenomena to the architecture of modern quantum devices is increasingly essential for introducing new researchers to the field. This tutorial provides a self-contained, pedagogical introduction to superconducting quantum circuits at the undergraduate level. Beginning with an overview of superconductivity and the Josephson effect, the tutorial systematically develops the quantization of microwave circuits into the framework of circuit quantum electrodynamics (cQED). The transmon qubit is then introduced as…",
+   "published": "2025-12-24",
+   "authors": [
+    "Denys Derlian Carvalho Brito",
+    "Fernando Valadares",
+    "André Jorge Carvalho Chaves"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Circuits for Stabilizer Error Correcting Codes: A Tutorial",
+   "url": "https://arxiv.org/abs/2309.11793",
+   "summary": "Quantum computers have the potential to provide exponential speedups over their classical counterparts. Quantum principles are being applied to fields such as communications, information processing, and artificial intelligence to achieve quantum advantage. However, quantum bits are extremely noisy and prone to decoherence. Thus, keeping the qubits error free is extremely important toward reliable quantum computing. Quantum error correcting codes have been studied for several decades and methods have been proposed to import classical error correcting codes to the quantum domain. However, circuits for such encoders and decoders haven't been explored in depth. This paper serves as a tutorial…",
+   "published": "2023-09-21",
+   "authors": [
+    "Arijit Mondal",
+    "Keshab K. Parhi"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum circuit",
+   "url": "https://en.wikipedia.org/wiki/Quantum_circuit"
+  },
+  {
+   "title": "Wikimedia Commons: Quantum_teleportation_circuit.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Quantum_teleportation_circuit.svg"
+  },
+  {
+   "title": "A tutorial introduction to quantum circuit programming in dependently typed Proto-Quipper",
+   "url": "https://arxiv.org/abs/2005.08396"
+  },
+  {
+   "title": "Tutorial on Superconducting Quantum Circuits: From Basics to Applications",
+   "url": "https://arxiv.org/abs/2512.20913"
+  },
+  {
+   "title": "Quantum Circuits for Stabilizer Error Correcting Codes: A Tutorial",
+   "url": "https://arxiv.org/abs/2309.11793"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum circuit\" (revision 1383192653), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_circuit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
