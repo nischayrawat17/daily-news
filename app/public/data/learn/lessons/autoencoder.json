@@ -1,0 +1,104 @@
+{
+ "id": "autoencoder",
+ "title": "Autoencoder",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T22:24:13+00:00",
+ "tldr": "An autoencoder is a type of artificial neural network used to learn efficient codings of unlabeled data (unsupervised learning). An autoencoder learns two functions: an encoding function that transforms the input data, and a decoding function that recreates the input data from the encoded representation.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The autoencoder learns an efficient representation (encoding) for a set of data, typically for dimensionality reduction, to generate lower-dimensional embeddings for subsequent use by other machine learning algorithms. Variants exist which aim to make the learned representations assume useful properties. Examples are regularized autoencoders (*sparse*, *denoising* and *contractive* autoencoders), which are effective in learning representations for subsequent classification tasks, and *variational* autoencoders, which can be used as generative models. Autoencoders are applied to many problems, including facial recognition, feature detection, anomaly detection, and learning the meaning of words. In terms of data synthesis, autoencoders can also be used to randomly generate new data that is similar to the input (training) data.\n\n### Mathematical principles\n\nDefinition. An autoencoder is defined by the following components:\n\nTwo sets: the space of encoded messages <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒵</mi></mrow></mstyle></mrow></math>; the space of decoded messages <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math>. Typically <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒵</mi></mrow></mstyle></mrow></math> are Euclidean spaces, that is, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒳</mi></mrow><mo stretchy=\"false\">=</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mi>m</mi></mrow></msup><mo>,</mo><mrow><mi>𝒵</mi></mrow><mo stretchy=\"false\">=</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo>&gt;</mo><mi>n</mi><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nTwo parametrized families of functions: the encoder family <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mi>ϕ</mi></mrow></msub><mo stretchy=\"false\">:</mo><mrow><mi>𝒳</mi></mrow><mo stretchy=\"false\">→</mo><mrow><mi>𝒵</mi></mrow></mstyle></mrow></math>, parametrized by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math>; the decoder family <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">:</mo><mrow><mi>𝒵</mi></mrow><mo stretchy=\"false\">→</mo><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math>, parametrized by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math>.\n\nFor any <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math>, we usually write <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">=</mo><msub><mi>E</mi><mrow><mi>ϕ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, and refer to it as the code, the latent variable, latent representation, latent vector, etc. Conversely, for any <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒵</mi></mrow></mstyle></mrow></math>, we usually write <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup><mo stretchy=\"false\">=</mo><msub><mi>D</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, and refer to it as the (decoded) message.\n\nUsually, both the encoder and the decoder are defined as multilayer perceptrons (MLPs). For example, a one-layer-MLP encoder <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mi>ϕ</mi></mrow></msub></mstyle></mrow></math> is:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mi>ϕ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>σ</mi><mo stretchy=\"false\">(</mo><mi>W</mi><mi>x</mi><mo stretchy=\"false\">+</mo><mi>b</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>σ</mi></mstyle></mrow></math> is an element-wise activation function, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>W</mi></mstyle></mrow></math> is a \"weight\" matrix, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>b</mi></mstyle></mrow></math> is a \"bias\" vector.\n\n### Variations\n\nVariational autoencoder (VAE). Variational autoencoders (VAEs) belong to the families of variational Bayesian methods. Despite the architectural similarities with basic autoencoders, VAEs are architected with different goals and have a different mathematical formulation. The latent space is, in this case, composed of a mixture of distributions instead of fixed vectors.\n\nGiven an input dataset <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> characterized by an unknown probability function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and a multivariate latent encoding vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math>, the objective is to model the data as a distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math> defined as the set of the network parameters so that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mo stretchy=\"false\">∫</mo><mrow><mi>z</mi></mrow></msub><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mi>d</mi><mi>z</mi></mstyle></mrow></math>.\n\nSparse autoencoder (SAE).\n\n### Advantages of depth\n\nAutoencoders are often trained with a single-layer encoder and a single-layer decoder, but using many-layered (deep) encoders and decoders offers many advantages.\n\n- Depth can exponentially reduce the computational cost of representing some functions.\n- Depth can exponentially decrease the amount of training data needed to learn some functions.\n- Experimentally, deep autoencoders yield better compression compared to shallow or linear autoencoders.\n- Depth allows for advantages over traditional methods as one can show that after training single layer linear autoencoders have a latent space whose vectors span the same subspace as the eigenvectors found in Principal component analysis.\n\nTraining. Geoffrey Hinton developed the deep belief network technique for training many-layered deep autoencoders.",
+ "history": "(Oja, 1982) noted that PCA is equivalent to a neural network with one hidden layer with identity activation function. In the language of autoencoding, the input-to-hidden module is the encoder, and the hidden-to-output module is the decoder. Subsequently, in (Baldi and Hornik, 1989) and (Kramer, 1991) generalized PCA to autoencoders, a technique which they termed \"nonlinear PCA\".\n\nImmediately after the resurgence of neural networks in the 1980s, it was suggested in 1986 that a neural network be put in \"auto-association mode\". This was then implemented in (Harrison, 1987) and (Elman, Zipser, 1988) for speech and in (Cottrell, Munro, Zipser, 1987) for images. In (Hinton, Salakhutdinov 2006), deep belief networks were developed. These train a pair restricted Boltzmann machines as encoder-decoder pairs, then train another pair on the latent representation of the first pair, and so on.",
+ "researcher_talk": null,
+ "real_world": "The two main applications of autoencoders are dimensionality reduction and information retrieval (or associative memory), but modern variations have been applied to other tasks.\n\nDimensionality reduction. Dimensionality reduction was one of the first deep learning applications.\n\nFor Hinton's 2006 study, he pretrained a multi-layer autoencoder with a stack of RBMs and then used their weights to initialize a deep autoencoder with gradually smaller hidden layers until hitting a bottleneck of 30 neurons. The resulting 30 dimensions of the code yielded a smaller reconstruction error compared to the first 30 components of a principal component analysis (PCA), and learned a representation that was qualitatively easier to interpret, clearly separating data clusters.\n\nReducing dimensions can improve performance on tasks such as classification.",
+ "connections": [
+  "Variational autoencoder",
+  "Convolutional neural network",
+  "Graph neural network",
+  "Neural network (machine learning)",
+  "Recurrent neural network"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Autoencoder?",
+   "back": "An autoencoder is a type of artificial neural network used to learn efficient codings of unlabeled data (unsupervised learning). An autoencoder learns two functions: an encoding function that transforms the input data, and a decoding function that recreates the input data from the encoded representation."
+  }
+ ],
+ "figure": {
+  "file": "Autoencoder_schema.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Autoencoder_schema.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png",
+  "description": "Autoencoder schema",
+  "author": "Michela Massi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Generative Adversarial Networks and Adversarial Autoencoders: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2111.13282",
+   "summary": "This is a tutorial and survey paper on Generative Adversarial Network (GAN), adversarial autoencoders, and their variants. We start with explaining adversarial learning and the vanilla GAN. Then, we explain the conditional GAN and DCGAN. The mode collapse problem is introduced and various methods, including minibatch GAN, unrolled GAN, BourGAN, mixture GAN, D2GAN, and Wasserstein GAN, are introduced for resolving this problem. Then, maximum likelihood estimation in GAN are explained along with f-GAN, adversarial variational Bayes, and Bayesian GAN. Then, we cover feature matching in GAN, InfoGAN, GRAN, LSGAN, energy-based GAN, CatGAN, MMD GAN, LapGAN, progressive GAN, triple GAN, LAG, GMAN,…",
+   "published": "2021-11-26",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi",
+    "Fakhri Karray",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Autoencoders",
+   "url": "https://arxiv.org/abs/2201.03898",
+   "summary": "In this article, we will look at autoencoders. This article covers the mathematics and the fundamental concepts of autoencoders. We will discuss what they are, what the limitations are, the typical use cases, and we will look at some examples. We will start with a general introduction to autoencoders, and we will discuss the role of the activation function in the output layer and the loss function. We will then discuss what the reconstruction error is. Finally, we will look at typical applications as dimensionality reduction, classification, denoising, and anomaly detection. This paper contains the notes of a PhD-level lecture on autoencoders given in 2021.",
+   "published": "2022-01-11",
+   "authors": [
+    "Umberto Michelucci"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Tutorial on Variational Autoencoders",
+   "url": "https://arxiv.org/abs/1606.05908",
+   "summary": "In just three years, Variational Autoencoders (VAEs) have emerged as one of the most popular approaches to unsupervised learning of complicated distributions. VAEs are appealing because they are built on top of standard function approximators (neural networks), and can be trained with stochastic gradient descent. VAEs have already shown promise in generating many kinds of complicated data, including handwritten digits, faces, house numbers, CIFAR images, physical models of scenes, segmentation, and predicting the future from static images. This tutorial introduces the intuitions behind VAEs, explains the mathematics behind them, and describes some empirical behavior. No prior knowledge of…",
+   "published": "2016-06-19",
+   "authors": [
+    "Carl Doersch"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Autoencoder",
+   "url": "https://en.wikipedia.org/wiki/Autoencoder"
+  },
+  {
+   "title": "Wikimedia Commons: Autoencoder_schema.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Autoencoder_schema.png"
+  },
+  {
+   "title": "Generative Adversarial Networks and Adversarial Autoencoders: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2111.13282"
+  },
+  {
+   "title": "An Introduction to Autoencoders",
+   "url": "https://arxiv.org/abs/2201.03898"
+  },
+  {
+   "title": "Tutorial on Variational Autoencoders",
+   "url": "https://arxiv.org/abs/1606.05908"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Autoencoder\" (revision 1375973936), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Autoencoder",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "optimal-control",
+ "title": "Optimal control",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T22:25:00+00:00",
+ "tldr": "Optimal control theory is a branch of control theory that deals with finding a control for a dynamical system over a period of time such that an objective function is optimized. It has numerous applications in science, engineering and operations research.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, the dynamical system might be a spacecraft with controls corresponding to rocket thrusters, and the objective might be to reach the Moon with minimum fuel expenditure. Or the dynamical system could be a nation's economy, with the objective to minimize unemployment; the controls in this case could be fiscal and monetary policy. A dynamical system may also be introduced to embed operations research problems within the framework of optimal control theory. Optimal control is an extension of the calculus of variations, and is a mathematical optimization method for deriving control policies. The method is largely due to the work of Lev Pontryagin and Richard Bellman in the 1950s, after contributions to calculus of variations by Edward J. McShane. Optimal control can be seen as a control strategy in control theory.\n\n### General method\n\nOptimal control deals with the problem of finding a control law for a given system such that a certain optimality criterion is achieved. A control problem includes a cost functional that is a function of state and control variables. An optimal control is a set of differential equations describing the paths of the control variables that minimize the cost function. The optimal control can be derived using Pontryagin's maximum principle (a necessary condition also known as Pontryagin's minimum principle or simply Pontryagin's principle), or by solving the Hamilton–Jacobi–Bellman equation (a sufficient condition).\n\nWe begin with a simple example. Consider a car traveling in a straight line on a hilly road. The question is, how should the driver press the accelerator pedal in order to *minimize* the total traveling time?\n\n### Linear quadratic control\n\nA special case of the general nonlinear optimal control problem given in the previous section is the *linear quadratic* (LQ) optimal control problem. The LQ problem is stated as follows. Minimize the *quadratic* continuous-time cost functional <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>J</mi><mo stretchy=\"false\">=</mo><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mstyle></mrow><msup><mrow><mi>𝐱</mi></mrow><mrow><mrow><mi>𝖳</mi></mrow></mrow></msup><mo stretchy=\"false\">(</mo><msub><mi>t</mi><mrow><mi>f</mi></mrow></msub><mo stretchy=\"false\">)</mo><msub><mrow><mi>𝐒</mi></mrow><mrow><mi>f</mi></mrow></msub><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><msub><mi>t</mi><mrow><mi>f</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mstyle></mrow><msubsup><mo stretchy=\"false\">∫</mo><mrow><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub></mrow><mrow><msub><mi>t</mi><mrow><mi>f</mi></mrow></msub></mrow></msubsup><mo stretchy=\"false\">[</mo><mspace width=\"0.167em\"></mspace><msup><mrow><mi>𝐱</mi></mrow><mrow><mrow><mi>𝖳</mi></mrow></mrow></msup><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐐</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msup><mrow><mi>𝐮</mi></mrow><mrow><mrow><mi>𝖳</mi></mrow></mrow></msup><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐑</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mspace width=\"0.167em\"></mspace><mrow><mi mathvariant=\"normal\">d</mi></mrow><mi>t</mi></mstyle></mrow></math>\n\nSubject to the *linear* first-order dynamic constraints <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> and the initial condition <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>\n\nA particular form of the LQ problem that arises in many control system problems is that of the *linear quadratic regulator* (LQR) where all of the matrices (i.e., <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐁</mi></mrow></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐐</mi></mrow></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐑</mi></mrow></mstyle></mrow></math>) are *constant*, the initial time is arbitrarily set to zero, and the terminal time is taken in the limit <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>t</mi><mrow><mi>f</mi></mrow></msub><mo stretchy=\"false\">→</mo><mi mathvariant=\"normal\">∞</mi></mstyle></mrow></math> (this last assumption is what is known as *infinite horizon*). The LQR problem is stated as follows.\n\n### Numerical methods for optimal control\n\nOptimal control problems are generally nonlinear and therefore, generally do not have analytic solutions (e.g., like the linear-quadratic optimal control problem). As a result, it is necessary to employ numerical methods to solve optimal control problems. In the early years of optimal control (c. 1950s to 1980s) the favored approach for solving optimal control problems was that of *indirect methods*. In an indirect method, the calculus of variations is employed to obtain the first-order optimality conditions. These conditions result in a two-point (or, in the case of a complex problem, a multi-point) boundary-value problem. This boundary-value problem actually has a special structure because it arises from taking the derivative of a Hamiltonian.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "A common solution strategy in many optimal control problems is to solve for the costate (sometimes called the shadow price) <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The costate summarizes in one number the marginal value of expanding or contracting the state variable next turn. The marginal value is not only the gains accruing to it next turn but associated with the duration of the program. It is nice when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> can be solved analytically, but usually, the most one can do is describe it sufficiently well that the intuition can grasp the character of the solution and an equation solver can solve numerically for the values.\n\nHaving obtained <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the turn-t optimal value for the control can usually be solved as a differential equation conditional on knowledge of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Again it is infrequent, especially in continuous-time problems, that one obtains the value of the control or the state explicitly.",
+ "connections": [
+  "Control (management)",
+  "Control theory",
+  "Perceptual control theory",
+  "Operations research",
+  "Trajectory optimization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Optimal control?",
+   "back": "Optimal control theory is a branch of control theory that deals with finding a control for a dynamical system over a period of time such that an objective function is optimized. It has numerous applications in science, engineering and operations research."
+  }
+ ],
+ "figure": {
+  "file": "Optimal_Control_Luus.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Optimal_Control_Luus.png/960px-Optimal_Control_Luus.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Optimal_Control_Luus.png",
+  "description": "Optimal control problem benchmark (Luus) with an integral objective, inequality, and differential constraint.",
+  "author": "Jhedengren",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "A Review of Pseudospectral Optimal Control: From Theory to Flight",
+   "url": "https://arxiv.org/abs/2511.20843",
+   "summary": "The home space for optimal control is a Sobolev space. The home space for pseudospectral theory is also a Sobolev space. It thus seems natural to combine pseudospectral theory with optimal control theory and construct ``pseudospectral optimal control theory,'' a term coined by Ross. In this paper, we review key theoretical results in pseudospectral optimal control that have proven to be critical for a successful flight. Implementation details of flight demonstrations onboard NASA spacecraft are discussed along with emerging trends and techniques in both theory and practice. The 2011 launch of pseudospectral optimal control in embedded platforms is changing the way in which we see solutions…",
+   "published": "2025-11-25",
+   "authors": [
+    "I. M. Ross",
+    "M. Karpenko"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Optimal control driven functional electrical stimulation: A scoping review",
+   "url": "https://arxiv.org/abs/2508.02899",
+   "summary": "Introduction: Rehabilitation after a neurological impairment can be supported by functional electrical stimulation (FES). However, FES is limited by early muscle fatigue, slowing down the recovery progress. The use of optimal control to reduce overstimulation and improve motion precision is gaining interest. This review aims to map the current literature state meanwhile clarifying the best practices, identifying persistent challenges, and outlining directions for future research. Methods: Following the PRISMA guidelines, a search was conducted up to February 2024 using the combined keywords \"FES\", \"optimal control\" or \"fatigue\" across five databases (Medline, Embase, CINAHL Complete, Web of…",
+   "published": "2025-08-04",
+   "authors": [
+    "Kevin Co",
+    "Mickaël Begon",
+    "François Bailly",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Deep Learning Theory Review: An Optimal Control and Dynamical Systems Perspective",
+   "url": "https://arxiv.org/abs/1908.10920",
+   "summary": "Attempts from different disciplines to provide a fundamental understanding of deep learning have advanced rapidly in recent years, yet a unified framework remains relatively limited. In this article, we provide one possible way to align existing branches of deep learning theory through the lens of dynamical system and optimal control. By viewing deep neural networks as discrete-time nonlinear dynamical systems, we can analyze how information propagates through layers using mean field theory. When optimization algorithms are further recast as controllers, the ultimate goal of training processes can be formulated as an optimal control problem. In addition, we can reveal convergence and…",
+   "published": "2019-08-28",
+   "authors": [
+    "Guan-Horng Liu",
+    "Evangelos A. Theodorou"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Optimal control",
+   "url": "https://en.wikipedia.org/wiki/Optimal_control"
+  },
+  {
+   "title": "Wikimedia Commons: Optimal_Control_Luus.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Optimal_Control_Luus.png"
+  },
+  {
+   "title": "A Review of Pseudospectral Optimal Control: From Theory to Flight",
+   "url": "https://arxiv.org/abs/2511.20843"
+  },
+  {
+   "title": "Optimal control driven functional electrical stimulation: A scoping review",
+   "url": "https://arxiv.org/abs/2508.02899"
+  },
+  {
+   "title": "Deep Learning Theory Review: An Optimal Control and Dynamical Systems Perspective",
+   "url": "https://arxiv.org/abs/1908.10920"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Optimal control\" (revision 1358728504), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Optimal_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

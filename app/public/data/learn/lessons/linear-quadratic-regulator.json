@@ -1,0 +1,95 @@
+{
+ "id": "linear-quadratic-regulator",
+ "title": "Linear–quadratic regulator",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T22:24:07+00:00",
+ "tldr": "The theory of optimal control is concerned with operating a dynamic system at minimum cost. The case where the system dynamics are described by a set of linear differential equations and the cost is described by a quadratic function is called the LQ problem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "One of the main results in the theory is that the solution is provided by the linear–quadratic regulator (LQR), a feedback controller whose equations are given below. LQR controllers possess inherent robustness with guaranteed gain and phase margin, and they also are part of the solution to the LQG (linear–quadratic–Gaussian) problem. Like the LQR problem itself, the LQG problem is one of the most fundamental problems in control theory.\n\n### General description\n\nThe settings of a (regulating) controller governing either a machine or process (like an airplane or chemical reactor) are found by using a mathematical algorithm that minimizes a cost function with weighting factors supplied by the operator. The cost function is often defined as a sum of the deviations of key measurements, like altitude or process temperature, from their desired values. The algorithm thus finds those controller settings that minimize undesired deviations. The magnitude of the control action itself may also be included in the cost function.\n\nThe LQR algorithm reduces the amount of work done by the control systems engineer to optimize the controller. However, the engineer still needs to specify the cost function parameters, and compare the results with the specified design goals.\n\n### Versions\n\nFinite-horizon, continuous-time. Consider a continuous-time linear system, defined on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">[</mo><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub><mo>,</mo><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">]</mo></mstyle></mrow></math>, described by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mi>A</mi><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">+</mo><mi>B</mi><mrow><mi>𝐮</mi></mrow><mo>,</mo></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> (that is, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math> is an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-dimensional real-valued vector) is the state of the system, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mi>m</mi></mrow></msup></mstyle></mrow></math> is the control input.\n\n### Constraints\n\nIn practice, not all values of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐮</mi></mrow><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math> may be allowed. One common constraint is the linear one: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">+</mo><mi>D</mi><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">≤</mo><mrow><mi>𝐞</mi></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe finite-horizon version of this is a convex optimization problem, and so the problem is often solved repeatedly with a receding horizon. This is a form of model predictive control.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Optimal control",
+  "Phase margin",
+  "Control theory",
+  "Bartels–Stewart algorithm",
+  "Convex optimization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Linear–quadratic regulator?",
+   "back": "The theory of optimal control is concerned with operating a dynamic system at minimum cost. The case where the system dynamics are described by a set of linear differential equations and the cost is described by a quadratic function is called the LQ problem."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Continuous-time iterative linear-quadratic regulator",
+   "url": "https://arxiv.org/abs/2505.15525",
+   "summary": "We present a continuous-time equivalent to the well-known iterative linear-quadratic algorithm including an implementation of a backtracking line-search policy and a novel regularization approach based on the necessary conditions in the Riccati pass of the linear-quadratic regulator. This allows the algorithm to effectively solve trajectory optimization problems with non-convex cost functions, which is demonstrated on the cart-pole swing-up problem. The algorithm compatibility with state-of-the-art suites of numerical integration solvers allows for the use of high-order adaptive-step methods. Their use results in a variable number of time steps both between passes of the algorithm and…",
+   "published": "2025-05-21",
+   "authors": [
+    "Juraj Lieskovský",
+    "Jaroslav Bušek",
+    "Tomáš Vyhlídal"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Scalar Federated Learning for Linear Quadratic Regulator",
+   "url": "https://arxiv.org/abs/2604.05088",
+   "summary": "We propose ScalarFedLQR, a communication-efficient federated algorithm for model-free learning of a common policy in linear quadratic regulator (LQR) control of cooperative agents. The method builds on a decomposed projected gradient mechanism, in which each agent communicates only a scalar projection of a local zeroth-order gradient estimate. The server aggregates these scalar messages to reconstruct a global descent direction, reducing per-agent uplink communication from O(d) to O(1), independent of the policy dimension. Crucially, the projection-induced approximation error diminishes as the number of participating agents increases, yielding a favorable scaling law: larger fleets enable…",
+   "published": "2026-04-06",
+   "authors": [
+    "Mohammadreza Rostami",
+    "Shahriar Talebi",
+    "Solmaz S. Kia"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Deep Reinforcement Learning with Linear Quadratic Regulator Regions",
+   "url": "https://arxiv.org/abs/2002.09820",
+   "summary": "Practitioners often rely on compute-intensive domain randomization to ensure reinforcement learning policies trained in simulation can robustly transfer to the real world. Due to unmodeled nonlinearities in the real system, however, even such simulated policies can still fail to perform stably enough to acquire experience in real environments. In this paper we propose a novel method that guarantees a stable region of attraction for the output of a policy trained in simulation, even for highly nonlinear systems. Our core technique is to use \"bias-shifted\" neural networks for constructing the controller and training the network in the simulator. The modified neural networks not only capture…",
+   "published": "2020-02-23",
+   "authors": [
+    "Gabriel I. Fernandez",
+    "Colin Togashi",
+    "Dennis W. Hong",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Linear–quadratic regulator",
+   "url": "https://en.wikipedia.org/wiki/Linear%E2%80%93quadratic_regulator"
+  },
+  {
+   "title": "Continuous-time iterative linear-quadratic regulator",
+   "url": "https://arxiv.org/abs/2505.15525"
+  },
+  {
+   "title": "Scalar Federated Learning for Linear Quadratic Regulator",
+   "url": "https://arxiv.org/abs/2604.05088"
+  },
+  {
+   "title": "Deep Reinforcement Learning with Linear Quadratic Regulator Regions",
+   "url": "https://arxiv.org/abs/2002.09820"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Linear–quadratic regulator\" (revision 1389330467), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Linear%E2%80%93quadratic_regulator",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

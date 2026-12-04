@@ -1,0 +1,89 @@
+{
+ "id": "model-predictive-control",
+ "title": "Model predictive control",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T22:23:11+00:00",
+ "tldr": "Model predictive control (MPC) is an advanced method of process control that is used to control a process while satisfying a set of constraints. Model predictive controllers rely on dynamic models of the process, most often linear empirical models obtained by system identification.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The main advantage of MPC is the fact that it allows the current timeslot to be optimized, while keeping future timeslots in account. This is achieved by optimizing a finite time-horizon, but only implementing the current timeslot and then optimizing again, repeatedly, thus differing from a linear–quadratic regulator (LQR). Also MPC has the ability to anticipate future events and can take control actions accordingly. PID controllers do not have this predictive ability. MPC is nearly universally implemented as a digital control, although there is research into achieving faster response times with specially designed analog circuitry. It has been in use in the process industries in chemical plants and oil refineries since the 1980s. In recent years it has also been used in power system balancing models and in power electronics.\n\n### Overview\n\nThe models used in MPC are generally intended to represent the behavior of complex and simple dynamical systems. The additional complexity of the MPC control algorithm is not generally needed to provide adequate control of simple systems, which are often controlled well by generic PID controllers. Common dynamic characteristics that are difficult for PID controllers include large time delays and high-order dynamics.\n\nMPC models predict the change in the dependent variables of the modeled system that will be caused by changes in the independent variables. In a chemical process, independent variables that can be adjusted by the controller are often either the setpoints of regulatory PID controllers (pressure, flow, temperature, etc.) or the final control element (valves, dampers, etc.).\n\n### Nonlinear MPC\n\nNonlinear model predictive control, or NMPC, is a variant of model predictive control that is characterized by the use of nonlinear system models in the prediction. As in linear MPC, NMPC requires the iterative solution of optimal control problems on a finite prediction horizon. While these problems are convex in linear MPC, in nonlinear MPC they are not necessarily convex anymore. This poses challenges for both NMPC stability theory and numerical solution.\n\nThe numerical solution of the NMPC optimal control problems is typically based on direct optimal control methods using Newton-type optimization schemes, in one of the variants: direct single shooting, direct multiple shooting methods, or direct collocation. NMPC algorithms typically exploit the fact that consecutive optimal control problems are similar to each other.\n\n### Explicit MPC\n\nExplicit MPC (eMPC) allows fast evaluation of the control law for some systems, in stark contrast to the online MPC. Explicit MPC is based on the parametric programming technique, where the solution to the MPC control problem formulated as optimization problem is pre-computed offline. This offline solution, i.e., the control law, is often in the form of a piecewise affine function (PWA), hence the eMPC controller stores the coefficients of the PWA for each a subset (control region) of the state space, where the PWA is constant, as well as coefficients of some parametric representations of all the regions. Every region turns out to geometrically be a convex polytope for linear MPC, commonly parameterized by coefficients for its faces, requiring quantization accuracy analysis.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Linear–quadratic regulator",
+  "Digital control",
+  "Frequency response",
+  "Closed-loop controller",
+  "PID controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Model predictive control?",
+   "back": "Model predictive control (MPC) is an advanced method of process control that is used to control a process while satisfying a set of constraints. Model predictive controllers rely on dynamic models of the process, most often linear empirical models obtained by system identification."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Model Predictive Control via Probabilistic Inference: A Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2511.08019",
+   "summary": "This paper presents a tutorial and survey on Probabilistic Inference-based Model Predictive Control (PI-MPC). PI-MPC reformulates finite-horizon optimal control as inference over an optimal control distribution expressed as a Boltzmann distribution weighted by a control prior, and generates actions through variational inference. In the tutorial part, we derive this formulation and explain action generation via variational inference, highlighting Model Predictive Path Integral (MPPI) control as a representative algorithm with a closed-form sampling update. In the survey part, we organize existing PI-MPC research around key design dimensions, including prior design, multi-modality, constraint…",
+   "published": "2025-11-11",
+   "authors": [
+    "Kohei Honda"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Implementation of Linear Model Predictive Control -- Tutorial",
+   "url": "https://arxiv.org/abs/2109.11986",
+   "summary": "This tutorial shows an overview of Model Predictive Control with a linear discrete-time system and constrained states and inputs. The focus is on the implementation of the method under consideration of stability and recursive feasibility. The MATLAB code for the examples and plots is available online.",
+   "published": "2021-09-24",
+   "authors": [
+    "Michael Fink"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Tutorial on Gaussian Process Learning-based Model Predictive Control",
+   "url": "https://arxiv.org/abs/2404.03689",
+   "summary": "This tutorial provides an accessible and implementation-oriented introduction to Gaussian process learning-based model predictive control (GP-MPC), which combines probabilistic residual modeling with receding-horizon control. Its central tutorial contribution is a detailed, step-by-step derivation of multi-step mean and covariance propagation for GP-augmented prediction models. The derivation shows how commonly used propagation formulas follow from the laws of total expectation and total covariance, and clarifies the roles of the GP posterior mean, GP posterior covariance, uncertain inputs, and query-output cross-covariances. Building on this foundation, the article distinguishes mean-only…",
+   "published": "2024-04-02",
+   "authors": [
+    "Jie Wang",
+    "Youmin Zhang"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Model predictive control",
+   "url": "https://en.wikipedia.org/wiki/Model_predictive_control"
+  },
+  {
+   "title": "Model Predictive Control via Probabilistic Inference: A Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2511.08019"
+  },
+  {
+   "title": "Implementation of Linear Model Predictive Control -- Tutorial",
+   "url": "https://arxiv.org/abs/2109.11986"
+  },
+  {
+   "title": "A Tutorial on Gaussian Process Learning-based Model Predictive Control",
+   "url": "https://arxiv.org/abs/2404.03689"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Model predictive control\" (revision 1380354265), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Model_predictive_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

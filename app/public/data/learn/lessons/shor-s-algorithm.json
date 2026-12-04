@@ -1,0 +1,96 @@
+{
+ "id": "shor-s-algorithm",
+ "title": "Shor's algorithm",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T22:23:21+00:00",
+ "tldr": "Shor's algorithm is a quantum algorithm for finding the prime factors of an integer. It was developed in 1994 by the American mathematician Peter Shor.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is one of the few known quantum algorithms with compelling potential applications and strong evidence of superpolynomial speedup compared to best known classical (non-quantum) algorithms. However, beating classical computers may require quantum computers with millions of qubits due to the overhead caused by quantum error correction. Shor proposed multiple similar algorithms for solving the factoring problem, the discrete logarithm problem, and the period-finding problem. \"Shor's algorithm\" usually refers to the factoring algorithm, but may refer to any of the three algorithms. The discrete logarithm algorithm and the factoring algorithm are instances of the period-finding algorithm, and all three are instances of the hidden subgroup problem. On a quantum computer, to factor an integer <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>, Shor's algorithm runs in polynomial time, meaning the time taken is polynomial in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>log</mi><mo>⁡</mo><mi>n</mi></mstyle></mrow></math>.\n\n### Feasibility and implications\n\nAssuming a quantum computer with a sufficient number of qubits could operate without succumbing to quantum noise and other quantum-decoherence phenomena, then Shor's algorithm could be used to break public-key cryptography schemes, such as\n\n- The RSA scheme\n- The finite-field Diffie–Hellman key exchange\n- The elliptic-curve Diffie–Hellman key exchange\n\nRSA can be broken if factoring large integers is computationally feasible. As far as is known, this is not possible using classical (non-quantum) computers; no classical algorithm is known that can factor integers in polynomial time. However, Shor's algorithm shows that factoring integers can be done with a polynomial complexity circuit on an ideal quantum computer. Thus, it might be feasible to defeat RSA by constructing a large enough quantum computer.\n\n### Algorithm\n\nThe problem that we are trying to solve is: *given an odd composite number <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math>, find its integer factors*.\n\nTo achieve this, Shor's algorithm consists of two parts:\n\n- A classical reduction of the factoring problem to the problem of order-finding. This reduction is similar to that used for other factoring algorithms, such as the quadratic sieve.\n- A quantum algorithm to solve the order-finding problem.\n\nClassical reduction. A complete factoring algorithm is possible if we're able to efficiently factor arbitrary <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> into just two integers <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi></mstyle></mrow></math> greater than 1, since if either <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi></mstyle></mrow></math> are not prime, then the factoring algorithm can in turn be run on those until only primes remain.\n\nA basic observation is that, using Euclid's algorithm, we can always compute the GCD between two integers efficiently.\n\n### Period finding and discrete logarithms\n\nShor's algorithms for the discrete log and the order finding problems are instances of an algorithm solving the period finding problem. All three are instances of the hidden subgroup problem.\n\nShor's algorithm for discrete logarithms. Given a group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> with order <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> and generator <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">∈</mo><mi>G</mi></mstyle></mrow></math>, suppose we know that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">=</mo><msup><mi>g</mi><mrow><mi>r</mi></mrow></msup><mo stretchy=\"false\">∈</mo><mi>G</mi></mstyle></mrow></math>, for some <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">∈</mo><msub><mrow><mi>ℤ</mi></mrow><mrow><mi>p</mi></mrow></msub></mstyle></mrow></math>, and we wish to compute <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi></mstyle></mrow></math>, which is the discrete logarithm: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">=</mo><msub><mi>log</mi><mrow><mi>g</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Consider the abelian group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℤ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo stretchy=\"false\">×</mo><msub><mrow><mi>ℤ</mi></mrow><mrow><mi>p</mi></mrow></msub></mstyle></mrow></math>, where each factor corresponds to modular addition of values. Now, consider the function\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><msub><mrow><mi>ℤ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo stretchy=\"false\">×</mo><msub><mrow><mi>ℤ</mi></mrow><mrow><mi>p</mi></mrow></msub><mo stretchy=\"false\">→</mo><mi>G</mi><mspace width=\"0.278em\"></mspace><mo>;</mo><mspace width=\"0.278em\"></mspace><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mi>g</mi><mrow><mi>a</mi></mrow></msup><msup><mi>x</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>b</mi></mrow></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThis gives us an abelian hidden subgroup problem, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> corresponds to a group homomorphism. The kernel corresponds to the multiples of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>r</mi><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. So, if we can find the kernel, we can find <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi></mstyle></mrow></math>. A quantum algorithm for solving this problem exists.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "BHT algorithm",
+  "Bernstein–Vazirani algorithm",
+  "Deutsch–Jozsa algorithm",
+  "Grover's algorithm",
+  "HHL algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Shor's algorithm?",
+   "back": "Shor's algorithm is a quantum algorithm for finding the prime factors of an integer. It was developed in 1994 by the American mathematician Peter Shor."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Distributed Shor's algorithm",
+   "url": "https://arxiv.org/abs/2207.05976",
+   "summary": "Shor's algorithm is one of the most important quantum algorithm proposed by Peter Shor [Proceedings of the 35th Annual Symposium on Foundations of Computer Science, 1994, pp. 124--134]. Shor's algorithm can factor a large integer with certain probability and costs polynomial time in the length of the input integer. The key step of Shor's algorithm is the order-finding algorithm. Specifically, given an $L$-bit integer $N$, we first randomly pick an integer $a$ with $gcd(a,N)=1$, the order of $a$ modulo $N$ is the smallest positive integer $r$ such that $a^r\\equiv 1 (\\bmod N)$. The order-finding algorithm in Shor's algorithm first uses quantum operations to obtain an estimation of…",
+   "published": "2022-07-13",
+   "authors": [
+    "Ligang Xiao",
+    "Daowen Qiu",
+    "Le Luo",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Semiclassical Shor's Algorithm",
+   "url": "https://arxiv.org/abs/quant-ph/0303037v2",
+   "summary": "We propose a semiclassical version of Shor's quantum algorithm to factorize integer numbers, based on spin-1/2 SU(2) generalized coherent states. Surprisingly, we find evidences that the algorithm's success probability is not too severely modified by our semiclassical approximation. This suggests that it is worth pursuing practical implementations of the algorithm on semiclassical devices.",
+   "published": "2003-03-07",
+   "authors": [
+    "Paolo Giorda",
+    "Alfredo Iorio",
+    "Samik Sen",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Robustness of Shor's algorithm",
+   "url": "https://arxiv.org/abs/quant-ph/0408081v5",
+   "summary": "Shor's factorisation algorithm is a combination of classical pre- and post-processing and a quantum period finding (QPF) subroutine which allows an exponential speed up over classical factoring algorithms. We consider the stability of this subroutine when exposed to a discrete error model that acts to perturb the computational trajectory of a quantum computer. Through detailed state vector simulations of an appropriate quantum circuit, we show that the error locations within the circuit itself heavily influences the probability of success of the QPF subroutine. The results also indicate that the naive estimate of required component precision is too conservative.",
+   "published": "2004-08-12",
+   "authors": [
+    "Simon J. Devitt",
+    "Austin G. Fowler",
+    "Lloyd C. L. Hollenberg"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Shor's algorithm",
+   "url": "https://en.wikipedia.org/wiki/Shor%27s_algorithm"
+  },
+  {
+   "title": "Distributed Shor's algorithm",
+   "url": "https://arxiv.org/abs/2207.05976"
+  },
+  {
+   "title": "Semiclassical Shor's Algorithm",
+   "url": "https://arxiv.org/abs/quant-ph/0303037v2"
+  },
+  {
+   "title": "Robustness of Shor's algorithm",
+   "url": "https://arxiv.org/abs/quant-ph/0408081v5"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Shor's algorithm\" (revision 1389463111), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Shor%27s_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "web-service",
+ "title": "Web service",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-04T22:24:01+00:00",
+ "tldr": "A web service (WS) is either:\n\n- a service offered by an electronic device to another electronic device, communicating with each other via the Internet, or\n- a server running on a computer device, listening for requests at a particular port over a network, serving web documents (HTML, JSON, XML, images). In a web service, a web technology such as HTTP is used for transferring machine-readable file formats such as XML and JSON.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In practice, a web service commonly provides an object-oriented web-based interface to a database server, utilized for example by another web server, or by a mobile app, that provides a user interface to the end-user. Many organizations that provide data in formatted HTML pages will also provide that data on their server as XML or JSON, often through a Web service to allow syndication. Another application offered to the end-user may be a mashup, where a Web server consumes several Web services at different machines and compiles the content into one user interface.\n\n### Web services (generic)\n\nAsynchronous JavaScript and XML. Asynchronous JavaScript and XML (AJAX) is a dominant technology for Web services. Developing from the combination of HTTP servers, JavaScript clients and Plain Old XML (as distinct from SOAP and W3C Web Services), now it is frequently used with JSON as well as, or instead of, XML.\n\nREST. Representational State Transfer (REST) is an architecture for well-behaved Web services that can function at Internet scale.\n\n### W3C Web services\n\nIn relation to W3C Web services, the W3C defined a Web service as:\n\nA web service is a software system designed to support interoperable machine-to-machine interaction over a network. It has an interface described in a machine-processable format (specifically WSDL). Other systems interact with the web service in a manner prescribed by its description using SOAP-messages, typically conveyed using HTTP with an XML serialization in conjunction with other web-related standards.\n\nW3C Web Services may use SOAP over HTTP protocol, allowing less costly (more efficient) interactions over the Internet than via proprietary solutions like EDI/B2B. Besides SOAP over HTTP, Web services can also be implemented on other reliable transport mechanisms like FTP.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Web service?",
+   "back": "A web service (WS) is either:\n\n- a service offered by an electronic device to another electronic device, communicating with each other via the Internet, or\n- a server running on a computer device, listening for requests at a particular port over a network, serving web documents (HTML, JSON, XML, images). In a web service, a web technology such as HTTP is used for transferring machine-readable file formats such as XML and JSON."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "TerraService.NET: An Introduction to Web Services",
+   "url": "https://arxiv.org/abs/cs/0208010v1",
+   "summary": "This article explores the design and construction of a geo-spatial Internet web service application from the host web site perspective and from the perspective of an application using the web service. The TerraService.NET web service was added to the popular TerraServer database and web site with no major structural changes to the database. The article discusses web service design, implementation, and deployment concepts and design guidelines. Web services enable applications that aggregate and interact with information and resources from Internet-scale distributed servers. The article presents the design of two USDA applications that interoperate with database and web service resources in…",
+   "published": "2002-08-07",
+   "authors": [
+    "Tom Barclay",
+    "Jim Gray",
+    "Eric Strand",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Web Service Discovery Approaches",
+   "url": "https://arxiv.org/abs/1206.5582",
+   "summary": "Web services are playing an important role in e-business and e-commerce applications. As web service applications are interoperable and can work on any platform, large scale distributed systems can be developed easily using web services. Finding most suitable web service from vast collection of web services is very crucial for successful execution of applications. Traditional web service discovery approach is a keyword based search using UDDI. Various other approaches for discovering web services are also available. Some of the discovery approaches are syntax based while other are semantic based. Having system for service discovery which can work automatically is also the concern of service…",
+   "published": "2012-06-25",
+   "authors": [
+    "Debajyoti Mukhopadhyay",
+    "Archana Chougule"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Web Services Supply Chains: A Literature Review",
+   "url": "https://arxiv.org/abs/1204.1156",
+   "summary": "The aim of this review paper is to bring into light a potential area i.e., web services supply chains for research by analyzing the existing state of art in this. It is observed from the review process that there seems to be much less work done in the area of web service supply chains as compared to e-commerce and product oriented service supply chains. The service quality assurance models, end to end Quality of Service (QoS) models, attempts made to QoS attributes are also found to be from individual perspectives of participating entities in a service process rather than a collective perspective considering individual QoS attributes rather than multiple QoS attributes. In light of these…",
+   "published": "2012-04-05",
+   "authors": [
+    "V. Krithika",
+    "Dr. Arshinder Kaur",
+    "Dr. K. Chandra Sekaran"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Web service",
+   "url": "https://en.wikipedia.org/wiki/Web_service"
+  },
+  {
+   "title": "TerraService.NET: An Introduction to Web Services",
+   "url": "https://arxiv.org/abs/cs/0208010v1"
+  },
+  {
+   "title": "A Survey on Web Service Discovery Approaches",
+   "url": "https://arxiv.org/abs/1206.5582"
+  },
+  {
+   "title": "Web Services Supply Chains: A Literature Review",
+   "url": "https://arxiv.org/abs/1204.1156"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Web service\" (revision 1388760017), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Web_service",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

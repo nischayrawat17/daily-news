@@ -1,0 +1,105 @@
+{
+ "id": "word-embedding",
+ "title": "Word embedding",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T22:23:16+00:00",
+ "tldr": "In natural language processing, a word embedding is a representation of a word. The embedding is used in text analysis.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Typically, the representation is a real-valued vector that encodes the meaning of the word in such a way that the words that are closer in the vector space are expected to be similar in meaning. Word embeddings can be obtained using language modeling and feature learning techniques, where words or phrases from the vocabulary are mapped to vectors of real numbers. Methods to generate this mapping include neural networks, dimensionality reduction on the word co-occurrence matrix, probabilistic models, explainable knowledge base method, and explicit representation in terms of the context in which words appear. Word and phrase embeddings, when used as the underlying input representation, have been shown to boost the performance in NLP tasks such as syntactic parsing and sentiment analysis.\n\n### Polysemy and homonymy\n\nHistorically, one of the main limitations of static word embeddings or word vector space models is that words with multiple meanings are conflated into a single representation (a single vector in the semantic space). In other words, polysemy and homonymy are not handled properly. For example, in the sentence \"The club I tried yesterday was great!\", it is not clear if the term *club* is related to the word sense of a *club sandwich*, *clubhouse*, *golf club*, or any other sense that *club* might have. The necessity to accommodate multiple meanings per word in different vectors (multi-sense embeddings) is the motivation for several contributions in NLP to split single-sense embeddings into multi-sense ones.\n\n### For biological sequences: BioVectors\n\nWord embeddings for *n-*grams in biological sequences (e.g. DNA, RNA, and proteins) for bioinformatics applications have been proposed by Asgari and Mofrad. Named bio-vectors (BioVec) to refer to biological sequences in general with protein-vectors (ProtVec) for proteins (amino-acid sequences) and gene-vectors (GeneVec) for gene sequences, this representation can be widely used in applications of deep learning in proteomics and genomics. The results presented by Asgari and Mofrad suggest that BioVectors can characterize biological sequences in terms of biochemical and biophysical interpretations of the underlying patterns.\n\n### Game design\n\nWord embeddings with applications in game design have been proposed by Rabii and Cook as a way to discover emergent gameplay using logs of gameplay data. The process requires transcribing actions that occur during a game within a formal language and then using the resulting text to create word embeddings. The results presented by Rabii and Cook suggest that the resulting vectors can capture expert knowledge about games like chess that are not explicitly stated in the game's rules.",
+ "history": "In distributional semantics, a quantitative methodological approach for understanding meaning in observed language, word embeddings or semantic feature space models have been used as a knowledge representation for some time. Such models aim to quantify and categorize semantic similarities between linguistic items based on their distributional properties in large samples of language data. The underlying idea that \"a word is characterized by the company it keeps\" was proposed in a 1957 article by John Rupert Firth, but also has roots in the contemporaneous work on search systems and in cognitive psychology.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Embedding (machine learning)",
+  "Sentiment analysis",
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Word embedding?",
+   "back": "In natural language processing, a word embedding is a representation of a word. The embedding is used in text analysis."
+  }
+ ],
+ "figure": {
+  "file": "Word_embedding_illustration.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Word_embedding_illustration.svg/960px-Word_embedding_illustration.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Word_embedding_illustration.svg",
+  "description": "Word embedding illustration",
+  "author": "Fschwarzentruber",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Word Embeddings: A Survey",
+   "url": "https://arxiv.org/abs/1901.09069",
+   "summary": "This work lists and describes the main recent strategies for building fixed-length, dense and distributed representations for words, based on the distributional hypothesis. These representations are now commonly called word embeddings and, in addition to encoding surprisingly good syntactic and semantic information, have been proven useful as extra features in many downstream NLP tasks.",
+   "published": "2019-01-25",
+   "authors": [
+    "Felipe Almeida",
+    "Geraldo Xexéo"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey On Neural Word Embeddings",
+   "url": "https://arxiv.org/abs/2110.01804",
+   "summary": "Understanding human language has been a sub-challenge on the way of intelligent machines. The study of meaning in natural language processing (NLP) relies on the distributional hypothesis where language elements get meaning from the words that co-occur within contexts. The revolutionary idea of distributed representation for a concept is close to the working of a human mind in that the meaning of a word is spread across several neurons, and a loss of activation will only slightly affect the memory retrieval process. Neural word embeddings transformed the whole field of NLP by introducing substantial improvements in all NLP tasks. In this survey, we provide a comprehensive literature review…",
+   "published": "2021-10-05",
+   "authors": [
+    "Erhan Sezerer",
+    "Selma Tekir"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey Of Cross-lingual Word Embedding Models",
+   "url": "https://arxiv.org/abs/1706.04902",
+   "summary": "Cross-lingual representations of words enable us to reason about word meaning in multilingual contexts and are a key facilitator of cross-lingual transfer when developing natural language processing models for low-resource languages. In this survey, we provide a comprehensive typology of cross-lingual word embedding models. We compare their data requirements and objective functions. The recurring theme of the survey is that many of the models presented in the literature optimize for the same objectives, and that seemingly different models are often equivalent modulo optimization strategies, hyper-parameters, and such. We also discuss the different ways cross-lingual word embeddings are…",
+   "published": "2017-06-15",
+   "authors": [
+    "Sebastian Ruder",
+    "Ivan Vulić",
+    "Anders Søgaard"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Word embedding",
+   "url": "https://en.wikipedia.org/wiki/Word_embedding"
+  },
+  {
+   "title": "Wikimedia Commons: Word_embedding_illustration.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Word_embedding_illustration.svg"
+  },
+  {
+   "title": "Word Embeddings: A Survey",
+   "url": "https://arxiv.org/abs/1901.09069"
+  },
+  {
+   "title": "A Survey On Neural Word Embeddings",
+   "url": "https://arxiv.org/abs/2110.01804"
+  },
+  {
+   "title": "A Survey Of Cross-lingual Word Embedding Models",
+   "url": "https://arxiv.org/abs/1706.04902"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Word embedding\" (revision 1386022463), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Word_embedding",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
