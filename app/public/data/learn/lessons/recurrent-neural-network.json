@@ -1,0 +1,91 @@
+{
+ "id": "recurrent-neural-network",
+ "title": "Recurrent neural network",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T03:59:31+00:00",
+ "tldr": "In artificial neural networks, recurrent neural networks (RNNs) are designed for processing sequential data, such as text, speech, and time series, where the order of elements is important. Unlike feedforward neural networks, which process inputs independently, RNNs utilize recurrent connections, where the output of a neuron at one time step is fed back as input to the network at the next time step.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This enables RNNs to capture temporal dependencies and patterns within sequences. The fundamental building block of RNN is the *recurrent unit*, which maintains a *hidden state*—a form of memory that is updated at each time step based on the current input and the previous hidden state. This feedback mechanism allows the network to learn from past inputs and incorporate that knowledge into its current processing. RNNs have been successfully applied to tasks such as unsegmented, connected handwriting recognition, speech recognition, natural language processing, and neural machine translation. However, traditional RNNs suffer from the vanishing gradient problem, which limits their ability to learn long-range dependencies.\n\n### Configurations\n\nAn RNN-based model can be factored into two parts: configuration and architecture. Multiple RNNs can be combined in a data flow, and the data flow itself is the configuration. Each RNN itself may have any architecture, including LSTM, GRU, etc.\n\nStandard. RNNs come in many variants. Abstractly speaking, an RNN is a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>θ</mi></mrow></msub></mstyle></mrow></math> of type <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo><msub><mi>h</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">↦</mo><mo stretchy=\"false\">(</mo><msub><mi>y</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo><msub><mi>h</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>: input vector;\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>: hidden vector;\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>: output vector;\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math>: neural network parameters.\n\nIn words, it is a neural network that maps an input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> into an output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>, with the hidden vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> playing the role of \"memory\", a partial record of all previous input-output pairs. At each step, it transforms input to an output, and modifies its \"memory\" to help it to better perform future processing.\n\n### Architectures\n\nFully recurrent. Fully recurrent neural networks (FRNN) connect the outputs of all neurons to the inputs of all neurons. In other words, it is a fully connected network. This is the most general neural network topology, because all other topologies can be represented by setting some connection weights to zero to simulate the lack of connections between those neurons.\n\nHopfield. The Hopfield network is an RNN in which all connections across layers are equally sized. It requires stationary inputs and is thus not a general RNN, as it does not process sequences of patterns. However, it guarantees that it will converge. If the connections are trained using Hebbian learning, then the Hopfield network can perform as robust content-addressable memory, resistant to connection alteration.\n\nElman networks and Jordan networks.\n\n### Training\n\nTeacher forcing. An RNN can be trained into a conditionally generative model of sequences, aka autoregression.\n\nConcretely, let us consider the problem of machine translation, that is, given a sequence <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of English words, the model is to produce a sequence <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>y</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of French words. It is to be solved by a seq2seq model.\n\nNow, during training, the encoder half of the model would first ingest <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, then the decoder half would start generating a sequence <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>l</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The problem is that if the model makes a mistake early on, say at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, then subsequent tokens are likely to also be mistakes. This makes it inefficient for the model to obtain a learning signal, since the model would mostly learn to shift <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> towards <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, but not the others.",
+ "history": "Before modern. One origin of RNN was neuroscience. The word \"recurrent\" is used to describe loop-like structures in anatomy. In 1901, Cajal observed \"recurrent semicircles\" in the cerebellar cortex formed by parallel fiber, Purkinje cells, and granule cells. In 1933, Lorente de Nó discovered \"recurrent, reciprocal connections\" by Golgi's method, and proposed that excitatory loops explain certain aspects of the vestibulo-ocular reflex. During 1940s, multiple people proposed the existence of feedback in the brain, which was a contrast to the previous understanding of the neural system as a purely feedforward structure. Hebb considered \"reverberating circuit\" as an explanation for short-term memory. The McCulloch and Pitts paper (1943), which proposed the McCulloch-Pitts neuron model, considered networks that contains cycles.",
+ "researcher_talk": null,
+ "real_world": "Applications of recurrent neural networks include:\n\n- Machine translation\n- Robot control\n- Time series prediction\n- Speech recognition\n- Speech synthesis\n- Brain–computer interfaces\n- Time series anomaly detection\n- Text-to-Video model\n- Energy forecasting\n- Rhythm learning\n- Music composition\n- Grammar learning\n- Handwriting recognition\n- Human action recognition\n- Protein homology detection\n- Predicting subcellular localization of proteins\n- Several prediction tasks in the area of business process management\n- Prediction in medical care pathways\n- Predictions of fusion plasma disruptions in reactors (Fusion Recurrent Neural Network (FRNN) code)",
+ "connections": [
+  "Physics-informed neural networks",
+  "Time series",
+  "Convolutional neural network",
+  "Graph neural network",
+  "Neural network (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Recurrent neural network?",
+   "back": "In artificial neural networks, recurrent neural networks (RNNs) are designed for processing sequential data, such as text, speech, and time series, where the order of elements is important. Unlike feedforward neural networks, which process inputs independently, RNNs utilize recurrent connections, where the output of a neuron at one time step is fed back as input to the network at the next time step."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Recurrent Neural Networks and Long Short-Term Memory Networks: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2304.11461",
+   "summary": "This is a tutorial paper on Recurrent Neural Network (RNN), Long Short-Term Memory Network (LSTM), and their variants. We start with a dynamical system and backpropagation through time for RNN. Then, we discuss the problems of gradient vanishing and explosion in long-term dependencies. We explain close-to-identity weight matrix, long delays, leaky units, and echo state networks for solving this problem. Then, we introduce LSTM gates and cells, history and variants of LSTM, and Gated Recurrent Units (GRU). Finally, we introduce bidirectional RNN, bidirectional LSTM, and the Embeddings from Language Model (ELMo) network, for processing a sequence in both directions.",
+   "published": "2023-04-22",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Gentle Tutorial of Recurrent Neural Network with Error Backpropagation",
+   "url": "https://arxiv.org/abs/1610.02583",
+   "summary": "We describe recurrent neural networks (RNNs), which have attracted great attention on sequential tasks, such as handwriting recognition, speech recognition and image to text. However, compared to general feedforward neural networks, RNNs have feedback loops, which makes it a little hard to understand the backpropagation step. Thus, we focus on basics, especially the error backpropagation to compute gradients with respect to model parameters. Further, we go into detail on how error backpropagation algorithm is applied on long short-term memory (LSTM) by unfolding the memory unit.",
+   "published": "2016-10-08",
+   "authors": [
+    "Gang Chen"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Recursive and Recurrent Neural Networks",
+   "url": "https://arxiv.org/abs/2510.17867",
+   "summary": "In this paper, the branches of recursive and recurrent neural networks are classified in detail according to the network structure, training objective function and learning algorithm implementation. They are roughly divided into three categories: The first category is General Recursive and Recurrent Neural Networks, including Basic Recursive and Recurrent Neural Networks, Long Short Term Memory Recursive and Recurrent Neural Networks, Convolutional Recursive and Recurrent Neural Networks, Differential Recursive and Recurrent Neural Networks, One-Layer Recursive and Recurrent Neural Networks, High-Order Recursive and Recurrent Neural Networks, Highway Networks, Multidimensional Recursive and…",
+   "published": "2025-10-16",
+   "authors": [
+    "Jian-wei Liu",
+    "Bing-rong Xu",
+    "Zhi-yan Song"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Recurrent neural network",
+   "url": "https://en.wikipedia.org/wiki/Recurrent_neural_network"
+  },
+  {
+   "title": "Recurrent Neural Networks and Long Short-Term Memory Networks: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2304.11461"
+  },
+  {
+   "title": "A Gentle Tutorial of Recurrent Neural Network with Error Backpropagation",
+   "url": "https://arxiv.org/abs/1610.02583"
+  },
+  {
+   "title": "A Survey of Recursive and Recurrent Neural Networks",
+   "url": "https://arxiv.org/abs/2510.17867"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Recurrent neural network\" (revision 1383645247), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Recurrent_neural_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

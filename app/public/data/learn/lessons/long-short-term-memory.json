@@ -1,0 +1,103 @@
+{
+ "id": "long-short-term-memory",
+ "title": "Long short-term memory",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T04:01:00+00:00",
+ "tldr": "Long short-term memory (LSTM) is a type of recurrent neural network (RNN) aimed at mitigating the vanishing gradient problem commonly encountered by traditional RNNs. Its relative insensitivity to gap length is its advantage over other RNNs, hidden Markov models, and other sequence learning methods.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It aims to provide a short-term memory for RNN that can last thousands of timesteps (thus \"*long* short-term memory\"). The name is made in analogy with long-term memory and short-term memory and their relationship, studied by cognitive psychologists since the early 20th century. An LSTM unit is typically composed of a cell and three gates: a forget gate, an input gate and an output gate. The cell remembers values over arbitrary time intervals, and the gates regulate the flow of information into and out of the cell. Forget gates decide what information to discard from the previous state, by mapping the previous state and the current input to a value between 0 and 1. A (rounded) value of 1 signifies retention of the information, and a value of 0 represents discarding.\n\n### Motivation\n\nIn theory, classic RNNs can keep track of arbitrary long-term dependencies in the input sequences. The problem with classic RNNs is computational (or practical) in nature: when training a classic RNN using back-propagation, the long-term gradients which are back-propagated can \"vanish\", meaning they can tend to zero due to very small numbers creeping into the computations, causing the model to effectively stop learning. RNNs using LSTM units partially solve the vanishing gradient problem, because LSTM units allow gradients to also flow with little to no attenuation. However, LSTM networks can still suffer from the exploding gradient problem.\n\nThe intuition behind the LSTM architecture is to create an additional module in a neural network that learns when to remember and when to forget pertinent information.\n\n### Variants\n\nIn the equations below, the lowercase variables represent vectors. Matrices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>q</mi></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mi>q</mi></mrow></msub></mstyle></mrow></math> contain, respectively, the weights of the input and recurrent connections, where the subscript <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow></mrow><mrow><mi>q</mi></mrow></msub></mstyle></mrow></math> can either be the input gate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>, output gate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>o</mi></mstyle></mrow></math>, the forget gate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> or the memory cell <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi></mstyle></mrow></math>, depending on the activation being calculated. In this section, we are thus using a \"vector notation\". So, for example, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mi>h</mi></mrow></msup></mstyle></mrow></math> is not just one unit of one LSTM cell, but contains <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math> LSTM cell's units.\n\nLSTM with a forget gate (crucial). The compact forms of the equations for the forward pass of an LSTM cell with a forget gate are:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>f</mi><mrow><mi>t</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mi>σ</mi><mrow><mi>g</mi></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>f</mi></mrow></msub><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>U</mi><mrow><mi>f</mi></mrow></msub><msub><mi>h</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>b</mi><mrow><mi>f</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><msub><mi>i</mi><mrow><mi>t</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mi>σ</mi><mrow><mi>g</mi></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>i</mi></mrow></msub><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>U</mi><mrow><mi>i</mi></mrow></msub><msub><mi>h</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>b</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mi>σ</mi><mrow><mi>g</mi></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>o</mi></mrow></msub><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>U</mi><mrow><mi>o</mi></mrow></msub><msub><mi>h</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>b</mi><mrow><mi>o</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><msub><mover><mi>c</mi><mo>~</mo></mover><mrow><mi>t</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mi>σ</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>c</mi></mrow></msub><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>U</mi><mrow><mi>c</mi></mrow></msub><msub><mi>h</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>b</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><msub><mi>c</mi><mrow><mi>t</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mi>f</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">⊙</mo><msub><mi>c</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>i</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">⊙</mo><msub><mover><mi>c</mi><mo>~</mo></mover><mrow><mi>t</mi></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>h</mi><mrow><mi>t</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">⊙</mo><msub><mi>σ</mi><mrow><mi>h</mi></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>c</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nwhere the initial values are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math> and the operator <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⊙</mo></mstyle></mrow></math> denotes the Hadamard product (element-wise product).\n\n### Training\n\nAn RNN using LSTM units can be trained in a supervised fashion on a set of training sequences, using an optimization algorithm like gradient descent combined with backpropagation through time to compute the gradients needed during the optimization process, in order to change each weight of the LSTM network in proportion to the derivative of the error (at the output layer of the LSTM network) with respect to corresponding weight.\n\nA problem with using gradient descent for standard RNNs is that error gradients vanish exponentially quickly with the size of the time lag between important events. This is due to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo>lim</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">→</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow></munder><msup><mi>W</mi><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math> if the spectral radius of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>W</mi></mstyle></mrow></math> is smaller than 1.\n\nHowever, with LSTM units, when error values are back-propagated from the output layer, the error remains in the LSTM unit's cell.",
+ "history": "Development. Aspects of LSTM were anticipated by \"focused back-propagation\", cited by the LSTM paper.\n\nSepp Hochreiter's 1991 German diploma thesis analyzed the vanishing gradient problem and developed principles of the method. His supervisor, Jürgen Schmidhuber, considered the thesis highly significant.\n\nAn early version of LSTM was published in 1995 in a technical report by Sepp Hochreiter and Jürgen Schmidhuber, then published in the NIPS 1996 conference.\n\nThe most commonly used reference point for LSTM was published in 1997 in the journal Neural Computation. By introducing Constant Error Carousel (CEC) units, LSTM deals with the vanishing gradient problem. The initial version of LSTM block included cells, input and output gates.",
+ "researcher_talk": null,
+ "real_world": "Applications of LSTM include:\n\n2015: Google started using an LSTM trained by CTC for speech recognition on Google Voice. According to the official blog post, the new model cut transcription errors by 49%.\n\n2016: Google started using an LSTM to suggest messages in the Allo conversation app. In the same year, Google released the Google Neural Machine Translation system for Google Translate which used LSTMs to reduce translation errors by 60%.\n\nApple announced in its Worldwide Developers Conference that it would start using the LSTM for quicktype in the iPhone and for Siri.\n\nAmazon released Polly, which generates the voices behind Alexa, using a bidirectional LSTM for the text-to-speech technology.\n\n2017: Facebook performed some 4.5 billion automatic translations every day using long short-term memory networks.",
+ "connections": [
+  "Recurrent neural network",
+  "Convolutional neural network",
+  "Graph neural network",
+  "Neural network (machine learning)",
+  "Residual neural network"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Long short-term memory?",
+   "back": "Long short-term memory (LSTM) is a type of recurrent neural network (RNN) aimed at mitigating the vanishing gradient problem commonly encountered by traditional RNNs. Its relative insensitivity to gap length is its advantage over other RNNs, hidden Markov models, and other sequence learning methods."
+  }
+ ],
+ "figure": {
+  "file": "NN_LSTM-Cell_v2.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/NN_LSTM-Cell_v2.svg/960px-NN_LSTM-Cell_v2.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:NN_LSTM-Cell_v2.svg",
+  "description": "Precise visual depiction of a LSTM Cell.",
+  "author": "Leouscin",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Recurrent Neural Networks and Long Short-Term Memory Networks: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2304.11461",
+   "summary": "This is a tutorial paper on Recurrent Neural Network (RNN), Long Short-Term Memory Network (LSTM), and their variants. We start with a dynamical system and backpropagation through time for RNN. Then, we discuss the problems of gradient vanishing and explosion in long-term dependencies. We explain close-to-identity weight matrix, long delays, leaky units, and echo state networks for solving this problem. Then, we introduce LSTM gates and cells, history and variants of LSTM, and Gated Recurrent Units (GRU). Finally, we introduce bidirectional RNN, bidirectional LSTM, and the Embeddings from Language Model (ELMo) network, for processing a sequence in both directions.",
+   "published": "2023-04-22",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Understanding LSTM -- a tutorial into Long Short-Term Memory Recurrent Neural Networks",
+   "url": "https://arxiv.org/abs/1909.09586",
+   "summary": "Long Short-Term Memory Recurrent Neural Networks (LSTM-RNN) are one of the most powerful dynamic classifiers publicly known. The network itself and the related learning algorithms are reasonably well documented to get an idea how it works. This paper will shed more light into understanding how LSTM-RNNs evolved and why they work impressively well, focusing on the early, ground-breaking publications. We significantly improved documentation and fixed a number of errors and inconsistencies that accumulated in previous publications. To support understanding we as well revised and unified the notation used.",
+   "published": "2019-09-12",
+   "authors": [
+    "Ralf C. Staudemeyer",
+    "Eric Rothstein Morris"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "French Word Recognition through a Quick Survey on Recurrent Neural Networks Using Long-Short Term Memory RNN-LSTM",
+   "url": "https://arxiv.org/abs/1804.03683",
+   "summary": "Optical character recognition (OCR) is a fundamental problem in computer vision. Research studies have shown significant progress in classifying printed characters using deep learning-based methods and topologies. Among current algorithms, recurrent neural networks with long-short term memory blocks called RNN-LSTM have provided the highest performance in terms of accuracy rate. Using the top 5,000 French words collected from the internet including all signs and accents, RNN-LSTM models were trained and tested for several cases. Six fonts were used to generate OCR samples and an additional dataset that included all samples from these six fonts was prepared for training and testing purposes.…",
+   "published": "2018-04-10",
+   "authors": [
+    "Saman Sarraf"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Long short-term memory",
+   "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+  },
+  {
+   "title": "Wikimedia Commons: NN_LSTM-Cell_v2.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:NN_LSTM-Cell_v2.svg"
+  },
+  {
+   "title": "Recurrent Neural Networks and Long Short-Term Memory Networks: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2304.11461"
+  },
+  {
+   "title": "Understanding LSTM -- a tutorial into Long Short-Term Memory Recurrent Neural Networks",
+   "url": "https://arxiv.org/abs/1909.09586"
+  },
+  {
+   "title": "French Word Recognition through a Quick Survey on Recurrent Neural Networks Using Long-Short Term Memory RNN-LSTM",
+   "url": "https://arxiv.org/abs/1804.03683"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Long short-term memory\" (revision 1388451588), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Long_short-term_memory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

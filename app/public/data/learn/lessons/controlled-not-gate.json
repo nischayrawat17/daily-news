@@ -1,0 +1,104 @@
+{
+ "id": "controlled-not-gate",
+ "title": "Controlled NOT gate",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T04:00:01+00:00",
+ "tldr": "In computer science, the controlled NOT gate (also C-NOT or CNOT), controlled-*X* gate, controlled-bit-flip gate, Feynman gate or controlled Pauli-X is a quantum logic gate that is an essential component in the construction of a gate-based quantum computer. It can be used to entangle and disentangle Bell states.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Any quantum circuit can be simulated to an arbitrary degree of accuracy using a combination of CNOT gates and single qubit rotations. The gate is sometimes named after Richard Feynman who developed an early notation for quantum gate diagrams in 1986. The CNOT can be expressed in the Pauli basis as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>CNOT</mtext></mrow><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mi>I</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><msub><mi>I</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>i</mi><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mi>I</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><msub><mi>I</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nBeing both unitary and Hermitian, CNOT has the property <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>θ</mi><mi>U</mi></mrow></mrow></msup><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>cos</mi><mo>⁡</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi>I</mi><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mi>sin</mi><mo>⁡</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mi>U</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mi>I</mi><mo stretchy=\"false\">−</mo><mi>U</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>i</mi><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mi>I</mi><mo stretchy=\"false\">−</mo><mi>U</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mstyle></mrow></math>, and is involutory. The CNOT gate can be further decomposed as products of rotation operator gates and exactly one two qubit interaction gate, for example\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>CNOT</mtext></mrow><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>i</mi><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac></mrow></mrow></mrow></msup><msub><mi>R</mi><mrow><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mo stretchy=\"false\">)</mo><msub><mi>R</mi><mrow><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mo stretchy=\"false\">)</mo><msub><mi>R</mi><mrow><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mo stretchy=\"false\">)</mo><msub><mi>R</mi><mrow><mrow><mi>x</mi><mi>x</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mo stretchy=\"false\">)</mo><msub><mi>R</mi><mrow><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nIn general, any single qubit unitary gate can be expressed as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>H</mi></mrow></mrow></msup></mstyle></mrow></math>, where *H* is a Hermitian matrix, and then the controlled *U* is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mi>U</mi><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mi>I</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi>H</mi><mrow><mn>2</mn></mrow></msub></mrow></mrow></msup></mstyle></mrow></math>. The CNOT gate is also used in classical reversible computing.\n\n### Operation\n\nThe CNOT gate operates on a quantum register consisting of 2 qubits. The CNOT gate flips the second qubit (the target qubit) if and only if the first qubit (the control qubit) is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>.\n\nIf <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math> are the only allowed input values for both qubits, then the TARGET output of the CNOT gate corresponds to the result of a classical XOR gate. Fixing CONTROL as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, the TARGET output of the CNOT gate yields the result of a classical NOT gate.\n\nMore generally, the inputs are allowed to be a linear superposition of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>. The CNOT gate transforms the quantum state:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo stretchy=\"false\">|</mo><mn>00</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>b</mi><mo stretchy=\"false\">|</mo><mn>01</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>c</mi><mo stretchy=\"false\">|</mo><mn>10</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>d</mi><mo stretchy=\"false\">|</mo><mn>11</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>\n\ninto:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo stretchy=\"false\">|</mo><mn>00</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>b</mi><mo stretchy=\"false\">|</mo><mn>01</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>c</mi><mo stretchy=\"false\">|</mo><mn>11</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>d</mi><mo stretchy=\"false\">|</mo><mn>10</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>\n\nThe action of the CNOT gate can be represented by the matrix (permutation matrix form):\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">CNOT</mi><mo>⁡</mo><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe first experimental realization of a CNOT gate was accomplished in 1995.\n\n### Behaviour in the Hadamard transformed basis\n\nWhen viewed only in the computational basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, the behaviour of the CNOT appears to be like the equivalent classical gate. However, the simplicity of labelling one qubit the *control* and the other the *target* does not reflect the complexity of what happens for most input values of both qubits.\n\nInsight can be gained by expressing the CNOT gate with respect to a Hadamard transformed basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>. The Hadamard transformed basis of a one-qubit register is given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo>,</mo><mspace width=\"2em\"></mspace><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nand the corresponding basis of a 2-qubit register is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>00</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>01</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>10</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>11</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>,\n\netc. Viewing CNOT in this basis, the state of the second qubit remains unchanged, and the state of the first qubit is flipped, according to the state of the second bit.\n\n### Constructing a Bell state\n\nA common application of the CNOT gate is to maximally entangle two qubits into the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msup><mi mathvariant=\"normal\">Φ</mi><mrow><mo stretchy=\"false\">+</mo></mrow></msup><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> Bell state; this forms part of the setup of the superdense coding, quantum teleportation, and entangled quantum cryptography algorithms.\n\nTo construct <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msup><mi mathvariant=\"normal\">Φ</mi><mrow><mo stretchy=\"false\">+</mo></mrow></msup><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, the inputs A (control) and B (target) to the CNOT gate are\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><msub><mo stretchy=\"false\">)</mo><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math>.\n\nAfter applying CNOT, the resulting Bell state <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>00</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>11</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> has the property that the individual qubits can be measured using any basis and will always present a 50/50 chance of resolving to each state. In effect, the individual qubits are in an undefined state. The correlation between the two qubits is the complete description of the state of the two qubits; if we both choose the same basis to measure both qubits and compare notes, the measurements will perfectly correlate.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum logic gate",
+  "Trapped-ion quantum computer",
+  "Quantum circuit",
+  "Qubit",
+  "Bell state"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Controlled NOT gate?",
+   "back": "In computer science, the controlled NOT gate (also C-NOT or CNOT), controlled-*X* gate, controlled-bit-flip gate, Feynman gate or controlled Pauli-X is a quantum logic gate that is an essential component in the construction of a gate-based quantum computer. It can be used to entangle and disentangle Bell states."
+  }
+ ],
+ "figure": {
+  "file": "Cnot-compared-to-xor.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cnot-compared-to-xor.svg/960px-Cnot-compared-to-xor.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cnot-compared-to-xor.svg",
+  "description": "Diagram comparing CNOT gate (on left) and XOR gate (on right).",
+  "author": "George.ad.Stamatiou",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Universal quantum Controlled-NOT gate",
+   "url": "https://arxiv.org/abs/0908.2867",
+   "summary": "An investigation of an optimal universal unitary Controlled-NOT gate that performs a specific operation on two unknown states of qubits taken from a great circle of the Bloch sphere is presented. The deep analogy between the optimal universal C-NOT gate and the `equatorial' quantum cloning machine (QCM) is shown. In addition, possible applications of the universal C-NOT gate are briefly discussed.",
+   "published": "2009-08-20",
+   "authors": [
+    "Michael Siomau",
+    "Stephan Fritzsche"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Remote controlled-NOT gate of d-dimension",
+   "url": "https://arxiv.org/abs/0711.3714",
+   "summary": "Single qubit rotation gate and the controlled-NOT (CNOT) gate constitute a complete set of gates for universal quantum computation. In general the CNOT gate are only for two nearby qubits. For two qubits which are remote from each other, we need a series of swap gates to transfer these two qubits to the nearest neighboring sites, and then after the CNOT gate we should transfer them to their original sites again. However, a series of swap gates are resource for quantum information processing. One economy way which does not consume so much resource is to implement CNOT gate remotely. The remote CNOT gate is to implement the CNOT gate for two remotely separated qubits with the help of one…",
+   "published": "2007-11-23",
+   "authors": [
+    "Gui-Fang Dang",
+    "Heng Fan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Destructive Controlled-Phase Gate Using Linear Optics",
+   "url": "https://arxiv.org/abs/2103.03711",
+   "summary": "Knill, Laflamme, and Milburn [Nature 409, 46 (2001)] showed that linear optics techniques could be used to implement a nonlinear sign gate. They also showed that two of their nonlinear sign gates could be combined to implement a controlled-phase gate, which has a number of practical applications. Here we describe an alternative implementation of a controlled-phase gate that only requires the use of a single nonlinear sign gate. This gives a much higher average probability of success when the required ancilla photons are generated using heralding techniques. This implementation of a controlled-phase gate destroys the control qubit, which is acceptable in a number of applications where the…",
+   "published": "2021-03-05",
+   "authors": [
+    "S. U. Shringarpure",
+    "J. D. Franson"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Controlled NOT gate",
+   "url": "https://en.wikipedia.org/wiki/Controlled_NOT_gate"
+  },
+  {
+   "title": "Wikimedia Commons: Cnot-compared-to-xor.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cnot-compared-to-xor.svg"
+  },
+  {
+   "title": "Universal quantum Controlled-NOT gate",
+   "url": "https://arxiv.org/abs/0908.2867"
+  },
+  {
+   "title": "Remote controlled-NOT gate of d-dimension",
+   "url": "https://arxiv.org/abs/0711.3714"
+  },
+  {
+   "title": "Destructive Controlled-Phase Gate Using Linear Optics",
+   "url": "https://arxiv.org/abs/2103.03711"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Controlled NOT gate\" (revision 1357848270), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Controlled_NOT_gate",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

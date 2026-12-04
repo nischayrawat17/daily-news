@@ -1,0 +1,95 @@
+{
+ "id": "rule-based-system",
+ "title": "Rule-based system",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-04T04:01:14+00:00",
+ "tldr": "In computer science, a rule-based system is a computer system in which domain-specific knowledge is represented in the form of rules and general-purpose reasoning is used to solve problems in the domain. Two different kinds of rule-based systems emerged within the field of artificial intelligence in the 1970s:\n\n- Production systems, which use *if-then rules* to derive *actions* from *conditions*.\n- Logic programming systems, which use *conclusion if conditions rules* to derive *conclusions* from *conditions*.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The differences and relationships between these two kinds of rule-based system has been a major source of misunderstanding and confusion. Both kinds of rule-based systems use either forward or backward chaining, in contrast with imperative programs, which execute commands listed sequentially. However, logic programming systems have a logical interpretation, whereas production systems do not.\n\n### Production system rules\n\nA classic example of a production rule-based system is the domain-specific expert system that uses rules to make deductions or choices. For example, an expert system might help a doctor choose the correct diagnosis based on a cluster of symptoms, or select tactical moves to play a game.\n\nRule-based systems can be used to perform lexical analysis to compile or interpret computer programs, or in natural language processing.\n\nRule-based programming attempts to derive execution instructions from a starting set of data and rules. This is a more indirect method than that employed by an imperative programming language, which lists execution steps sequentially.\n\nConstruction. A typical rule-based system has four basic components:\n\n- A list of rules or rule base, which is a specific type of knowledge base.\n\n### Logic programming rules\n\nThe logic programming family of computer systems includes the programming language Prolog, the database language Datalog and the knowledge representation and problem-solving language Answer Set Programming (ASP). In all of these languages, rules are written in the form of *clauses*:\n\nA :- B1, ..., Bn.\n\nand are read as declarative sentences in logical form:\n\nA if B1 and ... and Bn.\n\nIn the simplest case of Horn clauses (or \"definite\" clauses), which are a subset of first-order logic, all of the A, B1, ..., Bn are atomic formulae.\n\nAlthough Horn clause logic programs are Turing complete, for many practical applications, it is useful to extend Horn clause programs by allowing negative conditions, implemented by negation as failure.\n\n### Differences and relationships between production rules and logic programming rules\n\nThe most obvious difference between the two kinds of systems is that production rules are typically written in the forward direction, *if A then B*, and logic programming rules are typically written in the backward direction, *B if A*. In the case of logic programming rules, this difference is superficial and purely syntactic. It does not affect the semantics of the rules. Nor does it affect whether the rules are used to reason backwards, Prolog style, to reduce the goal *B* to the subgoals *A*, or whether they are used, Datalog style, to derive *B* from *A*.\n\nIn the case of production rules, the forward direction of the syntax reflects the stimulus-response character of most production rules, with the stimulus *A* coming before the response *B*.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Applications of artificial intelligence",
+  "Regulation of artificial intelligence",
+  "Artificial intelligence",
+  "Explainable artificial intelligence",
+  "Open-source artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Rule-based system?",
+   "back": "In computer science, a rule-based system is a computer system in which domain-specific knowledge is represented in the form of rules and general-purpose reasoning is used to solve problems in the domain. Two different kinds of rule-based systems emerged within the field of artificial intelligence in the 1970s:\n\n- Production systems, which use *if-then rules* to derive *actions* from *conditions*.\n- Logic programming systems, which use *conclusion if conditions rules* to derive *conclusions* from *conditions*."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Literature Review of the Recent Trends and Applications in various Fuzzy Rule based systems",
+   "url": "https://arxiv.org/abs/2209.07175",
+   "summary": "Fuzzy rule based systems (FRBSs) is a rule-based system which uses linguistic fuzzy variables as antecedents and consequent to represent human understandable knowledge. They have been applied to various applications and areas throughout the soft computing literature. However, FRBSs suffers from many drawbacks such as uncertainty representation, high number of rules, interpretability loss, high computational time for learning etc. To overcome these issues with FRBSs, there exists many extensions of FRBSs. This paper presents an overview and literature review of recent trends on various types and prominent areas of fuzzy systems (FRBSs) namely genetic fuzzy system (GFS), hierarchical fuzzy…",
+   "published": "2022-09-15",
+   "authors": [
+    "Ayush K. Varshney",
+    "Vicenç Torra"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A generic rule-based system for clinical trial patient selection",
+   "url": "https://arxiv.org/abs/1907.06860",
+   "summary": "The n2c2 2018 Challenge task 1 aimed to identify patients who meet lists of heterogeneous inclusion/exclusion criteria for a hypothetical clinical trial. We demonstrate a generic rule-based natural language pipeline can support this task with decent performance (the average F1 score on the test set is 0.89, ranked the 8th out of 45 teams ).",
+   "published": "2019-07-16",
+   "authors": [
+    "Jianlin Shi",
+    "Kevin Graves",
+    "John F. Hurdle"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Uncertainty in Quantum Rule-Based Systems",
+   "url": "https://arxiv.org/abs/1811.02782",
+   "summary": "This article deals with the problem of the uncertainty in rule-based systems (RBS), but from the perspective of quantum computing (QC). In this work we first remember the characteristics of Quantum Rule-Based Systems (QRBS), a concept defined in a previous article by one of the authors of this paper, and we introduce the problem of quantum uncertainty. We assume that the subjective uncertainty that affects the facts of classical RBSs can be treated as a direct consequence of the probabilistic nature of quantum mechanics (QM), and we also assume that the uncertainty associated with a given hypothesis is a consequence of the propagation of the imprecision through the inferential circuits of…",
+   "published": "2018-11-07",
+   "authors": [
+    "Vicente Moret-Bonillo",
+    "Isaac Fernández-Varela",
+    "Diego Alvarez-Estevez"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Rule-based system",
+   "url": "https://en.wikipedia.org/wiki/Rule-based_system"
+  },
+  {
+   "title": "Literature Review of the Recent Trends and Applications in various Fuzzy Rule based systems",
+   "url": "https://arxiv.org/abs/2209.07175"
+  },
+  {
+   "title": "A generic rule-based system for clinical trial patient selection",
+   "url": "https://arxiv.org/abs/1907.06860"
+  },
+  {
+   "title": "Uncertainty in Quantum Rule-Based Systems",
+   "url": "https://arxiv.org/abs/1811.02782"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Rule-based system\" (revision 1383608989), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Rule-based_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

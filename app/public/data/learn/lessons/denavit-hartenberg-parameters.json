@@ -1,0 +1,104 @@
+{
+ "id": "denavit-hartenberg-parameters",
+ "title": "Denavit–Hartenberg parameters",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T04:00:31+00:00",
+ "tldr": "In mechatronics engineering, the Denavit–Hartenberg parameters (also called DH parameters) are the four parameters associated with the DH convention for attaching reference frames to the links of a spatial kinematic chain, or robot manipulator. Jacques Denavit and Richard Hartenberg introduced this convention in 1955 in order to standardize the coordinate frames for spatial linkages.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Richard Paul demonstrated its value for the kinematic analysis of robotic systems in 1981. While many conventions for attaching reference frames have been developed, the Denavit–Hartenberg convention remains a popular approach.\n\n### Denavit–Hartenberg convention\n\nA commonly used convention for selecting frames of reference in robotics applications is the Denavit and Hartenberg (D–H) convention which was introduced by Jacques Denavit and Richard S. Hartenberg. In this convention, coordinate frames are attached to the joints between two links such that one transformation is associated with the joint [*Z* ], and the second is associated with the link [*X* ]. The coordinate transformations along a serial robot consisting of n links form the kinematics equations of the robot:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>T</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">…</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">]</mo><mspace width=\"-0.167em\"></mspace></mstyle></mrow></math>\n\nwhere [*T* ] is the transformation that characterizes the location and orientation of the end-link.\n\n### Denavit–Hartenberg matrix\n\nIt is common to separate a screw displacement into product of a pure translation along a line and a pure rotation about the line, so that\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><msub><mi mathvariant=\"normal\">Trans</mi><mrow><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>d</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi mathvariant=\"normal\">Rot</mi><mrow><msub><mi>Z</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>θ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nand\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><msub><mi mathvariant=\"normal\">Trans</mi><mrow><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>r</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi mathvariant=\"normal\">Rot</mi><mrow><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>α</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nUsing this notation, each link can be described by a coordinate transformation from the concurrent coordinate system to the previous coordinate system.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi></mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><msub><mi>T</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">]</mo></mstyle></mrow></math>\n\nNote that this is the product of two screw displacements.\n\n### Kinematics\n\nFurther matrices can be defined to represent velocity and acceleration of bodies. The velocity of body <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> with respect to body <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> can be represented in frame <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> by the matrix\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable displaystyle=\"true\"><mtr><mtd><mn>0</mn></mtd><mtd><mo stretchy=\"false\">−</mo><msub><mi>ω</mi><mrow><mi>z</mi></mrow></msub></mtd><mtd><msub><mi>ω</mi><mrow><mi>y</mi></mrow></msub></mtd><mtd><msub><mi>v</mi><mrow><mi>x</mi></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>ω</mi><mrow><mi>z</mi></mrow></msub></mtd><mtd><mn>0</mn></mtd><mtd><mo stretchy=\"false\">−</mo><msub><mi>ω</mi><mrow><mi>x</mi></mrow></msub></mtd><mtd><msub><mi>v</mi><mrow><mi>y</mi></mrow></msub></mtd></mtr><mtr><mtd><mo stretchy=\"false\">−</mo><msub><mi>ω</mi><mrow><mi>y</mi></mrow></msub></mtd><mtd><msub><mi>ω</mi><mrow><mi>x</mi></mrow></msub></mtd><mtd><mn>0</mn></mtd><mtd><msub><mi>v</mi><mrow><mi>z</mi></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo>]</mo></mrow></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ω</mi></mstyle></mrow></math> is the angular velocity of body <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> with respect to body <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> and all the components are expressed in frame <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math>; <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi></mstyle></mrow></math> is the velocity of one point of body <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> with respect to body <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> (the pole). The pole is the point of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> passing through the origin of frame <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The Denavit and Hartenberg notation gives a standard (distal) methodology to write the kinematic equations of a manipulator. This is especially useful for serial manipulators where a matrix is used to represent the pose (position and orientation) of one body with respect to another.\n\nThe position of body <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> with respect to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math> may be represented by a position matrix indicated with the symbol <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math> or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mo mathvariant=\"normal\" stretchy=\"false\"></mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><msub><mi>T</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo>,</mo><mi>n</mi></mrow></mrow></msub></mstyle></mrow></math>\n\nThis matrix is also used to transform a point from frame <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo>,</mo><mi>n</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>R</mi><mrow><mrow><mi>x</mi><mi>x</mi></mrow></mrow></msub></mtd><mtd><msub><mi>R</mi><mrow><mrow><mi>x</mi><mi>y</mi></mrow></mrow></msub></mtd><mtd><msub><mi>R</mi><mrow><mrow><mi>x</mi><mi>z</mi></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mi>x</mi></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>R</mi><mrow><mrow><mi>y</mi><mi>x</mi></mrow></mrow></msub></mtd><mtd><msub><mi>R</mi><mrow><mrow><mi>y</mi><mi>y</mi></mrow></mrow></msub></mtd><mtd><msub><mi>R</mi><mrow><mrow><mi>y</mi><mi>z</mi></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mi>y</mi></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>R</mi><mrow><mrow><mi>z</mi><mi>x</mi></mrow></mrow></msub></mtd><mtd><msub><mi>R</mi><mrow><mrow><mi>z</mi><mi>y</mi></mrow></mrow></msub></mtd><mtd><msub><mi>R</mi><mrow><mrow><mi>z</mi><mi>z</mi></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mi>z</mi></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr></mtable><mo>]</mo></mrow></mstyle></mrow></math>\n\nWhere the upper left <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>3</mn><mo stretchy=\"false\">×</mo><mn>3</mn></mstyle></mrow></math> submatrix of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> represents the relative orientation of the two bodies, and the upper right <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>3</mn><mo stretchy=\"false\">×</mo><mn>1</mn></mstyle></mrow></math> represents their relative position or more specifically the body position in frame *n* − 1 represented with element of frame *n*.",
+ "connections": [
+  "Kinematic chain",
+  "Robotics",
+  "Forward kinematics",
+  "Inverse kinematics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Denavit–Hartenberg parameters?",
+   "back": "In mechatronics engineering, the Denavit–Hartenberg parameters (also called DH parameters) are the four parameters associated with the DH convention for attaching reference frames to the links of a spatial kinematic chain, or robot manipulator. Jacques Denavit and Richard Hartenberg introduced this convention in 1955 in order to standardize the coordinate frames for spatial linkages."
+  }
+ ],
+ "figure": {
+  "file": "Sample_Denavit-Hartenberg_Diagram.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sample_Denavit-Hartenberg_Diagram.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Sample_Denavit-Hartenberg_Diagram.png",
+  "description": "Illustrates the transformation parameters of a pair of reference frames laid out according to Denavit-Hartenberg convention",
+  "author": "Ethan Tira-Thompson",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "A Technique for Deriving Equational Conditions on the Denavit-Hartenberg Parameters of 6R Linkages that are Necessary for Movability",
+   "url": "https://arxiv.org/abs/1402.5761",
+   "summary": "A closed 6R linkage is generically rigid. Special cases may be mobile. Many families of mobile 6R linkages have been characterised in terms of the invariant Denavit-Hartenberg parameters of the linkage. In other words, many sufficient conditions for mobility are known. In this paper we give, for the first time, equational conditions on the invariant Denavit-Hartenberg parameters that are necessary for mobility. The method is based on the theory of bonds. We illustrate the method by deriving the equational conditions for various well-known linkages (Bricard's line symmetric linkage, Hooke's linkage, Dietmaier's linkage, and recent a generalization of Bricard's orthogonal linkage), starting…",
+   "published": "2014-02-24",
+   "authors": [
+    "Zijia Li",
+    "Josef Schicho"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Development of Direct Kinematics and Workspace Representation for Smokie Robot Manipulator & the Barret WAM",
+   "url": "https://arxiv.org/abs/1707.04820",
+   "summary": "This paper discusses modelling two 6 DOF arm robots. The first step of modelling a robot is establishing its Denavit-Hartenberg parameters. It requires assigning proper coordinates for each link and finding their exact dimensions. In this project we will develop the direct kinematics and workspace representations for two manipulators: the Smokie Robot and the Barrett WAM. After finding the D-H parameters and creating Transformation Matrices,MATLAB programming is used to represent their workspaces.",
+   "published": "2017-07-16",
+   "authors": [
+    "Reza Yazdanpanah Abdolmalaki"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "An Automated Conversion Between Selected Robot Kinematic Representations",
+   "url": "https://arxiv.org/abs/2204.02629",
+   "summary": "This paper presents a methodology that forms an automated tool for robot kinematic representation conversion, called the RobKin Interpreter. It is a set of analytical algorithms that apply basic linear algebra tools that can analyze an input serial robot representation, express the joints globally in matrix form, and map to other representations such as standard Denavit-Hartenberg parameters, Roll-Pitch-Yaw angles with translational displacement, and Product of Exponentials with a possibility to generate a URDF (Universal Robot Description Format) file from any of them. It works for revolute and prismatic joints and can interpret even arbitrary kinematic structures that do not have…",
+   "published": "2022-04-06",
+   "authors": [
+    "Daniel Huczala",
+    "Tomáš Kot",
+    "Jakub Mlotek",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Denavit–Hartenberg parameters",
+   "url": "https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters"
+  },
+  {
+   "title": "Wikimedia Commons: Sample_Denavit-Hartenberg_Diagram.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Sample_Denavit-Hartenberg_Diagram.png"
+  },
+  {
+   "title": "A Technique for Deriving Equational Conditions on the Denavit-Hartenberg Parameters of 6R Linkages that are Necessary for Movability",
+   "url": "https://arxiv.org/abs/1402.5761"
+  },
+  {
+   "title": "Development of Direct Kinematics and Workspace Representation for Smokie Robot Manipulator & the Barret WAM",
+   "url": "https://arxiv.org/abs/1707.04820"
+  },
+  {
+   "title": "An Automated Conversion Between Selected Robot Kinematic Representations",
+   "url": "https://arxiv.org/abs/2204.02629"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Denavit–Hartenberg parameters\" (revision 1380662527), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

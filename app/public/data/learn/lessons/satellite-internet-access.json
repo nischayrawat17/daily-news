@@ -1,0 +1,93 @@
+{
+ "id": "satellite-internet-access",
+ "title": "Satellite internet access",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-04T04:00:18+00:00",
+ "tldr": "Satellite internet access is internet access provided through communication satellites; if it can sustain high speeds, it is termed satellite broadband. Modern consumer grade satellite internet service is typically provided to individual users through geostationary satellites that can offer relatively high data speeds, with newer satellites using the Ku band to achieve downstream data speeds up to 506 Mbit/s. In addition, new satellite internet constellations are being developed in low-earth orbit to enable low-latency internet access from space.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Companies and market\n\nUnited States. As of 2024, companies providing home internet service in the United States via satellite included ViaSat, through its Exede brand, EchoStar, through subsidiary HughesNet, Starlink, and Amazon Leo. Operators of non-geostationary satellite internet constellations must demonstrate compliance with equivalent power flux density (EPFD) limits established by the International Telecommunication Union (ITU).\n\nEuropean Union. The EU plans to commence the IRIS² project in the 2020s.\n\nChina. As of 2023, China is in the process of developing its own, state-owned, satellite internet constellation, run by Chinasat.\n\nIndia. As of 2023, India’s main offerings in the space were Oneweb and JioSpaceFiber, with the country considering licenses for Starlink and Project Kuiper.\n\n### Function\n\nSatellite internet generally relies on three primary components: a satellite – historically in geostationary orbit (or GEO) but now increasingly in Low Earth orbit (LEO) or Medium Earth orbit MEO) – a number of ground stations known as gateways that relay Internet data to and from the satellite via radio waves (microwave), and further ground stations to serve each subscriber, with a small antenna and transceiver. Other components of a satellite Internet system include a modem at the user end which links the user's network with the transceiver, and a centralized network operations centre (NOC) for monitoring the entire system.\n\n### Challenges and limitations\n\nSignal latency. Latency (commonly referred to as \"ping time\") is the delay between requesting data and the receipt of a response, or in the case of one-way communication, between the actual moment of a signal's broadcast and the time it is received at its destination.\n\nA radio signal takes about 120 milliseconds to reach a geostationary satellite and then 120 milliseconds to reach the ground station, so nearly 1/4 of a second overall. Typically, during perfect conditions, the physics involved in satellite communications account for approximately 550 milliseconds of latency round-trip time.\n\nThe longer latency is the primary difference between a standard terrestrial-based network and a geostationary satellite-based network.",
+ "history": "Following the launch of the first satellite, Sputnik 1, by the Soviet Union in October 1957, the US successfully launched the Explorer 1 satellite in 1958. The first commercial communications satellite was Telstar 1, built by Bell Labs and launched in July 1962.\n\nThe idea of a geosynchronous satellite – one that could orbit the Earth above the equator and remain fixed by following the Earth's rotation – was first proposed by Herman Potočnik in 1928 and popularised by the science fiction author Arthur C. Clarke in a paper in *Wireless World* in 1945. The first satellite to successfully reach geostationary orbit was Syncom3, built by Hughes Aircraft for NASA and launched on August 19, 1963.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Communications satellite",
+  "Bandwidth (signal processing)",
+  "Information Age"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Satellite internet access?",
+   "back": "Satellite internet access is internet access provided through communication satellites; if it can sustain high speeds, it is termed satellite broadband. Modern consumer grade satellite internet service is typically provided to individual users through geostationary satellites that can offer relatively high data speeds, with newer satellites using the Ku band to achieve downstream data speeds up to 506 Mbit/s. In addition, new satellite internet constellations are being developed in low-earth orbit to enable low-latency internet access from space."
+  }
+ ],
+ "figure": {
+  "file": "WildBlueDish.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/56/WildBlueDish.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:WildBlueDish.jpg",
+  "description": "",
+  "author": "Unknown",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "MedBuild AI: An Agent-Based Hybrid Intelligence Framework for Reshaping Agency in Healthcare Infrastructure Planning through Generative Design for Medical Architecture",
+   "url": "https://arxiv.org/abs/2511.11587",
+   "summary": "Globally, disparities in healthcare infrastructure remain stark, leaving countless communities without access to even basic services. Traditional infrastructure planning is often slow and inaccessible, and although many architects are actively delivering humanitarian and aid-driven hospital projects worldwide, these vital efforts still fall far short of the sheer scale and urgency of demand. This paper introduces MedBuild AI, a hybrid-intelligence framework that integrates large language models (LLMs) with deterministic expert systems to rebalance the early design and conceptual planning stages. As a web-based platform, it enables any region with satellite internet access to obtain guidance…",
+   "published": "2025-10-17",
+   "authors": [
+    "Yiming Zhang",
+    "Yuejia Xu",
+    "Ziyao Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Photometric Characterization and Trajectory Accuracy of Starlink Satellites: Implications for Ground-Based Astronomical Surveys",
+   "url": "https://arxiv.org/abs/2208.03226",
+   "summary": "Starlink is a low-Earth orbit (LEO) satellite constellation operated by Space Exploration Technologies Corp. (SpaceX) which aims to provide global satellite internet access. Thus far, most photometric observations of Starlink satellites have primarily been from citizen scientists' visual observations without using quantitative detectors. This paper aims to characterize Starlink satellites and investigate the impact of mega constellations on ground-based astronomy, considering both the observed magnitude and two-line element (TLE) residuals. We collected 353 observations of 61 different Starlink satellites over a 16-month period and we found an average GAIA G magnitude of 5.5 +/- 0.13 with a…",
+   "published": "2022-08-05",
+   "authors": [
+    "Grace Halferty",
+    "Vishnu Reddy",
+    "Tanner Campbell",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Satellite internet access",
+   "url": "https://en.wikipedia.org/wiki/Satellite_internet_access"
+  },
+  {
+   "title": "Wikimedia Commons: WildBlueDish.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:WildBlueDish.jpg"
+  },
+  {
+   "title": "MedBuild AI: An Agent-Based Hybrid Intelligence Framework for Reshaping Agency in Healthcare Infrastructure Planning through Generative Design for Medical Architecture",
+   "url": "https://arxiv.org/abs/2511.11587"
+  },
+  {
+   "title": "Photometric Characterization and Trajectory Accuracy of Starlink Satellites: Implications for Ground-Based Astronomical Surveys",
+   "url": "https://arxiv.org/abs/2208.03226"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Satellite internet access\" (revision 1386808208), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Satellite_internet_access",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
