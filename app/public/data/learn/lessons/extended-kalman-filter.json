@@ -1,0 +1,95 @@
+{
+ "id": "extended-kalman-filter",
+ "title": "Extended Kalman filter",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T14:27:30+00:00",
+ "tldr": "In estimation theory, the extended Kalman filter (EKF) is the nonlinear version of the Kalman filter which linearizes about an estimate of the current mean and covariance. In the case of well defined transition models, the EKF has been considered the *de facto* standard in the theory of nonlinear state estimation, navigation systems and GPS.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Formulation\n\nIn the extended Kalman filter, the state transition and observation models don't need to be linear functions of the state but may instead be differentiable functions.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒙</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝒙</mi></mrow><mrow><mrow><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo>,</mo><msub><mrow><mi>𝒖</mi></mrow><mrow><mrow><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mrow><mi>𝒘</mi></mrow><mrow><mrow><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒛</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>h</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝒙</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mrow><mi>𝒗</mi></mrow><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math>\n\nHere w***k* and v***k* are the process and observation noises which are both assumed to be zero mean multivariate Gaussian noises with covariance Q***k* and R***k* respectively. u***k* is the control vector.\n\nThe function *f* can be used to compute the predicted state from the previous estimate and similarly the function *h* can be used to compute the predicted measurement from the predicted state. However, *f* and *h* cannot be applied to the covariance directly. Instead a matrix of partial derivatives (the Jacobian) is computed.\n\nAt each time step, the Jacobian is evaluated with current predicted states.\n\n### Discrete-time predict and update equations\n\nNotation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mrow><mi>n</mi><mo stretchy=\"false\">∣</mo><mi>m</mi></mrow></mrow></msub></mstyle></mrow></math> represents the estimate of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math> at time *n* given observations up to and including at time *m* ≤ *n*.\n\nUpdate. where the state transition and observation matrices are defined to be the following Jacobians\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝑭</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mrow><mo stretchy=\"true\" symmetric=\"true\"></mo><mrow><mfrac><mrow><mrow><mi>∂</mi><mi>f</mi></mrow></mrow><mrow><mrow><mi>∂</mi><mrow><mi>𝒙</mi></mrow></mrow></mrow></mfrac></mrow><mo>|</mo></mrow><mrow><mrow><msub><mover><mrow><mi>𝒙</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mrow><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo>,</mo><msub><mrow><mi>𝒖</mi></mrow><mrow><mrow><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mrow></mrow></msub></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝑯</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mrow><mo stretchy=\"true\" symmetric=\"true\"></mo><mrow><mfrac><mrow><mrow><mi>∂</mi><mi>h</mi></mrow></mrow><mrow><mrow><mi>∂</mi><mrow><mi>𝒙</mi></mrow></mrow></mrow></mfrac></mrow><mo>|</mo></mrow><mrow><msub><mover><mrow><mi>𝒙</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mrow><mi>k</mi><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mrow></msub></mstyle></mrow></math>\n\n### Disadvantages and alternatives\n\nUnlike its linear counterpart, the extended Kalman filter in general is *not* an optimal estimator (it is optimal if the measurement and the state transition model are both linear, as in that case the extended Kalman filter is identical to the regular one). In addition, if the initial estimate of the state is wrong, or if the process is modeled incorrectly, the filter may quickly diverge, owing to its linearization. Another problem with the extended Kalman filter is that the estimated covariance matrix tends to underestimate the true covariance matrix and therefore risks becoming inconsistent in the statistical sense without the addition of \"stabilising noise\".",
+ "history": "The papers establishing the mathematical foundations of Kalman type filters were published between 1959 and 1961. Named after the Hungarian-American mathematician, engineer, and inventor Rudolf E. Kálmán, the Kalman filter is the optimal linear estimator for *linear* system models with additive independent white noise in both the transition and the measurement systems. Unfortunately, in engineering, most systems are *nonlinear*, so attempts were made to apply this filtering method to nonlinear systems; most of this work was done at NASA Ames. The EKF adapted techniques from calculus, namely multivariate Taylor series expansions, to linearize a model about a working point. If the system model (as described below) is not well known or is inaccurate, then Monte Carlo methods, especially particle filters, are employed for estimation.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Estimation theory",
+  "Kalman filter",
+  "Additive process"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Extended Kalman filter?",
+   "back": "In estimation theory, the extended Kalman filter (EKF) is the nonlinear version of the Kalman filter which linearizes about an estimate of the current mean and covariance. In the case of well defined transition models, the EKF has been considered the *de facto* standard in the theory of nonlinear state estimation, navigation systems and GPS."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Tutorial to Multirate Extended Kalman Filter Design for Monitoring of Agricultural Anaerobic Digestion Plants",
+   "url": "https://arxiv.org/abs/2512.20354",
+   "summary": "In many applications of biotechnology, measurements are available at different sampling rates, e.g., due to online sensors and offline lab analysis. Offline measurements typically involve time delays that may be unknown a priori due to the underlying laboratory procedures. This multirate (MR) setting poses a challenge to Kalman filtering, where conventionally measurement data is assumed to be available on an equidistant time grid and without delays. This tutorial paper derives the MR version of an extended Kalman filter (EKF) based on sample state augmentation, and applies it to the anaerobic digestion (AD) process in a simulative agricultural setting. The performance of the MR-EKF is…",
+   "published": "2025-12-23",
+   "authors": [
+    "Simon Hellmann",
+    "Terrance Wilms",
+    "Stefan Streif",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Risk-Sensitive Extended Kalman Filter",
+   "url": "https://arxiv.org/abs/2305.11573",
+   "summary": "In robotics, designing robust algorithms in the face of estimation uncertainty is a challenging task. Indeed, controllers often do not consider the estimation uncertainty and only rely on the most likely estimated state. Consequently, sudden changes in the environment or the robot's dynamics can lead to catastrophic behaviors. In this work, we present a risk-sensitive Extended Kalman Filter that allows doing output-feedback Model Predictive Control (MPC) safely. This filter adapts its estimation to the control objective. By taking a pessimistic estimate concerning the value function resulting from the MPC controller, the filter provides increased robustness to the controller in phases of…",
+   "published": "2023-05-19",
+   "authors": [
+    "Armand Jordana",
+    "Avadesh Meduri",
+    "Etienne Arlaud",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Iterated Invariant Extended Kalman Filter (IterIEKF)",
+   "url": "https://arxiv.org/abs/2404.10665",
+   "summary": "We study the mathematical properties of the Invariant Extended Kalman Filter (IEKF) when iterating on the measurement update step, following the principles of the well-known Iterated Extended Kalman Filter. This iterative variant of the IEKF (IterIEKF) systematically improves its accuracy through Gauss-Newton-based relinearization, and exhibits additional theoretical properties, particularly in the low-noise regime, that resemble those of the linear Kalman filter. We apply the proposed approach to the problem of estimating the extended pose of a crane payload using an inertial measurement unit. Our results suggest that the IterIEKF significantly outperforms the IEKF when measurements are…",
+   "published": "2024-04-16",
+   "authors": [
+    "Sven Goffin",
+    "Axel Barrau",
+    "Silvère Bonnabel",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Extended Kalman filter",
+   "url": "https://en.wikipedia.org/wiki/Extended_Kalman_filter"
+  },
+  {
+   "title": "A Tutorial to Multirate Extended Kalman Filter Design for Monitoring of Agricultural Anaerobic Digestion Plants",
+   "url": "https://arxiv.org/abs/2512.20354"
+  },
+  {
+   "title": "Risk-Sensitive Extended Kalman Filter",
+   "url": "https://arxiv.org/abs/2305.11573"
+  },
+  {
+   "title": "Iterated Invariant Extended Kalman Filter (IterIEKF)",
+   "url": "https://arxiv.org/abs/2404.10665"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Extended Kalman filter\" (revision 1376990536), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Extended_Kalman_filter",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "id": "bundle-adjustment",
+ "title": "Bundle adjustment",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T14:28:13+00:00",
+ "tldr": "In photogrammetry and computer stereo vision, bundle adjustment is simultaneous refining of the 3D coordinates describing the scene geometry, the parameters of the relative motion, and the optical characteristics of the camera(s) employed to acquire the images, given a set of images depicting a number of 3D points from different viewpoints. Its name refers to the *geometrical bundles* of light rays originating from each 3D feature and converging on each camera's optical center, which are adjusted optimally according to an optimality criterion involving the corresponding image projections of all points.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### General approach\n\nBundle adjustment boils down to minimizing the reprojection error between the image locations of observed and predicted image points, which is expressed as the sum of squares of a large number of nonlinear, real-valued functions. Thus, the minimization is achieved using nonlinear least-squares algorithms. Of these, Levenberg–Marquardt has proven to be one of the most successful due to its ease of implementation and its use of an effective damping strategy that lends it the ability to converge quickly from a wide range of initial guesses. By iteratively linearizing the function to be minimized in the neighborhood of the current estimate, the Levenberg–Marquardt algorithm involves the solution of linear systems termed the normal equations.\n\n### Mathematical definition\n\nBundle adjustment amounts to jointly refining a set of initial camera and structure parameter estimates for finding the set of parameters that most accurately predicts the locations of the observed points in the set of available images. More formally, assume that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> 3D points are seen in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> views and let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub></mstyle></mrow></math> be the projection of the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>th point on image <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math>. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>v</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub></mstyle></mstyle></mrow></math> denote the binary variables that equal 1 if point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> is visible in image <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> and 0 otherwise. Assume also that each camera <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> is parameterized by a vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐚</mi></mrow><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math> and each 3D point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> by a vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐛</mi></mrow><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Bundle adjustment is almost always used as the last step of feature-based 3D reconstruction algorithms. It amounts to an optimization problem on the 3D structure and viewing parameters (i.e., camera pose and possibly intrinsic calibration and radial distortion), to obtain a reconstruction which is optimal under certain assumptions regarding the noise pertaining to the observed image features: If the image error is zero-mean Gaussian, then bundle adjustment is the Maximum Likelihood Estimator. Bundle adjustment was originally conceived in the field of photogrammetry during the 1950s and has increasingly been used by computer vision researchers during recent years.",
+ "connections": [
+  "3D reconstruction",
+  "Computer vision",
+  "Pose (computer vision)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bundle adjustment?",
+   "back": "In photogrammetry and computer stereo vision, bundle adjustment is simultaneous refining of the 3D coordinates describing the scene geometry, the parameters of the relative motion, and the optical characteristics of the camera(s) employed to acquire the images, given a set of images depicting a number of 3D points from different viewpoints. Its name refers to the *geometrical bundles* of light rays originating from each 3D feature and converging on each camera's optical center, which are adjusted optimally according to an optimality criterion involving the corresponding image projections of all points."
+  }
+ ],
+ "figure": {
+  "file": "Bundle_adjustment_sparse_matrix.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bundle_adjustment_sparse_matrix.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bundle_adjustment_sparse_matrix.png",
+  "description": "",
+  "author": "Unknown",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Bundle Adjustment Revisited",
+   "url": "https://arxiv.org/abs/1912.03858",
+   "summary": "3D reconstruction has been developing all these two decades, from moderate to medium size and to large scale. It's well known that bundle adjustment plays an important role in 3D reconstruction, mainly in Structure from Motion(SfM) and Simultaneously Localization and Mapping(SLAM). While bundle adjustment optimizes camera parameters and 3D points as a non-negligible final step, it suffers from memory and efficiency requirements in very large scale reconstruction. In this paper, we study the development of bundle adjustment elaborately in both conventional and distributed approaches. The detailed derivation and pseudo code are also given in this paper.",
+   "published": "2019-12-09",
+   "authors": [
+    "Yu Chen",
+    "Yisong Chen",
+    "Guoping Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Distributed Bundle Adjustment",
+   "url": "https://arxiv.org/abs/1708.07954",
+   "summary": "Most methods for Bundle Adjustment (BA) in computer vision are either centralized or operate incrementally. This leads to poor scaling and affects the quality of solution as the number of images grows in large scale structure from motion (SfM). Furthermore, they cannot be used in scenarios where image acquisition and processing must be distributed. We address this problem with a new distributed BA algorithm. Our distributed formulation uses alternating direction method of multipliers (ADMM), and, since each processor sees only a small portion of the data, we show that robust formulations improve performance. We analyze convergence of the proposed algorithm, and illustrate numerical…",
+   "published": "2017-08-26",
+   "authors": [
+    "Karthikeyan Natesan Ramamurthy",
+    "Chung-Ching Lin",
+    "Aleksandr Aravkin",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Deep Bundle Adjustment",
+   "url": "https://arxiv.org/abs/2611.18256",
+   "summary": "We present \\textbf{DeepBA} (\\textbf{Deep} \\textbf{B}undle \\textbf{A}djustment), a graph neural network (GNN) that recovers camera poses, intrinsics, and scene structure from 2D matches across an arbitrary number of views. Rather than solving a non-linear least-squares problem per scene, DeepBA amortizes bundle adjustment into a learned graph network that iteratively refines its estimate from geometric residuals. Where classical SfM computes its updates analytically and needs careful initialization, DeepBA learns them and converges from a cold start. It is trained with scale-invariant supervision (ground-truth rotation, translation direction, and intrinsics, plus reprojection…",
+   "published": "2026-11-13",
+   "authors": [
+    "Pak Hong Chui",
+    "Hector Andrade-Loarca",
+    "Daniel Cremers"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bundle adjustment",
+   "url": "https://en.wikipedia.org/wiki/Bundle_adjustment"
+  },
+  {
+   "title": "Wikimedia Commons: Bundle_adjustment_sparse_matrix.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Bundle_adjustment_sparse_matrix.png"
+  },
+  {
+   "title": "Bundle Adjustment Revisited",
+   "url": "https://arxiv.org/abs/1912.03858"
+  },
+  {
+   "title": "Distributed Bundle Adjustment",
+   "url": "https://arxiv.org/abs/1708.07954"
+  },
+  {
+   "title": "Deep Bundle Adjustment",
+   "url": "https://arxiv.org/abs/2611.18256"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bundle adjustment\" (revision 1379985512), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bundle_adjustment",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

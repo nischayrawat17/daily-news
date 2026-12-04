@@ -1,0 +1,108 @@
+{
+ "id": "attention-machine-learning",
+ "title": "Attention (machine learning)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T14:27:35+00:00",
+ "tldr": "In machine learning, attention is a method that determines the importance of, or \"attends to\", each component in a sequence relative to the other components in that sequence. In natural language processing, importance is represented by weights assigned to each word in a sentence.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "More generally, attention encodes vectors called token embeddings across a fixed-width sequence that can range from tens to millions of tokens in size. Earlier designs implemented the attention mechanism in a serial recurrent neural network (RNN) language translation system, but a more recent design, namely the transformer, removed the slower sequential RNN and relied more heavily on the faster parallel attention scheme, which has largely replaced RNN in frontier models since BERT, T5 and GPT. Inspired by ideas about attention in humans, the attention mechanism was developed to address the weaknesses of using information from the hidden layers of recurrent neural networks.\n\n### Dot-product attention\n\nGiven three matrices: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mi>m</mi><mo stretchy=\"false\">×</mo><msub><mi>d</mi><mrow><mi>Q</mi></mrow></msub></mrow></mrow></msup><mo>,</mo><mi>K</mi><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mi>n</mi><mo stretchy=\"false\">×</mo><msub><mi>d</mi><mrow><mi>K</mi></mrow></msub></mrow></mrow></msup></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mi>n</mi><mo stretchy=\"false\">×</mo><msub><mi>d</mi><mrow><mi>V</mi></mrow></msub></mrow></mrow></msup></mstyle></mrow></math>, the scaled dot-product attention is defined as:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>Attention</mtext></mrow><mo stretchy=\"false\">(</mo><mi>Q</mi><mo>,</mo><mi>K</mi><mo>,</mo><mi>V</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mtext>softmax</mtext></mrow><mrow><mo>(</mo><mi>λ</mi><mi>Q</mi><msup><mi>K</mi><mrow><mi>T</mi></mrow></msup><mo>)</mo></mrow><mi>V</mi><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mi>m</mi><mo stretchy=\"false\">×</mo><msub><mi>d</mi><mrow><mi>v</mi></mrow></msub></mrow></mrow></msup></mstyle></mrow></math>where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi></mi><mrow><mi>T</mi></mrow></msup></mstyle></mrow></math> denotes transpose and the softmax function is applied independently to every row of its argument. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math> is a scalar. It is usually set to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mrow><msqrt><msub><mi>d</mi><mrow><mi>K</mi></mrow></msub></msqrt></mrow></mstyle></mrow></math>.\n\nThe matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi></mstyle></mrow></math> contains <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> queries, while matrices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo>,</mo><mi>V</mi></mstyle></mrow></math> jointly contain <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> key-value pairs. Value vectors in matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> are weighted using the weights resulting from the softmax operation, so that the rows of the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math>-by-<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>d</mi><mrow><mi>v</mi></mrow></msub></mstyle></mrow></math> output matrix are confined to the convex hull of the points in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℝ</mi></mrow><mrow><msub><mi>d</mi><mrow><mi>v</mi></mrow></msub></mrow></msup></mstyle></mrow></math> given by the rows of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math>.\n\nThe attention mechanism without positional encoding is permutation-invariant.\n\nMasking.\n\n### Linear attention\n\nConsider a sequence of length <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math>. The dot-product softmax attention mechanism costs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> to process the entire sequence. After that, the attention mechanism needs another <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>L</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> to process each new token. Consequently, many variants have been proposed to save the cost.\n\nCorrelation matrix memory. Removing the softmax results in the Lernmatrix, or correlation matrix memory. In the standard causally masked dot-product attention mechanism, the input sequence of vectors <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo></mstyle></mrow></math> are converted to a triple sequence of query-key-value vectors <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>q</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><msup><mi>W</mi><mrow><mi>Q</mi></mrow></msup><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><msub><mi>k</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><msup><mi>W</mi><mrow><mi>K</mi></mrow></msup><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><msub><mi>v</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><msup><mi>W</mi><mrow><mi>V</mi></mrow></msup><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> via matrices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>W</mi><mrow><mi>Q</mi></mrow></msup><mo>,</mo><msup><mi>W</mi><mrow><mi>K</mi></mrow></msup><mo>,</mo><msup><mi>W</mi><mrow><mi>V</mi></mrow></msup></mstyle></mrow></math>, and the *t*-th output vector is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">≤</mo><mi>t</mi></mrow></mrow></munder><mrow><mfrac><mrow><msup><mi>e</mi><mrow><mrow><msub><mi>q</mi><mrow><mi>t</mi></mrow></msub><msubsup><mi>k</mi><mrow><mi>i</mi></mrow><mrow><mi>T</mi></mrow></msubsup></mrow></mrow></msup></mrow><mrow><mrow><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">≤</mo><mi>t</mi></mrow></mrow></msub><msup><mi>e</mi><mrow><mrow><msub><mi>q</mi><mrow><mi>t</mi></mrow></msub><msubsup><mi>k</mi><mrow><mi>j</mi></mrow><mrow><mi>T</mi></mrow></msubsup></mrow></mrow></msup></mrow></mrow></mfrac></mrow><msub><mi>v</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>.\n\nA naive linear attention mechanism is to take off the softmax: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>q</mi><mrow><mi>t</mi></mrow></msub><mrow><mo>(</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">≤</mo><mi>t</mi></mrow></mrow></munder><msubsup><mi>k</mi><mrow><mi>i</mi></mrow><mrow><mi>T</mi></mrow></msubsup><msub><mi>v</mi><mrow><mi>i</mi></mrow></msub><mo>)</mo></mrow></mstyle></mrow></math>.\n\n### Optimizations\n\nFlash attention. The size of the attention matrix is proportional to the square of the number of input tokens. Therefore, when the input is long, calculating the attention matrix requires a lot of GPU memory. Flash attention is an implementation that reduces the memory needs and increases efficiency without sacrificing accuracy. It achieves this by partitioning the attention computation into smaller blocks that fit into the GPU's faster on-chip memory, reducing the need to store large intermediate matrices and thus lowering memory usage while increasing computational efficiency.",
+ "history": "Academic reviews of the history of the attention mechanism are provided in Niu et al. and Soydaner.\n\nPredecessors. Selective attention in humans had been well studied in neuroscience and cognitive psychology. In 1953, Colin Cherry studied selective attention in the context of audition, known as the cocktail party effect.\n\nIn 1958, Donald Broadbent proposed the filter model of attention. Selective attention of vision was studied in the 1960s by George Sperling's partial report paradigm. It was also noticed that saccade control is modulated by cognitive processes, insofar as the eye moves preferentially towards areas of high salience. As the fovea of the eye is small, the eye cannot sharply resolve the entire visual field at once. The use of saccade control allows the eye to quickly scan important features of a scene.",
+ "researcher_talk": null,
+ "real_world": "Attention is widely used in natural language processing, computer vision, and speech recognition. In natural language processing, it improves context understanding in tasks like question answering and summarization. In vision, visual attention helps models focus on relevant image regions, enhancing object detection and image captioning.\n\nAttention maps as explanations for vision transformers. From the original paper on vision transformers (ViT), visualizing attention scores as a heat map (called saliency maps or attention maps) has become an important and routine way to inspect the decision making process of ViT models. One can compute the attention maps with respect to any attention head at any layer, while the deeper layers tend to show more semantically meaningful visualization.",
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Attention?",
+   "back": "In machine learning, attention is a method that determines the importance of, or \"attends to\", each component in a sequence relative to the other components in that sequence. In natural language processing, importance is represented by weights assigned to each word in a sentence."
+  }
+ ],
+ "figure": {
+  "file": "Attention_mechanism_overview.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Attention_mechanism_overview.svg/960px-Attention_mechanism_overview.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg",
+  "description": "Attention mechanism overview",
+  "author": "Zhang, Aston and Lipton, Zachary C. and Li, Mu and Smola, Alexander J.",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A Bird's-Eye Tutorial of Graph Attention Architectures",
+   "url": "https://arxiv.org/abs/2206.02849",
+   "summary": "Graph Neural Networks (GNNs) have shown tremendous strides in performance for graph-structured problems especially in the domains of natural language processing, computer vision and recommender systems. Inspired by the success of the transformer architecture, there has been an ever-growing body of work on attention variants of GNNs attempting to advance the state of the art in many of these problems. Incorporating \"attention\" into graph mining has been viewed as a way to overcome the noisiness, heterogenity and complexity associated with graph-structured data as well as to encode soft-inductive bias. It is hence crucial and advantageous to study these variants from a bird's-eye view to…",
+   "published": "2022-06-06",
+   "authors": [
+    "Kaustubh D. Dhole",
+    "Carl Yang"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Attentive Survey of Attention Models",
+   "url": "https://arxiv.org/abs/1904.02874",
+   "summary": "Attention Model has now become an important concept in neural networks that has been researched within diverse application domains. This survey provides a structured and comprehensive overview of the developments in modeling attention. In particular, we propose a taxonomy which groups existing techniques into coherent categories. We review salient neural architectures in which attention has been incorporated, and discuss applications in which modeling attention has shown a significant impact. We also describe how attention has been used to improve the interpretability of neural networks. Finally, we discuss some future research directions in attention. We hope this survey will provide a…",
+   "published": "2019-04-05",
+   "authors": [
+    "Sneha Chaudhari",
+    "Varun Mithal",
+    "Gungor Polatkan",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Attention in Diffusion Model: A Survey",
+   "url": "https://arxiv.org/abs/2504.03738",
+   "summary": "Attention mechanisms have become a foundational component in diffusion models, significantly influencing their capacity across a wide range of generative and discriminative tasks. This paper presents a comprehensive survey of attention within diffusion models, systematically analysing its roles, design patterns, and operations across different modalities and tasks. We propose a unified taxonomy that categorises attention-related modifications into parts according to the structural components they affect, offering a clear lens through which to understand their functional diversity. In addition to reviewing architectural innovations, we examine how attention mechanisms contribute to…",
+   "published": "2025-04-01",
+   "authors": [
+    "Litao Hua",
+    "Fan Liu",
+    "Jie Su",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Attention (machine learning)",
+   "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)"
+  },
+  {
+   "title": "Wikimedia Commons: Attention_mechanism_overview.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Attention_mechanism_overview.svg"
+  },
+  {
+   "title": "A Bird's-Eye Tutorial of Graph Attention Architectures",
+   "url": "https://arxiv.org/abs/2206.02849"
+  },
+  {
+   "title": "An Attentive Survey of Attention Models",
+   "url": "https://arxiv.org/abs/1904.02874"
+  },
+  {
+   "title": "Attention in Diffusion Model: A Survey",
+   "url": "https://arxiv.org/abs/2504.03738"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Attention (machine learning)\" (revision 1389383701), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

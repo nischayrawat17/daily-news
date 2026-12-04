@@ -1,0 +1,103 @@
+{
+ "id": "iterative-closest-point",
+ "title": "Iterative closest point",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T14:29:06+00:00",
+ "tldr": "Iterative closest point (ICP) is a point cloud registration algorithm employed to minimize the difference between two clouds of points. ICP is often used to reconstruct 2D or 3D surfaces from different scans, to localize robots and achieve optimal path planning (especially when wheel odometry is unreliable due to slippery terrain), to co-register bone models, etc.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Overview\n\nThe Iterative Closest Point algorithm keeps one point cloud, the reference or target, fixed, while transforming the other, the source, to best match the reference. The transformation (combination of translation and rotation) is iteratively estimated in order to minimize an error metric, typically the sum of squared differences between the coordinates of the matched pairs. ICP is one of the widely used algorithms in aligning three dimensional models given an initial guess of the rigid transformation required. The ICP algorithm was first introduced by Chen and Medioni, and Besl and McKay.\n\nInputs: reference and source point clouds, initial estimation of the transformation to align the source to the reference (optional), criteria for stopping the iterations.\n\nOutput: refined transformation.\n\n### Implementations\n\n- MeshLab an open source mesh processing tool that includes a GNU General Public License implementation of the ICP algorithm.\n- CloudCompare an open source point and model processing tool that includes an implementation of the ICP algorithm. Released under the GNU General Public License.\n- PCL (Point Cloud Library) is an open-source framework for n-dimensional point clouds and 3D geometry processing. It includes several variants of the ICP algorithm.\n- Open source C++ implementations of the ICP algorithm are available in VTK, ITK and Open3D libraries.\n- libpointmatcher is an implementation of point-to-point and point-to-plane ICP released under a BSD license.\n- simpleICP is an implementation of a rather simple version of the ICP algorithm in various languages.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Point-set registration",
+  "3D reconstruction"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Iterative closest point?",
+   "back": "Iterative closest point (ICP) is a point cloud registration algorithm employed to minimize the difference between two clouds of points. ICP is often used to reconstruct 2D or 3D surfaces from different scans, to localize robots and achieve optimal path planning (especially when wheel odometry is unreliable due to slippery terrain), to co-register bone models, etc."
+  }
+ ],
+ "figure": {
+  "file": "Idea_closest_point_algorithm.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Idea_closest_point_algorithm.svg/960px-Idea_closest_point_algorithm.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Idea_closest_point_algorithm.svg",
+  "description": "Illustration of the idea behind the Iterative Closest Point Algorithm",
+  "author": "Biggerj1",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Fast and Robust Iterative Closest Point",
+   "url": "https://arxiv.org/abs/2007.07627",
+   "summary": "The Iterative Closest Point (ICP) algorithm and its variants are a fundamental technique for rigid registration between two point sets, with wide applications in different areas from robotics to 3D reconstruction. The main drawbacks for ICP are its slow convergence as well as its sensitivity to outliers, missing data, and partial overlaps. Recent work such as Sparse ICP achieves robustness via sparsity optimization at the cost of computational speed. In this paper, we propose a new method for robust registration with fast convergence. First, we show that the classical point-to-point ICP can be treated as a majorization-minimization (MM) algorithm, and propose an Anderson acceleration…",
+   "published": "2020-07-15",
+   "authors": [
+    "Juyong Zhang",
+    "Yuxin Yao",
+    "Bailin Deng"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "DICP: Doppler Iterative Closest Point Algorithm",
+   "url": "https://arxiv.org/abs/2201.11944",
+   "summary": "In this paper, we present a novel algorithm for point cloud registration for range sensors capable of measuring per-return instantaneous radial velocity: Doppler ICP. Existing variants of ICP that solely rely on geometry or other features generally fail to estimate the motion of the sensor correctly in scenarios that have non-distinctive features and/or repetitive geometric structures such as hallways, tunnels, highways, and bridges. We propose a new Doppler velocity objective function that exploits the compatibility of each point's Doppler measurement and the sensor's current motion estimate. We jointly optimize the Doppler velocity objective function and the geometric objective function…",
+   "published": "2022-01-28",
+   "authors": [
+    "Bruno Hexsel",
+    "Heethesh Vhavle",
+    "Yi Chen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hidden Markov Random Field Iterative Closest Point",
+   "url": "https://arxiv.org/abs/1711.05864",
+   "summary": "When registering point clouds resolved from an underlying 2-D pixel structure, such as those resulting from structured light and flash LiDAR sensors, or stereo reconstruction, it is expected that some points in one cloud do not have corresponding points in the other cloud, and that these would occur together, such as along an edge of the depth map. In this work, a hidden Markov random field model is used to capture this prior within the framework of the iterative closest point algorithm. The EM algorithm is used to estimate the distribution parameters and the hidden component memberships. Experiments are presented demonstrating that this method outperforms several other outlier rejection…",
+   "published": "2017-11-07",
+   "authors": [
+    "John Stechschulte",
+    "Christoffer Heckman"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Iterative closest point",
+   "url": "https://en.wikipedia.org/wiki/Iterative_closest_point"
+  },
+  {
+   "title": "Wikimedia Commons: Idea_closest_point_algorithm.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Idea_closest_point_algorithm.svg"
+  },
+  {
+   "title": "Fast and Robust Iterative Closest Point",
+   "url": "https://arxiv.org/abs/2007.07627"
+  },
+  {
+   "title": "DICP: Doppler Iterative Closest Point Algorithm",
+   "url": "https://arxiv.org/abs/2201.11944"
+  },
+  {
+   "title": "Hidden Markov Random Field Iterative Closest Point",
+   "url": "https://arxiv.org/abs/1711.05864"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Iterative closest point\" (revision 1388411629), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Iterative_closest_point",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "transformer-deep-learning",
+ "title": "Transformer (deep learning)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-04T14:29:00+00:00",
+ "tldr": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Because self-attention is permutation-equivariant, transformers typically add static or learned positional encodings to capture token order. Causal masking also provides an implicit positional signal. Because transformers do not process tokens one at a time, their computations can be parallelized across sequence positions during training more readily than those of recurrent neural networks like long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\n\n### Training\n\nMethods for stabilizing training. The original Transformer paper used a learning-rate warmup schedule: the learning rate increased linearly for the first 4,000 training steps and then decayed according to an inverse square-root schedule.\n\nA study of the Transformer found that applying layer normalization before the attention and feed-forward sublayers can improve training stability and reduce dependence on learning-rate warmup in some settings. This arrangement is called pre-LN; the original Transformer used post-LN.\n\nRegularization. The original transformer used dropout during training to reduce overfitting. Dropout was applied to the output of each sublayer before its residual connection and normalization, as well as to the sums of token embeddings and positional encodings.\n\n### Architecture\n\nTransformer architectures vary, but many include some of the following components:\n\n- A tokenizer, which maps input data to tokens or other discrete units.\n- An embedding or input-projection layer, which maps those units to vectors and may add positional information.\n- One or more attention and feed-forward layers. Encoder-only, decoder-only, and encoder–decoder models use different arrangements of these layers.\n- An output layer appropriate to the task, such as a vocabulary projection for language modeling.\n\nThe following description focuses on the encoder–decoder Transformer introduced in the original paper; other variants are described in the following section.\n\nBy convention, we write all vectors as row vectors.\n\n### Full transformer architecture\n\nSublayers. Each encoder layer contains 2 sublayers: the self-attention and the feedforward network. Each decoder layer contains 3 sublayers: the causally masked self-attention, the cross-attention, and the feedforward network.\n\nThe original Transformer uses residual connections and layer normalization (LayerNorm, or LN). Their placement and use vary across Transformer architectures.\n\nThe residual connections are introduced to avoid vanishing gradient issues and stabilize the training process. They can be expressed by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">↦</mo><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>x</mi></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> is a given component of the transformer. Adding the input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> can preserve the input information and avoid issues when the gradient of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is close to zero.",
+ "history": "Predecessors. Before transformers, recurrent neural networks (RNNs) were widely used for sequence modelling and generation. A well-cited early example was the Elman network (1990). In theory, the information from one token can propagate arbitrarily far down the sequence, but in practice the vanishing-gradient problem leaves the model's state at the end of a long sentence without precise, extractable information about preceding tokens.\n\nA key breakthrough was LSTM (originally described in a 1995 technical report and formally published in 1997), an RNN that introduced gating mechanisms to mitigate the vanishing gradient problem, allowing efficient learning of long-sequence modelling. One key architectural element was the use of *multiplicative gating units*, in which the outputs of some neurons modulate the outputs of others.",
+ "researcher_talk": null,
+ "real_world": "The transformer has had great success in natural language processing (NLP). Many large language models such as GPT-2, GPT-3, GPT-4, Gemini, AlbertAGPT, Claude, BERT, Grok, XLNet, RoBERTa and ChatGPT demonstrate the ability of transformers to perform a wide variety of NLP-related subtasks and their related real-world applications, including:\n\n- machine translation\n- time series prediction\n- document summarization\n- document generation\n- named entity recognition (NER)\n- writing computer code based on requirements expressed in natural language.\n- speech-to-text\n\nBeyond traditional NLP, the transformer architecture has had success in other applications, such as:\n\n- biological sequence analysis\n- video understanding\n- protein folding (such as AlphaFold)\n- evaluating chess board positions.",
+ "connections": [
+  "Deep learning",
+  "Topological deep learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Few-shot learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Transformer?",
+   "back": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished."
+  }
+ ],
+ "figure": {
+  "file": "Transformer,_full_architecture.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Transformer%2C_full_architecture.png/960px-Transformer%2C_full_architecture.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png",
+  "description": "Illustrations for the Transformer, and attention mechanism. Transformer, full architecture.",
+  "author": "dvgodoy",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "An Introduction to Transformers",
+   "url": "https://arxiv.org/abs/2304.10557",
+   "summary": "The transformer is a neural network component that can be used to learn useful representations of sequences or sets of data-points. The transformer has driven recent advances in natural language processing, computer vision, and spatio-temporal modelling. There are many introductions to transformers, but most do not contain precise mathematical descriptions of the architecture and the intuitions behind the design choices are often also missing. Moreover, as research takes a winding path, the explanations for the components of the transformer can be idiosyncratic. In this note we aim for a mathematically precise, intuitive, and clean description of the transformer architecture. We will not…",
+   "published": "2023-04-20",
+   "authors": [
+    "Richard E. Turner"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Transformers: an NLP Perspective",
+   "url": "https://arxiv.org/abs/2311.17633",
+   "summary": "Transformers have dominated empirical machine learning models of natural language processing. In this paper, we introduce basic concepts of Transformers and present key techniques that form the recent advances of these models. This includes a description of the standard Transformer architecture, a series of model refinements, and common applications. Given that Transformers and related deep learning techniques might be evolving in ways we have never seen, we cannot dive into all the model details or cover all the technical areas. Instead, we focus on just those concepts that are helpful for gaining a good understanding of Transformers and their variants. We also summarize the key ideas that…",
+   "published": "2023-11-29",
+   "authors": [
+    "Tong Xiao",
+    "Jingbo Zhu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Transformer Compression",
+   "url": "https://arxiv.org/abs/2402.05964",
+   "summary": "Transformer plays a vital role in the realms of natural language processing (NLP) and computer vision (CV), specially for constructing large language models (LLM) and large vision models (LVM). Model compression methods reduce the memory and computational cost of Transformer, which is a necessary step to implement large language/vision models on practical devices. Given the unique architecture of Transformer, featuring alternative attention and feedforward neural network (FFN) modules, specific compression techniques are usually required. The efficiency of these compression methods is also paramount, as retraining large models on the entire training dataset is usually impractical. This…",
+   "published": "2024-02-05",
+   "authors": [
+    "Yehui Tang",
+    "Yunhe Wang",
+    "Jianyuan Guo",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Transformer (deep learning)",
+   "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)"
+  },
+  {
+   "title": "Wikimedia Commons: Transformer,_full_architecture.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png"
+  },
+  {
+   "title": "An Introduction to Transformers",
+   "url": "https://arxiv.org/abs/2304.10557"
+  },
+  {
+   "title": "Introduction to Transformers: an NLP Perspective",
+   "url": "https://arxiv.org/abs/2311.17633"
+  },
+  {
+   "title": "A Survey on Transformer Compression",
+   "url": "https://arxiv.org/abs/2402.05964"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Transformer (deep learning)\" (revision 1389462057), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

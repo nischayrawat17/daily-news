@@ -1,0 +1,110 @@
+{
+ "id": "communications-satellite",
+ "title": "Communications satellite",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-04T14:28:06+00:00",
+ "tldr": "A communications satellite is an artificial satellite that relays and amplifies radio telecommunication signals via a transponder; it creates a communication channel between a source transmitter and a receiver at different locations on Earth. Communications satellites are used for television, telephone, radio, internet, and military applications.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some communications satellites are in geostationary orbit 22,236 miles (35,785 km) above the equator, so that the satellite appears stationary at the same point in the sky; therefore the satellite dish antennas of ground stations can be aimed permanently at that spot and do not have to move to track the satellite. However, most form satellite constellations in low Earth orbit, where ground antennas must track the satellites and switch between them frequently. The radio waves used for telecommunications links travel by line of sight and so are obstructed by the curve of the Earth. The purpose of communications satellites is to relay the signal around the curve of the Earth allowing communication between widely separated geographical points. Communications satellites operate across a wide range of radio and microwave frequencies.\n\n### Satellite orbits\n\nCommunications satellites usually have one of three primary types of orbit, while other orbital classifications are used to further specify orbital details. MEO and LEO are non-geostationary orbit (NGSO).\n\n- Geostationary satellites have a *geostationary orbit* (GEO), which is 22,236 miles (35,785 km) from Earth's surface. This orbit has the characteristic that the satellite's apparent position in the sky, as viewed from the ground, does not change, the satellite appears to \"stand still\" in the sky. This is because the satellite's orbital period is the same as the rotation rate of the Earth. The advantage of this orbit is that ground antennas do not have to track the satellite across the sky; they can be fixed to point at the location in the sky the satellite appears.\n\n### Structure\n\nCommunications satellites are usually composed of the following subsystems:\n\n- Communication payload, normally composed of transponders, antennas, amplifiers and switching systems\n- Engines used to bring the satellite to its desired orbit\n- A station keeping tracking and stabilization subsystem used to keep the satellite in the right orbit, with its antennas pointed in the right direction, and its power system pointed towards the Sun\n- Power subsystem, used to power the Satellite systems, normally composed of solar cells, and batteries that maintain power during solar eclipse\n- Command and control subsystem, which maintains communications with ground control stations. The ground control Earth stations monitor the satellite performance and control its functionality during various phases of its life-cycle.\n\n### Frequency allocation for satellite systems\n\nAllocating frequencies to satellite services is a complicated process which requires international coordination and planning. This is carried out under the auspices of the International Telecommunication Union (ITU). To facilitate frequency planning, the world is divided into three regions:\n\n- Region 1: Europe, Africa, the Middle East, what was formerly the Soviet Union, and Mongolia\n- Region 2: North and South America and Greenland\n- Region 3: Asia (excluding region 1 areas), Australia, and the southwest Pacific\n\nWithin these regions, frequency bands are allocated to various satellite services, although a given service may be allocated different frequency bands in different regions.",
+ "history": "Origins. In October 1945, Arthur C. Clarke published an article titled \"Extraterrestrial Relays\" in the British magazine *Wireless World*. The article described the fundamentals behind the deployment of artificial satellites in geostationary orbits to relay radio signals. Because of this, Arthur C. Clarke is often quoted as being the inventor of the concept of the communications satellite, and the term 'Clarke Belt' is employed as a description of the orbit.\n\nThe first artificial Earth satellite was Sputnik 1, which was put into orbit by the Soviet Union on 4 October 1957. It was developed by Mikhail Tikhonravov and Sergey Korolev, building on work by Konstantin Tsiolkovsky. Sputnik 1 was equipped with an on-board radio transmitter that worked on two frequencies of 20.005 and 40.002 MHz, or 7 and 15 meters wavelength.",
+ "researcher_talk": null,
+ "real_world": "Telephony. The first and historically most important application for communication satellites was in intercontinental long distance telephony. The fixed Public Switched Telephone Network relays telephone calls from land line telephones to an Earth station, where they are then transmitted to a geostationary satellite. The downlink follows an analogous path. Improvements in submarine communications cables through the use of fiber-optics caused some decline in the use of satellites for fixed telephony in the late 20th century.\n\nSatellite communications are still used in many applications today. Remote islands such as Ascension Island, Saint Helena, Diego Garcia, and Easter Island, where no submarine cables are in service, need satellite telephones.",
+ "connections": [
+  "Signal",
+  "Bandwidth (signal processing)",
+  "Information Age"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Communications satellite?",
+   "back": "A communications satellite is an artificial satellite that relays and amplifies radio telecommunication signals via a transponder; it creates a communication channel between a source transmitter and a receiver at different locations on Earth. Communications satellites are used for television, telephone, radio, internet, and military applications."
+  }
+ ],
+ "figure": {
+  "file": "Iridium_satellite.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Iridium_satellite.jpg/960px-Iridium_satellite.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iridium_satellite.jpg",
+  "description": "Iridium satellite, constructed entirely from spares and donated by Motorola to the National Air and Space Museum.",
+  "author": "Flickr user ideonexus",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "StarUnLink: identifying and mitigating signals from communications satellites in stellar spectral surveys",
+   "url": "https://arxiv.org/abs/2306.16485",
+   "summary": "A relatively new concern for the forthcoming massive spectroscopic sky surveys is the impact of contamination from low earth orbit satellites. Several hundred thousand of these satellites are licensed for launch in the next few years and it has been estimated that, in some cases, up to a few percent of spectra could be contaminated when using wide field, multi-fiber spectrographs. In this paper, a multi-staged approach is used to assess the practicality and limitations of identifying and minimizing the impact of satellite contamination in a WEAVE-like stellar spectral survey. We develop a series of convolutional-network based architectures to attempt identification, stellar parameter and…",
+   "published": "2023-06-28",
+   "authors": [
+    "Spencer Bialek",
+    "Sara Lucatello",
+    "Sebastien Fabbro",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Constraint programming for planning test campaigns of communications satellites",
+   "url": "https://arxiv.org/abs/1701.06388",
+   "summary": "The payload of communications satellites must go through a series of tests to assert their ability to survive in space. Each test involves some equipment of the payload to be active, which has an impact on the temperature of the payload. Sequencing these tests in a way that ensures the thermal stability of the payload and minimizes the overall duration of the test campaign is a very important objective for satellite manufacturers. The problem can be decomposed in two sub-problems corresponding to two objectives: First, the number of distinct configurations necessary to run the tests must be minimized. This can be modeled as packing the tests into configurations, and we introduce a set of…",
+   "published": "2017-01-23",
+   "authors": [
+    "Emmanuel Hébrard",
+    "Marie-José Huguet",
+    "Daniel Veysseire",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Principle of Navigation Constellation Composed of SIGSO Communication Satellites",
+   "url": "https://arxiv.org/abs/1211.5412",
+   "summary": "The Chinese Area Positioning System (CAPS), a navigation system based on GEO communication satellites, was developed in 2002 by astronomers at Chinese Academy of Sciences. Extensive positioning experiments of CAPS have been performed since 2005. On the basis of CAPS, this paper studies the principle of navigation constellation composed of Slightly Inclined Geostationary Orbit (SIGSO) communication satellites. SIGSO satellites are derived from end-of-life Geostationary Orbit (GEO) satellites under inclined orbit operation. Considering the abundant frequency resources of SIGSO satellites, multi-frequency observations could be conducted to enhance the precision of pseudorange measurements and…",
+   "published": "2012-11-23",
+   "authors": [
+    "Hai-Fu Ji",
+    "Li-Hua Ma",
+    "Guo-Xiang Ai",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Communications satellite",
+   "url": "https://en.wikipedia.org/wiki/Communications_satellite"
+  },
+  {
+   "title": "Wikimedia Commons: Iridium_satellite.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Iridium_satellite.jpg"
+  },
+  {
+   "title": "StarUnLink: identifying and mitigating signals from communications satellites in stellar spectral surveys",
+   "url": "https://arxiv.org/abs/2306.16485"
+  },
+  {
+   "title": "Constraint programming for planning test campaigns of communications satellites",
+   "url": "https://arxiv.org/abs/1701.06388"
+  },
+  {
+   "title": "The Principle of Navigation Constellation Composed of SIGSO Communication Satellites",
+   "url": "https://arxiv.org/abs/1211.5412"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Communications satellite\" (revision 1389252343), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Communications_satellite",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
