@@ -1,0 +1,106 @@
+{
+ "id": "generative-adversarial-network",
+ "title": "Generative adversarial network",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T06:26:44+00:00",
+ "tldr": "A generative adversarial network (GAN) is a class of machine learning frameworks and a prominent framework for approaching generative AI. The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In a GAN, two neural networks compete with each other in the form of a zero-sum game, where one agent's gain is another agent's loss. Given a training set, this technique learns to generate new data with the same statistics as the training set. For example, a GAN trained on photographs can generate new photographs that look at least superficially authentic to human observers, having many realistic characteristics. Though originally proposed as a form of generative model for unsupervised learning, GANs have also proved useful for semi-supervised learning, fully supervised learning, and reinforcement learning. The core idea of a GAN is based on the \"indirect\" training through the discriminator, another neural network that can tell how \"realistic\" the input seems, which itself is also being updated dynamically.\n\n### Definition\n\nMathematical. The original GAN is defined as the following game:\n\nEach probability space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><msub><mi>μ</mi><mrow><mrow><mtext>ref</mtext></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> defines a GAN game.\n\nThere are 2 players: generator and discriminator.\n\nThe generator's strategy set is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒫</mi></mrow><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the set of all probability measures <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math> on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi></mstyle></mrow></math>.\n\nThe discriminator's strategy set is the set of Markov kernels <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>D</mi></mrow></msub><mo stretchy=\"false\">:</mo><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">→</mo><mrow><mi>𝒫</mi></mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒫</mi></mrow><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math> is the set of probability measures on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>.\n\nThe GAN game is a zero-sum game, with objective function<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">(</mo><msub><mi>μ</mi><mrow><mi>G</mi></mrow></msub><mo>,</mo><msub><mi>μ</mi><mrow><mi>D</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">:=</mo><msub><mi mathvariant=\"normal\">E</mi><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∼</mo><msub><mi>μ</mi><mrow><mrow><mtext>ref</mtext></mrow></mrow></msub><mo>,</mo><mi>y</mi><mo stretchy=\"false\">∼</mo><msub><mi>μ</mi><mrow><mi>D</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mo stretchy=\"false\">[</mo><mi>ln</mi><mo>⁡</mo><mi>y</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">+</mo><msub><mi mathvariant=\"normal\">E</mi><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∼</mo><msub><mi>μ</mi><mrow><mi>G</mi></mrow></msub><mo>,</mo><mi>y</mi><mo stretchy=\"false\">∼</mo><msub><mi>μ</mi><mrow><mi>D</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mo stretchy=\"false\">[</mo><mi>ln</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math> The generator aims to minimize the objective, and the discriminator aims to maximize the objective.\n\nThe generator's task is to approach <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>G</mi></mrow></msub><mo stretchy=\"false\">≈</mo><msub><mi>μ</mi><mrow><mrow><mtext>ref</mtext></mrow></mrow></msub></mstyle></mrow></math>, that is, to match its own output distribution as closely as possible to the reference distribution.\n\n### Mathematical properties\n\nMeasure-theoretic considerations. This section provides some of the mathematical theory behind these methods.\n\nIn modern probability theory based on measure theory, a probability space also needs to be equipped with a σ-algebra. As a result, a more rigorous definition of the GAN game would make the following changes:\n\nEach probability space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><mrow><mi>ℬ</mi></mrow><mo>,</mo><msub><mi>μ</mi><mrow><mrow><mtext>ref</mtext></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> defines a GAN game.\n\nThe generator's strategy set is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒫</mi></mrow><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><mrow><mi>ℬ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the set of all probability measures <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math> on the measure-space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><mrow><mi>ℬ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nThe discriminator's strategy set is the set of Markov kernels <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>D</mi></mrow></msub><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><mrow><mi>ℬ</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">→</mo><mrow><mi>𝒫</mi></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo><mo>,</mo><mrow><mi>ℬ</mi></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℬ</mi></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the Borel σ-algebra on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>.\n\nSince issues of measurability never arise in practice, these will not concern us further.\n\nChoice of the strategy set.\n\n### Training and evaluating GAN\n\nUnstable convergence. While the GAN game has a unique global equilibrium point when both the generator and discriminator have access to their entire strategy sets, the equilibrium is no longer guaranteed when they have a restricted strategy set.\n\nIn practice, the generator has access only to measures of form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>Z</mi></mrow></msub><mo stretchy=\"false\">∘</mo><msubsup><mi>G</mi><mrow><mi>θ</mi></mrow><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msubsup></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>G</mi><mrow><mi>θ</mi></mrow></msub></mstyle></mrow></math> is a function computed by a neural network with parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>Z</mi></mrow></msub></mstyle></mrow></math> is an easily sampled distribution, such as the uniform or normal distribution. Similarly, the discriminator has access only to functions of form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mi>ζ</mi></mrow></msub></mstyle></mrow></math>, a function computed by a neural network with parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ζ</mi></mstyle></mrow></math>. These restricted strategy sets take up a *vanishingly small proportion* of their entire strategy sets.",
+ "history": "In 1991, Juergen Schmidhuber published \"artificial curiosity\", neural networks in a zero-sum game. The first network is a generative model that models a probability distribution over output patterns. The second network learns by gradient descent to predict the reactions of the environment to these patterns. GANs can be regarded as a case where the environmental reaction is 1 or 0 depending on whether the first network's output is in a given set.\n\nOther people had similar ideas but did not develop them similarly. An idea involving adversarial networks was published in a 2010 blog post by Olli Niemitalo. This idea was never implemented and did not involve stochasticity in the generator and thus was not a generative model. An idea similar to GANs was used to model animal behavior by Wei Li, Melvin Gauci and Roderich Gross in 2013.",
+ "researcher_talk": null,
+ "real_world": "Science. - Iteratively reconstruct astronomical images\n- Simulate gravitational lensing for dark matter research.\n- Model the distribution of dark matter in a particular direction in space and to predict the gravitational lensing that will occur.\n- Model high energy jet formation and showers through calorimeters of high-energy physics experiments.\n- Approximate bottlenecks in computationally expensive simulations of particle physics experiments. Applications in the context of present and proposed CERN experiments have demonstrated the potential of these methods for accelerating simulation and/or improving simulation fidelity.\n- Reconstruct velocity and scalar fields in turbulent flows.\n- GAN-generated molecules were validated experimentally in mice.\n\nMedical. GAN has been used for generating synthetic medical images, such as MRI and PET images.",
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Generative adversarial network?",
+   "back": "A generative adversarial network (GAN) is a class of machine learning frameworks and a prominent framework for approaching generative AI. The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014."
+  }
+ ],
+ "figure": {
+  "file": "Generative_adversarial_network.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Generative_adversarial_network.svg/960px-Generative_adversarial_network.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Generative_adversarial_network.svg",
+  "description": "Generative adversarial network",
+  "author": "Zhang, Aston and Lipton, Zachary C. and Li, Mu and Smola, Alexander J.",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Generative Adversarial Networks and Adversarial Autoencoders: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2111.13282",
+   "summary": "This is a tutorial and survey paper on Generative Adversarial Network (GAN), adversarial autoencoders, and their variants. We start with explaining adversarial learning and the vanilla GAN. Then, we explain the conditional GAN and DCGAN. The mode collapse problem is introduced and various methods, including minibatch GAN, unrolled GAN, BourGAN, mixture GAN, D2GAN, and Wasserstein GAN, are introduced for resolving this problem. Then, maximum likelihood estimation in GAN are explained along with f-GAN, adversarial variational Bayes, and Bayesian GAN. Then, we cover feature matching in GAN, InfoGAN, GRAN, LSGAN, energy-based GAN, CatGAN, MMD GAN, LapGAN, progressive GAN, triple GAN, LAG, GMAN,…",
+   "published": "2021-11-26",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi",
+    "Fakhri Karray",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Generative Adversarial Network in Medical Imaging: A Review",
+   "url": "https://arxiv.org/abs/1809.07294",
+   "summary": "Generative adversarial networks have gained a lot of attention in the computer vision community due to their capability of data generation without explicitly modelling the probability density function. The adversarial loss brought by the discriminator provides a clever way of incorporating unlabeled samples into training and imposing higher order consistency. This has proven to be useful in many cases, such as domain adaptation, data augmentation, and image-to-image translation. These properties have attracted researchers in the medical imaging community, and we have seen rapid adoption in many traditional and novel applications, such as image reconstruction, segmentation, detection,…",
+   "published": "2018-09-19",
+   "authors": [
+    "Xin Yi",
+    "Ekta Walia",
+    "Paul Babyn"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "NIPS 2016 Tutorial: Generative Adversarial Networks",
+   "url": "https://arxiv.org/abs/1701.00160",
+   "summary": "This report summarizes the tutorial presented by the author at NIPS 2016 on generative adversarial networks (GANs). The tutorial describes: (1) Why generative modeling is a topic worth studying, (2) how generative models work, and how GANs compare to other generative models, (3) the details of how GANs work, (4) research frontiers in GANs, and (5) state-of-the-art image models that combine GANs with other methods. Finally, the tutorial contains three exercises for readers to complete, and the solutions to these exercises.",
+   "published": "2016-12-31",
+   "authors": [
+    "Ian Goodfellow"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Generative adversarial network",
+   "url": "https://en.wikipedia.org/wiki/Generative_adversarial_network"
+  },
+  {
+   "title": "Wikimedia Commons: Generative_adversarial_network.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Generative_adversarial_network.svg"
+  },
+  {
+   "title": "Generative Adversarial Networks and Adversarial Autoencoders: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2111.13282"
+  },
+  {
+   "title": "Generative Adversarial Network in Medical Imaging: A Review",
+   "url": "https://arxiv.org/abs/1809.07294"
+  },
+  {
+   "title": "NIPS 2016 Tutorial: Generative Adversarial Networks",
+   "url": "https://arxiv.org/abs/1701.00160"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Generative adversarial network\" (revision 1388821650), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Generative_adversarial_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "database",
+ "title": "Database",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-05T06:27:46+00:00",
+ "tldr": "In computing, a database is an organized collection of data or a type of data store based on the use of a database management system (DBMS), the software that interacts with end users, applications, and the database itself to capture and analyze the data. The DBMS additionally encompasses the core facilities provided to administer the database.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The sum total of the database, the DBMS and the associated applications can be referred to as a database system. Often the term \"database\" is also used loosely to refer to any of the DBMS, the database system or an application associated with the database. Small databases can be stored on a file system, while large databases are hosted on computer clusters or cloud storage. The design of databases spans formal techniques and practical considerations, including data modeling, efficient data representation and storage, query languages, security and privacy of sensitive data, and distributed computing issues, including supporting concurrent access and fault tolerance. Computer scientists may classify database management systems according to the database models that they support. Relational databases became dominant in the 1980s.\n\n### Terminology\n\nFormally, a database refers to a set of related data accessed through the use of a database management system (DBMS), which is an integrated set of computer software that allows users to interact with one or more databases and provides access to all of the data contained in the database (although restrictions may exist that limit access to particular data). The DBMS provides various functions that allow entry, storage and retrieval of large quantities of information and provides ways to manage how that information is organized.\n\nBecause of the close relationship between them, the term \"database\" is often used casually to refer to both a database and the DBMS used to manipulate it.\n\n### Classification terms\n\nOne way to classify databases involves the type of their contents, for example: bibliographic, document-text, statistical, or multimedia objects. Another way is by their application area, for example: accounting, music compositions, movies, banking, manufacturing, or insurance. A third way is by some technical aspect, such as the database structure or interface type. This section lists a few of the adjectives used to characterize different kinds of databases.\n\n- An in-memory database is a database that primarily resides in main memory, but is typically backed-up by non-volatile computer data storage. Main memory databases are faster than disk databases, and so are often used where response time is critical, such as in telecommunications network equipment.\n\n### Database management system\n\nConnolly and Begg define database management system (DBMS) as a \"software system that enables users to define, create, maintain and control access to the database.\" Examples of DBMS include MySQL, MariaDB, PostgreSQL, Microsoft SQL Server, Oracle Database, and Microsoft Access.\n\nThe DBMS acronym is sometimes extended to indicate the underlying database model, with RDBMS for the relational, OODBMS for the object (oriented) and ORDBMS for the object–relational model. Other extensions can indicate some other characteristics, such as DDBMS for a distributed database management systems.\n\nThe functionality provided by a DBMS can vary enormously. The core functionality is the storage, retrieval and update of data.",
+ "history": "The sizes, capabilities, and performance of databases and their respective DBMSs have grown in orders of magnitude. These performance increases were enabled by the technology progress in the areas of processors, computer memory, computer storage, and computer networks. The concept of a database was made possible by the emergence of direct access storage media such as magnetic disks, which became widely available in the mid-1960s; earlier systems relied on sequential storage of data on magnetic tape. The subsequent development of database technology can be divided into three eras based on data model or structure: navigational, SQL/relational, and post-relational.\n\nThe two main early navigational data models were the hierarchical model and the CODASYL model (network model).",
+ "researcher_talk": null,
+ "real_world": "Databases are used to support internal operations of organizations and to underpin online interactions with customers and suppliers (see Enterprise software).\n\nDatabases are used to hold administrative information and more specialized data, such as engineering data or economic models. Examples include computerized library systems, flight reservation systems, computerized parts inventory systems, and many content management systems that store websites as collections of webpages in a database.",
+ "connections": [
+  "Quantum computing",
+  "Intelligent database",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Database?",
+   "back": "In computing, a database is an organized collection of data or a type of data store based on the use of a database management system (DBMS), the software that interacts with end users, applications, and the database itself to capture and analyze the data. The DBMS additionally encompasses the core facilities provided to administer the database."
+  }
+ ],
+ "figure": {
+  "file": "DVD_Rental_Query.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/DVD_Rental_Query.png/960px-DVD_Rental_Query.png",
+  "page": "https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png",
+  "description": "An SQL select statement against a publicly available teaching database.",
+  "author": "BernardoSulzbach",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Understanding Graph Databases: A Comprehensive Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2411.09999",
+   "summary": "This tutorial serves as a comprehensive guide for understanding graph databases, focusing on the fundamentals of graph theory while showcasing practical applications across various fields. It starts by introducing foundational concepts and delves into the structure of graphs through nodes and edges, covering different types such as undirected, directed, weighted, and unweighted graphs. Key graph properties, terminologies, and essential algorithms for network analysis are outlined, including Dijkstras shortest path algorithm and methods for calculating node centrality and graph connectivity. The tutorial highlights the advantages of graph databases over traditional relational databases,…",
+   "published": "2024-11-15",
+   "authors": [
+    "Sydney Anuyah",
+    "Victor Bolade",
+    "Oluwatosin Agbaakin"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to RNA Databases",
+   "url": "https://arxiv.org/abs/1206.4084",
+   "summary": "We present an introduction to RNA databases. The history and technology behind RNA databases is briefly discussed. We examine differing methods of data collection and curation, and discuss their impact on both the scope and accuracy of the resulting databases. Finally, we demonstrate these principals through detailed examination of four leading RNA databases: Noncode, miRBase, Rfam, and SILVA.",
+   "published": "2012-06-18",
+   "authors": [
+    "Marc P. Hoeppner",
+    "Lars E. Barquist",
+    "Paul P. Gardner"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Functional dependency in Relational Databases",
+   "url": "https://arxiv.org/abs/1103.4979",
+   "summary": "This write-up is the suggested lecture notes for a second level course on advanced topics in database systems for master's students of Computer Science with a theoretical focus. A prerequisite in algorithms and an exposure to database systems are required. Additional reading may require exposure to mathematical logic. The starting point for these notes are from M.Y.Vardi's survey listed herein as a reference - some of the proofs are presented as such . This select rewrite on functional dependency is intended to provide a few clarifications even though radically new design approaches are now being proposed.",
+   "published": "2011-03-25",
+   "authors": [
+    "K. Viswanathan Iyer"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Database",
+   "url": "https://en.wikipedia.org/wiki/Database"
+  },
+  {
+   "title": "Wikimedia Commons: DVD_Rental_Query.png",
+   "url": "https://commons.wikimedia.org/wiki/File:DVD_Rental_Query.png"
+  },
+  {
+   "title": "Understanding Graph Databases: A Comprehensive Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2411.09999"
+  },
+  {
+   "title": "An Introduction to RNA Databases",
+   "url": "https://arxiv.org/abs/1206.4084"
+  },
+  {
+   "title": "An Introduction to Functional dependency in Relational Databases",
+   "url": "https://arxiv.org/abs/1103.4979"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Database\" (revision 1389139271), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Database",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

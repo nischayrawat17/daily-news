@@ -1,0 +1,91 @@
+{
+ "id": "trajectory-optimization",
+ "title": "Trajectory optimization",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T06:26:25+00:00",
+ "tldr": "Trajectory optimization is the process of designing a trajectory that minimizes (or maximizes) some measure of performance while satisfying a set of constraints. Generally speaking, trajectory optimization is a technique for computing an open-loop solution to an optimal control problem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is often used for systems where computing the full closed-loop solution is not required, impractical or impossible. If a trajectory optimization problem can be solved at a rate given by the inverse of the Lipschitz constant, then it can be used iteratively to generate a closed-loop solution in the sense of Caratheodory. If only the first step of the trajectory is executed for an infinite-horizon problem, then this is known as Model Predictive Control (MPC). Although the idea of trajectory optimization has been around for hundreds of years (calculus of variations, brachistochrone problem), it only became practical for real-world problems with the advent of the computer. Many of the original applications of trajectory optimization were in the aerospace industry, computing rocket and missile launch trajectories.\n\n### Terminology\n\nDecision variables\nThe set of unknowns to be found using optimization.\n\nTrajectory optimization problem\nA special type of optimization problem where the decision variables are functions, rather than real numbers.\n\nParameter optimization\nAny optimization problem where the decision variables are real numbers.\n\nNonlinear program\nA class of constrained parameter optimization where either the objective function or constraints are nonlinear.\n\nIndirect method\nAn indirect method for solving a trajectory optimization problem proceeds in three steps: 1) Analytically construct the necessary and sufficient conditions for optimality, 2) Discretize these conditions, constructing a constrained parameter optimization problem, 3) Solve that optimization problem.\n\n### Trajectory optimization techniques\n\nThe techniques to any optimization problems can be divided into two categories: indirect and direct. An indirect method works by analytically constructing the necessary and sufficient conditions for optimality, which are then solved numerically. A direct method attempts a direct numerical solution by constructing a sequence of continually improving approximations to the optimal solution.\n\nThe optimal control problem is an infinite-dimensional optimization problem, since the decision variables are functions, rather than real numbers. All solution techniques perform transcription, a process by which the trajectory optimization problem (optimizing over functions) is converted into a constrained parameter optimization problem (optimizing over real numbers).\n\n### Comparison of techniques\n\nThere are many techniques to choose from when solving a trajectory optimization problem. There is no best method, but some methods might do a better job on specific problems. This section provides a rough understanding of the trade-offs between methods.\n\nIndirect vs. direct methods. When solving a trajectory optimization problem with an indirect method, you must explicitly construct the adjoint equations and their gradients. This is often difficult to do, but it gives an excellent accuracy metric for the solution. Direct methods are much easier to set up and solve, but do not have a built-in accuracy metric. As a result, direct methods are more widely used, especially in non-critical applications. Indirect methods still have a place in specialized applications, particularly aerospace, where accuracy is critical.",
+ "history": "Trajectory optimization first showed up in 1697, with the introduction of the brachystochrone problem: find the shape of a wire such that a bead sliding along it will move between two points in the minimum time. The interesting thing about this problem is that it is optimizing over a curve (the shape of the wire), rather than a single number. The most famous of the solutions was computed using calculus of variations.\n\nIn the 1950s, the digital computer started to make trajectory optimization practical for solving real-world problems. The first optimal control approaches grew out of the calculus of variations, based on the research of Gilbert Ames Bliss and Bryson in America, and Pontryagin in Russia. Pontryagin's maximum principle is of particular note. These early researchers created the foundation of what we now call indirect methods for trajectory optimization.",
+ "researcher_talk": null,
+ "real_world": "There are a wide variety of applications for trajectory optimization, primarily in robotics: industry, manipulation, walking, path-planning, and aerospace. It can also be used for modeling and estimation.\n\nRobotic manipulators. Depending on the configuration, open-chain robotic manipulators require a degree of trajectory optimization. For instance, a robotic arm with 7 joints and 7 links (7-DOF) is a redundant system where one cartesian position of an end-effector can correspond to an infinite number of joint angle positions, thus this redundancy can be used to optimize a trajectory to, for example, avoid any obstacles in the workspace or minimize the torque in the joints. Computing the desired path for robotic manipulators is useful in industrial manufacturing.\n\nManufacturing and processing.",
+ "connections": [
+  "Mathematical optimization",
+  "Optimal control",
+  "Model predictive control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Trajectory optimization?",
+   "back": "Trajectory optimization is the process of designing a trajectory that minimizes (or maximizes) some measure of performance while satisfying a set of constraints. Generally speaking, trajectory optimization is a technique for computing an open-loop solution to an optimal control problem."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Equality Constrained Diffusion for Direct Trajectory Optimization",
+   "url": "https://arxiv.org/abs/2410.01939",
+   "summary": "The recent success of diffusion-based generative models in image and natural language processing has ignited interest in diffusion-based trajectory optimization for nonlinear control systems. Existing methods cannot, however, handle the nonlinear equality constraints necessary for direct trajectory optimization. As a result, diffusion-based trajectory optimizers are currently limited to shooting methods, where the nonlinear dynamics are enforced by forward rollouts. This precludes many of the benefits enjoyed by direct methods, including flexible state constraints, reduced numerical sensitivity, and easy initial guess specification. In this paper, we present a method for diffusion-based…",
+   "published": "2024-10-02",
+   "authors": [
+    "Vince Kurtz",
+    "Joel W. Burdick"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "PAD-TRO: Projection-Augmented Diffusion for Direct Trajectory Optimization",
+   "url": "https://arxiv.org/abs/2510.04436",
+   "summary": "Recently, diffusion models have gained popularity and attention in trajectory optimization due to their capability of modeling multi-modal probability distributions. However, addressing nonlinear equality constraints, i.e, dynamic feasibility, remains a great challenge in diffusion-based trajectory optimization. Recent diffusion-based trajectory optimization frameworks rely on a single-shooting style approach where the denoised control sequence is applied to forward propagate the dynamical system, which cannot explicitly enforce constraints on the states and frequently leads to sub-optimal solutions. In this work, we propose a novel direct trajectory optimization approach via model-based…",
+   "published": "2025-10-06",
+   "authors": [
+    "Jushan Chen",
+    "Santiago Paternain"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "DiffTORI: Differentiable Trajectory Optimization for Deep Reinforcement and Imitation Learning",
+   "url": "https://arxiv.org/abs/2402.05421",
+   "summary": "This paper introduces DiffTORI, which utilizes Differentiable Trajectory Optimization as the policy representation to generate actions for deep Reinforcement and Imitation learning. Trajectory optimization is a powerful and widely used algorithm in control, parameterized by a cost and a dynamics function. The key to our approach is to leverage the recent progress in differentiable trajectory optimization, which enables computing the gradients of the loss with respect to the parameters of trajectory optimization. As a result, the cost and dynamics functions of trajectory optimization can be learned end-to-end. DiffTORI addresses the ``objective mismatch'' issue of prior model-based RL…",
+   "published": "2024-02-08",
+   "authors": [
+    "Weikang Wan",
+    "Ziyu Wang",
+    "Yufei Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Trajectory optimization",
+   "url": "https://en.wikipedia.org/wiki/Trajectory_optimization"
+  },
+  {
+   "title": "Equality Constrained Diffusion for Direct Trajectory Optimization",
+   "url": "https://arxiv.org/abs/2410.01939"
+  },
+  {
+   "title": "PAD-TRO: Projection-Augmented Diffusion for Direct Trajectory Optimization",
+   "url": "https://arxiv.org/abs/2510.04436"
+  },
+  {
+   "title": "DiffTORI: Differentiable Trajectory Optimization for Deep Reinforcement and Imitation Learning",
+   "url": "https://arxiv.org/abs/2402.05421"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Trajectory optimization\" (revision 1384636238), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Trajectory_optimization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

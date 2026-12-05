@@ -1,0 +1,95 @@
+{
+ "id": "batch-normalization",
+ "title": "Batch normalization",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T06:30:18+00:00",
+ "tldr": "In artificial neural networks, batch normalization (also known as batch norm) is a normalization technique used to make training faster and more stable by adjusting the inputs to each layer—re-centering them around zero and re-scaling them to a standard size. It was introduced by Sergey Ioffe and Christian Szegedy in 2015.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Experts still debate why batch normalization works so well. It was initially thought to tackle *internal covariate shift*, a problem where parameter initialization and changes in the distribution of the inputs of each layer affect the learning rate of the network. However, newer research suggests it does not fix this shift but instead smooths the objective function—a mathematical guide the network follows to improve—enhancing performance. In very deep networks, batch normalization can initially cause a severe gradient explosion—where updates to the network grow uncontrollably large—but this is managed with shortcuts called skip connections in residual networks. Another theory is that batch normalization adjusts data by handling its size and path separately, speeding up training.\n\n### Internal covariate shift\n\nEach layer in a neural network has inputs that follow a specific distribution, which shifts during training due to two main factors: the random starting values of the network’s settings (parameter initialization) and the natural variation in the input data. This shifting pattern affecting the inputs to the network’s inner layers is called internal covariate shift. While a strict definition is not fully agreed upon, experiments show that it involves changes in the means and variances of these inputs during training.\n\nBatch normalization was first developed to address internal covariate shift. During training, as the parameters of preceding layers adjust, the distribution of inputs to the current layer changes accordingly, such that the current layer needs to constantly readjust to new distributions.\n\n### Procedures\n\nTransformation. In a neural network, batch normalization is achieved through a normalization step that fixes the means and variances of each layer's inputs. Ideally, the normalization would be conducted over the entire training set, but to use this step jointly with stochastic optimization methods, it is impractical to use the global information. Thus, normalization is restrained to each mini-batch in the training process.\n\nLet us use *B* to denote a mini-batch of size *m* of the entire training set. The empirical mean and variance of *B* could thus be denoted as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>B</mi></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>m</mi></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>σ</mi><mrow><mi>B</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>m</mi></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>μ</mi><mrow><mi>B</mi></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>.\n\nFor a layer of the network with *d-*dimensional input, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msup><mi>x</mi><mrow><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo>,</mo><mi>...</mi><mo>,</mo><msup><mi>x</mi><mrow><mrow><mo stretchy=\"false\">(</mo><mi>d</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, each dimension of its input is then normalized (i.e.\n\n### Theory\n\nAlthough batch normalization has become popular due to its strong empirical performance, the working mechanism of the method is not yet well-understood. The explanation made in the original paper was that batch norm works by reducing internal covariate shift, but this has been challenged by more recent work. One experiment trained a VGG-16 network under 3 different training regimes: standard (no batch norm), batch norm, and batch norm with noise added to each layer during training. In the third model, the noise has non-zero mean and non-unit variance, i.e. it explicitly introduces covariate shift. Despite this, it showed similar accuracy to the second model, and both performed better than the first, suggesting that covariate shift is not the reason that batch norm improves performance.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Physics-informed neural networks",
+  "Normalization (machine learning)",
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Batch normalization?",
+   "back": "In artificial neural networks, batch normalization (also known as batch norm) is a normalization technique used to make training faster and more stable by adjusting the inputs to each layer—re-centering them around zero and re-scaling them to a standard size. It was introduced by Sergey Ioffe and Christian Szegedy in 2015."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Batch Normalization Explained",
+   "url": "https://arxiv.org/abs/2209.14778",
+   "summary": "A critically important, ubiquitous, and yet poorly understood ingredient in modern deep networks (DNs) is batch normalization (BN), which centers and normalizes the feature maps. To date, only limited progress has been made understanding why BN boosts DN learning and inference performance; work has focused exclusively on showing that BN smooths a DN's loss landscape. In this paper, we study BN theoretically from the perspective of function approximation; we exploit the fact that most of today's state-of-the-art DNs are continuous piecewise affine (CPA) splines that fit a predictor to the training data via affine mappings defined over a partition of the input space (the so-called \"linear…",
+   "published": "2022-09-29",
+   "authors": [
+    "Randall Balestriero",
+    "Richard G. Baraniuk"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Understanding Batch Normalization",
+   "url": "https://arxiv.org/abs/1806.02375",
+   "summary": "Batch normalization (BN) is a technique to normalize activations in intermediate layers of deep neural networks. Its tendency to improve accuracy and speed up training have established BN as a favorite technique in deep learning. Yet, despite its enormous success, there remains little consensus on the exact reason and mechanism behind these improvements. In this paper we take a step towards a better understanding of BN, following an empirical approach. We conduct several experiments, and show that BN primarily enables training with larger learning rates, which is the cause for faster convergence and better generalization. For networks without BN we demonstrate how large gradient updates can…",
+   "published": "2018-06-01",
+   "authors": [
+    "Johan Bjorck",
+    "Carla Gomes",
+    "Bart Selman",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Decorrelated Batch Normalization",
+   "url": "https://arxiv.org/abs/1804.08450",
+   "summary": "Batch Normalization (BN) is capable of accelerating the training of deep models by centering and scaling activations within mini-batches. In this work, we propose Decorrelated Batch Normalization (DBN), which not just centers and scales activations but whitens them. We explore multiple whitening techniques, and find that PCA whitening causes a problem we call stochastic axis swapping, which is detrimental to learning. We show that ZCA whitening does not suffer from this problem, permitting successful learning. DBN retains the desirable qualities of BN and further improves BN's optimization efficiency and generalization ability. We design comprehensive experiments to show that DBN can…",
+   "published": "2018-04-23",
+   "authors": [
+    "Lei Huang",
+    "Dawei Yang",
+    "Bo Lang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Batch normalization",
+   "url": "https://en.wikipedia.org/wiki/Batch_normalization"
+  },
+  {
+   "title": "Batch Normalization Explained",
+   "url": "https://arxiv.org/abs/2209.14778"
+  },
+  {
+   "title": "Understanding Batch Normalization",
+   "url": "https://arxiv.org/abs/1806.02375"
+  },
+  {
+   "title": "Decorrelated Batch Normalization",
+   "url": "https://arxiv.org/abs/1804.08450"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Batch normalization\" (revision 1382561856), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Batch_normalization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

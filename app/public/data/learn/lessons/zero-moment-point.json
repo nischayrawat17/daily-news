@@ -1,0 +1,93 @@
+{
+ "id": "zero-moment-point",
+ "title": "Zero moment point",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T06:32:22+00:00",
+ "tldr": "The zero moment point (also referred to as zero-tilting moment point) is a concept related to the dynamics and control of legged locomotion, *e.g.*, for humanoid or quadrupedal robots. It specifies the point with respect to which reaction forces at the contacts between the feet and the ground do not produce any moment in the horizontal direction, *i.e.*, the point where the sum of horizontal inertia and gravity forces is zero.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The concept assumes the contact area is planar and has sufficiently high friction to keep the feet from sliding.\n\n### Introduction\n\nThis concept was introduced to the legged locomotion community in January 1968 by Miomir Vukobratović and Davor Juričić at The Third All-Union Congress of Theoretical and Applied Mechanics in Moscow. The term \"zero moment point\" itself was coined in works that followed between 1970 and 1972, and was widely and successfully reproduced in works from robotics groups around the world.\n\nThe zero moment point is an important concept in the motion planning for biped robots. Since they have only two points of contact with the floor and they are supposed to walk, \"run\" or \"jump\" (in the motion context), their motion has to be planned concerning the dynamical stability of their whole body.\n\n### Calculation\n\nThe resultant force of the inertia and gravity forces acting on a biped robot is expressed by the formula:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>F</mi><mrow></mrow><mrow><mrow><mi>g</mi><mi>i</mi></mrow></mrow></msubsup><mo stretchy=\"false\">=</mo><mi>m</mi><mi>g</mi><mo stretchy=\"false\">−</mo><mi>m</mi><msub><mi>a</mi><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> is the total mass of the robot, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi></mstyle></mrow></math> is the acceleration of the gravity, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> is the center of mass and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math> is the acceleration of the center of mass.\n\nThe moment in any point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> can be defined as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>M</mi><mrow><mi>X</mi></mrow><mrow><mrow><mi>g</mi><mi>i</mi></mrow></mrow></msubsup><mo stretchy=\"false\">=</mo><mrow><mover><mrow><mi>X</mi><mi>G</mi></mrow><mo>→</mo></mover></mrow><mo stretchy=\"false\">×</mo><mi>m</mi><mi>g</mi><mo stretchy=\"false\">−</mo><mrow><mover><mrow><mi>X</mi><mi>G</mi></mrow><mo>→</mo></mover></mrow><mo stretchy=\"false\">×</mo><mi>m</mi><msub><mi>a</mi><mrow><mi>G</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mover><mi>H</mi><mo>˙</mo></mover><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>H</mi><mo>˙</mo></mover><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math> is the rate of angular momentum at the center of mass.\n\nThe Newton–Euler equations of the global motion of the biped robot can be written as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>F</mi><mrow></mrow><mrow><mi>c</mi></mrow></msubsup><mo stretchy=\"false\">+</mo><mi>m</mi><mi>g</mi><mo stretchy=\"false\">=</mo><mi>m</mi><msub><mi>a</mi><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>M</mi><mrow><mi>X</mi></mrow><mrow><mi>c</mi></mrow></msubsup><mo stretchy=\"false\">+</mo><mrow><mover><mrow><mi>X</mi><mi>G</mi></mrow><mo>→</mo></mover></mrow><mo stretchy=\"false\">×</mo><mi>m</mi><mi>g</mi><mo stretchy=\"false\">=</mo><msub><mover><mi>H</mi><mo>˙</mo></mover><mrow><mi>G</mi></mrow></msub><mo stretchy=\"false\">+</mo><mrow><mover><mrow><mi>X</mi><mi>G</mi></mrow><mo>→</mo></mover></mrow><mo stretchy=\"false\">×</mo><mi>m</mi><msub><mi>a</mi><mrow><mi>G</mi></mrow></msub></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>F</mi><mrow></mrow><mrow><mi>c</mi></mrow></msubsup></mstyle></mrow></math> is the resultant of the contact forces at X and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>M</mi><mrow><mi>X</mi></mrow><mrow><mi>c</mi></mrow></msubsup></mstyle></mrow></math> is the moment related with contact forces about any point X.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Zero moment point has been proposed as a metric that can be used to assess stability against tipping over of robots like the iRobot PackBot when navigating ramps and obstacles.",
+ "connections": [
+  "Motion planning",
+  "DARPA Robotics Challenge",
+  "Humanoid robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Zero moment point?",
+   "back": "The zero moment point (also referred to as zero-tilting moment point) is a concept related to the dynamics and control of legged locomotion, *e.g.*, for humanoid or quadrupedal robots. It specifies the point with respect to which reaction forces at the contacts between the feet and the ground do not produce any moment in the horizontal direction, *i.e.*, the point where the sum of horizontal inertia and gravity forces is zero."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Rollover Prevention for Mobile Robots with Control Barrier Functions: Differentiator-Based Adaptation and Projection-to-State Safety",
+   "url": "https://arxiv.org/abs/2403.08916",
+   "summary": "This paper develops rollover prevention guarantees for mobile robots using control barrier function (CBF) theory, and demonstrates the method experimentally. We consider a safety measure based on a zero moment point condition through the lens of CBFs. However, these conditions depend on time-varying and noisy parameters. To address this issue, we present a differentiator-based safety-critical controller that estimates these parameters and pairs Input-to-State Stable (ISS) differentiator dynamics with CBFs to achieve rigorous safety guarantees. Additionally, to ensure safety in the presence of disturbances, we utilize a time-varying extension of Projection-to-State Safety (PSSf). The…",
+   "published": "2024-03-13",
+   "authors": [
+    "Ersin Das",
+    "Aaron D. Ames",
+    "Joel W. Burdick"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Enabling steep slope walking on Husky using reduced order modeling and quadratic programming",
+   "url": "https://arxiv.org/abs/2411.11788",
+   "summary": "Wing-assisted inclined running (WAIR) observed in some young birds, is an attractive maneuver that can be extended to legged aerial systems. This study proposes a control method using a modified Variable Length Inverted Pendulum (VLIP) by assuming a fixed zero moment point and thruster forces collocated at the center of mass of the pendulum. A QP MPC is used to find the optimal ground reaction forces and thruster forces to track a reference position and velocity trajectory. Simulation results of this VLIP model on a slope of 40 degrees is maintained and shows thruster forces that can be obtained through posture manipulation. The simulation also provides insight to how the combined efforts…",
+   "published": "2024-11-18",
+   "authors": [
+    "Kaushik Venkatesh Krishnamurthy",
+    "Eric Sihite",
+    "Chenghao Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Emergence of Human-comparable Balancing Behaviors by Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/1809.02074",
+   "summary": "This paper presents a hierarchical framework based on deep reinforcement learning that learns a diversity of policies for humanoid balance control. Conventional zero moment point based controllers perform limited actions during under-actuation, whereas the proposed framework can perform human-like balancing behaviors such as active push-off of ankles. The learning is done through the design of an explainable reward based on physical constraints. The simulated results are presented and analyzed. The successful emergence of human-like behaviors through deep reinforcement learning proves the feasibility of using an AI-based approach for learning humanoid balancing control in a unified…",
+   "published": "2018-09-06",
+   "authors": [
+    "Chuanyu Yang",
+    "Taku Komura",
+    "Zhibin Li"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Zero moment point",
+   "url": "https://en.wikipedia.org/wiki/Zero_moment_point"
+  },
+  {
+   "title": "Rollover Prevention for Mobile Robots with Control Barrier Functions: Differentiator-Based Adaptation and Projection-to-State Safety",
+   "url": "https://arxiv.org/abs/2403.08916"
+  },
+  {
+   "title": "Enabling steep slope walking on Husky using reduced order modeling and quadratic programming",
+   "url": "https://arxiv.org/abs/2411.11788"
+  },
+  {
+   "title": "Emergence of Human-comparable Balancing Behaviors by Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/1809.02074"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Zero moment point\" (revision 1379403269), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Zero_moment_point",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "id": "alexnet",
+ "title": "AlexNet",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "history"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-05T06:35:22+00:00",
+ "tldr": "AlexNet is a convolutional neural network architecture developed for image classification tasks, notably achieving prominence through its performance in the ImageNet Large Scale Visual Recognition Challenge (ILSVRC). It classifies images into 1,000 distinct object categories and is regarded as the first widely recognized application of deep convolutional networks in large-scale visual recognition.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Developed in 2012 by Alex Krizhevsky in collaboration with Ilya Sutskever and his Ph.D. advisor Geoffrey Hinton at the University of Toronto, the model contains 60 million parameters and 650,000 neurons. The original paper's primary result was that the depth of the model was essential for its high performance, which was computationally expensive, but made feasible due to the utilization of graphics processing units (GPUs) during training. The three formed team SuperVision and submitted AlexNet in the ImageNet Large Scale Visual Recognition Challenge on September 30, 2012. The network achieved a top-5 error rate of 15.3% to win the contest, more than 10.8% points better than the runner-up.\n\n### Architecture\n\nAlexNet contains eight layers: the first five are convolutional layers, some of them followed by max-pooling layers, and the last three are fully connected layers. The network, except the last layer, is split into two copies, each run on one GPU, because the network did not fit the VRAM of a single Nvidia GTX 580 3GB GPU. The entire structure can be written as\n\n(CONV → RN → MP)2 → (CONV3 → MP) → (FC → DO)2 → Linear → softmax\n\nwhere\n\n- CONV = convolutional layer (with ReLU activation)\n- RN = local response normalization\n- MP = max-pooling\n- FC = fully connected layer (with ReLU activation)\n- Linear = fully connected layer (without activation)\n- DO = dropout\n\nNotably, the convolutional layers 3, 4, 5 were connected to one another without any pooling or normalization.\n\n### Training\n\nThe ImageNet training set contained 1.2 million images. The model was trained for 90 epochs over a period of five to six days using two Nvidia GTX 580 GPUs (3GB each). These GPUs have a theoretical performance of 1.581 TFLOPS in float32 and were priced at US$500 upon release. Each forward pass of AlexNet required approximately 1.43 GFLOPs. Based on these values, the two GPUs together were theoretically capable of performing over 2,200 forward passes per second under ideal conditions.\n\nThe dataset images were stored in JPEG format and took up 27GB of disk. The neural network took up 2GB of RAM on each GPU and around 5GB of system RAM during training. The GPUs were responsible for training, while the CPUs were responsible both for loading images from disk and for data-augmenting the images.",
+ "history": "Previous work. In 1980, Kunihiko Fukushima proposed an early CNN named neocognitron. It was trained by an unsupervised learning algorithm. The LeNet-5 (Yann LeCun et al., 1989) was trained by supervised learning with backpropagation algorithm, with an architecture that is essentially the same as AlexNet on a small scale.\n\nMax pooling was used in 1990 for speech processing (essentially a 1-dimensional CNN).\n\nDuring the 2000s, as GPU hardware improved, some researchers adapted these for general-purpose computing, including neural network training. (K. Chellapilla et al., 2006) trained a CNN on GPU that was 4 times faster than an equivalent CPU implementation. (Raina et al 2009) trained a deep belief network with 100 million parameters on an Nvidia GeForce GTX 280 at up to 70 times speedup over CPUs.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Convolutional neural network",
+  "Region-based convolutional neural network",
+  "Graph neural network",
+  "Neural network (machine learning)",
+  "Recurrent neural network"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is AlexNet?",
+   "back": "AlexNet is a convolutional neural network architecture developed for image classification tasks, notably achieving prominence through its performance in the ImageNet Large Scale Visual Recognition Challenge (ILSVRC). It classifies images into 1,000 distinct object categories and is regarded as the first widely recognized application of deep convolutional networks in large-scale visual recognition."
+  }
+ ],
+ "figure": {
+  "file": "AlexNet_block_diagram.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/AlexNet_block_diagram.svg/960px-AlexNet_block_diagram.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:AlexNet_block_diagram.svg",
+  "description": "AlexNet block diagram",
+  "author": "Zhang, Aston and Lipton, Zachary C. and Li, Mu and Smola, Alexander J.",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Review of AlexNet for Medical Image Classification",
+   "url": "https://arxiv.org/abs/2311.08655",
+   "summary": "In recent years, the rapid development of deep learning has led to a wide range of applications in the field of medical image classification. The variants of neural network models with ever-increasing performance share some commonalities: to try to mitigate overfitting, improve generalization, avoid gradient vanishing and exploding, etc. AlexNet first utilizes the dropout technique to mitigate overfitting and the ReLU activation function to avoid gradient vanishing. Therefore, we focus our discussion on AlexNet, which has contributed greatly to the development of CNNs in 2012. After reviewing over 40 papers, including journal papers and conference papers, we give a narrative on the…",
+   "published": "2023-11-15",
+   "authors": [
+    "Wenhao Tang",
+    "Junding Sun",
+    "Shuihua Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The History Began from AlexNet: A Comprehensive Survey on Deep Learning Approaches",
+   "url": "https://arxiv.org/abs/1803.01164",
+   "summary": "Deep learning has demonstrated tremendous success in variety of application domains in the past few years. This new field of machine learning has been growing rapidly and applied in most of the application domains with some new modalities of applications, which helps to open new opportunity. There are different methods have been proposed on different category of learning approaches, which includes supervised, semi-supervised and un-supervised learning. The experimental results show state-of-the-art performance of deep learning over traditional machine learning approaches in the field of Image Processing, Computer Vision, Speech Recognition, Machine Translation, Art, Medical imaging, Medical…",
+   "published": "2018-03-03",
+   "authors": [
+    "Md Zahangir Alom",
+    "Tarek M. Taha",
+    "Christopher Yakopcic",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Transfer Learning using CNN for Handwritten Devanagari Character Recognition",
+   "url": "https://arxiv.org/abs/1909.08774",
+   "summary": "This paper presents an analysis of pre-trained models to recognize handwritten Devanagari alphabets using transfer learning for Deep Convolution Neural Network (DCNN). This research implements AlexNet, DenseNet, Vgg, and Inception ConvNet as a fixed feature extractor. We implemented 15 epochs for each of AlexNet, DenseNet 121, DenseNet 201, Vgg 11, Vgg 16, Vgg 19, and Inception V3. Results show that Inception V3 performs better in terms of accuracy achieving 99% accuracy with average epoch time 16.3 minutes while AlexNet performs fastest with 2.2 minutes per epoch and achieving 98\\% accuracy.",
+   "published": "2019-09-19",
+   "authors": [
+    "Nagender Aneja",
+    "Sandhya Aneja"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: AlexNet",
+   "url": "https://en.wikipedia.org/wiki/AlexNet"
+  },
+  {
+   "title": "Wikimedia Commons: AlexNet_block_diagram.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:AlexNet_block_diagram.svg"
+  },
+  {
+   "title": "Review of AlexNet for Medical Image Classification",
+   "url": "https://arxiv.org/abs/2311.08655"
+  },
+  {
+   "title": "The History Began from AlexNet: A Comprehensive Survey on Deep Learning Approaches",
+   "url": "https://arxiv.org/abs/1803.01164"
+  },
+  {
+   "title": "Transfer Learning using CNN for Handwritten Devanagari Character Recognition",
+   "url": "https://arxiv.org/abs/1909.08774"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"AlexNet\" (revision 1388583077), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/AlexNet",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

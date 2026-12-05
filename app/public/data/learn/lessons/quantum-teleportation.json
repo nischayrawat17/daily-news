@@ -1,0 +1,90 @@
+{
+ "id": "quantum-teleportation",
+ "title": "Quantum teleportation",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T06:27:17+00:00",
+ "tldr": "Quantum teleportation is a technique for transferring quantum information from a sender at one location to a receiver some distance away. While teleportation is commonly portrayed in science fiction as a means to transfer physical objects from one location to the next, quantum teleportation only transfers quantum information.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The sender does not have to know the particular quantum state being transferred. Moreover, the location of the recipient can be unknown, but to complete the quantum teleportation, classical information needs to be sent from sender to receiver. Because classical information needs to be sent, quantum teleportation cannot occur faster than the speed of light. One of the first scientific articles to investigate quantum teleportation is \"Teleporting an Unknown Quantum State via Dual Classical and Einstein–Podolsky–Rosen Channels\" published by C. H. Bennett, G. Brassard, C. Crépeau, R. Jozsa, A. Peres, and W. K. Wootters in 1993, in which they proposed using dual communication methods to send/receive quantum information. It was experimentally realized in 1997 by two research groups, led by Sandu Popescu and Anton Zeilinger, respectively.\n\n### Non-technical summary\n\nIn matters relating to quantum information theory, it is convenient to work with the simplest possible unit of information: the two-state system of the qubit. The qubit functions as the quantum analog of the classic computational part, the bit. Unlike a bit which always acts as either a 0 *or* a 1, a qubit can behave as a combination of both a 0 *and* a 1 until the computation is over. The quantum two-state system seeks to transfer quantum information from one location to another location without losing the information and preserving the quality of this information.\n\n### Protocol\n\nThe resources required for quantum teleportation are a communication channel capable of transmitting two classical bits, a means of generating an entangled Bell state of qubits and distributing to two different locations, performing a Bell measurement on one of the Bell state qubits, and manipulating the quantum state of the other qubit from the pair. Of course, there must also be some input qubit (in the quantum state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>) to be teleported. The protocol is then as follows:\n\n- A Bell state is generated with one qubit sent to location A and the other sent to location B. In the picture the alternative name of EPR pair is used for this.\n- A Bell measurement of the Bell state qubit and the qubit to be teleported (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>) is performed at location A.\n\n### Experimental results and records\n\nWork in 1998 verified the initial predictions, and the distance of teleportation was increased in August 2004 to 600 meters, using optical fiber. Subsequently, the record distance for quantum teleportation has been gradually increased to 16 kilometres (9.9 mi), then to 97 km (60 mi), and is now 143 km (89 mi), set in open air experiments in the Canary Islands, done between the two astronomical observatories of the Instituto de Astrofísica de Canarias. There has been a recent record set (as of September 2015) using superconducting nanowire detectors that reached the distance of 102 km (63 mi) over optical fiber. For material systems, the record distance is 21 metres (69 ft).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Continuous-variable quantum information",
+  "Trace distance",
+  "Qubit",
+  "KLM protocol",
+  "Bell state"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum teleportation?",
+   "back": "Quantum teleportation is a technique for transferring quantum information from a sender at one location to a receiver some distance away. While teleportation is commonly portrayed in science fiction as a means to transfer physical objects from one location to the next, quantum teleportation only transfers quantum information."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Introduction to Quantum Teleportation",
+   "url": "https://arxiv.org/abs/quant-ph/0302114v1",
+   "summary": "Recent experiments confirm that quantum teleportation is possible at least for states of photons and nuclear spins. The quantum teleportation is not only a curious effect but a fundamental protocol of quantum communication and quantum computing. The principles of the quantum teleportation and the entanglement swapping are explained, and physical realizations of teleportation of optical and atomic states are discussed.",
+   "published": "2003-02-14",
+   "authors": [
+    "Adam Miranowicz",
+    "Kiyoshi Tamaki"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Entanglement of bipartite states and quantum teleportation: an introduction",
+   "url": "https://arxiv.org/abs/0902.2807",
+   "summary": "There has been spectacular progress in the field of quantum information in recent decades. The development of this field highlights the importance of the role of entanglement in quantum computing, quantum teleportation and quantum cryptography. These notes serve to provide a gentle introduction to the entanglement of bipartite states. In these notes, we introduce Bell's theorem in the form derived by Clauser, Horne, Shimony and Holt. We discuss the Schmidt decomposition and the Peres-Horodecki criterion in the entanglement of pure and mixed bipartite states. Finally, we describe a teleportation protocol as an illustration of the use of entangled states.",
+   "published": "2009-02-16",
+   "authors": [
+    "Dax Enshan Koh"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Teleportation with Continuous Variables: a survey",
+   "url": "https://arxiv.org/abs/quant-ph/0604027v2",
+   "summary": "Very recently we have witnessed a new development of quantum information, the so-called continuous variable (CV) quantum information theory. Such a further development has been mainly due to the experimental and theoretical advantages offered by CV systems, i.e., quantum systems described by a set of observables, like position and momentum, which have a continuous spectrum of eigenvalues. According to this novel trend, quantum information protocols like quantum teleportation have been suitably extended to the CV framework. Here, we briefly review some mathematical tools relative to CV systems and we consequently develop the concepts of quantum entanglement and teleportation in the CV…",
+   "published": "2006-04-05",
+   "authors": [
+    "Stefano Pirandola",
+    "Stefano Mancini"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum teleportation",
+   "url": "https://en.wikipedia.org/wiki/Quantum_teleportation"
+  },
+  {
+   "title": "An Introduction to Quantum Teleportation",
+   "url": "https://arxiv.org/abs/quant-ph/0302114v1"
+  },
+  {
+   "title": "Entanglement of bipartite states and quantum teleportation: an introduction",
+   "url": "https://arxiv.org/abs/0902.2807"
+  },
+  {
+   "title": "Quantum Teleportation with Continuous Variables: a survey",
+   "url": "https://arxiv.org/abs/quant-ph/0604027v2"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum teleportation\" (revision 1384656230), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_teleportation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

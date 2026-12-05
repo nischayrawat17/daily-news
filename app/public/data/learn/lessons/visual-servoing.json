@@ -1,0 +1,95 @@
+{
+ "id": "visual-servoing",
+ "title": "Visual servoing",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T06:29:37+00:00",
+ "tldr": "Visual servoing, also known as vision-based robot control and abbreviated VS, is a technique which uses feedback information extracted from a vision sensor (visual feedback) to control the motion of a robot. One of the earliest papers that talks about visual servoing was from the SRI International Labs in 1979.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Visual servoing taxonomy\n\nThere are two fundamental configurations of the robot end-effector (hand) and the camera:\n\n- Eye-in-hand, or end-point open-loop control, where the camera is attached to the moving hand and observing the relative position of the target.\n- Eye-to-hand, or end-point closed-loop control, where the camera is fixed in the world and observing the target and the motion of the hand.\n\nVisual Servoing control techniques are broadly classified into the following types:\n\n- Image-based (IBVS)\n- Position/pose-based (PBVS)\n- Hybrid approach\n\nIBVS was proposed by Weiss and Sanderson. The control law is based on the error between current and desired features on the image plane, and does not involve any estimate of the pose of the target. The features may be the coordinates of visual features, lines or moments of regions.\n\n### Survey\n\nThe following description of the prior work is divided into 3 parts\n\n- Survey of existing visual servoing methods.\n- Various features used and their impacts on visual servoing.\n- Error and stability analysis of visual servoing schemes.\n\nSurvey of existing visual servoing methods. Visual servo systems, also called servoing, have been around since the early 1980s , although the term visual servo itself was only coined in 1987. Visual Servoing is, in essence, a method for robot control where the sensor used is a camera (visual sensor). Servoing consists primarily of two techniques, one involves using information from the image to directly control the degrees of freedom (DOF) of the robot, thus referred to as Image Based Visual Servoing (IBVS).\n\n### Software\n\n- Matlab toolbox for visual servoing.\n- Java-based visual servoing simulator. Archived 2010-09-24 at the Wayback Machine\n- ViSP (ViSP states for \"Visual Servoing Platform\") is a modular software that allows fast development of visual servoing applications.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Robot control",
+  "Pose (computer vision)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Visual servoing?",
+   "back": "Visual servoing, also known as vision-based robot control and abbreviated VS, is a technique which uses feedback information extracted from a vision sensor (visual feedback) to control the motion of a robot. One of the earliest papers that talks about visual servoing was from the SRI International Labs in 1979."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Visual Servoing for Robotic On-Orbit Servicing: A Survey",
+   "url": "https://arxiv.org/abs/2409.02324",
+   "summary": "On-orbit servicing (OOS) activities will power the next big step for sustainable exploration and commercialization of space. Developing robotic capabilities for autonomous OOS operations is a priority for the space industry. Visual Servoing (VS) enables robots to achieve the precise manoeuvres needed for critical OOS missions by utilizing visual information for motion control. This article presents an overview of existing VS approaches for autonomous OOS operations with space manipulator systems (SMS). We divide the approaches according to their contribution to the typical phases of a robotic OOS mission: a) Recognition, b) Approach, and c) Contact. We also present a discussion on the…",
+   "published": "2024-09-03",
+   "authors": [
+    "Lina María Amaya-Mejía",
+    "Mohamed Ghita",
+    "Jan Dentler",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Neuromorphic Eye-in-Hand Visual Servoing",
+   "url": "https://arxiv.org/abs/2004.07398",
+   "summary": "Robotic vision plays a major role in factory automation to service robot applications. However, the traditional use of frame-based camera sets a limitation on continuous visual feedback due to their low sampling rate and redundant data in real-time image processing, especially in the case of high-speed tasks. Event cameras give human-like vision capabilities such as observing the dynamic changes asynchronously at a high temporal resolution ($1μs$) with low latency and wide dynamic range. In this paper, we present a visual servoing method using an event camera and a switching control strategy to explore, reach and grasp to achieve a manipulation task. We devise three surface layers of active…",
+   "published": "2020-04-15",
+   "authors": [
+    "Rajkumar Muthusamy",
+    "Abdulla Ayyad",
+    "Mohamad Halwani",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Visual Servoing from Deep Neural Networks",
+   "url": "https://arxiv.org/abs/1705.08940",
+   "summary": "We present a deep neural network-based method to perform high-precision, robust and real-time 6 DOF visual servoing. The paper describes how to create a dataset simulating various perturbations (occlusions and lighting conditions) from a single real-world image of the scene. A convolutional neural network is fine-tuned using this dataset to estimate the relative pose between two images of the same scene. The output of the network is then employed in a visual servoing control scheme. The method converges robustly even in difficult real-world settings with strong lighting variations and occlusions.A positioning error of less than one millimeter is obtained in experiments with a 6 DOF robot.",
+   "published": "2017-05-24",
+   "authors": [
+    "Quentin Bateux",
+    "Eric Marchand",
+    "Jürgen Leitner",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Visual servoing",
+   "url": "https://en.wikipedia.org/wiki/Visual_servoing"
+  },
+  {
+   "title": "Visual Servoing for Robotic On-Orbit Servicing: A Survey",
+   "url": "https://arxiv.org/abs/2409.02324"
+  },
+  {
+   "title": "Neuromorphic Eye-in-Hand Visual Servoing",
+   "url": "https://arxiv.org/abs/2004.07398"
+  },
+  {
+   "title": "Visual Servoing from Deep Neural Networks",
+   "url": "https://arxiv.org/abs/1705.08940"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Visual servoing\" (revision 1328012649), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Visual_servoing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
