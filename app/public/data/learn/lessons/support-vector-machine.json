@@ -1,0 +1,94 @@
+{
+ "id": "support-vector-machine",
+ "title": "Support vector machine",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T17:50:13+00:00",
+ "tldr": "In machine learning, a support vector machine (SVM) or support vector network is a supervised max-margin model with associated learning algorithms that analyze data for classification and regression analysis. Developed at AT&amp;T Bell Laboratories, SVMs are one of the most studied models, being based on statistical learning frameworks of VC theory proposed by Vapnik (1982, 1995) and Chervonenkis (1974).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In addition to performing linear classification, SVMs can efficiently perform non-linear classification using the *kernel trick*, representing the data only through a set of pairwise similarity comparisons between the original data points using a kernel function, thereby transforming them into coordinates in a higher-dimensional feature space. Thus, SVMs use the kernel trick to implicitly map their inputs into high-dimensional feature spaces, where linear classification can be performed. Furthermore, the computational complexity arising from using the kernel trick warrants lesser usage of resources. As members of the max-margin models, SVMs are resilient to noisy data (e.g., misclassified examples).\n\n### Motivation\n\nClassifying data is a common task in machine learning. Say we have a binary classification problem: suppose some given data points each belong to one of two classes, and the goal is to decide which class a *new* data point will be in. In the case of support vector machines, a data point is viewed as a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math>-dimensional vector (a list of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> numbers), and we want to know whether we can separate such points with a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>p</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>-dimensional hyperplane. This is called a linear classifier. There are many hyperplanes that might classify the data. One reasonable choice as the best hyperplane is the one that represents the largest separation, or margin, between the two classes. Therefore, we choose a hyperplane such that its distance from the data points nearest to it on each side is maximized.\n\n### Linear SVM\n\nWe are given a training dataset of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> points of the form <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> where the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> are either 1 or −1, each indicating the class to which the point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> belongs. Each <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> is a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math>-dimensional real vector. We want to find the \"maximum-margin hyperplane\" that divides the group of points <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> for which <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math> from the group of points for which <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>, which is defined so that the distance between the hyperplane and the nearest point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> from either group is maximized.\n\nAny hyperplane can be written as the set of points <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math> satisfying<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝐰</mi></mrow><mrow><mrow><mi>𝖳</mi></mrow></mrow></msup><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">−</mo><mi>b</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo>,</mo></mstyle></mrow></math>where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐰</mi></mrow></mstyle></mrow></math> is the (not necessarily normalized) normal vector to the hyperplane. This is much like Hesse normal form, except that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐰</mi></mrow></mstyle></mrow></math> is not necessarily a unit vector. The parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mi>b</mi></mrow><mrow><mrow><mo stretchy=\"false\">‖</mo><mrow><mi>𝐰</mi></mrow><mo stretchy=\"false\">‖</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></mstyle></mrow></math> determines the offset of the hyperplane from the origin along the normal vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐰</mi></mrow></mstyle></mrow></math>.\n\n### Nonlinear kernels\n\nThe original maximum-margin hyperplane algorithm proposed by Vapnik in 1963 constructed a linear classifier. However, in 1992, Bernhard Boser, Isabelle Guyon and Vladimir Vapnik suggested a way to create nonlinear classifiers by applying the kernel trick (originally proposed by Aizerman et al.) to maximum-margin hyperplanes. The kernel trick, where dot products are replaced by kernels, is easily derived in the dual representation of the SVM problem. This allows the algorithm to fit the maximum-margin hyperplane in a transformed feature space. The transformation may be nonlinear and the transformed space high-dimensional; although the classifier is a hyperplane in the transformed feature space, it may be nonlinear in the original input space.",
+ "history": "The original SVM algorithm was invented by Vladimir N. Vapnik and Alexey Ya. Chervonenkis in 1964. In 1992, Bernhard Boser, Isabelle Guyon and Vladimir Vapnik suggested a way to create nonlinear classifiers by applying the kernel trick to maximum-margin hyperplanes. The \"soft margin\" incarnation, as is commonly used in software packages, was proposed by Corinna Cortes and Vapnik in 1993 and published in 1995.",
+ "researcher_talk": null,
+ "real_world": "SVMs can be used to solve various real-world problems:\n\n- SVMs are helpful in text and hypertext categorization, as their application can significantly reduce the need for labeled training instances in both the standard inductive and transductive settings. Some methods for shallow semantic parsing are based on support vector machines.\n- Classification of images can also be performed using SVMs. Experimental results show that SVMs achieve significantly higher search accuracy than traditional query refinement schemes after just three to four rounds of relevance feedback. This is also true for image segmentation systems, including those using a modified version SVM that uses the privileged approach as suggested by Vapnik.\n- Classification of satellite data like SAR data using supervised SVM.\n- Hand-written characters can be recognized using SVM.",
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Support vector machine?",
+   "back": "In machine learning, a support vector machine (SVM) or support vector network is a supervised max-margin model with associated learning algorithms that analyze data for classification and regression analysis. Developed at AT&amp;T Bell Laboratories, SVMs are one of the most studied models, being based on statistical learning frameworks of VC theory proposed by Vapnik (1982, 1995) and Chervonenkis (1974)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Comprehensive Review On Twin Support Vector Machines",
+   "url": "https://arxiv.org/abs/2105.00336",
+   "summary": "Twin support vector machine (TWSVM) and twin support vector regression (TSVR) are newly emerging efficient machine learning techniques which offer promising solutions for classification and regression challenges respectively. TWSVM is based upon the idea to identify two nonparallel hyperplanes which classify the data points to their respective classes. It requires to solve two small sized quadratic programming problems (QPPs) in lieu of solving single large size QPP in support vector machine (SVM) while TSVR is formulated on the lines of TWSVM and requires to solve two SVM kind problems. Although there has been good research progress on these techniques; there is limited literature on the…",
+   "published": "2021-05-01",
+   "authors": [
+    "M. Tanveer",
+    "T. Rajani",
+    "R. Rastogi",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Multi-Task Learning Based on Support Vector Machines and Twin Support Vector Machines: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/2510.26392",
+   "summary": "Multi-task learning (MTL) enables simultaneous training across related tasks, leveraging shared information to improve generalization, efficiency, and robustness, especially in data-scarce or high-dimensional scenarios. While deep learning dominates recent MTL research, Support Vector Machines (SVMs) and Twin SVMs (TWSVMs) remain relevant due to their interpretability, theoretical rigor, and effectiveness with small datasets. This chapter surveys MTL approaches based on SVM and TWSVM, highlighting shared representations, task regularization, and structural coupling strategies. Special attention is given to emerging TWSVM extensions for multi-task settings, which show promise but remain…",
+   "published": "2025-10-30",
+   "authors": [
+    "Fatemeh Bazikar",
+    "Hossein Moosaei",
+    "Atefeh Hemmati",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Support vector machines/relevance vector machine for remote sensing classification: A review",
+   "url": "https://arxiv.org/abs/1101.2987",
+   "summary": "Kernel-based machine learning algorithms are based on mapping data from the original input feature space to a kernel feature space of higher dimensionality to solve a linear problem in that space. Over the last decade, kernel based classification and regression approaches such as support vector machines have widely been used in remote sensing as well as in various civil engineering applications. In spite of their better performance with different datasets, support vector machines still suffer from shortcomings such as visualization/interpretation of model, choice of kernel and kernel specific parameter as well as the regularization parameter. Relevance vector machines are another kernel…",
+   "published": "2011-01-15",
+   "authors": [
+    "Mahesh Pal"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Support vector machine",
+   "url": "https://en.wikipedia.org/wiki/Support_vector_machine"
+  },
+  {
+   "title": "Comprehensive Review On Twin Support Vector Machines",
+   "url": "https://arxiv.org/abs/2105.00336"
+  },
+  {
+   "title": "Multi-Task Learning Based on Support Vector Machines and Twin Support Vector Machines: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/2510.26392"
+  },
+  {
+   "title": "Support vector machines/relevance vector machine for remote sensing classification: A review",
+   "url": "https://arxiv.org/abs/1101.2987"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Support vector machine\" (revision 1377218945), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Support_vector_machine",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

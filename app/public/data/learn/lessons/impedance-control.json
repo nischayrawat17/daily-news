@@ -1,0 +1,92 @@
+{
+ "id": "impedance-control",
+ "title": "Impedance control",
+ "field": "robotics",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T17:49:10+00:00",
+ "tldr": "Impedance control is an approach to dynamic control relating force and position. It is often used in applications where a manipulator interacts with its environment and the force position relation is of concern.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Examples of such applications include humans interacting with robots, where the force produced by the human relates to how fast the robot should move/stop. Simpler control methods, such as position control or torque control, perform poorly when the manipulator experiences contacts. Thus impedance control is commonly used in these settings. Mechanical impedance is the ratio of force output to velocity input. This is analogous to electrical impedance, that is the ratio of voltage output to current input (e.g. resistance is voltage divided by current). A \"spring constant\" defines the force output for a displacement (extension or compression) of the spring. A \"damping constant\" defines the force output for a velocity input. If we control the impedance of a mechanism, we are controlling the force of resistance to external motions that are imposed by the environment. Mechanical admittance is the inverse of impedance - it defines the motions that result from a force input.\n\n### Principle\n\nImpedance control doesn't simply regulate the force or position of a mechanism. Instead it regulates the relationship between force and position on the one hand, and velocity and acceleration on the other hand, i.e. the impedance of the mechanism. It requires a position (velocity or acceleration) as input and has a resulting force as output. The inverse of impedance is admittance. It imposes position. So actually the controller imposes a spring-mass-damper behavior on the mechanism by maintaining a dynamic relationship between force <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow><mi>𝑭</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and position, velocity and acceleration <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow><mi>𝒙</mi></mrow><mo>,</mo><mrow><mi>𝒗</mi></mrow><mo>,</mo><mrow><mi>𝒂</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝑭</mi></mrow><mo stretchy=\"false\">=</mo><mi>M</mi><mrow><mi>𝒂</mi></mrow><mo stretchy=\"false\">+</mo><mi>C</mi><mrow><mi>𝒗</mi></mrow><mo stretchy=\"false\">+</mo><mi>K</mi><mrow><mi>𝒙</mi></mrow><mo stretchy=\"false\">+</mo><mrow><mi>𝒇</mi></mrow><mo stretchy=\"false\">+</mo><mrow><mi>𝒔</mi></mrow></mstyle></mrow></math>, with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒇</mi></mrow></mstyle></mrow></math> being friction and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒔</mi></mrow></mstyle></mrow></math> being static force.\n\nMasses (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math>) and springs (with stiffness <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi></mstyle></mrow></math>) are energy storing elements, whereas a damper (with damping <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math>) is an energy dissipating device.\n\n### Mathematical basics\n\nJoint space. An uncontrolled robot can be expressed in Lagrangian formulation as\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒒</mi></mrow></mstyle></mrow></math> denotes joint angular position, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝑴</mi></mrow></mstyle></mrow></math> is the symmetric and positive-definite inertia matrix, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒄</mi></mrow></mstyle></mrow></math> the Coriolis and centrifugal torque, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒈</mi></mrow></mstyle></mrow></math> the gravitational torque, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒉</mi></mrow></mstyle></mrow></math> includes further torques from, e.g., inherent stiffness, friction, etc., and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝝉</mi></mrow><mrow><mrow><mrow><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">x</mi><mi mathvariant=\"normal\">t</mi></mrow></mrow></mrow></msub></mstyle></mrow></math> summarizes all the external forces from the environment. The actuation torque <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝝉</mi></mrow></mstyle></mrow></math> on the left side is the input variable to the robot.\n\nOne may propose a control law of the following form:\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒒</mi></mrow><mrow><mrow><mi mathvariant=\"normal\">d</mi></mrow></mrow></msub></mstyle></mrow></math> denotes the desired joint angular position, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝑲</mi></mrow></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝑫</mi></mrow></mstyle></mrow></math> are the control parameters, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝑴</mi></mrow><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝒄</mi></mrow><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝒈</mi></mrow><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝒉</mi></mrow><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math> are the internal model of the corresponding mechanical terms.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Impedance control is used in applications such as robotics as a general strategy to send commands to a robotics arm and end effector that takes into account the non-linear kinematics and dynamics of the object being manipulated.",
+ "connections": [
+  "Serial manipulator",
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Impedance control?",
+   "back": "Impedance control is an approach to dynamic control relating force and position. It is often used in applications where a manipulator interacts with its environment and the force position relation is of concern."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Variable impedance control and learning -- A review",
+   "url": "https://arxiv.org/abs/2010.06246",
+   "summary": "Robots that physically interact with their surroundings, in order to accomplish some tasks or assist humans in their activities, require to exploit contact forces in a safe and proficient manner. Impedance control is considered as a prominent approach in robotics to avoid large impact forces while operating in unstructured environments. In such environments, the conditions under which the interaction occurs may significantly vary during the task execution. This demands robots to be endowed with on-line adaptation capabilities to cope with sudden and unexpected changes in the environment. In this context, variable impedance control arises as a powerful tool to modulate the robot's behavior…",
+   "published": "2020-10-13",
+   "authors": [
+    "Fares J. Abu-Dakka",
+    "Matteo Saveriano"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Interactive Force-Impedance Control",
+   "url": "https://arxiv.org/abs/2510.17341",
+   "summary": "Human collaboration with robots requires flexible role adaptation, enabling the robot to switch between an active leader and a passive follower. Effective role switching depends on accurately estimating human intentions, which is typically achieved through external force analysis, nominal robot dynamics, or data-driven approaches. However, these methods are primarily effective in contact-sparse environments. When robots under hybrid or unified force-impedance control physically interact with active humans or non-passive environments, the robotic system may lose passivity and thus compromise safety. To address this challenge, this paper proposes a unified Interactive Force-Impedance Control…",
+   "published": "2025-10-20",
+   "authors": [
+    "Fan Shao",
+    "Satoshi Endo",
+    "Sandra Hirche",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Unified Fractal Impedance Control Framework",
+   "url": "https://arxiv.org/abs/2611.08009",
+   "summary": "Physical human--robot interaction requires controllers capable of maintaining intrinsically bounded interactions with the environment. The Fractal Impedance Controller (FIC) has been proven to guarantee these safety characteristics by design. This paper introduces the robotic implementation and experimental validation of its most advanced architecture: the Harmonic-Passive Motion Paradigm (H-PMP), an evolution of the Passive Motion Paradigm designed to mimic human-like interaction. Furthermore, we present a unified framework for FIC deployment, supported by an open-source software suite featuring ROS2, MuJoCo, and physical hardware integrations. Through three experiments conducted on a…",
+   "published": "2026-11-05",
+   "authors": [
+    "Adnan Takriti",
+    "Mahmoud Sadeq",
+    "Quentin Rouxel",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Impedance control",
+   "url": "https://en.wikipedia.org/wiki/Impedance_control"
+  },
+  {
+   "title": "Variable impedance control and learning -- A review",
+   "url": "https://arxiv.org/abs/2010.06246"
+  },
+  {
+   "title": "Interactive Force-Impedance Control",
+   "url": "https://arxiv.org/abs/2510.17341"
+  },
+  {
+   "title": "A Unified Fractal Impedance Control Framework",
+   "url": "https://arxiv.org/abs/2611.08009"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Impedance control\" (revision 1373273679), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Impedance_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

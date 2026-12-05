@@ -1,0 +1,102 @@
+{
+ "id": "quantum-decoherence",
+ "title": "Quantum decoherence",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T17:49:20+00:00",
+ "tldr": "Quantum decoherence is the loss of quantum coherence. It involves generally a loss of information of a system to its environment.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Quantum decoherence has been studied to understand how quantum systems convert to systems that can be explained by classical mechanics. Beginning out of attempts to extend the understanding of quantum mechanics, the theory has developed in several directions and experimental studies have confirmed some of the key issues. Quantum computing relies on quantum coherence and is one of the primary practical applications of the concept.\n\n### Concept\n\nIn quantum mechanics, a physical system is described by a mathematical representation called a quantum state. Probabilities for the outcomes of experiments upon a system are calculated by applying the Born rule to the quantum state describing that system. Quantum states are either *pure* or *mixed*; pure states are also known as *wavefunctions*. Assigning a pure state to a quantum system implies certainty about the outcome of some measurement on that system, i.e., that there exists a measurement for which one of the possible outcomes will occur with probability 1. In the absence of outside forces or interactions, the quantum system is \"closed\", which implies that its quantum state evolves unitarily over time. Consequently, a pure quantum state remains pure.\n\n### Mechanisms\n\nTo examine how decoherence operates, an \"intuitive\" model is presented below. The model requires some familiarity with quantum theory basics. Analogies are made between visualizable classical phase spaces and Hilbert spaces. A more rigorous derivation in Dirac notation shows how decoherence destroys interference effects and the \"quantum nature\" of systems. Next, the density matrix approach is presented for perspective.\n\nPhase-space picture. An *N*-particle system can be represented in non-relativistic quantum mechanics by a wave function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ψ</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>N</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where each *xi* is a point in 3-dimensional space. This has analogies with the classical phase space. A classical phase space contains a real-valued function in 6*N* dimensions (each particle contributes 3 spatial coordinates and 3 momenta).\n\n### Non-unitary modelling examples\n\nDecoherence can be modelled as a non-unitary process by which a system couples with its environment (although the combined system plus environment evolves in a unitary fashion). Thus the dynamics of the system alone, treated in isolation, are non-unitary and, as such, are represented by irreversible transformations acting on the system's Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℋ</mi></mrow></mstyle></mrow></math>. Since the system's dynamics are represented by irreversible representations, then any information present in the quantum system can be lost to the environment or heat bath. Alternatively, the decay of quantum information caused by the coupling of the system to the environment is referred to as decoherence.",
+ "history": "Relation to interpretation of quantum mechanics. An interpretation of quantum mechanics is an attempt to explain how the mathematical theory of quantum physics might correspond to experienced reality. Decoherence calculations can be done in any interpretation of quantum mechanics, since those calculations are an application of the standard mathematical tools of quantum theory. However, the subject of decoherence has been closely related to the problem of interpretation throughout its history.\n\nDecoherence has been used to understand the possibility of the collapse of the wave function in quantum mechanics. Decoherence does not generate *actual* wave-function collapse. It only provides a framework for *apparent* wave-function collapse, as the components of a quantum system entangle with other quantum systems within the same environment.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Measurement in quantum mechanics",
+  "Bra–ket notation",
+  "Density matrix"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum decoherence?",
+   "back": "Quantum decoherence is the loss of quantum coherence. It involves generally a loss of information of a system to its environment."
+  }
+ ],
+ "figure": {
+  "file": "DecoherenceQuantumClassical_en.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/DecoherenceQuantumClassical_en.svg/960px-DecoherenceQuantumClassical_en.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:DecoherenceQuantumClassical_en.svg",
+  "description": "Maximilian A. Schlosshauer (1 January 2007) Decoherence And the Quantum-To-Classical Transition, Springer Science & Business Media ISBN: 978-3-540-35773-5. ,pg. 7",
+  "author": "Belsazar",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Quantum Decoherence",
+   "url": "https://arxiv.org/abs/1911.06282",
+   "summary": "Quantum decoherence plays a pivotal role in the dynamical description of the quantum-to-classical transition and is the main impediment to the realization of devices for quantum information processing. This paper gives an overview of the theory and experimental observation of the decoherence mechanism. We introduce the essential concepts and the mathematical formalism of decoherence, focusing on the picture of the decoherence process as a continuous monitoring of a quantum system by its environment. We review several classes of decoherence models and discuss the description of the decoherence dynamics in terms of master equations. We survey methods for avoiding and mitigating decoherence…",
+   "published": "2019-11-14",
+   "authors": [
+    "Maximilian Schlosshauer"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Frictional quantum decoherence",
+   "url": "https://arxiv.org/abs/0707.2912",
+   "summary": "The dynamics associated with a measurement-based master equation for quantum Brownian motion are investigated. A scheme for obtaining time evolution from general initial conditions is derived. This is applied to analyze dissipation and decoherence in the evolution of both a Gaussian and a Schrödinger cat initial state. Dependence on the diffusive terms present in the master equation is discussed with reference to both the coordinate and momentum representations.",
+   "published": "2007-07-19",
+   "authors": [
+    "Bruno Bellomo",
+    "Stephen M. Barnett",
+    "John Jeffers"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Foundations of Quantum Decoherence",
+   "url": "https://arxiv.org/abs/0805.3178",
+   "summary": "The conventional interpretation of quantum mechanics, though it permits a correspondence to classical physics, leaves the exact mechanism of transition unclear. Though this was only of philosophical importance throughout the twentieth century, over the past decade new technological developments, such as quantum computing, require a more thorough understanding of not just the result of quantum emergence, but also its mechanism. Quantum decoherence theory is the model that developed out of necessity to deal with the quantum-classical transition explicitly, and without external observers. In this thesis, we present a self-contained and rigorously argued full derivation of the master equation…",
+   "published": "2008-05-20",
+   "authors": [
+    "John Gamble"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum decoherence",
+   "url": "https://en.wikipedia.org/wiki/Quantum_decoherence"
+  },
+  {
+   "title": "Wikimedia Commons: DecoherenceQuantumClassical_en.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:DecoherenceQuantumClassical_en.svg"
+  },
+  {
+   "title": "Quantum Decoherence",
+   "url": "https://arxiv.org/abs/1911.06282"
+  },
+  {
+   "title": "Frictional quantum decoherence",
+   "url": "https://arxiv.org/abs/0707.2912"
+  },
+  {
+   "title": "Foundations of Quantum Decoherence",
+   "url": "https://arxiv.org/abs/0805.3178"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum decoherence\" (revision 1384689551), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_decoherence",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

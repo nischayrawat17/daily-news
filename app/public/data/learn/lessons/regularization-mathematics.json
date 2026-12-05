@@ -1,0 +1,106 @@
+{
+ "id": "regularization-mathematics",
+ "title": "Regularization (mathematics)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T17:49:14+00:00",
+ "tldr": "In mathematics, statistics, finance, and computer science, particularly in machine learning and inverse problems, regularization is a process that converts the answer to a problem to a simpler one. It is often used in solving ill-posed problems or to prevent overfitting.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "There is a strong connection between regularization methods and Bayesian approaches for solving such ill-posed problems. Although regularization procedures can be divided in many ways, the following delineation is particularly helpful:\n\n- Explicit regularization is regularization whenever one explicitly adds a term to the optimization problem. These terms could be priors, penalties, or constraints. Explicit regularization is commonly employed with ill-posed optimization problems. The regularization term, or penalty, imposes a cost on the optimization function to make the optimal solution unique.\n- Implicit regularization is all other forms of regularization. This includes, for example, early stopping, using a robust loss function, and discarding outliers.\n\n### Regularization in machine learning\n\nIn machine learning, models must be able to process not only the training data but also data with which they were not trained. Regularization helps prevent overfitting, in which a model learns features that are specific to the training examples rather than recognizing the general patterns in the data, and therefore cannot generalize to unknown data. Collecting additional training data is the best way to prevent overfitting; regularization is an alternative when this is not possible. Common techniques include early stopping, L1 and L2 regularization, and dropout.\n\nEarly stopping. With early stopping, training is terminated before the model has fully memorized the training data. The error on the training set and on a validation set is evaluated after each epoch.\n\n### Classification\n\nEmpirical learning of classifiers (from a finite data set) is always an underdetermined problem, because it attempts to infer a function of any <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> given only examples <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>.\n\nA regularization term (or regularizer) <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>R</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is added to a loss function: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo>min</mo><mrow><mi>f</mi></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mi>V</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>λ</mi><mi>R</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> is an underlying loss function that describes the cost of predicting <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> when the label is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math>, such as the square loss or hinge loss; and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math> is a parameter which controls the importance of the regularization term. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>R</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is typically chosen to impose a penalty on the complexity of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>. Concrete notions of complexity used include restrictions for smoothness and bounds on the vector space norm.\n\n### Tikhonov regularization (ridge regression)\n\nThese techniques are named for Andrey Nikolayevich Tikhonov, who applied regularization to integral equations and made important contributions in many other areas.\n\nWhen learning a linear function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>, characterized by an unknown vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>w</mi><mo stretchy=\"false\">⋅</mo><mi>x</mi></mstyle></mrow></math>, one can add the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>-norm of the vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi></mstyle></mrow></math> to the loss expression in order to prefer solutions with smaller norms. Tikhonov regularization is one of the most common forms. It is also known as ridge regression. It is expressed as: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo>min</mo><mrow><mi>w</mi></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mi>V</mi><mo stretchy=\"false\">(</mo><msub><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">⋅</mo><mi>w</mi><mo>,</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>λ</mi><msubsup><mrow><mo>‖</mo><mi>w</mi><mo>‖</mo></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><mo>,</mo></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo>,</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mspace width=\"0.167em\"></mspace><mn>1</mn><mo stretchy=\"false\">≤</mo><mi>i</mi><mo stretchy=\"false\">≤</mo><mi>n</mi><mo>,</mo></mstyle></mrow></math> would represent samples used for training.\n\nIn the case of a general function, the norm of the function in its reproducing kernel Hilbert space is: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo>min</mo><mrow><mi>f</mi></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mi>V</mi><mo stretchy=\"false\">(</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>λ</mi><msubsup><mrow><mo>‖</mo><mi>f</mi><mo>‖</mo></mrow><mrow><mrow><mi>ℋ</mi></mrow></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle></mrow></math>\n\nAs the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> norm is differentiable, learning can be advanced by gradient descent.\n\nTikhonov-regularized least squares.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Machine learning",
+  "Deep learning",
+  "Imitation learning",
+  "Reinforcement learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Regularization?",
+   "back": "In mathematics, statistics, finance, and computer science, particularly in machine learning and inverse problems, regularization is a process that converts the answer to a problem to a simpler one. It is often used in solving ill-posed problems or to prevent overfitting."
+  }
+ ],
+ "figure": {
+  "file": "Regularization.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Regularization.svg/960px-Regularization.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Regularization.svg",
+  "description": "The green and blue functions both incur zero loss on the given data points. Regularization will induce a model to prefer the green function, which may generalize better to other data points sampled from the underlying unknown distribution.",
+  "author": "Nicoguaro",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Low Rank Regularization: A Review",
+   "url": "https://arxiv.org/abs/1808.04521",
+   "summary": "Low rank regularization, in essence, involves introducing a low rank or approximately low rank assumption for matrix we aim to learn, which has achieved great success in many fields including machine learning, data mining and computer version. Over the last decade, much progress has been made in theories and practical applications. Nevertheless, the intersection between them is very slight. In order to construct a bridge between practical applications and theoretical research, in this paper we provide a comprehensive survey for low rank regularization. We first review several traditional machine learning models using low rank regularization, and then show their (or their variants)…",
+   "published": "2018-08-14",
+   "authors": [
+    "Zhanxuan Hu",
+    "Feiping Nie",
+    "Rong Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The Theory Behind Overfitting, Cross Validation, Regularization, Bagging, and Boosting: Tutorial",
+   "url": "https://arxiv.org/abs/1905.12787",
+   "summary": "In this tutorial paper, we first define mean squared error, variance, covariance, and bias of both random variables and classification/predictor models. Then, we formulate the true and generalization errors of the model for both training and validation/test instances where we make use of the Stein's Unbiased Risk Estimator (SURE). We define overfitting, underfitting, and generalization using the obtained true and generalization errors. We introduce cross validation and two well-known examples which are $K$-fold and leave-one-out cross validations. We briefly introduce generalized cross validation and then move on to regularization where we use the SURE again. We work on both $\\ell_2$ and…",
+   "published": "2019-05-28",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Mark Crowley"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Regularization and Learning Methods for Inverse Problems",
+   "url": "https://arxiv.org/abs/2508.18178",
+   "summary": "These lecture notes evolve around mathematical concepts arising in inverse problems. We start by introducing inverse problems through examples such as differentiation, deconvolution, computed tomography and phase retrieval. This then leads us to the framework of well-posedness and first considerations regarding reconstruction and inversion approaches. The second chapter then first deals with classical regularization theory of inverse problems in Hilbert spaces. After introducing the pseudo-inverse, we review the concept of convergent regularization. Within this chapter we then proceed to ask the question of how to realize practical reconstruction algorithms. Here, we mainly focus on…",
+   "published": "2025-08-25",
+   "authors": [
+    "Danielle Bednarski",
+    "Tim Roith"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Regularization (mathematics)",
+   "url": "https://en.wikipedia.org/wiki/Regularization_(mathematics)"
+  },
+  {
+   "title": "Wikimedia Commons: Regularization.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Regularization.svg"
+  },
+  {
+   "title": "Low Rank Regularization: A Review",
+   "url": "https://arxiv.org/abs/1808.04521"
+  },
+  {
+   "title": "The Theory Behind Overfitting, Cross Validation, Regularization, Bagging, and Boosting: Tutorial",
+   "url": "https://arxiv.org/abs/1905.12787"
+  },
+  {
+   "title": "Introduction to Regularization and Learning Methods for Inverse Problems",
+   "url": "https://arxiv.org/abs/2508.18178"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Regularization (mathematics)\" (revision 1387110524), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Regularization_(mathematics)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

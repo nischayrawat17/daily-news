@@ -1,0 +1,99 @@
+{
+ "id": "neural-radiance-field",
+ "title": "Neural radiance field",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [
+  "niche"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-05T17:51:01+00:00",
+ "tldr": "A neural radiance field (NeRF) is a neural field for reconstructing a three-dimensional representation of a scene from two-dimensional images. The NeRF model enables downstream applications of novel view synthesis, scene geometry reconstruction, and obtaining the reflectance properties of the scene.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Additional scene properties such as camera poses may also be jointly learned. First introduced in 2020, it has since gained significant attention for its potential applications in computer graphics and content creation.\n\n### Algorithm\n\nThe NeRF algorithm represents a scene as a radiance field parametrized by a deep neural network (DNN). The network predicts a volume density and view-dependent emitted radiance given the spatial location <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and viewing direction in Euler angles <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>θ</mi><mo>,</mo><mi mathvariant=\"normal\">Φ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of the camera. By sampling many points along camera rays, traditional volume rendering techniques can produce an image.\n\nData collection. A NeRF needs to be retrained for each unique scene. The first step is to collect images of the scene from different angles and their respective camera pose. These images are standard 2D images and do not require a specialized camera or software. Any camera is able to generate datasets, provided the settings and capture method meet the requirements for SfM (Structure from Motion).\n\n### Variations and improvements\n\nEarly versions of NeRF were slow to optimize and required that all input views were taken with the same camera in the same lighting conditions. These performed best when limited to orbiting around individual objects, such as a drum set, plants or small toys. Since the original paper in 2020, many improvements have been made to the NeRF algorithm, with variations for special use cases.\n\nFourier feature mapping. In 2020, shortly after the release of NeRF, the addition of Fourier Feature Mapping improved training speed and image accuracy. Deep neural networks struggle to learn high frequency functions in low dimensional domains; a phenomenon known as spectral bias. To overcome this shortcoming, points are mapped to a higher dimensional feature space before being fed into the MLP.\n\n### Related techniques\n\nPlenoxels. Plenoxel (plenoptic volume element) uses a sparse voxel representation instead of a volumetric approach as seen in NeRFs. Plenoxel also completely removes the MLP, instead directly performing gradient descent on the voxel coefficients. Plenoxel can match the fidelity of a conventional NeRF in orders of magnitude less training time. Published in 2022, this method disproved the importance of the MLP, showing that the differentiable rendering pipeline is the critical component.\n\nGaussian splatting. Gaussian splatting is a newer method that can outperform NeRF in render time and fidelity. Rather than representing the scene as a volumetric function, it uses a sparse cloud of 3D gaussians.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "NeRFs have a wide range of applications, and are starting to grow in popularity as they become integrated into user-friendly applications.\n\nContent creation. NeRFs have huge potential in content creation, where on-demand photorealistic views are extremely valuable. The technology democratizes a space previously only accessible by teams of VFX artists with expensive assets. Neural radiance fields now allow anyone with a camera to create compelling 3D environments. NeRF has been combined with generative AI, allowing users with no modelling experience to instruct changes in photorealistic 3D scenes. NeRFs have potential uses in video production, computer graphics, and product design.\n\nInteractive content. The photorealism of NeRFs make them appealing for applications where immersion is important, such as virtual reality or videogames.",
+ "connections": [
+  "Neural field",
+  "3D reconstruction",
+  "4D reconstruction",
+  "Expectation–maximization algorithm",
+  "Convolutional neural network"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Neural radiance field?",
+   "back": "A neural radiance field (NeRF) is a neural field for reconstructing a three-dimensional representation of a scene from two-dimensional images. The NeRF model enables downstream applications of novel view synthesis, scene geometry reconstruction, and obtaining the reflectance properties of the scene."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Neural Radiance Field in Autonomous Driving: A Survey",
+   "url": "https://arxiv.org/abs/2404.13816",
+   "summary": "Neural Radiance Field (NeRF) has garnered significant attention from both academia and industry due to its intrinsic advantages, particularly its implicit representation and novel view synthesis capabilities. With the rapid advancements in deep learning, a multitude of methods have emerged to explore the potential applications of NeRF in the domain of Autonomous Driving (AD). However, a conspicuous void is apparent within the current literature. To bridge this gap, this paper conducts a comprehensive survey of NeRF's applications in the context of AD. Our survey is structured to categorize NeRF's applications in Autonomous Driving (AD), specifically encompassing perception, 3D…",
+   "published": "2024-04-22",
+   "authors": [
+    "Lei He",
+    "Leheng Li",
+    "Wenchao Sun",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Neural Radiance Fields for the Real World: A Survey",
+   "url": "https://arxiv.org/abs/2501.13104",
+   "summary": "Neural Radiance Fields (NeRFs) have remodeled 3D scene representation since release. NeRFs can effectively reconstruct complex 3D scenes from 2D images, advancing different fields and applications such as scene understanding, 3D content generation, and robotics. Despite significant research progress, a thorough review of recent innovations, applications, and challenges is lacking. This survey compiles key theoretical advancements and alternative scene representations and investigates emerging challenges. It further explores applications on reconstruction, highlights NeRFs' impact on computer vision and robotics, and reviews essential datasets and toolkits. By identifying gaps in the…",
+   "published": "2025-01-22",
+   "authors": [
+    "Wenhui Xiao",
+    "Remi Chierchia",
+    "Rodrigo Santa Cruz",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Neural Radiance Fields in Medical Imaging: A Survey",
+   "url": "https://arxiv.org/abs/2402.17797",
+   "summary": "Neural Radiance Fields (NeRF), as a pioneering technique in computer vision, offer great potential to revolutionize medical imaging by synthesizing three-dimensional representations from the projected two-dimensional image data. However, they face unique challenges when applied to medical applications. This paper presents a comprehensive examination of applications of NeRFs in medical imaging, highlighting four imminent challenges, including fundamental imaging principles, inner structure requirement, object boundary definition, and color density significance. We discuss current methods on different organs and discuss related limitations. We also review several datasets and evaluation…",
+   "published": "2024-02-26",
+   "authors": [
+    "Xin Wang",
+    "Yineng Chen",
+    "Shu Hu",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Neural radiance field",
+   "url": "https://en.wikipedia.org/wiki/Neural_radiance_field"
+  },
+  {
+   "title": "Neural Radiance Field in Autonomous Driving: A Survey",
+   "url": "https://arxiv.org/abs/2404.13816"
+  },
+  {
+   "title": "Neural Radiance Fields for the Real World: A Survey",
+   "url": "https://arxiv.org/abs/2501.13104"
+  },
+  {
+   "title": "Neural Radiance Fields in Medical Imaging: A Survey",
+   "url": "https://arxiv.org/abs/2402.17797"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Neural radiance field\" (revision 1372993670), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Neural_radiance_field",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

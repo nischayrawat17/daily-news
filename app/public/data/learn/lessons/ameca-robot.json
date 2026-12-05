@@ -1,0 +1,108 @@
+{
+ "id": "ameca-robot",
+ "title": "Ameca (robot)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T17:50:24+00:00",
+ "tldr": "Ameca is a robotic humanoid created in 2021 by Engineered Arts, headquartered in Falmouth, Cornwall, United Kingdom. The project commenced in February 2021, and the first public demonstration was at the CES 2022 show in Las Vegas.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Ameca's appearance features grey rubber skin on the face and hands, and is specifically designed to appear genderless. The full size humanoid has powered arms for gesturing but is stationary. Ameca Desktop generation 3, a head-and-torso variant, has been released and showcased at ICRA 2025, with three models available (Ameca, Ami and Azi).\n\n### Features\n\nIt is designed as a platform for further developing robotics technologies involving human-robot interaction. Ameca utilizes embedded microphones, binocular eye mounted cameras, a chest camera (desktop version only) and facial recognition software to interact with the public. Interactions can be governed by OpenAI's GPT-6 or human telepresence. The full size humanoid also features articulated motorized arms, fingers, neck and facial features.\n\nAmeca's appearance features grey rubber skin on the face and hands, and is specifically designed to appear genderless.\n\n### Public appearance highlights\n\n- Computer History Museum, California\n- Heinz Nixdorf MuseumsForum, Paderborn, Germany\n- Copernicus Science Center, Warsaw, Poland\n- Museum of the Future, Dubai\n- Consumer Electronics Show 2022\n- Deutsches Museum Nuremberg\n- OMR Festival 2022 Hosted by Vodafone\n- GITEX 2022\n- International Conference on Robotics and Automation 2023\n- International Telecommunication Union AI for Good Global Summit 2023\n- Sphere (Not Ameca, Custom humanoid named Aura built on Ameca technology)\n- Muse – The Wow! Signal Tour (2026)",
+ "history": "The first generation of Ameca was developed at Engineered Arts headquarters in Falmouth, Cornwall, United Kingdom. The project started in February 2021, with the first video revealed publicly on 1 December 2021. Ameca gained widespread attention on Twitter and TikTok ahead of its first public demonstration at the Consumer Electronics Show 2022, where it was covered by CNET and other news outlets.\n\nIn 2022, Ameca presented an Alternative Christmas message by British TV Channel 4 for Christmas Day. Ameca was associated with the Museum of the Future's robotic family, where it could interact with visitors. In 2024, an Ameca unit was installed in Edinburgh in the UK to reside at the National Robotarium. In January 2026, Ameca served as an ambassador for the European Space Agency (ESA) at the 18th European Space Conference.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Muse (language model)",
+  "Android (robot)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Ameca?",
+   "back": "Ameca is a robotic humanoid created in 2021 by Engineered Arts, headquartered in Falmouth, Cornwall, United Kingdom. The project commenced in February 2021, and the first public demonstration was at the CES 2022 show in Las Vegas."
+  }
+ ],
+ "figure": {
+  "file": "Ameca_Generation_1.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Ameca_Generation_1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ameca_Generation_1.jpg",
+  "description": "Ameca generation 1 pictured in the lab at Engineered Arts Ltd, this is one of a series of promotional images released for the launch of the robot in January 2022",
+  "author": "Willy Jackson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "SensHRPS: Sensing Comfortable Human-Robot Proxemics and Personal Space With Eye-Tracking",
+   "url": "https://arxiv.org/abs/2512.08518",
+   "summary": "Social robots must adjust to human proxemic norms to ensure user comfort and engagement. While prior research demonstrates that eye-tracking features reliably estimate comfort in human-human interactions, their applicability to interactions with humanoid robots remains unexplored. In this study, we investigate user comfort with the robot \"Ameca\" across four experimentally controlled distances (0.5 m to 2.0 m) using mobile eye-tracking and subjective reporting (N=19). We evaluate multiple machine learning and deep learning models to estimate comfort based on gaze features. Contrary to previous human-human studies where Transformer models excelled, a Decision Tree classifier achieved the…",
+   "published": "2025-12-09",
+   "authors": [
+    "Nadezhda Kushina",
+    "Ko Watanabe",
+    "Aarthi Kannan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective",
+   "url": "https://arxiv.org/abs/2504.15886",
+   "summary": "As robots become increasingly involved in decision-making processes (e.g., personnel selection), concerns about fairness and social inclusion arise. This study examines social exclusion in robot-led group interviews by robot Ameca, exploring the relationship between objective exclusion (robot's attention allocation), subjective exclusion (perceived exclusion), mood change, and need fulfillment. In a controlled lab study (N = 35), higher objective exclusion significantly predicted subjective exclusion. In turn, subjective exclusion negatively impacted mood and need fulfillment but only mediated the relationship between objective exclusion and need fulfillment. A piecewise regression analysis…",
+   "published": "2025-04-22",
+   "authors": [
+    "Clarissa Sabrina Arlinghaus",
+    "Ashita Ashok",
+    "Ashim Mandal",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction",
+   "url": "https://arxiv.org/abs/2607.15579",
+   "summary": "Equipping humanoid robots with coherent and adaptable personas is crucial for fostering natural, engaging, and trustworthy human-robot interaction (HRI). However, existing approaches often rely on static, hard-coded identities that lack the flexibility to adapt to individual user contexts. In this paper, we present PACE (Persona Adaptation through Conversational Elicitation), a novel framework for the interactive generation and deployment of structured personas on the Ameca humanoid robot. Our system introduces an Interactive Persona Elicitation Pipeline, enabling the robot to dynamically synthesize a tailored, psychologically grounded identity through user Q&A. This elicitation process…",
+   "published": "2026-07-17",
+   "authors": [
+    "Peizhen Li",
+    "Longbing Cao",
+    "Megani Rajendran",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ameca (robot)",
+   "url": "https://en.wikipedia.org/wiki/Ameca_(robot)"
+  },
+  {
+   "title": "Wikimedia Commons: Ameca_Generation_1.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Ameca_Generation_1.jpg"
+  },
+  {
+   "title": "SensHRPS: Sensing Comfortable Human-Robot Proxemics and Personal Space With Eye-Tracking",
+   "url": "https://arxiv.org/abs/2512.08518"
+  },
+  {
+   "title": "Beyond Attention: Investigating the Threshold Where Objective Robot Exclusion Becomes Subjective",
+   "url": "https://arxiv.org/abs/2504.15886"
+  },
+  {
+   "title": "PACE: Persona Adaptation through Conversational Elicitation in Human-Robot Interaction",
+   "url": "https://arxiv.org/abs/2607.15579"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Ameca (robot)\" (revision 1386349623), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Ameca_(robot)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

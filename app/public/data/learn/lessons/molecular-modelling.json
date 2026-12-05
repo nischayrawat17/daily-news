@@ -1,0 +1,108 @@
+{
+ "id": "molecular-modelling",
+ "title": "Molecular modelling",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-05T17:50:03+00:00",
+ "tldr": "Molecular modelling encompasses all methods, theoretical and computational, used to model or mimic the behaviour of molecules. The methods are used in the fields of computational chemistry, drug design, computational biology and materials science to study molecular systems ranging from small chemical systems to large biological molecules and material assemblies.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The simplest calculations can be performed by hand, but inevitably computers are required to perform molecular modelling of any reasonably sized system. The common feature of molecular modelling methods is the atomistic level description of the molecular systems. This may include treating atoms as the smallest individual unit (a molecular mechanics approach), or explicitly modelling protons and neutrons with its quarks, anti-quarks and gluons and electrons with its photons (a quantum chemistry approach).\n\n### Molecular mechanics\n\nMolecular mechanics is one aspect of molecular modelling, as it involves the use of classical mechanics (Newtonian mechanics) to describe the physical basis behind the models. Molecular models typically describe atoms (nucleus and electrons collectively) as point charges with an associated mass. The interactions between neighbouring atoms are described by spring-like interactions (representing chemical bonds) and Van der Waals forces. The Lennard-Jones potential is commonly used to describe the latter. The electrostatic interactions are computed based on Coulomb's law. Atoms are assigned coordinates in Cartesian space or in internal coordinates, and can also be assigned velocities in dynamical simulations. The atomic velocities are related to the temperature of the system, a macroscopic quantity.\n\n### Variables\n\nMolecules can be modelled either in vacuum, or in the presence of a solvent such as water. Simulations of systems in vacuum are referred to as *gas-phase* simulations, while those that include the presence of solvent molecules are referred to as *explicit solvent* simulations. In another type of simulation, the effect of solvent is estimated using an empirical mathematical expression; these are termed *implicit solvation* simulations.\n\nCoordinate representations. Most force fields are distance-dependent, making the most convenient expression for these Cartesian coordinates. Yet the comparatively rigid nature of bonds which occur between specific atoms, and in essence, defines what is meant by the designation *molecule*, make an internal coordinate system the most logical representation.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Molecular modelling methods are used routinely to investigate the structure, dynamics, surface properties, and thermodynamics of inorganic, biological, and polymeric systems. A large number of molecular models of force field are today readily available in databases. The types of biological activity that have been investigated using molecular modelling include protein folding, enzyme catalysis, protein stability, conformational changes associated with biomolecular function, and molecular recognition of proteins, DNA, and membrane complexes.",
+ "connections": [
+  "Monte Carlo method"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Molecular modelling?",
+   "back": "Molecular modelling encompasses all methods, theoretical and computational, used to model or mimic the behaviour of molecules. The methods are used in the fields of computational chemistry, drug design, computational biology and materials science to study molecular systems ranging from small chemical systems to large biological molecules and material assemblies."
+  }
+ ],
+ "figure": {
+  "file": "Hardware-accelerated-molecular-modeling.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/48/Hardware-accelerated-molecular-modeling.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Hardware-accelerated-molecular-modeling.png",
+  "description": "Ionic liquid simulation on GPU (Abalone software).",
+  "author": "P99am",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Self-Assembly, Interfacial Properties, Interactions with Macromolecules and Molecular Modelling and Simulation of Microbial Bio-based Amphiphiles (Biosurfactants). A Tutorial Review",
+   "url": "https://arxiv.org/abs/2103.10829",
+   "summary": "Chemical surfactants are omnipresent in consumers' products but they suffer from environmental concerns. For this reason, complete replacement of petrochemical surfactants by biosurfactants constitute a holy grail but this is far from occurring any soon. If the \"biosurfactants revolution\" has not occurred, yet, mainly due to the higher cost and lower availability of biosurfactants, another reason explains this fact: the poor knowledge of their properties in solution. This tutorial review aims at reviewing the self-assembly properties and phase behavior, experimental (sections 2.3 and 2.4) and from molecular modelling (section 5), in water of the most important microbial biosurfactants…",
+   "published": "2021-03-19",
+   "authors": [
+    "Niki Baccile",
+    "Chloé Seyrig",
+    "Alexandre Poirier",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Methodology-centered review of molecular modeling, simulation, and prediction of SARS-CoV-2",
+   "url": "https://arxiv.org/abs/2102.00971",
+   "summary": "The deadly coronavirus disease 2019 (COVID-19) pandemic caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) has gone out of control globally. Despite much effort by scientists, medical experts, and society in general, the slow progress on drug discovery and antibody therapeutic development, the unknown possible side effects of the existing vaccines, and the high transmission rate of the SARS-CoV-2, remind us of the sad reality that our current understanding of the transmission, infectivity, and evolution of SARS-CoV-2 is unfortunately very limited. The major limitation is the lack of mechanistic understanding of viral-host cell interactions, the viral regulation,…",
+   "published": "2021-02-01",
+   "authors": [
+    "Kaifu Gao",
+    "Rui Wang",
+    "Jiahui Chen",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Molecular Modeling of Aquaporins and Artificial Transmembrane Channels: a mini-review and perspective for plants",
+   "url": "https://arxiv.org/abs/2302.12145",
+   "summary": "Aquaporins (AQPs) are a family of transmembrane channels that are found from archaea, eubacteria, and fungi kingdoms to plants and animals. These proteins play a major role in water and small solutes transport across biological cell membranes and maintain the osmotic balance of living cells. In this sense, many works in recent years have been devoted to understanding their behavior, including in plants, where 5 major groups of AQPs have been identified, whose physiological function details still have open questions waiting for an answer. In this direction, we observed in the literature very few Molecular Modeling studies focusing on plant AQPs. It creates a gap in the proper depiction of…",
+   "published": "2023-02-23",
+   "authors": [
+    "José Rafael Bordin",
+    "Alexandre Vargas Ilha",
+    "Patrick Ruam Bredow Côrtes",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Molecular modelling",
+   "url": "https://en.wikipedia.org/wiki/Molecular_modelling"
+  },
+  {
+   "title": "Wikimedia Commons: Hardware-accelerated-molecular-modeling.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Hardware-accelerated-molecular-modeling.png"
+  },
+  {
+   "title": "Self-Assembly, Interfacial Properties, Interactions with Macromolecules and Molecular Modelling and Simulation of Microbial Bio-based Amphiphiles (Biosurfactants). A Tutorial Review",
+   "url": "https://arxiv.org/abs/2103.10829"
+  },
+  {
+   "title": "Methodology-centered review of molecular modeling, simulation, and prediction of SARS-CoV-2",
+   "url": "https://arxiv.org/abs/2102.00971"
+  },
+  {
+   "title": "Molecular Modeling of Aquaporins and Artificial Transmembrane Channels: a mini-review and perspective for plants",
+   "url": "https://arxiv.org/abs/2302.12145"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Molecular modelling\" (revision 1340080702), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Molecular_modelling",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
