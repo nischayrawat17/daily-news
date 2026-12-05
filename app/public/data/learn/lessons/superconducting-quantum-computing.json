@@ -1,0 +1,108 @@
+{
+ "id": "superconducting-quantum-computing",
+ "title": "Superconducting quantum computing",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T23:55:00+00:00",
+ "tldr": "Superconducting quantum computing is a branch of quantum computing and solid-state physics that implements superconducting electronic circuits as qubits in a quantum processor. These devices are typically microwave-frequency electronic circuits containing Josephson junctions, which are fabricated on solid state chips.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Superconducting circuits are one of many possible physical implementations of qubits, the quantum computer's equivalent of a traditional bit in a classic computer. Qubits refer to a two-state quantum mechanical system, and have two logic states, the ground state and the excited state, often denoted <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>g</mi><mo stretchy=\"false\">⟩</mo><mrow><mtext> and </mtext></mrow><mo stretchy=\"false\">|</mo><mi>e</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> (for ground and excited), or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mrow><mtext> and </mtext></mrow><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. Superconducting quantum computing implementations are categorized as \"solid state\" quantum computers, where qubits are intrinsically integrated in a solid-state device. Solid state quantum computers also borrow fabrication techniques developed for solid state classical computation. Superconducting architecture is the dominant method in the industry for developing quantum processing units, or QPUs.\n\n### Hardware and technology\n\nSuperconducting quantum computing devices are typically designed in the radio-frequency spectrum, cooled in dilution refrigerators below 15 mK and addressed with conventional electronic instruments, e.g. frequency synthesizers and spectrum analyzers. Typical dimensions fall on the range of micrometers, with sub-micrometer resolution, allowing for the convenient design of a Hamiltonian system with well-established integrated circuit technology.\n\nManufacturing. Manufacturing superconducting qubits follows a process involving lithography, depositing of metal, etching, and controlled oxidation. This process is similar, though not the same, as CMOS (Complementary Metal-Oxide-Semiconductor) fabrication used for commercial silicon computer chips.\n\n### Qubit types\n\nPhase, flux, and charge qubits. The three primary superconducting qubit archetypes are the phase, charge and flux qubit. These archetypes correspond to limits of the underlying Josephson hamiltonian. Depending on what limit the hamiltonian is in, a different aspect of the qubit will be well defined. The choice of qubit archetype impacts the qubit's transition frequency, anharmonicity (or nonlinearity), and susceptibility to noise.\n\nOf the three archetypes, phase qubits allow the most of Cooper pairs to tunnel through the junction, followed by flux qubits, and charge qubits allow the fewest.\n\nCharge qubit. The charge qubit, also known as the Cooper pair box, possesses a Josephson to charging energy ratio on the order of magnitude <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>&lt;</mo><mn>1</mn></mstyle></mrow></math>.\n\n### Operation and readout\n\nSingle qubits. The GHz energy gap between energy levels of a superconducting qubit is designed to be compatible with available electronic equipment, due to the terahertz gap (lack of equipment in the higher frequency band). The superconductor energy gap implies a top limit of operation below ~1THz beyond which Cooper pairs break, so energy level separation cannot be too high. On the other hand, energy level separation cannot be too small due to cooling considerations: a temperature of 1 K implies energy fluctuations of 20 GHz. Temperatures of tens of millikelvins are achieved in dilution refrigerators and allow qubit operation at a ~5 GHz energy level separation. Qubit energy level separation is frequently adjusted by controlling a dedicated bias current line, providing a \"knob\" to fine tune the qubit parameters.",
+ "history": "Quantum computers were first proposed by Richard Feynman, who in 1982 proposed using such a computer to simulate and understand the properties of other quantum systems. In the 1990s, two quantum algorithms were published, which further stirred interest in realizing quantum computers. Peter Shor proposed Shor's algorithm, a quantum algorithm for finding the prime factors of an integer, which could in theory break RSA encryption. Similarly, Lov Grover proposed the Grover search algorithm, which provides an alternative to binary search that can be done with quadratic speedup.\n\nAt the time, superconducting quantum circuits were already being used to construct highly sensitive SQUID devices, and had also been used to demonstrate macroscopic quantum phenomena, such as quantized energy levels. It became apparent that these superconducting qubits could be used to achieve quantum computation.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Willow processor",
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Superconducting quantum computing?",
+   "back": "Superconducting quantum computing is a branch of quantum computing and solid-state physics that implements superconducting electronic circuits as qubits in a quantum processor. These devices are typically microwave-frequency electronic circuits containing Josephson junctions, which are fabricated on solid state chips."
+  }
+ ],
+ "figure": {
+  "file": "Measuring_a_qubit_leaves_no_room_for_error.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Measuring_a_qubit_leaves_no_room_for_error.jpg/960px-Measuring_a_qubit_leaves_no_room_for_error.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Measuring_a_qubit_leaves_no_room_for_error.jpg",
+  "description": "The FMN Laboratory team is assembling the cryogenic part of the quantum computer, which provides cooling of superconducting processors to almost absolute zero (-273.1°C). The chips of such processors are based on superconducting qubits and coplanar resonators operating at microwave frequencies. The…",
+  "author": "FMNLab",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Tutorial: Gate-based superconducting quantum computing",
+   "url": "https://arxiv.org/abs/2009.08021",
+   "summary": "In this tutorial, we introduce basic conceptual elements to understand and build a gate-based superconducting quantum computing system.",
+   "published": "2020-09-17",
+   "authors": [
+    "Sangil Kwon",
+    "Akiyoshi Tomonaga",
+    "Gopika Lakshmi Bhai",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Superconducting Quantum Computing: A Review",
+   "url": "https://arxiv.org/abs/2006.10433",
+   "summary": "Over the last two decades, tremendous advances have been made for constructing large-scale quantum computers. In particular, the quantum processor architecture based on superconducting qubits has become the leading candidate for scalable quantum computing platform, and the milestone of demonstrating quantum supremacy was first achieved using 53 superconducting qubits in 2019. In this work, we provide a brief review on the experimental efforts towards building a large-scale superconducting quantum computer, including qubit design, quantum control, readout techniques, and the implementations of error correction and quantum algorithms. Besides the state of the art, we finally discuss future…",
+   "published": "2020-06-18",
+   "authors": [
+    "He-Liang Huang",
+    "Dachao Wu",
+    "Daojin Fan",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Superconducting Quantum Computing without Switches",
+   "url": "https://arxiv.org/abs/quant-ph/0211158v1",
+   "summary": "This paper presents a very simple architecture for a large-scale superconducting quantum computer. All of the SQUID qubits are fixed-coupled to a single large superconducting loop.",
+   "published": "2002-11-25",
+   "authors": [
+    "Marc J. Feldman",
+    "Xingxiang Zhou"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Superconducting quantum computing",
+   "url": "https://en.wikipedia.org/wiki/Superconducting_quantum_computing"
+  },
+  {
+   "title": "Wikimedia Commons: Measuring_a_qubit_leaves_no_room_for_error.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Measuring_a_qubit_leaves_no_room_for_error.jpg"
+  },
+  {
+   "title": "Tutorial: Gate-based superconducting quantum computing",
+   "url": "https://arxiv.org/abs/2009.08021"
+  },
+  {
+   "title": "Superconducting Quantum Computing: A Review",
+   "url": "https://arxiv.org/abs/2006.10433"
+  },
+  {
+   "title": "Superconducting Quantum Computing without Switches",
+   "url": "https://arxiv.org/abs/quant-ph/0211158v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Superconducting quantum computing\" (revision 1387271219), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Superconducting_quantum_computing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

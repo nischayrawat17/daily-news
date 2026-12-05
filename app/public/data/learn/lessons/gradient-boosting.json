@@ -1,0 +1,96 @@
+{
+ "id": "gradient-boosting",
+ "title": "Gradient boosting",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T23:55:15+00:00",
+ "tldr": "Gradient boosting is a machine learning technique based on boosting in a functional space, where the target is *pseudo-residuals* instead of residuals as in traditional boosting. It gives a prediction model in the form of an ensemble of weak prediction models, i.e., models that make very few assumptions about the data, which are typically simple decision trees.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "When a decision tree is the weak learner, the resulting algorithm is called gradient-boosted trees; it usually outperforms random forest. As with other boosting methods, a gradient-boosted trees model is built in stages, but it generalizes the other methods by allowing optimization of an arbitrary differentiable loss function.\n\n### Informal introduction\n\n(This section follows the exposition by Cheng Li.)\n\nLike other boosting methods, gradient boosting combines weak \"learners\" into a single strong learner iteratively. It is easiest to explain in the least-squares regression setting, where the goal is to teach a model <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> to predict values of the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> by minimizing the mean squared error <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac></mrow></mstyle></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></munder><mo stretchy=\"false\">(</mo><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> indexes over some training set of size <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> of actual values of the output variable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math>:\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo></mstyle></mrow></math> the predicted value <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo></mstyle></mrow></math> the observed value\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo></mstyle></mrow></math> the size of the sample, i.e. the number of observations in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math>\n\nIf the algorithm has <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> stages, at each stage <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo stretchy=\"false\">≤</mo><mi>m</mi><mo stretchy=\"false\">≤</mo><mi>M</mi></mstyle></mrow></math>), suppose some imperfect model <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mi>m</mi></mrow></msub></mstyle></mrow></math> (for low <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math>, this model may simply predict <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> to be <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math>, the mean of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math>). In order to improve <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mi>m</mi></mrow></msub></mstyle></mrow></math>, our algorithm should add some new estimator, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Algorithm\n\nMany supervised learning problems involve an output variable y and a vector of input variables x, related to each other with some probabilistic distribution. The goal is to find some function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>F</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> that best approximates the output variable from the values of input variables. This is formalized by introducing some loss function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo>,</mo><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and minimizing it in expectation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>F</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><munder><mi mathvariant=\"normal\">argmin</mi><mrow><mi>F</mi></mrow></munder><msub><mrow><mi>𝔼</mi></mrow><mrow><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mrow></msub><mo stretchy=\"false\">[</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo>,</mo><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe gradient boosting method assumes a real-valued y. It seeks an approximation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>F</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> in the form of a weighted sum of M functions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> from some class <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℋ</mi></mrow></mstyle></mrow></math>, called base (or weak) learners:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>F</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>m</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>M</mi></mrow></munderover><msub><mi>γ</mi><mrow><mi>m</mi></mrow></msub><msub><mi>h</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mtext>const</mtext></mrow><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>γ</mi><mrow><mi>m</mi></mrow></msub></mstyle></mrow></math> is the weight at stage <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math>. We are usually given a training set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mo>…</mo><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math> of known values of x and corresponding values of y.\n\n### Gradient tree boosting\n\nGradient boosting is typically used with decision trees (especially CARTs) of a fixed size as base learners. For this special case, Friedman proposes a modification to gradient boosting method which improves the quality of fit of each base learner.\n\nGeneric gradient boosting at the *m*-th step would fit a decision tree <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> to pseudo-residuals. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>J</mi><mrow><mi>m</mi></mrow></msub></mstyle></mrow></math> be the number of its leaves. The tree partitions the input space into <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>J</mi><mrow><mi>m</mi></mrow></msub></mstyle></mrow></math> disjoint regions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>R</mi><mrow><mrow><mn>1</mn><mi>m</mi></mrow></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>R</mi><mrow><mrow><msub><mi>J</mi><mrow><mi>m</mi></mrow></msub><mi>m</mi></mrow></mrow></msub></mstyle></mrow></math> and predicts a constant value in each region. Using the indicator notation, the output of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for input *x* can be written as the sum:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><msub><mi>J</mi><mrow><mi>m</mi></mrow></msub></mrow></munderover><msub><mi>b</mi><mrow><mrow><mi>j</mi><mi>m</mi></mrow></mrow></msub><msub><mrow><mn>𝟏</mn></mrow><mrow><msub><mi>R</mi><mrow><mrow><mi>j</mi><mi>m</mi></mrow></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>b</mi><mrow><mrow><mi>j</mi><mi>m</mi></mrow></mrow></msub></mstyle></mrow></math> is the value predicted in the region <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>R</mi><mrow><mrow><mi>j</mi><mi>m</mi></mrow></mrow></msub></mstyle></mrow></math>.",
+ "history": "The idea of gradient boosting originated in the observation by Leo Breiman that boosting can be interpreted as an optimization algorithm on a suitable cost function. Explicit regression gradient boosting algorithms were subsequently developed, by Jerome H. Friedman, (in 1999 and later in 2001) simultaneously with the more general functional gradient boosting perspective of Llew Mason, Jonathan Baxter, Peter Bartlett and Marcus Frean. The latter two papers introduced the view of boosting algorithms as iterative *functional gradient descent* algorithms. That is, algorithms that optimize a cost function over function space by iteratively choosing a function (weak hypothesis) that points in the negative gradient direction.",
+ "researcher_talk": null,
+ "real_world": "Gradient boosting can be used in the field of learning to rank. The commercial web search engines Yahoo and Yandex use variants of gradient boosting in their machine-learned ranking engines. Gradient boosting is also utilized in High Energy Physics in data analysis. At the Large Hadron Collider (LHC), variants of gradient boosting Deep Neural Networks (DNN) were successful in reproducing the results of non-machine learning methods of analysis on datasets used to discover the Higgs boson. Gradient boosting decision tree was also applied in earth and geological studies – for example quality evaluation of sandstone reservoir.",
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Gradient boosting?",
+   "back": "Gradient boosting is a machine learning technique based on boosting in a functional space, where the target is *pseudo-residuals* instead of residuals as in traditional boosting. It gives a prediction model in the form of an ensemble of weak prediction models, i.e., models that make very few assumptions about the data, which are typically simple decision trees."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Gradient Boosting Machine: A Survey",
+   "url": "https://arxiv.org/abs/1908.06951",
+   "summary": "In this survey, we discuss several different types of gradient boosting algorithms and illustrate their mathematical frameworks in detail: 1. introduction of gradient boosting leads to 2. objective function optimization, 3. loss function estimations, and 4. model constructions. 5. application of boosting in ranking.",
+   "published": "2019-08-19",
+   "authors": [
+    "Zhiyuan He",
+    "Danchen Lin",
+    "Thomas Lau",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Gradient-Boosted Decision Tree for Listwise Context Model in Multimodal Review Helpfulness Prediction",
+   "url": "https://arxiv.org/abs/2305.12678",
+   "summary": "Multimodal Review Helpfulness Prediction (MRHP) aims to rank product reviews based on predicted helpfulness scores and has been widely applied in e-commerce via presenting customers with useful reviews. Previous studies commonly employ fully-connected neural networks (FCNNs) as the final score predictor and pairwise loss as the training objective. However, FCNNs have been shown to perform inefficient splitting for review features, making the model difficult to clearly differentiate helpful from unhelpful reviews. Furthermore, pairwise objective, which works on review pairs, may not completely capture the MRHP goal to produce the ranking for the entire review list, and possibly induces low…",
+   "published": "2023-05-22",
+   "authors": [
+    "Thong Nguyen",
+    "Xiaobao Wu",
+    "Xinshuai Dong",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Automatic Gradient Boosting",
+   "url": "https://arxiv.org/abs/1807.03873",
+   "summary": "Automatic machine learning performs predictive modeling with high performing machine learning tools without human interference. This is achieved by making machine learning applications parameter-free, i.e. only a dataset is provided while the complete model selection and model building process is handled internally through (often meta) optimization. Projects like Auto-WEKA and auto-sklearn aim to solve the Combined Algorithm Selection and Hyperparameter optimization (CASH) problem resulting in huge configuration spaces. However, for most real-world applications, the optimization over only a few different key learning algorithms can not only be sufficient, but also potentially beneficial.…",
+   "published": "2018-07-10",
+   "authors": [
+    "Janek Thomas",
+    "Stefan Coors",
+    "Bernd Bischl"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Gradient boosting",
+   "url": "https://en.wikipedia.org/wiki/Gradient_boosting"
+  },
+  {
+   "title": "Gradient Boosting Machine: A Survey",
+   "url": "https://arxiv.org/abs/1908.06951"
+  },
+  {
+   "title": "Gradient-Boosted Decision Tree for Listwise Context Model in Multimodal Review Helpfulness Prediction",
+   "url": "https://arxiv.org/abs/2305.12678"
+  },
+  {
+   "title": "Automatic Gradient Boosting",
+   "url": "https://arxiv.org/abs/1807.03873"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Gradient boosting\" (revision 1373672597), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Gradient_boosting",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

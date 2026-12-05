@@ -1,0 +1,96 @@
+{
+ "id": "software-engineering",
+ "title": "Software engineering",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-05T23:55:04+00:00",
+ "tldr": "Software engineering is a branch of both computer science and engineering focused on designing, developing, testing, and maintaining software applications. It involves applying engineering principles and computer programming expertise to develop software systems that meet user needs.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A software engineer applies a software development process to define, implement, test, manage, and maintain software systems.\n\n### Terminology\n\nDefinition.\n\n### Workload\n\nRequirements analysis. Requirements engineering is about elicitation, analysis, specification, and validation of requirements for software. Software requirements can be functional, non-functional or domain.\n\nFunctional requirements describe expected behaviors (i.e. outputs). Non-functional requirements specify issues like portability, security, maintainability, reliability, scalability, performance, reusability, and flexibility. They are classified into the following types: interface constraints, performance constraints (such as response time, security, storage space, etc.), operating constraints, life cycle constraints (maintainability, portability, etc.), and economic constraints. Specifying non-functional requirements typically requires detailed knowledge of how the system or software works.\n\n### Education\n\nKnowledge of computer programming is a prerequisite for becoming a software engineer. In 2004, the IEEE Computer Society produced the SWEBOK, which has been published as ISO/IEC Technical Report 1979:2005, describing the body of knowledge that they recommend to be mastered by a graduate software engineer with four years of experience. Many software engineers enter the profession by obtaining a university degree or training at a vocational school. One standard international curriculum for undergraduate software engineering degrees was defined by the Joint Task Force on Computing Curricula of the IEEE Computer Society and the Association for Computing Machinery, and updated in 2014.",
+ "history": "Beginning in the 1960s, software engineering was recognized as a separate field of engineering.\n\nThe development of software engineering was seen as a struggle. Problems included software that was over budget, exceeded deadlines, required extensive debugging and maintenance, and failed to meet users' needs or was never even completed.\n\nIn 1968, NATO organized the first conference on software engineering, which addressed emerging challenges in software development and played a key role in formalizing guidelines and best practices for creating reliable and maintainable software.\n\nThe origins of the term *software engineering* have been attributed to various sources.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robotics engineering",
+  "Computer science",
+  "Theoretical computer science",
+  "Edge computing",
+  "Quantum computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Software engineering?",
+   "back": "Software engineering is a branch of both computer science and engineering focused on designing, developing, testing, and maintaining software applications. It involves applying engineering principles and computer programming expertise to develop software systems that meet user needs."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Rapid Reviews in Software Engineering",
+   "url": "https://arxiv.org/abs/2003.10006",
+   "summary": "Integrating research evidence into practice is one of the main goals of Evidence-Based Software Engineering (EBSE). Secondary studies, one of the main EBSE products, are intended to summarize the best research evidence and make them easily consumable by practitioners. However, recent studies show that some secondary studies lack connections with software engineering practice. In this chapter, we present the concept of Rapid Reviews, which are lightweight secondary studies focused on delivering evidence to practitioners in a timely manner. Rapid reviews support practitioners in their decision-making, and should be conducted bounded to a practical problem, inserted into a practical context.…",
+   "published": "2020-03-22",
+   "authors": [
+    "Bruno Cartaxo",
+    "Gustavo Pinto",
+    "Sergio Soares"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Software Engineering and Fault Tolerance",
+   "url": "https://arxiv.org/abs/1011.1551",
+   "summary": "This book consists of the chapters describing novel approaches to integrating fault tolerance into software development process. They cover a wide range of topics focusing on fault tolerance during the different phases of the software development, software engineering techniques for verification and validation of fault tolerance means, and languages for supporting fault tolerance specification and implementation. Accordingly, the book is structured into the following three parts: Part A: Fault tolerance engineering: from requirements to code; Part B: Verification and validation of fault tolerant systems; Part C: Languages and Tools for engineering fault tolerant systems.",
+   "published": "2010-11-06",
+   "authors": [
+    "Patrizio Pelliccione",
+    "Henry Muccini",
+    "Nicolas Guelfi",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Analytical Software Engineering Design Paradigm",
+   "url": "https://arxiv.org/abs/2505.11979",
+   "summary": "As modern software systems expand in scale and complexity, the challenges associated with their modeling and formulation grow increasingly intricate. Traditional approaches often fall short in effectively addressing these complexities, particularly in tasks such as design pattern detection for maintenance and assessment, as well as code refactoring for optimization and long-term sustainability. This growing inadequacy underscores the need for a paradigm shift in how such challenges are approached and resolved. This paper presents Analytical Software Engineering (ASE), a novel design paradigm aimed at balancing abstraction, tool accessibility, compatibility, and scalability. ASE enables…",
+   "published": "2025-05-17",
+   "authors": [
+    "Tarik Houichime",
+    "Younes El Amrani"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Software engineering",
+   "url": "https://en.wikipedia.org/wiki/Software_engineering"
+  },
+  {
+   "title": "Rapid Reviews in Software Engineering",
+   "url": "https://arxiv.org/abs/2003.10006"
+  },
+  {
+   "title": "An Introduction to Software Engineering and Fault Tolerance",
+   "url": "https://arxiv.org/abs/1011.1551"
+  },
+  {
+   "title": "Introduction to Analytical Software Engineering Design Paradigm",
+   "url": "https://arxiv.org/abs/2505.11979"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Software engineering\" (revision 1389521679), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Software_engineering",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

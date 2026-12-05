@@ -1,0 +1,106 @@
+{
+ "id": "autonomous-aircraft",
+ "title": "Autonomous aircraft",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T23:56:01+00:00",
+ "tldr": "An autonomous aircraft is an aircraft which flies under the control of on-board autonomous robotic systems and needs no intervention from a human pilot or remote control. Most contemporary autonomous aircraft are unmanned aerial vehicles (drones) with pre-programmed algorithms to perform designated tasks, but advancements in artificial intelligence technologies (e.g. machine learning) mean that autonomous control systems are reaching a point where several air taxis and associated regulatory regimes are being developed.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Control system architecture\n\nThe computing capability of aircraft flight and navigation systems followed the advances of computing technology, beginning with analog controls and evolving into microcontrollers, then system-on-a-chip (SOC) and single-board computers (SBC).\n\nSensors. Position and movement sensors give information about the aircraft state. Exteroceptive sensors deal with external information like distance measurements, while proprioceptive ones correlate internal and external states.\n\nDegrees of freedom (DOF) refers to both the amount and quality of sensors on board: 6 DOF implies 3-axis gyroscopes and accelerometers (a typical inertial measurement unit – IMU), 9 DOF refers to an IMU plus a compass, 10 DOF adds a barometer and 11 DOF usually adds a GPS receiver.\n\nActuators.\n\n### Communications\n\nMost UAVs use a radio for remote control and exchange of video and other data. Early UAVs had only narrowband uplink. Downlinks came later. These bi-directional narrowband radio links carried command and control (C&amp;C) and telemetry data about the status of aircraft systems to the remote operator. For very long range flights, military UAVs also use satellite receivers as part of satellite navigation systems. In cases when video transmission was required, the UAVs will implement a separate analog video radio link.\n\nIn most modern autonomous applications, video transmission is required. A broadband link is used to carry all types of data on a single radio link. These broadband links can leverage quality of service techniques to optimize the C&amp;C traffic for low latency.\n\n### Autonomy\n\nBasic autonomy comes from proprioceptive sensors. Advanced autonomy calls for situational awareness, knowledge about the environment surrounding the aircraft from exteroceptive sensors: sensor fusion integrates information from multiple sensors.\n\nCivil aviation regulators and standards bodies have published high-level roadmaps and discussion papers focused on assurance, safety and governance of AI-enabled systems in aviation, particularly as autonomy increases in operations and decision support.\n\nBasic principles. One way to achieve autonomous control employs multiple control-loop layers, as in hierarchical control systems. As of 2016 the low-layer loops (i.e. for flight control) tick as fast as 32,000 times per second, while higher-level loops may cycle once per second.",
+ "history": "Unmanned aerial vehicles. The earliest recorded use of an unmanned aerial vehicle for warfighting occurred in July 1849, serving as a balloon carrier (the precursor to the aircraft carrier) Significant development of radio-controlled drones started in the early 1900s, and originally focused on providing practice targets for training military personnel. The earliest attempt at a powered UAV was A. M. Low's \"Aerial Target\" in 1916.\n\nAutonomous features such as the autopilot and automated navigation were developed progressively through the twentieth century, although techniques such as terrain contour matching (TERCOM) were applied mainly to cruise missiles.\n\nBefore the introduction of the Bayraktar Kızılelma some modern drones have a high degree of autonomy, although they were not fully capable and the regulatory environment prohibits their widespread use in civil aviation.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Machine learning",
+  "Reinforcement learning",
+  "Hierarchical control system",
+  "Sensor fusion"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Autonomous aircraft?",
+   "back": "An autonomous aircraft is an aircraft which flies under the control of on-board autonomous robotic systems and needs no intervention from a human pilot or remote control. Most contemporary autonomous aircraft are unmanned aerial vehicles (drones) with pre-programmed algorithms to perform designated tasks, but advancements in artificial intelligence technologies (e.g. machine learning) mean that autonomous control systems are reaching a point where several air taxis and associated regulatory regimes are being developed."
+  }
+ ],
+ "figure": {
+  "file": "Bayraktar_Kızılelma_Teknofest_2023.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bayraktar_K%C4%B1z%C4%B1lelma_Teknofest_2023.jpg/960px-Bayraktar_K%C4%B1z%C4%B1lelma_Teknofest_2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bayraktar_K%C4%B1z%C4%B1lelma_Teknofest_2023.jpg",
+  "description": "Bayraktar Kızılelma at Teknofest 2023.",
+  "author": "Erişim",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "RTLola Cleared for Take-Off: Monitoring Autonomous Aircraft",
+   "url": "https://arxiv.org/abs/2004.06488",
+   "summary": "The autonomous control of unmanned aircraft is a highly safety-critical domain with great economic potential in a wide range of application areas, including logistics, agriculture, civil engineering, and disaster recovery. We report on the development of a dynamic monitoring framework for the DLR ARTIS (Autonomous Rotorcraft Testbed for Intelligent Systems) family of unmanned aircraft based on the formal specification language RTLola. RTLola is a stream-based specification language for real-time properties. An RTLola specification of hazardous situations and system failures is statically analyzed in terms of consistency and resource usage and then automatically translated into an FPGA-based…",
+   "published": "2020-03-27",
+   "authors": [
+    "Jan Baumeister",
+    "Bernd Finkbeiner",
+    "Sebastian Schirmer",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Distributed Wildfire Surveillance with Autonomous Aircraft using Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/1810.04244",
+   "summary": "Teams of autonomous unmanned aircraft can be used to monitor wildfires, enabling firefighters to make informed decisions. However, controlling multiple autonomous fixed-wing aircraft to maximize forest fire coverage is a complex problem. The state space is high dimensional, the fire propagates stochastically, the sensor information is imperfect, and the aircraft must coordinate with each other to accomplish their mission. This work presents two deep reinforcement learning approaches for training decentralized controllers that accommodate the high dimensionality and uncertainty inherent in the problem. The first approach controls the aircraft using immediate observations of the individual…",
+   "published": "2018-10-09",
+   "authors": [
+    "Kyle D. Julian",
+    "Mykel J. Kochenderfer"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "NNLander-VeriF: A Neural Network Formal Verification Framework for Vision-Based Autonomous Aircraft Landing",
+   "url": "https://arxiv.org/abs/2203.15841",
+   "summary": "In this paper, we consider the problem of formally verifying a Neural Network (NN) based autonomous landing system. In such a system, a NN controller processes images from a camera to guide the aircraft while approaching the runway. A central challenge for the safety and liveness verification of vision-based closed-loop systems is the lack of mathematical models that captures the relation between the system states (e.g., position of the aircraft) and the images processed by the vision-based NN controller. Another challenge is the limited abilities of state-of-the-art NN model checkers. Such model checkers can reason only about simple input-output robustness properties of neural networks.…",
+   "published": "2022-03-29",
+   "authors": [
+    "Ulices Santa Cruz",
+    "Yasser Shoukry"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Autonomous aircraft",
+   "url": "https://en.wikipedia.org/wiki/Autonomous_aircraft"
+  },
+  {
+   "title": "Wikimedia Commons: Bayraktar_Kızılelma_Teknofest_2023.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_K%C4%B1z%C4%B1lelma_Teknofest_2023.jpg"
+  },
+  {
+   "title": "RTLola Cleared for Take-Off: Monitoring Autonomous Aircraft",
+   "url": "https://arxiv.org/abs/2004.06488"
+  },
+  {
+   "title": "Distributed Wildfire Surveillance with Autonomous Aircraft using Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/1810.04244"
+  },
+  {
+   "title": "NNLander-VeriF: A Neural Network Formal Verification Framework for Vision-Based Autonomous Aircraft Landing",
+   "url": "https://arxiv.org/abs/2203.15841"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Autonomous aircraft\" (revision 1387992924), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Autonomous_aircraft",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

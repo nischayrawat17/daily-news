@@ -1,0 +1,92 @@
+{
+ "id": "random-forest",
+ "title": "Random forest",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T23:54:16+00:00",
+ "tldr": "Random forests or random decision forests is an ensemble learning method for classification, regression and other tasks that works by creating a multitude of decision trees during training. For classification tasks, the output of the random forest is the class selected by most trees.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For regression tasks, the output is the average of the predictions of the trees. Random forests correct for decision trees' habit of overfitting to their training set. The first algorithm for random decision forests was created in 1995 by Tin Kam Ho using the random subspace method, which, in Ho's formulation, is a way to implement the \"stochastic discrimination\" approach to classification proposed by Eugene Kleinberg. An extension of the algorithm was developed by Leo Breiman and Adele Cutler, who registered \"Random Forests\" as a trademark in 2006 (as of 2019, owned by Minitab, Inc.). The extension combines Breiman's \"bagging\" idea and random selection of features, introduced first by Ho and later independently by Amit and Geman in order to construct a collection of decision trees with controlled variance.\n\n### Algorithm\n\nPreliminaries: decision tree learning. Decision trees are a popular method for various machine learning tasks. Tree learning is almost \"an off-the-shelf procedure for data mining\", say Hastie *et al.*, \"because it is invariant under scaling and various other transformations of feature values, is robust to inclusion of irrelevant features, and produces inspectable models. However, they are seldom accurate\".\n\nIn particular, trees that are grown very deep tend to learn highly irregular patterns: they overfit their training sets, i.e. have low bias, but very high variance. Random forests are a way of averaging multiple deep decision trees, trained on different parts of the same training set, with the goal of reducing the variance.\n\n### Properties\n\nVariable importance. Random forests can be used to rank the importance of variables in a regression or classification problem in a natural way. The following technique was described in Breiman's original paper and is implemented in the R package randomForest.\n\nPermutation importance. To measure a feature's importance in a data set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><msub><mi>Y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><msubsup><mo stretchy=\"false\">}</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></msubsup></mstyle></mrow></math>, first a random forest is trained on the data. During training, the out-of-bag error for each data point is recorded and averaged over the forest. (If bagging is not used during training, we can instead compute errors on an independent test set.)\n\nAfter training, the values of the feature are permuted in the out-of-bag samples and the out-of-bag error is again computed on this perturbed data set.\n\n### Unsupervised learning\n\nAs part of their construction, random forest predictors naturally lead to a dissimilarity measure among observations. One can analogously define dissimilarity between unlabeled data, by training a forest to distinguish original \"observed\" data from suitably generated synthetic data drawn from a reference distribution. A random forest dissimilarity is attractive because it handles mixed variable types very well, is invariant to monotonic transformations of the input variables, and is robust to outlying observations. Random forest dissimilarity easily deals with a large number of semi-continuous variables due to its intrinsic variable selection; for example, the \"Addcl 1\" random forest dissimilarity weighs the contribution of each variable according to how dependent it is on other variables.",
+ "history": "The general method of random decision forests was first proposed by Salzberg and Heath in 1993, with a method that used a randomized decision tree algorithm to create multiple trees and then combine them using majority voting. This idea was developed further by Ho in 1995. Ho established that forests of trees splitting with oblique hyperplanes can gain accuracy as they grow without suffering from overtraining, as long as the forests are randomly restricted to be sensitive to only selected feature dimensions. A subsequent work along the same lines concluded that other splitting methods behave similarly, as long as they are randomly forced to be insensitive to some feature dimensions.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Random forest?",
+   "back": "Random forests or random decision forests is an ensemble learning method for classification, regression and other tasks that works by creating a multitude of decision trees during training. For classification tasks, the output of the random forest is the class selected by most trees."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A review on longitudinal data analysis with random forest in precision medicine",
+   "url": "https://arxiv.org/abs/2208.04112",
+   "summary": "Precision medicine provides customized treatments to patients based on their characteristics and is a promising approach to improving treatment efficiency. Large scale omics data are useful for patient characterization, but often their measurements change over time, leading to longitudinal data. Random forest is one of the state-of-the-art machine learning methods for building prediction models, and can play a crucial role in precision medicine. In this paper, we review extensions of the standard random forest method for the purpose of longitudinal data analysis. Extension methods are categorized according to the data structures for which they are designed. We consider both univariate and…",
+   "published": "2022-08-08",
+   "authors": [
+    "Jianchang Hu",
+    "Silke Szymczak"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Distributional Random Forests for Complex Survey Designs",
+   "url": "https://arxiv.org/abs/2512.08179",
+   "summary": "We study estimation of the conditional law $P(Y|X = x)$ and continuous measurable maps of it when $Y \\in \\mathcal{Y}$ takes values in a locally compact Polish space (e.g., $\\mathbb{R}^d$), $X \\in \\mathbb{R}^p$, and the observations arise from a complex survey design: a single- or multi-stage sampling scheme that may involve unequal selection, stratification, and clustering. We propose a survey-calibrated distributional random forest (SDRF) that incorporates complex-design features via the pseudo-population bootstrap, PSU-level honesty, and a Maximum Mean Discrepancy (MMD) split criterion computed from kernel mean embeddings of design-weighted node distributions. We provide a framework for…",
+   "published": "2025-12-09",
+   "authors": [
+    "Yating Zou",
+    "Marcos Matabuena",
+    "Michael R. Kosorok"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A survey and taxonomy of methods interpreting random forest models",
+   "url": "https://arxiv.org/abs/2407.12759",
+   "summary": "The interpretability of random forest (RF) models is a research topic of growing interest in the machine learning (ML) community. In the state of the art, RF is considered a powerful learning ensemble given its predictive performance, flexibility, and ease of use. Furthermore, the inner process of the RF model is understandable because it uses an intuitive and intelligible approach for building the RF decision tree ensemble. However, the RF resulting model is regarded as a \"black box\" because of its numerous deep decision trees. Gaining visibility over the entire process that induces the final decisions by exploring each decision tree is complicated, if not impossible. This complexity…",
+   "published": "2024-07-17",
+   "authors": [
+    "Maissae Haddouchi",
+    "Abdelaziz Berrado"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Random forest",
+   "url": "https://en.wikipedia.org/wiki/Random_forest"
+  },
+  {
+   "title": "A review on longitudinal data analysis with random forest in precision medicine",
+   "url": "https://arxiv.org/abs/2208.04112"
+  },
+  {
+   "title": "Distributional Random Forests for Complex Survey Designs",
+   "url": "https://arxiv.org/abs/2512.08179"
+  },
+  {
+   "title": "A survey and taxonomy of methods interpreting random forest models",
+   "url": "https://arxiv.org/abs/2407.12759"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Random forest\" (revision 1373673788), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Random_forest",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

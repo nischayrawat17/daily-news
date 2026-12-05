@@ -1,0 +1,105 @@
+{
+ "id": "automaton",
+ "title": "Automaton",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-05T23:55:09+00:00",
+ "tldr": "An automaton ( ; pl.: automata or automatons) is a relatively self-operating machine or control mechanism designed to automatically follow a sequence of operations or respond to predetermined instructions. Some automata, such as bellstrikers in mechanical clocks, are designed to give the illusion to the casual observer that they are operating under their own power or will, like a mechanical robot.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term has long been commonly associated with automated puppets that resemble moving humans or animals, built to impress and/or to entertain people. Animatronics are a modern type of automata with electronics, often used for the portrayal of characters or creatures in films and in theme park attractions.\n\n### Etymology\n\nThe word *automaton* is the latinization of the Ancient Greek *automaton* (αὐτόματον), which means \"acting of one's own will\". It was first used by Homer to describe an automatic door opening, or automatic movement of wheeled tripods. It is more often used to describe non-electronic moving machines, especially those that have been made to resemble human or animal actions, such as the jacks on old public striking clocks, or the cuckoo and any other animated figures on a cuckoo clock.\n\n### Clocks\n\nAutomaton clocks are clocks which feature automatons within or around the housing and typically activate around the beginning of each hour, at each half hour, or at each quarter hour. They were largely produced from the 1st century BC to the end of the Victorian times in Europe. Older clocks typically featured religious characters or other mythical characters such as Death or Father Time. As time progressed, however, automaton clocks began to feature influential characters at the time of creation, such as kings, famous composers, or industrialists. Examples of automaton clocks include chariot clocks and cuckoo clocks. While automaton clocks are largely perceived to have been in use during medieval times in Europe, they are largely produced in Japan today.",
+ "history": "Ancient. There are many examples of automata in Greek mythology: Hephaestus created automata for his workshop; Talos was an artificial man of bronze; King Alkinous of the Phaiakians employed gold and silver watchdogs. According to Aristotle, Daedalus used quicksilver to make his wooden statue of Aphrodite move. In other Greek legends he used quicksilver to install voice in his moving statues.\n\nThe automata in the Hellenistic world were intended as tools, toys, religious spectacles, or prototypes for demonstrating basic scientific principles. Numerous water-powered automata were built by Ktesibios, a Greek inventor and the first head of the Great Library of Alexandria; for example, he *\"used water to sound a whistle and make a model owl move. He had invented the world's first 'cuckoo clock'\"*.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Maillardet's automaton",
+  "Robot",
+  "Actuator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Automaton?",
+   "back": "An automaton ( ; pl.: automata or automatons) is a relatively self-operating machine or control mechanism designed to automatically follow a sequence of operations or respond to predetermined instructions. Some automata, such as bellstrikers in mechanical clocks, are designed to give the illusion to the casual observer that they are operating under their own power or will, like a mechanical robot."
+  }
+ ],
+ "figure": {
+  "file": "Mechanical_Pinochio.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Mechanical_Pinochio.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Mechanical_Pinochio.gif",
+  "description": "Mechanical Pinochio puppet.",
+  "author": "Pasimi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "Automaton Constrained Q-Learning",
+   "url": "https://arxiv.org/abs/2510.05061",
+   "summary": "Real-world robotic tasks often require agents to achieve sequences of goals while respecting time-varying safety constraints. However, standard Reinforcement Learning (RL) paradigms are fundamentally limited in these settings. A natural approach to these problems is to combine RL with Linear-time Temporal Logic (LTL), a formal language for specifying complex, temporally extended tasks and safety constraints. Yet, existing RL methods for LTL objectives exhibit poor empirical performance in complex and continuous environments. As a result, no scalable methods support both temporally ordered goals and safety simultaneously, making them ill-suited for realistic robotics scenarios. We propose…",
+   "published": "2025-10-06",
+   "authors": [
+    "Anastasios Manganaris",
+    "Vittorio Giammarino",
+    "Ahmed H. Qureshi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Cellular Automaton With CNN",
+   "url": "https://arxiv.org/abs/2503.02652",
+   "summary": "Cellular automata (CA) models are widely used to simulate complex systems with emergent behaviors, but identifying hidden parameters that govern their dynamics remains a significant challenge. This study explores the use of Convolutional Neural Networks (CNN) to identify jump parameters in a two-dimensional CA model. We propose a custom CNN architecture trained on CA-generated data to classify jump parameters, which dictates the neighborhood size and movement rules of cells within the CA. Experiments were conducted across varying domain sizes (25 x 25 to 150 x 150) and CA iterations (0 to 50), demonstrating that the accuracy improves with larger domain sizes, as they provide more spatial…",
+   "published": "2025-03-04",
+   "authors": [
+    "Valery Ashu",
+    "Zhisong Liu",
+    "Heikki Haario",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Safety Control with Preview Automaton",
+   "url": "https://arxiv.org/abs/1907.04935",
+   "summary": "This paper considers the problem of safety controller synthesis for systems equipped with sensor modalities that can provide preview information. We consider switched systems where switching mode is an external signal for which preview information is available. In particular, it is assumed that the sensors can notify the controller about an upcoming mode switch before the switch occurs. We propose preview automaton, a mathematical construct that captures both the preview information and the possible constraints on switching signals. Then, we study safety control synthesis problem with preview information. An algorithm that computes the maximal invariant set in a given mode-dependent safe…",
+   "published": "2019-07-10",
+   "authors": [
+    "Zexiang Liu",
+    "Necmiye Ozay"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Automaton",
+   "url": "https://en.wikipedia.org/wiki/Automaton"
+  },
+  {
+   "title": "Wikimedia Commons: Mechanical_Pinochio.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:Mechanical_Pinochio.gif"
+  },
+  {
+   "title": "Automaton Constrained Q-Learning",
+   "url": "https://arxiv.org/abs/2510.05061"
+  },
+  {
+   "title": "Cellular Automaton With CNN",
+   "url": "https://arxiv.org/abs/2503.02652"
+  },
+  {
+   "title": "Safety Control with Preview Automaton",
+   "url": "https://arxiv.org/abs/1907.04935"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Automaton\" (revision 1389177228), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Automaton",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
