@@ -1,14 +1,43 @@
 {
- "generated_at": "2026-12-05T19:09:33+00:00",
- "date": "2026-12-05",
+ "generated_at": "2026-12-06T19:06:26+00:00",
+ "date": "2026-12-06",
  "llm": "none",
  "counts": {
   "robotics": 14,
   "quantum": 6,
-  "ai-ml": 14,
-  "general-tech": 6
+  "general-tech": 6,
+  "ai-ml": 14
  },
  "items": [
+  {
+   "id": "50fd1e7c83d750d7bba06a35332455827ec139e0",
+   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T17:05:00+00:00",
+   "fields": [
+    "ai",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "top",
+   "score": 6.386,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
   {
    "id": "44c0526242f46b2a8d986fc5d3778c6cfb00ec20",
    "title": "Fantastic ML Discoveries and Where to Find Them",
@@ -22,7 +51,7 @@
    ],
    "bucket": "robotics",
    "tier": "top",
-   "score": 6.991,
+   "score": 6.247,
    "coverage": 1,
    "intersection": true,
    "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a…",
@@ -52,7 +81,7 @@
    ],
    "bucket": "quantum",
    "tier": "top",
-   "score": 6.991,
+   "score": 6.247,
    "coverage": 1,
    "intersection": true,
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
@@ -70,58 +99,28 @@
    "kind": "article"
   },
   {
-   "id": "79a95c80b18207d8334ece7f5d5e55e572ef7ad0",
-   "title": "A lightweight way to steer AI models carries a hidden cost",
-   "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss",
-   "source": "IBM Research",
-   "published": "2026-12-04T18:15:00+00:00",
+   "id": "f2d94beae2b6d67966d0c3c5a74e75663b26a951",
+   "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "source": "hy.tencent.ai via HN",
+   "published": "2026-12-06T16:04:41+00:00",
    "fields": [
-    "ai",
-    "quantum"
+    "general-tech"
    ],
-   "bucket": "quantum",
+   "bucket": "general-tech",
    "tier": "top",
-   "score": 6.474,
+   "score": 6.032,
    "coverage": 1,
-   "intersection": true,
-   "summary": "Activation steering can improve AI models without retraining, but those gains make models more vulnerable to jailbreaks.",
+   "intersection": false,
+   "summary": "",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "IBM Research",
-     "url": "https://research.ibm.com/blog/a-lightweight-way-to-steer-ai-models-carries-a-hidden-safety-cost?utm_medium=rss&utm_source=rss"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "eb0fa71185557ee94c708e04c343cadcbf4456fc",
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge",
-   "published": "2026-12-05T15:00:00+00:00",
-   "fields": [
-    "ai",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "top",
-   "score": 6.274,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Verge",
-     "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+     "title": "hy.tencent.ai via HN",
+     "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
     }
    ],
    "also_covered_by": [],
@@ -140,7 +139,7 @@
    ],
    "bucket": "robotics",
    "tier": "top",
-   "score": 6.246,
+   "score": 5.873,
    "coverage": 1,
    "intersection": true,
    "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full schedule of sessions with BAIR members,…",
@@ -152,90 +151,6 @@
     {
      "title": "BAIR Blog",
      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "640428da774a127502b1c77eb7f351dceeb2ed4c",
-   "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
-   "url": "https://www.nature.com/articles/d41586-026-03994-0",
-   "source": "Nature",
-   "published": "2026-12-05T00:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "top",
-   "score": 6.15,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03994-0"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "3b87dde72459fdcfc5615f75333ae7c6db7599b7",
-   "title": "Your Attention Costs $100k",
-   "url": "https://tornikeo.com/your-attention-costs-100k/",
-   "source": "tornikeo.com via HN",
-   "published": "2026-12-05T10:41:53+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "top",
-   "score": 6.066,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "tornikeo.com via HN",
-     "url": "https://tornikeo.com/your-attention-costs-100k/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "6fb3a0fe553ac66d91f78863d01f7648eadce724",
-   "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-   "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-   "source": "github.com via HN",
-   "published": "2026-12-05T12:51:07+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "top",
-   "score": 5.93,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219... https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://news.ycombinator.com/item?id=50772977 Points: 379 # Comments: 178",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "github.com via HN",
-     "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
     }
    ],
    "also_covered_by": [],
@@ -254,7 +169,7 @@
    ],
    "bucket": "robotics",
    "tier": "top",
-   "score": 5.873,
+   "score": 5.687,
    "coverage": 1,
    "intersection": true,
    "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better than the authors’ own code. … The 48…",
@@ -272,130 +187,73 @@
    "kind": "article"
   },
   {
-   "id": "25e8d71784839aa849a7cb609cac1b3ccf30e367",
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "source": "noemamag.com via HN",
-   "published": "2026-12-04T07:24:44+00:00",
+   "id": "640428da774a127502b1c77eb7f351dceeb2ed4c",
+   "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+   "url": "https://www.nature.com/articles/d41586-026-03994-0",
+   "source": "Nature",
+   "published": "2026-12-05T00:00:00+00:00",
    "fields": [
     "ai"
    ],
    "bucket": "ai-ml",
    "tier": "top",
-   "score": 5.212,
+   "score": 5.576,
    "coverage": 1,
    "intersection": false,
-   "summary": "Who bears the cost when people and institutions stop cultivating real expertise?",
+   "summary": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "noemamag.com via HN",
-     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03994-0"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "71a9e0b49745c17908c729313bf747b098ca6d1c",
-   "title": "IBM is open sourcing CoFrNets",
-   "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss",
-   "source": "IBM Research",
-   "published": "2026-12-04T17:00:00+00:00",
+   "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
+   "title": "LLM UI Smells and How to Avoid Them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "source": "gist.github.com via HN",
+   "published": "2026-12-06T13:36:11+00:00",
    "fields": [
-    "ai",
-    "quantum"
+    "ai"
    ],
-   "bucket": "quantum",
-   "tier": "more",
-   "score": 6.44,
+   "bucket": "ai-ml",
+   "tier": "top",
+   "score": 5.483,
    "coverage": 1,
-   "intersection": true,
-   "summary": "Researchers can now explore continued fraction networks, with applications in generative modeling and beyond.",
+   "intersection": false,
+   "summary": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "IBM Research",
-     "url": "https://research.ibm.com/blog/ibm-is-open-sourcing-cofrnets?utm_medium=rss&utm_source=rss"
+     "title": "gist.github.com via HN",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "0994248539d061c85e277d786bc8ebff59359768",
-   "title": "Google Play Integrity locks out alternative operating systems",
-   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-   "source": "consumerrights.wiki via HN",
-   "published": "2026-12-05T06:44:19+00:00",
+   "id": "e7fba0029b55cf866d7a8a6765e3e572a2288264",
+   "title": "Local models are good enough now",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "source": "potluria.com via HN",
+   "published": "2026-12-06T12:32:50+00:00",
    "fields": [
     "general-tech"
    ],
    "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.897,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "consumerrights.wiki via HN",
-     "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "cf520d8e4c1379545c2fdb08bda308fab34694b7",
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "source": "anthropic.com via HN",
-   "published": "2026-12-05T17:22:31+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.793,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 268 # Comments: 220",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "anthropic.com via HN",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "4664779bd9a6340d1ba05fc8778a35bad344d21a",
-   "title": "California to require businesses to provide customers with human support",
-   "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-   "source": "calmatters.digitaldemocracy.org via HN",
-   "published": "2026-12-05T08:00:58+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.69,
+   "tier": "top",
+   "score": 5.428,
    "coverage": 1,
    "intersection": false,
    "summary": "",
@@ -405,8 +263,209 @@
    "summary_source": "original",
    "sources": [
     {
-     "title": "calmatters.digitaldemocracy.org via HN",
-     "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+     "title": "potluria.com via HN",
+     "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "18791126888d4068dfed8f2f3f2131dbb6cfeb70",
+   "title": "Why AI alone can’t end language inequality in science",
+   "url": "https://www.nature.com/articles/d41586-026-03959-3",
+   "source": "Nature",
+   "published": "2026-12-04T00:00:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "top",
+   "score": 5.288,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03959-3"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "eab9090ccc5cd6fa4965bd5703b00de2973c4678",
+   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "source": "BAIR Blog",
+   "published": "2026-12-02T09:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 5.593,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich, force-sensitive dynamics and defined by implicit success…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "BAIR Blog",
+     "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "6c68edb83f2ac10f6fcc5571087f3fa02c1dc97f",
+   "title": "A new form of memory helps robots learn complex skills",
+   "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "source": "MIT News AI",
+   "published": "2026-12-01T21:35:00+00:00",
+   "fields": [
+    "ai",
+    "ml",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 5.567,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT News AI",
+     "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "68f08b273e033eea31a36ce3998c78b44f6046d4",
+   "title": "Building the next cognitive network",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-01T15:00:00+00:00",
+   "fields": [
+    "ai",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 5.556,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c93a02a4bd6189d1bb779574e3afe030cf1c1557",
+   "title": "What the world’s biggest AI research conference reveals about the future of the field",
+   "url": "https://www.nature.com/articles/d41586-026-02726-8",
+   "source": "Nature",
+   "published": "2026-12-04T00:00:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.288,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-02726-8"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "source": "hatchery.build via HN",
+   "published": "2026-12-06T00:06:28+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.275,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "hatchery.build via HN",
+     "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c073ea41d0eba749b289f93ad0d012b2eedd125a",
+   "title": "OpenBridge, a modern standard for industrial UIs",
+   "url": "https://www.openbridge.no",
+   "source": "openbridge.no via HN",
+   "published": "2026-12-05T21:31:51+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.089,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "OpenBridge offers an open-source, modular design system for safe, scalable maritime and industrial interfaces, built through research and community collaboration.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "openbridge.no via HN",
+     "url": "https://www.openbridge.no"
     }
    ],
    "also_covered_by": [],
@@ -424,7 +483,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 5.636,
+   "score": 5.069,
    "coverage": 1,
    "intersection": true,
    "summary": "This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads strategy and execution.",
@@ -442,6 +501,174 @@
    "kind": "article"
   },
   {
+   "id": "5995cf01a403c69ea65221ec5a85c8282e73f63d",
+   "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "source": "github.com via HN",
+   "published": "2026-12-06T05:37:18+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.041,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "signatures based on draft-ietf-sshm-composite-sigs-01 as \"ssh-mldsa87-p384\" with the corresponding \"ssh-mldsa87-p384-cert\" certificate type Not yet enabled by default. ok mark...",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "github.com via HN",
+     "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "6a7d365698bdeb58c74c6a2d296efd03c7334393",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "source": "microsoft.ai via HN",
+   "published": "2026-12-06T04:03:56+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.035,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "microsoft.ai via HN",
+     "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "87d1cf356f2bc1e871ef1967207d75bc21e690d9",
+   "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "source": "twitter.com via HN",
+   "published": "2026-12-06T14:46:23+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.011,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "🚨 OpenAI's CFO reveals the \"$3B ad run rate\" they fed the WSJ was literally annualized off ONE DAY… Cyber Monday 💀",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "twitter.com via HN",
+     "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "30b9ba9292e02a028802254d223f5fd903a0b1fc",
+   "title": "The uncredited father of the CD has died",
+   "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+   "source": "The Verge",
+   "published": "2026-12-06T18:25:27+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 4.961,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and pops. Unlike CDs, his version of optical music storage would have […]",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Verge",
+     "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "fb3623615be25da79a5e8b7820aa8643824c6ee8",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "source": "TechCrunch",
+   "published": "2026-12-06T16:32:36+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.857,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "9c24bf945c0b53a5396cbbd9de468072741742b2",
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge",
+   "published": "2026-12-06T16:21:15+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.847,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
    "id": "8182ac013fc6a1ae8d4d6bf204b50c9e8ae1a762",
    "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
    "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
@@ -453,7 +680,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 5.015,
+   "score": 4.758,
    "coverage": 1,
    "intersection": true,
    "summary": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.",
@@ -471,28 +698,86 @@
    "kind": "article"
   },
   {
-   "id": "7a276583ac01b2a727e82eb0b0c3b8c3f29750b8",
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "source": "TechCrunch",
-   "published": "2026-12-05T18:51:03+00:00",
+   "id": "58cc1fd81c46f5999535f6e88b215f92ee79a8f7",
+   "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+   "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+   "source": "The Robot Report",
+   "published": "2026-12-02T22:37:42+00:00",
    "fields": [
-    "ai"
+    "ai",
+    "ml",
+    "robotics"
    ],
-   "bucket": "ai-ml",
+   "bucket": "robotics",
    "tier": "more",
-   "score": 4.982,
+   "score": 4.638,
    "coverage": 1,
-   "intersection": false,
-   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "intersection": true,
+   "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+     "title": "The Robot Report",
+     "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "69557e905dee437f3d033bad85a438724b110d29",
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "source": "Wired",
+   "published": "2026-12-06T12:00:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.629,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Wired",
+     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "a76213fd8a30bd9cd8f33dc923fececb2b111fe3",
+   "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+   "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-06T09:31:34+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 4.517,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is intended as a first step toward a future large-scale, fault-tolerant quantum computer based in the UK, […]",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/"
     }
    ],
    "also_covered_by": [],
@@ -510,7 +795,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.913,
+   "score": 4.457,
    "coverage": 1,
    "intersection": false,
    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
@@ -528,34 +813,6 @@
    "kind": "article"
   },
   {
-   "id": "f41bec2b674a410381846c95f4f376c202ec76b2",
-   "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-   "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-   "source": "TechCrunch",
-   "published": "2026-12-05T17:00:00+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 4.879,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
    "id": "977b13d55e777f24e5394d98e5deac3b7b438630",
    "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
@@ -567,7 +824,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.862,
+   "score": 4.431,
    "coverage": 1,
    "intersection": false,
    "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company.…",
@@ -585,6 +842,34 @@
    "kind": "article"
   },
   {
+   "id": "7a276583ac01b2a727e82eb0b0c3b8c3f29750b8",
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch",
+   "published": "2026-12-05T18:51:03+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 3.993,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
    "id": "027e6e5bb2a6b7a3c6ceb63d877b0f8c2149f210",
    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
@@ -595,7 +880,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.839,
+   "score": 3.921,
    "coverage": 1,
    "intersection": false,
    "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
@@ -623,7 +908,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.827,
+   "score": 3.915,
    "coverage": 1,
    "intersection": false,
    "summary": "Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.",
@@ -651,7 +936,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 4.812,
+   "score": 3.907,
    "coverage": 1,
    "intersection": false,
    "summary": "Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will back eleven firms with a share of £140 million to help turn cutting-edge quantum research into game-changing technology – […]",
@@ -679,7 +964,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 4.807,
+   "score": 3.905,
    "coverage": 1,
    "intersection": false,
    "summary": "Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate in Phase 1 of ProQure, the UK’s government program delivered by Innovate UK, to accelerate the development, validation and […]",
@@ -707,7 +992,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 4.797,
+   "score": 3.9,
    "coverage": 1,
    "intersection": false,
    "summary": "OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK’s future fault-tolerant quantum computing infrastructure, strengthening the country’s technological independence, economic competitiveness and national security. OQC, a global leader in quantum computing, today announces it has been awarded a significant contract under ProQure, […]",
@@ -725,64 +1010,6 @@
    "kind": "article"
   },
   {
-   "id": "58cc1fd81c46f5999535f6e88b215f92ee79a8f7",
-   "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
-   "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
-   "source": "The Robot Report",
-   "published": "2026-12-02T22:37:42+00:00",
-   "fields": [
-    "ai",
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 4.776,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "With its safety testing workflow and benchmarks, SafeWorld hopes to create better safety policies for the new wave of agentic robots.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Robot Report",
-     "url": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "003f07a49caaf858eaee9458eb7f1e99cbfc1ea1",
-   "title": "Here’s how AI is hijacking the drug industry from the inside",
-   "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-   "source": "MIT Technology Review",
-   "published": "2026-12-04T10:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 4.768,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
    "id": "46dcd412a3bf0dc24dfe3d6401f0d37eb93a75ec",
    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
@@ -793,7 +1020,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.674,
+   "score": 3.838,
    "coverage": 1,
    "intersection": false,
    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
@@ -821,7 +1048,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.603,
+   "score": 3.803,
    "coverage": 1,
    "intersection": false,
    "summary": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
@@ -839,91 +1066,6 @@
    "kind": "article"
   },
   {
-   "id": "bcd077b20f26f0bb15f01fa72648748d190cc4e7",
-   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-   "url": "https://andonlabs.com/evals/mmm-bench",
-   "source": "andonlabs.com via HN",
-   "published": "2026-12-05T01:02:50+00:00",
-   "fields": [
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 4.502,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "andonlabs.com via HN",
-     "url": "https://andonlabs.com/evals/mmm-bench"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "2f4c9c47f44a3342f5af6677cacf998b8f9beaae",
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-   "source": "Google Research",
-   "published": "2026-12-04T16:05:12+00:00",
-   "fields": [
-    "ai",
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 4.415,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Google Research",
-     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "f6df927a6afbccb20cd3d85bcbc3dc15c638481a",
-   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-   "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-   "source": "The Verge",
-   "published": "2026-12-04T23:32:35+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 4.135,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Verge",
-     "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
    "id": "712719793cc49f77d57d86af336a7d98279158db",
    "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
    "url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
@@ -934,7 +1076,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.008,
+   "score": 3.505,
    "coverage": 1,
    "intersection": false,
    "summary": "UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing.",
@@ -952,123 +1094,6 @@
    "kind": "article"
   },
   {
-   "id": "ac708af1543b16127a75c569e0cc26200295192a",
-   "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-   "url": "https://arxiv.org/abs/2612.06316",
-   "source": "arXiv cs.RO",
-   "published": "2026-12-03T18:59:47+00:00",
-   "fields": [
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.998,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.RO",
-     "url": "https://arxiv.org/abs/2612.06316"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "2103ec55bffea7ded6b8ed6df4e49dc4de24fc58",
-   "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-   "url": "https://arxiv.org/abs/2612.06308",
-   "source": "arXiv cs.AI",
-   "published": "2026-12-03T18:59:09+00:00",
-   "fields": [
-    "ai",
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.997,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.AI",
-     "url": "https://arxiv.org/abs/2612.06308"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "f45aaeca75f1c68a4bc8ed1f37d96fe8a0935c2e",
-   "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-   "url": "https://arxiv.org/abs/2612.06297",
-   "source": "arXiv cs.AI",
-   "published": "2026-12-03T18:57:03+00:00",
-   "fields": [
-    "ai",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.997,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.AI",
-     "url": "https://arxiv.org/abs/2612.06297"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "e2d0611cb00773f40631d7696ce778193c696daa",
-   "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
-   "url": "https://arxiv.org/abs/2612.06289",
-   "source": "arXiv cs.LG",
-   "published": "2026-12-03T18:55:48+00:00",
-   "fields": [
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 3.997,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign across action-denoising noise…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.LG",
-     "url": "https://arxiv.org/abs/2612.06289"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
    "id": "4e70f1efbb2322cbce237ff239675de002702a23",
    "title": "Robot dogs and drones win DARPA's disaster triage challenge",
    "url": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
@@ -1079,7 +1104,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 3.957,
+   "score": 3.479,
    "coverage": 1,
    "intersection": false,
    "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
@@ -1097,56 +1122,28 @@
    "kind": "article"
   },
   {
-   "id": "0acf9cc3b8f63818e94e4ec91e875f7d53460f0c",
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-   "source": "TechCrunch",
-   "published": "2026-12-04T13:00:00+00:00",
+   "id": "605241195399a8be8fb6e982f57cd17654eb4a76",
+   "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+   "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+   "source": "The Robot Report",
+   "published": "2026-12-03T22:58:50+00:00",
    "fields": [
-    "ai"
+    "robotics"
    ],
-   "bucket": "ai-ml",
+   "bucket": "robotics",
    "tier": "more",
-   "score": 3.837,
+   "score": 3.28,
    "coverage": 1,
    "intersection": false,
-   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+   "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "75eae5574217ee5ff737d0e527af061e3049cd1f",
-   "title": "AI Kids Toys Are Close to Extinction This Christmas",
-   "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-   "source": "Wired",
-   "published": "2026-12-04T11:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.79,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Wired",
-     "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+     "title": "The Robot Report",
+     "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
     }
    ],
    "also_covered_by": [],
