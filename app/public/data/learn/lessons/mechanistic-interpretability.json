@@ -1,0 +1,94 @@
+{
+ "id": "mechanistic-interpretability",
+ "title": "Mechanistic interpretability",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [
+  "niche"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-06T06:08:23+00:00",
+ "tldr": "Mechanistic interpretability (sometimes abbreviated as mech interp, mechinterp, or MI) is a subfield of research within explainable artificial intelligence that aims to understand the internal workings of neural networks by analyzing their concrete structures, algorithms and circuits. This approach seeks to analyze neural networks in a manner similar to the reverse engineering of conventional software.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Key concepts\n\nMechanistic interpretability aims to identify structures, circuits or algorithms encoded in the weights of machine learning models. This contrasts with earlier interpretability methods that focused primarily on \"black box\" explanations.\n\nLinear representation hypothesis. This hypothesis suggests that high-level concepts are represented as linear directions in the activation space of neural networks. Empirical evidence from word embeddings and large language models supports this view, although it does not hold up universally.\n\n### Methods\n\nMechanistic interpretability employs causal methods to understand how internal model components influence outputs, often using formal tools from causality theory.\n\nIn AI safety, mechanistic interpretability is used to understand and verify the behavior of complex AI systems, and to attempt to identify potential risks such as AI misalignment.\n\nSparse autoencoders. A sparse autoencoder (SAE) is a model trained to disentangle neural network activations into sparse representations. The learned dimensions often represent simple, human-understandable concepts. The technique was applied to large language model interpretability by Anthropic.\n\nFeatures and circuits. A circuit in a neural network is composed of causal chains of feature activations.",
+ "history": "The term \"mechanistic interpretability\" was coined by Chris Olah, co-founder of Anthropic, as a description of his work in circuit analysis as opposed to usual methods in interpretable AI. Circuit analysis attempted to completely characterize individual features and circuits within models, while the broader field tended towards gradient-based approaches like saliency maps.\n\nBefore circuit analysis, work in the subfield combined various techniques such as feature visualization, dimensionality reduction, and attribution with human-computer interaction methods to analyze models like the vision model Inception v1.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Explainable artificial intelligence",
+  "Physics-informed neural networks",
+  "Feature engineering",
+  "Automated machine learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mechanistic interpretability?",
+   "back": "Mechanistic interpretability (sometimes abbreviated as mech interp, mechinterp, or MI) is a subfield of research within explainable artificial intelligence that aims to understand the internal workings of neural networks by analyzing their concrete structures, algorithms and circuits. This approach seeks to analyze neural networks in a manner similar to the reverse engineering of conventional software."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Mechanistic Interpretability for AI Safety -- A Review",
+   "url": "https://arxiv.org/abs/2404.14082",
+   "summary": "Understanding AI systems' inner workings is critical for ensuring value alignment and safety. This review explores mechanistic interpretability: reverse engineering the computational mechanisms and representations learned by neural networks into human-understandable algorithms and concepts to provide a granular, causal understanding. We establish foundational concepts such as features encoding knowledge within neural activations and hypotheses about their representation and computation. We survey methodologies for causally dissecting model behaviors and assess the relevance of mechanistic interpretability to AI safety. We examine benefits in understanding, control, alignment, and risks such…",
+   "published": "2024-04-22",
+   "authors": [
+    "Leonard Bereska",
+    "Efstratios Gavves"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An introduction to graphical tensor notation for mechanistic interpretability",
+   "url": "https://arxiv.org/abs/2402.01790",
+   "summary": "Graphical tensor notation is a simple way of denoting linear operations on tensors, originating from physics. Modern deep learning consists almost entirely of operations on or between tensors, so easily understanding tensor operations is quite important for understanding these systems. This is especially true when attempting to reverse-engineer the algorithms learned by a neural network in order to understand its behavior: a field known as mechanistic interpretability. It's often easy to get confused about which operations are happening between tensors and lose sight of the overall structure, but graphical tensor notation makes it easier to parse things at a glance and see interesting…",
+   "published": "2024-02-02",
+   "authors": [
+    "Jordan K. Taylor"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Mechanistic Interpretability for Multi-Modal Foundation Models",
+   "url": "https://arxiv.org/abs/2502.17516",
+   "summary": "The rise of foundation models has transformed machine learning research, prompting efforts to uncover their inner workings and develop more efficient and reliable applications for better control. While significant progress has been made in interpreting Large Language Models (LLMs), multimodal foundation models (MMFMs) - such as contrastive vision-language models, generative vision-language models, and text-to-image models - pose unique interpretability challenges beyond unimodal frameworks. Despite initial studies, a substantial gap remains between the interpretability of LLMs and MMFMs. This survey explores two key aspects: (1) the adaptation of LLM interpretability methods to multimodal…",
+   "published": "2025-02-22",
+   "authors": [
+    "Zihao Lin",
+    "Samyadeep Basu",
+    "Mohammad Beigi",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mechanistic interpretability",
+   "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability"
+  },
+  {
+   "title": "Mechanistic Interpretability for AI Safety -- A Review",
+   "url": "https://arxiv.org/abs/2404.14082"
+  },
+  {
+   "title": "An introduction to graphical tensor notation for mechanistic interpretability",
+   "url": "https://arxiv.org/abs/2402.01790"
+  },
+  {
+   "title": "A Survey on Mechanistic Interpretability for Multi-Modal Foundation Models",
+   "url": "https://arxiv.org/abs/2502.17516"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mechanistic interpretability\" (revision 1385309706), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

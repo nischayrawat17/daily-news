@@ -1,0 +1,70 @@
+{
+ "id": "bigdog",
+ "title": "BigDog",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T06:07:32+00:00",
+ "tldr": "BigDog is a dynamically stable quadruped military robot platform that was created in 2005 by Boston Dynamics with the Harvard University Concord Field Station. It was funded by the U.S. Defense Advanced Research Projects Agency (DARPA), but the project was shelved after the BigDog's gas engine was deemed too loud for combat.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Hardware\n\nBigDog is powered by a small two-stroke, one-cylinder, 15-brake-horsepower (11 kW) engine operating at 9,000 RPM. The engine drives a hydraulic pump, which in turn drives the hydraulic leg actuators. Each leg has four actuators (two for the hip joint, and two each for the knee and ankle joints), for a total of 16. Each actuator unit consists of a hydraulic cylinder, servo valve, position sensor, and force sensor.\n\nOnboard computing power is a ruggedized PC/104 board stack with two computers, one running a Pentium M processor running QNX (used for sensor data processing) and another running a Core Duo processor (used for visual data processing).",
+ "history": "BigDog was funded by the Defense Advanced Research Projects Agency (DARPA) in the hopes that it would be able to serve as a mechanic pack mule to accompany soldiers in terrain too rough for conventional vehicles. Instead of wheels or treads, BigDog uses four legs for movement, allowing it to move across surfaces that would be difficult for wheels. The legs contain a variety of sensors, including joint position and ground contact. BigDog also features a laser gyroscope and a stereo vision system.\n\nBigDog is 3 feet (0.91 m) long, stands 2.5 feet (0.76 m) tall, and weighs 240 pounds (110 kg), making it about the size of a small mule. It is capable of traversing difficult terrain, running at four miles per hour (6.4 km/h), carrying 340 pounds (150 kg), and climbing a 35 degree incline. Locomotion is controlled by an onboard computer that receives input from the robot's various sensors.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Actuator",
+  "Biorobotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is BigDog?",
+   "back": "BigDog is a dynamically stable quadruped military robot platform that was created in 2005 by Boston Dynamics with the Harvard University Concord Field Station. It was funded by the U.S. Defense Advanced Research Projects Agency (DARPA), but the project was shelved after the BigDog's gas engine was deemed too loud for combat."
+  }
+ ],
+ "figure": {
+  "file": "Big_dog_military_robots.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Big_dog_military_robots.jpg/960px-Big_dog_military_robots.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Big_dog_military_robots.jpg",
+  "description": "BigDog robots trot around in the shadow of an MV-22 Osprey. BigDog is a dynamically stable quadruped robot created in 2005 by Boston Dynamics with Foster Miller, the Jet Propulsion Laboratory, and the Harvard University Concord Field Station.",
+  "author": "U.S. Marine Corps photo by Lance Cpl. M. L. Meier.",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Review of Quadruped Robots for Dynamic Locomotion",
+   "url": "https://arxiv.org/abs/2005.11134",
+   "summary": "This review introduces quadruped robots: MITCheetah, HyQ, ANYmal, BigDog, and their mechanical structure, actuation, and control.",
+   "published": "2020-05-05",
+   "authors": [
+    "Qiayuan Liao"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: BigDog",
+   "url": "https://en.wikipedia.org/wiki/BigDog"
+  },
+  {
+   "title": "Wikimedia Commons: Big_dog_military_robots.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Big_dog_military_robots.jpg"
+  },
+  {
+   "title": "Review of Quadruped Robots for Dynamic Locomotion",
+   "url": "https://arxiv.org/abs/2005.11134"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"BigDog\" (revision 1379566971), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/BigDog",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

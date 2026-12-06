@@ -1,0 +1,93 @@
+{
+ "id": "q-learning",
+ "title": "Q-learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T06:08:00+00:00",
+ "tldr": "***Q*-learning is a reinforcement learning algorithm that trains an agent to assign values to its possible actions based on its current state, without requiring a model of the environment (model-free). It can handle problems with stochastic transitions and rewards without requiring adaptations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, in a grid maze, an agent learns to reach an exit worth 10 points. At a junction, Q-learning might assign a higher value to moving right than left if right gets to the exit faster, improving this choice by trying both directions over time. For any finite Markov decision process, *Q*-learning finds an optimal policy in the sense of maximizing the expected value of the total reward over any and all successive steps, starting from the current state. *Q*-learning can identify an optimal action-selection policy for any given finite Markov decision process, given infinite exploration time and a partly random policy. \"Q\" refers to the function that the algorithm computes: the expected reward—that is, the *quality*—of an action taken in a given state.\n\n### Reinforcement learning\n\nReinforcement learning involves an agent, a set of *states* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒮</mi></mrow></mstyle></mrow></math>, and a set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒜</mi></mrow></mstyle></mrow></math> of *actions* per state. By performing an action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒜</mi></mrow></mstyle></mrow></math>, the agent transitions from state to state. Executing an action in a specific state provides the agent with a *reward* (a numerical score).\n\nThe goal of the agent is to maximize its total reward. It does this by adding the maximum reward attainable from future states to the reward for achieving its current state, effectively influencing the current action by the potential future reward. This potential reward is a weighted sum of expected values of the rewards of all future steps starting from the current state.\n\n### Algorithm\n\nAfter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Δ</mi><mi>t</mi></mstyle></mrow></math> steps into the future the agent will decide some next step. The weight for this step is calculated as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>γ</mi><mrow><mrow><mi mathvariant=\"normal\">Δ</mi><mi>t</mi></mrow></mrow></msup></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi></mstyle></mrow></math> (the *discount factor*) is a number between 0 and 1 (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn><mo stretchy=\"false\">≤</mo><mi>γ</mi><mo stretchy=\"false\">≤</mo><mn>1</mn></mstyle></mrow></math>). Assuming <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi><mo>&lt;</mo><mn>1</mn></mstyle></mrow></math>, it has the effect of valuing rewards received earlier higher than those received later (reflecting the value of a \"good start\"). <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi></mstyle></mrow></math> may also be interpreted as the probability to succeed (or survive) at every step <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Δ</mi><mi>t</mi></mstyle></mrow></math>.\n\nThe algorithm, therefore, has a function that calculates the quality of a state–action combination:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mo stretchy=\"false\">:</mo><mrow><mi>𝒮</mi></mrow><mo stretchy=\"false\">×</mo><mrow><mi>𝒜</mi></mrow><mo stretchy=\"false\">→</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math>.\n\nBefore learning begins, ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi></mstyle></mrow></math>⁠ is initialized to a possibly arbitrary fixed value (chosen by the programmer). Then, at each time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> the agent selects an action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>A</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>, observes a reward <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>R</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math>, enters a new state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>S</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math> (that may depend on both the previous state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>S</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> and the selected action), and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi></mstyle></mrow></math> is updated.\n\n### Influence of variables\n\nLearning rate. The learning rate or *step size* determines to what extent newly acquired information overrides old information. A factor of 0 makes the agent learn nothing (exclusively exploiting prior knowledge), while a factor of 1 makes the agent consider only the most recent information (ignoring prior knowledge to explore possibilities). In fully deterministic environments, a learning rate of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>α</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math> is optimal. When the problem is stochastic, the algorithm converges under some technical conditions on the learning rate that require it to decrease to zero. In practice, often a constant learning rate is used, such as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>α</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><mn>0.1</mn></mstyle></mrow></math> for all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>.\n\nDiscount factor. The discount factor ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi></mstyle></mrow></math>⁠ determines the importance of future rewards. A factor of 0 will make the agent \"myopic\" (or short-sighted) by only considering current rewards, i.e.",
+ "history": "*Q*-learning was introduced by Chris Watkins in 1989. A convergence proof was presented by Watkins and Peter Dayan in 1992, building on Watkins' doctoral dissertation, *Learning from Delayed Rewards*. Eight years earlier in 1981, the same problem, under the name of \"Delayed reinforcement learning,\" was solved by Bozinovski's Crossbar Adaptive Array (CAA). The memory matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>W</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">‖</mo><mi>w</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo>,</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">‖</mo></mstyle></mrow></math> was the same as the eight years later Q-table of Q-learning. The architecture introduced the term \"state evaluation\" in reinforcement learning. The crossbar learning algorithm, written in mathematical pseudocode in the paper, in each iteration performs the following computation:\n\n- In state s perform action a;\n- Receive consequence state s';\n- Compute state evaluation ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi><mo stretchy=\"false\">(</mo><msup><mi>s</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>⁠;\n- Update crossbar value <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>w</mi><mo>′</mo></msup><mo stretchy=\"false\">(</mo><mi>a</mi><mo>,</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>w</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo>,</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>v</mi><mo stretchy=\"false\">(</mo><msup><mi>s</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning",
+  "Imitation learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Q-learning?",
+   "back": "***Q*-learning is a reinforcement learning algorithm that trains an agent to assign values to its possible actions based on its current state, without requiring a model of the environment (model-free). It can handle problems with stochastic transitions and rewards without requiring adaptations."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Survey on Multi-Agent Q-Learning frameworks for resource management in wireless sensor network",
+   "url": "https://arxiv.org/abs/2105.02371",
+   "summary": "This report aims to survey multi-agent Q-Learning algorithms, analyze different game theory frameworks used, address each framework's applications, and report challenges and future directions. The target application for this study is resource management in the wireless sensor network. In the first section, the author provided an introduction regarding the applications of wireless sensor networks. After that, the author presented a summary of the Q-Learning algorithm, a well-known classic solution for model-free reinforcement learning problems. In the third section, the author extended the Q-Learning algorithm for multi-agent scenarios and discussed its challenges. In the fourth section, the…",
+   "published": "2021-05-05",
+   "authors": [
+    "Arvin Tashakori"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Logistic Q-Learning",
+   "url": "https://arxiv.org/abs/2010.11151",
+   "summary": "We propose a new reinforcement learning algorithm derived from a regularized linear-programming formulation of optimal control in MDPs. The method is closely related to the classic Relative Entropy Policy Search (REPS) algorithm of Peters et al. (2010), with the key difference that our method introduces a Q-function that enables efficient exact model-free implementation. The main feature of our algorithm (called QREPS) is a convex loss function for policy evaluation that serves as a theoretically sound alternative to the widely used squared Bellman error. We provide a practical saddle-point optimization method for minimizing this loss function and provide an error-propagation analysis that…",
+   "published": "2020-10-21",
+   "authors": [
+    "Joan Bas-Serrano",
+    "Sebastian Curi",
+    "Andreas Krause",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Distributed Deep Q-Learning",
+   "url": "https://arxiv.org/abs/1508.04186",
+   "summary": "We propose a distributed deep learning model to successfully learn control policies directly from high-dimensional sensory input using reinforcement learning. The model is based on the deep Q-network, a convolutional neural network trained with a variant of Q-learning. Its input is raw pixels and its output is a value function estimating future rewards from taking an action given a system state. To distribute the deep Q-network training, we adapt the DistBelief software framework to the context of efficiently training reinforcement learning agents. As a result, the method is completely asynchronous and scales well with the number of machines. We demonstrate that the deep Q-network agent,…",
+   "published": "2015-08-18",
+   "authors": [
+    "Hao Yi Ong",
+    "Kevin Chavez",
+    "Augustus Hong"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Q-learning",
+   "url": "https://en.wikipedia.org/wiki/Q-learning"
+  },
+  {
+   "title": "Survey on Multi-Agent Q-Learning frameworks for resource management in wireless sensor network",
+   "url": "https://arxiv.org/abs/2105.02371"
+  },
+  {
+   "title": "Logistic Q-Learning",
+   "url": "https://arxiv.org/abs/2010.11151"
+  },
+  {
+   "title": "Distributed Deep Q-Learning",
+   "url": "https://arxiv.org/abs/1508.04186"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Q-learning\" (revision 1386419601), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Q-learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

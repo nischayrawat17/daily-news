@@ -1,0 +1,107 @@
+{
+ "id": "vehicular-automation",
+ "title": "Vehicular automation",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-06T06:07:16+00:00",
+ "tldr": "Vehicular automation is using technology to assist or replace the operator of a vehicle such as a car, truck, aircraft, rocket, military vehicle, or boat. Assisted vehicles are *semi-autonomous*, whereas vehicles that can travel without a human operator are *autonomous*.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The degree of autonomy may be subject to various constraints such as conditions. Autonomy is enabled by advanced driver-assistance systems (ADAS) of varying capacity. Related technology includes advanced software, maps, vehicle changes, and outside vehicle support. The benefits of viewing automated driving from a sociotechnical systems perspective has been discussed. Autonomy presents varying issues for road, air, and marine travel. Roads present the most significant complexity given the unpredictability of the driving environment, including diverse road designs, driving conditions, traffic, obstacles, and geographical/cultural differences. Autonomy implies that the vehicle is responsible for all perception, monitoring, and control functions.\n\n### Technology\n\nSoftware. Autonomous vehicle software generally contains several different modules that work together to enable self-driving capabilities. The perception module ingests and processes data from various sensors, such cameras, LIDAR, RADAR, and ultrasonic SONAR, to create a comprehensive understanding of the vehicle's surroundings. The localization module uses 3D point cloud data, GPS, IMU, and mapping information to determine the vehicle's precise position, including its orientation, velocity, and angular rate. The planning module takes inputs from both perception and localization to compute actions to take, such as velocity and steering angle outputs.\n\n### Challenges\n\nAround 2015, several self-driving car companies including Nissan and Toyota promised self-driving cars by 2020. However, the predictions turned out to be far too optimistic.\n\nThere are still many obstacles in developing fully autonomous Level 5 vehicles, which is the ability to operate in any conditions. Currently, companies are focused on Level 4 automation, which is able to operate under certain environmental circumstances.\n\nThere is still debate about what an autonomous vehicle should look like. For example, whether to incorporate lidar to autonomous driving systems is still being argued. Some researchers have come up with algorithms using camera-only data that achieve the performance that rival those of lidar.\n\n### Ground vehicles\n\nIn some countries, specific laws and regulations apply to road traffic motor vehicles (such as cars, bus and trucks) while other laws and regulations apply to other ground vehicles such as tram, train or automated guided vehicles making them to operate in different environments and conditions.\n\nRoad traffic vehicles. An automated driving system is defined in a proposed amendment to Article 1 of the Vienna Convention on Road Traffic:\n\n(ab) \"Automated driving system\" refers to a vehicle system that uses both hardware and software to exercise dynamic control of a vehicle on a sustained basis.\n\n(ac) \"Dynamic control\" refers to carrying out all the real-time operational and tactical functions required to move the vehicle.",
+ "history": "The *\"Stanford Cart\",* created by Hans Moravec in the late 1970s while he was a graduate student, was the first experimental autonomous vehicle. It was a precursor to both NASA's Moon and Mars Lander projects as it was known at the time that radio signal lag times would have made anything other than autonomous control impractical. The box rested on 4 bicycle wheels, and had a camera, battery and a radio antenna connecting it wirelessly to a remote computer. It could also be steered remotely. Morovic was able to get the Cart to navigate around large obstacles in a 100 foot long room, albeit it would take 5 hours as the cart would frequently stop as the computer processed images which it analyzed and then responded with navigation instructions.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automation",
+  "Laboratory automation",
+  "Lidar",
+  "Self-driving car"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Vehicular automation?",
+   "back": "Vehicular automation is using technology to assist or replace the operator of a vehicle such as a car, truck, aircraft, rocket, military vehicle, or boat. Assisted vehicles are *semi-autonomous*, whereas vehicles that can travel without a human operator are *autonomous*."
+  }
+ ],
+ "figure": {
+  "file": "The_ESA_Seeker_autonomous_rover_during_tests_at_Paranal.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/The_ESA_Seeker_autonomous_rover_during_tests_at_Paranal.jpg/960px-The_ESA_Seeker_autonomous_rover_during_tests_at_Paranal.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_ESA_Seeker_autonomous_rover_during_tests_at_Paranal.jpg",
+  "description": "This view of the Mars-like landscape close to ESO’s Paranal Observatory shows one of ESA’s Seeker prototype Mars rover vehicles during tests. Seeker used its stereo vision to map its surroundings, assess how far it had moved and plan its route, taking care to avoid obstacles.",
+  "author": "ESA/RAL Space/ESO",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Safety Implications of Explainable Artificial Intelligence in End-to-End Autonomous Driving",
+   "url": "https://arxiv.org/abs/2403.12176",
+   "summary": "The end-to-end learning pipeline is gradually creating a paradigm shift in the ongoing development of highly autonomous vehicles (AVs), largely due to advances in deep learning, the availability of large-scale training datasets, and improvements in integrated sensor devices. However, a lack of explainability in real-time decisions with contemporary learning methods impedes user trust and attenuates the widespread deployment and commercialization of such vehicles. Moreover, the issue is exacerbated when these vehicles are involved in or cause traffic accidents. Consequently, explainability in end-to-end autonomous driving is essential to build trust in vehicular automation. With that said,…",
+   "published": "2024-03-18",
+   "authors": [
+    "Shahin Atakishiyev",
+    "Mohammad Salameh",
+    "Randy Goebel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Provably safe and human-like car-following behaviors: Part 1. Analysis of phases and dynamics in standard models",
+   "url": "https://arxiv.org/abs/2505.09987",
+   "summary": "Trajectory planning is essential for ensuring safe driving in the face of uncertainties related to communication, sensing, and dynamic factors such as weather, road conditions, policies, and other road users. Existing car-following models often lack rigorous safety proofs and the ability to replicate human-like driving behaviors consistently. This article applies multi-phase dynamical systems analysis to well-known car-following models to highlight the characteristics and limitations of existing approaches. We begin by formulating fundamental principles for safe and human-like car-following behaviors, which include zeroth-order principles for comfort and minimum jam spacings, first-order…",
+   "published": "2025-05-15",
+   "authors": [
+    "Wen-Long Jin"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Exploratory analysis of injury severity under different levels of driving automation (SAE Level 2-5) using multi-source data",
+   "url": "https://arxiv.org/abs/2303.17788",
+   "summary": "Vehicles equipped with automated driving capabilities have shown potential to improve safety and operations. Advanced driver assistance systems (ADAS) and automated driving systems (ADS) have been widely developed to support vehicular automation. Although the studies on the injury severity outcomes that involve automated vehicles are ongoing, there is limited research investigating the difference between injury severity outcomes for the ADAS and ADS equipped vehicles. To ensure a comprehensive analysis, a multi-source dataset that includes 1,001 ADAS crashes (SAE Level 2 vehicles) and 548 ADS crashes (SAE Level 4 vehicles) is used. Two random parameters multinomial logit models with…",
+   "published": "2023-03-31",
+   "authors": [
+    "Shengxuan Ding",
+    "Mohamed Abdel-Aty",
+    "Natalia Barbour",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Vehicular automation",
+   "url": "https://en.wikipedia.org/wiki/Vehicular_automation"
+  },
+  {
+   "title": "Wikimedia Commons: The_ESA_Seeker_autonomous_rover_during_tests_at_Paranal.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_ESA_Seeker_autonomous_rover_during_tests_at_Paranal.jpg"
+  },
+  {
+   "title": "Safety Implications of Explainable Artificial Intelligence in End-to-End Autonomous Driving",
+   "url": "https://arxiv.org/abs/2403.12176"
+  },
+  {
+   "title": "Provably safe and human-like car-following behaviors: Part 1. Analysis of phases and dynamics in standard models",
+   "url": "https://arxiv.org/abs/2505.09987"
+  },
+  {
+   "title": "Exploratory analysis of injury severity under different levels of driving automation (SAE Level 2-5) using multi-source data",
+   "url": "https://arxiv.org/abs/2303.17788"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Vehicular automation\" (revision 1389302367), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Vehicular_automation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

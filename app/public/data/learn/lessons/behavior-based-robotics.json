@@ -1,0 +1,95 @@
+{
+ "id": "behavior-based-robotics",
+ "title": "Behavior-based robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T06:06:27+00:00",
+ "tldr": "Behavior-based robotics (BBR) or behavioral robotics is an approach in robotics that focuses on robots that are able to exhibit complex-appearing behaviors despite little internal variable state to model its immediate environment, mostly gradually correcting its actions via sensory-motor links.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Principles\n\nBehavior-based robotics sets itself apart from traditional artificial intelligence by using biological systems as a model. Classic artificial intelligence typically uses a set of steps to solve problems, it follows a path based on internal representations of events compared to the behavior-based approach. Rather than use preset calculations to tackle a situation, behavior-based robotics relies on adaptability. This advancement has allowed behavior-based robotics to become commonplace in researching and data gathering.\n\nMost behavior-based systems are also reactive, which means they need no programming of what a chair looks like, or what kind of surface the robot is moving on. Instead, all the information is gleaned from the input of the robot's sensors.\n\n### Features\n\nMost behavior-based robots are programmed with a basic set of features to start them off. They are given a behavioral repertoire to work with dictating what behaviors to use and when, obstacle avoidance and battery charging can provide a foundation to help the robots learn and succeed. Rather than build world models, behavior-based robots simply react to their environment and problems within that environment. They draw upon internal knowledge learned from their past experiences combined with their basic behaviors to resolve problems.",
+ "history": "The school of behavior-based robots owes much to work undertaken in the 1980s at the Massachusetts Institute of Technology by Rodney Brooks, who with students and colleagues built a series of wheeled and legged robots utilizing the subsumption architecture. Brooks' papers, often written with lighthearted titles such as \"*Planning is just a way of avoiding figuring out what to do next*\", the anthropomorphic qualities of his robots, and the relatively low cost of developing such robots, popularized the behavior-based approach.\n\nBrooks' work builds—whether by accident or not—on two prior milestones in the behavior-based approach. In the 1950s, W. Grey Walter, an English scientist with a background in neurological research, built a pair of vacuum tube-based robots that were exhibited at the 1951 Festival of Britain, and which have simple but effective behavior-based control systems.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Behavior-based robotics?",
+   "back": "Behavior-based robotics (BBR) or behavioral robotics is an approach in robotics that focuses on robots that are able to exhibit complex-appearing behaviors despite little internal variable state to model its immediate environment, mostly gradually correcting its actions via sensory-motor links."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Idiotypic Immune Networks in Mobile Robot Control",
+   "url": "https://arxiv.org/abs/0803.2981",
+   "summary": "Jerne's idiotypic network theory postulates that the immune response involves inter-antibody stimulation and suppression as well as matching to antigens. The theory has proved the most popular Artificial Immune System (ais) model for incorporation into behavior-based robotics but guidelines for implementing idiotypic selection are scarce. Furthermore, the direct effects of employing the technique have not been demonstrated in the form of a comparison with non-idiotypic systems. This paper aims to address these issues. A method for integrating an idiotypic ais network with a Reinforcement Learning based control system (rl) is described and the mechanisms underlying antibody stimulation and…",
+   "published": "2008-03-20",
+   "authors": [
+    "Amanda Whitbrook",
+    "Uwe Aickelin",
+    "Jonathan Garibaldi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Systematic Literature Review of Experiments in Socially Assistive Robotics using Humanoid Robots",
+   "url": "https://arxiv.org/abs/1711.05379",
+   "summary": "We perform a Systematic Literature Review to discover how Humanoid robots are being applied in Socially Assistive Robotics experiments. Our search returned 24 papers, from which 16 were included for closer analysis. To do this analysis we used a conceptual framework inspired by Behavior-based Robotics. We were interested in finding out which robot was used (most use the robot NAO), what the goals of the application were (teaching, assisting, playing, instructing), how the robot was controlled (manually in most of the experiments), what kind of behaviors the robot exhibited (reacting to touch, pointing at body parts, singing a song, dancing, among others), what kind of actuators the robot…",
+   "published": "2017-11-15",
+   "authors": [
+    "Floris Erich",
+    "Masakazu Hirokawa",
+    "Kenji Suzuki"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "From Intelligence to Autonomy: Foundations and Construction of Autonomous Agents for Future Intelligent Systems",
+   "url": "https://arxiv.org/abs/2610.33445",
+   "summary": "Artificial intelligence is moving from one-off perception and generation tasks toward long-term planning, tool use, and interaction with real environments. Greater task competence, however, does not automatically yield autonomy: an external actor may still have to set goals, sustain operating conditions, detect failures, and approve updates. We define an autonomous agent as a system that, within explicit identity and authority boundaries, maintains both task goals and viability conditions, acts continuously using models of the world and itself, and adjusts its control mechanisms and long-term capabilities through feedback. We trace the conceptual path from homeostasis and feedback control…",
+   "published": "2026-10-24",
+   "authors": [
+    "Hongda Zhang",
+    "Ziqing Zhou",
+    "Yuning Chen",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Behavior-based robotics",
+   "url": "https://en.wikipedia.org/wiki/Behavior-based_robotics"
+  },
+  {
+   "title": "Idiotypic Immune Networks in Mobile Robot Control",
+   "url": "https://arxiv.org/abs/0803.2981"
+  },
+  {
+   "title": "A Systematic Literature Review of Experiments in Socially Assistive Robotics using Humanoid Robots",
+   "url": "https://arxiv.org/abs/1711.05379"
+  },
+  {
+   "title": "From Intelligence to Autonomy: Foundations and Construction of Autonomous Agents for Future Intelligent Systems",
+   "url": "https://arxiv.org/abs/2610.33445"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Behavior-based robotics\" (revision 1385095916), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Behavior-based_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

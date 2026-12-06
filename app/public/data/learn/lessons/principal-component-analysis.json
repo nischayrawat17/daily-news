@@ -1,0 +1,103 @@
+{
+ "id": "principal-component-analysis",
+ "title": "Principal component analysis",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T06:06:34+00:00",
+ "tldr": "Principal component analysis (PCA) is a linear dimensionality reduction technique with applications in exploratory data analysis, visualization and data preprocessing. The data are linearly transformed onto a new coordinate system such that the directions (principal components) capturing the largest variation in the data can be easily identified.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "PCA is a form of feature selection by collapsing correlated features. The principal components of a collection of points in a real coordinate space are a sequence of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> unit vectors, where the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>-th vector is the direction of a line that best fits the data while being orthogonal to the first <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math> vectors. Here, a best-fitting line is defined as one that minimizes the average squared perpendicular distance from the points to the line. These directions (i.e., principal components) constitute an orthonormal basis in which different individual dimensions of the data are linearly uncorrelated. Many studies use the first two principal components in order to plot the data in two dimensions and to visually identify clusters of closely related data points.\n\n### Overview\n\nWhen performing PCA, the first principal component of a set of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> variables is the derived variable formed as a linear combination of the original variables that explains the most variance. The second principal component explains the most variance in what is left once the effect of the first component is removed, and we may proceed through <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> iterations until all the variance is explained. PCA is most commonly used when many of the variables are highly correlated with each other and it is desirable to reduce their number to an independent set. The first principal component can equivalently be defined as a direction that maximizes the variance of the projected data. The <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>-th principal component can be taken as a direction orthogonal to the first <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math> principal components that maximizes the variance of the projected data.\n\n### Intuition\n\nPCA can be thought of as fitting a *p*-dimensional ellipsoid to the data, where each axis of the ellipsoid represents a principal component. If some axis of the ellipsoid is small, then the variance along that axis is also small.\n\nTo find the axes of the ellipsoid, we must first center the values of each variable in the dataset on 0 by subtracting the mean of the variable's observed values from each of those values. These transformed values are used instead of the original observed values for each of the variables. Then, we compute the covariance matrix of the data and calculate the eigenvalues and corresponding eigenvectors of this covariance matrix. Then we must normalize each of the orthogonal eigenvectors to turn them into unit vectors.\n\n### Details\n\nPCA is defined as an orthogonal linear transformation on a real inner product space that transforms the data to a new coordinate system such that the greatest variance by some scalar projection of the data comes to lie on the first coordinate (called the first principal component), the second greatest variance on the second coordinate, and so on.\n\nConsider an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><mi>p</mi></mstyle></mrow></math> data matrix, X, with column-wise zero empirical mean (the sample mean of each column has been shifted to zero), where each of the *n* rows represents a different repetition of the experiment, and each of the *p* columns gives a particular kind of feature (say, the results from a particular sensor).",
+ "history": "PCA was invented in 1901 by Karl Pearson, as an analogue of the principal axis theorem in mechanics; it was later independently developed and named by Harold Hotelling in the 1930s. Depending on the field of application, it is also named the discrete Karhunen–Loève transform (KLT) in signal processing, the Hotelling transform in multivariate quality control, proper orthogonal decomposition (POD) in mechanical engineering, singular value decomposition (SVD) of X (invented in the last quarter of the 19th century), eigenvalue decomposition (EVD) of XTX in linear algebra, factor analysis (for a discussion of the differences between PCA and factor analysis see Ch.",
+ "researcher_talk": null,
+ "real_world": "Intelligence. The earliest application of factor analysis was in locating and measuring components of human intelligence. It was believed that intelligence had various uncorrelated components such as spatial intelligence, verbal intelligence, induction, deduction etc and that scores on these could be adduced by factor analysis from results on various tests, to give a single index known as the Intelligence Quotient (IQ). The pioneering statistical psychologist Spearman actually developed factor analysis in 1904 for his two-factor theory of intelligence, adding a formal technique to the science of psychometrics. In 1924 Thurstone looked for 56 factors of intelligence, developing the notion of Mental Age. Standard IQ tests today are based on this early work.\n\nResidential differentiation.",
+ "connections": [
+  "Kernel principal component analysis",
+  "Data preprocessing",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Principal component analysis?",
+   "back": "Principal component analysis (PCA) is a linear dimensionality reduction technique with applications in exploratory data analysis, visualization and data preprocessing. The data are linearly transformed onto a new coordinate system such that the directions (principal components) capturing the largest variation in the data can be easily identified."
+  }
+ ],
+ "figure": {
+  "file": "GaussianScatterPCA.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/GaussianScatterPCA.svg/960px-GaussianScatterPCA.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:GaussianScatterPCA.svg",
+  "description": "A scatter plot of samples that are distributed according to a multivariate (bivariate) Gaussian distribution centered at (1,3) with a standard deviation of 3 in the (0.866, 0.5) direction and of 1 in the orthogonal direction. The directions represent the Principal Components (PC) associated with…",
+  "author": "Nicoguaro",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A Tutorial on Principal Component Analysis",
+   "url": "https://arxiv.org/abs/1404.1100",
+   "summary": "Principal component analysis (PCA) is a mainstay of modern data analysis - a black box that is widely used but (sometimes) poorly understood. The goal of this paper is to dispel the magic behind this black box. This manuscript focuses on building a solid intuition for how and why principal component analysis works. This manuscript crystallizes this knowledge by deriving from simple intuitions, the mathematics behind PCA. This tutorial does not shy away from explaining the ideas informally, nor does it shy away from the mathematics. The hope is that by addressing both aspects, readers of all levels will be able to gain a better understanding of PCA as well as the when, the how and the why of…",
+   "published": "2014-04-03",
+   "authors": [
+    "Jonathon Shlens"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Unsupervised and Supervised Principal Component Analysis: Tutorial",
+   "url": "https://arxiv.org/abs/1906.03148",
+   "summary": "This is a detailed tutorial paper which explains the Principal Component Analysis (PCA), Supervised PCA (SPCA), kernel PCA, and kernel SPCA. We start with projection, PCA with eigen-decomposition, PCA with one and multiple projection directions, properties of the projection matrix, reconstruction error minimization, and we connect to autoencoder. Then, PCA with singular value decomposition, dual PCA, and kernel PCA are covered. SPCA using both scoring and Hilbert-Schmidt independence criterion are explained. Kernel SPCA using both direct and dual approaches are then introduced. We cover all cases of projection and reconstruction of training and out-of-sample data. Finally, some simulations…",
+   "published": "2019-06-01",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Mark Crowley"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Factor Analysis, Probabilistic Principal Component Analysis, Variational Inference, and Variational Autoencoder: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2101.00734",
+   "summary": "This is a tutorial and survey paper on factor analysis, probabilistic Principal Component Analysis (PCA), variational inference, and Variational Autoencoder (VAE). These methods, which are tightly related, are dimensionality reduction and generative models. They assume that every data point is generated from or caused by a low-dimensional latent factor. By learning the parameters of distribution of latent space, the corresponding low-dimensional factors are found for the sake of dimensionality reduction. For their stochastic and generative behaviour, these models can also be used for generation of new data points in the data space. In this paper, we first start with variational inference…",
+   "published": "2021-01-04",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi",
+    "Fakhri Karray",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Principal component analysis",
+   "url": "https://en.wikipedia.org/wiki/Principal_component_analysis"
+  },
+  {
+   "title": "Wikimedia Commons: GaussianScatterPCA.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:GaussianScatterPCA.svg"
+  },
+  {
+   "title": "A Tutorial on Principal Component Analysis",
+   "url": "https://arxiv.org/abs/1404.1100"
+  },
+  {
+   "title": "Unsupervised and Supervised Principal Component Analysis: Tutorial",
+   "url": "https://arxiv.org/abs/1906.03148"
+  },
+  {
+   "title": "Factor Analysis, Probabilistic Principal Component Analysis, Variational Inference, and Variational Autoencoder: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2101.00734"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Principal component analysis\" (revision 1388542726), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Principal_component_analysis",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

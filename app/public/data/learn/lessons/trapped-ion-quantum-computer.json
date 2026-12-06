@@ -1,0 +1,110 @@
+{
+ "id": "trapped-ion-quantum-computer",
+ "title": "Trapped-ion quantum computer",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T06:07:01+00:00",
+ "tldr": "A trapped-ion quantum computer (TIQC) is one proposed approach to a large-scale quantum computer. Ions, or charged atomic particles, can be confined and suspended in free space using electromagnetic fields.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Qubits are stored in stable electronic states of each ion, and quantum information can be transferred through the collective quantized motion of the ions in a shared trap (interacting through the Coulomb force). Lasers are applied to induce coupling between the qubit states (for single qubit operations) or coupling between the internal qubit states and the external motional states (for entanglement between qubits). The fundamental operations of a quantum computer have been demonstrated experimentally with the highest accuracy in trapped-ion systems. Promising schemes in development to scale the system to arbitrarily large numbers of qubits include transporting ions to spatially distinct locations in an array of ion traps, building large entangled states via photonically connected networks of remotely entangled ion chains, and combinations of these ideas.\n\n### Paul trap\n\nThe electrodynamic quadrupole ion trap now used in trapped-ion quantum computing research was invented in the 1950s by Wolfgang Paul (who received the Nobel Prize for his work in 1989). Charged particles cannot be trapped in 3D by only electrostatic forces because of Earnshaw's theorem. Instead, an electric field oscillating at radio frequency (RF) is applied, forming a potential with the shape of a saddle spinning at the RF frequency. If the RF field has the right parameters (oscillation frequency and field strength), the charged particle becomes effectively trapped at the saddle point by a restoring force, with the motion described by a set of Mathieu equations.\n\nThis saddle point is the point of minimized energy magnitude, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>E</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">|</mo></mstyle></mrow></math>, for the ions in the potential field.\n\n### Requirements for quantum computation\n\nThe full requirements for a functional quantum computer are not entirely known, but there are many generally accepted requirements. David DiVincenzo outlined several of these criteria for quantum computing.\n\nQubits. Any two-level quantum system can form a qubit, and there are two predominant ways to form a qubit using the electronic states of an ion:\n\n- Two ground state hyperfine levels (these are called \"hyperfine qubits\")\n- A ground state level and an excited level (these are called the \"optical qubits\")\n\nHyperfine qubits are extremely long-lived (decay time of the order of thousands to millions of years) and phase/frequency stable (traditionally used for atomic frequency standards).\n\n### Challenges\n\nTrapped-ion quantum computers theoretically meet all of DiVincenzo's criteria for quantum computing, but implementation of the system can be quite difficult. The main challenges facing trapped-ion quantum computing are the initialization of the ion's motional states, and the relatively brief lifetimes of the phonon states. Decoherence also proves to be challenging to eliminate, and is caused when the qubits interact with the external environment undesirably.\n\nCNOT gate implementation. The controlled NOT gate is a crucial component for quantum computing, as any quantum gate can be created by a combination of CNOT gates and single-qubit rotations. It is therefore important that a trapped-ion quantum computer can perform this operation by meeting the following three requirements.",
+ "history": "The first implementation scheme for a controlled-NOT quantum gate was proposed by Ignacio Cirac and Peter Zoller in 1995, specifically for the trapped-ion system. The same year, a key step in the controlled-NOT gate was experimentally realized at NIST Ion Storage Group, and research in quantum computing began to accelerate worldwide.\n\nIn 2021, researchers from the University of Innsbruck presented a quantum computing demonstrator that fits inside two 19-inch server racks, the world's first quality standards-meeting compact trapped-ion quantum computer.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer",
+  "Continuous-variable quantum information",
+  "Coupling (probability)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Trapped-ion quantum computer?",
+   "back": "A trapped-ion quantum computer (TIQC) is one proposed approach to a large-scale quantum computer. Ions, or charged atomic particles, can be confined and suspended in free space using electromagnetic fields."
+  }
+ ],
+ "figure": {
+  "file": "Quantum_Computing;_Ion_Trapping_(5941055642).jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Quantum_Computing%3B_Ion_Trapping_%285941055642%29.jpg/960px-Quantum_Computing%3B_Ion_Trapping_%285941055642%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quantum_Computing;_Ion_Trapping_(5941055642).jpg",
+  "description": "NIST physicists used this apparatus to coax two beryllium ions (electrically charged atoms) into swapping the smallest measurable units of energy back and forth, a technique that may simplify information processing in a quantum computer. The ions are trapped about 40 micrometers apart above the…",
+  "author": "National Institute of Standards and Technology",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Trapped Ion Quantum Computer Research at Los Alamos",
+   "url": "https://arxiv.org/abs/quant-ph/9807071v1",
+   "summary": "We briefly review the development and theory of an experiment to investigate quantum computation with trapped calcium ions. The ion trap, laser and ion requirements are determined, and the parameters required for simple quantum logic operations are described",
+   "published": "1998-07-24",
+   "authors": [
+    "D. F. V. James",
+    "M. S. Gulley",
+    "M. H. Holzscheiter",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Helios: A 98-qubit trapped-ion quantum computer",
+   "url": "https://arxiv.org/abs/2511.05465",
+   "summary": "We report on Quantinuum Helios, a 98-qubit trapped-ion quantum processor based on the quantum charge-coupled device (QCCD) architecture. Helios features $^{137}$Ba$^{+}$ hyperfine qubits, all-to-all connectivity enabled by a rotatable ion storage ring connecting two quantum operation regions by a junction, speed improvements from parallelized operations, and a new software stack with real-time compilation of dynamic programs. Averaged over all operational zones in the system, we achieve average infidelities of $2.5(1)\\times10^{-5}$ for single-qubit gates, $7.9(2)\\times10^{-4}$ for two-qubit gates, and $4.8(6)\\times10^{-4}$ for state preparation and measurement, none of which are…",
+   "published": "2025-11-07",
+   "authors": [
+    "Anthony Ransford",
+    "M. S. Allman",
+    "Jake Arkinstall",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Los Alamos Trapped Ion Quantum Computer Experiment",
+   "url": "https://arxiv.org/abs/quant-ph/9708050v1",
+   "summary": "The development and theory of an experiment to investigate quantum computation with trapped calcium ions is described. The ion trap, laser and ion requirements are determined, and the parameters required for quantum logic operations as well as simple quantum factoring are described.",
+   "published": "1997-08-27",
+   "authors": [
+    "R. J. Hughes",
+    "D. F. V. James",
+    "J. J. Gomez",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Trapped-ion quantum computer",
+   "url": "https://en.wikipedia.org/wiki/Trapped-ion_quantum_computer"
+  },
+  {
+   "title": "Wikimedia Commons: Quantum_Computing;_Ion_Trapping_(5941055642).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Quantum_Computing;_Ion_Trapping_(5941055642).jpg"
+  },
+  {
+   "title": "Trapped Ion Quantum Computer Research at Los Alamos",
+   "url": "https://arxiv.org/abs/quant-ph/9807071v1"
+  },
+  {
+   "title": "Helios: A 98-qubit trapped-ion quantum computer",
+   "url": "https://arxiv.org/abs/2511.05465"
+  },
+  {
+   "title": "The Los Alamos Trapped Ion Quantum Computer Experiment",
+   "url": "https://arxiv.org/abs/quant-ph/9708050v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Trapped-ion quantum computer\" (revision 1385957561), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Trapped-ion_quantum_computer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
