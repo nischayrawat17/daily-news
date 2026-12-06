@@ -1,0 +1,107 @@
+{
+ "id": "bellman-equation",
+ "title": "Bellman equation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T18:11:20+00:00",
+ "tldr": "A Bellman equation, named after Richard E. Bellman, is a technique in dynamic programming which breaks an optimization problem into a sequence of simpler subproblems, as Bellman's \"principle of optimality\" prescribes. It is a necessary condition for optimality.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The \"value\" of a decision problem at a certain point in time is written in terms of the payoff from some initial choices and the \"value\" of the remaining decision problem that results from those initial choices. The equation applies to algebraic structures with a total ordering; for algebraic structures with a partial ordering, the generic Bellman's equation can be used. The Bellman equation was first applied to engineering control theory and to other topics in applied mathematics, and subsequently became an important tool in economic theory; though the basic concepts of dynamic programming are prefigured in John von Neumann and Oskar Morgenstern's *Theory of Games and Economic Behavior* and Abraham Wald's *sequential analysis*. The term \"Bellman equation\" usually refers to the dynamic programming equation (DPE) associated with discrete-time optimization problems.\n\n### Analytical concepts in dynamic programming\n\nTo understand the Bellman equation, several underlying concepts must be introduced. First, any optimization problem has some objective: minimizing travel time, minimizing cost, maximizing profits, maximizing utility, etc. The mathematical function that describes this objective is called the *objective function*.\n\nDynamic programming breaks a multi-period planning problem into simpler steps at different points in time. Therefore, it requires keeping track of how the decision situation is evolving over time. The information about the current situation that is needed to make a correct decision is called the \"state\". For example, to decide how much to consume and spend at each point in time, people would need to know (among other things) their initial wealth.\n\n### Derivation\n\nA dynamic decision problem. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> be the state at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>. For a decision that begins at time 0, we take as given the initial state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>. At any time, the set of possible actions depends on the current state; we express this as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi mathvariant=\"normal\">Γ</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where a particular action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> represents particular values for one or more control variables, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Γ</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the set of actions available to be taken at state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>. It is also assumed that the state changes from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> to a new state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> when action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> is taken, and that the current payoff from taking action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> in state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Finally, we assume impatience, represented by a discount factor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn><mo>&lt;</mo><mi>β</mi><mo>&lt;</mo><mn>1</mn></mstyle></mrow></math>.\n\n### Solution methods\n\n- The method of undetermined coefficients, also known as 'guess and verify', can be used to solve some infinite-horizon, autonomous Bellman equations.\n- The Bellman equation can be solved by backwards induction, either analytically in a few special cases, or numerically on a computer. Numerical backwards induction is applicable to a wide variety of problems, but may be infeasible when there are many state variables, due to the curse of dimensionality. Approximate dynamic programming has been introduced by D. P. Bertsekas and J. N. Tsitsiklis with the use of artificial neural networks (multilayer perceptrons) for approximating the Bellman function.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The first known application of a Bellman equation in economics is due to Martin Beckmann and Richard Muth. Martin Beckmann also wrote extensively on consumption theory using the Bellman equation in 1959. His work influenced Edmund S. Phelps, among others.\n\nA celebrated economic application of a Bellman equation is Robert C. Merton's seminal 1973 article on the intertemporal capital asset pricing model. (See also Merton's portfolio problem). The solution to Merton's theoretical model, one in which investors chose between income today and future income or capital gains, is a form of Bellman's equation. Because economic applications of dynamic programming usually result in a Bellman equation that is a difference equation, economists refer to dynamic programming as a \"recursive method\" and a subfield of recursive economics is now recognized within economics.\n\nNancy Stokey, Robert E.",
+ "connections": [
+  "Control theory",
+  "Curse of dimensionality",
+  "Bellman pseudospectral method"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bellman equation?",
+   "back": "A Bellman equation, named after Richard E. Bellman, is a technique in dynamic programming which breaks an optimization problem into a sequence of simpler subproblems, as Bellman's \"principle of optimality\" prescribes. It is a necessary condition for optimality."
+  }
+ ],
+ "figure": {
+  "file": "Bellman_flow_chart.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bellman_flow_chart.png/960px-Bellman_flow_chart.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bellman_flow_chart.png",
+  "description": "A flow chart of Bellman equations",
+  "author": "Munasca",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "The Uncertainty Bellman Equation and Exploration",
+   "url": "https://arxiv.org/abs/1709.05380",
+   "summary": "We consider the exploration/exploitation problem in reinforcement learning. For exploitation, it is well known that the Bellman equation connects the value at any time-step to the expected value at subsequent time-steps. In this paper we consider a similar \\textit{uncertainty} Bellman equation (UBE), which connects the uncertainty at any time-step to the expected uncertainties at subsequent time-steps, thereby extending the potential exploratory benefit of a policy beyond individual time-steps. We prove that the unique fixed point of the UBE yields an upper bound on the variance of the posterior distribution of the Q-values induced by any policy. This bound can be much tighter than…",
+   "published": "2017-09-15",
+   "authors": [
+    "Brendan O'Donoghue",
+    "Ian Osband",
+    "Remi Munos",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "General non-linear Bellman equations",
+   "url": "https://arxiv.org/abs/1907.03687",
+   "summary": "We consider a general class of non-linear Bellman equations. These open up a design space of algorithms that have interesting properties, which has two potential advantages. First, we can perhaps better model natural phenomena. For instance, hyperbolic discounting has been proposed as a mathematical model that matches human and animal data well, and can therefore be used to explain preference orderings. We present a different mathematical model that matches the same data, but that makes very different predictions under other circumstances. Second, the larger design space can perhaps lead to algorithms that perform better, similar to how discount factors are often used in practice even when…",
+   "published": "2019-07-08",
+   "authors": [
+    "Hado van Hasselt",
+    "John Quan",
+    "Matteo Hessel",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "On solutions of the distributional Bellman equation",
+   "url": "https://arxiv.org/abs/2202.00081",
+   "summary": "In distributional reinforcement learning not only expected returns but the complete return distributions of a policy are taken into account. The return distribution for a fixed policy is given as the solution of an associated distributional Bellman equation. In this note we consider general distributional Bellman equations and study existence and uniqueness of their solutions as well as tail properties of return distributions. We give necessary and sufficient conditions for existence and uniqueness of return distributions and identify cases of regular variation. We link distributional Bellman equations to multivariate affine distributional equations. We show that any solution of a…",
+   "published": "2022-01-31",
+   "authors": [
+    "Julian Gerstenberg",
+    "Ralph Neininger",
+    "Denis Spiegel"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bellman equation",
+   "url": "https://en.wikipedia.org/wiki/Bellman_equation"
+  },
+  {
+   "title": "Wikimedia Commons: Bellman_flow_chart.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Bellman_flow_chart.png"
+  },
+  {
+   "title": "The Uncertainty Bellman Equation and Exploration",
+   "url": "https://arxiv.org/abs/1709.05380"
+  },
+  {
+   "title": "General non-linear Bellman equations",
+   "url": "https://arxiv.org/abs/1907.03687"
+  },
+  {
+   "title": "On solutions of the distributional Bellman equation",
+   "url": "https://arxiv.org/abs/2202.00081"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bellman equation\" (revision 1388737431), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bellman_equation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

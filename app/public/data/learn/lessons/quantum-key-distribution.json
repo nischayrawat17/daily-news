@@ -1,0 +1,108 @@
+{
+ "id": "quantum-key-distribution",
+ "title": "Quantum key distribution",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T18:10:27+00:00",
+ "tldr": "Quantum key distribution (QKD) is a secure communication method that implements a cryptographic protocol based on the laws of quantum mechanics, specifically quantum entanglement, the measurement-disturbance principle, and the no-cloning theorem. The goal of QKD is to enable two parties to produce a shared random secret key known only to them, which then can be used to encrypt and decrypt messages.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This means, when QKD is correctly implemented, one would need to violate fundamental physical principles to break a quantum protocol. The QKD process should not be confused with quantum cryptography in general. An important and unique property of QKD is the ability of the two communicating users to detect the presence of any third party trying to gain knowledge of the key. This results from a fundamental aspect of quantum mechanics: the process of measuring a quantum system in general disturbs the system. This means, a third party attempting to eavesdrop on the key must in some way measure it, thus introducing detectable anomalies, thereby revealing the presence of the eavesdropper.\n\n### Quantum key exchange\n\nQuantum communication involves encoding information in quantum states, or qubits, as opposed to classical communication's use of bits. Usually, photons are used for these quantum states. Quantum key distribution exploits certain properties of these quantum states to ensure its security. There are several different approaches to quantum key distribution, but they can be divided into two main categories depending on which property they exploit.\n\nPrepare-and-measure protocols\nA prepare-and-measure protocol is a fundamental technique used to establish a secure cryptographic key between two parties, commonly referred to as Alice and Bob. The parties exploit two communication channels: an insecure quantum channel and an authenticated classical channel.\n\n### Information reconciliation and privacy amplification\n\nThe quantum key distribution protocols described above provide Alice and Bob with nearly identical shared keys, and also with an estimate of the discrepancy between the keys. These differences can be caused by eavesdropping, but also by imperfections in the transmission line and detectors. As it is impossible to distinguish between these two types of errors, guaranteed security requires the assumption that all errors are due to eavesdropping. Provided the error rate between the keys is lower than a certain threshold (27.6% as of 2002), two steps can be performed to first remove the erroneous bits and then reduce Eve's knowledge of the key to an arbitrary small value. These two steps are known as information reconciliation and privacy amplification respectively, and were first described in 1988.\n\n### Implementations\n\nExperimental. In 1991, John Rarity, Paul Tapster and Artur Ekert, researchers from the UK Defence Research Agency in Malvern and Oxford University, demonstrated quantum key distribution protected by the violation of the Bell inequalities.\n\nIn 2008, exchange of secure keys at 1 Mbit/s (over 20 km of optical fibre) and 10 kbit/s (over 100 km of fibre), was achieved by a collaboration between the University of Cambridge and Toshiba using the BB84 protocol with decoy state pulses.\n\nIn 2007, Los Alamos National Laboratory/NIST achieved quantum key distribution over a 148.7 km of optic fibre using the BB84 protocol. Significantly, this distance is long enough for almost all the spans found in today's fibre networks.",
+ "history": "Quantum cryptography was proposed first by Stephen Wiesner, then at Columbia University in New York, who, in the early 1970s, introduced the concept of quantum conjugate coding. His seminal paper titled \"Conjugate Coding\" was rejected by IEEE Information Theory but was eventually published in 1983 in SIGACT News (15:1 pp. 78–88, 1983). In this paper he showed how to store or transmit two messages by encoding them in two \"conjugate observables\", such as linear and circular polarization of light, so that either, but not both, of which may be received and decoded. He illustrated his idea with a design of unforgeable bank notes. A decade later, building upon this work, Charles H. Bennett, of the IBM Thomas J. Watson Research Center, and Gilles Brassard, of the University of Montreal, proposed a method for secure communication based on Wiesner's \"conjugate observables\".",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "KLM protocol",
+  "Quantum entanglement",
+  "No-cloning theorem",
+  "Quantum cryptography",
+  "Post-quantum cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum key distribution?",
+   "back": "Quantum key distribution (QKD) is a secure communication method that implements a cryptographic protocol based on the laws of quantum mechanics, specifically quantum entanglement, the measurement-disturbance principle, and the no-cloning theorem. The goal of QKD is to enable two parties to produce a shared random secret key known only to them, which then can be used to encrypt and decrypt messages."
+  }
+ ],
+ "figure": {
+  "file": "9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_251.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/9th_Bengaluru_Space_Expo_2026%2C_Bangalore_International_Exhibition_Centre_251.jpg/960px-9th_Bengaluru_Space_Expo_2026%2C_Bangalore_International_Exhibition_Centre_251.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_251.jpg",
+  "description": "Pramatra Quantum Key Distribution 9th Bengaluru Space Expo 2026 (7 to 9 September), Bangalore International Exhibition Centre",
+  "author": "Gpkp",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Security of device-independent quantum key distribution protocols: a review",
+   "url": "https://arxiv.org/abs/2206.04960",
+   "summary": "Device-independent quantum key distribution (DI-QKD) is often seen as the ultimate key exchange protocol in terms of security, as it can be performed securely with uncharacterised black-box devices. The advent of DI-QKD closes several loopholes and side-channels that plague current QKD systems. While implementing DI-QKD protocols is technically challenging, there have been recent proof-of-principle demonstrations, resulting from the progress made in both theory and experiments. In this review, we will provide an introduction to DI-QKD, an overview of the related experiments performed, and the theory and techniques required to analyse its security. We conclude with an outlook on future…",
+   "published": "2022-06-10",
+   "authors": [
+    "Ignatius W. Primaatmaja",
+    "Koon Tong Goh",
+    "Ernest Y. -Z. Tan",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Using quantum key distribution for cryptographic purposes: a survey",
+   "url": "https://arxiv.org/abs/quant-ph/0701168v3",
+   "summary": "The appealing feature of quantum key distribution (QKD), from a cryptographic viewpoint, is the ability to prove the information-theoretic security (ITS) of the established keys. As a key establishment primitive, QKD however does not provide a standalone security service in its own: the secret keys established by QKD are in general then used by a subsequent cryptographic applications for which the requirements, the context of use and the security properties can vary. It is therefore important, in the perspective of integrating QKD in security infrastructures, to analyze how QKD can be combined with other cryptographic primitives. The purpose of this survey article, which is mostly centered…",
+   "published": "2007-01-23",
+   "authors": [
+    "Romain Alléaume",
+    "Cyril Branciard",
+    "Jan Bouda",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Improving student understanding via interactive learning tutorial on quantum key distribution using entanglement",
+   "url": "https://arxiv.org/abs/2609.09174",
+   "summary": "We describe the development, validation and implementation of a Quantum Interactive Learning Tutorial (QuILT) on quantum key distribution (QKD) using entanglement, a context which involves a practical application of quantum concepts relevant for the second quantum revolution. The QuILT helps students learn quantum concepts relevant for quantum cryptography using a simple two-particle system. The protocol uses two entangled particles and two Stern-Gerlach Apparati to generate a random shared key over a public channel for encrypting and decrypting information. It actively engages students in the learning process and helps them build links between the concepts learned in class and their real…",
+   "published": "2026-08-06",
+   "authors": [
+    "Liam Doyle",
+    "Chandralekha Singh"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum key distribution",
+   "url": "https://en.wikipedia.org/wiki/Quantum_key_distribution"
+  },
+  {
+   "title": "Wikimedia Commons: 9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_251.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:9th_Bengaluru_Space_Expo_2026,_Bangalore_International_Exhibition_Centre_251.jpg"
+  },
+  {
+   "title": "Security of device-independent quantum key distribution protocols: a review",
+   "url": "https://arxiv.org/abs/2206.04960"
+  },
+  {
+   "title": "Using quantum key distribution for cryptographic purposes: a survey",
+   "url": "https://arxiv.org/abs/quant-ph/0701168v3"
+  },
+  {
+   "title": "Improving student understanding via interactive learning tutorial on quantum key distribution using entanglement",
+   "url": "https://arxiv.org/abs/2609.09174"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum key distribution\" (revision 1388556440), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_key_distribution",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

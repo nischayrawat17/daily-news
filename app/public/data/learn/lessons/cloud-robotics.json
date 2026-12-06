@@ -1,0 +1,97 @@
+{
+ "id": "cloud-robotics",
+ "title": "Cloud robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T18:12:00+00:00",
+ "tldr": "Cloud robotics is a field of robotics concerned with the use of cloud computing, cloud storage, and shared network resources in robotic systems. It allows robots to access external computing capacity and exchange information, including maps, object models, software, and learned control policies.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Cloud robotic systems distribute processing between robots and external computers. These may include nearby edge servers and remote data centers, linking the field to distributed computing and fog robotics. The allocation of processing depends on the application's computational requirements, communication delays, energy consumption, and cost. Research applications include computer vision, simultaneous localization and mapping, motion planning, robotic manipulation, and robot learning. Reliance on remote services also introduces problems involving connectivity, service availability, and the security of communication between robotic components.\n\n### Architecture\n\nCloud robotics encompasses access to shared data, remote computation, collective learning, and human assistance. Shared resources may include images, maps, object descriptions, robot trajectories, and control policies. Remote computing can support statistical analysis and planning, while human input can assist with interpretation and recovery from errors.\n\nOnboard, edge, and cloud processing. Computation offloading transfers selected processing tasks from a robot to an external computer. The division of work can vary between applications and may change according to the availability of computing and communication resources. In systems containing several robots, resource allocation and scheduling must also account for competing demands on shared infrastructure.\n\n### Research systems\n\nRoboEarth and Rapyuta. RoboEarth investigated the exchange of knowledge between robots through a shared repository. Resources included object models, maps, and task descriptions that could be reused by other robotic systems. The project received funding through the European Union's Seventh Framework Programme.\n\nRapyuta, the RoboEarth Cloud Engine, provided an open-source framework for executing robot software in remote computing environments. These environments could communicate with robots, with one another, and with the RoboEarth repository.\n\nKnowledge-processing systems. KnowRob combines knowledge representation and reasoning with interfaces to robot perception, internal data structures, and external information sources.\n\n### Limitations and challenges\n\nPerformance and reliability. Offloading involves a trade-off between the time saved by remote computation and the delay introduced by communication. Energy consumption, execution cost, and competition for shared resources also affect where tasks can be processed effectively. In feedback-controlled applications, excessive or variable latency can affect physical behavior. Research has therefore examined server selection and edge processing as ways to meet application timing requirements.\n\nService outages and network degradation can interrupt access to remote functions. Replication can mitigate some failures by allowing another service instance to respond, although its effectiveness depends on the application and the failure conditions. FogROS2-FT investigated this approach for perception and planning workloads.",
+ "history": "Cloud robotics developed from research on networked robots, remote computation, and the exchange of information between robotic systems. In 2010, James Kuffner presented *Cloud-Enabled Humanoid Robots* at a workshop associated with the IEEE-RAS International Conference on Humanoid Robots, discussing the use of networked computing and shared resources in robotics.\n\nEarly projects addressed both remote processing and knowledge sharing. DAvinCi, proposed in 2010, investigated the use of Apache Hadoop and MapReduce for service-robot applications. The European Union-funded RoboEarth project, which ran from December 2009 to November 2013, investigated how robots could share knowledge about environments and actions. Its cloud-computing framework, Rapyuta, was presented in 2013.\n\nSubsequent work included cloud-based grasping, cooperative mapping, and knowledge-processing systems.",
+ "researcher_talk": null,
+ "real_world": "Perception and manipulation. Cloud-based perception systems use remote services to interpret sensor observations. In a 2013 grasping experiment, a PR2 robot used Google's object-recognition service alongside the Point Cloud Library, pose-estimation methods, and grasp-planning software. The study evaluated the combined system's recognition, pose estimation, and grasp execution.\n\nRemote processing has also been applied to grasp planning and motion planning. FogROS2 was evaluated using these tasks and visual SLAM, comparing execution with different computing arrangements. Work on FogROS2-FT subsequently examined perception and planning under network slowdowns and service failures, including a physical scan-and-pick-and-place experiment.\n\nMapping and localization. Cloud-based mapping systems allow robots to use remote computation and combine information obtained from more than one platform.",
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Developmental robotics",
+  "Educational robotics",
+  "Evolutionary robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cloud robotics?",
+   "back": "Cloud robotics is a field of robotics concerned with the use of cloud computing, cloud storage, and shared network resources in robotic systems. It allows robots to access external computing capacity and exchange information, including maps, object models, software, and learned control policies."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Resource Allocation and Service Provisioning in Multi-Agent Cloud Robotics: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/2104.14270",
+   "summary": "Robotic applications nowadays are widely adopted to enhance operational automation and performance of real-world Cyber-Physical Systems (CPSs) including Industry 4.0, agriculture, healthcare, and disaster management. These applications are composed of latency-sensitive, data-heavy, and compute-intensive tasks. The robots, however, are constrained in the computational power and storage capacity. The concept of multi-agent cloud robotics enables robot-to-robot cooperation and creates a complementary environment for the robots in executing large-scale applications with the capability to utilize the edge and cloud resources. However, in such a collaborative environment, the optimal resource…",
+   "published": "2021-04-29",
+   "authors": [
+    "Mahbuba Afrin",
+    "Jiong Jin",
+    "Akhlaqur Rahman",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A review on cloud robotics based frameworks to solve simultaneous localization and mapping (slam) problem",
+   "url": "https://arxiv.org/abs/1701.08444",
+   "summary": "Cloud Robotics is one of the emerging area of robotics. It has created a lot of attention due to its direct practical implications on Robotics. In Cloud Robotics, the concept of cloud computing is used to offload computational extensive jobs of the robots to the cloud. Apart from this, additional functionalities can also be offered on run to the robots on demand. Simultaneous Localization and Mapping (SLAM) is one of the computational intensive algorithm in robotics used by robots for navigation and map building in an unknown environment. Several Cloud based frameworks are proposed specifically to address the problem of SLAM, DAvinCi, Rapyuta and C2TAM are some of those framework. In this…",
+   "published": "2017-01-29",
+   "authors": [
+    "Rajesh Doriya",
+    "Paresh Sao",
+    "Vinit Payal",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "FogROS2-FT: Fault Tolerant Cloud Robotics",
+   "url": "https://arxiv.org/abs/2412.05408",
+   "summary": "Cloud robotics enables robots to offload complex computational tasks to cloud servers for performance and ease of management. However, cloud compute can be costly, cloud services can suffer occasional downtime, and connectivity between the robot and cloud can be prone to variations in network Quality-of-Service (QoS). We present FogROS2-FT (Fault Tolerant) to mitigate these issues by introducing a multi-cloud extension that automatically replicates independent stateless robotic services, routes requests to these replicas, and directs the first response back. With replication, robots can still benefit from cloud computations even when a cloud service provider is down or there is low QoS.…",
+   "published": "2024-12-06",
+   "authors": [
+    "Kaiyuan Chen",
+    "Kush Hari",
+    "Trinity Chung",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cloud robotics",
+   "url": "https://en.wikipedia.org/wiki/Cloud_robotics"
+  },
+  {
+   "title": "Resource Allocation and Service Provisioning in Multi-Agent Cloud Robotics: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/2104.14270"
+  },
+  {
+   "title": "A review on cloud robotics based frameworks to solve simultaneous localization and mapping (slam) problem",
+   "url": "https://arxiv.org/abs/1701.08444"
+  },
+  {
+   "title": "FogROS2-FT: Fault Tolerant Cloud Robotics",
+   "url": "https://arxiv.org/abs/2412.05408"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cloud robotics\" (revision 1380962659), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cloud_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

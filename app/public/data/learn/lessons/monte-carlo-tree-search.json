@@ -1,0 +1,96 @@
+{
+ "id": "monte-carlo-tree-search",
+ "title": "Monte Carlo tree search",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T18:12:04+00:00",
+ "tldr": "In computer science, Monte Carlo tree search (MCTS) is a heuristic tree search algorithm for some kinds of decision processes, most notably those employed in software that plays board games. In that context MCTS is used to solve the game tree.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "MCTS was combined with neural networks in 2016 and has been used in multiple board games like Chess, Shogi, Checkers, Backgammon, Contract Bridge, Go, *Scrabble*, and Clobber as well as in turn-based-strategy video games (such as Total War: Rome II's implementation in the high level campaign AI) and applications outside of games.\n\n### Principle of operation\n\nThe focus of MCTS is on the analysis of the most promising moves, expanding the search tree based on random sampling of the search space. The application of Monte Carlo tree search in games is based on many *playouts,* also called *rollouts*. In each playout, the game is played out to some terminating condition (such as game completion) by selecting moves from a random distribution. The final game result of each playout is then used to weight the nodes in the game tree so that better nodes are more likely to be chosen in future playouts.\n\nThe most basic way to use playouts is to apply the same number of playouts after each legal move of the current player, then choose the move which led to the most victories.\n\n### Pure Monte Carlo game search\n\nThis basic procedure can be applied to any game whose positions necessarily have a finite number of moves and finite length. For each position, all feasible moves are determined: *k* random games are played out to the very end, and the scores are recorded. The move leading to the best score is chosen. Ties are broken by fair coin flips. Pure Monte Carlo Game Search results in strong play in several games with random elements, as in the game *EinStein würfelt nicht!*. It converges to optimal play (as *k* tends to infinity) in board filling games with random turn order, for instance in the game Hex with random turn order. DeepMind's AlphaZero replaces the simulation step with an evaluation based on a neural network.\n\n### Exploration and exploitation\n\nThe main difficulty in selecting child nodes is maintaining some balance between the *exploitation* of deep variants after moves with high average win rate and the *exploration* of moves with few simulations. The first formula for balancing exploitation and exploration in games, called UCT (*Upper Confidence Bound* 1 *applied to trees*), was introduced by Levente Kocsis and Csaba Szepesvári. UCT is based on the UCB1 formula derived by Auer, Cesa-Bianchi, and Fischer and the probably convergent AMS (Adaptive Multi-stage Sampling) algorithm first applied to multi-stage decision-making models (specifically, Markov Decision Processes) by Chang, Fu, Hu, and Marcus. Kocsis and Szepesvári recommend to choose in each node of the game tree the move for which the expression <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><msub><mi>w</mi><mrow><mi>i</mi></mrow></msub></mrow><mrow><msub><mi>n</mi><mrow><mi>i</mi></mrow></msub></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mi>c</mi><mrow><msqrt><mrow><mfrac><mrow><mrow><mi>ln</mi><mo>⁡</mo><msub><mi>N</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow><mrow><msub><mi>n</mi><mrow><mi>i</mi></mrow></msub></mrow></mfrac></mrow></msqrt></mrow></mstyle></mrow></math> has the highest value.",
+ "history": "Monte Carlo method. The Monte Carlo method, which uses random sampling for deterministic problems which are difficult or impossible to solve using other approaches, dates back to the 1940s. In his 1987 PhD thesis, Bruce Abramson combined minimax search with an *expected-outcome model* based on random game playouts to the end, instead of the usual static evaluation function. Abramson said the expected-outcome model \"is shown to be precise, accurate, easily estimable, efficiently calculable, and domain-independent.\" He experimented in-depth with tic-tac-toe and then with machine-generated evaluation functions for Othello and chess.\n\nSuch methods were then explored and successfully applied to heuristic search in the field of automated theorem proving by W. Ertel, J. Schumann and C. Suttner in 1989, thus improving the exponential search times of uninformed search algorithms such as e.g.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer science",
+  "A* search algorithm",
+  "Actor-critic algorithm",
+  "Bug algorithm",
+  "Dijkstra's algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Monte Carlo tree search?",
+   "back": "In computer science, Monte Carlo tree search (MCTS) is a heuristic tree search algorithm for some kinds of decision processes, most notably those employed in software that plays board games. In that context MCTS is used to solve the game tree."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Monte Carlo Tree Search: A Review of Recent Modifications and Applications",
+   "url": "https://arxiv.org/abs/2103.04931",
+   "summary": "Monte Carlo Tree Search (MCTS) is a powerful approach to designing game-playing bots or solving sequential decision problems. The method relies on intelligent tree search that balances exploration and exploitation. MCTS performs random sampling in the form of simulations and stores statistics of actions to make more educated choices in each subsequent iteration. The method has become a state-of-the-art technique for combinatorial games, however, in more complex games (e.g. those with high branching factor or real-time ones), as well as in various practical domains (e.g. transportation, scheduling or security) an efficient MCTS application often requires its problem-dependent modification or…",
+   "published": "2021-03-08",
+   "authors": [
+    "Maciej Świechowski",
+    "Konrad Godlewski",
+    "Bartosz Sawicki",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Beyond Games: A Systematic Review of Neural Monte Carlo Tree Search Applications",
+   "url": "https://arxiv.org/abs/2303.08060",
+   "summary": "The advent of AlphaGo and its successors marked the beginning of a new paradigm in playing games using artificial intelligence. This was achieved by combining Monte Carlo tree search, a planning procedure, and deep learning. While the impact on the domain of games has been undeniable, it is less clear how useful similar approaches are in applications beyond games and how they need to be adapted from the original methodology. We review 129 peer-reviewed articles detailing the application of neural Monte Carlo tree search methods in domains other than games. Our goal is to systematically assess how such methods are structured in practice and if their success can be extended to other domains.…",
+   "published": "2023-03-14",
+   "authors": [
+    "Marco Kemmerling",
+    "Daniel Lütticke",
+    "Robert H. Schmitt"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Epistemic Monte Carlo Tree Search",
+   "url": "https://arxiv.org/abs/2210.13455",
+   "summary": "The AlphaZero/MuZero (A/MZ) family of algorithms has achieved remarkable success across various challenging domains by integrating Monte Carlo Tree Search (MCTS) with learned models. Learned models introduce epistemic uncertainty, which is caused by learning from limited data and is useful for exploration in sparse reward environments. MCTS does not account for the propagation of this uncertainty however. To address this, we introduce Epistemic MCTS (EMCTS): a theoretically motivated approach to account for the epistemic uncertainty in search and harness the search for deep exploration. In the challenging sparse-reward task of writing code in the Assembly language SUBLEQ, AZ paired with our…",
+   "published": "2022-10-21",
+   "authors": [
+    "Yaniv Oren",
+    "Viliam Vadocz",
+    "Matthijs T. J. Spaan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Monte Carlo tree search",
+   "url": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search"
+  },
+  {
+   "title": "Monte Carlo Tree Search: A Review of Recent Modifications and Applications",
+   "url": "https://arxiv.org/abs/2103.04931"
+  },
+  {
+   "title": "Beyond Games: A Systematic Review of Neural Monte Carlo Tree Search Applications",
+   "url": "https://arxiv.org/abs/2303.08060"
+  },
+  {
+   "title": "Epistemic Monte Carlo Tree Search",
+   "url": "https://arxiv.org/abs/2210.13455"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Monte Carlo tree search\" (revision 1389277758), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Monte_Carlo_tree_search",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

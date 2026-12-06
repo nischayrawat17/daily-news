@@ -1,0 +1,95 @@
+{
+ "id": "markov-decision-process",
+ "title": "Markov decision process",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T18:10:22+00:00",
+ "tldr": "In decision theory, a Markov decision process (MDP) is a mathematical model for sequential decision making when outcomes are uncertain. It is a type of stochastic decision process, and is often solved using the methods of stochastic dynamic programming.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Originating from operations research in the 1950s, MDPs have since gained recognition in a variety of fields, including ecology, economics, healthcare, telecommunications and reinforcement learning. Reinforcement learning utilizes the MDP framework to model the interaction between a learning agent and its environment. In this framework, the interaction is characterized by states, actions, and rewards. The MDP framework is designed to provide a simplified representation of key elements of artificial intelligence challenges. This modeling framework incorporates the understanding of cause and effect, the management of uncertainty and nondeterminism, and the pursuit of explicit goals. The name comes from its connection to Markov chains, a concept developed by the Russian mathematician Andrey Markov. The \"Markov\" in \"Markov decision process\" refers to the underlying structure of state transitions that still follow the Markov property.\n\n### Definition\n\nA Markov decision process is a 4-tuple <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>S</mi><mo>,</mo><mi>A</mi><mo>,</mo><msub><mi>P</mi><mrow><mi>a</mi></mrow></msub><mo>,</mo><msub><mi>R</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where:\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> is a set of states called the *state space*. The state space may be discrete or continuous, like the set of real numbers.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> is a set of actions called the *action space* (alternatively, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>A</mi><mrow><mi>s</mi></mrow></msub></mstyle></mrow></math> is the set of actions available from state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>). As for state, this set may be discrete or continuous.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo>,</mo><msup><mi>s</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the probability that action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> in state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> will lead to state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>s</mi><mo>′</mo></msup></mstyle></mrow></math> at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mstyle></mrow></math>. In general, this probability transition is defined to satisfy <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>s</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">∈</mo><msup><mi>S</mi><mo>′</mo></msup><mo stretchy=\"false\">∣</mo><msub><mi>s</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>s</mi><mo>,</mo><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mo stretchy=\"false\">∫</mo><mrow><mrow><msup><mi>S</mi><mo>′</mo></msup></mrow></mrow></msub><msub><mi>P</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo>,</mo><msup><mi>s</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo><mi>d</mi><msup><mi>s</mi><mo>′</mo></msup><mo>,</mo></mstyle></mrow></math> for every <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>S</mi><mo>′</mo></msup><mo stretchy=\"false\">⊆</mo><mi>S</mi></mstyle></mrow></math> measurable.\n\n### Algorithms\n\nSolutions for MDPs with finite state and action spaces may be found through a variety of methods such as dynamic programming. The algorithms in this section apply to MDPs with finite state and action spaces and explicitly given transition probabilities and reward functions, but the basic concepts may be extended to handle other problem classes, for example using function approximation. Also, some processes with countably infinite state and action spaces can be *exactly* reduced to ones with finite state and action spaces.\n\nThe standard family of algorithms to calculate optimal policies for finite state and action MDPs requires storage for two arrays indexed by state: *value* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math>, which contains real values, and *policy* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi></mstyle></mrow></math>, which contains actions.\n\n### Extensions and generalizations\n\nA Markov decision process is a stochastic game with only one player.\n\nPartial observability. The solution above assumes that the state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> is known when action is to be taken; otherwise <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> cannot be calculated. When this assumption is not true, the problem is called a partially observable Markov decision process or POMDP.\n\nConstrained Markov decision processes. Constrained Markov decision processes (CMDPS) are extensions to Markov decision process (MDPs). There are three fundamental differences between MDPs and CMDPs.\n\n- There are multiple costs incurred after applying an action instead of one.\n- CMDPs are solved with linear programs only, and dynamic programming does not work.\n- The final policy depends on the starting state.\n\nThe method of Lagrange multipliers applies to CMDPs.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "An example of MDP is the Pole-Balancing model, which comes from classic control theory.\n\nIn this example, we have\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> is the set of ordered tuples <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>θ</mi><mo>,</mo><mover><mi>θ</mi><mo>˙</mo></mover><mo>,</mo><mi>x</mi><mo>,</mo><mover><mi>x</mi><mo>˙</mo></mover><mo stretchy=\"false\">)</mo></mstyle></mrow></math> given by pole angle, angular velocity, position of the cart and its speed.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">−</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, corresponding to applying a force on the left (right) on the cart.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo>,</mo><msup><mi>s</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the transition of the system, which in this case is going to be deterministic and driven by the laws of mechanics.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>R</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo>,</mo><msup><mi>s</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn></mstyle></mrow></math> if the pole is up after the transition, zero otherwise. Therefore, this function only depend on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>s</mi><mo>′</mo></msup></mstyle></mrow></math> in this specific case.",
+ "connections": [
+  "Decision theory",
+  "Linear programming",
+  "Operations research",
+  "Reinforcement learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Markov decision process?",
+   "back": "In decision theory, a Markov decision process (MDP) is a mathematical model for sequential decision making when outcomes are uncertain. It is a type of stochastic decision process, and is often solved using the methods of stochastic dynamic programming."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Partially Observable Markov Decision Processes in Robotics: A Survey",
+   "url": "https://arxiv.org/abs/2209.10342",
+   "summary": "Noisy sensing, imperfect control, and environment changes are defining characteristics of many real-world robot tasks. The partially observable Markov decision process (POMDP) provides a principled mathematical framework for modeling and solving robot decision and control tasks under uncertainty. Over the last decade, it has seen many successful applications, spanning localization and navigation, search and tracking, autonomous driving, multi-robot systems, manipulation, and human-robot interaction. This survey aims to bridge the gap between the development of POMDP models and algorithms at one end and application to diverse robot decision tasks at the other. It analyzes the characteristics…",
+   "published": "2022-09-21",
+   "authors": [
+    "Mikko Lauri",
+    "David Hsu",
+    "Joni Pajarinen"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantile Markov Decision Process",
+   "url": "https://arxiv.org/abs/1711.05788",
+   "summary": "The goal of a traditional Markov decision process (MDP) is to maximize expected cumulative reward over a defined horizon (possibly infinite). In many applications, however, a decision maker may be interested in optimizing a specific quantile of the cumulative reward instead of its expectation. In this paper we consider the problem of optimizing the quantiles of the cumulative rewards of a Markov decision process (MDP), which we refer to as a quantile Markov decision process (QMDP). We provide analytical results characterizing the optimal QMDP value function and present a dynamic programming-based algorithm to solve for the optimal policy. The algorithm also extends to the MDP problem with a…",
+   "published": "2017-11-15",
+   "authors": [
+    "Xiaocheng Li",
+    "Huaiyang Zhong",
+    "Margaret L. Brandeau"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Generalized Linear Markov Decision Process",
+   "url": "https://arxiv.org/abs/2506.00818",
+   "summary": "Offline reinforcement learning for longitudinal studies often faces two linked challenges: rewards may be binary or bounded, and reward observations may be available only for a subset of trajectories or time points even when the corresponding state-action-next-state histories are available. Linear Markov decision process methods are tractable because Bellman backups remain linear, but they require linear rewards and do not indicate how transition-only observations should be used. We introduce GRASP-MDP, Generalized Reward And Semi-supervised Pessimism for Markov Decision Processes, a reward-transition separated framework addressing both issues through one Bellman decomposition. It preserves…",
+   "published": "2025-06-01",
+   "authors": [
+    "Sinian Zhang",
+    "Kaicheng Zhang",
+    "Ziping Xu",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Markov decision process",
+   "url": "https://en.wikipedia.org/wiki/Markov_decision_process"
+  },
+  {
+   "title": "Partially Observable Markov Decision Processes in Robotics: A Survey",
+   "url": "https://arxiv.org/abs/2209.10342"
+  },
+  {
+   "title": "Quantile Markov Decision Process",
+   "url": "https://arxiv.org/abs/1711.05788"
+  },
+  {
+   "title": "Generalized Linear Markov Decision Process",
+   "url": "https://arxiv.org/abs/2506.00818"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Markov decision process\" (revision 1381688772), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Markov_decision_process",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

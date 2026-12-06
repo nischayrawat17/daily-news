@@ -1,0 +1,79 @@
+{
+ "id": "biorobotics",
+ "title": "Biorobotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-06T18:10:16+00:00",
+ "tldr": "Biorobotics is an interdisciplinary science that combines the fields of biomedical engineering, cybernetics, and robotics to develop new technologies that integrate biology with mechanical systems to develop more efficient communication, alter genetic information, and create machines that imitate biological systems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Cybernetics\n\nCybernetics focuses on the communication and system of living organisms and machines that can be applied and combined with multiple fields of study such as biology, mathematics, computer science, engineering, and much more.\n\nThis discipline falls under the branch of biorobotics because of its combined field of study between biological bodies and mechanical systems. Studying these two systems allows for advanced analysis on the functions and processes of each system as well as the interactions between them.\n\nHistory. Cybernetic theory is a concept that has existed for centuries, dating back to the era of Plato where he applied the term to refer to the \"governance of people\". The term *cybernetique* is seen in the mid-1800s used by physicist André-Marie Ampère.\n\n### Genetic engineering\n\nGenetic engineering is a field that uses advances in technology to modify biological organisms. Through different methods, scientists are able to alter the genetic material of microorganisms, plants and animals to provide them with desirable traits. For example, making plants grow bigger, better, and faster. Genetic engineering is included in biorobotics because it uses new technologies to alter biology and change an organism's DNA for their and society's benefit.\n\nHistory. Although humans have modified genetic material of animals and plants through artificial selection for millennia (such as the genetic mutations that developed teosinte into corn and wolves into dogs), *genetic engineering* refers to the deliberate alteration or insertion of specific genes to an organism's DNA.\n\n### Bionics\n\nBionics is a medical engineering field and a branch of biorobotics consisting of electrical and mechanical systems that imitate biological systems, such as prosthetics and hearing aids. It's a portmanteau that combines biology and electronics.\n\nHistory. The history of bionics goes as far back in time as ancient Egypt. A prosthetic toe made out of wood and leather was found on the foot of a mummy. The time period of the mummy corpse was estimated to be from around the fifteenth century B.C. Bionics can also be witnessed in ancient Greece and Rome. Prosthetic legs and arms were made for amputee soldiers. In the early 16th century, a French military surgeon by the name of Ambroise Pare became a pioneer in the field of bionics. He was known for making various types of upper and lower prosthetics.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Biorobotics?",
+   "back": "Biorobotics is an interdisciplinary science that combines the fields of biomedical engineering, cybernetics, and robotics to develop new technologies that integrate biology with mechanical systems to develop more efficient communication, alter genetic information, and create machines that imitate biological systems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Development of Minimal Biorobotic Stealth Distance and Its Application in the Design of Direct-Drive Dragonfly-Inspired Aircraft",
+   "url": "https://arxiv.org/abs/2410.15559",
+   "summary": "This paper introduces the Minimal Biorobotic Stealth Distance (MBSD), a novel quantitative metric to evaluate the bionic resemblance of biorobotic aircraft. Current technological limitations prevent dragonfly-inspired aircrafts from achieving optimal performance at biological scales. To address these challenges, we use the DDD-1 dragonfly-inspired aircraft, a hover-capable direct-drive aircraft, to explore the impact of the MBSD on aircraft design. Key contributions of this research include: (1) the establishment of the MBSD as a quantifiable and operable evaluation metric that influences aircraft design, integrating seamlessly with the overall design process and providing a new dimension…",
+   "published": "2024-10-21",
+   "authors": [
+    "Zhang Minghao",
+    "Song Bifeng",
+    "Yang Xiaojun",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Mass Estimation in Manipulation Tasks of Domestic Service Robots using Fault Reconstruction Techniques",
+   "url": "https://arxiv.org/abs/2010.06116",
+   "summary": "Manipulation is a key capability in domestic service robots, as can be seen in the rulebooks of last Robocup@Home editions. Currently, object recognition is performed based mostly on visual information. Some robots use also 3D information such as point clouds or laser scans but, to the knowledge of authors, robots don't use physical properties to improve object recognition. Estimation of an object's weight during a manipulation task is something new in the @Home league and such ability can improve performance of domestic service robots. In this work we propose to estimate the weight of the grasped object using Sliding Mode Observers. If we consider the manipulator without load as the…",
+   "published": "2020-10-13",
+   "authors": [
+    "Marco Negrete",
+    "Jesús Savage",
+    "José Avendaño"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Biorobotics",
+   "url": "https://en.wikipedia.org/wiki/Biorobotics"
+  },
+  {
+   "title": "Development of Minimal Biorobotic Stealth Distance and Its Application in the Design of Direct-Drive Dragonfly-Inspired Aircraft",
+   "url": "https://arxiv.org/abs/2410.15559"
+  },
+  {
+   "title": "Mass Estimation in Manipulation Tasks of Domestic Service Robots using Fault Reconstruction Techniques",
+   "url": "https://arxiv.org/abs/2010.06116"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Biorobotics\" (revision 1355790069), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Biorobotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
