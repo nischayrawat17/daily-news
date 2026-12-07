@@ -1,0 +1,107 @@
+{
+ "id": "computer-science",
+ "title": "Computer science",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-07T22:35:03+00:00",
+ "tldr": "Computer science is the study of computation, information, and automation, together with their associated phenomena. Included broadly in the sciences, computer science spans theoretical disciplines (such as algorithms, theory of computation, and information theory) to applied disciplines (including the design and implementation of hardware and software).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "An expert in the field is known as a computer scientist. Algorithms and data structures are central to computer science. The theory of computation concerns abstract models of computation and general classes of problems that can be solved using them. The fields of cryptography and computer security involve studying the means for secure communication and preventing security vulnerabilities. Computer graphics and computational geometry address the generation of images. Programming language theory considers different ways to describe computational processes, and database theory concerns the management of repositories of data. Human–computer interaction investigates the interfaces through which humans and computers interact, and software engineering focuses on the design and principles behind developing software.\n\n### Etymology and scope\n\nAlthough first proposed in 1956, the term \"computer science\" appears in a 1959 article in *Communications of the ACM*, in which Louis Fein argues for the creation of a *Graduate School in Computer Sciences* analogous to the creation of Harvard Business School in 1921. Louis justifies the name by arguing that, like management science, the subject is applied and interdisciplinary in nature, while having the characteristics typical of an academic discipline. This effort, and those of others such as numerical analyst George Forsythe, were successful, and universities went on to create such departments, starting with Purdue in 1962. Despite its name, a significant amount of computer science does not involve the study of computers themselves. Because of this, several alternative names have been proposed.\n\n### Philosophy\n\nEpistemology of computer science. Despite the word *science* in its name, there is debate over whether or not computer science is a discipline of science, mathematics, or engineering. Allen Newell and Herbert A. Simon argued in 1975,\n\nComputer science is an empirical discipline. We would have called it an experimental science, but like astronomy, economics, and geology, some of its unique forms of observation and experience do not fit a narrow stereotype of the experimental method. Nonetheless, they are experiments. Each new machine that is built is an experiment. Actually constructing the machine poses a question to nature; and we listen for the answer by observing the machine in operation and analyzing it by all analytical and measurement means available.\n\n### Fields\n\nAs a discipline, computer science spans a range of topics from theoretical studies of algorithms and the limits of computation to the practical issues of implementing computing systems in hardware and software. CSAB, formerly called Computing Sciences Accreditation Board—which is made up of representatives of the Association for Computing Machinery (ACM), and the IEEE Computer Society (IEEE CS)—identifies four areas that it considers crucial to the discipline of computer science: *theory of computation*, *algorithms and data structures*, *programming methodology and languages*, and *computer elements and architecture*.",
+ "history": "The earliest foundations of what would become computer science predate the invention of the modern digital computer. Machines for calculating fixed numerical tasks such as the abacus have existed since antiquity, aiding in computations such as multiplication and division. Algorithms for performing computations have existed since antiquity, even before the development of sophisticated computing equipment.\n\nWilhelm Schickard designed and constructed the first working mechanical calculator in 1623. In 1673, Gottfried Leibniz demonstrated a digital mechanical calculator, called the Stepped Reckoner. Leibniz may be considered the first computer scientist and information theorist, because of various reasons, including the fact that he documented the binary number system, although Thomas Harriot had already done so decades earlier.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Theoretical computer science",
+  "Automation",
+  "Computer scientist",
+  "Cryptography",
+  "Database"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Computer science?",
+   "back": "Computer science is the study of computation, information, and automation, together with their associated phenomena. Included broadly in the sciences, computer science spans theoretical disciplines (such as algorithms, theory of computation, and information theory) to applied disciplines (including the design and implementation of hardware and software)."
+  }
+ ],
+ "figure": {
+  "file": "Half_Adder.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Half_Adder.svg/960px-Half_Adder.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Half_Adder.svg",
+  "description": "Basic Half Adder Circuit.",
+  "author": "inductiveload",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A Collection of Systematic Reviews in Computer Science",
+   "url": "https://arxiv.org/abs/2604.16330",
+   "summary": "Systematic reviews are the standard method for synthesizing scientific evidence, but their creation requires substantial manual effort, particularly during retrieval and screening. While recent work has explored automating these steps, evaluation resources remain largely confined to the biomedical domain, limiting reproducible experimentation in other domains. This paper introduces SR4CS, a large-scale collection of systematic reviews in computer science, designed to support reproducible research on Boolean query generation, retrieval, and screening. The corpus comprises 1,212 systematic reviews with their original expert-designed Boolean search queries, 104,316 resolved references, and…",
+   "published": "2026-03-11",
+   "authors": [
+    "Pierre Achkar",
+    "Tim Gollub amd Martin Potthast"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Exploring Peer Review in the Computer Science Classroom",
+   "url": "https://arxiv.org/abs/0907.3456",
+   "summary": "In computer science, students could benefit from more opportunities to learn important, high-level concepts and to improve their learning skills. Peer review is one method to encourage this by providing students with the opportunity to evaluate other people's work and to receive feedback on their own projects. This allows for rich learning experience but it is not immediately obvious how to create a programming project review that will improve the students' conceptual understanding, require higher level thinking, and be engaging. The current literature does not typically address differences between review implementations or provide reasons for design decisions. This work explored how two…",
+   "published": "2009-07-20",
+   "authors": [
+    "Scott Turner",
+    "Manuel A. Perez-Quinones"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A survey of comics research in computer science",
+   "url": "https://arxiv.org/abs/1804.05490",
+   "summary": "Graphical novels such as comics and mangas are well known all over the world. The digital transition started to change the way people are reading comics, more and more on smartphones and tablets and less and less on paper. In the recent years, a wide variety of research about comics has been proposed and might change the way comics are created, distributed and read in future years. Early work focuses on low level document image analysis: indeed comic books are complex, they contains text, drawings, balloon, panels, onomatopoeia, etc. Different fields of computer science covered research about user interaction and content generation such as multimedia, artificial intelligence, human-computer…",
+   "published": "2018-04-16",
+   "authors": [
+    "Olivier Augereau",
+    "Motoi Iwata",
+    "Koichi Kise"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Computer science",
+   "url": "https://en.wikipedia.org/wiki/Computer_science"
+  },
+  {
+   "title": "Wikimedia Commons: Half_Adder.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Half_Adder.svg"
+  },
+  {
+   "title": "A Collection of Systematic Reviews in Computer Science",
+   "url": "https://arxiv.org/abs/2604.16330"
+  },
+  {
+   "title": "Exploring Peer Review in the Computer Science Classroom",
+   "url": "https://arxiv.org/abs/0907.3456"
+  },
+  {
+   "title": "A survey of comics research in computer science",
+   "url": "https://arxiv.org/abs/1804.05490"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Computer science\" (revision 1388332971), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Computer_science",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

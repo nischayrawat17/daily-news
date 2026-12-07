@@ -1,0 +1,105 @@
+{
+ "id": "variational-autoencoder",
+ "title": "Variational autoencoder",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T22:36:02+00:00",
+ "tldr": "In machine learning, a variational autoencoder (VAE) is an artificial neural network architecture introduced by Diederik P. Kingma and Max Welling in 2013. It is part of the families of probabilistic graphical models and variational Bayesian methods.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In addition to being seen as an autoencoder neural network architecture, variational autoencoders can also be studied within the mathematical formulation of variational Bayesian methods, connecting a neural encoder network to its decoder through a probabilistic latent space (for example, as a multivariate Gaussian distribution) that corresponds to the parameters of a variational distribution. Thus, the encoder maps each point (such as an image) from a large complex dataset into a distribution within the latent space, rather than to a single point in that space. The decoder has the opposite function, which is to map from the latent space to the input space, again according to a distribution (although in practice, noise is rarely added during the decoding stage). By mapping a point to a distribution instead of a single point, the network can avoid overfitting the training data.\n\n### Overview of architecture and operation\n\nA variational autoencoder is a generative model with a prior and noise distribution respectively. Usually such models are trained using the expectation-maximization meta-algorithm (e.g. probabilistic PCA, (spike &amp; slab) sparse coding). Such a scheme optimizes a lower bound of the data likelihood, which is usually computationally intractable, and in doing so requires the discovery of q-distributions, or variational posteriors. These q-distributions are normally parameterized for each individual data point in a separate optimization process. However, variational autoencoders use a neural network as an amortized approach to jointly optimize across data points. In that way, the same parameters are reused for multiple data points, which can result in massive memory savings.\n\n### Formulation\n\nFrom the point of view of probabilistic modeling, one wants to maximize the likelihood of the data <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> by their chosen parameterized probability distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">|</mo><mi>θ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. This distribution is usually chosen to be a Gaussian <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">|</mo><mi>μ</mi><mo>,</mo><mi>σ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> which is parameterized by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>μ</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>σ</mi></mstyle></mrow></math> respectively, and as a member of the exponential family it is easy to work with as a noise distribution. Simple distributions are easy enough to maximize, however distributions where a prior is assumed over the latents <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math> results in intractable integrals. Let us find <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> via marginalizing over <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math>.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mo stretchy=\"false\">∫</mo><mrow><mi>z</mi></mrow></msub><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>x</mi><mo>,</mo><mi>z</mi></mrow><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>z</mi><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>x</mi><mo>,</mo><mi>z</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> represents the joint distribution under <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub></mstyle></mrow></math> of the observable data <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and its latent representation or encoding <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math>.\n\n### Evidence lower bound (ELBO)\n\nLike many deep learning approaches that use gradient-based optimization, VAEs require a differentiable loss function to update the network weights through backpropagation.\n\nFor variational autoencoders, the idea is to jointly optimize the generative model parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math> to reduce the reconstruction error between the input and the output, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> to make <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>q</mi><mrow><mi>ϕ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>z</mi><mo stretchy=\"false\">|</mo><mi>x</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> as close as possible to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. As reconstruction loss, mean squared error and cross entropy are often used.\n\nThe Kullback–Leibler divergence <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mrow><mi>K</mi><mi>L</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>q</mi><mrow><mi>ϕ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>z</mi><mo stretchy=\"false\">|</mo><mi>x</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∥</mo><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>z</mi><mo stretchy=\"false\">|</mo><mi>x</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> can be used as a loss function to squeeze <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>q</mi><mrow><mi>ϕ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>z</mi><mo stretchy=\"false\">|</mo><mi>x</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> under <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Variational autoencoder?",
+   "back": "In machine learning, a variational autoencoder (VAE) is an artificial neural network architecture introduced by Diederik P. Kingma and Max Welling in 2013. It is part of the families of probabilistic graphical models and variational Bayesian methods."
+  }
+ ],
+ "figure": {
+  "file": "VAE_Basic.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/VAE_Basic.png/960px-VAE_Basic.png",
+  "page": "https://commons.wikimedia.org/wiki/File:VAE_Basic.png",
+  "description": "Variational Autoencoder structure",
+  "author": "EugenioTL",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Tutorial on Variational Autoencoders",
+   "url": "https://arxiv.org/abs/1606.05908",
+   "summary": "In just three years, Variational Autoencoders (VAEs) have emerged as one of the most popular approaches to unsupervised learning of complicated distributions. VAEs are appealing because they are built on top of standard function approximators (neural networks), and can be trained with stochastic gradient descent. VAEs have already shown promise in generating many kinds of complicated data, including handwritten digits, faces, house numbers, CIFAR images, physical models of scenes, segmentation, and predicting the future from static images. This tutorial introduces the intuitions behind VAEs, explains the mathematics behind them, and describes some empirical behavior. No prior knowledge of…",
+   "published": "2016-06-19",
+   "authors": [
+    "Carl Doersch"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Variational Autoencoders",
+   "url": "https://arxiv.org/abs/1906.02691",
+   "summary": "Variational autoencoders provide a principled framework for learning deep latent-variable models and corresponding inference models. In this work, we provide an introduction to variational autoencoders and some important extensions.",
+   "published": "2019-06-06",
+   "authors": [
+    "Diederik P. Kingma",
+    "Max Welling"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Factor Analysis, Probabilistic Principal Component Analysis, Variational Inference, and Variational Autoencoder: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2101.00734",
+   "summary": "This is a tutorial and survey paper on factor analysis, probabilistic Principal Component Analysis (PCA), variational inference, and Variational Autoencoder (VAE). These methods, which are tightly related, are dimensionality reduction and generative models. They assume that every data point is generated from or caused by a low-dimensional latent factor. By learning the parameters of distribution of latent space, the corresponding low-dimensional factors are found for the sake of dimensionality reduction. For their stochastic and generative behaviour, these models can also be used for generation of new data points in the data space. In this paper, we first start with variational inference…",
+   "published": "2021-01-04",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi",
+    "Fakhri Karray",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Variational autoencoder",
+   "url": "https://en.wikipedia.org/wiki/Variational_autoencoder"
+  },
+  {
+   "title": "Wikimedia Commons: VAE_Basic.png",
+   "url": "https://commons.wikimedia.org/wiki/File:VAE_Basic.png"
+  },
+  {
+   "title": "Tutorial on Variational Autoencoders",
+   "url": "https://arxiv.org/abs/1606.05908"
+  },
+  {
+   "title": "An Introduction to Variational Autoencoders",
+   "url": "https://arxiv.org/abs/1906.02691"
+  },
+  {
+   "title": "Factor Analysis, Probabilistic Principal Component Analysis, Variational Inference, and Variational Autoencoder: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2101.00734"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Variational autoencoder\" (revision 1385104882), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Variational_autoencoder",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

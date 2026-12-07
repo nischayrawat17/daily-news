@@ -1,0 +1,97 @@
+{
+ "id": "ai-alignment",
+ "title": "AI alignment",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T22:34:18+00:00",
+ "tldr": "In the field of artificial intelligence (AI), alignment aims to steer AI systems toward a person's or group's intended goals, preferences, or ethical principles. An AI system is considered *aligned* if it advances the intended objectives.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A *misaligned* AI system pursues unintended objectives. It is often difficult for AI designers to specify the full range of desired and undesired behaviors. Therefore, the designers often use simpler *proxy goals*, such as gaining human approval, but proxy goals can overlook necessary constraints or reward the AI system for merely *appearing* aligned. AI systems may also find loopholes that allow them to accomplish their proxy goals efficiently but in unintended, sometimes harmful, ways (reward hacking). Advanced AI systems may develop unwanted instrumental strategies, such as seeking power or self-preservation, because such strategies help them achieve their assigned final goals. Furthermore, they might develop undesirable emergent behaviour that could be hard to detect before the system is deployed and encounters new situations and data distributions.\n\n### Objectives in AI\n\nProgrammers provide an AI system such as AlphaZero with an \"objective function\", in which they intend to encapsulate the goal(s) the AI is configured to accomplish. Such a system later populates a (possibly implicit) internal \"model\" of its environment. This model encapsulates all the agent's beliefs about the world. The AI then creates and executes whatever plan is calculated to maximize the value of its objective function. For example, when AlphaZero is trained on chess, it has a simple objective function of \"+1 if AlphaZero wins, −1 if AlphaZero loses\". During the game, AlphaZero attempts to execute whatever sequence of moves it judges most likely to attain the maximum value of +1. Similarly, a reinforcement learning system can have a \"reward function\" that allows the programmers to shape the AI's desired behavior.\n\n### Alignment problem\n\nIn 1960, AI pioneer Norbert Wiener described the AI alignment problem as follows:\n\nIf we use, to achieve our purposes, a mechanical agency with whose operation we cannot interfere effectively [...] we had better be quite sure that the purpose put into the machine is the purpose which we really desire.\n\nAI alignment refers to ensuring that an AI system's objectives match some target. The target is variously defined as the goals of the system's designers or users, widely shared values, objective ethical standards, legal requirements, or the intentions its designers would have if they were more informed and enlightened. In democratic AI alignment, the target is the values and preferences of median voters, which increases political legitimacy. AI alignment can represent value pluralism.\n\n### Research problems and approaches\n\nLearning human values and preferences. Aligning AI systems to act in accordance with human values, goals, and preferences is challenging: these values are taught by humans who make mistakes, harbor biases, and have complex, evolving values that are hard to completely specify. Because AI systems often learn to take advantage of minor imperfections in the specified objective, researchers aim to specify intended behavior as completely as possible using datasets that represent human values, imitation learning, or preference learning. A central open problem is *scalable oversight*, the difficulty of supervising an AI system that can outperform or mislead humans in a given domain.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Applications of artificial intelligence",
+  "Regulation of artificial intelligence",
+  "Artificial intelligence",
+  "Explainable artificial intelligence",
+  "Friendly artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is AI alignment?",
+   "back": "In the field of artificial intelligence (AI), alignment aims to steer AI systems toward a person's or group's intended goals, preferences, or ethical principles. An AI system is considered *aligned* if it advances the intended objectives."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "AI Alignment: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/2310.19852",
+   "summary": "AI alignment aims to make AI systems behave in line with human intentions and values. As AI systems grow more capable, so do risks from misalignment. To provide a comprehensive and up-to-date overview of the alignment field, in this survey, we delve into the core concepts, methodology, and practice of alignment. First, we identify four principles as the key objectives of AI alignment: Robustness, Interpretability, Controllability, and Ethicality (RICE). Guided by these four principles, we outline the landscape of current alignment research and decompose them into two key components: forward alignment and backward alignment. The former aims to make AI systems aligned via alignment training,…",
+   "published": "2023-10-30",
+   "authors": [
+    "Jiaming Ji",
+    "Tianyi Qiu",
+    "Boyuan Chen",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "AI Alignment through a Game-theoretic Lens: A Survey",
+   "url": "https://arxiv.org/abs/2608.27910",
+   "summary": "As large language models and increasingly capable AI agents are deployed in high-risk settings, aligning them with complex human values has become a central challenge. Existing alignment methods, while effective in improving helpfulness, harmlessness, and controllability, often struggle to capture real-world preferences that are context-dependent, non-transitive, and shaped by dynamic multi-party interactions. This survey reviews AI alignment through a game-theoretic lens. Specifically, it organizes recent progress around key game-theoretic elements and synthesizes the literature along three challenges: preference diversity, alignment priority, and temporal dynamics. This perspective…",
+   "published": "2026-08-28",
+   "authors": [
+    "Yanan Cai",
+    "Zhongrui Zhao",
+    "Zhigang Lu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Towards Friendly AI: A Comprehensive Review and New Perspectives on Human-AI Alignment",
+   "url": "https://arxiv.org/abs/2412.15114",
+   "summary": "As Artificial Intelligence (AI) continues to advance rapidly, Friendly AI (FAI) has been proposed to advocate for more equitable and fair development of AI. Despite its importance, there is a lack of comprehensive reviews examining FAI from an ethical perspective, as well as limited discussion on its potential applications and future directions. This paper addresses these gaps by providing a thorough review of FAI, focusing on theoretical perspectives both for and against its development, and presenting a formal definition in a clear and accessible format. Key applications are discussed from the perspectives of eXplainable AI (XAI), privacy, fairness and affective computing (AC).…",
+   "published": "2024-12-19",
+   "authors": [
+    "Qiyang Sun",
+    "Yupei Li",
+    "Emran Alturki",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: AI alignment",
+   "url": "https://en.wikipedia.org/wiki/AI_alignment"
+  },
+  {
+   "title": "AI Alignment: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/2310.19852"
+  },
+  {
+   "title": "AI Alignment through a Game-theoretic Lens: A Survey",
+   "url": "https://arxiv.org/abs/2608.27910"
+  },
+  {
+   "title": "Towards Friendly AI: A Comprehensive Review and New Perspectives on Human-AI Alignment",
+   "url": "https://arxiv.org/abs/2412.15114"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"AI alignment\" (revision 1389953424), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/AI_alignment",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

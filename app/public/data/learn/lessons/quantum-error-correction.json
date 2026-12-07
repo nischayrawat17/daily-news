@@ -1,0 +1,94 @@
+{
+ "id": "quantum-error-correction",
+ "title": "Quantum error correction",
+ "field": "quantum",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T22:36:04+00:00",
+ "tldr": "Quantum error correction (QEC) comprises a set of techniques used in quantum memory and quantum computing to protect quantum information from errors arising from decoherence and other sources of quantum noise. QEC schemes that employ codewords stabilized by a set of commuting operators are known as *stabilizer codes*, and the corresponding codewords are referred to as quantum error-correcting codes (QECCs).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Conceptually, to use a quantum error-correcting code, one can append ancilla qubits to qubits that need protection, and apply a unitary encoding circuit to rotate the global state into a subspace of a larger Hilbert space. This highly entangled, encoded state corrects for local noisy errors. A quantum error-correcting code makes quantum computation and quantum communication practical by providing a way for a sender and receiver to simulate a noiseless qubit channel given a noisy qubit channel whose noise conforms to a particular error model.\n\n### Overview\n\nMuch of the terminology in QEC is derived from its classical counterpart, the *classical error-correcting code*. In classical coding theory, a code is commonly denoted by the notation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>n</mi><mo>,</mo><mi>k</mi><mo>,</mo><mi>d</mi><mo stretchy=\"false\">]</mo></mstyle></mrow></math>, which represents the encoding of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> logical bits into <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> physical bits with code distance <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math>; that is, any logical operation requires flipping at least d bits. Analogously, a quantum code that encodes k logical qubits into n physical qubits with code distance d is denoted by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mo stretchy=\"false\">[</mo><mi>n</mi><mo>,</mo><mi>k</mi><mo>,</mo><mi>d</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">]</mo></mstyle></mrow></math>. Although this qubit-to-qubit encoding is the most common setting, other variants exist—such as encodings between qubits and oscillators, or between oscillators themselves—since physical implementations of quantum information may involve systems with more than two energy levels.\n\n### Important code families\n\nThe first QECC, named after Peter Shor, can be generalized as a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mo stretchy=\"false\">[</mo><msup><mi>d</mi><mrow><mn>2</mn></mrow></msup><mo>,</mo><mn>1</mn><mo>,</mo><mi>d</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">]</mo></mstyle></mrow></math> code, which increases the code distance at the expense of a reduced code rate. Its design philosophy employs inner and outer <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>d</mi><mo>,</mo><mn>1</mn><mo>,</mo><mi>d</mi><mo stretchy=\"false\">]</mo></mstyle></mrow></math> repetition codes to independently correct bit-flip and phase-flip errors. In contrast, Andrew Steane improved the code rate by replacing repetition codes with the classical <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>7</mn><mo>,</mo><mn>4</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math> Hamming code and treating bit-flip and phase-flip errors symmetrically, without distinguishing inner and outer layers. The approach of Steane can be generalized as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mo stretchy=\"false\">[</mo><msup><mn>2</mn><mrow><mi>r</mi></mrow></msup><mo stretchy=\"false\">−</mo><mn>1</mn><mo>,</mo><msup><mn>2</mn><mrow><mi>r</mi></mrow></msup><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mn>2</mn><mi>r</mi><mo>,</mo><mn>3</mn><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">]</mo></mstyle></mrow></math> quantum Hamming codes. A generalization of these approaches led to the development of the CSS codes—named after Robert Calderbank, Peter Shor, and Andrew Steane.\n\n### Classical codes as bias quantum code\n\nClassical error-correcting codes that employ redundancy can be mapped to biased quantum codes that correct either Pauli X (bit-flip) or Pauli Z (phase-flip) errors. The simplest, though inefficient, example is the repetition code. In a repetition code, the logical information is stored as multiple copies of a bit. If these copies are later found to disagree due to errors, the most likely original value is inferred via majority vote.\n\nFor example, consider a logical bit in the \"1\" state copied three times. If noise corrupts one of the three bits, leaving the other two unchanged, the most likely scenario is that a single-bit error occurred, and the original logical value was \"1.\" While it is possible that two bits flip, producing three zeros, this outcome is less probable.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In quantum metrology. Quantum error correction can be applied to quantum metrology. Thus, a logical qubit is stored in several physical qubits. In the case of a linear interferometer, there is not interaction between the logical qubits. However, the dynamics is given with operators that contain multiqubit correlation operators of the physical qubits corresponding to a logical qubits. In this scheme, the errors can be detected, and corrected following the general rules of quantum error correction.\n\nIn another approach, the goal is not correcting the quantum state, but to keep a state that makes quantum metrology with high precision possible even if noise is present. It has been observed that some quantum states that cannot outperform separable states in quantum metrology, can be better than separable states in the multi-copy case, hence their metrological abilities can be activated.",
+ "connections": [
+  "Quantum memory",
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Continuous-variable quantum information",
+  "Quantum decoherence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum error correction?",
+   "back": "Quantum error correction (QEC) comprises a set of techniques used in quantum memory and quantum computing to protect quantum information from errors arising from decoherence and other sources of quantum noise. QEC schemes that employ codewords stabilized by a set of commuting operators are known as *stabilizer codes*, and the corresponding codewords are referred to as quantum error-correcting codes (QECCs)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to Quantum Error Correction",
+   "url": "https://arxiv.org/abs/quant-ph/0207170v1",
+   "summary": "In this introduction we motivate and explain the ``decoding'' and ``subsystems'' view of quantum error correction. We explain how quantum noise in QIP can be described and classified, and summarize the requirements that need to be satisfied for fault tolerance. Considering the capabilities of currently available quantum technology, the requirements appear daunting. But the idea of ``subsystems'' shows that these requirements can be met in many different, and often unexpected ways.",
+   "published": "2002-07-30",
+   "authors": [
+    "E. Knill",
+    "R. Laflamme",
+    "A. Ashikhmin",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Quantum Error Correction",
+   "url": "https://arxiv.org/abs/quant-ph/0004072v1",
+   "summary": "Quantum states are very delicate, so it is likely some sort of quantum error correction will be necessary to build reliable quantum computers. The theory of quantum error-correcting codes has some close ties to and some striking differences from the theory of classical error-correcting codes. Many quantum codes can be described in terms of the stabilizer of the codewords. The stabilizer is a finite Abelian group, and allows a straightforward characterization of the error-correcting properties of the code. The stabilizer formalism for quantum codes also illustrates the relationships to classical coding theory, particularly classical codes over GF(4), the finite field with four elements.",
+   "published": "2000-04-18",
+   "authors": [
+    "Daniel Gottesman"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum error correction and fault tolerance: A comprehensive tutorial",
+   "url": "https://arxiv.org/abs/2605.29137",
+   "summary": "Noise is one of the central obstacles to building useful quantum computers, and quantum error correction (QEC) provides the framework for protecting quantum information against it. Unlike classical error correction, QEC must preserve fragile quantum states without copying them, measuring them directly, or destroying the information they encode. Driven by rapid progress in both theory and experiment, this challenge has grown into one of the most active areas of quantum information science. This tutorial gives a guided introduction to modern QEC, developing the core concepts of codes, syndromes, stabilizers, decoding, and fault tolerance before connecting them to major code families and…",
+   "published": "2026-05-27",
+   "authors": [
+    "Daniel J. Spencer",
+    "Shubham P. Jain",
+    "Andrew Tanggara",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum error correction",
+   "url": "https://en.wikipedia.org/wiki/Quantum_error_correction"
+  },
+  {
+   "title": "Introduction to Quantum Error Correction",
+   "url": "https://arxiv.org/abs/quant-ph/0207170v1"
+  },
+  {
+   "title": "An Introduction to Quantum Error Correction",
+   "url": "https://arxiv.org/abs/quant-ph/0004072v1"
+  },
+  {
+   "title": "Quantum error correction and fault tolerance: A comprehensive tutorial",
+   "url": "https://arxiv.org/abs/2605.29137"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum error correction\" (revision 1388805935), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_error_correction",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
