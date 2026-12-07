@@ -1,0 +1,95 @@
+{
+ "id": "cognitive-robotics",
+ "title": "Cognitive robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T00:14:10+00:00",
+ "tldr": "Cognitive robotics or cognitive technology is a subfield of robotics concerned with endowing a robot with intelligent behavior by providing it with a processing architecture that will allow it to learn and reason about how to behave in response to complex goals in a complex world. Cognitive robotics may be considered the engineering branch of embodied cognitive science and embodied embedded cognition, consisting of robotic process automation, artificial intelligence, machine learning, deep learning, optical character recognition, image processing, process mining, analytics, software development and system integration.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Core issues\n\nWhile traditional cognitive modeling approaches have assumed symbolic coding schemes as a means for depicting the world, translating the world into these kinds of symbolic representations has proven to be problematic if not untenable. Perception and action and the notion of symbolic representation are therefore core issues to be addressed in cognitive robotics.\n\n### Starting point\n\nCognitive robotics views human or animal cognition as a starting point for the development of robotic information processing, as opposed to more traditional artificial intelligence techniques. Target robotic cognitive capabilities include perception processing, attention allocation, anticipation, planning, complex motor coordination, reasoning about other agents and perhaps even about their own mental states. Robotic cognition embodies the behavior of intelligent agents in the physical world (or a virtual world, in the case of simulated cognitive robotics). Ultimately, the robot must be able to act in the real world.\n\n### Learning techniques\n\nMotor Babble. A preliminary robot learning technique called motor babbling involves correlating pseudo-random complex motor movements by the robot with resulting visual and/or auditory feedback such that the robot may begin to *expect* a pattern of sensory feedback given a pattern of motor output. Desired sensory feedback may then be used to inform a motor control signal. This is thought to be analogous to how a baby learns to reach for objects or learns to produce speech sounds. For simpler robot systems, where, for instance, inverse kinematics may feasibly be used to transform anticipated feedback (desired motor result) into motor output, this step may be skipped.\n\nImitation. Once a robot can coordinate its motors to produce a desired result, the technique of *learning by imitation* may be used.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cognitive robotics?",
+   "back": "Cognitive robotics or cognitive technology is a subfield of robotics concerned with endowing a robot with intelligent behavior by providing it with a processing architecture that will allow it to learn and reason about how to behave in response to complex goals in a complex world. Cognitive robotics may be considered the engineering branch of embodied cognitive science and embodied embedded cognition, consisting of robotic process automation, artificial intelligence, machine learning, deep learning, optical character recognition, image processing, process mining, analytics, software development and system integration."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Predictive Processing in Cognitive Robotics: a Review",
+   "url": "https://arxiv.org/abs/2101.06611",
+   "summary": "Predictive processing has become an influential framework in cognitive sciences. This framework turns the traditional view of perception upside down, claiming that the main flow of information processing is realized in a top-down hierarchical manner. Furthermore, it aims at unifying perception, cognition, and action as a single inferential process. However, in the related literature, the predictive processing framework and its associated schemes such as predictive coding, active inference, perceptual inference, free-energy principle, tend to be used interchangeably. In the field of cognitive robotics there is no clear-cut distinction on which schemes have been implemented and under which…",
+   "published": "2021-01-17",
+   "authors": [
+    "Alejandra Ciria",
+    "Guido Schillaci",
+    "Giovanni Pezzulo",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Narrative based Postdictive Reasoning for Cognitive Robotics",
+   "url": "https://arxiv.org/abs/1306.0665",
+   "summary": "Making sense of incomplete and conflicting narrative knowledge in the presence of abnormalities, unobservable processes, and other real world considerations is a challenge and crucial requirement for cognitive robotics systems. An added challenge, even when suitably specialised action languages and reasoning systems exist, is practical integration and application within large-scale robot control frameworks. In the backdrop of an autonomous wheelchair robot control task, we report on application-driven work to realise postdiction triggered abnormality detection and re-planning for real-time robot control: (a) Narrative-based knowledge about the environment is obtained via a larger smart…",
+   "published": "2013-06-04",
+   "authors": [
+    "Manfred Eppe",
+    "Mehul Bhatt"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Cloud-based Digital Twin for Cognitive Robotics",
+   "url": "https://arxiv.org/abs/2404.12909",
+   "summary": "The paper presents a novel cloud-based digital twin learning platform for teaching and training concepts of cognitive robotics. Instead of forcing interested learners or students to install a new operating system and bulky, fragile software onto their personal laptops just to solve tutorials or coding assignments of a single lecture on robotics, it would be beneficial to avoid technical setups and directly dive into the content of cognitive robotics. To achieve this, the authors utilize containerization technologies and Kubernetes to deploy and operate containerized applications, including robotics simulation environments and software collections based on the Robot operating System (ROS).…",
+   "published": "2024-04-19",
+   "authors": [
+    "Arthur Niedźwiecki",
+    "Sascha Jongebloed",
+    "Yanxiang Zhan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cognitive robotics",
+   "url": "https://en.wikipedia.org/wiki/Cognitive_robotics"
+  },
+  {
+   "title": "Predictive Processing in Cognitive Robotics: a Review",
+   "url": "https://arxiv.org/abs/2101.06611"
+  },
+  {
+   "title": "Narrative based Postdictive Reasoning for Cognitive Robotics",
+   "url": "https://arxiv.org/abs/1306.0665"
+  },
+  {
+   "title": "Cloud-based Digital Twin for Cognitive Robotics",
+   "url": "https://arxiv.org/abs/2404.12909"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cognitive robotics\" (revision 1376354481), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cognitive_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

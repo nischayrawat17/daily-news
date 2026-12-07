@@ -1,0 +1,96 @@
+{
+ "id": "noisy-intermediate-scale-quantum-computing",
+ "title": "Noisy intermediate-scale quantum computing",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T00:14:23+00:00",
+ "tldr": "Noisy intermediate-scale quantum (NISQ) computing is characterized by quantum processors containing up to 1,000 qubits which are not advanced enough yet for fault-tolerance or large enough to achieve quantum advantage. These processors, which are sensitive to their environment (noisy) and prone to quantum decoherence, are not yet capable of continuous quantum error correction.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This intermediate-scale is defined by the quantum volume, which is based on a moderate number of qubits and gate fidelity. The NISQ era is the current state of quantum computer technology, and the term was coined by John Preskill in 2018. According to Microsoft Azure Quantum's scheme, NISQ computation is considered level 1, the lowest of the quantum computing implementation levels. In October 2023, the 1,000 qubit mark was passed for the first time by Atom Computing's 1,180 qubit quantum processor. However, as of 2024, only two quantum processors have over 1,000 qubits, with sub-1,000 quantum processors still remaining the norm.\n\n### Algorithms\n\nNISQ algorithms are quantum algorithms designed for quantum processors in the NISQ era. Common examples are the variational quantum eigensolver (VQE) and quantum approximate optimization algorithm (QAOA), which use NISQ devices but offload some calculations to classical processors. These algorithms have been successful in quantum chemistry and have potential applications in various fields including physics, materials science, data science, cryptography, biology, and finance. However, due to noise during circuit execution, they often require error mitigation techniques. These methods constitute a way of reducing the effect of noise by running a set of circuits and applying post-processing to the measured data.\n\n### Error mitigation: Making noisy quantum computing practical\n\nSince NISQ devices lack full quantum error correction, error mitigation techniques become essential for extracting meaningful results from noisy quantum computations. These techniques operate through post-processing measured data rather than actively correcting errors during computation, making them suitable for near-term hardware implementations.\n\nZero-noise extrapolation. Zero-noise extrapolation (ZNE) represents one of the most widely used error mitigation techniques, artificially amplifying circuit noise and extrapolating results to the zero-noise limit. The method assumes that errors scale predictably with noise levels, allowing researchers to fit polynomial or exponential functions to noisy data and infer noise-free results.\n\n### Quantum advantage: Current status and future prospects\n\nThe question of quantum advantage in the NISQ era remains hotly debated, with different complexity-theoretic frameworks providing varying conclusions about the computational power of noisy quantum devices. While theoretical work suggests that NISQ algorithms occupy a computational complexity class strictly between classical computing (BPP) and ideal quantum computing (BQP), experimental demonstrations of practical quantum advantage remain elusive.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Quantum decoherence",
+  "Quantum error correction",
+  "Quantum volume",
+  "Kane quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Noisy intermediate-scale quantum computing?",
+   "back": "Noisy intermediate-scale quantum (NISQ) computing is characterized by quantum processors containing up to 1,000 qubits which are not advanced enough yet for fault-tolerance or large enough to achieve quantum advantage. These processors, which are sensitive to their environment (noisy) and prone to quantum decoherence, are not yet capable of continuous quantum error correction."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Noisy intermediate-scale quantum computers",
+   "url": "https://arxiv.org/abs/2303.04061",
+   "summary": "Quantum computers have made extraordinary progress over the past decade, and significant milestones have been achieved along the path of pursuing universal fault-tolerant quantum computers. Quantum advantage, the tipping point heralding the quantum era, has been accomplished along with several waves of breakthroughs. Quantum hardware has become more integrated and architectural compared to its toddler days. The controlling precision of various physical systems is pushed beyond the fault-tolerant threshold. Meanwhile, quantum computation research has established a new norm by embracing industrialization and commercialization. The joint power of governments, private investors, and tech…",
+   "published": "2023-03-07",
+   "authors": [
+    "Bin Cheng",
+    "Xiu-Hao Deng",
+    "Xiu Gu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Accrediting outputs of noisy intermediate-scale quantum computing devices",
+   "url": "https://arxiv.org/abs/1811.09709",
+   "summary": "We present an accreditation protocol for the outputs of noisy intermediate-scale quantum devices. By testing entire circuits rather than individual gates, our accreditation protocol can provide an upper-bound on the variation distance between noisy and noiseless probability distribution of the outputs of the target circuit of interest. Our accreditation protocol requires implementation of quantum circuits no larger than the target circuit, therefore it is practical in the near term and scalable in the long term. Inspired by trap-based protocols for the verification of quantum computations, our accreditation protocol assumes that noise in single-qubit gates is bounded (but potentially…",
+   "published": "2018-11-23",
+   "authors": [
+    "Samuele Ferracin",
+    "Theodoros Kapourniotis",
+    "Animesh Datta"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Interaction Energies on Noisy Intermediate-Scale Quantum Computers",
+   "url": "https://arxiv.org/abs/2207.00218",
+   "summary": "The computation of interaction energies on noisy intermediate-scale quantum (NISQ) computers appears to be challenging with straightforward application of existing quantum algorithms. For example, use of the standard supermolecular method with the variational quantum eigensolver (VQE) would require extremely precise resolution of the total energies of the fragments to provide for accurate subtraction to the interaction energy. Here we present a symmetry-adapted perturbation theory (SAPT) method that may provide interaction energies with high quantum resource efficiency. Of particular note, we present a quantum extended random-phase approximation (ERPA) treatment of the SAPT second-order…",
+   "published": "2022-07-01",
+   "authors": [
+    "Matthias Loipersberger",
+    "Fionn D. Malone",
+    "Alicia R. Welden",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Noisy intermediate-scale quantum computing",
+   "url": "https://en.wikipedia.org/wiki/Noisy_intermediate-scale_quantum_computing"
+  },
+  {
+   "title": "Noisy intermediate-scale quantum computers",
+   "url": "https://arxiv.org/abs/2303.04061"
+  },
+  {
+   "title": "Accrediting outputs of noisy intermediate-scale quantum computing devices",
+   "url": "https://arxiv.org/abs/1811.09709"
+  },
+  {
+   "title": "Interaction Energies on Noisy Intermediate-Scale Quantum Computers",
+   "url": "https://arxiv.org/abs/2207.00218"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Noisy intermediate-scale quantum computing\" (revision 1387412167), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Noisy_intermediate-scale_quantum_computing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

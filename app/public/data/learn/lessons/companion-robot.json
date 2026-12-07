@@ -1,0 +1,92 @@
+{
+ "id": "companion-robot",
+ "title": "Companion robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T00:15:10+00:00",
+ "tldr": "A companion robot is a robot created to create real or apparent companionship for human beings. Target markets for companion robots include the elderly and only children.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Companions robots are expected to communicate with non-experts in a natural and intuitive way. They offer a variety of functions, such as monitoring the home remotely, communicating with people, or waking people up in the morning. Their aim is to perform a wide array of tasks including educational functions, home security, diary duties, entertainment and message delivery services, etc.\n\nThe idea of companionship with robots has already existed on science fictions of 1970s, like R2-D2. Starting from the late 20th century, companion robots became a reality, mostly as robotic pets. Besides entertainment purposes, interactive robots were also introduced as a personal service robot for elderly care around 2000.\n\n### Characteristics\n\nCompanion robots try to interact with users. They gather information about users based on their interactions and yield feedback. This procedure varies slightly based on their specific roles. For example, social-companion robots make simple conversations, while pet-companion robots mimic being real pets.\n\n### Types\n\nCompanion robots can perform a variety of tasks and they are produced in a specialized manner according to their purpose or target audience in order to increase convenience and end user satisfaction.\n\nSocial companion robots. Social companion robots are designed to provide companionship and be a solution for unwanted solitude. They often mimic adult human, child or pet behaviours appealing to the user base. Robots which are specifically devised for simple conversations, conveying emotions and respond to user feelings fall under this category.\n\nAssistive companion robots. Assistive companion robots are aimed at people who require constant care because of age, disability or rehabilitation purposes.\n\n### Criticisms and concerns\n\nThe advent of companion robots has faced public criticism and concern, particularly regarding the ethical dilemmas of dependency on these devices. There are fears that such dependency could threaten the crucial child-caregiver bond. Concerns also extend to the potential impact of robot-assisted childcare on child development, with specific worries about the adverse effects on emotional and social skills due to reduced human interaction.\n\nPrivacy and security issues have gained prominence as well, with companion robots like iPal capable of collecting and transmitting data, thus raising the risks of surveillance and data misuse.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "There are several companion robot prototypes, and these include Paro, CompanionAble, and EmotiRob, among others.\n\nParo. Paro is a pet-type robot system developed by Japan's National Institute of Advanced Industrial Science and Technology (AIST). The robot, which looked like a small harp seal, was designed as a therapeutic tool for use in hospitals and nursing homes. The robot is programmed to cry for attention and respond to its name. Experiments showed that Paro facilitated elderly residents to communicate with each other, which led to psychological improvements.\n\nCompanionAble. This robot is classified as an FP 7 EU project. It is built to \"cooperate with Ambient Assistive Living environment\". The autonomous device, which is also built to support the elderly, helps its owner interact with smart home environment as well as caregivers.",
+ "connections": [
+  "Robot",
+  "Artificial intelligence",
+  "Large language model"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Companion robot?",
+   "back": "A companion robot is a robot created to create real or apparent companionship for human beings. Target markets for companion robots include the elderly and only children."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Starting engagement detection towards a companion robot using multimodal features",
+   "url": "https://arxiv.org/abs/1503.03732",
+   "summary": "Recognition of intentions is a subconscious cognitive process vital to human communication. This skill enables anticipation and increases the quality of interactions between humans. Within the context of engagement, non-verbal signals are used to communicate the intention of starting the interaction with a partner. In this paper, we investigated methods to detect these signals in order to allow a robot to know when it is about to be addressed. Originality of our approach resides in taking inspiration from social and cognitive sciences to perform our perception task. We investigate meaningful features, i.e. human readable features, and elicit which of these are important for recognizing…",
+   "published": "2015-03-12",
+   "authors": [
+    "Dominique Vaufreydaz",
+    "Wafa Johal",
+    "Claudine Combe"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards Adaptive Interaction Strategies for Human Companion Robot via Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2609.25031",
+   "summary": "In the field of Human-Robot Interaction (HRI), achieving flexibility in human-accompanying within real-world environments holds great potential for various applications but also poses significant challenges. Traditional methods typically restrict robots to fixed positions relative to humans, such as tracking from behind, in front, or side-by-side, which limits robot adaptability in dynamic workspaces. This study introduces a novel human-companioning strategy that uses Reinforcement Learning (DRL) to enable mobile robots to dynamically adjust their tracking positions according to varying conditions. An interaction space is defined to capture the relationship between the human and the robot…",
+   "published": "2026-08-20",
+   "authors": [
+    "Cong-Thanh Vu",
+    "Yen-Chen Liu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "InterSocialBench: Benchmarking Human and LLM Preferences for Companion-Robot Social Behavior",
+   "url": "https://arxiv.org/abs/2609.15455",
+   "summary": "Companion robots face everyday situations in which several feasible behaviors may be appropriate, yet different people prefer different responses. We introduce InterSocialBench, a benchmark of 210 domestic scenarios and 18 high-level behaviors, pairing judgments from 100 human participants with 23,520 responses from seven large language models under 16 personality conditions. Each human annotation preserves a preferred action alongside explicitly appropriate and inappropriate candidates. A structured construction pipeline covers behavioral alternatives, competing situational cues, and relevant history and future tasks. Evaluation distinguishes preferred-choice agreement from explicit…",
+   "published": "2026-09-14",
+   "authors": [
+    "Yaodan Xu",
+    "Boyang Guo",
+    "Yuqing Gu",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Companion robot",
+   "url": "https://en.wikipedia.org/wiki/Companion_robot"
+  },
+  {
+   "title": "Starting engagement detection towards a companion robot using multimodal features",
+   "url": "https://arxiv.org/abs/1503.03732"
+  },
+  {
+   "title": "Towards Adaptive Interaction Strategies for Human Companion Robot via Deep Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2609.25031"
+  },
+  {
+   "title": "InterSocialBench: Benchmarking Human and LLM Preferences for Companion-Robot Social Behavior",
+   "url": "https://arxiv.org/abs/2609.15455"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Companion robot\" (revision 1380986534), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Companion_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

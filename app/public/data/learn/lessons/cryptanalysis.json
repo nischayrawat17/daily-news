@@ -1,0 +1,109 @@
+{
+ "id": "cryptanalysis",
+ "title": "Cryptanalysis",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-07T00:15:05+00:00",
+ "tldr": "Cryptanalysis (from Greek kryptós 'hidden' and analýein 'to analyze') refers to the process of analyzing information systems in order to understand hidden aspects of the systems. Cryptanalysis is used to breach cryptographic security systems and gain access to the contents of encrypted messages, even if the cryptographic key is unknown.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In addition to mathematical analysis of cryptographic algorithms, cryptanalysis includes the study of side-channel attacks that do not target weaknesses in the cryptographic algorithms themselves, but instead exploit weaknesses in their implementation. Even though the goal has been the same, the methods and techniques of cryptanalysis have changed drastically through the history of cryptography, adapting to increasing cryptographic complexity, ranging from the pen-and-paper methods of the past, through machines like the British Bombes and Colossus computers at Bletchley Park in World War II, to the mathematically advanced computerized schemes of the present. Methods for breaking modern cryptosystems often involve solving carefully constructed problems in pure mathematics, the best-known being integer factorization.\n\n### Overview\n\nIn encryption, confidential information (called the *\"plaintext\"*) is sent securely to a recipient by the sender first converting it into an unreadable form (*\"ciphertext\"*) using an encryption algorithm. The ciphertext is sent through an insecure channel to the recipient. The recipient decrypts the ciphertext by applying an inverse decryption algorithm, recovering the plaintext. To decrypt the ciphertext, the recipient requires a secret knowledge from the sender, usually a string of letters, numbers, or bits, called a *cryptographic key*. The concept is that even if an unauthorized person gets access to the ciphertext during transmission, without the secret key they cannot convert it back to plaintext.\n\n### Symmetric ciphers\n\n- Boomerang attack\n- Brute-force attack\n- Davies' attack\n- Differential cryptanalysis\n- Harvest now, decrypt later\n- Impossible differential cryptanalysis\n- Improbable differential cryptanalysis\n- Integral cryptanalysis\n- Linear cryptanalysis\n- Meet-in-the-middle attack\n- Mod-n cryptanalysis\n- Related-key attack\n- Sandwich attack\n- Slide attack\n- XSL attack\n\n### Asymmetric ciphers\n\nAsymmetric cryptography (or public-key cryptography) is cryptography that relies on using two (mathematically related) keys; one private, and one public. Such ciphers invariably rely on \"hard\" mathematical problems as the basis of their security, so an obvious point of attack is to develop methods for solving the problem. The security of two-key cryptography depends on mathematical questions in a way that single-key cryptography generally does not, and conversely links cryptanalysis to wider mathematical research in a new way.\n\nAsymmetric schemes are designed around the (conjectured) difficulty of solving various mathematical problems. If an improved algorithm can be found to solve the problem, then the system is weakened.",
+ "history": "Cryptanalysis has coevolved together with cryptography, and the contest can be traced through the history of cryptography—new ciphers being designed to replace old broken designs, and new cryptanalytic techniques invented to crack the improved schemes. In practice, they are viewed as two sides of the same coin: secure cryptography requires design against possible cryptanalysis.\n\nClassical ciphers. Although the actual word \"*cryptanalysis*\" is relatively recent (it was coined by William Friedman in 1920), methods for breaking codes and ciphers are much older. David Kahn notes in *The Codebreakers* that Arab scholars were the first people to systematically document cryptanalytic methods.\n\nThe first known recorded explanation of cryptanalysis was given by Al-Kindi (c.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Cryptography",
+  "Elliptic-curve cryptography",
+  "Post-quantum cryptography",
+  "Public-key cryptography",
+  "Quantum cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cryptanalysis?",
+   "back": "Cryptanalysis (from Greek kryptós 'hidden' and analýein 'to analyze') refers to the process of analyzing information systems in order to understand hidden aspects of the systems. Cryptanalysis is used to breach cryptographic security systems and gain access to the contents of encrypted messages, even if the cryptographic key is unknown."
+  }
+ ],
+ "figure": {
+  "file": "Cyklometr.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Cyklometr.jpg/960px-Cyklometr.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyklometr.jpg",
+  "description": "Reconstruction of the appearance of the Cyclometer on the basis of sketches from the memories of Marian Rejewski.",
+  "author": "Szymon Pilecki, Szymon Dąbrowski",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "CUDA Tutorial -- Cryptanalysis of Classical Ciphers Using Modern GPUs and CUDA",
+   "url": "https://arxiv.org/abs/2103.13937",
+   "summary": "CUDA (formerly an abbreviation of Compute Unified Device Architecture) is a parallel computing platform and API model created by Nvidia allowing software developers to use a CUDA-enabled graphics processing unit (GPU) for general purpose processing. This 90-pages tutorial introduces the CUDA concepts in an easy-to-grasp and interactive way with ready-to-run code samples tested on Windows and Linux. Starting from scratch, a complete stand-alone GPU tool is implemented which automatically performs a ciphertext-only attack on ciphertexts encrypted by monoalphabetic substitution and columnar transposition. Throughout this process, you will learn how to architect the tool, what optimizations…",
+   "published": "2021-03-25",
+   "authors": [
+    "Miroslav Dimitrov",
+    "Bernhard Esslinger"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Analog Chaos-based Secure Communications and Cryptanalysis: A Brief Survey",
+   "url": "https://arxiv.org/abs/0710.5455",
+   "summary": "A large number of analog chaos-based secure communication systems have been proposed since the early 1990s exploiting the technique of chaos synchronization. A brief survey of these chaos-based cryptosystems and of related cryptanalytic results is given. Some recently proposed countermeasures against known attacks are also introduced.",
+   "published": "2007-10-29",
+   "authors": [
+    "Shujun Li",
+    "Gonzalo Alvarez",
+    "Zhong Li",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Cryptanalysis of ITRU",
+   "url": "https://arxiv.org/abs/2005.09258",
+   "summary": "ITRU cryptosystem is a public key cryptosystem and one of the known variants of NTRU cryptosystem. Instead of working in a truncated polynomial ring, ITRU cryptosystem is based on the ring of integers. The authors claimed that ITRU has better features comparing to the classical NTRU, such as having a simple parameter selection algorithm, invertibility, and successful message decryption, and better security. In this paper, we present an attack technique against the ITRU cryptosystem, and it is mainly based on a simple frequency analysis on the letters of ciphertexts.",
+   "published": "2020-05-19",
+   "authors": [
+    "Hashim H. R.",
+    "Molnár A.",
+    "Tengely Sz"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cryptanalysis",
+   "url": "https://en.wikipedia.org/wiki/Cryptanalysis"
+  },
+  {
+   "title": "Wikimedia Commons: Cyklometr.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cyklometr.jpg"
+  },
+  {
+   "title": "CUDA Tutorial -- Cryptanalysis of Classical Ciphers Using Modern GPUs and CUDA",
+   "url": "https://arxiv.org/abs/2103.13937"
+  },
+  {
+   "title": "Analog Chaos-based Secure Communications and Cryptanalysis: A Brief Survey",
+   "url": "https://arxiv.org/abs/0710.5455"
+  },
+  {
+   "title": "Cryptanalysis of ITRU",
+   "url": "https://arxiv.org/abs/2005.09258"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cryptanalysis\" (revision 1385880485), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cryptanalysis",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

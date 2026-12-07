@@ -1,0 +1,107 @@
+{
+ "id": "construction-robots",
+ "title": "Construction robots",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T00:15:21+00:00",
+ "tldr": "Construction robots are a subset of industrial robots used for building and infrastructure construction on site, or in the production of materials and components offsite. A 2021 survey said 55% of construction companies in the United States, Europe, and China used robots in some form.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This figure, however, reflects reported use across the construction value chain rather than widespread deployment of robots on active construction sites. Real-world adoption remains limited, with many robotic systems confined to pilot projects, controlled environments, or specific task applications rather than continuous on-site construction use. One of the main challenges in deploying robots on construction sites is the unstructured and variable nature of the environment, which differs fundamentally from controlled factory settings where industrial robots have traditionally operated. Some robots currently deployed on job sites assist with physically demanding or repetitive tasks: excavating, lifting heavy materials, surveying, laying out markers, tying rebar, and installing drywall.\n\n### Features\n\nConstruction robots are generally required to meet the following criteria:\n\n- Mobility: the ability to navigate around a construction site, including uneven terrain and confined spaces.\n- Adaptability: the ability to handle components of variable size, weight, and shape.\n- Environmental awareness: the ability to sense and respond to changing on-site conditions.\n- Interactivity: the ability to operate alongside human workers and other equipment.\n- Multitasking: the ability to perform several different operations within a single deployment.\n\n### Capabilities\n\nConstruction robots have been developed and tested for a range of on-site tasks, including:\n\n- Progress monitoring — robots equipped with cameras and sensors can track construction progress and identify deviations from plans.\n- Inspection — robots are used to investigate infrastructure at dangerous or inaccessible locations, reducing risk to human workers and eliminating human error.\n- Wall construction — robotic systems can lay bricks and blocks with greater speed and consistency than manual labour.\n- Earthmoving and material handling — autonomous excavators and haul trucks use GPS, lidar, and motion sensors to perform digging, trenching, and loading tasks with minimal human input.\n\n### Notable construction-related activities undertaken by robots\n\nThe distribution of robotic applications in construction varies across the project lifecycle. Most applications are concentrated in structural construction tasks such as masonry, concrete work, and assembly, while other phases, including planning, maintenance, and demolition, remain less represented.\n\nAutomated building systems. - The Nisseki Yokohama Building (also known as Rail City Yokohama), a 30-storey office building in Yokohama, Japan, was constructed between 1994 and 1997 using the SMART system (Shimizu Manufacturing system by Advanced Robotics Technology), developed by Shimizu Corporation and a consortium of seven other Japanese companies.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Lidar",
+  "Robotics",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Construction robots?",
+   "back": "Construction robots are a subset of industrial robots used for building and infrastructure construction on site, or in the production of materials and components offsite. A 2021 survey said 55% of construction companies in the United States, Europe, and China used robots in some form."
+  }
+ ],
+ "figure": {
+  "file": "Mobile_Robots_header.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mobile_Robots_header.jpg/960px-Mobile_Robots_header.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mobile_Robots_header.jpg",
+  "description": "Mobile Robots",
+  "author": "RealAws",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Design and Dimensional Optimization of Legged Structures for Construction Robots",
+   "url": "https://arxiv.org/abs/2507.16328",
+   "summary": "Faced with complex and unstructured construction environments, wheeled and tracked robots exhibit significant limitations in terrain adaptability and flexibility, making it difficult to meet the requirements of autonomous operation. Inspired by ants in nature, this paper proposes a leg configuration design and optimization method tailored for construction scenarios, aiming to enhance the autonomous mobility of construction robots. This paper analyzes the full operational motion performance of the leg during both swing and stance phases. First, based on kinematic modeling and multi-dimensional workspace analysis, the concept of an \"improved workspace\" is introduced, and graphical methods are…",
+   "published": "2025-07-22",
+   "authors": [
+    "Xiao Liu",
+    "Xianlong Yang",
+    "Weijun Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Graph-based Multi-sensor Fusion for Consistent Localization of Autonomous Construction Robots",
+   "url": "https://arxiv.org/abs/2203.01389",
+   "summary": "Enabling autonomous operation of large-scale construction machines, such as excavators, can bring key benefits for human safety and operational opportunities for applications in dangerous and hazardous environments. To facilitate robot autonomy, robust and accurate state-estimation remains a core component to enable these machines for operation in a diverse set of complex environments. In this work, a method for multi-modal sensor fusion for robot state-estimation and localization is presented, enabling operation of construction robots in real-world scenarios. The proposed approach presents a graph-based prediction-update loop that combines the benefits of filtering and smoothing in order…",
+   "published": "2022-03-02",
+   "authors": [
+    "Julian Nubert",
+    "Shehryar Khattak",
+    "Marco Hutter"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Shared-Autonomy Construction Robotic System for Overhead Works",
+   "url": "https://arxiv.org/abs/2511.09695",
+   "summary": "We present the ongoing development of a robotic system for overhead work such as ceiling drilling. The hardware platform comprises a mobile base with a two-stage lift, on which a bimanual torso is mounted with a custom-designed drilling end effector and RGB-D cameras. To support teleoperation in dynamic environments with limited visibility, we use Gaussian splatting for online 3D reconstruction and introduce motion parameters to model moving objects. For safe operation around dynamic obstacles, we developed a neural configuration-space barrier approach for planning and control. Initial feasibility studies demonstrate the capability of the hardware in drilling, bolting, and anchoring, and…",
+   "published": "2025-11-12",
+   "authors": [
+    "David Minkwan Kim",
+    "K. M. Brian Lee",
+    "Yong Hyeok Seo",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Construction robots",
+   "url": "https://en.wikipedia.org/wiki/Construction_robots"
+  },
+  {
+   "title": "Wikimedia Commons: Mobile_Robots_header.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Mobile_Robots_header.jpg"
+  },
+  {
+   "title": "Design and Dimensional Optimization of Legged Structures for Construction Robots",
+   "url": "https://arxiv.org/abs/2507.16328"
+  },
+  {
+   "title": "Graph-based Multi-sensor Fusion for Consistent Localization of Autonomous Construction Robots",
+   "url": "https://arxiv.org/abs/2203.01389"
+  },
+  {
+   "title": "A Shared-Autonomy Construction Robotic System for Overhead Works",
+   "url": "https://arxiv.org/abs/2511.09695"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Construction robots\" (revision 1383097364), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Construction_robots",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

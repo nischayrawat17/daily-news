@@ -1,0 +1,109 @@
+{
+ "id": "residual-neural-network",
+ "title": "Residual neural network",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T00:14:17+00:00",
+ "tldr": "A residual neural network (also referred to as a residual network or ResNet) is a deep learning architecture in which the layers learn residual functions with reference to the layer inputs. It was developed in 2015 for image recognition, and won the ImageNet Large Scale Visual Recognition Challenge (ILSVRC) of that year.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "As a point of terminology, \"residual connection\" refers to the specific architectural motif of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">↦</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>x</mi></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is an arbitrary neural network module. The motif had been used previously (see §History for details). However, the publication of ResNet made it widely popular for feedforward networks, appearing in neural networks that are seemingly unrelated to ResNet. The residual connection stabilizes the training and convergence of deep neural networks with hundreds of layers, and is a common motif in deep neural networks, such as transformer models (e.g., BERT, and GPT models such as ChatGPT), the AlphaGo Zero system, the AlphaStar system, and the AlphaFold system.\n\n### Mathematics\n\nResidual connection. In a multilayer neural network model, consider a (non-residual) subnetwork with a certain number of stacked layers (e.g., 2 or 3). Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>;</mo><mi>α</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> denote the subnetwork, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> is the input and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math> is the set of parameters. Suppose <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>H</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup></mstyle></mrow></math> is the desired optimal output of this subnetwork. Residual learning simply adds <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> directly to the output, such that the optimal learned output now becomes <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>H</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup><mo stretchy=\"false\">−</mo><mi>x</mi></mstyle></mrow></math>, which is interpreted as a \"residual\" with respect to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>.\n\nThe operation of \"adding <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>\" is implemented via a \"skip connection\" that performs an identity mapping to connect the input of the subnetwork with its output. This connection is referred to as a \"residual connection\" in later work.\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>;</mo><mi>α</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>H</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>;</mo><mi>α</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>x</mi></mstyle></mrow></math>.\n\n### Variants of residual blocks\n\nBasic block. A *basic block* is the simplest building block studied in the original ResNet. This block consists of two sequential 3x3 convolutional layers and a residual connection. The input and output dimensions of both layers are equal.\n\nBottleneck block. A *bottleneck block* consists of three sequential convolutional layers and a residual connection. The first layer in this block is a 1×1 convolution for dimension reduction (e.g., to 1/2 of the input dimension); the second layer performs a 3×3 convolution; the last layer is another 1×1 convolution for dimension restoration. The models of ResNet-50, ResNet-101, and ResNet-152 are all based on bottleneck blocks.\n\nPre-activation block. The *pre-activation residual block* applies activation functions before applying the residual function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math>.",
+ "history": "Previous work. Residual connections were noticed in neuroanatomy, such as Lorente de No (1938). McCulloch and Pitts (1943) proposed artificial neural networks and considered those with residual connections.\n\nIn 1961, Frank Rosenblatt described a three-layer multilayer perceptron (MLP) model with skip connections. The model was referred to as a \"cross-coupled system\", and the skip connections were forms of cross-coupled connections.\n\nDuring the late 1980s, \"skip-layer\" connections were sometimes used in neural networks. Examples include: Lang and Witbrock (1988) trained a fully connected feedforward network where each layer skip-connects to all subsequent layers, like the later DenseNet (2016). In this work, the residual connection was the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">↦</mo><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math> is a randomly-initialized projection connection. They termed it a \"short-cut connection\".",
+ "researcher_talk": null,
+ "real_world": "Originally, ResNet was designed for computer vision.\n\nAll transformer architectures include residual connections. Indeed, very deep transformers cannot be trained without them.\n\nThe original ResNet paper made no claim on being inspired by biological systems. However, later research has related ResNet to biologically-plausible algorithms.\n\nA study published in *Science* in 2023 disclosed the complete connectome of an insect brain (specifically that of a fruit fly larva). This study discovered \"multilayer shortcuts\" that resemble the skip connections in artificial neural networks, including ResNets.",
+ "connections": [
+  "Convolutional neural network",
+  "Graph neural network",
+  "Neural network (machine learning)",
+  "Recurrent neural network",
+  "Deep learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Residual neural network?",
+   "back": "A residual neural network (also referred to as a residual network or ResNet) is a deep learning architecture in which the layers learn residual functions with reference to the layer inputs. It was developed in 2015 for image recognition, and won the ImageNet Large Scale Visual Recognition Challenge (ILSVRC) of that year."
+  }
+ ],
+ "figure": {
+  "file": "ResBlock-stream.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/ResBlock-stream.svg/960px-ResBlock-stream.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg",
+  "description": "A residual block (ResNet). The input x runs up the stream on the right. The layers take x into the bottom of the first layer. The last layer adds its output F(x) back by ⊕, giving x + F(x). The stream line thickens by √2 at the addition.",
+  "author": "Cosmia Nebula",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Momentum Residual Neural Networks",
+   "url": "https://arxiv.org/abs/2102.07870",
+   "summary": "The training of deep residual neural networks (ResNets) with backpropagation has a memory cost that increases linearly with respect to the depth of the network. A way to circumvent this issue is to use reversible architectures. In this paper, we propose to change the forward rule of a ResNet by adding a momentum term. The resulting networks, momentum residual neural networks (Momentum ResNets), are invertible. Unlike previous invertible architectures, they can be used as a drop-in replacement for any existing ResNet block. We show that Momentum ResNets can be interpreted in the infinitesimal step size regime as second-order ordinary differential equations (ODEs) and exactly characterize how…",
+   "published": "2021-02-15",
+   "authors": [
+    "Michael E. Sander",
+    "Pierre Ablin",
+    "Mathieu Blondel",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Riemannian Residual Neural Networks",
+   "url": "https://arxiv.org/abs/2310.10013",
+   "summary": "Recent methods in geometric deep learning have introduced various neural networks to operate over data that lie on Riemannian manifolds. Such networks are often necessary to learn well over graphs with a hierarchical structure or to learn over manifold-valued data encountered in the natural sciences. These networks are often inspired by and directly generalize standard Euclidean neural networks. However, extending Euclidean networks is difficult and has only been done for a select few manifolds. In this work, we examine the residual neural network (ResNet) and show how to extend this construction to general Riemannian manifolds in a geometrically principled manner. Originally introduced to…",
+   "published": "2023-10-16",
+   "authors": [
+    "Isay Katsman",
+    "Eric Ming Chen",
+    "Sidhanth Holalkere",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Lorentzian Residual Neural Networks",
+   "url": "https://arxiv.org/abs/2412.14695",
+   "summary": "Hyperbolic neural networks have emerged as a powerful tool for modeling hierarchical data structures prevalent in real-world datasets. Notably, residual connections, which facilitate the direct flow of information across layers, have been instrumental in the success of deep neural networks. However, current methods for constructing hyperbolic residual networks suffer from limitations such as increased model complexity, numerical instability, and errors due to multiple mappings to and from the tangent space. To address these limitations, we introduce LResNet, a novel Lorentzian residual neural network based on the weighted Lorentzian centroid in the Lorentz model of hyperbolic geometry. Our…",
+   "published": "2024-12-19",
+   "authors": [
+    "Neil He",
+    "Menglin Yang",
+    "Rex Ying"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Residual neural network",
+   "url": "https://en.wikipedia.org/wiki/Residual_neural_network"
+  },
+  {
+   "title": "Wikimedia Commons: ResBlock-stream.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:ResBlock-stream.svg"
+  },
+  {
+   "title": "Momentum Residual Neural Networks",
+   "url": "https://arxiv.org/abs/2102.07870"
+  },
+  {
+   "title": "Riemannian Residual Neural Networks",
+   "url": "https://arxiv.org/abs/2310.10013"
+  },
+  {
+   "title": "Lorentzian Residual Neural Networks",
+   "url": "https://arxiv.org/abs/2412.14695"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Residual neural network\" (revision 1388571318), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Residual_neural_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
