@@ -1,0 +1,92 @@
+{
+ "id": "continuum-robot",
+ "title": "Continuum robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T07:46:12+00:00",
+ "tldr": "A continuum robot is a type of robot that is characterised by infinite degrees of freedom and number of joints. These characteristics allow continuum manipulators to adjust and modify their shape at any point along their length, granting them the possibility to work in confined spaces and complex environments where standard rigid-link robots cannot operate.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In particular, we can define a continuum robot as an actuatable structure whose constitutive material forms curves with continuous tangent vectors. This is a fundamental definition that allows to distinguish between continuum robots and snake-arm robots or hyper-redundant manipulators: the presence of rigid links and joints allows them to only approximately perform curves with continuous tangent vectors. The design of continuum robots is bioinspired, as the intent is to resemble biological trunks, snakes and tentacles. Several concepts of continuum robots have been commercialised and can be found in many different domains of application, ranging from the medical field to undersea exploration.\n\n### Classification\n\nContinuum robots can be categorised according to two main criteria: structure and actuation.\n\nStructure. The main characteristic of the design of continuum robots is the presence of a continuously curving core structure, named *backbone*, whose shape can be actuated. The backbone must also be *compliant*, meaning that the backbone yields smoothly to external loads.\n\nAccording to the design principles chosen for the continuum manipulator, we can distinguish between:\n\n- *single-backbone:* these continuum manipulators have one central elastic backbone through which actuation/transmission elements can run.\n- *multi-backbone:* the structure of these continuum robots has two or more elastic elements (either rods or tubes) parallel to each other and constrained with one another in some way.\n\n### Advantages\n\nThe particular design of continuum robots offers several advantages with respect to rigid-link robots. First of all, as already said, continuum robots can more easily operate in environments that require a high level of dexterity, adaptability and flexibility. Moreover, the simplicity of their structure makes continuum robots more prone to miniaturisation. The rise of continuum robots has also paved the way for the development of soft continuum manipulators. These continuum manipulators are made of highly compliant materials that are flexible and can adapt and deform according to the surrounding environment. The \"softness\" of their material grants higher safety in human-robot interactions.\n\n### Disadvantages\n\nThe particular design of continuum robots also introduces many challenges. To properly and safely use continuum robots, it is crucial to have an accurate force and shape sensing system. Traditionally, this is done using cameras that are not suitable for some of the applications of continuum robots (e.g. minimally invasive surgery), or using electromagnetic sensors that are however disturbed by the presence of magnetic objects in the environment. To solve this issue, in the last years fiber-Bragg-grating sensors have been proposed as a possible alternative and have shown promising results. It is also necessary to notice that while the mechanical properties of rigid-link robots are fully understood, the comprehension of the behaviour and properties of continuum robots is still subject of study and debate.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Continuum robots have been applied in many different fields.\n\nMedical. Continuum robots have been widely applied in the medical field, in particular for minimally invasive surgery. For example, Ion by Intuitive is a robotic-assisted endoluminal platform for minimally invasive peripheral lung biopsy, that allows to reach nodules located in peripheral areas of the lungs that cannot be reached by standard instrumentations; this allows to perform early-stage diagnoses of cancer.\n\nHazardous places. Continuum robots offer the possibility of completing tasks in hazardous and hostile environments. For example, a quadruped robot with continuum limbs has been developed: it can walk, crawl, trot and propel to whole arm grasping to negotiate difficult obstacles.\n\nSpace.",
+ "connections": [
+  "Robot",
+  "Serial manipulator",
+  "Actuator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Continuum robot?",
+   "back": "A continuum robot is a type of robot that is characterised by infinite degrees of freedom and number of joints. These characteristics allow continuum manipulators to adjust and modify their shape at any point along their length, granting them the possibility to work in confined spaces and complex environments where standard rigid-link robots cannot operate."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Collaborative Continuum Robots: A Survey from an Automation-System Perspective",
+   "url": "https://arxiv.org/abs/2601.10721",
+   "summary": "Continuum robots (CRs), owing to their compact structure, inherent compliance, and flexible deformation, have been widely applied in various fields. By coordinating multiple CRs to form collaborative continuum robots (CCRs), task adaptability, flexibility and load capacity can be further improved, thus offering significant advantages. In recent years, interest in this emerging field has grown steadily within the continuum-robotics community. In this survey, a closed-loop task-execution architecture for CCRs is constructed from an automation-system perspective, clarifying the system-level logic that transforms target-task specifications into multi-CR collaborative execution. Based on this…",
+   "published": "2025-12-22",
+   "authors": [
+    "Xinyu Li",
+    "Qian Tang",
+    "Guoxin Yin",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Efficient Force Estimation for Continuum Robot",
+   "url": "https://arxiv.org/abs/2109.12469",
+   "summary": "External contact force is one of the most significant information for the robots to model, control, and safely interact with external objects. For continuum robots, it is possible to estimate the contact force based on the measurements of robot configurations, which addresses the difficulty of implementing the force sensor feedback on the robot body with strict dimension constraints. In this paper, we use local curvatures measured from fiber Bragg grating sensors (FBGS) to estimate the magnitude and location of single or multiple external contact forces. A simplified mechanics model is derived from Cosserat rod theory to compute continuum robot curvatures. Least-square optimization is…",
+   "published": "2021-09-26",
+   "authors": [
+    "Qingyu Xiao",
+    "Yue Chen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Geometrically predictable micro fabricated continuum robot",
+   "url": "https://arxiv.org/abs/2410.23301",
+   "summary": "Compared to the micro continuum robots that use traditional manufacturing technology, the micro fabricated continuum robots are different in terms of the application of smart materials, additive manufacturing process, and physical field control. However, the existing geometrical prediction models of the micro continuum robots still follow the model frameworks designed for their larger counterparts, which is inconsistent with the real geometrical transformation principle of micro fabricated continuum robots. In this paper, we present a universal geometrical prediction method for the geometry transformation of the micro fabricated continuum robots based on their material properties and the…",
+   "published": "2024-10-16",
+   "authors": [
+    "Xiaoyu Su",
+    "Lei Wang",
+    "Zhuoran Chen"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Continuum robot",
+   "url": "https://en.wikipedia.org/wiki/Continuum_robot"
+  },
+  {
+   "title": "Collaborative Continuum Robots: A Survey from an Automation-System Perspective",
+   "url": "https://arxiv.org/abs/2601.10721"
+  },
+  {
+   "title": "Efficient Force Estimation for Continuum Robot",
+   "url": "https://arxiv.org/abs/2109.12469"
+  },
+  {
+   "title": "Geometrically predictable micro fabricated continuum robot",
+   "url": "https://arxiv.org/abs/2410.23301"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Continuum robot\" (revision 1374739594), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Continuum_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

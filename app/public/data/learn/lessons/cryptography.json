@@ -1,0 +1,107 @@
+{
+ "id": "cryptography",
+ "title": "Cryptography",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-07T07:47:03+00:00",
+ "tldr": "Cryptography, or cryptology, is the practice and study of techniques for secure communication in the presence of adversarial behavior. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Modern cryptography exists at the intersection of the disciplines of mathematics, computer science, information security, electrical engineering, digital signal processing, physics, and others. Core concepts related to information security (data confidentiality, data integrity, authentication and non-repudiation) are also central to cryptography. Practical applications of cryptography include electronic commerce, chip-based payment cards, digital currencies, computer passwords, email encryption, secure messaging and military communications. Cryptography prior to the modern age was effectively synonymous with encryption, converting readable information (plaintext) to unintelligible nonsense text (ciphertext), which can only be read by reversing the process (decryption).\n\n### Terminology\n\nThe first use of the term \"cryptograph\" (as opposed to \"cryptogram\") dates back to the 19th century – originating from \"The Gold-Bug\", a story by Edgar Allan Poe. The etymology of the term goes back to the Greek language; it is formed by two constituents: \"crypton\" (hidden), and \"grapho\" (to write).\n\nUntil modern times, cryptography referred almost exclusively to \"encryption\", which is the process of converting ordinary information (called plaintext) into an unintelligible form (called ciphertext). Decryption is the reverse, in other words, moving from the unintelligible ciphertext back to plaintext. A cipher (or cypher) is a pair of algorithms that carry out the encryption and the reversing decryption. The detailed operation of a cipher is controlled both by the algorithm and, in each instance, by a \"key\".\n\n### Modern cryptography\n\nClaude Shannon's two papers, his 1948 paper on information theory, and especially his 1949 paper on cryptography, laid the foundations of modern cryptography and provided a mathematical basis for future cryptography. His 1949 paper has been noted as having provided a \"solid theoretical basis for cryptography and for cryptanalysis\", and as having turned cryptography from an \"art to a science\". As a result of his contributions and work, he has been described as the \"founding father of modern cryptography\".\n\nPrior to the early 20th century, cryptography was mainly concerned with linguistic and lexicographic patterns.\n\n### Legal issues\n\nProhibitions. Cryptography has long been of interest to intelligence gathering and law enforcement agencies. Secret communications may be criminal or even treasonous. Because of its facilitation of privacy, and the diminution of privacy attendant on its prohibition, cryptography is also of considerable interest to civil rights supporters. Accordingly, there has been a history of controversial legal issues surrounding cryptography, especially since the advent of inexpensive computers has made widespread access to high-quality cryptography possible.\n\nIn some countries, even the domestic use of cryptography is, or has been, restricted. Until 1999, France significantly restricted the use of cryptography domestically, though it has since relaxed many of these rules. In Iran, a license is still required to use cryptography.",
+ "history": "Before the modern era, cryptography focused on message confidentiality (i.e., encryption)—conversion of messages from a comprehensible form into an incomprehensible one and back again at the other end, rendering it unreadable by interceptors or eavesdroppers without secret knowledge (namely the key needed for decryption of that message). Encryption attempted to ensure secrecy in communication, such as those of spies, military leaders, and diplomats. In recent decades, the field has expanded beyond confidentiality concerns to include techniques for message integrity checking, sender/receiver identity authentication, digital signatures, interactive proofs and secure computation, among others.\n\nClassic cryptography.",
+ "researcher_talk": null,
+ "real_world": "Cryptography is widely used on the internet to help protect user-data and prevent eavesdropping. To ensure secrecy during transmission, many systems use private key cryptography to protect transmitted information. With public-key systems, one can maintain secrecy without a master key or a large number of keys. But, some algorithms like BitLocker and VeraCrypt are generally not private-public key cryptography. For example, Veracrypt uses a password hash to generate the single private key. However, it can be configured to run in public-private key systems. The C++ opensource encryption library OpenSSL provides free and opensource encryption software and tools. The most commonly used encryption cipher suit is AES, as it has hardware acceleration for all x86 based processors that has AES-NI.",
+ "connections": [
+  "Elliptic-curve cryptography",
+  "Post-quantum cryptography",
+  "Public-key cryptography",
+  "Quantum cryptography",
+  "Computer science"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cryptography?",
+   "back": "Cryptography, or cryptology, is the practice and study of techniques for secure communication in the presence of adversarial behavior. More generally, cryptography is about constructing and analyzing protocols that prevent third parties or the public from reading private messages."
+  }
+ ],
+ "figure": {
+  "file": "Lorenz-SZ42-2.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Lorenz-SZ42-2.jpg/960px-Lorenz-SZ42-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lorenz-SZ42-2.jpg",
+  "description": "",
+  "author": "Unknown",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Tutorial Introduction to Lattice-based Cryptography and Homomorphic Encryption",
+   "url": "https://arxiv.org/abs/2208.08125",
+   "summary": "Why study Lattice-based Cryptography? There are a few ways to answer this question. 1. It is useful to have cryptosystems that are based on a variety of hard computational problems so the different cryptosystems are not all vulnerable in the same way. 2. The computational aspects of lattice-based cryptosystem are usually simple to understand and fairly easy to implement in practice. 3. Lattice-based cryptosystems have lower encryption/decryption computational complexities compared to popular cryptosystems that are based on the integer factorisation or the discrete logarithm problems. 4. Lattice-based cryptosystems enjoy strong worst-case hardness security proofs based on approximate…",
+   "published": "2022-08-17",
+   "authors": [
+    "Yang Li",
+    "Kee Siong Ng",
+    "Michael Purcell"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Quantum Cryptography",
+   "url": "https://arxiv.org/abs/physics/0511120v1",
+   "summary": "We show in details the four quantum key distribution protocols which initiated the important field of quantum cryptography, using an accessible language for undergraduate students. We begin presenting the BB84 protocol, which uses polarization states of photons in order to transmit cryptographic keys. Thereupon we show the E91 protocol, whose security is based on the use of singlet states to generate a random sequence of bits. We end the paper with the BBM92 and the B92 protocol. These last two protocols can be seen as simplified versions of the first two.",
+   "published": "2005-11-14",
+   "authors": [
+    "Gustavo Rigolin",
+    "Andres A. Rieznik"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review on DNA Cryptography",
+   "url": "https://arxiv.org/abs/1904.05528",
+   "summary": "Cryptography is the science that secures data and communication over the network by applying mathematics and logic to design strong encryption methods. In the modern era of e-business and e-commerce the protection of confidentiality, integrity and availability (CIA triad) of stored information as well as of transmitted data is very crucial. Deoxyribonucleic acid (DNA) is a genetic molecule consisting of two linked strands that wind around each other to form a double helical structure. The backbone of each strand is made of alternating deoxyribose sugar and phosphate groups. To each sugar one of four bases are attached i.e., adenine (A), cytosine (C), guanine (G) and thymine (T). DNA…",
+   "published": "2019-03-15",
+   "authors": [
+    "Mandrita Mondal",
+    "Kumar S. Ray"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cryptography",
+   "url": "https://en.wikipedia.org/wiki/Cryptography"
+  },
+  {
+   "title": "Wikimedia Commons: Lorenz-SZ42-2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lorenz-SZ42-2.jpg"
+  },
+  {
+   "title": "A Tutorial Introduction to Lattice-based Cryptography and Homomorphic Encryption",
+   "url": "https://arxiv.org/abs/2208.08125"
+  },
+  {
+   "title": "Introduction to Quantum Cryptography",
+   "url": "https://arxiv.org/abs/physics/0511120v1"
+  },
+  {
+   "title": "Review on DNA Cryptography",
+   "url": "https://arxiv.org/abs/1904.05528"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cryptography\" (revision 1386171432), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cryptography",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "transfer-learning",
+ "title": "Transfer learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T07:46:16+00:00",
+ "tldr": "Transfer learning (TL) is a technique in machine learning (ML) in which knowledge learned from a task is re-used in order to boost performance on a related task. For example, for image classification, knowledge gained while learning to recognize cars could be applied when trying to recognize trucks.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This topic is related to the psychological literature on transfer of learning, although practical ties between the two fields are limited. Reusing or transferring information from previously learned tasks to new tasks has the potential to significantly improve learning efficiency. Since transfer learning makes use of training with multiple objective functions it is related to cost-sensitive machine learning and multi-objective optimization.\n\n### Definition\n\nThe definition of transfer learning is given in terms of domains and tasks. A domain <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒟</mi></mrow></mstyle></mrow></math> consists of: a feature space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math> and a marginal probability distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">∈</mo><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math>. Given a specific domain, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒟</mi></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><mrow><mi>𝒳</mi></mrow><mo>,</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, a task consists of two components: a label space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒴</mi></mrow></mstyle></mrow></math> and an objective predictive function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mrow><mi>𝒳</mi></mrow><mo stretchy=\"false\">→</mo><mrow><mi>𝒴</mi></mrow></mstyle></mrow></math>. The function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is used to predict the corresponding label <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of a new instance <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>. This task, denoted by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒯</mi></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><mrow><mi>𝒴</mi></mrow><mo>,</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, is learned from the training data consisting of pairs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mrow><mi>𝒴</mi></mrow></mstyle></mrow></math>.\n\nGiven a source domain <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>S</mi></mrow></msub></mstyle></mrow></math> and learning task <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒯</mi></mrow><mrow><mi>S</mi></mrow></msub></mstyle></mrow></math>, a target domain <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>T</mi></mrow></msub></mstyle></mrow></math> and learning task <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒯</mi></mrow><mrow><mi>T</mi></mrow></msub></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>S</mi></mrow></msub><mo stretchy=\"false\">≠</mo><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>T</mi></mrow></msub></mstyle></mrow></math>, or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒯</mi></mrow><mrow><mi>S</mi></mrow></msub><mo stretchy=\"false\">≠</mo><msub><mrow><mi>𝒯</mi></mrow><mrow><mi>T</mi></mrow></msub></mstyle></mrow></math>, transfer learning aims to help improve the learning of the target predictive function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>T</mi></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>T</mi></mrow></msub></mstyle></mrow></math> using the knowledge in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>S</mi></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒯</mi></mrow><mrow><mi>S</mi></mrow></msub></mstyle></mrow></math>.",
+ "history": "In 1976, Bozinovski and Fulgosi published a paper addressing transfer learning in neural network training. The paper gives a mathematical and geometrical model of the topic. In 1981, a report considered the application of transfer learning to a dataset of images representing letters of computer terminals, experimentally demonstrating positive and negative transfer learning.\n\nIn 1992, Lorien Pratt formulated the discriminability-based transfer (DBT) algorithm.\n\nBy 1998, the field had advanced to include multi-task learning, along with more formal theoretical foundations. Influential publications on transfer learning include the book *Learning to Learn* in 1998, a 2009 survey and a 2019 survey.\n\nNg said in his NIPS 2016 tutorial that TL would become the next driver of machine learning commercial success after supervised learning.",
+ "researcher_talk": null,
+ "real_world": "Algorithms for transfer learning are available in Markov logic networks and Bayesian networks. Transfer learning has been applied to cancer subtype discovery, building utilization, general game playing, text classification, digit recognition, medical imaging and spam filtering.\n\nIn 2020, it was discovered that, due to their similar physical natures, transfer learning is possible between electromyographic (EMG) signals from the muscles and classifying the behaviors of electroencephalographic (EEG) brainwaves, from the gesture recognition domain to the mental state recognition domain. It was noted that this relationship worked in both directions, showing that EEG brainwaves can likewise be used to classify EMG signals.",
+ "connections": [
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Transfer learning?",
+   "back": "Transfer learning (TL) is a technique in machine learning (ML) in which knowledge learned from a task is re-used in order to boost performance on a related task. For example, for image classification, knowledge gained while learning to recognize cars could be applied when trying to recognize trucks."
+  }
+ ],
+ "figure": {
+  "file": "Transfer_learning.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Transfer_learning.svg/960px-Transfer_learning.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Transfer_learning.svg",
+  "description": "Illustration of transfer learning.",
+  "author": "Biggerj1",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "An introduction to domain adaptation and transfer learning",
+   "url": "https://arxiv.org/abs/1812.11806",
+   "summary": "In machine learning, if the training data is an unbiased sample of an underlying distribution, then the learned classification function will make accurate predictions for new samples. However, if the training data is not an unbiased sample, then there will be differences between how the training data is distributed and how the test data is distributed. Standard classifiers cannot cope with changes in data distributions between training and test phases, and will not perform well. Domain adaptation and transfer learning are sub-fields within machine learning that are concerned with accounting for these types of changes. Here, we present an introduction to these fields, guided by the question:…",
+   "published": "2018-12-31",
+   "authors": [
+    "Wouter M. Kouw",
+    "Marco Loog"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Concise Review of Transfer Learning",
+   "url": "https://arxiv.org/abs/2104.02144",
+   "summary": "The availability of abundant labeled data in recent years led the researchers to introduce a methodology called transfer learning, which utilizes existing data in situations where there are difficulties in collecting new annotated data. Transfer learning aims to boost the performance of a target learner by applying another related source data. In contrast to the traditional machine learning and data mining techniques, which assume that the training and testing data lie from the same feature space and distribution, transfer learning can handle situations where there is a discrepancy between domains and distributions. These characteristics give the model the potential to utilize the available…",
+   "published": "2021-04-05",
+   "authors": [
+    "Abolfazl Farahani",
+    "Behrouz Pourshojae",
+    "Khaled Rasheed",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Review of Deep Transfer Learning and Recent Advancements",
+   "url": "https://arxiv.org/abs/2201.09679",
+   "summary": "Deep learning has been the answer to many machine learning problems during the past two decades. However, it comes with two major constraints: dependency on extensive labeled data and training costs. Transfer learning in deep learning, known as Deep Transfer Learning (DTL), attempts to reduce such dependency and costs by reusing an obtained knowledge from a source data/task in training on a target data/task. Most applied DTL techniques are network/model-based approaches. These methods reduce the dependency of deep learning models on extensive training data and drastically decrease training costs. As a result, researchers detected Covid-19 infection on chest X-Rays with high accuracy at the…",
+   "published": "2022-01-19",
+   "authors": [
+    "Mohammadreza Iman",
+    "Khaled Rasheed",
+    "Hamid R. Arabnia"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Transfer learning",
+   "url": "https://en.wikipedia.org/wiki/Transfer_learning"
+  },
+  {
+   "title": "Wikimedia Commons: Transfer_learning.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Transfer_learning.svg"
+  },
+  {
+   "title": "An introduction to domain adaptation and transfer learning",
+   "url": "https://arxiv.org/abs/1812.11806"
+  },
+  {
+   "title": "A Concise Review of Transfer Learning",
+   "url": "https://arxiv.org/abs/2104.02144"
+  },
+  {
+   "title": "A Review of Deep Transfer Learning and Recent Advancements",
+   "url": "https://arxiv.org/abs/2201.09679"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Transfer learning\" (revision 1385829666), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Transfer_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

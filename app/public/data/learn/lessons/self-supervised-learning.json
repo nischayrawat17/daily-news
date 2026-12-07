@@ -1,0 +1,96 @@
+{
+ "id": "self-supervised-learning",
+ "title": "Self-supervised learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T07:47:12+00:00",
+ "tldr": "Self-supervised learning (SSL) is a paradigm in machine learning where a model is trained on a task using the data itself to generate supervisory signals, rather than relying on externally-provided labels. In the context of neural networks, self-supervised learning aims to leverage inherent structures or relationships within the input data to create meaningful training signals.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "SSL tasks are designed so that solving them requires capturing essential features or relationships in the data. The input data is typically augmented or transformed in a way that creates pairs of related samples, where one sample serves as the input, and the other is used to formulate the supervisory signal. This augmentation can involve introducing noise, cropping, rotation, or other transformations. Self-supervised learning more closely imitates the way humans learn to classify objects. During SSL, the model learns in two steps. First, the task is solved based on an auxiliary or pretext classification task using pseudo-labels, which help to initialize the model parameters. Next, the actual task is performed with supervised or unsupervised learning.\n\n### Pseudo-labels\n\nPseudo-labels are automatically generated labels that a model assigns to unlabeled data based on its own predictions. They are widely used in self-supervised and semi-supervised learning, where ground-truth annotations are limited or unavailable. By treating predicted labels as surrogate ground truth, learning algorithms can make use of large quantities of unlabeled data in the training process.\n\nPseudo-labeling also plays an important role in systems that must adapt to concept drift, where the statistical properties of the data change over time. In these scenarios, the model may detect that an incoming instance deviates from previously learned behavior.\n\n### Types\n\nAutoassociative self-supervised learning. Autoassociative self-supervised learning is a specific category of self-supervised learning where a neural network is trained to reproduce or reconstruct its own input data. In other words, the model is tasked with learning a representation of the data that captures its essential features or structure, allowing it to regenerate the original input.\n\nThe term \"autoassociative\" comes from the fact that the model is essentially associating the input data with itself. This is often achieved using autoencoders, which are a type of neural network architecture used for representation learning.\n\n### Comparison with other forms of machine learning\n\nSSL belongs to supervised learning methods insofar as the goal is to generate a classified output from the input. At the same time, however, it does not require the explicit use of labeled input-output pairs. Instead, correlations, metadata embedded in the data, or domain knowledge present in the input are implicitly and autonomously extracted from the data. These supervisory signals, extracted from the data, can then be used for training.\n\nSSL is similar to unsupervised learning in that it does not require labels in the sample data. Unlike unsupervised learning, however, learning is not done using inherent data structures.\n\nSemi-supervised learning combines supervised and unsupervised learning, requiring only a small portion of the learning data be labeled.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Self-supervised learning is particularly suitable for speech recognition. For example, Facebook developed *wav2vec*, a self-supervised algorithm, to perform speech recognition using two deep convolutional neural networks that build on each other.\n\nGoogle's Bidirectional Encoder Representations from Transformers (BERT) model is used to better understand the context of search queries.\n\nOpenAI's GPT-3 is an autoregressive language model that can be used in language processing. It can be used to translate texts or answer questions, among other things.\n\n*Bootstrap Your Own Latent* (BYOL) is a NCSSL that produced excellent results on ImageNet and on transfer and semi-supervised benchmarks.\n\nThe Yarowsky algorithm is an example of self-supervised learning in natural language processing.",
+ "connections": [
+  "Supervised learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Self-supervised learning?",
+   "back": "Self-supervised learning (SSL) is a paradigm in machine learning where a model is trained on a task using the data itself to generate supervisory signals, rather than relying on externally-provided labels. In the context of neural networks, self-supervised learning aims to leverage inherent structures or relationships within the input data to create meaningful training signals."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Graph Self-Supervised Learning: A Survey",
+   "url": "https://arxiv.org/abs/2103.00111",
+   "summary": "Deep learning on graphs has attracted significant interests recently. However, most of the works have focused on (semi-) supervised learning, resulting in shortcomings including heavy label reliance, poor generalization, and weak robustness. To address these issues, self-supervised learning (SSL), which extracts informative knowledge through well-designed pretext tasks without relying on manual labels, has become a promising and trending learning paradigm for graph data. Different from SSL on other domains like computer vision and natural language processing, SSL on graphs has an exclusive background, design ideas, and taxonomies. Under the umbrella of graph self-supervised learning, we…",
+   "published": "2021-02-27",
+   "authors": [
+    "Yixin Liu",
+    "Ming Jin",
+    "Shirui Pan",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Text Transformations in Contrastive Self-Supervised Learning: A Review",
+   "url": "https://arxiv.org/abs/2203.12000",
+   "summary": "Contrastive self-supervised learning has become a prominent technique in representation learning. The main step in these methods is to contrast semantically similar and dissimilar pairs of samples. However, in the domain of Natural Language Processing (NLP), the augmentation methods used in creating similar pairs with regard to contrastive learning (CL) assumptions are challenging. This is because, even simply modifying a word in the input might change the semantic meaning of the sentence, and hence, would violate the distributional hypothesis. In this review paper, we formalize the contrastive learning framework, emphasize the considerations that need to be addressed in the data…",
+   "published": "2022-03-22",
+   "authors": [
+    "Amrita Bhattacharjee",
+    "Mansooreh Karami",
+    "Huan Liu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Audio Self-supervised Learning: A Survey",
+   "url": "https://arxiv.org/abs/2203.01205",
+   "summary": "Inspired by the humans' cognitive ability to generalise knowledge and skills, Self-Supervised Learning (SSL) targets at discovering general representations from large-scale data without requiring human annotations, which is an expensive and time consuming task. Its success in the fields of computer vision and natural language processing have prompted its recent adoption into the field of audio and speech processing. Comprehensive reviews summarising the knowledge in audio SSL are currently missing. To fill this gap, in the present work, we provide an overview of the SSL methods used for audio and speech processing applications. Herein, we also summarise the empirical works that exploit the…",
+   "published": "2022-03-02",
+   "authors": [
+    "Shuo Liu",
+    "Adria Mallol-Ragolta",
+    "Emilia Parada-Cabeleiro",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Self-supervised learning",
+   "url": "https://en.wikipedia.org/wiki/Self-supervised_learning"
+  },
+  {
+   "title": "Graph Self-Supervised Learning: A Survey",
+   "url": "https://arxiv.org/abs/2103.00111"
+  },
+  {
+   "title": "Text Transformations in Contrastive Self-Supervised Learning: A Review",
+   "url": "https://arxiv.org/abs/2203.12000"
+  },
+  {
+   "title": "Audio Self-supervised Learning: A Survey",
+   "url": "https://arxiv.org/abs/2203.01205"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Self-supervised learning\" (revision 1380353226), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Self-supervised_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

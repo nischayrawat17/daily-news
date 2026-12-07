@@ -1,0 +1,95 @@
+{
+ "id": "quantum-annealing",
+ "title": "Quantum annealing",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T07:46:19+00:00",
+ "tldr": "Quantum annealing (QA) is an optimization process for finding the global minimum of a given objective function over a given set of candidate solutions (candidate states), by a process using quantum fluctuations. Quantum annealing is used mainly for problems where the search space is discrete (combinatorial optimization problems) with many local minima, such as finding the ground state of a spin glass or solving QUBO problems, which can encode a wide range of problems like Max-Cut, graph coloring, SAT or the traveling salesman problem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term \"quantum annealing\" was first proposed in 1988 by B. Apolloni, N. Cesa Bianchi and D. De Falco as a quantum-inspired classical algorithm. It was formulated in its present form by T. Kadowaki and H. Nishimori (ja) in 1998, though an imaginary-time variant without quantum coherence had been discussed by A. B. Finnila, M. A. Gomez, C. Sebenik and J. D. Doll in 1994. Quantum annealing starts from a quantum-mechanical superposition of all possible states (candidate states) with equal weights. Then the system evolves following the time-dependent Schrödinger equation, a natural quantum-mechanical evolution of physical systems.\n\n### Comparison to simulated annealing\n\nQuantum annealing can be compared to simulated annealing, whose \"temperature\" parameter plays a similar role to quantum annealing's tunneling field strength. In simulated annealing, the temperature determines the probability of moving to a state of higher \"energy\" from a single current state. In quantum annealing, the strength of transverse field determines the quantum-mechanical probability to change the amplitudes of all states in parallel. Analytical and numerical evidence suggests that quantum annealing outperforms simulated annealing under certain conditions (see Heim et al and see Yan and Sinitsyn for a fully solvable model of quantum annealing to arbitrary target Hamiltonian and comparison of different computation approaches).\n\n### Quantum mechanics: analogy and advantage\n\nThe tunneling field is basically a kinetic energy term that does not commute with the classical potential energy part of the original glass. The whole process can be simulated in a computer using quantum Monte Carlo (or other stochastic technique), and thus obtain a heuristic algorithm for finding the ground state of the classical glass.\n\nIn the case of annealing a purely mathematical *objective function*, one may consider the variables in the problem to be classical degrees of freedom, and the cost functions to be the potential energy function (classical Hamiltonian). Then a suitable term consisting of non-commuting variable(s) (i.e.\n\n### D-Wave implementations\n\nIn 2011, D-Wave Systems announced the first commercial quantum annealer on the market by the name D-Wave One and published a paper in *Nature* on its performance. The company claims this system uses a 128 qubit processor chipset. On May 25, 2011, D-Wave announced that Lockheed Martin Corporation entered into an agreement to purchase a D-Wave One system. On October 28, 2011 University of Southern California's (USC) Information Sciences Institute took delivery of Lockheed's D-Wave One.\n\nIn May 2013, it was announced that a consortium of Google, NASA Ames and the non-profit Universities Space Research Association purchased an adiabatic quantum computer from D-Wave Systems with 512 qubits. An extensive study of its performance as quantum annealer, compared to some classical annealing algorithms, is available.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Combinatorial optimization",
+  "Convex optimization",
+  "Mathematical optimization",
+  "Barrier function",
+  "BHT algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum annealing?",
+   "back": "Quantum annealing (QA) is an optimization process for finding the global minimum of a given objective function over a given set of candidate solutions (candidate states), by a process using quantum fluctuations. Quantum annealing is used mainly for problems where the search space is discrete (combinatorial optimization problems) with many local minima, such as finding the ground state of a spin glass or solving QUBO problems, which can encode a wide range of problems like Max-Cut, graph coloring, SAT or the traveling salesman problem."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum Annealing for Industry Applications: Introduction and Review",
+   "url": "https://arxiv.org/abs/2112.07491",
+   "summary": "Quantum annealing is a heuristic quantum optimization algorithm that can be used to solve combinatorial optimization problems. In recent years, advances in quantum technologies have enabled the development of small- and intermediate-scale quantum processors that implement the quantum annealing algorithm for programmable use. Specifically, quantum annealing processors produced by D-Wave Systems have been studied and tested extensively in both research and industrial settings across different disciplines. In this paper we provide a literature review of the theoretical motivations for quantum annealing as a heuristic quantum optimization algorithm, the software and hardware that is required to…",
+   "published": "2021-12-14",
+   "authors": [
+    "Sheir Yarkoni",
+    "Elena Raponi",
+    "Thomas Bäck",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An introduction to quantum annealing",
+   "url": "https://arxiv.org/abs/1107.0794",
+   "summary": "Quantum Annealing, or Quantum Stochastic Optimization, is a classical randomized algorithm which provides good heuristics for the solution of hard optimization problems. The algorithm, suggested by the behaviour of quantum systems, is an example of proficuous cross contamination between classical and quantum computer science. In this survey paper we illustrate how hard combinatorial problems are tackled by quantum computation and present some examples of the heuristics provided by Quantum Annealing. We also present preliminary results about the application of quantum dissipation (as an alternative to Imaginary Time Evolution) to the task of driving a quantum system toward its state of…",
+   "published": "2011-07-05",
+   "authors": [
+    "Diego de Falco",
+    "Dario Tamascelli"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Tutorial: Calibration refinement in quantum annealing",
+   "url": "https://arxiv.org/abs/2304.10352",
+   "summary": "Quantum annealing has emerged as a powerful platform for simulating and optimizing classical and quantum Ising models. Quantum annealers, like other quantum and/or analog computing devices, are susceptible to nonidealities including crosstalk, device variation, and environmental noise. Compensating for these effects through calibration refinement or \"shimming\" can significantly improve performance, but often relies on ad-hoc methods that exploit symmetries in both the problem being solved and the quantum annealer itself. In this tutorial we attempt to demystify these methods. We introduce methods for finding exploitable symmetries in Ising models, and discuss how to use these symmetries to…",
+   "published": "2023-04-20",
+   "authors": [
+    "Kevin Chern",
+    "Kelly Boothby",
+    "Jack Raymond",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum annealing",
+   "url": "https://en.wikipedia.org/wiki/Quantum_annealing"
+  },
+  {
+   "title": "Quantum Annealing for Industry Applications: Introduction and Review",
+   "url": "https://arxiv.org/abs/2112.07491"
+  },
+  {
+   "title": "An introduction to quantum annealing",
+   "url": "https://arxiv.org/abs/1107.0794"
+  },
+  {
+   "title": "Tutorial: Calibration refinement in quantum annealing",
+   "url": "https://arxiv.org/abs/2304.10352"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum annealing\" (revision 1387397063), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_annealing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

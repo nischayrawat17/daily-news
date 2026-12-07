@@ -1,0 +1,91 @@
+{
+ "id": "davi",
+ "title": "DAVI",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-07T07:48:03+00:00",
+ "tldr": "The Dutch Automated Vehicle Initiative (DAVI) is a research and demonstration initiative developing automated vehicles for use on public roads. The project is unique in that, besides simply making driverless cars, it also focuses on having automated vehicles share information among each other.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The aim is to have the cars help avoid traffic congestion by reducing the safety distance between the cars (from 2 seconds to 0.5 seconds) and avoiding sudden traffic slow-downs due to maneuvers undertaken by drivers.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Ambient intelligence",
+  "Computer vision",
+  "DARPA Grand Challenge"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is DAVI?",
+   "back": "The Dutch Automated Vehicle Initiative (DAVI) is a research and demonstration initiative developing automated vehicles for use on public roads. The project is unique in that, besides simply making driverless cars, it also focuses on having automated vehicles share information among each other."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Deep Learning and Mathematical Intuition: A Review of (Davies et al. 2021)",
+   "url": "https://arxiv.org/abs/2112.04324",
+   "summary": "A recent paper by Davies et al (2021) describes how deep learning (DL) technology was used to find plausible hypotheses that have led to two original mathematical results: one in knot theory, one in representation theory. I argue here that the significance and novelty of this application of DL technology to mathematics is significantly overstated in the paper under review and has been wildly overstated in some of the accounts in the popular science press. In the knot theory result, the role of DL was small, and a conventional statistical analysis would probably have sufficed. In the representation theory result, the role of DL is much larger; however, it is not very different in kind from…",
+   "published": "2021-12-08",
+   "authors": [
+    "Ernest Davis"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "U-DAVI: Uncertainty-Aware Diffusion-Prior-Based Amortized Variational Inference for Image Reconstruction",
+   "url": "https://arxiv.org/abs/2602.11704",
+   "summary": "Ill-posed imaging inverse problems remain challenging due to the ambiguity in mapping degraded observations to clean images. Diffusion-based generative priors have recently shown promise, but typically rely on computationally intensive iterative sampling or per-instance optimization. Amortized variational inference frameworks address this inefficiency by learning a direct mapping from measurements to posteriors, enabling fast posterior sampling without requiring the optimization of a new posterior for every new set of measurements. However, they still struggle to reconstruct fine details and complex textures. To address this, we extend the amortized framework by injecting spatially adaptive…",
+   "published": "2026-02-12",
+   "authors": [
+    "Ayush Varshney",
+    "Katherine L. Bouman",
+    "Berthy T. Feng"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "DDD17: End-To-End DAVIS Driving Dataset",
+   "url": "https://arxiv.org/abs/1711.01458",
+   "summary": "Event cameras, such as dynamic vision sensors (DVS), and dynamic and active-pixel vision sensors (DAVIS) can supplement other autonomous driving sensors by providing a concurrent stream of standard active pixel sensor (APS) images and DVS temporal contrast events. The APS stream is a sequence of standard grayscale global-shutter image sensor frames. The DVS events represent brightness changes occurring at a particular moment, with a jitter of about a millisecond under most lighting conditions. They have a dynamic range of >120 dB and effective frame rates >1 kHz at data rates comparable to 30 fps (frames/second) image sensors. To overcome some of the limitations of current image acquisition…",
+   "published": "2017-11-04",
+   "authors": [
+    "Jonathan Binas",
+    "Daniel Neil",
+    "Shih-Chii Liu",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: DAVI",
+   "url": "https://en.wikipedia.org/wiki/DAVI"
+  },
+  {
+   "title": "Deep Learning and Mathematical Intuition: A Review of (Davies et al. 2021)",
+   "url": "https://arxiv.org/abs/2112.04324"
+  },
+  {
+   "title": "U-DAVI: Uncertainty-Aware Diffusion-Prior-Based Amortized Variational Inference for Image Reconstruction",
+   "url": "https://arxiv.org/abs/2602.11704"
+  },
+  {
+   "title": "DDD17: End-To-End DAVIS Driving Dataset",
+   "url": "https://arxiv.org/abs/1711.01458"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"DAVI\" (revision 1376268895), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/DAVI",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
