@@ -1,0 +1,94 @@
+{
+ "id": "evolutionary-robotics",
+ "title": "Evolutionary robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T10:12:22+00:00",
+ "tldr": "Evolutionary robotics is an embodied approach to Artificial Intelligence (AI) in which robots are automatically designed using Darwinian principles of natural selection. The design of a robot, or a subsystem of a robot such as a neural controller, is optimized against a behavioral goal (e.g. run as fast as possible).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Usually, designs are evaluated in simulations as fabricating thousands or millions of designs and testing them in the real world is prohibitively expensive in terms of time, money, and safety. An evolutionary robotics experiment starts with a population of randomly generated robot designs. The worst performing designs are discarded and replaced with mutations and/or combinations of the better designs. This evolutionary algorithm continues until a prespecified amount of time elapses or some target performance metric is surpassed. Evolutionary robotics methods are particularly useful for engineering machines that must operate in environments in which humans have limited intuition (nanoscale, space, etc.).",
+ "history": "In the early 1990s, two separate European groups demonstrated different approaches to the evolution of robot control systems. Dario Floreano and Francesco Mondada at EPFL evolved controllers for the Khepera robot. Adrian Thompson, Nick Jakobi, Dave Cliff, Inman Harvey, and Phil Husbands evolved controllers for a Gantry robot at the University of Sussex. However the body of these robots was presupposed before evolution.\n\nThe first simulations of evolved robots were reported by Karl Sims and Jeffrey Ventrella of the MIT Media Lab, also in the early 1990s. However these so-called virtual creatures never left their simulated worlds. The first evolved robots to be built in reality were 3D-printed by Hod Lipson and Jordan Pollack at Brandeis University at the turn of the 21st century.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Evolutionary robotics?",
+   "back": "Evolutionary robotics is an embodied approach to Artificial Intelligence (AI) in which robots are automatically designed using Darwinian principles of natural selection. The design of a robot, or a subsystem of a robot such as a neural controller, is optimized against a behavioral goal (e.g. run as fast as possible)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Accessible Survey of Evolutionary Robotics and Potential Future Research Directions",
+   "url": "https://arxiv.org/abs/2210.11704",
+   "summary": "This paper reviews various Evolutionary Approaches applied to the domain of Evolutionary Robotics with the intention of resolving difficult problems in the areas of robotic design and control. Evolutionary Robotics is a fast-growing field that has attracted substantial research attention in recent years. The paper thus collates recent findings along with some anticipated applications. The reviewed literature is organized systematically to give a categorical overview of recent developments and is presented in tabulated form for quick reference. We discuss the outstanding potentialities and challenges that exist in robotics from an ER perspective, with the belief that these will be have the…",
+   "published": "2022-10-21",
+   "authors": [
+    "Hari Mohan Pandey"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Behaviour Trees for Evolutionary Robotics",
+   "url": "https://arxiv.org/abs/1411.7267",
+   "summary": "Evolutionary Robotics allows robots with limited sensors and processing to tackle complex tasks by means of sensory-motor coordination. In this paper we show the first application of the Behaviour Tree framework to a real robotic platform using the Evolutionary Robotics methodology. This framework is used to improve the intelligibility of the emergent robotic behaviour as compared to the traditional Neural Network formulation. As a result, the behaviour is easier to comprehend and manually adapt when crossing the reality gap from simulation to reality. This functionality is shown by performing real-world flight tests with the 20-gram DelFly Explorer flapping wing Micro Air Vehicle equipped…",
+   "published": "2014-11-26",
+   "authors": [
+    "Kirk Y. W. Scheper",
+    "Sjoerd Tijmons",
+    "Coen C. de Visser",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Challenges and Opportunities of Evolutionary Robotics",
+   "url": "https://arxiv.org/abs/0706.0457",
+   "summary": "Robotic hardware designs are becoming more complex as the variety and number of on-board sensors increase and as greater computational power is provided in ever-smaller packages on-board robots. These advances in hardware, however, do not automatically translate into better software for controlling complex robots. Evolutionary techniques hold the potential to solve many difficult problems in robotics which defy simple conventional approaches, but present many challenges as well. Numerous disciplines including artificial life, cognitive science and neural networks, rule-based systems, behavior-based control, genetic algorithms and other forms of evolutionary computation have contributed to…",
+   "published": "2007-06-04",
+   "authors": [
+    "D. A. Sofge",
+    "M. A. Potter",
+    "M. D. Bugajska",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Evolutionary robotics",
+   "url": "https://en.wikipedia.org/wiki/Evolutionary_robotics"
+  },
+  {
+   "title": "Accessible Survey of Evolutionary Robotics and Potential Future Research Directions",
+   "url": "https://arxiv.org/abs/2210.11704"
+  },
+  {
+   "title": "Behaviour Trees for Evolutionary Robotics",
+   "url": "https://arxiv.org/abs/1411.7267"
+  },
+  {
+   "title": "Challenges and Opportunities of Evolutionary Robotics",
+   "url": "https://arxiv.org/abs/0706.0457"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Evolutionary robotics\" (revision 1376402974), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Evolutionary_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

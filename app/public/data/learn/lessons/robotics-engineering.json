@@ -1,0 +1,76 @@
+{
+ "id": "robotics-engineering",
+ "title": "Robotics engineering",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T10:05:15+00:00",
+ "tldr": "Robotics engineering is a branch of engineering that focuses on the conception, design, manufacturing, and operation of robots. It involves a multidisciplinary approach, drawing primarily from mechanical, electrical, software, and artificial intelligence (AI) engineering.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Robotics engineers are tasked with designing these robots to function reliably and safely in real-world scenarios, which often require addressing complex mechanical movements, real-time control, and adaptive decision-making through software and AI.\n\n### Fundamental disciplines\n\nRobotics engineering combines several technical disciplines, all of which contribute to the performance, autonomy, and robustness of a robot.\n\nMechanical engineering and kinematics. Mechanical engineering is responsible for the physical construction and movement of robots. This involves designing the robot's structure, joints, and actuators, as well as analyzing its kinematics and dynamics.\n\nKinematics. Kinematic models are essential for controlling the movements of robots. Robotics engineers use forward kinematics to calculate the positions and orientations of a robot's end-effector, given specific joint angles, and inverse kinematics to determine the joint movements necessary for a desired end-effector position. These calculations allow for precise control over tasks such as object manipulation or locomotion.\n\n### Key tools and technologies\n\nRobotics engineers leverage a wide array of software tools and technologies to design, test, and refine robotic systems.\n\nSimulation software. Before physical prototypes are created, robotics engineers use advanced simulation software to model and predict the behavior of robotic systems in virtual environments. MATLAB and Simulink are standard tools for simulating both the kinematics (motion) and dynamics (forces) of robots. These platforms allow engineers to develop control algorithms, run system-level tests, and assess performance under various conditions without needing physical hardware. ROS (Robot Operating System) is another key framework, facilitating the simulation of robot behaviors in different environments.\n\nCAD and 3D modeling.\n\n### Challenges\n\nThe complexity of robotics engineering presents ongoing challenges.\n\nRobustness and fault tolerance. Designing robots that can reliably operate in unpredictable environments is a key engineering challenge. Engineers must create systems that can detect and recover from hardware malfunctions, sensor failures, or software errors. This is important in mission-critical applications such as space exploration or medical robotics.\n\nSafety in human-robot interaction. Ensuring safety in human-robot interaction is a significant challenge in the field of robotics engineering. In addition to technical aspects, such as the development of sensitive control systems and force-limited actuators, engineers must address the ethical and legal implications of these interactions.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotics engineering?",
+   "back": "Robotics engineering is a branch of engineering that focuses on the conception, design, manufacturing, and operation of robots. It involves a multidisciplinary approach, drawing primarily from mechanical, electrical, software, and artificial intelligence (AI) engineering."
+  }
+ ],
+ "figure": {
+  "file": "CNCRobot.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/CNCRobot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CNCRobot.jpg",
+  "description": "CNCRobot",
+  "author": "Cncsupport",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Four-Tier Communication Architecture and Sim-to-Real Validation of a Graphical Open-Source Platform for Robotic Engineering Education",
+   "url": "https://arxiv.org/abs/2606.00550",
+   "summary": "The persistent challenge in scaling authentic manipulator education within university laboratories is a structural dichotomy: commercial digital twins are often cost-prohibitive and rigidly scripted, whereas open-source robotics middleware (ROS) imposes steep technical and syntax barriers for novices. To resolve this logistical and educational friction, this paper proposes a scalable four-tier communication architecture tailored for sustainable robotic curricula. Rather than focusing on software application design, our study examines the underlying data exchange mechanisms required to bridge visual conceptual environments with physical robotic endpoints, utilizing the Graphical Open-Source…",
+   "published": "2026-05-30",
+   "authors": [
+    "Thien Tran",
+    "Khang Duong",
+    "Minh Tran",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotics engineering",
+   "url": "https://en.wikipedia.org/wiki/Robotics_engineering"
+  },
+  {
+   "title": "Wikimedia Commons: CNCRobot.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:CNCRobot.jpg"
+  },
+  {
+   "title": "A Four-Tier Communication Architecture and Sim-to-Real Validation of a Graphical Open-Source Platform for Robotic Engineering Education",
+   "url": "https://arxiv.org/abs/2606.00550"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotics engineering\" (revision 1390248806), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotics_engineering",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

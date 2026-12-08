@@ -1,0 +1,95 @@
+{
+ "id": "variational-quantum-eigensolver",
+ "title": "Variational quantum eigensolver",
+ "field": "quantum",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T10:11:39+00:00",
+ "tldr": "In quantum computing, the variational quantum eigensolver (VQE) is a quantum algorithm for quantum chemistry, quantum simulations and optimization problems. It is a hybrid algorithm that uses both classical computers and quantum computers to find the ground state of a given physical system.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Given a guess or ansatz, the quantum processor calculates the expectation value of the system with respect to an observable, often the Hamiltonian, and a classical optimizer is used to improve the guess. The algorithm is based on the variational method of quantum mechanics. It was originally proposed in 2014, with corresponding authors Alberto Peruzzo, Alán Aspuru-Guzik and Jeremy O'Brien. The algorithm has also found applications in quantum machine learning and has been further substantiated by general hybrid algorithms between quantum and classical computers. It is an example of a noisy intermediate-scale quantum (NISQ) algorithm.\n\n### Description\n\nPauli encoding. The objective of the VQE is to find a set of quantum operations that prepares the lowest energy state (or minimum) of a close approximation to some target quantity or observable. While the only strict requirement for the representation of an observable is its efficiency in estimating its expectation values, it is often more straightforward if the operator has a compact or simple expression in terms of Pauli operators or tensor products of Pauli operators.\n\nFor a fermionic system, it is often most convenient to qubitize: that is to write the many-body Hamiltonian of the system using second quantization, and then use a mapping to write the creation-annihilation operators in terms of Pauli operators.\n\n### Formulation\n\nFor a given Hamiltonian (H) and a state vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> if we can vary <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> arbitrarily then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo>min</mo><mrow><mrow><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mrow></mrow></munder><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>H</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> will be the ground state energy and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi mathvariant=\"normal\">argmin</mi><mrow><mrow><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mrow></mrow></msub><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>H</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> would be a ground state (assuming no degeneracy). But the above minimization problem over all possible states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, where state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> dimensional, is impractical. Thus to restrict the search space to a more practical size (e.g. poly(n)), we need to restrict the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> to only a subset of possible n-qubit states which is based on conventional physics, chemistry and quantum mechanics knowledge.\n\nAlgorithm. The adjoining figure illustrates the high level steps in the VQE algorithm.\n\n### Advantages and disadvantages\n\n- The VQE circuit does not require many gates compared with quantum phase estimation algorithm (QPE), it is more robust to errors and lends itself well to error mitigation strategies.\n- It is a heuristic method and thus does not guarantee convergence to the ground state value. The method is highly influenced by the choice of ansatz circuit and the optimization methods.\n- Number of measurements required to conclude the value of ground state is higher compared to the QPE and scales approximately with the number of terms in the Hamiltonian.\n- VQE can run on NISQ hardware.\n- VQE is highly versatile, as problems (apart from chemistry) can be expressed as Hamiltonians.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In chemistry. As of 2022, the variational quantum eigensolver can only simulate small molecules like the helium hydride ion or the beryllium hydride molecule. Larger molecules can be simulated by taking into account symmetry considerations. In 2020, a 12-qubit simulation of a hydrogen chain (H12) was demonstrated using Google's Sycamore quantum processor.",
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Quantum algorithm",
+  "BHT algorithm",
+  "Bernstein–Vazirani algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Variational quantum eigensolver?",
+   "back": "In quantum computing, the variational quantum eigensolver (VQE) is a quantum algorithm for quantum chemistry, quantum simulations and optimization problems. It is a hybrid algorithm that uses both classical computers and quantum computers to find the ground state of a given physical system."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Introduction to Variational Quantum Eigensolver Applied to Chemistry",
+   "url": "https://arxiv.org/abs/2505.04768",
+   "summary": "Quantum mechanics has introduced a new theoretical framework for the study of molecules, enabling the prediction of properties and dynamics through the solution of the Schrödinger equation applied to these systems. However, solving this equation is computationally expensive, which has led to the development of various mathematical frameworks and computational methods designed to balance the available resources with the desired level of accuracy. In particular, quantum computers have emerged as a promising technology with the potential to address these problems more efficiently in the coming decades, whether through reductions in memory, time, and energy consumption, $\\textit{i. e.}$,…",
+   "published": "2025-05-07",
+   "authors": [
+    "Matheus da S. Fonseca",
+    "Caio M. Porto",
+    "Nicolás A. C. Carpio",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The Variational Quantum Eigensolver: a review of methods and best practices",
+   "url": "https://arxiv.org/abs/2111.05176",
+   "summary": "The variational quantum eigensolver (or VQE) uses the variational principle to compute the ground state energy of a Hamiltonian, a problem that is central to quantum chemistry and condensed matter physics. Conventional computing methods are constrained in their accuracy due to the computational limits. The VQE may be used to model complex wavefunctions in polynomial time, making it one of the most promising near-term applications for quantum computing. Finding a path to navigate the relevant literature has rapidly become an overwhelming task, with many methods promising to improve different parts of the algorithm. Despite strong theoretical underpinnings suggesting excellent scaling of…",
+   "published": "2021-11-09",
+   "authors": [
+    "Jules Tilly",
+    "Hongxiang Chen",
+    "Shuxiang Cao",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quasiparticle Variational Quantum Eigensolver",
+   "url": "https://arxiv.org/abs/2511.16721",
+   "summary": "We propose a momentum-space based variational quantum eigensolver (VQE) framework for simulating quasiparticle excitations in interacting quantum many-body systems on near-term quantum devices. Leveraging translational invariance and other symmetries of the Hamiltonian, we reconstruct the momentum-resolved quasiparticle excitation spectrum through targeted simulation of low-lying excited states using VQE. We construct a translationally symmetric variational ansatz designed to evolve a free-fermion particle-hole excited state with definite momentum $q$ to an excited state of the interacting system at the same momentum, employing a fermionic fast Fourier transform (FFFT) circuit coupled to a…",
+   "published": "2025-11-20",
+   "authors": [
+    "Saavanth Velury",
+    "Yuxuan Wang"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Variational quantum eigensolver",
+   "url": "https://en.wikipedia.org/wiki/Variational_quantum_eigensolver"
+  },
+  {
+   "title": "An Introduction to Variational Quantum Eigensolver Applied to Chemistry",
+   "url": "https://arxiv.org/abs/2505.04768"
+  },
+  {
+   "title": "The Variational Quantum Eigensolver: a review of methods and best practices",
+   "url": "https://arxiv.org/abs/2111.05176"
+  },
+  {
+   "title": "Quasiparticle Variational Quantum Eigensolver",
+   "url": "https://arxiv.org/abs/2511.16721"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Variational quantum eigensolver\" (revision 1384620756), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Variational_quantum_eigensolver",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

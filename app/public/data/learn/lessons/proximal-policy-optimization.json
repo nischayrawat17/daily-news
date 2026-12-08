@@ -1,0 +1,96 @@
+{
+ "id": "proximal-policy-optimization",
+ "title": "Proximal policy optimization",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T10:14:34+00:00",
+ "tldr": "Proximal policy optimization (PPO) is a reinforcement learning (RL) algorithm for training an intelligent agent. Specifically, it is a policy gradient method, often used for deep RL when the policy network is very large.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### TRPO\n\nTRPO, the predecessor of PPO, is an on-policy algorithm. It can be used for environments with either discrete or continuous action spaces.\n\nThe pseudocode is as follows:\n\n- Input: initial policy parameters <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>θ</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>, initial value function parameters <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>ϕ</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>\n\n- Hyperparameters: KL-divergence limit <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>δ</mi></mstyle></mrow></math>, backtracking coefficient <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math>, maximum number of backtracking steps <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>K</mi></mstyle></mrow></math>\n\n- for <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mo stretchy=\"false\">…</mo></mstyle></mrow></math> do\n\n- Collect set of trajectories <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><msub><mi>τ</mi><mrow><mi>i</mi></mrow></msub><mo>}</mo></mrow></mstyle></mrow></math> by running policy <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>π</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>π</mi><mrow><mo>(</mo><msub><mi>θ</mi><mrow><mi>k</mi></mrow></msub><mo>)</mo></mrow></mstyle></mrow></math> in the environment.\n- Compute rewards-to-go <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mover><mi>R</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>.\n- Compute advantage estimates, <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> (using any method of advantage estimation) based on the current value function <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>V</mi><mrow><msub><mi>ϕ</mi><mrow><mi>k</mi></mrow></msub></mrow></msub></mstyle></mrow></math>.\n- Estimate policy gradient as<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>g</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mrow><mo stretchy=\"true\" symmetric=\"true\"></mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mo>|</mo><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub><mo>|</mo></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>τ</mi><mo stretchy=\"false\">∈</mo><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>t</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi>T</mi></mrow></munderover><msub><mi mathvariant=\"normal\">∇</mi><mrow><mi>θ</mi></mrow></msub><mi>log</mi><mo>⁡</mo><msub><mi>π</mi><mrow><mi>θ</mi></mrow></msub><mrow><mo>(</mo><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∣</mo><msub><mi>s</mi><mrow><mi>t</mi></mrow></msub><mo>)</mo></mrow><mo>|</mo></mrow><mrow><msub><mi>θ</mi><mrow><mi>k</mi></mrow></msub></mrow></msub><msub><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>\n- Use the conjugate gradient algorithm to compute<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">≈</mo><msubsup><mover><mi>H</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>k</mi></mrow><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msubsup><msub><mover><mi>g</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math>where <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mover><mi>H</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math> is the Hessian of the sample average KL-divergence.\n\n### PPO\n\nThe pseudocode is as follows:\n\n- Input: initial policy parameters <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>θ</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>, initial value function parameters <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>ϕ</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>\n- for <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo>,</mo><mo stretchy=\"false\">…</mo></mstyle></mrow></math> do\n\n- Collect set of trajectories <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><msub><mi>τ</mi><mrow><mi>i</mi></mrow></msub><mo>}</mo></mrow></mstyle></mrow></math> by running policy <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>π</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>π</mi><mrow><mo>(</mo><msub><mi>θ</mi><mrow><mi>k</mi></mrow></msub><mo>)</mo></mrow></mstyle></mrow></math> in the environment.\n- Compute rewards-to-go <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mover><mi>R</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>.\n- Compute advantage estimates, <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> (using any method of advantage estimation) based on the current value function <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>V</mi><mrow><msub><mi>ϕ</mi><mrow><mi>k</mi></mrow></msub></mrow></msub></mstyle></mrow></math>.\n- Update the policy by maximizing the PPO-Clip objective:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>θ</mi><mrow><mrow><mi>k</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mi>arg</mi><mo>⁡</mo><munder><mo>max</mo><mrow><mi>θ</mi></mrow></munder><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mrow><mo>|</mo><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub><mo>|</mo></mrow><mi>T</mi></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>τ</mi><mo stretchy=\"false\">∈</mo><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>t</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi>T</mi></mrow></munderover><mo>min</mo><mo>⁡</mo><mrow><mo>(</mo><mrow><mfrac><mrow><mrow><msub><mi>π</mi><mrow><mi>θ</mi></mrow></msub><mrow><mo>(</mo><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∣</mo><msub><mi>s</mi><mrow><mi>t</mi></mrow></msub><mo>)</mo></mrow></mrow></mrow><mrow><mrow><msub><mi>π</mi><mrow><msub><mi>θ</mi><mrow><mi>k</mi></mrow></msub></mrow></msub><mrow><mo>(</mo><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∣</mo><msub><mi>s</mi><mrow><mi>t</mi></mrow></msub><mo>)</mo></mrow></mrow></mrow></mfrac></mrow><msup><mi>A</mi><mrow><msub><mi>π</mi><mrow><msub><mi>θ</mi><mrow><mi>k</mi></mrow></msub></mrow></msub></mrow></msup><mrow><mo>(</mo><msub><mi>s</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo>)</mo></mrow><mo>,</mo><mspace width=\"1em\"></mspace><mi>g</mi><mrow><mo>(</mo><mi>ϵ</mi><mo>,</mo><msup><mi>A</mi><mrow><msub><mi>π</mi><mrow><msub><mi>θ</mi><mrow><mi>k</mi></mrow></msub></mrow></msub></mrow></msup><mrow><mo>(</mo><msub><mi>s</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo>)</mo></mrow><mo>)</mo></mrow><mo>)</mo></mrow></mstyle></mrow></math>typically via stochastic gradient ascent with Adam.\n- Fit value function by regression on mean-squared error:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϕ</mi><mrow><mrow><mi>k</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mi>arg</mi><mo>⁡</mo><munder><mo>min</mo><mrow><mi>ϕ</mi></mrow></munder><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mrow><mo>|</mo><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub><mo>|</mo></mrow><mi>T</mi></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>τ</mi><mo stretchy=\"false\">∈</mo><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>k</mi></mrow></msub></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>t</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi>T</mi></mrow></munderover><msup><mrow><mo>(</mo><msub><mi>V</mi><mrow><mi>ϕ</mi></mrow></msub><mrow><mo>(</mo><msub><mi>s</mi><mrow><mi>t</mi></mrow></msub><mo>)</mo></mrow><mo stretchy=\"false\">−</mo><msub><mover><mi>R</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub><mo>)</mo></mrow><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>typically via some gradient descent algorithm.\n\n### Advantages\n\nSimplicity. PPO approximates what TRPO does, with considerably less computation. It uses first-order optimization (the clip function) to constrain the policy update, while TRPO uses KL divergence constraints (second-order optimization). Compared to TRPO, the PPO method is relatively easy to implement and requires less computational resource and time. Therefore, it is cheaper and more efficient to use PPO in large-scale problems.\n\nStability. While other RL algorithms require hyperparameter tuning, PPO comparatively does not require as much (0.2 for epsilon can be used in most cases). Also, PPO does not require sophisticated optimization techniques. It can be easily practiced with standard deep learning frameworks and generalized to a broad range of tasks.\n\nSample efficiency.",
+ "history": "The predecessor to PPO, Trust Region Policy Optimization (TRPO), was published in 2015. It addressed the instability issue of another algorithm, the Deep Q-Network (DQN), by using the trust region method to limit the KL divergence between the old and new policies. However, TRPO uses the Hessian matrix (a matrix of second derivatives) to enforce the trust region, but the Hessian is inefficient for large-scale problems.\n\nPPO was published in 2017. It was essentially an approximation of TRPO that does not require computing the Hessian. The KL divergence constraint was approximated by simply clipping the policy gradient.\n\nSince 2018, PPO was the default RL algorithm at OpenAI. PPO has been applied to many areas, such as controlling a robotic arm, beating professional players at Dota 2 (OpenAI Five), and playing Atari games.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Deep reinforcement learning",
+  "Multi-agent reinforcement learning",
+  "Reinforcement learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Proximal policy optimization?",
+   "back": "Proximal policy optimization (PPO) is a reinforcement learning (RL) algorithm for training an intelligent agent. Specifically, it is a policy gradient method, often used for deep RL when the policy network is very large."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Truly Proximal Policy Optimization",
+   "url": "https://arxiv.org/abs/1903.07940",
+   "summary": "Proximal policy optimization (PPO) is one of the most successful deep reinforcement-learning methods, achieving state-of-the-art performance across a wide range of challenging tasks. However, its optimization behavior is still far from being fully understood. In this paper, we show that PPO could neither strictly restrict the likelihood ratio as it attempts to do nor enforce a well-defined trust region constraint, which means that it may still suffer from the risk of performance instability. To address this issue, we present an enhanced PPO method, named Truly PPO. Two critical improvements are made in our method: 1) it adopts a new clipping function to support a rollback behavior to…",
+   "published": "2019-03-19",
+   "authors": [
+    "Yuhui Wang",
+    "Hao He",
+    "Chao Wen",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Riemannian Proximal Policy Optimization",
+   "url": "https://arxiv.org/abs/2005.09195",
+   "summary": "In this paper, We propose a general Riemannian proximal optimization algorithm with guaranteed convergence to solve Markov decision process (MDP) problems. To model policy functions in MDP, we employ Gaussian mixture model (GMM) and formulate it as a nonconvex optimization problem in the Riemannian space of positive semidefinite matrices. For two given policy functions, we also provide its lower bound on policy improvement by using bounds derived from the Wasserstein distance of GMMs. Preliminary experiments show the efficacy of our proposed Riemannian proximal policy optimization algorithm.",
+   "published": "2020-05-19",
+   "authors": [
+    "Shijun Wang",
+    "Baocheng Zhu",
+    "Chen Li",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimistic Proximal Policy Optimization",
+   "url": "https://arxiv.org/abs/1906.11075",
+   "summary": "Reinforcement Learning, a machine learning framework for training an autonomous agent based on rewards, has shown outstanding results in various domains. However, it is known that learning a good policy is difficult in a domain where rewards are rare. We propose a method, optimistic proximal policy optimization (OPPO) to alleviate this difficulty. OPPO considers the uncertainty of the estimated total return and optimistically evaluates the policy based on that amount. We show that OPPO outperforms the existing methods in a tabular task.",
+   "published": "2019-06-25",
+   "authors": [
+    "Takahisa Imagawa",
+    "Takuya Hiraoka",
+    "Yoshimasa Tsuruoka"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Proximal policy optimization",
+   "url": "https://en.wikipedia.org/wiki/Proximal_policy_optimization"
+  },
+  {
+   "title": "Truly Proximal Policy Optimization",
+   "url": "https://arxiv.org/abs/1903.07940"
+  },
+  {
+   "title": "Riemannian Proximal Policy Optimization",
+   "url": "https://arxiv.org/abs/2005.09195"
+  },
+  {
+   "title": "Optimistic Proximal Policy Optimization",
+   "url": "https://arxiv.org/abs/1906.11075"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Proximal policy optimization\" (revision 1383689426), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Proximal_policy_optimization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
