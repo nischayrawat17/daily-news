@@ -1,0 +1,94 @@
+{
+ "id": "human-robot-interaction",
+ "title": "Human–robot interaction",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T23:14:14+00:00",
+ "tldr": "Human–robot interaction (HRI) is the study of interactions between humans and robots. Human–robot interaction is a multidisciplinary field with contributions from human–computer interaction, artificial intelligence, robotics, natural language processing, design, psychology and philosophy.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A subfield known as physical human–robot interaction (pHRI) has tended to focus on device design to enable people to safely interact with robotic systems.\n\n### Goals\n\nRobots are artificial agents with capacities of perception and action in the physical world often referred by researchers as workspace. Their use has been generalized in factories but nowadays they tend to be found in the most technologically advanced societies in such critical domains as search and rescue, military battle, mine and bomb detection, scientific exploration, law enforcement, entertainment and hospital care.\n\nThese new domains of applications imply a closer interaction with the user, sharing the workspace but also goals in terms of task achievement.\n\n### General HRI research\n\nHRI research spans a wide range of fields, some general to the nature of HRI.\n\nMethods for perceiving humans. Methods for perceiving humans in the environment are based on sensor information. Research on sensing components and software led by Microsoft provide useful results for extracting the human kinematics (see Kinect). An example of older technique is to use colour information for example the fact that for light skinned people the hands are lighter than the clothes worn. In any case a human modelled a priori can then be fitted to the sensor data. The robot builds or has (depending on the level of autonomy the robot has) a 3D mapping of its surroundings to which is assigned the humans locations.\n\nMost methods intend to build a 3D model through vision of the environment.\n\n### External resources\n\n- \"Human interaction with the robot J2B2\". *hakenberg.de*. Algorithms, graphics, and video material.\n- Hottelet, Ulrich (June 2009). \"Albert is not happy – How robots learn to live with people\". *African Times*. Archived from the original on 2012-01-12.",
+ "history": "Human–robot interaction has been a topic of both science fiction and academic speculation even before any robots existed. Because much of active HRI development depends on natural language processing, many aspects of HRI are continuations of human communications, a field of research which is much older than robotics.\n\nThe origin of HRI as a discrete problem was stated by 20th-century author Isaac Asimov in 1941, in his novel *I, Robot*. Asimov coined Three Laws of Robotics, namely:\n\n- A robot may not injure a human being or, through inaction, allow a human being to come to harm.\n- A robot must obey the orders given it by human beings except where such orders would conflict with the First Law.\n- A robot must protect its own existence as long as such protection does not conflict with the First or Second Laws.",
+ "researcher_talk": null,
+ "real_world": "The application areas of human–robot interaction include robotic technologies that are used by humans for industry, medicine, and companionship, among other purposes.\n\nIndustrial robots. Industrial robots have been implemented to collaborate with humans to perform industrial manufacturing tasks. While humans have the flexibility and the intelligence to consider different approaches to solve the problem, choose the best option among all choices, and then command robots to perform assigned tasks, robots are able to be more precise and more consistent in performing repetitive and dangerous work. Together, the collaboration of industrial robots and humans demonstrates that robots have the capabilities to ensure efficiency of manufacturing and assembling.",
+ "connections": [
+  "Robot",
+  "Artificial intelligence",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Human–robot interaction?",
+   "back": "Human–robot interaction (HRI) is the study of interactions between humans and robots. Human–robot interaction is a multidisciplinary field with contributions from human–computer interaction, artificial intelligence, robotics, natural language processing, design, psychology and philosophy."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review",
+   "url": "https://arxiv.org/abs/2307.15363",
+   "summary": "Robotic vision for human-robot interaction and collaboration is a critical process for robots to collect and interpret detailed information related to human actions, goals, and preferences, enabling robots to provide more useful services to people. This survey and systematic review presents a comprehensive analysis on robotic vision in human-robot interaction and collaboration over the last 10 years. From a detailed search of 3850 articles, systematic extraction and evaluation was used to identify and explore 310 papers in depth. These papers described robots with some level of autonomy using robotic vision for locomotion, manipulation and/or visual communication to collaborate or interact…",
+   "published": "2023-07-28",
+   "authors": [
+    "Nicole Robinson",
+    "Brendan Tidd",
+    "Dylan Campbell",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Review on Trust in Human-Robot Interaction",
+   "url": "https://arxiv.org/abs/2105.10045",
+   "summary": "Due to agile developments in the field of robotics and human-robot interaction, prospective robotic agents are intended to play the role of teammates and partner with humans to perform operations, rather than tools that are replacing humans helping humans in a specific task. this notion of partnering with robots raises new challenges for human-robot interaction (HRI), which gives rise to a new field of research in HRI, namely human-robot trust. Where humans and robots are working as partners, the performance of the work can be diminished if humans do not trust robots appropriately. Considering the impact of human-robot trust observed in different HRI fields, many researchers have…",
+   "published": "2021-05-20",
+   "authors": [
+    "Zahra Rezaei Khavas"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Review of Personality in Human Robot Interactions",
+   "url": "https://arxiv.org/abs/2001.11777",
+   "summary": "Personality has been identified as a vital factor in understanding the quality of human robot interactions. Despite this the research in this area remains fragmented and lacks a coherent framework. This makes it difficult to understand what we know and identify what we do not. As a result our knowledge of personality in human robot interactions has not kept pace with the deployment of robots in organizations or in our broader society. To address this shortcoming, this paper reviews 83 articles and 84 separate studies to assess the current state of human robot personality research. This review: (1) highlights major thematic research areas, (2) identifies gaps in the literature, (3) derives…",
+   "published": "2020-01-31",
+   "authors": [
+    "Lionel P. Robert",
+    "Rasha Alahmad",
+    "Connor Esterwood",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Human–robot interaction",
+   "url": "https://en.wikipedia.org/wiki/Human%E2%80%93robot_interaction"
+  },
+  {
+   "title": "Robotic Vision for Human-Robot Interaction and Collaboration: A Survey and Systematic Review",
+   "url": "https://arxiv.org/abs/2307.15363"
+  },
+  {
+   "title": "A Review on Trust in Human-Robot Interaction",
+   "url": "https://arxiv.org/abs/2105.10045"
+  },
+  {
+   "title": "A Review of Personality in Human Robot Interactions",
+   "url": "https://arxiv.org/abs/2001.11777"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Human–robot interaction\" (revision 1387562381), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Human%E2%80%93robot_interaction",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "elliptic-curve-digital-signature-algorithm",
+ "title": "Elliptic Curve Digital Signature Algorithm",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-08T23:14:00+00:00",
+ "tldr": "In cryptography, the Elliptic Curve Digital Signature Algorithm (ECDSA) offers a variant of the Digital Signature Algorithm (DSA) which uses elliptic-curve cryptography.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Key and signature sizes\n\nAs with elliptic-curve cryptography in general, the bit size of the private key believed to be needed for ECDSA is about twice the size of the security level, in bits. For example, at a security level of 80 bits—meaning an attacker requires a minimum of about <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mn>80</mn></mrow></msup></mstyle></mrow></math> operations to find the private key—the size of an ECDSA private key would be 160 bits. On the other hand, the signature size is the same for both DSA and ECDSA: approximately <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>4</mn><mi>t</mi></mstyle></mrow></math> bits, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> is the exponent in the formula <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mi>t</mi></mrow></msup></mstyle></mrow></math>, that is, about 320 bits for a security level of 80 bits, which is equivalent to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mn>80</mn></mrow></msup></mstyle></mrow></math> operations.\n\n### Signature generation algorithm\n\nSuppose Alice wants to send a signed message to Bob. Initially, they must agree on the curve parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mtext>CURVE</mtext><mo>,</mo><mi>G</mi><mo>,</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. In addition to the field and equation of the curve, we need <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>, a base point of prime order on the curve; <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> is the additive order of the point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>.\n\nThe order <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> of the base point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> must be prime. Indeed, we assume that every nonzero element of the ring <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mi>n</mi><mrow><mi>ℤ</mi></mrow></mstyle></mrow></math> is invertible, so that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mi>n</mi><mrow><mi>ℤ</mi></mrow></mstyle></mrow></math> must be a field. It implies that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> must be prime (cf. Bézout's identity).\n\nAlice creates a key pair, consisting of a private key integer <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>d</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math>, randomly selected in the interval <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>; and a public key curve point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>Q</mi><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>d</mi><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">×</mo><mi>G</mi></mstyle></mrow></math>. We use <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">×</mo></mstyle></mrow></math> to denote elliptic curve point multiplication by a scalar.\n\nFor Alice to sign a message <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math>, she follows these steps:\n\n- Calculate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>e</mi><mo stretchy=\"false\">=</mo><mtext>HASH</mtext><mo stretchy=\"false\">(</mo><mi>m</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Signature verification algorithm\n\nFor Bob to authenticate Alice's signature <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo>,</mo><mi>s</mi></mstyle></mrow></math> on a message <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math>, he must have a copy of her public-key curve point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>Q</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math>. Bob can verify <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>Q</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> is a valid curve point as follows:\n\n- Check that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>Q</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> is not equal to the identity element O, and its coordinates are otherwise valid.\n- Check that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>Q</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> lies on the curve.\n- Check that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><msub><mi>Q</mi><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>O</mi></mstyle></mrow></math>.\n\nAfter that, Bob follows these steps:\n\n- Verify that r and s are integers in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mn>1</mn><mo>,</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>. If not, the signature is invalid.\n- Calculate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>e</mi><mo stretchy=\"false\">=</mo><mtext>HASH</mtext><mo stretchy=\"false\">(</mo><mi>m</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where HASH is the same function used in the signature generation.\n- Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math> be the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> leftmost bits of e.\n- Calculate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>u</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">=</mo><mi>z</mi><msup><mi>s</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mspace width=\"0.167em\"></mspace><mrow><mo lspace=\"0.278em\" rspace=\"0.278em\">mod</mo><mrow><mspace width=\"0.167em\"></mspace></mrow><mrow><mspace width=\"0.167em\"></mspace></mrow></mrow><mi>n</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>u</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo><mi>r</mi><msup><mi>s</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mspace width=\"0.167em\"></mspace><mrow><mo lspace=\"0.278em\" rspace=\"0.278em\">mod</mo><mrow><mspace width=\"0.167em\"></mspace></mrow><mrow><mspace width=\"0.167em\"></mspace></mrow></mrow><mi>n</mi></mstyle></mrow></math>.\n- Calculate the curve point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>u</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">×</mo><mi>G</mi><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">×</mo><msub><mi>Q</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math>. If <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>O</mi></mstyle></mrow></math> then the signature is invalid.\n- The signature is valid if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">≡</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mrow><mspace width=\"0.444em\"></mspace><mo stretchy=\"false\">(</mo><mi>mod</mi><mspace width=\"0.333em\"></mspace><mi>n</mi><mo stretchy=\"false\">)</mo></mrow></mstyle></mrow></math>, invalid otherwise.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Cryptography",
+  "Elliptic-curve cryptography",
+  "Post-quantum cryptography",
+  "Public-key cryptography",
+  "Quantum cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Elliptic Curve Digital Signature Algorithm?",
+   "back": "In cryptography, the Elliptic Curve Digital Signature Algorithm (ECDSA) offers a variant of the Digital Signature Algorithm (DSA) which uses elliptic-curve cryptography."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Secure Multiple Elliptic Curves Digital Signature Algorithm for Blockchain",
+   "url": "https://arxiv.org/abs/1808.02988",
+   "summary": "Most cryptocurrency systems or systems based on blockchain technology are currently using the elliptic curves digital signature algorithm (ECDSA) on the secp256k1 curve, which is susceptible to backdoors implemented by the curve creator (secp256k1). The paper proposes a multiple elliptic curves digi-tal signature algorithm (MECDSA), which allows not only for setting the number of elliptic curves according to practical security requirements, but also for editing the parameters of each elliptic curve. The performance analy-sis proves that the scheme is secure and efficient, and can avoid any back-doors implemented by curve creators. We suggest that the systems based on blockchain should…",
+   "published": "2018-08-09",
+   "authors": [
+    "Wei Bi",
+    "Xiaoyun Jia",
+    "Maolin Zheng"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "X.509 Information Security Certification Based on Post-Quantum Cryptography",
+   "url": "https://arxiv.org/abs/2408.02179",
+   "summary": "In recent years, with the advancement of quantum computing, mainstream asymmetric cryptographic methods in the current Public Key Infrastructure (PKI) systems are gradually being threatened. Therefore, this study explores X.509 security certificates based on Post-Quantum Cryptography (PQC) and discusses implemented solutions. This study compares mainstream asymmetric cryptographic methods (including RSA and Elliptic Curve Digital Signature Algorithm (ECDSA)) with standard PQC methods (including Falcon, Dilithium, SPHINCS+), comparing the efficiency of certificate generation, signature generation, and signature verification. Finally, recommendations for a solution based on PQC for X.509…",
+   "published": "2024-08-05",
+   "authors": [
+    "Abel C. H. Chen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "ECDSA Cracking Methods",
+   "url": "https://arxiv.org/abs/2504.07265",
+   "summary": "The ECDSA (Elliptic Curve Digital Signature Algorithm) is used in many blockchain networks for digital signatures. This includes the Bitcoin and the Ethereum blockchains. While it has good performance levels and as strong current security, it should be handled with care. This care typically relates to the usage of the nonce value which is used to create the signature. This paper outlines the methods that can be used to break ECDSA signatures, including revealed nonces, weak nonce choice, nonce reuse, two keys and shared nonces, and fault attack.",
+   "published": "2025-04-09",
+   "authors": [
+    "William J. Buchanan",
+    "Jamie Gilchrist",
+    "Keir Finlow-Bates"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Elliptic Curve Digital Signature Algorithm",
+   "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm"
+  },
+  {
+   "title": "A Secure Multiple Elliptic Curves Digital Signature Algorithm for Blockchain",
+   "url": "https://arxiv.org/abs/1808.02988"
+  },
+  {
+   "title": "X.509 Information Security Certification Based on Post-Quantum Cryptography",
+   "url": "https://arxiv.org/abs/2408.02179"
+  },
+  {
+   "title": "ECDSA Cracking Methods",
+   "url": "https://arxiv.org/abs/2504.07265"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Elliptic Curve Digital Signature Algorithm\" (revision 1390240304), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Elliptic_Curve_Digital_Signature_Algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "human-robot-collaboration",
+ "title": "Human–robot collaboration",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T23:14:02+00:00",
+ "tldr": "Human-Robot Collaboration is the study of collaborative processes in human and robot agents work together to achieve shared goals. Many new applications for robots require them to work alongside people as capable members of human-robot teams.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These include robots for homes, hospitals, and offices, space exploration and manufacturing. Human-Robot Collaboration (HRC) is an interdisciplinary research area comprising classical robotics, human-computer interaction, artificial intelligence, process design, layout planning, ergonomics, cognitive sciences, and psychology. Industrial applications of human-robot collaboration involve Collaborative Robots, or cobots, that physically interact with humans in a shared workspace to complete tasks such as collaborative manipulation or object handovers.\n\n### Collaborative Activity\n\nCollaboration is defined as a special type of coordinated activity, one in which two or more agents work jointly with each other, together performing a task or carrying out the activities needed to satisfy a shared goal. The process typically involves shared plans, shared norms and mutually beneficial interactions. Although collaboration and cooperation are often used interchangeably, collaboration differs from cooperation as it involves a shared goal and joint action where the success of both parties depend on each other.\n\nFor effective human-robot collaboration, it is imperative that the robot is capable of understanding and interpreting several communication mechanisms similar to the mechanisms involved in human-human interaction.\n\n### Theories Informing Human-Robot Collaboration\n\nHuman-human collaborative activities are studied in depth in order to identify the characteristics that enable humans to successfully work together. These activity models usually aim to understand how people work together in teams, how they form intentions and achieve a joint goal. Theories on collaboration inform human-robot collaboration research to develop efficient and fluent collaborative agents.\n\nBelief Desire Intention Model. The belief-desire-intention (BDI) model is a model of human practical reasoning that was originally developed by Michael Bratman. The approach is used in intelligent agents research to describe and model intelligent agents.\n\n### Approaches to Human-Robot Collaboration\n\nThe approaches to human-robot collaboration include human emulation (HE) and human complementarity (HC) approaches. Although these approaches have differences, there are research efforts to develop a unified approach stemming from potential convergences such as Collaborative Control.\n\nHuman Emulation. The human emulation approach aims to enable computers to act like humans or have human-like abilities in order to collaborate with humans. It focuses on developing formal models of human-human collaboration and applying these models to human-computer collaboration. In this approach, humans are viewed as rational agents who form and execute plans for achieving their goals and infer other people's plans.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Human–robot interaction",
+  "Artificial intelligence",
+  "Autonomous robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Human–robot collaboration?",
+   "back": "Human-Robot Collaboration is the study of collaborative processes in human and robot agents work together to achieve shared goals. Many new applications for robots require them to work alongside people as capable members of human-robot teams."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review of Prospects and Opportunities in Disassembly with Human-Robot Collaboration",
+   "url": "https://arxiv.org/abs/2310.13643",
+   "summary": "Product disassembly plays a crucial role in the recycling, remanufacturing, and reuse of end-of-use (EoU) products. However, the current manual disassembly process is inefficient due to the complexity and variation of EoU products. While fully automating disassembly is not economically viable given the intricate nature of the task, there is potential in using human-robot collaboration (HRC) to enhance disassembly operations. HRC combines the flexibility and problem-solving abilities of humans with the precise repetition and handling of unsafe tasks by robots. Nevertheless, numerous challenges persist in technology, human workers, and remanufacturing work, that require comprehensive…",
+   "published": "2023-10-20",
+   "authors": [
+    "Meng-Lun Lee",
+    "Xiao Liang",
+    "Boyi Hu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Human-robot collaboration and machine learning: a systematic review of recent research",
+   "url": "https://arxiv.org/abs/2110.07448",
+   "summary": "Technological progress increasingly envisions the use of robots interacting with people in everyday life. Human-robot collaboration (HRC) is the approach that explores the interaction between a human and a robot, during the completion of a common objective, at the cognitive and physical level. In HRC works, a cognitive model is typically built, which collects inputs from the environment and from the user, elaborates and translates these into information that can be used by the robot itself. Machine learning is a recent approach to build the cognitive model and behavioural block, with high potential in HRC. Consequently, this paper proposes a thorough literature review of the use of machine…",
+   "published": "2021-10-14",
+   "authors": [
+    "Francesco Semeraro",
+    "Alexander Griffiths",
+    "Angelo Cangelosi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A survey of robot learning from demonstrations for Human-Robot Collaboration",
+   "url": "https://arxiv.org/abs/1710.08789",
+   "summary": "Robot learning from demonstration (LfD) is a research paradigm that can play an important role in addressing the issue of scaling up robot learning. Since this type of approach enables non-robotics experts can teach robots new knowledge without any professional background of mechanical engineering or computer programming skills, robots can appear in the real world even if it does not have any prior knowledge for any tasks like a new born baby. There is a growing body of literature that employ LfD approach for training robots. In this paper, I present a survey of recent research in this area while focusing on studies for human-robot collaborative tasks. Since there are different aspects…",
+   "published": "2017-10-24",
+   "authors": [
+    "Jangwon Lee"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Human–robot collaboration",
+   "url": "https://en.wikipedia.org/wiki/Human%E2%80%93robot_collaboration"
+  },
+  {
+   "title": "A Review of Prospects and Opportunities in Disassembly with Human-Robot Collaboration",
+   "url": "https://arxiv.org/abs/2310.13643"
+  },
+  {
+   "title": "Human-robot collaboration and machine learning: a systematic review of recent research",
+   "url": "https://arxiv.org/abs/2110.07448"
+  },
+  {
+   "title": "A survey of robot learning from demonstrations for Human-Robot Collaboration",
+   "url": "https://arxiv.org/abs/1710.08789"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Human–robot collaboration\" (revision 1384668106), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Human%E2%80%93robot_collaboration",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

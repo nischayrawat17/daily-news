@@ -1,0 +1,95 @@
+{
+ "id": "quantum-optimization-algorithms",
+ "title": "Quantum optimization algorithms",
+ "field": "quantum",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T23:13:28+00:00",
+ "tldr": "Quantum optimization algorithms are quantum algorithms that are used to solve optimization problems. Mathematical optimization deals with finding the best solution to a problem (according to some criteria) from a set of possible solutions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Mostly, the optimization problem is formulated as a minimization of a target functional. For combinatorial optimization problems no proven exponential speed up has ever been found. Most provable results are similar to Grover's algorithm and have the potential for a modest polynomial speed up.\n\n### Quantum data fitting\n\nData fitting is a process of constructing a mathematical function that best fits a set of data points. The fit's quality is measured by some criteria, usually the distance between the function and the data points.\n\nQuantum least squares fitting. One of the most common types of data fitting is solving the least squares problem, minimizing the sum of the squares of differences between the data points and the fitted function.\n\nThe algorithm is given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> input data points <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mi>...</mi><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>N</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>N</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> continuous functions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>f</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>f</mi><mrow><mi>M</mi></mrow></msub></mstyle></mrow></math>. The algorithm finds and gives as output a continuous function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mover><mi>λ</mi><mo stretchy=\"false\">→</mo></mover></mrow></msub></mstyle></mrow></math> that is a linear combination of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mover><mi>λ</mi><mo stretchy=\"false\">→</mo></mover></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>M</mi></mrow></munderover><msub><mi>f</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><msub><mi>λ</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math>\n\nIn other words, the algorithm finds the complex coefficients <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>λ</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math>, and thus the vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>λ</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>λ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>λ</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>λ</mi><mrow><mi>M</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Quantum semidefinite programming\n\nSemidefinite programming (SDP) is an optimization subfield dealing with the optimization of a linear objective function (a user-specified function to be minimized or maximized), over the intersection of the cone of positive semidefinite matrices with an affine space. The objective function is an inner product of a matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math> (given as an input) with the variable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>. Denote by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝕊</mi></mrow><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> the space of all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math> symmetric matrices. The variable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> must lie in the (closed convex) cone of positive semidefinite symmetric matrices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mrow><mi>𝕊</mi></mrow><mrow><mo stretchy=\"false\">+</mo></mrow><mrow><mi>n</mi></mrow></msubsup></mstyle></mrow></math>. The inner product of two matrices is defined as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mi>A</mi><mo>,</mo><mi>B</mi><msub><mo stretchy=\"false\">⟩</mo><mrow><msup><mrow><mi>𝕊</mi></mrow><mrow><mi>n</mi></mrow></msup></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi></mrow><mo stretchy=\"false\">(</mo><msup><mi>A</mi><mrow><mi>T</mi></mrow></msup><mi>B</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>A</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><msub><mi>B</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe problem may have additional constraints (given as inputs), also usually formulated as inner products.\n\n### Quantum combinatorial optimization\n\nThe combinatorial optimization problem is aimed at finding an optimal object from a finite set of objects. The problem can be phrased as a maximization of an objective function which is a sum of Boolean functions. Each Boolean function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><msub><mi>C</mi><mrow><mi>α</mi></mrow></msub><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">{</mo><msup><mrow><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mrow><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">{</mo><mrow><mn>0</mn><mo>,</mo><mn>1</mn></mrow><mo stretchy=\"false\">}</mo></mstyle></mrow></math> gets as input the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-bit string <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">=</mo><msub><mi>z</mi><mrow><mn>1</mn></mrow></msub><msub><mi>z</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">…</mo><msub><mi>z</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> and gives as output one bit (0 or 1). The combinatorial optimization problem of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> bits and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> clauses is finding an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-bit string <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math> that maximizes the function\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>α</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><msub><mi>C</mi><mrow><mi>α</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nApproximate optimization is a way of finding an approximate solution to an optimization problem, which is often NP-hard. The approximated solution of the combinatorial optimization problem is a string <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math> that is close to maximizing <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nQuantum approximate optimization algorithm.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Combinatorial optimization",
+  "Mathematical optimization",
+  "Grover's algorithm",
+  "BHT algorithm",
+  "Bernstein–Vazirani algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum optimization algorithms?",
+   "back": "Quantum optimization algorithms are quantum algorithms that are used to solve optimization problems. Mathematical optimization deals with finding the best solution to a problem (according to some criteria) from a set of possible solutions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum Optimization Algorithms",
+   "url": "https://arxiv.org/abs/2511.12379",
+   "summary": "Quantum optimization allows for up to exponential quantum speedups for specific, possibly industrially relevant problems. As the key algorithm in this field, we motivate and discuss the Quantum Approximate Optimization Algorithm (QAOA), which can be understood as a slightly generalized version of Quantum Annealing for gate-based quantum computers. We delve into the quantum circuit implementation of the QAOA, including Hamiltonian simulation techniques for higher-order Ising models, and discuss parameter training using the parameter shift rule. An example implementation with Pennylane source code demonstrates practical application for the Maximum Cut problem. Further, we show how constraints…",
+   "published": "2025-11-15",
+   "authors": [
+    "Jonas Stein",
+    "Maximilian Zorn",
+    "Leo Sünkel",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Sign-hedged Beam QAOA:Scaling Quantum Optimization Algorithms",
+   "url": "https://arxiv.org/abs/2611.08646",
+   "summary": "Quantum Approximate Optimization Algorithm (QAOA) encodes a combinatorial objective as an Ising Hamiltonian and alternates cost and mixer operations for p rounds. Recursive QAOA (RQAOA) scales further by using the resulting correlations, whether variables tend to agree or disagree, to eliminate variables one at a time. But each inferred sign is accepted irrevocably, so a single early mistake propagates through every later reduction and can discard the global optimum. As elimination proceeds, residuals shrink while effective edge density typically rises, so later decisions face denser Ising problems, a regime that fully connected Sherrington Kirkpatrick (SK) instances stress test directly.…",
+   "published": "2026-11-05",
+   "authors": [
+    "Anupama Ray",
+    "Arush Sharma"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards Robust Benchmarking of Quantum Optimization Algorithms",
+   "url": "https://arxiv.org/abs/2405.07624",
+   "summary": "Benchmarking the performance of quantum optimization algorithms is crucial for identifying utility for industry-relevant use cases. Benchmarking processes vary between optimization applications and depend on user-specified goals. The heuristic nature of quantum algorithms poses challenges, especially when comparing to classical counterparts. A key problem in existing benchmarking frameworks is the lack of equal effort in optimizing for the best quantum and, respectively, classical approaches. This paper presents a comprehensive set of guidelines comprising universal steps towards fair benchmarks. We discuss (1) application-specific algorithm choice, ensuring every solver is provided with…",
+   "published": "2024-05-13",
+   "authors": [
+    "David Bucher",
+    "Nico Kraus",
+    "Jonas Blenninger",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum optimization algorithms",
+   "url": "https://en.wikipedia.org/wiki/Quantum_optimization_algorithms"
+  },
+  {
+   "title": "Quantum Optimization Algorithms",
+   "url": "https://arxiv.org/abs/2511.12379"
+  },
+  {
+   "title": "Sign-hedged Beam QAOA:Scaling Quantum Optimization Algorithms",
+   "url": "https://arxiv.org/abs/2611.08646"
+  },
+  {
+   "title": "Towards Robust Benchmarking of Quantum Optimization Algorithms",
+   "url": "https://arxiv.org/abs/2405.07624"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum optimization algorithms\" (revision 1373565978), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_optimization_algorithms",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

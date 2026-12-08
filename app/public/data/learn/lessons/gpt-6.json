@@ -1,0 +1,97 @@
+{
+ "id": "gpt-6",
+ "title": "GPT-6",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-08T23:14:23+00:00",
+ "tldr": "GPT-6 is a family of large language models (LLM) developed by American artificial intelligence firm OpenAI. GPT-6 Astra was released to the general public on September 4, 2026, while GPT-6 Sol and GPT-6 Luna were released on September 22, 2026.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "On October 7, 2026, GPT-6 Instant was released to paid users, featuring an \"Intelligent UI\" that includes interactive widgets with answers. This was released to free users a day later. On November 5, 2026, OpenAI announced GPT-6 Cyber, a model with an improved ability to find and exploit software vulnerabilities and to stay within defined boundaries. On November 18, 2026, OpenAI launched GPT-6.2 Astra and GPT-6.2 Sol. Astra is designed for demanding professional work, including documents, presentations, spreadsheets, code and scientific research, while Sol is intended for everyday tasks and routine multi-step work; Astra's API prices were cut by 20 per cent compared with GPT-6 Astra.\n\n### Capabilities\n\nOpenAI called the model a \"generational leap\" for areas such as cybersecurity, professional work, software engineering, and science, with the company's president Greg Brockman claiming that it could eventually be seen as the arrival of artificial general intelligence (AGI). The company also stated that GPT-6 Astra \"is faster and capable of performing more tasks than any prior iteration\" and better at staying focused, adhering to task boundaries, understanding user intent, handling tedious tasks, and completing multi-step workflows. OpenAI has mentioned several examples of tasks GPT-6 Astra could perform, including filling out tax returns, building video game scenes, ordering food, and conducting job searches. It described the model as state of the art in coding, math, and navigating computers and web browsers.\n\n### Safety\n\nOpenAI described Astra as its most aligned model yet, but warned about its cybersecurity capabilities.\n\nAn anonymous insider source claimed that GPT-6 Astra uses a new reasoning technique called \"recurrent depth\" or \"looped transformers\", which increases efficiency but \"works in a way that obscures some or all of the AI's reasoning, otherwise known as its 'chain of thought'\". Despite limited use, this has been met with concerns regarding the model's monitorability. OpenAI's chief scientist Jakub Pachocki said that preventing unintended harm from AI is increasingly difficult and may be a bottleneck to further AI progress.",
+ "history": "Following a series of unsanctioned cyberattacks by OpenAI agents in July 2026, the company delayed the release of their next model to add more safeguards. GPT-6 Astra was released as a limited preview on September 3, 2026, the same day it was unveiled. The company publicly released the model to paid users the following day, in a restricted version that rejects certain prompts in areas such as cybersecurity.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Artificial general intelligence",
+  "AI alignment"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is GPT-6?",
+   "back": "GPT-6 is a family of large language models (LLM) developed by American artificial intelligence firm OpenAI. GPT-6 Astra was released to the general public on September 4, 2026, while GPT-6 Sol and GPT-6 Luna were released on September 22, 2026."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
+   "url": "https://arxiv.org/abs/2610.22471",
+   "summary": "GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask not only how capable GPT-6-Astra is, but what its capabilities imply for the field. First, we probe the limits of standalone GPT-6-Astra. We conduct a large-scale evaluation across 12 representative benchmarks spanning tabletop manipulation, humanoids, mobile platforms, and dexterous hands. Under a unified protocol that allows in-context learning (ICL) from training-set demonstrations and substantially increases the number of execution steps, GPT-6-Astra achieves…",
+   "published": "2026-10-15",
+   "authors": [
+    "Team SenseNova",
+    "Joint Research Team",
+    "Zhongang Cai",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "RoboICL: Embodied In-Context Learning with GPT-6 Astra",
+   "url": "https://arxiv.org/abs/2609.34261",
+   "summary": "General-purpose vision-language models offer a promising way to zero-shot robot control: \\gptastra{} excels at open-ended and language- or image-conditioned manipulation but remains substantially weaker on high-precision and long-horizon tasks. We introduce \\emph{RoboICL}, an in-context robot-control framework that narrows these gaps without robot-specific parameter updates or a learned VLA. RoboICL separates \\emph{demonstration context}, which provides recorded examples when available, from \\emph{interaction memory}, which accumulates the model's own actions and observed outcomes. Both use a shared observation--action--receipt--observation grammar. To preserve experience across task…",
+   "published": "2026-09-28",
+   "authors": [
+    "Fangcheng Liu",
+    "Yeqing Shen",
+    "Anda Cheng",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Robot Manipulation with GPT-6-Astra: Body Knowledge, Experience Reuse, Emergent Skills, and Sim2Real Transfer",
+   "url": "https://arxiv.org/abs/2609.31770",
+   "summary": "General-purpose multimodal agents can write robot-control programs, but repeated exploration and model-mediated action selection can make execution slow. We study how external body knowledge, successful experience, and executable skills improve an XLeRobot controlled by GPT-6-Astra in a simulated and a physical elevator-button task. In 30 fixed-start simulation trials, complete robot geometry and camera information reduce mean completion time by 57.4% relative to a baseline with only the common control interface and no prior experience; images with synchronized action and state records reduce it by 68.6% without additional body assets. In nine paired comparisons (18 trials) at starts…",
+   "published": "2026-09-24",
+   "authors": [
+    "Sida He",
+    "Lingxi Xie",
+    "Yunning Cao",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: GPT-6",
+   "url": "https://en.wikipedia.org/wiki/GPT-6"
+  },
+  {
+   "title": "Has GPT-6-Astra Achieved Embodied Intelligence?",
+   "url": "https://arxiv.org/abs/2610.22471"
+  },
+  {
+   "title": "RoboICL: Embodied In-Context Learning with GPT-6 Astra",
+   "url": "https://arxiv.org/abs/2609.34261"
+  },
+  {
+   "title": "Robot Manipulation with GPT-6-Astra: Body Knowledge, Experience Reuse, Emergent Skills, and Sim2Real Transfer",
+   "url": "https://arxiv.org/abs/2609.31770"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"GPT-6\" (revision 1388607037), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/GPT-6",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

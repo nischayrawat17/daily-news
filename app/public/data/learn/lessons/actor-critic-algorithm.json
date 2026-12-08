@@ -1,0 +1,95 @@
+{
+ "id": "actor-critic-algorithm",
+ "title": "Actor-critic algorithm",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T23:13:22+00:00",
+ "tldr": "The actor-critic algorithm (AC) is a family of reinforcement learning (RL) algorithms that combine policy-based RL algorithms such as policy gradient methods, and value-based RL algorithms such as value iteration, Q-learning, SARSA, and TD learning. An AC algorithm consists of two main components: an \"actor\" that determines which actions to take according to a policy function, and a \"critic\" that evaluates those actions according to a value function.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some AC algorithms are on-policy, some are off-policy. Some apply to either continuous or discrete action spaces. Some work in both cases.\n\n### Overview\n\nThe actor-critic methods can be understood as an improvement over pure policy gradient methods like REINFORCE via introducing a baseline.\n\nActor. The actor uses a policy function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">|</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, while the critic estimates either the value function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the action-value Q-function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo>,</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> the advantage function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo>,</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, or any combination thereof.\n\nThe actor is a parameterized function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>π</mi><mrow><mi>θ</mi></mrow></msub></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math> are the parameters of the actor. The actor takes as argument the state of the environment <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> and produces a probability distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>π</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">|</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nIf the action space is discrete, then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>a</mi></mrow></munder><msub><mi>π</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">|</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>. If the action space is continuous, then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mo stretchy=\"false\">∫</mo><mrow><mi>a</mi></mrow></msub><msub><mi>π</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">|</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mi>d</mi><mi>a</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>.\n\nThe goal of policy optimization is to improve the actor.\n\n### Variants\n\n- Asynchronous Advantage Actor-Critic (A3C): Parallel and asynchronous version of A2C.\n- Soft Actor-Critic (SAC): Incorporates entropy maximization for improved exploration.\n- Deep Deterministic Policy Gradient (DDPG): Specialized for continuous action spaces.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Deep reinforcement learning",
+  "Reinforcement learning",
+  "Deep learning",
+  "Imitation learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Actor-critic algorithm?",
+   "back": "The actor-critic algorithm (AC) is a family of reinforcement learning (RL) algorithms that combine policy-based RL algorithms such as policy gradient methods, and value-based RL algorithms such as value iteration, Q-learning, SARSA, and TD learning. An AC algorithm consists of two main components: an \"actor\" that determines which actions to take according to a policy function, and a \"critic\" that evaluates those actions according to a value function."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Self-Tuning Actor-Critic Algorithm",
+   "url": "https://arxiv.org/abs/2002.12928",
+   "summary": "Reinforcement learning algorithms are highly sensitive to the choice of hyperparameters, typically requiring significant manual effort to identify hyperparameters that perform well on a new domain. In this paper, we take a step towards addressing this issue by using metagradients to automatically adapt hyperparameters online by meta-gradient descent (Xu et al., 2018). We apply our algorithm, Self-Tuning Actor-Critic (STAC), to self-tune all the differentiable hyperparameters of an actor-critic loss function, to discover auxiliary tasks, and to improve off-policy learning using a novel leaky V-trace operator. STAC is simple to use, sample efficient and does not require a significant increase…",
+   "published": "2020-02-28",
+   "authors": [
+    "Tom Zahavy",
+    "Zhongwen Xu",
+    "Vivek Veeriah",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Communication-Efficient Decentralized Actor-Critic Algorithm",
+   "url": "https://arxiv.org/abs/2510.19199",
+   "summary": "In this paper, we study the problem of reinforcement learning in multi-agent systems where communication among agents is limited. We develop a decentralized actor-critic learning framework in which each agent performs several local updates of its policy and value function, where the latter is approximated by a multi-layer neural network, before exchanging information with its neighbors. This local training strategy substantially reduces the communication burden while maintaining coordination across the network. We establish finite-time convergence analysis for the algorithm under Markov-sampling. Specifically, to attain the $\\varepsilon$-accurate stationary point, the sample complexity is…",
+   "published": "2025-10-22",
+   "authors": [
+    "Xiaoxing Ren",
+    "Nicola Bastianello",
+    "Thomas Parisini",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Natural Actor-Critic Algorithm with Downside Risk Constraints",
+   "url": "https://arxiv.org/abs/2007.04203",
+   "summary": "Existing work on risk-sensitive reinforcement learning - both for symmetric and downside risk measures - has typically used direct Monte-Carlo estimation of policy gradients. While this approach yields unbiased gradient estimates, it also suffers from high variance and decreased sample efficiency compared to temporal-difference methods. In this paper, we study prediction and control with aversion to downside risk which we gauge by the lower partial moment of the return. We introduce a new Bellman equation that upper bounds the lower partial moment, circumventing its non-linearity. We prove that this proxy for the lower partial moment is a contraction, and provide intuition into the…",
+   "published": "2020-07-08",
+   "authors": [
+    "Thomas Spooner",
+    "Rahul Savani"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Actor-critic algorithm",
+   "url": "https://en.wikipedia.org/wiki/Actor-critic_algorithm"
+  },
+  {
+   "title": "A Self-Tuning Actor-Critic Algorithm",
+   "url": "https://arxiv.org/abs/2002.12928"
+  },
+  {
+   "title": "A Communication-Efficient Decentralized Actor-Critic Algorithm",
+   "url": "https://arxiv.org/abs/2510.19199"
+  },
+  {
+   "title": "A Natural Actor-Critic Algorithm with Downside Risk Constraints",
+   "url": "https://arxiv.org/abs/2007.04203"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Actor-critic algorithm\" (revision 1348373706), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Actor-critic_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

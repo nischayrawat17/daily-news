@@ -1,0 +1,89 @@
+{
+ "id": "adiabatic-quantum-computation",
+ "title": "Adiabatic quantum computation",
+ "field": "quantum",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-08T23:15:03+00:00",
+ "tldr": "Adiabatic quantum computation (AQC) is a form of quantum computing which relies on the adiabatic theorem to perform calculations and is closely related to quantum annealing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Description\n\nFirst, a (potentially complicated) Hamiltonian is found whose ground state describes the solution to the problem of interest. Next, a system with a simple Hamiltonian is prepared and initialized to the ground state. Finally, the simple Hamiltonian is adiabatically evolved to the desired complicated Hamiltonian. By the adiabatic theorem, the system remains in the ground state, so at the end, the state of the system describes the solution to the problem. Adiabatic quantum computing has been shown to be polynomially equivalent to conventional quantum computing in the circuit model.\n\nThe time complexity for an adiabatic algorithm is the time taken to complete the adiabatic evolution which is dependent on the gap in the energy eigenvalues (spectral gap) of the Hamiltonian.\n\n### Adiabatic quantum computation in satisfiability problems\n\nAdiabatic quantum computation solves satisfiability problems and other combinatorial search problems, particularly such problems that can be formulated as the ground state of an Ising model or a QUBO problem.\n\nSatisfiability problems seek a state that satisfies <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>C</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">∧</mo><msub><mi>C</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">∧</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">∧</mo><msub><mi>C</mi><mrow><mi>M</mi></mrow></msub></mstyle></mrow></math>. This expression contains the satisfiability of M clauses, for which clause <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>C</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> has the value True or False, and can involve n bits. Each bit is a variable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>C</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> is a Boolean value function of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>. QAA solves this kind of problem using quantum adiabatic evolution. It starts with an Initial Hamiltonian <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>B</mi></mrow></msub></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>B</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>H</mi><mrow><msub><mi>B</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>H</mi><mrow><msub><mi>B</mi><mrow><mn>2</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">+</mo><mo>⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>H</mi><mrow><msub><mi>B</mi><mrow><mi>M</mi></mrow></msub></mrow></msub></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><msub><mi>B</mi><mrow><mi>i</mi></mrow></msub></mrow></msub></mstyle></mrow></math> shows the Hamiltonian corresponding to the clause <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>C</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>. Usually, the choice of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><msub><mi>B</mi><mrow><mi>i</mi></mrow></msub></mrow></msub></mstyle></mrow></math> won't depend on different clauses, so only the total number of times each bit is involved in all clauses matters.\n\n### Comparison to gate-based quantum computing\n\nAdiabatic quantum computing is equivalent in power to standard gate-based quantum computing that implements arbitrary unitary operations. However, the mapping challenge on gate-based quantum devices differs substantially from quantum annealers as logical variables are mapped only to single qubits and not to chains.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Hamiltonian quantum computation",
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Quantum annealing",
+  "BHT algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Adiabatic quantum computation?",
+   "back": "Adiabatic quantum computation (AQC) is a form of quantum computing which relies on the adiabatic theorem to perform calculations and is closely related to quantum annealing."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Adiabatic Quantum Computation",
+   "url": "https://arxiv.org/abs/1610.04708",
+   "summary": "The quantum adiabatic theorem ensures that a slowly changing system, initially prepared in its ground state, will evolve to its final ground state with arbitrary precision. As a first result this thesis extends the original theorem to projection operators keeping the statement valid for Hamiltonians with degenerate ground spaces. Yet the main focus of this work lies in studying the efficiency of quantum circuit simulations by adabatic quantum computation. The standard Hamiltonian construction by Kitaev is based on a path graph reflecting the $L$ computation steps and influencing the scaling of the necessary evolution time by its spectral gap of $\\mathcal{O}\\left(\\frac{1}{L^2}\\right)$.…",
+   "published": "2016-10-15",
+   "authors": [
+    "Friederike Anna Dziemba"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Adiabatic quantum computation along quasienergies",
+   "url": "https://arxiv.org/abs/0910.3452",
+   "summary": "The parametric deformations of quasienergies and eigenvectors of unitary operators are applied to the design of quantum adiabatic algorithms. The conventional, standard adiabatic quantum computation proceeds along eigenenergies of parameter-dependent Hamiltonians. By contrast, discrete adiabatic computation utilizes adiabatic passage along the quasienergies of parameter-dependent unitary operators. For example, such computation can be realized by a concatenation of parameterized quantum circuits, with an adiabatic though inevitably discrete change of the parameter. A design principle of adiabatic passage along quasienergy is recently proposed: Cheon's quasienergy and eigenspace anholonomies…",
+   "published": "2009-10-19",
+   "authors": [
+    "Atushi Tanaka",
+    "Kae Nemoto"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Entanglement and Adiabatic Quantum Computation",
+   "url": "https://arxiv.org/abs/quant-ph/0512066v2",
+   "summary": "Adiabatic quantum computation provides an alternative approach to quantum computation using a time-dependent Hamiltonian. The time evolution of entanglement during the adiabatic quantum search algorithm is studied, and its relevance as a resource is discussed.",
+   "published": "2005-12-09",
+   "authors": [
+    "Daria Ahrensmeier"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Adiabatic quantum computation",
+   "url": "https://en.wikipedia.org/wiki/Adiabatic_quantum_computation"
+  },
+  {
+   "title": "Adiabatic Quantum Computation",
+   "url": "https://arxiv.org/abs/1610.04708"
+  },
+  {
+   "title": "Adiabatic quantum computation along quasienergies",
+   "url": "https://arxiv.org/abs/0910.3452"
+  },
+  {
+   "title": "Entanglement and Adiabatic Quantum Computation",
+   "url": "https://arxiv.org/abs/quant-ph/0512066v2"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Adiabatic quantum computation\" (revision 1344371670), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Adiabatic_quantum_computation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
