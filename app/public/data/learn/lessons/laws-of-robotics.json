@@ -1,0 +1,92 @@
+{
+ "id": "laws-of-robotics",
+ "title": "Laws of robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-09T10:07:22+00:00",
+ "tldr": "Laws of robotics are any set of laws, rules, or principles, which are intended as a fundamental framework to underpin the behavior of robots designed to have a degree of autonomy. Robots of this degree of complexity do not yet exist, but they have been widely anticipated in science fiction, films and are a topic of active research and development in the fields of robotics and artificial intelligence.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The best known set of laws are those written by Isaac Asimov in the 1940s, or based upon them, but other sets of laws have been proposed by researchers in the decades since then.\n\n### Isaac Asimov's \"Three Laws of Robotics\"\n\nThe best known set of laws are Isaac Asimov's \"Three Laws of Robotics\". These were introduced in his 1942 short story \"Runaround\", although they were foreshadowed in a few earlier stories. The Three Laws are:\n\n- A robot may not injure a human being or, through inaction, allow a human being to come to harm.\n- A robot must obey the orders given it by human beings except where such orders would conflict with the First Law.\n- A robot must protect its own existence as long as such protection does not conflict with the First or Second Laws.\n\nIn \"The Evitable Conflict\" the machines generalize the First Law to mean:\n\n- No machine may harm humanity; or, through inaction, allow humanity to come to harm.\n\nThis was refined in the end of *Foundation and Earth*.\n\n### EPSRC / AHRC principles of robotics\n\nIn 2011, the Engineering and Physical Sciences Research Council (EPSRC) and the Arts and Humanities Research Council (AHRC) of United Kingdom jointly published a set of five ethical \"principles for designers, builders and users of robots\" in the real world, along with seven \"high-level messages\" intended to be conveyed, based on a September 2010 research workshop:\n\n- Robots should not be designed solely or primarily to kill or harm humans.\n- Humans, not robots, are responsible agents. Robots are tools designed to achieve human goals.\n- Robots should be designed in ways that assure their safety and security.\n- Robots are artifacts; they should not be designed to exploit vulnerable users by evoking an emotional response or dependency. It should always be possible to tell a robot from a human.\n\n### Judicial development\n\nAnother comprehensive terminological codification for the legal assessment of the technological developments in the robotics industry has already begun mainly in Asian countries. This progress represents a contemporary reinterpretation of the law (and ethics) in the field of robotics, an interpretation that assumes a rethinking of traditional legal constellations. These include primarily legal liability issues in civil and criminal law.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Geography of robotics",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Laws of robotics?",
+   "back": "Laws of robotics are any set of laws, rules, or principles, which are intended as a fundamental framework to underpin the behavior of robots designed to have a degree of autonomy. Robots of this degree of complexity do not yet exist, but they have been widely anticipated in science fiction, films and are a topic of active research and development in the fields of robotics and artificial intelligence."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Neural Scaling Laws in Robotics",
+   "url": "https://arxiv.org/abs/2405.14005",
+   "summary": "Neural scaling laws have driven significant advancements in machine learning, particularly in domains like language modeling and computer vision. However, the exploration of neural scaling laws within robotics has remained relatively underexplored, despite the growing adoption of foundation models in this field. This paper represents the first comprehensive study to quantify neural scaling laws for Robot Foundation Models (RFMs) and Large Language Models (LLMs) in robotics tasks. Through a meta-analysis of 327 research papers, we investigate how data size, model size, and compute resources influence downstream performance across a diverse set of robotic tasks. Consistent with previous…",
+   "published": "2024-05-22",
+   "authors": [
+    "Sebastian Sartor",
+    "Neil Thompson"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards Embodiment Scaling Laws in Robot Locomotion",
+   "url": "https://arxiv.org/abs/2505.05753",
+   "summary": "Cross-embodiment generalization underpins the vision of building generalist embodied agents for any robot, yet its enabling factors remain poorly understood. We investigate embodiment scaling laws, the hypothesis that increasing the number of training embodiments improves generalization to unseen ones, using robot locomotion as a test bed. We procedurally generate ~1,000 embodiments with topological, geometric, and joint-level kinematic variations, and train policies on random subsets. We observe positive scaling trends supporting the hypothesis, and find that embodiment scaling enables substantially broader generalization than data scaling on fixed embodiments. Our best policy, trained on…",
+   "published": "2025-05-09",
+   "authors": [
+    "Bo Ai",
+    "Liu Dai",
+    "Nico Bohlinger",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Ethics of Robotics",
+   "url": "https://arxiv.org/abs/1012.5594",
+   "summary": "The three laws of Robotics first appeared together in Isaac Asimov's story 'Runaround' after being mentioned in some form or the other in previous works by Asimov. These three laws commonly known as the three laws of robotics are the earliest forms of depiction for the needs of ethics in Robotics. In simplistic language Isaac Asimov is able to explain what rules a robot must confine itself to in order to maintain societal sanctity. However, even though they are outdated they still represent some of our innate fears which are beginning to resurface in present day 21st Century. Our society is on the advent of a new revolution; a revolution led by advances in Computer Science, Artificial…",
+   "published": "2010-12-27",
+   "authors": [
+    "Kush Agrawal"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Laws of robotics",
+   "url": "https://en.wikipedia.org/wiki/Laws_of_robotics"
+  },
+  {
+   "title": "Neural Scaling Laws in Robotics",
+   "url": "https://arxiv.org/abs/2405.14005"
+  },
+  {
+   "title": "Towards Embodiment Scaling Laws in Robot Locomotion",
+   "url": "https://arxiv.org/abs/2505.05753"
+  },
+  {
+   "title": "The Ethics of Robotics",
+   "url": "https://arxiv.org/abs/1012.5594"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Laws of robotics\" (revision 1388595271), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Laws_of_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

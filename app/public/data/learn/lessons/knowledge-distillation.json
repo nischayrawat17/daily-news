@@ -1,0 +1,96 @@
+{
+ "id": "knowledge-distillation",
+ "title": "Knowledge distillation",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-09T10:07:29+00:00",
+ "tldr": "In machine learning, knowledge distillation or model distillation is the process of transferring knowledge from a large model to a smaller one. While large models (such as very deep neural networks or ensembles of many models) have more knowledge capacity than small models, this capacity might not be fully utilized.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It can be just as computationally expensive to evaluate a model even if it utilizes little of its knowledge capacity. Knowledge distillation transfers knowledge from a large model to a smaller one with the aim of retaining predictive performance. As smaller models are less expensive to evaluate, they can be deployed on less powerful hardware (such as a mobile device). There is also a less common technique called *Reverse Knowledge Distillation*, where knowledge is transferred from a smaller model to a larger one. Model distillation is not to be confused with model compression, which describes methods to decrease the size of a large model itself, without training a new model. Model compression generally preserves the architecture and the nominal parameter count of the model, while decreasing the bits-per-parameter.\n\n### Methods\n\nKnowledge transfer from a large model to a small one somehow needs to teach the latter while preserving as much predictive performance as possible. If both models are trained on the same data, the smaller model may have insufficient capacity to learn a concise knowledge representation compared to the large model. However, some information about a concise knowledge representation is encoded in the pseudolikelihoods assigned to its output: when a model correctly predicts a class, it assigns a large value to the output variable corresponding to such class, and smaller values to the other output variables. The distribution of values among the outputs for a record provides information on how the large model represents knowledge.\n\n### Large language models\n\nDistillation is widely used with large language models. Developers release smaller versions of their own models distilled from larger ones; when DeepSeek published its R1 reasoning model in January 2025, it released six smaller models distilled from R1 onto Qwen and Llama bases with it. Training on another developer's model outputs is also common. In March 2023, researchers at Stanford University released Alpaca, a version of Meta's LLaMA fine-tuned on 52,000 instruction-following demonstrations generated with an OpenAI model for under $500, and restricted it to research use because OpenAI's terms of use prohibit developing competing models.",
+ "history": "A related methodology was *model compression* or *pruning*, where a trained network is reduced in size. This was first done in 1965 by Alexey Ivakhnenko and Valentin Lapa in the USSR (1965). Their deep networks were trained layer by layer through regression analysis. Superfluous hidden units were pruned using a separate validation set. Other neural network compression methods include Biased Weight Decay and Optimal Brain Damage.\n\nAn early example of neural network distillation was published by Jürgen Schmidhuber in 1991, in the field of recurrent neural networks (RNNs). The problem was sequence prediction for long sequences, i.e., deep learning. Their approach was to use two RNNs. One of them (the *automatizer*) predicted the sequence, and another (the *chunker*) predicted the errors of the automatizer. Simultaneously, the automatizer predicted the internal states of the chunker.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning",
+  "Deep learning",
+  "Model compression",
+  "Reasoning model"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Knowledge distillation?",
+   "back": "In machine learning, knowledge distillation or model distillation is the process of transferring knowledge from a large model to a smaller one. While large models (such as very deep neural networks or ensembles of many models) have more knowledge capacity than small models, this capacity might not be fully utilized."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Knowledge Distillation: A Survey",
+   "url": "https://arxiv.org/abs/2006.05525",
+   "summary": "In recent years, deep neural networks have been successful in both industry and academia, especially for computer vision tasks. The great success of deep learning is mainly due to its scalability to encode large-scale data and to maneuver billions of model parameters. However, it is a challenge to deploy these cumbersome deep models on devices with limited resources, e.g., mobile phones and embedded devices, not only because of the high computational complexity but also the large storage requirements. To this end, a variety of model compression and acceleration techniques have been developed. As a representative type of model compression and acceleration, knowledge distillation effectively…",
+   "published": "2020-06-09",
+   "authors": [
+    "Jianping Gou",
+    "Baosheng Yu",
+    "Stephen John Maybank",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Knowledge Distillation on Graphs: A Survey",
+   "url": "https://arxiv.org/abs/2302.00219",
+   "summary": "Graph Neural Networks (GNNs) have attracted tremendous attention by demonstrating their capability to handle graph data. However, they are difficult to be deployed in resource-limited devices due to model sizes and scalability constraints imposed by the multi-hop data dependency. In addition, real-world graphs usually possess complex structural information and features. Therefore, to improve the applicability of GNNs and fully encode the complicated topological information, knowledge distillation on graphs (KDG) has been introduced to build a smaller yet effective model and exploit more knowledge from data, leading to model compression and performance improvement. Recently, KDG has achieved…",
+   "published": "2023-02-01",
+   "authors": [
+    "Yijun Tian",
+    "Shichao Pei",
+    "Xiangliang Zhang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Comprehensive Survey on Knowledge Distillation",
+   "url": "https://arxiv.org/abs/2503.12067",
+   "summary": "Deep Neural Networks (DNNs) have achieved notable performance in the fields of computer vision and natural language processing with various applications in both academia and industry. However, with recent advancements in DNNs and transformer models with a tremendous number of parameters, deploying these large models on edge devices causes serious issues such as high runtime and memory consumption. This is especially concerning with the recent large-scale foundation models, Vision-Language Models (VLMs), and Large Language Models (LLMs). Knowledge Distillation (KD) is one of the prominent techniques proposed to address the aforementioned problems using a teacher-student architecture. More…",
+   "published": "2025-03-15",
+   "authors": [
+    "Amir M. Mansourian",
+    "Rozhan Ahmadi",
+    "Masoud Ghafouri",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Knowledge distillation",
+   "url": "https://en.wikipedia.org/wiki/Knowledge_distillation"
+  },
+  {
+   "title": "Knowledge Distillation: A Survey",
+   "url": "https://arxiv.org/abs/2006.05525"
+  },
+  {
+   "title": "Knowledge Distillation on Graphs: A Survey",
+   "url": "https://arxiv.org/abs/2302.00219"
+  },
+  {
+   "title": "A Comprehensive Survey on Knowledge Distillation",
+   "url": "https://arxiv.org/abs/2503.12067"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Knowledge distillation\" (revision 1388153803), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

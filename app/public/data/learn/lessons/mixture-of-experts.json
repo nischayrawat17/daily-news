@@ -1,0 +1,94 @@
+{
+ "id": "mixture-of-experts",
+ "title": "Mixture of experts",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-09T10:01:41+00:00",
+ "tldr": "Mixture of experts (MoE) is a machine learning technique where multiple expert networks (learners) are used to divide a problem space into homogeneous regions. MoE represents a form of ensemble learning.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "They were also called committee machines.\n\n### Basic theory\n\nMoE always has the following components, but they are implemented and combined differently according to the problem being solved:\n\n- Experts <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>f</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>, each taking the same input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>, and producing outputs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>f</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n- A weighting function (also known as a gating function) <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi></mstyle></mrow></math>, which takes input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and produces a vector of outputs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>w</mi><mo stretchy=\"false\">(</mo><mi>x</mi><msub><mo stretchy=\"false\">)</mo><mrow><mn>1</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><mi>w</mi><mo stretchy=\"false\">(</mo><mi>x</mi><msub><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. This may or may not be a probability distribution, but in both cases, its entries are non-negative.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>θ</mi><mrow><mn>0</mn></mrow></msub><mo>,</mo><msub><mi>θ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>θ</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the set of parameters. The parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>θ</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> is for the weighting function. The parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>θ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>θ</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> are for the experts.\n- Given an input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>, the mixture of experts produces a single output by combining <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>f</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> according to the weights <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>w</mi><mo stretchy=\"false\">(</mo><mi>x</mi><msub><mo stretchy=\"false\">)</mo><mrow><mn>1</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><mi>w</mi><mo stretchy=\"false\">(</mo><mi>x</mi><msub><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> in some way, usually by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></munder><mi>w</mi><mo stretchy=\"false\">(</mo><mi>x</mi><msub><mo stretchy=\"false\">)</mo><mrow><mi>i</mi></mrow></msub><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Deep learning\n\nThe previous section described MoE as it was used before the era of deep learning. After deep learning, MoE found applications in running the largest models, as a simple way to perform *conditional computation*: only parts of the model are used, the parts chosen according to what the input is.\n\nThe earliest paper that applies MoE to deep learning dates back to 2013, which proposed to use a different gating network at each layer in a deep neural network. Specifically, each gating is a linear-ReLU-linear-softmax network, and each expert is a linear-ReLU network. Since the output from the gating is not sparse, all expert outputs are needed, and no conditional computation is performed.\n\nThe key goal when using MoE in deep learning is to reduce computing cost.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Product of experts",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mixture of experts?",
+   "back": "Mixture of experts (MoE) is a machine learning technique where multiple expert networks (learners) are used to divide a problem space into homogeneous regions. MoE represents a form of ensemble learning."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Introduction to the Practical and Theoretical Aspects of Mixture-of-Experts Modeling",
+   "url": "https://arxiv.org/abs/1707.03538",
+   "summary": "Mixture-of-experts (MoE) models are a powerful paradigm for modeling of data arising from complex data generating processes (DGPs). In this article, we demonstrate how different MoE models can be constructed to approximate the underlying DGPs of arbitrary types of data. Due to the probabilistic nature of MoE models, we propose the maximum quasi-likelihood (MQL) estimator as a method for estimating MoE model parameters from data, and we provide conditions under which MQL estimators are consistent and asymptotically normal. The blockwise minorization-maximizatoin (blockwise-MM) algorithm framework is proposed as an all-purpose method for constructing algorithms for obtaining MQL estimators.…",
+   "published": "2017-07-12",
+   "authors": [
+    "Hien D. Nguyen",
+    "Faicel Chamroukhi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Mixture-of-Experts in Remote Sensing: A Survey",
+   "url": "https://arxiv.org/abs/2604.03342",
+   "summary": "Remote sensing data analysis and interpretation present unique challenges due to the diversity in sensor modalities and spatiotemporal dynamics of Earth observation data. Mixture-of-Experts (MoE) model has emerged as a powerful paradigm that addresses these challenges by dynamically routing inputs to specialized experts designed for different aspects of a task. However, despite rapid progress, the community still lacks a comprehensive review of MoE for remote sensing. This survey provides the first systematic overview of MoE applications in remote sensing, covering fundamental principles, architectural designs, and key applications across a variety of remote sensing tasks. The survey also…",
+   "published": "2026-04-03",
+   "authors": [
+    "Yongchuan Cui",
+    "Peng Liu",
+    "Lajiao Chen"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Mixture of Experts in Large Language Models",
+   "url": "https://arxiv.org/abs/2407.06204",
+   "summary": "Large language models (LLMs) have garnered unprecedented advancements across diverse fields, ranging from natural language processing to computer vision and beyond. The prowess of LLMs is underpinned by their substantial model size, extensive and diverse datasets, and the vast computational power harnessed during training, all of which contribute to the emergent abilities of LLMs (e.g., in-context learning) that are not present in small models. Within this context, the mixture of experts (MoE) has emerged as an effective method for substantially scaling up model capacity with minimal computation overhead, gaining significant attention from academia and industry. Despite its growing…",
+   "published": "2024-06-26",
+   "authors": [
+    "Weilin Cai",
+    "Juyong Jiang",
+    "Fan Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mixture of experts",
+   "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"
+  },
+  {
+   "title": "An Introduction to the Practical and Theoretical Aspects of Mixture-of-Experts Modeling",
+   "url": "https://arxiv.org/abs/1707.03538"
+  },
+  {
+   "title": "Mixture-of-Experts in Remote Sensing: A Survey",
+   "url": "https://arxiv.org/abs/2604.03342"
+  },
+  {
+   "title": "A Survey on Mixture of Experts in Large Language Models",
+   "url": "https://arxiv.org/abs/2407.06204"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mixture of experts\" (revision 1384652250), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Mixture_of_experts",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

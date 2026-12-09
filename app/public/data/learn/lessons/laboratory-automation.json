@@ -1,0 +1,108 @@
+{
+ "id": "laboratory-automation",
+ "title": "Laboratory automation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-09T10:01:25+00:00",
+ "tldr": "Laboratory automation is the use of automated equipment, robotics and software to perform or coordinate processes in a laboratory with reduced human intervention. Automation can range from individual instruments that perform specific tasks to integrated systems that coordinate multiple stages of an experimental or analytical workflow.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is used in areas including clinical testing, high-throughput screening, biotechnology, chemistry and materials science. Laboratory automation can increase experimental throughput, reduce repetitive manual work, and improve the consistency of laboratory processes. Automated systems may include liquid-handling equipment, autosamplers, analytical instruments, robotic workstations, sample-transport systems and software for controlling instruments and coordinating workflows. More recently, laboratory automation has been combined with algorithmic experimental planning in self-driving laboratories and other autonomous laboratory systems. These systems use results from automated experiments to select subsequent experiments, creating a closed-loop process in which experimental execution, measurement, analysis and planning are integrated.\n\n### Low-cost laboratory automation\n\nA large obstacle to the implementation of automation in laboratories has been its high cost. Many laboratory instruments are very expensive. This is justifiable in many cases, as such equipment can perform very specific tasks employing cutting-edge technology. However, there are devices employed in the laboratory that are not highly technological but still are very expensive. This is the case of many automated devices, which perform tasks that could easily be done by simple and low-cost devices like simple robotic arms, universal (open-source) electronic modules, Lego Mindstorms, or 3D printers.\n\nSo far, using such low-cost devices together with laboratory equipment was considered to be difficult.",
+ "history": "At least since 1875 there have been reports of automated devices for scientific investigation. These first devices were mostly built by scientists themselves in order to solve problems in the laboratory. After the second world war, companies started to provide automated equipment with greater and greater complexity.\n\nAutomation steadily spread in laboratories through the 20th century, but then a revolution took place: in the early 1980s, the first fully automated laboratory was opened by Dr. Masahide Sasaki. In 1993, Dr. Rod Markin at the University of Nebraska Medical Center created one of the world's first clinical automated laboratory management systems.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automation",
+  "Vehicular automation",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Laboratory automation?",
+   "back": "Laboratory automation is the use of automated equipment, robotics and software to perform or coordinate processes in a laboratory with reduced human intervention. Automation can range from individual instruments that perform specific tasks to integrated systems that coordinate multiple stages of an experimental or analytical workflow."
+  }
+ ],
+ "figure": {
+  "file": "GammaGIF.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b8/GammaGIF.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:GammaGIF.gif",
+  "description": "Animation of an autosampler for gamma ray measurement. Full description: https://www.sciencedirect.com/science/article/pii/S246806721830049X",
+  "author": "EasyLabAuto",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "Compact Task-Aligned Imitation Learning for Laboratory Automation",
+   "url": "https://arxiv.org/abs/2603.01110",
+   "summary": "Robotic laboratory automation has traditionally relied on carefully engineered motion pipelines and task-specific hardware interfaces, resulting in high design cost and limited flexibility. While recent imitation learning techniques can generate general robot behaviors, their large model sizes often require high-performance computational resources, limiting applicability in practical laboratory environments. In this study, we propose a compact imitation learning framework for laboratory automation using small foundation models. The proposed method, TVF-DiT, aligns a self-supervised vision foundation model with a vision-language model through a compact adapter, and integrates them with a…",
+   "published": "2026-03-01",
+   "authors": [
+    "Kanata Suzuki",
+    "Hanon Nakamura",
+    "Kana Miyamoto",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards Robotic Laboratory Automation Plug & Play: The \"LAPP\" Framework",
+   "url": "https://arxiv.org/abs/2106.10129",
+   "summary": "Increasing the level of automation in pharmaceutical laboratories and production facilities plays a crucial role in delivering medicine to patients. However, the particular requirements of this field make it challenging to adapt cutting-edge technologies present in other industries. This article provides an overview of relevant approaches and how they can be utilized in the pharmaceutical industry, especially in development laboratories. Recent advancements include the application of flexible mobile manipulators capable of handling complex tasks. However, integrating devices from many different vendors into an end-to-end automation system is complicated due to the diversity of interfaces.…",
+   "published": "2021-06-18",
+   "authors": [
+    "Ádám Wolf",
+    "David Wolton",
+    "Josef Trapl",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Differentiable Skill Optimisation for Powder Manipulation in Laboratory Automation",
+   "url": "https://arxiv.org/abs/2510.01438",
+   "summary": "Robotic automation is accelerating scientific discovery by reducing manual effort in laboratory workflows. However, precise manipulation of powders remains challenging, particularly in tasks such as transport that demand accuracy and stability. We propose a trajectory optimisation framework for powder transport in laboratory settings, which integrates differentiable physics simulation for accurate modelling of granular dynamics, low-dimensional skill-space parameterisation to reduce optimisation complexity, and a curriculum-based strategy that progressively refines task competence over long horizons. This formulation enables end-to-end optimisation of contact-rich robot trajectories while…",
+   "published": "2025-10-01",
+   "authors": [
+    "Minglun Wei",
+    "Xintong Yang",
+    "Yu-Kun Lai",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Laboratory automation",
+   "url": "https://en.wikipedia.org/wiki/Laboratory_automation"
+  },
+  {
+   "title": "Wikimedia Commons: GammaGIF.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:GammaGIF.gif"
+  },
+  {
+   "title": "Compact Task-Aligned Imitation Learning for Laboratory Automation",
+   "url": "https://arxiv.org/abs/2603.01110"
+  },
+  {
+   "title": "Towards Robotic Laboratory Automation Plug & Play: The \"LAPP\" Framework",
+   "url": "https://arxiv.org/abs/2106.10129"
+  },
+  {
+   "title": "Differentiable Skill Optimisation for Powder Manipulation in Laboratory Automation",
+   "url": "https://arxiv.org/abs/2510.01438"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Laboratory automation\" (revision 1381616190), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Laboratory_automation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

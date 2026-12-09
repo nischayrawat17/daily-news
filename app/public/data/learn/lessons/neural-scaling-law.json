@@ -1,0 +1,95 @@
+{
+ "id": "neural-scaling-law",
+ "title": "Neural scaling law",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-09T10:07:01+00:00",
+ "tldr": "In machine learning, a neural scaling law is an empirical scaling law that describes how neural network performance changes as key factors are scaled up or down. These factors typically include the number of parameters, training dataset size, and training cost.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some models also exhibit performance gains by scaling inference through increased test-time compute (TTC), extending neural scaling laws beyond training to the deployment phase.\n\n### Introduction\n\nIn general, a deep learning model can be characterized by four parameters: model size, training dataset size, training cost, and the post-training error rate (e.g., the test set error rate). Each of these variables can be defined as a real number, usually written as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo>,</mo><mi>D</mi><mo>,</mo><mi>C</mi><mo>,</mo><mi>L</mi></mstyle></mrow></math> (respectively: parameter count, dataset size, computing cost, and loss).\n\nA neural scaling law is a theoretical or empirical statistical law between these parameters. There are also other parameters with other scaling laws.\n\nSize of the model. In most cases, the model's size is simply the number of parameters. However, one complication arises with the use of sparse models, such as mixture-of-expert models. With sparse models, during inference, only a fraction of their parameters are used.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "(Hestness, Narang, et al, 2017). The 2017 paper is a common reference point for neural scaling laws fitted by statistical analysis on experimental data. Previous works before the 2000s, as cited in the paper, were either theoretical or orders of magnitude smaller in scale. Whereas previous works generally found the scaling exponent to scale like <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">∝</mo><msup><mi>D</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>α</mi></mrow></mrow></msup></mstyle></mrow></math>, with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0.5</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, the paper found that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">[</mo><mn>0.07</mn><mo>,</mo><mn>0.35</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>.\n\nOf the factors they varied, only task can change the exponent <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math>. Changing the architecture optimizers, regularizers, and loss functions, would only change the proportionality factor, not the exponent. For example, for the same task, one architecture might have <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">=</mo><mn>1000</mn><msup><mi>D</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>0.3</mn></mrow></mrow></msup></mstyle></mrow></math> while another might have <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">=</mo><mn>500</mn><msup><mi>D</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>0.3</mn></mrow></mrow></msup></mstyle></mrow></math>.",
+ "connections": [
+  "Adversarial machine learning",
+  "Machine learning",
+  "Deep learning",
+  "Self-supervised learning",
+  "Supervised learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Neural scaling law?",
+   "back": "In machine learning, a neural scaling law is an empirical scaling law that describes how neural network performance changes as key factors are scaled up or down. These factors typically include the number of parameters, training dataset size, and training cost."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Resource Model For Neural Scaling Law",
+   "url": "https://arxiv.org/abs/2402.05164",
+   "summary": "Neural scaling laws characterize how model performance improves as the model size scales up. Inspired by empirical observations, we introduce a resource model of neural scaling. A task is usually composite hence can be decomposed into many subtasks, which compete for resources (measured by the number of neurons allocated to subtasks). On toy problems, we empirically find that: (1) The loss of a subtask is inversely proportional to its allocated neurons. (2) When multiple subtasks are present in a composite task, the resources acquired by each subtask uniformly grow as models get larger, keeping the ratios of acquired resources constants. We hypothesize these findings to be generally true…",
+   "published": "2024-02-07",
+   "authors": [
+    "Jinyeop Song",
+    "Ziming Liu",
+    "Max Tegmark",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Neural Scaling Law from Lottery Ticket Ensembling",
+   "url": "https://arxiv.org/abs/2310.02258",
+   "summary": "Neural scaling laws (NSL) refer to the phenomenon where model performance improves with scale. Sharma & Kaplan analyzed NSL using approximation theory and predict that MSE losses decay as $N^{-α}$, $α=4/d$, where $N$ is the number of model parameters, and $d$ is the intrinsic input dimension. Although their theory works well for some cases (e.g., ReLU networks), we surprisingly find that a simple 1D problem $y=x^2$ manifests a different scaling law ($α=1$) from their predictions ($α=4$). We opened the neural networks and found that the new scaling law originates from lottery ticket ensembling: a wider network on average has more \"lottery tickets\", which are ensembled to reduce the variance…",
+   "published": "2023-10-03",
+   "authors": [
+    "Ziming Liu",
+    "Max Tegmark"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Unified Neural Scaling Laws",
+   "url": "https://arxiv.org/abs/2605.26248",
+   "summary": "We present a functional form (that we refer to as a Unified Neural Scaling Law (UNSL)) that accurately models and extrapolates the scaling behaviors of deep neural networks as multiple dimensions all vary simultaneously (i.e. how the evaluation metric of interest varies as one simultaneously varies the number of model parameters, training dataset size, number of training steps, number of inference steps, amount of compute, and various hyperparameters) for various architectures and for each of various tasks within a varied set of upstream and downstream tasks. This set includes large-scale vision, language, math, and reinforcement learning. When compared to other functional forms for neural…",
+   "published": "2026-05-25",
+   "authors": [
+    "Ethan Caballero",
+    "Priyank Jaini",
+    "David Krueger",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Neural scaling law",
+   "url": "https://en.wikipedia.org/wiki/Neural_scaling_law"
+  },
+  {
+   "title": "A Resource Model For Neural Scaling Law",
+   "url": "https://arxiv.org/abs/2402.05164"
+  },
+  {
+   "title": "A Neural Scaling Law from Lottery Ticket Ensembling",
+   "url": "https://arxiv.org/abs/2310.02258"
+  },
+  {
+   "title": "Unified Neural Scaling Laws",
+   "url": "https://arxiv.org/abs/2605.26248"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Neural scaling law\" (revision 1385242056), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

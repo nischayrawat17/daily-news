@@ -1,0 +1,95 @@
+{
+ "id": "laboratory-robotics",
+ "title": "Laboratory robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-09T10:06:52+00:00",
+ "tldr": "Laboratory robotics is the act of using robots in biology, chemistry or engineering labs. For example, pharmaceutical companies employ robots to move biological or chemical samples around to synthesize novel chemical entities or to test pharmaceutical value of existing chemical matter.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Advanced laboratory robotics can be used to completely automate the process of science, as in the Robot Scientist project. Laboratory processes are suited for robotic automation as the processes are composed of repetitive movements (e.g., pick/place, liquid/solid additions, heating/cooling, mixing, shaking, and testing). Many laboratory robots are commonly referred as autosamplers, as their main task is to provide continuous samples for analytical devices.\n\n### Advantages and disadvantages\n\nAdvantages. One of the advantages to automation is faster processing, but it is not necessarily faster than a human operator. Repeatability and reproducibility are improved as automated systems as less likely to have variances in reagent quantities and less likely to have variances in reaction conditions. Typically productivity is increased since human constraints, such as time constraints, are no longer a factor. Efficiency is generally improved as robots can work continuously and reduce the amount of reagents used to perform a reaction. Also there is a reduction in material waste. Automation can also establish safer working environments since hazardous compounds do not have to be handled. Additionally automation allows staff to focus on other tasks that are not repetitive.\n\nDisadvantages.",
+ "history": "The first compact computer controlled robotic arms appeared in the early 1980s, and have continuously been employed in laboratories since then. These robots can be programmed to perform many different tasks, including sample preparation and handling.\n\nYet in the early 1980s, a group led by Masahide Sasaki, from Kochi Medical School, introduced the first fully automated laboratory employing several robotic arms working together with conveyor belts and automated analyzers. The success of Sasaki's pioneer efforts made other groups around the world to adopt the approach of Total Laboratory Automation (TLA).\n\nDespite the undeniable success of TLA, its multimillion-dollar cost prevented that most laboratories adopted it.",
+ "researcher_talk": null,
+ "real_world": "Low-cost laboratory robotics. The high cost of many laboratory robots has inhibited their adoption. However, currently there are many robotic devices that have very low cost, and these could be employed to do some jobs in a laboratory. For example, a low-cost robotic arm was employed to perform several different kinds of water analysis, without loss of performance compared to much more expensive autosamplers. Alternatively, the autosampler of a device can be used with another device, thus avoiding the need for purchasing a different autosampler or hiring a technician for doing the job. The key aspects to achieve low-cost in laboratory robotics are 1) the use of low-cost robots, which become more and more common, and 2) the use of scripting, which enables compatibility between robots and other analytical equipment.\n\nRobotic, mobile laboratory operators and remote-controlled laboratories.",
+ "connections": [
+  "Robot",
+  "Laboratory automation",
+  "Computer vision"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Laboratory robotics?",
+   "back": "Laboratory robotics is the act of using robots in biology, chemistry or engineering labs. For example, pharmaceutical companies employ robots to move biological or chemical samples around to synthesize novel chemical entities or to test pharmaceutical value of existing chemical matter."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Keyframe-Guided Structured Rewards for Reinforcement Learning in Long-Horizon Laboratory Robotics",
+   "url": "https://arxiv.org/abs/2603.00719",
+   "summary": "Long-horizon precision manipulation in laboratory automation, such as pipette tip attachment and liquid transfer, requires policies that respect strict procedural logic while operating in continuous, high-dimensional state spaces. However, existing approaches struggle with reward sparsity, multi-stage structural constraints, and noisy or imperfect demonstrations, leading to inefficient exploration and unstable convergence. We propose a Keyframe-Guided Reward Generation Framework that automatically extracts kinematics-aware keyframes from demonstrations, generates stage-wise targets via a diffusion-based predictor in latent space, and constructs a geometric progress-based reward to guide…",
+   "published": "2026-02-28",
+   "authors": [
+    "Yibo Qiu",
+    "Shu'ang Sun",
+    "Haoliang Ye",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics",
+   "url": "https://arxiv.org/abs/2611.06442",
+   "summary": "Online reinforcement learning offers an effective approach to precise laboratory manipulation, yet costly real-world demonstrations and limited access to dense process rewards hinder its practical application. We present TwinBridge, a digital twin-driven framework that supplies policy initialization and dense visual rewards for real-world online learning. We construct digital twins by combining 3D Gaussian splatting with physics simulation. Here, simulator states provide task events and geometric progress under physical prerequisites and ordering constraints, yielding rewards for policy pretraining with simulated demonstrations and reinforcement learning. We distill this supervision into a…",
+   "published": "2026-11-04",
+   "authors": [
+    "Shu'ang Sun",
+    "Yibo Qiu",
+    "Haoliang Ye",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Cross-Platform Benchmark of Neural 3D Reconstruction for Autonomous Laboratory Robots",
+   "url": "https://arxiv.org/abs/2608.26383",
+   "summary": "Autonomous robots performing laboratory tasks depend on 3D reconstruction pipelines that can turn raw camera streams into actionable object representations within the latency budget of a physical control loop. Neural 3D reconstruction methods have demonstrated high-quality view synthesis, but their real-time viability across the compute platforms on which laboratory robots actually run remains poorly characterized. In this work, we present a systematic compute-platform benchmark of neural 3D reconstruction methods, evaluating NeRF and 3D Gaussian Splatting training and rendering on GPU-enabled computing devices ranging from single-board computers to server-class nodes, and place Meta's…",
+   "published": "2026-08-26",
+   "authors": [
+    "Yongho Kim",
+    "Mengjiao Han",
+    "Victor Mateevitsi",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Laboratory robotics",
+   "url": "https://en.wikipedia.org/wiki/Laboratory_robotics"
+  },
+  {
+   "title": "Keyframe-Guided Structured Rewards for Reinforcement Learning in Long-Horizon Laboratory Robotics",
+   "url": "https://arxiv.org/abs/2603.00719"
+  },
+  {
+   "title": "TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics",
+   "url": "https://arxiv.org/abs/2611.06442"
+  },
+  {
+   "title": "Cross-Platform Benchmark of Neural 3D Reconstruction for Autonomous Laboratory Robots",
+   "url": "https://arxiv.org/abs/2608.26383"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Laboratory robotics\" (revision 1377498456), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Laboratory_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
