@@ -1,0 +1,58 @@
+{
+ "id": "necrobotics",
+ "title": "Necrobotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T17:51:00+00:00",
+ "tldr": "Necrobotics is the practice of using biotic materials (or dead organisms) as robotic components. Necrobotics can serve as an alternative to mechanical components that are difficult to manufacture by using biological components designed by natural selection in order to exploit the highly developed selective design implemented in biological lifeforms via the process of evolution.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In July 2022, researchers in the Preston Innovation Lab at Rice University in Houston, Texas, published a paper in *Advanced Science* introducing the concept and demonstrating its capability by repurposing dead spiders as robotic grippers and applying pressurized air to activate their gripping arms. In April 2025, researchers at Shinshu University created a “bio-hybrid drone” using silk-worm moth antennae to detect the source of a smell. In November 2025, researchers at McGill University demonstrated the use of a mosquito proboscis as a fine nozzle in experimental 3D printing. Necrobotics utilizes the spider's organic hydraulic system and their compact legs to create an efficient and simple gripper system.\n\n### Fabrication\n\n- Obtain a spider\n- Euthanize the spider using a cold temperature of around -4°C for 5-7 days\n- Insert a 25 gauge hypodermic needle into the spider's cephalothorax (main body)\n- Apply glue around the needle to form a seal and allow it to dry\n- Connect a syringe or pump to the needle\n- Extend the spider's legs by pumping air in\n\n### Testing and Data\n\nInternal Force Versus Gripping Force. The typical pressure in a resting spider's legs ranges from 4 kPa to 6.1 kPa. Researchers extended the legs by increasing the spider's internal pressure to 5.5 kPa. Pumping air into the body increases the internal pressure, causing the legs to expand. Pumping air out of the body decreases internal pressure, causing the legs to contract due to their flexor leg muscles. When the internal pressure decreases to 0 kPa, the gripper would be fully closed, allowing for the gripper to grasp objects. This action demonstrates that as internal pressure decreases, the gripping force increases. Inversely, when internal pressure increases, the gripping force decreases.\n\n### Constraints\n\nWith the usage of organic material, there is a higher chance of the component decomposing and breaking down as opposed to traditional mechanical systems. There may be additional work and management required to replace these grippers if they fail. Additionally, organic inconsistencies with the spiders will yield inaccurate results. Not all wolf spiders develop the same, so gripping force and leg contraction can vary between grippers.\n\nThere are moral implications behind euthanizing spiders for robotics. The ethical boundaries that necrobotics push in the pursuit of biohybrid systems raise concerns, as opponents say it may lead to the hybridization of mammals and is intrusive to nature.",
+ "history": "The main appeal of the spider's body in necrobotics is its compact leg mechanism and use of hydraulic pressure. The spider's anatomy utilizes a simple hydraulic (fluid) pressure system. Spider legs have flexor muscles that naturally constrict their legs when relaxed. A force is required to straighten and extend their legs, which spiders accomplish by pumping hemolymph fluid (blood) through their joints as a means of hydraulic pressure. It takes no external power to curl their legs due to their flexor muscles' natural curled state.\n\nIn July 2022, researchers in the Preston Innovation Lab at Rice University published a paper detailing their experiments with the gripper.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Necrobotics?",
+   "back": "Necrobotics is the practice of using biotic materials (or dead organisms) as robotic components. Necrobotics can serve as an alternative to mechanical components that are difficult to manufacture by using biological components designed by natural selection in order to exploit the highly developed selective design implemented in biological lifeforms via the process of evolution."
+  }
+ ],
+ "figure": {
+  "file": "Necrobotics_with_a_spider.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Necrobotics_with_a_spider.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Necrobotics_with_a_spider.png",
+  "description": "\"We highlight the ability of the necrobotic gripper to grasp various objects with different masses, mobj, and geometries. a) We show a closed circuit (LED on) which was then disconnected (LED off) when the necrobotic gripper removed a jumper wire that was affixed to the electric breadboard. The…",
+  "author": "Authors of the study: Te Faye Yap, Zhen Liu, Anoop Rajappan, Trevor J. Shimokusu, Daniel J. Preston",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Necrobotics",
+   "url": "https://en.wikipedia.org/wiki/Necrobotics"
+  },
+  {
+   "title": "Wikimedia Commons: Necrobotics_with_a_spider.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Necrobotics_with_a_spider.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Necrobotics\" (revision 1376250191), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Necrobotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

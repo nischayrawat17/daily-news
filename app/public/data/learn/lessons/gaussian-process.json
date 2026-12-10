@@ -1,0 +1,89 @@
+{
+ "id": "gaussian-process",
+ "title": "Gaussian process",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T17:49:17+00:00",
+ "tldr": "In probability theory and statistics, a Gaussian process is a stochastic process (a collection of random variables indexed by time or space), such that every finite collection of those random variables has a multivariate normal distribution. The distribution of a Gaussian process is the joint distribution of all those (infinitely many) random variables, and as such, it is a distribution over functions on its index set, e.g. time or space.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The concept of Gaussian processes is named after Carl Friedrich Gauss because it is based on the notion of the Gaussian distribution (normal distribution). Gaussian processes can be seen as an infinite-dimensional generalization of multivariate normal distributions. Gaussian processes are useful in statistical modelling, benefiting from properties inherited from the normal distribution. For example, if a random process is modelled as a Gaussian process, the distributions of various derived quantities can be obtained explicitly. Such quantities include the average value of the process over a range of times and the error in estimating the average using sample values at a small set of times.\n\n### Definition\n\nA time continuous stochastic process <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>{</mo><msub><mi>X</mi><mrow><mi>t</mi></mrow></msub><mo>;</mo><mi>t</mi><mo stretchy=\"false\">∈</mo><mi>T</mi><mo>}</mo></mrow></mstyle></mrow></math> is Gaussian if and only if for every finite set of indices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>t</mi><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math> in the index set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math>\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐗</mi></mrow><mrow><mrow><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>t</mi><mrow><mi>k</mi></mrow></msub></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mrow><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>X</mi><mrow><msub><mi>t</mi><mrow><mi>k</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nis a multivariate Gaussian random variable. As the sum of Gaussian distributed random variables is again Gaussian distributed, that is the same as saying every linear combination of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>X</mi><mrow><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>X</mi><mrow><msub><mi>t</mi><mrow><mi>k</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> has a univariate Gaussian (or normal) distribution.\n\n### Stationarity\n\nFor general stochastic processes strict-sense stationarity implies wide-sense stationarity but not every wide-sense stationary stochastic process is strict-sense stationary. However, for a Gaussian stochastic process the two concepts are equivalent.\n\nTherefore, stationary Gaussian process is completely determined by its one-parameter mean function and covariance function.\n\n### Covariance functions\n\nA key fact of Gaussian processes is that they can be completely defined by their second-order statistics. Thus, if a Gaussian process is assumed to have mean zero, defining the covariance function completely defines the process' behaviour. Importantly the non-negative definiteness of this function enables its spectral decomposition using the Karhunen–Loève expansion. Basic aspects that can be defined through the covariance function are the process' stationarity, isotropy, smoothness and periodicity.\n\nStationarity refers to the process' behaviour regarding the separation of any two points <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup></mstyle></mrow></math>. If the process is stationary, the covariance function depends only on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">−</mo><msup><mi>x</mi><mo>′</mo></msup></mstyle></mrow></math>. For example, the Ornstein–Uhlenbeck process is stationary.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "There is an explicit representation for stationary Gaussian processes. A simple example of this representation is\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>a</mi><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><msub><mi>ξ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">+</mo><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>a</mi><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><msub><mi>ξ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ξ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ξ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> are independent random variables with the standard normal distribution.",
+ "connections": [
+  "Probability theory",
+  "Periodic function",
+  "Additive process"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Gaussian process?",
+   "back": "In probability theory and statistics, a Gaussian process is a stochastic process (a collection of random variables indexed by time or space), such that every finite collection of those random variables has a multivariate normal distribution. The distribution of a Gaussian process is the joint distribution of all those (infinitely many) random variables, and as such, it is a distribution over functions on its index set, e.g. time or space."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Intuitive Tutorial to Gaussian Process Regression",
+   "url": "https://arxiv.org/abs/2009.10862",
+   "summary": "This tutorial aims to provide an intuitive introduction to Gaussian process regression (GPR). GPR models have been widely used in machine learning applications due to their representation flexibility and inherent capability to quantify uncertainty over predictions. The tutorial starts with explaining the basic concepts that a Gaussian process is built on, including multivariate normal distribution, kernels, non-parametric models, and joint and conditional probability. It then provides a concise description of GPR and an implementation of a standard GPR algorithm. In addition, the tutorial reviews packages for implementing state-of-the-art Gaussian process algorithms. This tutorial is…",
+   "published": "2020-09-22",
+   "authors": [
+    "Jie Wang"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Tutorial Review of Bayesian Optimization with Gaussian Processes to Accelerate Stationary Point Searches",
+   "url": "https://arxiv.org/abs/2603.10992",
+   "summary": "Building local surrogates to accelerate stationary point searches on potential energy surfaces spans decades of effort. Done correctly, surrogates can reduce the number of expensive electronic structure evaluations by roughly an order of magnitude while preserving the accuracy of the underlying theory, with the gain depending on oracle cost, search distance, and the availability of analytical forces. We present a unified Bayesian optimization view of minimization, single-point saddle searches, and double-ended path searches: all three share one six-step surrogate loop and differ only in the inner optimization target and the acquisition criterion. The framework uses Gaussian process…",
+   "published": "2026-03-11",
+   "authors": [
+    "Rohit Goswami"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Tutorial on Sparse Gaussian Processes and Variational Inference",
+   "url": "https://arxiv.org/abs/2012.13962",
+   "summary": "Gaussian processes (GPs) provide a framework for Bayesian inference that can offer principled uncertainty estimates for a large range of problems. For example, if we consider regression problems with Gaussian likelihoods, a GP model enjoys a posterior in closed form. However, identifying the posterior GP scales cubically with the number of training examples and requires to store all examples in memory. In order to overcome these obstacles, sparse GPs have been proposed that approximate the true posterior GP with pseudo-training examples. Importantly, the number of pseudo-training examples is user-defined and enables control over computational and memory complexity. In the general case,…",
+   "published": "2020-12-27",
+   "authors": [
+    "Felix Leibfried",
+    "Vincent Dutordoir",
+    "ST John",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Gaussian process",
+   "url": "https://en.wikipedia.org/wiki/Gaussian_process"
+  },
+  {
+   "title": "An Intuitive Tutorial to Gaussian Process Regression",
+   "url": "https://arxiv.org/abs/2009.10862"
+  },
+  {
+   "title": "A Tutorial Review of Bayesian Optimization with Gaussian Processes to Accelerate Stationary Point Searches",
+   "url": "https://arxiv.org/abs/2603.10992"
+  },
+  {
+   "title": "A Tutorial on Sparse Gaussian Processes and Variational Inference",
+   "url": "https://arxiv.org/abs/2012.13962"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Gaussian process\" (revision 1384200355), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Gaussian_process",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "algorithmic-qubits",
+ "title": "Algorithmic qubits",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T17:49:26+00:00",
+ "tldr": "Algorithmic Qubits (AQ) are an application based benchmark of quantum computers. Introduced by IonQ in 2020, the goal was to define a \"single number figure of merit to evaluate the performance of quantum computers for solving a representative set of quantum algorithms.\" While other benchmarks such as IBM's Quantum volume are run on random quantum circuits that do not necessarily have practical applications, AQ is measured on specific algorithms which are known to have value by industry, such as those defined by the Quantum Economic Development Consortium.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "[1]\n\n### Definition\n\nIonQ published code for calculating AQ in a Git code repository. [2] The formal definition of calculating AQ is composed of several steps:\n\n- Let the set of circuits in the benchmark suite be denoted by *C*.\n- Locate each circuit *c ∈ C* as a point on the 2D plot by its Width, *wc* (Number of qubits), and Depth, *dc* (Number of Controlled NOT (CX) gates)\n- Define success probability for a Quantum circuit *c*, *Fc*\n\n- The circuit passes if *Fc - ϵc &gt; t*, where *ϵc* is the statistical error based on the number of shots, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\" symmetric=\"true\">√</mo><mo stretchy=\"false\">(</mo><msub><mi>F</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>q</mi><mo stretchy=\"false\">−</mo><msub><mi>F</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><msub><mi>s</mi><mrow><mi>c</mi></mrow></msub></mstyle></mrow></math> where *sc* is the number of runs, and *t = 1/e = 0.37* is the threshold.\n- Then, #AQ = N, where N=max<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mi>n</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">(</mo><msub><mi>F</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>ϵ</mi><mrow><mi>c</mi></mrow></msub><mo>&gt;</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">∀</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">(</mo><mi>c</mi><mo stretchy=\"false\">∈</mo><mi>C</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">&amp;</mi><mo stretchy=\"false\">(</mo><msub><mi>w</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">≤</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mi mathvariant=\"normal\">&amp;</mi><mo stretchy=\"false\">(</mo><msub><mi>d</mi><mrow><mi>c</mi></mrow></msub><mo stretchy=\"false\">≤</mo><msup><mi>n</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>.\n\nThe data is usually shown graphically as a volumetric plot.\n\n### Limitations and criticisms\n\nThere are several known limitations of the benchmark. Error mitigation techniques can enhance the performance of quantum computers being tested. Specifically, certain mitigations do not scale well to the size of the computer can result with misleading results. Additionally, the restricted number of different circuits used during protocol affects the robustness of results.\n\nThe metric has been criticized as easy to manipulate. Quantinuum's Dr. Charlie Baldwin states \"error mitigation, including plurality voting, may be a useful tool for some near-term quantum computing but it doesn’t work for every problem *and* it’s unlikely to be scalable to larger systems.\"",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum volume",
+  "Quantum circuit",
+  "Controlled NOT gate"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Algorithmic qubits?",
+   "back": "Algorithmic Qubits (AQ) are an application based benchmark of quantum computers. Introduced by IonQ in 2020, the goal was to define a \"single number figure of merit to evaluate the performance of quantum computers for solving a representative set of quantum algorithms.\" While other benchmarks such as IBM's Quantum volume are run on random quantum circuits that do not necessarily have practical applications, AQ is measured on specific algorithms which are known to have value by industry, such as those defined by the Quantum Economic Development Consortium."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Iceberg Beyond the Tip: Co-Compilation of a Quantum Error Detection Code and a Quantum Algorithm",
+   "url": "https://arxiv.org/abs/2504.21172",
+   "summary": "The rapid progress in quantum hardware is expected to make them viable tools for the study of quantum algorithms in the near term. The timeline to useful algorithmic experimentation can be accelerated by techniques that use many noisy shots to produce an accurate estimate of the observable of interest. One such technique is to encode the quantum circuit using an error detection code and discard the samples for which an error has been detected. An underexplored property of error-detecting codes is the flexibility in the circuit encoding and fault-tolerant gadgets, which enables their co-optimization with the algorthmic circuit. However, standard circuit optimization tools cannot be used to…",
+   "published": "2025-04-29",
+   "authors": [
+    "Yuwei Jin",
+    "Zichang He",
+    "Tianyi Hao",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Rudimentary Quantum Compiler",
+   "url": "https://arxiv.org/abs/quant-ph/9805015v1",
+   "summary": "We present a new algorithm for reducing an arbitrary unitary matrix into a sequence of elementary operations (operations such as controlled-nots and qubit rotations). Such a sequence of operations can be used to manipulate an array of quantum bits (i.e., a quantum computer). We report on a C++ program called \"Qubiter\" that implements our algorithm. Qubiter source code is publicly available.",
+   "published": "1998-05-07",
+   "authors": [
+    "Robert R. Tucci"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Calculating response functions of coupled oscillators using quantum phase estimation",
+   "url": "https://arxiv.org/abs/2405.08694",
+   "summary": "We study the problem of estimating frequency response functions of systems of coupled, classical harmonic oscillators using a quantum computer. The functional form of these response functions can be mapped to a corresponding eigenproblem of a Hermitian matrix $H$, thus suggesting the use of quantum phase estimation. Our proposed quantum algorithm operates in the standard $s$-sparse, oracle-based query access model. For a network of $N$ oscillators with maximum norm $\\lVert H \\rVert_{\\mathrm{max}}$, and when the eigenvalue tolerance $\\varepsilon$ is much smaller than the minimum eigenvalue gap, we use $\\mathcal{O}(\\log(N s \\lVert H \\rVert_{\\mathrm{max}}/\\varepsilon)$ algorithmic qubits and…",
+   "published": "2024-05-14",
+   "authors": [
+    "Sven Danz",
+    "Mario Berta",
+    "Stefan Schröder",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Algorithmic qubits",
+   "url": "https://en.wikipedia.org/wiki/Algorithmic_qubits"
+  },
+  {
+   "title": "Iceberg Beyond the Tip: Co-Compilation of a Quantum Error Detection Code and a Quantum Algorithm",
+   "url": "https://arxiv.org/abs/2504.21172"
+  },
+  {
+   "title": "A Rudimentary Quantum Compiler",
+   "url": "https://arxiv.org/abs/quant-ph/9805015v1"
+  },
+  {
+   "title": "Calculating response functions of coupled oscillators using quantum phase estimation",
+   "url": "https://arxiv.org/abs/2405.08694"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Algorithmic qubits\" (revision 1323336608), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Algorithmic_qubits",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

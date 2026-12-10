@@ -1,0 +1,106 @@
+{
+ "id": "nanorobotics",
+ "title": "Nanorobotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T17:50:11+00:00",
+ "tldr": "Nanoid robotics (nanorobotics or nanobotics for short) is an emerging technology field creating robots whose components are at or near the scale of a nanometer (10−9 meters). More specifically, nanorobotics (as opposed to microrobotics) refers to the nanotechnology engineering discipline of designing and building nanorobots with devices ranging in size from 0.1 to 10 micrometres and constructed of nanoscale or molecular components.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The terms *nanobot*, *nanoid*, *nanite*, *nanomachine* and *nanomite* have also been used to describe such devices currently under research and development. Nanomachines are largely in the research and development phase, but some primitive molecular machines and nanomotors have been tested. An example is a sensor having a switch approximately 1.5 nanometers across, able to count specific molecules in the chemical sample. The first useful applications of nanomachines may be in nanomedicine. For example, biological machines could be used to identify and destroy cancer cells. Another potential application is the detection of toxic chemicals, and the measurement of their concentrations, in the environment.\n\n### \"Swallowing the Surgeon\"\n\nAccording to Richard Feynman, his former graduate student and collaborator Albert Hibbs suggested the medical applications of Feynman's theoretical micro-machines circa 1959. Hibbs proposed reducing repair machines to a size that would theoretically allow a patient to \"swallow the surgeon\". Feynman incorporated this concept into his 1959 lecture *There's Plenty of Room at the Bottom*.\n\nBecause individual nanorobots are microscopic, theoretical designs often rely on collective coordination among large swarms to perform macro-scale tasks. These swarms include non-replicating systems, such as utility fog, and self-replicating concepts like grey goo.\n\n### Legal and ethical implications\n\nOpen technology. A document with a proposal on nanobiotech development using open design technology methods, as in open-source hardware and open-source software, has been addressed to the United Nations General Assembly. According to the document sent to the United Nations, in the same way that open source has in recent years accelerated the development of computer systems, a similar approach should benefit the society at large and accelerate nanorobotics development. The use of nanobiotechnology should be established as a human heritage for the coming generations, and developed as an open technology based on ethical practices for peaceful purposes. Open technology is stated as a fundamental key for such an aim.\n\nNanorobot race.\n\n### Approaches to manufacturing\n\nManufacturing nanomachines assembled from molecular components is a challenging task. Engineers and scientists work cooperatively across multidisciplinary approaches to achieve breakthroughs in this new area of development. The following techniques are applied in manufacturing nanorobots:\n\nBiochip. The joint use of nanoelectronics, photolithography, and new biomaterials provides an approach to manufacturing nanorobots for common medical uses, such as surgical instrumentation, diagnosis, and drug delivery. This method for manufacturing on nanotechnology scale is in use in the electronics industry since 2008. So, practical nanorobots should be integrated as nanoelectronics devices, which will allow tele-operation and advanced capabilities for medical instrumentation.\n\nNubots.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Nanorobotics?",
+   "back": "Nanoid robotics (nanorobotics or nanobotics for short) is an emerging technology field creating robots whose components are at or near the scale of a nanometer (10−9 meters). More specifically, nanorobotics (as opposed to microrobotics) refers to the nanotechnology engineering discipline of designing and building nanorobots with devices ranging in size from 0.1 to 10 micrometres and constructed of nanoscale or molecular components."
+  }
+ ],
+ "figure": {
+  "file": "Protein_translation.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Protein_translation.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Protein_translation.gif",
+  "description": "Animation of Translation: The elongation and membrane targeting stages of eukaryotic translation. The ribosome is green and yellow, the tRNAs are dark blue, and the other proteins involved are light blue. The produced peptide is released into the endoplasmic reticulum.Shape of the ribosom computed…",
+  "author": "User:Bensaccount. Original uploader was Bensaccount at en.wikipedia",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "Nanorobotics in Medicine: A Systematic Review of Advances, Challenges, and Future Prospects",
+   "url": "https://arxiv.org/abs/2309.10881",
+   "summary": "Nanorobotics offers an emerging frontier in biomedicine, holding the potential to revolutionize diagnostic and therapeutic applications through its unique capabilities in manipulating biological systems at the nanoscale. Following PRISMA guidelines, a comprehensive literature search was conducted using IEEE Xplore and PubMed databases, resulting in the identification and analysis of a total of 414 papers. The studies were filtered to include only those that addressed both nanorobotics and direct medical applications. Our analysis traces the technology's evolution, highlighting its growing prominence in medicine as evidenced by the increasing number of publications over time. Applications…",
+   "published": "2023-09-19",
+   "authors": [
+    "Shishir Rajendran",
+    "Prathic Sundararajan",
+    "Ashi Awasthi",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Universal Swarm Computing by Nanorobots",
+   "url": "https://arxiv.org/abs/2111.11503",
+   "summary": "Realization of universal computing units for nanorobots is highly promising in creating new and wide arrays of applications, particularly in the realm of distributed computation. However, such realization is also a challenging problem due to the physical limitations of nanometer-sized designs such as in computation, sensory and perception as well as actuation. This paper proposes a theoretical foundation for solving this problem based on a novel notion of distributed swarm computing by basis agents (BAs). The proposed BA is an abstract model for nanorobots that can compute a very simple basis function called B-function. It is mathematically shown here that a swarm of BAs has the universal…",
+   "published": "2021-11-22",
+   "authors": [
+    "Alireza Rowhanimanesh",
+    "Mohammad-R Akbarzadeh-T"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Acoustic Communication for Medical Nanorobots",
+   "url": "https://arxiv.org/abs/1202.0568",
+   "summary": "Communication among microscopic robots (nanorobots) can coordinate their activities for biomedical tasks. The feasibility of in vivo ultrasonic communication is evaluated for micron-size robots broadcasting into various types of tissues. Frequencies between 10MHz and 300MHz give the best tradeoff between efficient acoustic generation and attenuation for communication over distances of about 100 microns. Based on these results, we find power available from ambient oxygen and glucose in the bloodstream can readily support communication rates of about 10,000 bits/second between micron-sized robots. We discuss techniques, such as directional acoustic beams, that can increase this rate. The…",
+   "published": "2012-02-02",
+   "authors": [
+    "Tad Hogg",
+    "Robert A. Freitas"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Nanorobotics",
+   "url": "https://en.wikipedia.org/wiki/Nanorobotics"
+  },
+  {
+   "title": "Wikimedia Commons: Protein_translation.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:Protein_translation.gif"
+  },
+  {
+   "title": "Nanorobotics in Medicine: A Systematic Review of Advances, Challenges, and Future Prospects",
+   "url": "https://arxiv.org/abs/2309.10881"
+  },
+  {
+   "title": "Universal Swarm Computing by Nanorobots",
+   "url": "https://arxiv.org/abs/2111.11503"
+  },
+  {
+   "title": "Acoustic Communication for Medical Nanorobots",
+   "url": "https://arxiv.org/abs/1202.0568"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Nanorobotics\" (revision 1383927976), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Nanorobotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

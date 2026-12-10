@@ -1,0 +1,103 @@
+{
+ "id": "computer-program",
+ "title": "Computer program",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-10T17:50:04+00:00",
+ "tldr": "A computer program is a sequence or set of instructions in a programming language for a computer to execute. It is one component of software, which also includes documentation and other intangible components.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A computer program in its human-readable form is called source code. Source code needs another computer program to execute because computers can only execute their native machine instructions. Therefore, source code may be translated to machine instructions using a compiler written for the language and the target computer. (Assembly language programs are translated using an assembler.) The resulting file is called an executable. Alternatively, source code may execute within an interpreter written for the language. If the executable is requested for execution, then the operating system loads it into memory and starts a process. The central processing unit will soon switch to this process so it can fetch, decode, and then execute each machine instruction. If the source code is requested for execution, then the operating system loads the corresponding interpreter into memory and starts a process.\n\n### Programming paradigms and languages\n\nProgramming language features exist to provide building blocks to be combined to express programming ideals. Ideally, a programming language should:\n\n- express ideas directly in the code.\n- express independent ideas independently.\n- express relationships among ideas directly in the code.\n- combine ideas freely.\n- combine ideas only where combinations make sense.\n- express simple ideas simply.\n\nThe programming style of a programming language to provide these building blocks may be categorized into programming paradigms. For example, different paradigms may differentiate:\n\n- procedural languages, functional languages, and logical languages.\n- different levels of data abstraction.\n- different levels of class hierarchy.\n- different levels of input datatypes, as in container types and generic programming.\n\n### Software engineering and computer programming\n\nSoftware engineering is a variety of techniques to produce quality *computer programs*. Computer programming is the process of writing or editing source code. In a formal environment, a systems analyst will gather information from managers about all the organization's processes to automate. This professional then prepares a detailed plan for the new or modified system. The plan is analogous to an architect's blueprint.\n\nPerformance objectives. The systems analyst has the objective to deliver the right information to the right person at the right time. The critical factors to achieve this objective are:\n\n- The quality of the output. Is the output useful for decision-making?\n- The accuracy of the output. Does it reflect the true situation?\n- The format of the output. Is the output easily understood?\n\n### Functional categories\n\n*Computer programs* may be categorized along functional lines. The main functional categories are application software and system software. System software includes the operating system, which couples computer hardware with application software. The purpose of the operating system is to provide an environment where application software executes in a convenient and efficient manner. Both application software and system software execute utility programs. At the hardware level, a microcode program controls the circuits throughout the central processing unit.\n\nApplication software. Application software is the key to unlocking the potential of the computer system. Enterprise application software bundles accounting, personnel, customer, and vendor applications.",
+ "history": "Improvements in software development are the result of improvements in computer hardware. At each stage in hardware's history, the task of computer programming changed dramatically.\n\nAnalytical Engine. In 1837, Jacquard's loom inspired Charles Babbage to attempt to build the Analytical Engine. The names of the components of the calculating device were borrowed from the textile industry. In the textile industry, yarn was brought from the store to be milled. The device had a *store* which consisted of memory to hold 1,000 numbers of 50 decimal digits each. Numbers from the *store* were transferred to the *mill* for processing. The engine was programmed using two sets of perforated cards. One set directed the operation and the other set inputted the variables. However, the thousands of cogged wheels and gears never fully worked together.",
+ "researcher_talk": null,
+ "real_world": "The \"Hello, World!\" program is used to illustrate a language's basic syntax. The syntax of the language BASIC (1964) was intentionally limited to make the language easy to learn. For example, variables are not declared before being used. Also, variables are automatically initialized to zero. Here is an example computer program, in Basic, to average a list of numbers:\n\nOnce the mechanics of basic computer programming are learned, more sophisticated and powerful languages are available to build large computer systems.",
+ "connections": [
+  "Computer programming",
+  "Compiler",
+  "Software engineering"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Computer program?",
+   "back": "A computer program is a sequence or set of instructions in a programming language for a computer to execute. It is one component of software, which also includes documentation and other intangible components."
+  }
+ ],
+ "figure": {
+  "file": "JavaScript_code.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/JavaScript_code.png",
+  "page": "https://commons.wikimedia.org/wiki/File:JavaScript_code.png",
+  "description": "JavaScript code to display a list of weekdays in a browser",
+  "author": "Lionel Rowe",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "A systematic review of research on large language models for computer programming education",
+   "url": "https://arxiv.org/abs/2506.21818",
+   "summary": "Given the increasing demands in computer programming education and the rapid advancement of large language models (LLMs), LLMs play a critical role in programming education. This study provides a systematic review of selected empirical studies on LLMs in computer programming education, published from 2023 to March 2024. The data for this review were collected from Web of Science (SCI/SSCI), SCOPUS, and EBSCOhost databases, as well as three conference proceedings specialized in computer programming education. In total, 42 studies met the selection criteria and were reviewed using methods, including bibliometric analysis, thematic analysis, and structural topic modeling. This study offers an…",
+   "published": "2025-04-13",
+   "authors": [
+    "Meina Zhu",
+    "Lanyu Xu",
+    "Barbara Ericson"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The First Computer Program",
+   "url": "https://arxiv.org/abs/2303.13740",
+   "summary": "In 1837, the first computer program in history was sketched by the renowned mathematician and inventor Charles Babbage. It was a program for the Analytical Engine. The program consists of a sequence of arithmetical operations and the necessary variable addresses (memory locations) of the arguments and the result, displayed in tabular fashion, like a program trace. The program computes the solutions for a system of two linear equations in two unknowns.",
+   "published": "2023-03-24",
+   "authors": [
+    "Raúl Rojas"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Computer Program for Borsuk's Conjecture",
+   "url": "https://arxiv.org/abs/2001.03720",
+   "summary": "In 1933, Borsuk proposed the following problem: Can every bounded set in $\\mathbb{E}^n$ be divided into $n+1$ subsets of smaller diameters? This problem has been studied by many authors, and a lot of partial results have been discovered. In particular, Kahn and Kalai's counterexamples surprised the mathematical community in 1993. Nevertheless, the problem is still far away from being completely resolved. This paper presents a broad review on related subjects and, based on a novel reformulation, introduces a computer proof program to deal with this well-known problem.",
+   "published": "2020-01-11",
+   "authors": [
+    "Chuanming Zong"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Computer program",
+   "url": "https://en.wikipedia.org/wiki/Computer_program"
+  },
+  {
+   "title": "Wikimedia Commons: JavaScript_code.png",
+   "url": "https://commons.wikimedia.org/wiki/File:JavaScript_code.png"
+  },
+  {
+   "title": "A systematic review of research on large language models for computer programming education",
+   "url": "https://arxiv.org/abs/2506.21818"
+  },
+  {
+   "title": "The First Computer Program",
+   "url": "https://arxiv.org/abs/2303.13740"
+  },
+  {
+   "title": "A Computer Program for Borsuk's Conjecture",
+   "url": "https://arxiv.org/abs/2001.03720"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Computer program\" (revision 1387880203), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Computer_program",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

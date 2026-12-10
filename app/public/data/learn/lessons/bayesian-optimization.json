@@ -1,0 +1,88 @@
+{
+ "id": "bayesian-optimization",
+ "title": "Bayesian optimization",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T17:50:13+00:00",
+ "tldr": "Bayesian optimization is a sequential model-based strategy for global optimization of black-box objective functions whose evaluations are costly. It is commonly used when a single observation requires an experiment, engineering computation, numerical simulation, or machine-learning run, and when derivatives are unavailable or unreliable.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The objective need not have a closed-form expression. The method constructs a probabilistic model of the unknown function, often a Gaussian process (GP), and uses the resulting predictive distribution to choose the next evaluation point. This choice is made by optimizing a sampling criterion, also called an acquisition function. Common applications include hyperparameter optimization in machine learning, where each trial may require training and validating a model, and engineering design problems driven by expensive numerical simulations.\n\n### Problem setting\n\nIn a standard single-objective setting, Bayesian optimization seeks a point\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mrow><mo stretchy=\"false\">⋆</mo></mrow></msup><mo stretchy=\"false\">∈</mo><msub><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒳</mi></mrow></mrow></mrow></msub><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math> is a search space and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is an unknown objective function. A maximization problem can be written in the same form by minimizing <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">−</mo><mi>f</mi></mstyle></mrow></math>. Although the search space may in principle be continuous, discrete, categorical, or mixed, the standard formulation is most directly applicable to continuous, low- to moderate-dimensional domains. Later methods attempt to relax these restrictions by addressing mixed variables, high-dimensional spaces, constraints, parallel evaluations, and multiple objectives.\n\nA useful distinction is between *noiseless* and *noisy* optimization. Many real applications also involve constraints, parallel evaluations, or multiple objectives.\n\n### Basic method\n\nA typical Bayesian optimization procedure builds a sequence of evaluation points. Starting from an initial design <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>, the algorithm produces additional evaluation points <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo></mstyle></mrow></math>. After <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> sequential evaluations, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">∪</mo><mo stretchy=\"false\">{</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">}</mo></mstyle></mrow></math> denotes the evaluated points and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> denotes the corresponding observations. The next point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math>, or a batch of points, is selected by optimizing a sampling criterion computed from the current probabilistic model.\n\nThe procedure has the following form:\n\n- Choose an initial design <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>, often by a space-filling design or random sampling.\n- Evaluate the objective function, and any constraints if present, at the initial design points.\n- Construct or update a probabilistic model using the observed data <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>.\n\n### Probabilistic models\n\nBayesian optimization requires a probabilistic model of the unknown objective function and, when present, of unknown constraints. Given the evaluations observed so far, the model gives a predictive distribution for unevaluated points in the search space. Sampling criteria are defined from this predictive distribution, so the model provides both predicted objective values and uncertainty estimates. Such probabilistic models are often called surrogate models or metamodels because they are used in place of direct evaluations of the expensive objective when choosing candidate points.\n\nGaussian process regression is the standard probabilistic model in classical presentations of Bayesian optimization and remains common in applications. A Gaussian process prior defines a distribution over functions.",
+ "history": "Early Bayesian approaches to global optimization include work by Harold J. Kushner on locating extrema of noisy functions and work by Jonas Mockus on Bayesian methods for seeking extrema.\n\nExpected improvement is a prominent sampling criterion in this line of work. In 1998, Donald R. Jones, Matthias Schonlau, and William J. Welch introduced the efficient global optimization (EGO) algorithm, which used a kriging or Gaussian-process model with expected improvement for expensive black-box functions.\n\nLater work extended Bayesian optimization to noisy observations, constraints, batch and parallel evaluations, multiple objectives, and mixed or high-dimensional search spaces.",
+ "researcher_talk": null,
+ "real_world": "Bayesian optimization is used in applications where objective evaluations are costly. Examples discussed in surveys and textbooks include hyperparameter optimization and algorithm configuration, engineering design and simulation-based optimization, robotics, sensor networks, and experimental design in the physical sciences.",
+ "connections": [
+  "Combinatorial optimization",
+  "Convex optimization",
+  "Global optimization",
+  "Hyperparameter optimization",
+  "Mathematical optimization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bayesian optimization?",
+   "back": "Bayesian optimization is a sequential model-based strategy for global optimization of black-box objective functions whose evaluations are costly. It is commonly used when a single observation requires an experiment, engineering computation, numerical simulation, or machine-learning run, and when derivatives are unavailable or unreliable."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Information-theoretic Bayesian Optimization: Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2502.06789",
+   "summary": "Several scenarios require the optimization of non-convex black-box functions, that are noisy expensive to evaluate functions with unknown analytical expression, whose gradients are hence not accessible. For example, the hyper-parameter tuning problem of machine learning models. Bayesian optimization is a class of methods with state-of-the-art performance delivering a solution to this problem in real scenarios. It uses an iterative process that employs a probabilistic surrogate model, typically a Gaussian process, of the objective function to be optimized computing a posterior predictive distribution of the black-box function. Based on the information given by this posterior predictive…",
+   "published": "2025-01-22",
+   "authors": [
+    "Eduardo C. Garrido-Merchán"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Tutorial on Bayesian Optimization",
+   "url": "https://arxiv.org/abs/1807.02811",
+   "summary": "Bayesian optimization is an approach to optimizing objective functions that take a long time (minutes or hours) to evaluate. It is best-suited for optimization over continuous domains of less than 20 dimensions, and tolerates stochastic noise in function evaluations. It builds a surrogate for the objective and quantifies the uncertainty in that surrogate using a Bayesian machine learning technique, Gaussian process regression, and then uses an acquisition function defined from this surrogate to decide where to sample. In this tutorial, we describe how Bayesian optimization works, including Gaussian process regression and three common acquisition functions: expected improvement, entropy…",
+   "published": "2018-07-08",
+   "authors": [
+    "Peter I. Frazier"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Tutorial Review of Bayesian Optimization with Gaussian Processes to Accelerate Stationary Point Searches",
+   "url": "https://arxiv.org/abs/2603.10992",
+   "summary": "Building local surrogates to accelerate stationary point searches on potential energy surfaces spans decades of effort. Done correctly, surrogates can reduce the number of expensive electronic structure evaluations by roughly an order of magnitude while preserving the accuracy of the underlying theory, with the gain depending on oracle cost, search distance, and the availability of analytical forces. We present a unified Bayesian optimization view of minimization, single-point saddle searches, and double-ended path searches: all three share one six-step surrogate loop and differ only in the inner optimization target and the acquisition criterion. The framework uses Gaussian process…",
+   "published": "2026-03-11",
+   "authors": [
+    "Rohit Goswami"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bayesian optimization",
+   "url": "https://en.wikipedia.org/wiki/Bayesian_optimization"
+  },
+  {
+   "title": "Information-theoretic Bayesian Optimization: Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2502.06789"
+  },
+  {
+   "title": "A Tutorial on Bayesian Optimization",
+   "url": "https://arxiv.org/abs/1807.02811"
+  },
+  {
+   "title": "A Tutorial Review of Bayesian Optimization with Gaussian Processes to Accelerate Stationary Point Searches",
+   "url": "https://arxiv.org/abs/2603.10992"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bayesian optimization\" (revision 1390082754), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bayesian_optimization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
