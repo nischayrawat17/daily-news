@@ -1,0 +1,91 @@
+{
+ "id": "open-source-software",
+ "title": "Open-source software",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-10T02:39:09+00:00",
+ "tldr": "Open-source software (OSS) is computer software released under a license allowing people to use, study, modify, and distribute it to anyone for any purpose – in contrast to proprietary (closed-source) software. These abilities are typically granted through open licenses or, more rarely, by dedication to the public domain.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The development of open-source software can be based on open collaboration, a decentralized model of production. Open-source software is commonly defined according to *The Open Source Definition* of the Open Source Initiative, but the precise meaning of \"open source\" remains contentious. Open-source software offers a range of benefits, but also presents specific risks and challenges. It can provide improved accessibility through lower and shared costs, greater adaptability through customization, transparency with auditable code, better interoperability via open standards, and independence from vendor lock-in, among others. The ubiquity of open-source software raises cybersecurity concerns and maintenance challenges.\n\n### Definitions and controversies\n\nOpen source software is mainly defined according to *The Open Source Definition* (OSD) established by the Open Source Initiative (OSI). To qualify as open source under this framework, software must provide its source code and be distributed under a license meeting the ten OSD criteria, notably including non-discrimination against persons, groups, or fields of endeavor – enabling anyone to use, modify, and redistribute it for any purpose. The definition was based on the Debian Free Software Guidelines, written and adapted primarily by Bruce Perens and Eric S. Raymond. The OSI maintains a list of approved licenses that conform to the OSD.\n\n### Software ownership\n\nOpen-source software is owned by its authors who retain the copyright, from which they confer the right to use, modify and redistribute the software through the use of license. Without external agreements, contributions are owned by their authors resulting in copyright being shared among contributors. In this legal context, some projects use Contributor License Agreement (CLA) or a copyright assignment agreement to keep control over the copyright of the project, providing the ability to relicense the software under different terms. Some types of open source software are therefore described as proprietary software.\n\n### Open-source software development\n\nDevelopment model. In his 1997 essay *The Cathedral and the Bazaar*, open-source influential contributor Eric S. Raymond suggests a model for developing OSS known as the *bazaar* model. Raymond likens the development of software by traditional methodologies to building a cathedral, with careful isolated work by individuals or small groups. He suggests that all software should be developed using the bazaar style, with differing agendas and approaches.\n\nIn the traditional model of development, which he called the *cathedral* model, development takes place in a centralized way. Roles are clearly defined. Roles include people dedicated to designing (the architects), people responsible for managing the project, and people responsible for implementation. Traditional software engineering follows the cathedral model.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Android (robot)",
+  "Artificial intelligence",
+  "Cloud computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Open-source software?",
+   "back": "Open-source software (OSS) is computer software released under a license allowing people to use, study, modify, and distribute it to anyone for any purpose – in contrast to proprietary (closed-source) software. These abilities are typically granted through open licenses or, more rarely, by dedication to the public domain."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Open source software and peer review",
+   "url": "https://arxiv.org/abs/cs/0308040v2",
+   "summary": "We compare the open source model of software development to peer review in academia.",
+   "published": "2003-08-23",
+   "authors": [
+    "Sanatan Rai"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Vulnerability Detection in Open Source Software: An Introduction",
+   "url": "https://arxiv.org/abs/2203.16428",
+   "summary": "This paper is an introductory discussion on the cause of open source software vulnerabilities, their importance in the cybersecurity ecosystem, and a selection of detection methods. A recent application security report showed 44% of applications contain critical vulnerabilities in an open source component, a concerning proportion. Most companies do not have a reliable way of being directly and promptly notified when zero-day vulnerabilities are found and then when patches are made available. This means attack vectors in open source exist longer than necessary. Conventional approaches to vulnerability detection are outlined alongside some newer research trends. A conclusion is made that it…",
+   "published": "2022-03-06",
+   "authors": [
+    "Stuart Millar"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Open Source Software for Efficient and Transparent Reviews",
+   "url": "https://arxiv.org/abs/2006.12166",
+   "summary": "To help researchers conduct a systematic review or meta-analysis as efficiently and transparently as possible, we designed a tool (ASReview) to accelerate the step of screening titles and abstracts. For many tasks - including but not limited to systematic reviews and meta-analyses - the scientific literature needs to be checked systematically. Currently, scholars and practitioners screen thousands of studies by hand to determine which studies to include in their review or meta-analysis. This is error prone and inefficient because of extremely imbalanced data: only a fraction of the screened studies is relevant. The future of systematic reviewing will be an interaction with machine learning…",
+   "published": "2020-06-22",
+   "authors": [
+    "Rens van de Schoot",
+    "Jonathan de Bruin",
+    "Raoul Schram",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Open-source software",
+   "url": "https://en.wikipedia.org/wiki/Open-source_software"
+  },
+  {
+   "title": "Open source software and peer review",
+   "url": "https://arxiv.org/abs/cs/0308040v2"
+  },
+  {
+   "title": "Vulnerability Detection in Open Source Software: An Introduction",
+   "url": "https://arxiv.org/abs/2203.16428"
+  },
+  {
+   "title": "Open Source Software for Efficient and Transparent Reviews",
+   "url": "https://arxiv.org/abs/2006.12166"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Open-source software\" (revision 1390244225), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Open-source_software",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

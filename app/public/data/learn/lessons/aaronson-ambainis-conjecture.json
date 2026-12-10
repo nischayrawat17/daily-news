@@ -1,0 +1,91 @@
+{
+ "id": "aaronson-ambainis-conjecture",
+ "title": "Aaronson–Ambainis conjecture",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T02:38:49+00:00",
+ "tldr": "The Aaronson–Ambainis conjecture asserts that all finite-degree polynomial Boolean functions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">]</mo><mrow><mi>d</mi></mrow></msup><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math> on the Boolean hypercube must have at least one variable with non-negligible influence. The conjecture was proposed by Scott Aaronson and Andris Ambainis in 2009.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The conjecture has implications for the scope for quantum speedups in quantum computing. On 6 November 2026, an AI-assisted proof of the conjecture by David Turturean has been uploaded to arXiv, together with a Lean 4 formalization on GitHub. There is also a website available that explains the conjecture and the proof. Two days later, a team of independent researchers from MIT and Stanford published an exposition of the proof on arXiv. A preprint of a shorter proof by Thomas Huffstutler, David Miloschewsky, and Supartha Podder was published on the 9 November, largely independent of Turturean's proof. They also claim to have proven the more general bounded-polynomial influence conjecture.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Quantum supremacy"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Aaronson–Ambainis conjecture?",
+   "back": "The Aaronson–Ambainis conjecture asserts that all finite-degree polynomial Boolean functions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">]</mo><mrow><mi>d</mi></mrow></msup><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math> on the Boolean hypercube must have at least one variable with non-negligible influence. The conjecture was proposed by Scott Aaronson and Andris Ambainis in 2009."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A proof of the Aaronson-Ambainis conjecture",
+   "url": "https://arxiv.org/abs/2611.09773",
+   "summary": "Aaronson and Ambainis conjectured that every bounded polynomial of low degree on the discrete cube has an influential variable. They showed that the conjecture implies that the acceptance probability of every quantum algorithm making $T$ queries can be approximated on most inputs by a classical algorithm making $\\mathrm{poly}(T)$ queries. We prove their conjecture: every function $f\\colon\\{-1,1\\}^n\\to[-1,1]$ of degree at most $d\\ge1$ has a variable of influence at least $c\\,\\operatorname{Var}(f)^{5/2}/d^{6}$, where $c>0$ is an absolute constant. In the original formulation, for polynomials of degree at most $d$ with values in $[0,1]$ on $\\{0,1\\}^n$ and variance at least $\\varepsilon$, this…",
+   "published": "2026-11-06",
+   "authors": [
+    "David Turturean"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Distributional Variants of the Aaronson-Ambainis Conjecture",
+   "url": "https://arxiv.org/abs/2609.35327",
+   "summary": "A longstanding conjecture in quantum complexity theory asserts that, under the uniform input distribution, quantum query algorithms can be polynomially simulated by classical query algorithms. More precisely, the acceptance probability of any quantum query algorithm can be approximated, on average over uniformly random inputs, by a classical query algorithm, with only polynomial query overhead. The conjecture is central to understanding whether exponential quantum advantages for decision problems necessarily rely on additional structure. We study analogues of this conjecture under other natural input distributions and prove that they are all equivalent to the original uniform-distribution…",
+   "published": "2026-09-28",
+   "authors": [
+    "Uma Girish",
+    "Kunal Mittal",
+    "Barak Nehoran",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Proof of the Aaronson-Ambainis Conjecture: An Exposition",
+   "url": "https://arxiv.org/abs/2611.11626",
+   "summary": "We give an exposition of a recent proof of the Aaronson-Ambainis conjecture, which states that every degree-$d$ polynomial $p : \\{0,1\\}^n \\to [0,1]$ has a variable of influence at least $\\mathrm{poly}(\\mathrm{Var}(p)/d)$. This implies that quantum query algorithms for decision problems can be efficiently simulated classically on most inputs. It also yields a near-equivalence between the status of the $\\mathsf{BPP}$ vs. $\\mathsf{BQP}$ problem in the random oracle and unrelativized worlds. We organize the proof around four main steps and discuss how each connects to the literature on the analysis of boolean functions and probabilistic combinatorics. To bring out the key ideas, we do not…",
+   "published": "2026-11-08",
+   "authors": [
+    "Guy Blanc",
+    "Jordan Docter",
+    "Carmen Strassle",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Aaronson–Ambainis conjecture",
+   "url": "https://en.wikipedia.org/wiki/Aaronson%E2%80%93Ambainis_conjecture"
+  },
+  {
+   "title": "A proof of the Aaronson-Ambainis conjecture",
+   "url": "https://arxiv.org/abs/2611.09773"
+  },
+  {
+   "title": "Distributional Variants of the Aaronson-Ambainis Conjecture",
+   "url": "https://arxiv.org/abs/2609.35327"
+  },
+  {
+   "title": "Proof of the Aaronson-Ambainis Conjecture: An Exposition",
+   "url": "https://arxiv.org/abs/2611.11626"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Aaronson–Ambainis conjecture\" (revision 1389302713), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Aaronson%E2%80%93Ambainis_conjecture",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

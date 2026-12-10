@@ -1,0 +1,97 @@
+{
+ "id": "graph-neural-network",
+ "title": "Graph neural network",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T02:39:42+00:00",
+ "tldr": "Graph neural networks (GNNs) are artificial neural networks designed for tasks whose inputs are graphs. Because graphs usually do not have a canonical ordering of their nodes, GNN architectures are commonly designed to be permutation equivariant: reordering the nodes in the input reorders the corresponding node representations in the same way.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For graph-level prediction tasks, GNNs typically use a permutation-invariant readout function, whose output is unchanged by the ordering of the nodes. A prominent example is molecular drug design. Molecules can be represented as graphs, with nodes for atoms and edges for atomic bonds, often including known chemical properties as features. Inputs may thus differ in size, due to varying number of atoms and bonds. A graph-level task may be to predict the efficacy of a given molecule for a specific medical application, such as eliminating *E. coli* bacteria. The key design element of GNNs is the use of *pairwise message passing*, such that graph nodes iteratively update their representations by exchanging information with their neighbors.\n\n### Architecture\n\nThe architecture of a generic GNN implements the following fundamental layers:\n\n- *Permutation-equivariant layers*: a permutation equivariant layer maps a representation of a graph into an updated representation of the same graph. In the literature, permutation equivariant layers are implemented via pairwise message passing between graph nodes. Intuitively, in a message passing layer, nodes *update* their representations by *aggregating* the *messages* received from their immediate neighbours. As such, each message passing layer increases the receptive field of the GNN by one hop.\n- *Local pooling*: a local pooling layer coarsens the graph via downsampling. Local pooling is used to increase the receptive field of a GNN, in a similar fashion to pooling layers in convolutional neural networks.\n\n### Message passing layers\n\nMessage passing layers are permutation-equivariant layers mapping a graph into an updated representation of the same graph. Formally, they can be expressed as message passing neural networks (MPNNs).\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>V</mi><mo>,</mo><mi>E</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> be a graph, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> is the node set and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi></mstyle></mrow></math> is the edge set. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>N</mi><mrow><mi>u</mi></mrow></msub></mstyle></mrow></math> be the neighbourhood of some node <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">∈</mo><mi>V</mi></mstyle></mrow></math>. Additionally, let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>u</mi></mrow></msub></mstyle></mrow></math> be the features of node <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">∈</mo><mi>V</mi></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐞</mi></mrow><mrow><mrow><mi>u</mi><mi>v</mi></mrow></mrow></msub></mstyle></mrow></math> be the features of edge <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><mi>E</mi></mstyle></mrow></math>. An MPNN layer can be expressed as follows:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐡</mi></mrow><mrow><mi>u</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>ϕ</mi><mrow><mo>(</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>u</mi></mrow></msub><mo>,</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">⨁</mo><mrow><mrow><mi>v</mi><mo stretchy=\"false\">∈</mo><msub><mi>N</mi><mrow><mi>u</mi></mrow></msub></mrow></mrow></munder><mi>ψ</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>u</mi></mrow></msub><mo>,</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>v</mi></mrow></msub><mo>,</mo><msub><mrow><mi>𝐞</mi></mrow><mrow><mrow><mi>u</mi><mi>v</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo>)</mo></mrow></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ψ</mi></mstyle></mrow></math> are differentiable functions (e.g., artificial neural networks), and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo movablelimits=\"false\" stretchy=\"false\">⨁</mo></mstyle></mrow></math> is a permutation invariant aggregation operator that can accept an arbitrary number of inputs (e.g., mean, max or element-wise sum). In particular, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ψ</mi></mstyle></mrow></math> are referred to as *update* and *message* functions, respectively.\n\n### Local pooling layers\n\nLocal pooling layers, transform a graph into a smaller coarsened graph before subsequent message-passing or readout layers. In contrast to global pooling, which aggregates all node representations into a single graph-level representation, local pooling produces an intermediate graph with its own node-feature matrix and adjacency matrix. Pooling methods differ in how this coarsened graph is constructed: node-selection methods, such as top-k pooling and self-attention pooling, retain a subset of the original nodes, whereas node-clustering methods assign original nodes to clusters, which become new nodes, or supernodes, in the coarsened graph. In each case, the input is a graph represented by a node-feature matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐗</mi></mrow></mstyle></mrow></math> and an adjacency matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Social networks. Social networks are a major application domain for GNNs due to their natural representation as social graphs. GNNs are used to develop recommender systems based on both social relations and item relations.\n\nCombinatorial optimization. GNNs are used as fundamental building blocks for several combinatorial optimization algorithms. Examples include computing shortest paths or Eulerian circuits for a given graph, deriving chip placements superior or competitive to handcrafted human solutions, and improving expert-designed branching rules in branch and bound.\n\nCyber security. When viewed as a graph, a network of computers can be analyzed with GNNs for anomaly detection. Anomalies within provenance graphs often correlate to malicious activity within the network.",
+ "connections": [
+  "Physics-informed neural networks",
+  "Downsampling (signal processing)",
+  "Feature (machine learning)",
+  "Attention (machine learning)",
+  "K-means clustering"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Graph neural network?",
+   "back": "Graph neural networks (GNNs) are artificial neural networks designed for tasks whose inputs are graphs. Because graphs usually do not have a canonical ordering of their nodes, GNN architectures are commonly designed to be permutation equivariant: reordering the nodes in the input reorders the corresponding node representations in the same way."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Practical Tutorial on Graph Neural Networks",
+   "url": "https://arxiv.org/abs/2010.05234",
+   "summary": "Graph neural networks (GNNs) have recently grown in popularity in the field of artificial intelligence (AI) due to their unique ability to ingest relatively unstructured data types as input data. Although some elements of the GNN architecture are conceptually similar in operation to traditional neural networks (and neural network variants), other elements represent a departure from traditional deep learning techniques. This tutorial exposes the power and novelty of GNNs to AI practitioners by collating and presenting details regarding the motivations, concepts, mathematics, and applications of the most common and performant variants of GNNs. Importantly, we present this tutorial concisely,…",
+   "published": "2020-10-11",
+   "authors": [
+    "Isaac Ronald Ward",
+    "Jack Joyner",
+    "Casey Lickfold",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Distributed Graph Neural Network Training: A Survey",
+   "url": "https://arxiv.org/abs/2211.00216",
+   "summary": "Graph neural networks (GNNs) are a type of deep learning models that are trained on graphs and have been successfully applied in various domains. Despite the effectiveness of GNNs, it is still challenging for GNNs to efficiently scale to large graphs. As a remedy, distributed computing becomes a promising solution of training large-scale GNNs, since it is able to provide abundant computing resources. However, the dependency of graph structure increases the difficulty of achieving high-efficiency distributed GNN training, which suffers from the massive communication and workload imbalance. In recent years, many efforts have been made on distributed GNN training, and an array of training…",
+   "published": "2022-11-01",
+   "authors": [
+    "Yingxia Shao",
+    "Hongzheng Li",
+    "Xizhi Gu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Graph Neural Networks: A Review of Methods and Applications",
+   "url": "https://arxiv.org/abs/1812.08434",
+   "summary": "Lots of learning tasks require dealing with graph data which contains rich relation information among elements. Modeling physics systems, learning molecular fingerprints, predicting protein interface, and classifying diseases demand a model to learn from graph inputs. In other domains such as learning from non-structural data like texts and images, reasoning on extracted structures (like the dependency trees of sentences and the scene graphs of images) is an important research topic which also needs graph reasoning models. Graph neural networks (GNNs) are neural models that capture the dependence of graphs via message passing between the nodes of graphs. In recent years, variants of GNNs…",
+   "published": "2018-12-20",
+   "authors": [
+    "Jie Zhou",
+    "Ganqu Cui",
+    "Shengding Hu",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Graph neural network",
+   "url": "https://en.wikipedia.org/wiki/Graph_neural_network"
+  },
+  {
+   "title": "A Practical Tutorial on Graph Neural Networks",
+   "url": "https://arxiv.org/abs/2010.05234"
+  },
+  {
+   "title": "Distributed Graph Neural Network Training: A Survey",
+   "url": "https://arxiv.org/abs/2211.00216"
+  },
+  {
+   "title": "Graph Neural Networks: A Review of Methods and Applications",
+   "url": "https://arxiv.org/abs/1812.08434"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Graph neural network\" (revision 1389230446), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Graph_neural_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

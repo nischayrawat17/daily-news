@@ -1,0 +1,96 @@
+{
+ "id": "training-validation-and-test-data-sets",
+ "title": "Training, validation, and test data sets",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-10T02:40:44+00:00",
+ "tldr": "In machine learning, a common task is the study and construction of algorithms that can learn from and make predictions on data. Such algorithms function by making data-driven predictions or decisions, through building a mathematical model from input data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These input data used to build the model are usually divided into multiple data sets. In particular, three data sets are commonly used in different stages of the creation of the model: training, validation, and testing sets. The model is initially fit on a training data set, which is a set of examples used to fit the parameters (e.g. weights of connections between neurons in artificial neural networks) of the model. The model (e.g. a naive Bayes classifier) is trained on the training data set using a supervised learning method, for example using optimization methods such as gradient descent or stochastic gradient descent. In practice, the training data set often consists of pairs of an input vector (or scalar) and the corresponding output vector (or scalar), where the answer key is commonly denoted as the *target* (or *label*).\n\n### Training data set\n\nA training data set is a data set of examples used during the learning process and is used to fit the parameters (e.g., weights) of, for example, a classifier.\n\nFor classification tasks, a supervised learning algorithm looks at the training data set to determine, or learn, the optimal combinations of variables that will generate a good predictive model. The goal is to produce a trained (fitted) model that generalizes well to new, unknown data. The fitted model is evaluated using “new” examples from the held-out data sets (validation and test data sets) to estimate the model’s accuracy in classifying new data. To reduce the risk of issues such as over-fitting, the examples in the validation and test data sets should not be used to train the model.\n\n### Validation data set\n\nA validation data set is a data set of examples used to tune the hyperparameters (i.e. the architecture) of a model. It is sometimes also called the development set or the \"dev set\". An example of a hyperparameter for artificial neural networks includes the number of hidden units in each layer. It, as well as the testing set (as mentioned below), should follow the same probability distribution as the training data set.\n\nIn order to avoid overfitting, when any classification parameter needs to be adjusted, it is necessary to have a validation data set in addition to the training and test data sets.\n\n### Test data set\n\nA test data set is a data set that is independent of the training data set, but that follows the same probability distribution as the training data set. A test set is therefore a set of examples used only to assess the performance (i.e. generalization) of a specified classifier on unseen data. To do this, the model is used to predict classifications of examples in the test set. Those predictions are compared to the examples' true classifications to assess the model's accuracy. If a model fit to the training and validation data set also fits the test data set well, minimal overfitting has taken place (see figure below). A better fitting of the training or validation data sets as opposed to the test data set usually points to overfitting.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Training, validation, and test data sets?",
+   "back": "In machine learning, a common task is the study and construction of algorithms that can learn from and make predictions on data. Such algorithms function by making data-driven predictions or decisions, through building a mathematical model from input data."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Steady-State Control and Machine Learning of Large-Scale Deformable Mirror Models",
+   "url": "https://arxiv.org/abs/1911.07456",
+   "summary": "We use Machine Learning (ML) and system identification validation approaches to estimate neural network models of large-scale Deformable Mirrors (DMs) used in Adaptive Optics (AO) systems. To obtain the training, validation, and test data sets, we simulate a realistic large-scale Finite Element (FE) model of a faceplate DM. The estimated models reproduce the input-output behavior of Vector AutoRegressive with eXogenous (VARX) input models and can be used for the design of high-performance AO systems. We address the model order selection and overfitting problems. We also provide an FE based approach for computing steady-state control signals that produce the desired wavefront shape. This…",
+   "published": "2019-11-18",
+   "authors": [
+    "Aleksandar Haber"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "CosmoVAE: Variational Autoencoder for CMB Image Inpainting",
+   "url": "https://arxiv.org/abs/2001.11651",
+   "summary": "Cosmic microwave background radiation (CMB) is critical to the understanding of the early universe and precise estimation of cosmological constants. Due to the contamination of thermal dust noise in the galaxy, the CMB map that is an image on the two-dimensional sphere has missing observations, mainly concentrated on the equatorial region. The noise of the CMB map has a significant impact on the estimation precision for cosmological parameters. Inpainting the CMB map can effectively reduce the uncertainty of parametric estimation. In this paper, we propose a deep learning-based variational autoencoder --- CosmoVAE, to restoring the missing observations of the CMB map. The input and output…",
+   "published": "2020-01-31",
+   "authors": [
+    "Kai Yi",
+    "Yi Guo",
+    "Yanan Fan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Evaluation of HTR models without Ground Truth Material",
+   "url": "https://arxiv.org/abs/2201.06170",
+   "summary": "The evaluation of Handwritten Text Recognition (HTR) models during their development is straightforward: because HTR is a supervised problem, the usual data split into training, validation, and test data sets allows the evaluation of models in terms of accuracy or error rates. However, the evaluation process becomes tricky as soon as we switch from development to application. A compilation of a new (and forcibly smaller) ground truth (GT) from a sample of the data that we want to apply the model on and the subsequent evaluation of models thereon only provides hints about the quality of the recognised text, as do confidence scores (if available) the models return. Moreover, if we have…",
+   "published": "2022-01-17",
+   "authors": [
+    "Phillip Benjamin Ströbel",
+    "Simon Clematide",
+    "Martin Volk",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Training, validation, and test data sets",
+   "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets"
+  },
+  {
+   "title": "Steady-State Control and Machine Learning of Large-Scale Deformable Mirror Models",
+   "url": "https://arxiv.org/abs/1911.07456"
+  },
+  {
+   "title": "CosmoVAE: Variational Autoencoder for CMB Image Inpainting",
+   "url": "https://arxiv.org/abs/2001.11651"
+  },
+  {
+   "title": "Evaluation of HTR models without Ground Truth Material",
+   "url": "https://arxiv.org/abs/2201.06170"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Training, validation, and test data sets\" (revision 1383340372), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

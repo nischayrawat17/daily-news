@@ -1,0 +1,97 @@
+{
+ "id": "microbotics",
+ "title": "Microbotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T02:39:39+00:00",
+ "tldr": "Microbotics (or microrobotics) is the field of miniature robotics, in particular mobile robots with characteristic dimensions less than 1 mm. The term can also be used for robots capable of handling micrometer size components.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Definitions\n\nWhile the \"micro\" prefix has been used subjectively to mean \"small\", standardizing on length scales avoids confusion. Thus a nanorobot would have characteristic dimensions at or below 1 micrometer, or manipulate components on the 1 to 1000 nm size range such as the theoretical concepts developed by Robert Freitas. A microrobot would have characteristic dimensions less than 1 millimeter, a millirobot would have dimensions less than a cm, a mini-robot would have dimensions less than 10 cm (4 in), and a small robot would have dimensions less than 100 cm (39 in).\n\nMany sources also describe robots larger than 1 millimeter as microbots or microrobots larger than 1 micrometer as nanobots. See also: Category:Micro robots\n\n### Design considerations\n\nThe way microrobots move around is a function of their purpose and necessary size. At submicron sizes, the physical world demands rather bizarre ways of getting around. The Reynolds number for airborne robots is less than unity; the viscous forces dominate the inertial forces, so \"flying\" could use the viscosity of air, rather than Bernoulli's principle of lift. Robots moving through fluids may require rotating flagella like the motile form of E. coli. Hopping is stealthy and energy-efficient; it allows the robot to negotiate the surfaces of a variety of terrains. Pioneering calculations (Solem 1994) examined possible behaviors based on physical realities.\n\nOne of the major challenges in developing a microrobot is to achieve motion using a very limited power supply.\n\n### Locomotion of microrobots\n\nMicrorobots employ various locomotion methods to navigate through different environments, from solid surfaces to fluids. These methods are often inspired by biological systems and are designed to be effective at the micro-scale. Several factors need to be maximized (precision, speed, stability), and others have to be minimized (energy consumption, energy loss) in the design and operation of microrobot locomotion in order to guarantee accurate, effective, and efficient movement.\n\nWhen describing the locomotion of microrobots, several key parameters are used to characterize and evaluate their movement, including stride length and transportation costs.",
+ "history": "Microbots were born thanks to the appearance of the microcontroller in the last decade of the 20th century, and the appearance of microelectromechanical systems (MEMS) on silicon, although many microbots do not use silicon for mechanical components other than sensors. The earliest research and conceptual design of such small robots was conducted in the early 1970s in (then) classified research for U.S. intelligence agencies. Applications envisioned at that time included prisoner of war rescue assistance and electronic intercept missions. The underlying miniaturization support technologies were not fully developed at that time, so that progress in prototype development was not immediately forthcoming from this early set of calculations and concept design. As of 2008, the smallest microrobots used a scratch drive actuator.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Microbotics?",
+   "back": "Microbotics (or microrobotics) is the field of miniature robotics, in particular mobile robots with characteristic dimensions less than 1 mm. The term can also be used for robots capable of handling micrometer size components."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Vision-Guided Closed-Loop Autonomous Navigation of Light-Driven Janus Microbots",
+   "url": "https://arxiv.org/abs/2610.21222",
+   "summary": "Artificial microbots capable of precise and autonomous navigation could provide versatile platforms for microscale transport, manipulation, and task execution in complex environments. However, reliable navigation becomes increasingly challenging at the micrometre scale, particularly when the surrounding environment changes dynamically. Here, we develop a vision-guided closed-loop navigation framework for light-driven cube-shaped hematite/TiO2 Janus microbots with a characteristic size of approximately 3 μm. Real-time visual localization using a custom-trained YOLOv11 object-detection model is integrated with discretized waypoint-based magnetic steering to enable precise navigation along…",
+   "published": "2026-10-15",
+   "authors": [
+    "Kanhu Charan Andia",
+    "Harsh Prashant Katole",
+    "Parth Nitinkumar Bhosale",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Spring Propelled Extreme Environment Robot for Off-World Cave Exploration",
+   "url": "https://arxiv.org/abs/1903.07856",
+   "summary": "Pits on the Moon and Mars are intriguing geological formations that have yet to be explored. These geological formations can provide protection from harsh diurnal temperature variations, ionizing radiation, and meteorite impacts. Some have proposed that these underground formations are well-suited as human outposts. Some theorize that the Martian pits may harbor remnants of past life. Unfortunately, these geo-logical formations have been off-limits to conventional wheeled rovers and lander systems due to their collapsed ceiling or 'skylight' entrances. In this paper, a new low-cost method to explore these pits is presented using the Spring Propelled Extreme Environment Robot (SPEER). The…",
+   "published": "2019-03-19",
+   "authors": [
+    "Steven Morad",
+    "Thomas Dailey",
+    "Leonard Vance",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "3D Modular Microrobots: Micro-Origami Cubes with Integrated Si Chips Dive, Communicate, Flash Programs, and Form Collectives",
+   "url": "https://arxiv.org/abs/2412.02224",
+   "summary": "Modular microrobotics can potentially address many information-intensive microtasks in medicine, manufacturing and the environment. However, surface area has limited the natural powering, communication, functional integration, and self-assembly of smart mass-fabricated modular robotic devices at small scales. We demonstrate the integrated self-folding and self-rolling of functionalized patterned interior and exterior membrane surfaces resulting in programmable, self-assembling, inter-communicating and self-locomoting micromodules (smartlets ess-than 1 mm3) with interior chambers for on-board buoyancy control. The microbotic divers, with 360 deg solar harvesting rolls, function with…",
+   "published": "2024-12-03",
+   "authors": [
+    "Yeji Lee",
+    "Vineeth K. Bandari",
+    "John S. McCaskill",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Microbotics",
+   "url": "https://en.wikipedia.org/wiki/Microbotics"
+  },
+  {
+   "title": "Vision-Guided Closed-Loop Autonomous Navigation of Light-Driven Janus Microbots",
+   "url": "https://arxiv.org/abs/2610.21222"
+  },
+  {
+   "title": "A Spring Propelled Extreme Environment Robot for Off-World Cave Exploration",
+   "url": "https://arxiv.org/abs/1903.07856"
+  },
+  {
+   "title": "3D Modular Microrobots: Micro-Origami Cubes with Integrated Si Chips Dive, Communicate, Flash Programs, and Form Collectives",
+   "url": "https://arxiv.org/abs/2412.02224"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Microbotics\" (revision 1386913686), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Microbotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

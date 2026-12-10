@@ -1,0 +1,109 @@
+{
+ "id": "vision-transformer",
+ "title": "Vision transformer",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-10T02:38:27+00:00",
+ "tldr": "A vision transformer (ViT) is a transformer designed for computer vision. A ViT decomposes an input image into a series of patches (rather than text into tokens), serializes each patch into a vector, and maps it to a smaller dimension with a single matrix multiplication.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These vector embeddings are then processed by a transformer encoder as if they were token embeddings. ViTs were designed as alternatives to convolutional neural networks (CNNs) in computer vision applications. They have different inductive biases, training stability, and data efficiency. Compared to CNNs, ViTs are less data efficient, but have higher capacity. Some of the largest modern computer vision models are ViTs, such as one with 22B parameters. Subsequent to its publication, many variants were proposed, with hybrid architectures with both features of ViTs and CNNs. ViTs have found application in image recognition, image segmentation, weather prediction, and autonomous driving.\n\n### Overview\n\nThe basic architecture, used by the original 2020 paper, is as follows. In summary, it is a BERT-like encoder-only Transformer.\n\nThe input image is of type <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mi>H</mi><mo stretchy=\"false\">×</mo><mi>W</mi><mo stretchy=\"false\">×</mo><mi>C</mi></mrow></mrow></msup></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo>,</mo><mi>W</mi><mo>,</mo><mi>C</mi></mstyle></mrow></math> are height, width, channel (RGB). It is then split into square-shaped patches of type <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mi>P</mi><mo stretchy=\"false\">×</mo><mi>P</mi><mo stretchy=\"false\">×</mo><mi>C</mi></mrow></mrow></msup></mstyle></mrow></math>.\n\nFor each patch, the patch is pushed through a linear operator, to obtain a vector (\"patch embedding\"). The position of the patch is also transformed into a vector by \"position encoding\" (the paper tried no embedding, 1D embedding, 2D embedding, and relative embedding: 1D was adopted). The two vectors are added, then pushed through several Transformer encoders.\n\nThe attention mechanism in a ViT repeatedly transforms representation vectors of image patches, incorporating more and more semantic relations between image patches in an image.\n\n### Variants\n\nOriginal ViT. The original ViT was an encoder-only Transformer supervise-trained to predict the image label from the patches of the image. As in the case of BERT, it uses a special token &lt;CLS&gt; in the input side, and the corresponding output vector is used as the only input of the final output MLP head. The special token is an architectural hack to allow the model to compress all information relevant for predicting the image label into one vector.\n\nTransformers found their initial applications in natural language processing tasks, as demonstrated by language models such as BERT and GPT-3. By contrast the typical image processing system uses a convolutional neural network (CNN). Well-known projects include Xception, ResNet, EfficientNet, DenseNet, and Inception.\n\n### Comparison with CNNs\n\nTypically, ViT uses patch sizes larger than standard CNN kernels (3x3 to 7x7). ViT is more sensitive to the choice of the optimizer, hyperparameters, and network depth. Preprocessing with a layer of smaller-size, overlapping (stride &lt; size) convolutional filters helps with performance and stability.\n\nThis different behavior seems to derive from the different inductive biases they possess:\n\n- CNN applies the same set of filters for processing the entire image. This allows them to be more data efficient and less sensitive to local perturbations.\n- ViT applies self-attention, allowing them to easily capture long-range relationships between patches. They also require more data to train, but they can ingest more training data compared to CNN, which might not improve after training on a large enough training dataset.",
+ "history": "Transformers were introduced in *Attention Is All You Need* (2017), and have found widespread use in natural language processing. A 2019 paper applied ideas from the Transformer to computer vision. Specifically, they started with a ResNet, a standard convolutional neural network used for computer vision, and replaced all convolutional kernels by the self-attention mechanism found in a Transformer. It resulted in superior performance. However, it is not a Vision Transformer.\n\nIn 2020, an encoder-only transformer was adapted for computer vision, yielding the ViT, which reached state of the art in image classification, overcoming the previous dominance of CNN. The masked autoencoder (2022) extended ViT to work with unsupervised training. The vision transformer and the masked autoencoder, in turn, stimulated new developments in convolutional neural networks.",
+ "researcher_talk": null,
+ "real_world": "ViT have been used in many computer vision tasks with excellent results and in some cases even state-of-the-art, such as in image classification, object detection, video deepfake detection, image segmentation, anomaly detection, image synthesis, cluster analysis, autonomous driving, and radio map estimation.\n\nViT had been used for image generation as backbones for GAN and for diffusion models (diffusion transformer, or DiT).\n\nDINO has been demonstrated to learn useful representations for clustering images and exploring morphological profiles on biological datasets, such as images generated with the Cell Painting assay.\n\nIn 2024, a 113 billion-parameter ViT model was designed (the largest ViT to date) for weather and climate prediction, and trained on the Frontier supercomputer with a throughput of 1.6 exaFLOPs.",
+ "connections": [
+  "Transformer (deep learning)",
+  "Computer vision",
+  "Matrix multiplication",
+  "Physics-informed neural networks",
+  "Word embedding"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Vision transformer?",
+   "back": "A vision transformer (ViT) is a transformer designed for computer vision. A ViT decomposes an input image into a series of patches (rather than text into tokens), serializes each patch into a vector, and maps it to a smaller dimension with a single matrix multiplication."
+  }
+ ],
+ "figure": {
+  "file": "Vision_Transformer.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Vision_Transformer.png/960px-Vision_Transformer.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Vision_Transformer.png",
+  "description": "Vision Transformer",
+  "author": "Daniel Voigt Godoy",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Dual Vision Transformer",
+   "url": "https://arxiv.org/abs/2207.04976",
+   "summary": "Prior works have proposed several strategies to reduce the computational cost of self-attention mechanism. Many of these works consider decomposing the self-attention procedure into regional and local feature extraction procedures that each incurs a much smaller computational complexity. However, regional information is typically only achieved at the expense of undesirable information lost owing to down-sampling. In this paper, we propose a novel Transformer architecture that aims to mitigate the cost issue, named Dual Vision Transformer (Dual-ViT). The new architecture incorporates a critical semantic pathway that can more efficiently compress token vectors into global semantics with…",
+   "published": "2022-07-11",
+   "authors": [
+    "Ting Yao",
+    "Yehao Li",
+    "Yingwei Pan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "MaxViT: Multi-Axis Vision Transformer",
+   "url": "https://arxiv.org/abs/2204.01697",
+   "summary": "Transformers have recently gained significant attention in the computer vision community. However, the lack of scalability of self-attention mechanisms with respect to image size has limited their wide adoption in state-of-the-art vision backbones. In this paper we introduce an efficient and scalable attention model we call multi-axis attention, which consists of two aspects: blocked local and dilated global attention. These design choices allow global-local spatial interactions on arbitrary input resolutions with only linear complexity. We also present a new architectural element by effectively blending our proposed attention model with convolutions, and accordingly propose a simple…",
+   "published": "2022-04-04",
+   "authors": [
+    "Zhengzhong Tu",
+    "Hossein Talebi",
+    "Han Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Vision Transformer Pruning",
+   "url": "https://arxiv.org/abs/2104.08500",
+   "summary": "Vision transformer has achieved competitive performance on a variety of computer vision applications. However, their storage, run-time memory, and computational demands are hindering the deployment to mobile devices. Here we present a vision transformer pruning approach, which identifies the impacts of dimensions in each layer of transformer and then executes pruning accordingly. By encouraging dimension-wise sparsity in the transformer, important dimensions automatically emerge. A great number of dimensions with small importance scores can be discarded to achieve a high pruning ratio without significantly compromising accuracy. The pipeline for vision transformer pruning is as follows: 1)…",
+   "published": "2021-04-17",
+   "authors": [
+    "Mingjian Zhu",
+    "Yehui Tang",
+    "Kai Han"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Vision transformer",
+   "url": "https://en.wikipedia.org/wiki/Vision_transformer"
+  },
+  {
+   "title": "Wikimedia Commons: Vision_Transformer.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Vision_Transformer.png"
+  },
+  {
+   "title": "Dual Vision Transformer",
+   "url": "https://arxiv.org/abs/2207.04976"
+  },
+  {
+   "title": "MaxViT: Multi-Axis Vision Transformer",
+   "url": "https://arxiv.org/abs/2204.01697"
+  },
+  {
+   "title": "Vision Transformer Pruning",
+   "url": "https://arxiv.org/abs/2104.08500"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Vision transformer\" (revision 1385988714), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Vision_transformer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
