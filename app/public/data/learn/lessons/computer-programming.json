@@ -1,0 +1,94 @@
+{
+ "id": "computer-programming",
+ "title": "Computer programming",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-11T08:59:01+00:00",
+ "tldr": "Computer programming is the composition of sequences of instructions, called programs, that computers can follow to perform tasks. It typically involves designing and implementing algorithms, step-by-step specifications of procedures, by writing code in one or more programming languages.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Today, programmers generally use high-level programming languages that are more easily intelligible to humans than machine code, which is directly executed by the central processing unit. Proficient programming usually requires expertise in several different subjects, including knowledge of the application domain, details of programming languages and generic code libraries, specialized algorithms, and formal logic. Auxiliary tasks accompanying and related to programming include analyzing requirements, testing, debugging (investigating and fixing problems), implementation of build systems, and management of derived artifacts, such as programs' machine code. While these are sometimes considered programming, often the term *software development* is used for this larger overall process – with the terms *programming*, *implementation*, and *coding* reserved for the writing and editing of code per se.\n\n### Modern programming\n\nQuality requirements. Whatever the approach to development may be, the final program must satisfy some fundamental properties. The following properties are among the most important:\n\n- Reliability: how often the results of a program are correct. This depends on conceptual correctness of algorithms and minimization of programming mistakes, such as mistakes in resource management (e.g., buffer overflows and race conditions) and logic errors (such as division by zero or off-by-one errors).\n- Robustness: how well a program anticipates problems due to errors (not bugs). This includes situations such as incorrect, inappropriate or corrupt data, unavailability of needed resources such as memory, operating system services, and network connections, user error, and unexpected power outages.\n\n### Programming languages\n\nDifferent programming languages support different styles of programming (called *programming paradigms*). The choice of language used is subject to many considerations, such as company policy, suitability to task, availability of third-party packages, or individual preference. Ideally, the programming language best suited for the task at hand will be selected. Trade-offs from this ideal involve finding enough programmers who know the language to build a team, the availability of compilers for that language, and the efficiency with which programs written in a given language execute.\n\n### Learning to program\n\nLearning to program has a long history related to professional standards and practices, academic initiatives and curriculum, and commercial books and materials for students, self-taught learners, hobbyists, and others who desire to create or customize software for personal use. Since the 1960s, learning to program has taken on the characteristics of a *popular movement*, with the rise of academic disciplines, inspirational leaders, collective identities, and strategies to grow the movement and make institutionalize change. Through these social ideals and educational agendas, learning to code has become important not just for scientists and engineers, but for millions of citizens who have come to believe that creating software is beneficial to society and its members.",
+ "history": "Programmable devices have existed for centuries. As early as the 9th century, a programmable music sequencer was invented by the Persian Banu Musa brothers, who described an automated mechanical flute player in the *Book of Ingenious Devices*. In 1206, the Arab engineer Al-Jazari invented a programmable drum machine where a musical mechanical automaton could be made to play different rhythms and drum patterns, via pegs and cams. In 1801, the Jacquard loom could produce entirely different weaves by changing the \"program\" – a series of pasteboard cards with holes punched in them.\n\nCode-breaking algorithms have also existed for centuries. In the 9th century, the Arab mathematician Al-Kindi described a cryptographic algorithm for deciphering encrypted code, in *A Manuscript on Deciphering Cryptographic Messages*.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Graphics processing unit",
+  "Federated learning",
+  "Machine learning",
+  "Reinforcement learning",
+  "Supervised learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Computer programming?",
+   "back": "Computer programming is the composition of sequences of instructions, called programs, that computers can follow to perform tasks. It typically involves designing and implementing algorithms, step-by-step specifications of procedures, by writing code in one or more programming languages."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A systematic review of research on large language models for computer programming education",
+   "url": "https://arxiv.org/abs/2506.21818",
+   "summary": "Given the increasing demands in computer programming education and the rapid advancement of large language models (LLMs), LLMs play a critical role in programming education. This study provides a systematic review of selected empirical studies on LLMs in computer programming education, published from 2023 to March 2024. The data for this review were collected from Web of Science (SCI/SSCI), SCOPUS, and EBSCOhost databases, as well as three conference proceedings specialized in computer programming education. In total, 42 studies met the selection criteria and were reviewed using methods, including bibliometric analysis, thematic analysis, and structural topic modeling. This study offers an…",
+   "published": "2025-04-13",
+   "authors": [
+    "Meina Zhu",
+    "Lanyu Xu",
+    "Barbara Ericson"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Diagrammatic Basis for Computer Programming",
+   "url": "https://arxiv.org/abs/2512.07240",
+   "summary": "Tape diagrams provide a convenient graphical notation for arrows of rig categories, i.e., categories equipped with two monoidal products, $\\oplus$ and $\\otimes$. In this work, we introduce Kleene-Cartesian rig categories, namely rig categories where $\\otimes$ provides a Cartesian bicategory, while $\\oplus$ a Kleene bicategory. We show that the associated tape diagrams can conveniently deal with imperative programs and various program logic.",
+   "published": "2025-12-08",
+   "authors": [
+    "Filippo Bonchi",
+    "Alessandro Di Giorgio",
+    "Elena Di Lavore"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Cove: A Practical Quantum Computer Programming Framework",
+   "url": "https://arxiv.org/abs/0911.2423",
+   "summary": "While not yet in commercial existence, quantum computers have the ability to solve certain classes of problems that are not efficiently solvable on existing Turing Machine based (classical) computers. For quantum computers to be of use, methods of programming them must exist. Proposals exist for programming quantum computers, but all of the existing ones suffer from flaws that make them impractical in commercial software development environments. Cove is a framework for programming quantum computers that extends existing classical languages to allow for quantum computation, thus providing a quantum computing toolkit for commercial software developers. Since the target users of Cove are…",
+   "published": "2009-11-12",
+   "authors": [
+    "Matt Purkeypile"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Computer programming",
+   "url": "https://en.wikipedia.org/wiki/Computer_programming"
+  },
+  {
+   "title": "A systematic review of research on large language models for computer programming education",
+   "url": "https://arxiv.org/abs/2506.21818"
+  },
+  {
+   "title": "A Diagrammatic Basis for Computer Programming",
+   "url": "https://arxiv.org/abs/2512.07240"
+  },
+  {
+   "title": "Cove: A Practical Quantum Computer Programming Framework",
+   "url": "https://arxiv.org/abs/0911.2423"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Computer programming\" (revision 1389905778), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Computer_programming",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

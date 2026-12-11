@@ -1,0 +1,108 @@
+{
+ "id": "open-source-robotics",
+ "title": "Open-source robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-11T08:59:06+00:00",
+ "tldr": "Open-source robotics is a branch of robotics where robots are developed with open-source hardware and free and open-source software, publicly sharing blueprints, schematics, and source code. It is thus closely related to the open design movement, the maker movement and open science.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Requirements\n\nOpen source robotics means that information about the hardware is easily discerned, so that others can easily rebuild it. In turn, this requires design to use only easily available standard subcomponents and tools, and for the build process to be documented in detail including a bill of materials and detailed ('Ikea style') step-by-step building and testing instructions. (A CAD file alone is not sufficient, as it does not show the steps for performing or testing the build). These requirements are standard to open source hardware in general, and are formalised by various licenses, certifications, especially those defined by peer-reviewed journals such as the Journal of Open Hardware and HardwareX.\n\nLicensing requirements for open source robotics software follow those of standard open source software.\n\n### Hardware systems\n\nApplications to date include:\n\n- Robot arms, e.g., MeArm or Thor\n- Wheeled mobile robots. e.g., OpenScout\n- UAV quadcopters (drones) such as Agilicious\n- Four-legged robots such as the Open Dynamic Robot Initiative\n- Humanoid robots, e.g., iCub, Berkeley Humanoid Lite\n- Self-driving cars, e.g., OpenPodcar (→ Personal rapid transit)\n- Submersible robots, e.g., OpenFish\n- Laboratory robotics such as chemical liquid handling, e.g., Opentrons\n- Vertical farming\n- Swarm robots, e.g., HeRoSwarm\n- Domestic tasks: vacuum cleaning, floor washing and grass-mowing\n- Robot sports including robot combat and autonomous racing\n- Education\n\n### Hardware subcomponents\n\nMost open source hardware definitions allow non-open subcomponents to be used in modular design, as long as they are easily available. However many designs try to push openness down into as many subcomponents as possible, with the aim of ultimately reaching fully open designs.\n\nOpen hardware manual-drive vehicles and their subcomponents, such as from Open Source Ecology, are often used as starting points and extended with automation systems.\n\nOpen subcomponents can include open-source computing hardware as subcomponents, such as Arduino and RISC-V, as well as open source motors and drivers such as the Open Source Motor Controller and ODrive.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Open-source robotics?",
+   "back": "Open-source robotics is a branch of robotics where robots are developed with open-source hardware and free and open-source software, publicly sharing blueprints, schematics, and source code. It is thus closely related to the open design movement, the maker movement and open science."
+  }
+ ],
+ "figure": {
+  "file": "P058324-119830_(cropped).jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/P058324-119830_%28cropped%29.jpg/960px-P058324-119830_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:P058324-119830_(cropped).jpg",
+  "description": "The iCub Production Lab of the Center for Robotics and Intelligent Systems (CRIS)",
+  "author": "Piero Cruciatti - European Commission",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "PyRobot: An Open-source Robotics Framework for Research and Benchmarking",
+   "url": "https://arxiv.org/abs/1906.08236",
+   "summary": "This paper introduces PyRobot, an open-source robotics framework for research and benchmarking. PyRobot is a light-weight, high-level interface on top of ROS that provides a consistent set of hardware independent mid-level APIs to control different robots. PyRobot abstracts away details about low-level controllers and inter-process communication, and allows non-robotics researchers (ML, CV researchers) to focus on building high-level AI applications. PyRobot aims to provide a research ecosystem with convenient access to robotics datasets, algorithm implementations and models that can be used to quickly create a state-of-the-art baseline. We believe PyRobot, when paired up with low-cost…",
+   "published": "2019-06-19",
+   "authors": [
+    "Adithyavairavan Murali",
+    "Tao Chen",
+    "Kalyan Vasudev Alwala",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "!Imperio, smolVLA: The Implications of Data Poisoning on Open Source Robotics",
+   "url": "https://arxiv.org/abs/2607.04146",
+   "summary": "This work establishes that trigger-word data poisoning of vision language action models is practical, while at the same time the open-source robotics ecosystem holds trust assumptions about community contributions. A few poisoned samples can silently embed a backdoor that disables a robot on command. We evaluate this threat against smolVLA on a real-world pick-and-place task, training on three poison ratios and evaluating across different prompts on the LeRobot platform. Three poisoned episodes in 320 clean episodes suffice for a complete denial of service. Success rate drops to 0.0 plus minus 0.0% across all trigger-word conditions and the robot locks into a fixed joint configuration…",
+   "published": "2026-07-05",
+   "authors": [
+    "Stefan Bühler",
+    "Mark Schutera"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery",
+   "url": "https://arxiv.org/abs/2603.08490",
+   "summary": "Autonomous robot-assisted surgery demands reliable, high-precision platforms that strictly adhere to the safety and kinematic constraints of minimally invasive procedures. Existing research platforms, primarily based on the da Vinci Research Kit, suffer from cable-driven mechanical limitations that degrade state-space consistency and hinder the downstream training of reliable autonomous policies. We present an open-source, robot-agnostic Remote Center of Motion (RCM) controller based on a closed-form analytical velocity solver that enforces the trocar constraint deterministically without iterative optimization. The controller operates in Cartesian space, enabling any industrial manipulator…",
+   "published": "2026-03-09",
+   "authors": [
+    "Ariel Rodriguez",
+    "Lorenzo Mazza",
+    "Martin Lelis",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Open-source robotics",
+   "url": "https://en.wikipedia.org/wiki/Open-source_robotics"
+  },
+  {
+   "title": "Wikimedia Commons: P058324-119830_(cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:P058324-119830_(cropped).jpg"
+  },
+  {
+   "title": "PyRobot: An Open-source Robotics Framework for Research and Benchmarking",
+   "url": "https://arxiv.org/abs/1906.08236"
+  },
+  {
+   "title": "!Imperio, smolVLA: The Implications of Data Poisoning on Open Source Robotics",
+   "url": "https://arxiv.org/abs/2607.04146"
+  },
+  {
+   "title": "An Open-Source Robotics Research Platform for Autonomous Laparoscopic Surgery",
+   "url": "https://arxiv.org/abs/2603.08490"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Open-source robotics\" (revision 1388111124), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Open-source_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

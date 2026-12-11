@@ -1,0 +1,104 @@
+{
+ "id": "expectation-maximization-algorithm",
+ "title": "Expectation–maximization algorithm",
+ "field": "ai-ml",
+ "level": "advanced",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-11T08:58:18+00:00",
+ "tldr": "In statistics, an expectation–maximization (EM) algorithm is an iterative method to find (local) maximum likelihood or maximum a posteriori (MAP) estimates of parameters in statistical models, where the model depends on unobserved latent variables. The EM iteration alternates between performing an expectation (E) step, which creates a function for the expectation of the log-likelihood evaluated using the current estimate for the parameters, and a maximization (M) step, which computes parameters maximizing the expected log-likelihood found on the E step.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These parameter-estimates are then used to determine the distribution of the latent variables in the next E step. It can be used, for example, to estimate a mixture of gaussians, or to solve the multiple linear regression problem.\n\n### Introduction\n\nThe EM algorithm is used to find (local) maximum likelihood parameters of a statistical model in cases where the equations cannot be solved directly. Typically these models involve latent variables in addition to unknown parameters and known data observations. That is, either missing values exist among the data, or the model can be formulated more simply by assuming the existence of further unobserved data points. For example, a mixture model can be described more simply by assuming that each observed data point has a corresponding unobserved data point, or latent variable, specifying the mixture component to which each data point belongs.\n\n### Description\n\nThe symbols. Given the statistical model which generates a set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐗</mi></mrow></mstyle></mrow></math> of observed data, a set of unobserved latent data or missing values <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐙</mi></mrow></mstyle></mrow></math>, and a vector of unknown parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝜽</mi></mrow></mstyle></mrow></math>, along with a likelihood function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝜽</mi></mrow><mo>;</mo><mrow><mi>𝐗</mi></mrow><mo>,</mo><mrow><mi>𝐙</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐗</mi></mrow><mo>,</mo><mrow><mi>𝐙</mi></mrow><mo stretchy=\"false\">∣</mo><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the maximum likelihood estimate (MLE) of the unknown parameters is determined by maximizing the marginal likelihood of the observed data\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mi>L</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝜽</mi></mrow><mo>;</mo><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">∣</mo><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">∫</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐗</mi></mrow><mo>,</mo><mrow><mi>𝐙</mi></mrow><mo stretchy=\"false\">∣</mo><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mrow><mi>𝐙</mi></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">∫</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">∣</mo><mrow><mi>𝐙</mi></mrow><mo>,</mo><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">)</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐙</mi></mrow><mo stretchy=\"false\">∣</mo><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mrow><mi>𝐙</mi></mrow></mtd></mtr></mtable></mstyle></mrow></math>\n\nHowever, this quantity is often intractable since <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐙</mi></mrow></mstyle></mrow></math> is unobserved and the distribution of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐙</mi></mrow></mstyle></mrow></math> is unknown before attaining <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝜽</mi></mrow></mstyle></mrow></math>.\n\nThe EM algorithm. The EM algorithm seeks to find the maximum likelihood estimate of the marginal likelihood by iteratively applying these two steps:\n\nMore succinctly, we can write it as one equation:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝜽</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">=</mo><munder><mrow><mrow><mi>arg</mi><mo>⁡</mo><mo>max</mo></mrow></mrow><mrow><mrow><mi>𝜽</mi></mrow></mrow></munder><msub><mi mathvariant=\"normal\">E</mi><mrow><mrow><mrow><mi>𝐙</mi></mrow><mo stretchy=\"false\">∼</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">|</mo><mrow><mi>𝐗</mi></mrow><mo>,</mo><msup><mrow><mi>𝜽</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mrow><mo>[</mo><mi>log</mi><mo>⁡</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐗</mi></mrow><mo>,</mo><mrow><mi>𝐙</mi></mrow><mo stretchy=\"false\">|</mo><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">)</mo><mo>]</mo></mrow><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nInterpretation of the variables.\n\n### Properties\n\nAlthough an EM iteration does increase the observed data (i.e., marginal) likelihood function, no guarantee exists that the sequence converges to a maximum likelihood estimator. For multimodal distributions, this means that an EM algorithm may converge to a local maximum of the observed data likelihood function, depending on starting values. A variety of heuristic or metaheuristic approaches exist to escape a local maximum, such as random-restart hill climbing (starting with several different random initial estimates ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝜽</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mstyle></mrow></math>⁠), or applying simulated annealing methods.\n\nEM is especially useful when the likelihood is an exponential family, see Sundberg (2019, Ch. 8) for a comprehensive treatment: the E step becomes the sum of expectations of sufficient statistics, and the M step involves maximizing a linear function.",
+ "history": "The EM algorithm was explained and given its name in a classic 1977 paper by Arthur Dempster, Nan Laird, and Donald Rubin. They pointed out that the method had been \"proposed many times in special circumstances\" by earlier authors. One of the earliest is the gene-counting method for estimating allele frequencies by Cedric Smith. Another was proposed by H.O. Hartley in 1958, and Hartley and Hocking in 1977, from which many of the ideas in the Dempster–Laird–Rubin paper originated. Another one by S.K Ng, Thriyambakam Krishnan and G.J McLachlan in 1977. Hartley's ideas can be broadened to any grouped discrete distribution. A very detailed treatment of the EM method for exponential families was published by Rolf Sundberg in his thesis and several papers, following his collaboration with Per Martin-Löf and Anders Martin-Löf.",
+ "researcher_talk": null,
+ "real_world": "- EM is frequently used for parameter estimation of mixed models, notably in quantitative genetics.\n- In psychometrics, EM is an important tool for estimating item parameters and latent abilities of item response theory models.\n- With the ability to deal with missing data and observe unidentified variables, EM is becoming a useful tool to price and manage risk of a portfolio.\n- The EM algorithm (and its faster variant ordered subset expectation maximization) is also widely used in medical image reconstruction, especially in positron emission tomography, single-photon emission computed tomography, and x-ray computed tomography. See below for other faster variants of EM.",
+ "connections": [
+  "Indicator function",
+  "Probability distribution",
+  "Linear regression",
+  "Logistic regression"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Expectation–maximization algorithm?",
+   "back": "In statistics, an expectation–maximization (EM) algorithm is an iterative method to find (local) maximum likelihood or maximum a posteriori (MAP) estimates of parameters in statistical models, where the model depends on unobserved latent variables. The EM iteration alternates between performing an expectation (E) step, which creates a function for the expectation of the log-likelihood evaluated using the current estimate for the parameters, and a maximization (M) step, which computes parameters maximizing the expected log-likelihood found on the E step."
+  }
+ ],
+ "figure": {
+  "file": "EM_Clustering_of_Old_Faithful_data.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/6/69/EM_Clustering_of_Old_Faithful_data.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:EM_Clustering_of_Old_Faithful_data.gif",
+  "description": "EM Clustering of Old Faithful data. Starting with a random assignment and unit spheres (note that the axes have different scales), EM quickly adapts to the dataset. X axis is the duration of the geyser eruption, Y axis is the delay from the previous eruption.",
+  "author": "Chire",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "A Tutorial on the Expectation-Maximization Algorithm Including Maximum-Likelihood Estimation and EM Training of Probabilistic Context-Free Grammars",
+   "url": "https://arxiv.org/abs/cs/0412015v2",
+   "summary": "The paper gives a brief review of the expectation-maximization algorithm (Dempster 1977) in the comprehensible framework of discrete mathematics. In Section 2, two prominent estimation methods, the relative-frequency estimation and the maximum-likelihood estimation are presented. Section 3 is dedicated to the expectation-maximization algorithm and a simpler variant, the generalized expectation-maximization algorithm. In Section 4, two loaded dice are rolled. A more interesting example is presented in Section 5: The estimation of probabilistic context-free grammars.",
+   "published": "2004-12-03",
+   "authors": [
+    "Detlef Prescher"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Expectation-Maximization Algorithm",
+   "url": "https://arxiv.org/abs/1908.06655",
+   "summary": "Clustering algorithms are a cornerstone of machine learning applications. Recently, a quantum algorithm for clustering based on the k-means algorithm has been proposed by Kerenidis, Landman, Luongo and Prakash. Based on their work, we propose a quantum expectation-maximization (EM) algorithm for Gaussian mixture models (GMMs). The robustness and quantum speedup of the algorithm is demonstrated. We also show numerically the advantage of GMM over k-means for non-trivial cluster data.",
+   "published": "2019-08-19",
+   "authors": [
+    "Hideyuki Miyahara",
+    "Kazuyuki Aihara",
+    "Wolfgang Lechner"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Deterministic Quantum Annealing Expectation-Maximization Algorithm",
+   "url": "https://arxiv.org/abs/1704.05822",
+   "summary": "Maximum likelihood estimation (MLE) is one of the most important methods in machine learning, and the expectation-maximization (EM) algorithm is often used to obtain maximum likelihood estimates. However, EM heavily depends on initial configurations and fails to find the global optimum. On the other hand, in the field of physics, quantum annealing (QA) was proposed as a novel optimization approach. Motivated by QA, we propose a quantum annealing extension of EM, which we call the deterministic quantum annealing expectation-maximization (DQAEM) algorithm. We also discuss its advantage in terms of the path integral formulation. Furthermore, by employing numerical simulations, we illustrate…",
+   "published": "2017-04-19",
+   "authors": [
+    "Hideyuki Miyahara",
+    "Koji Tsumura",
+    "Yuki Sughiyama"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Expectation–maximization algorithm",
+   "url": "https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm"
+  },
+  {
+   "title": "Wikimedia Commons: EM_Clustering_of_Old_Faithful_data.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:EM_Clustering_of_Old_Faithful_data.gif"
+  },
+  {
+   "title": "A Tutorial on the Expectation-Maximization Algorithm Including Maximum-Likelihood Estimation and EM Training of Probabilistic Context-Free Grammars",
+   "url": "https://arxiv.org/abs/cs/0412015v2"
+  },
+  {
+   "title": "Quantum Expectation-Maximization Algorithm",
+   "url": "https://arxiv.org/abs/1908.06655"
+  },
+  {
+   "title": "Deterministic Quantum Annealing Expectation-Maximization Algorithm",
+   "url": "https://arxiv.org/abs/1704.05822"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Expectation–maximization algorithm\" (revision 1369278721), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Expectation%E2%80%93maximization_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

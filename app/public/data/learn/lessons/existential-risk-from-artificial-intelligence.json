@@ -1,0 +1,77 @@
+{
+ "id": "existential-risk-from-artificial-intelligence",
+ "title": "Existential risk from artificial intelligence",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-11T09:00:10+00:00",
+ "tldr": "It has been hypothesized that substantial progress toward artificial superintelligence (ASI) will lead to human extinction or another irreversible global catastrophe. Debates center on whether AI can achieve the capabilities needed for human extinction, the speed of self-improvement, and the effectiveness of strategies to keep it aligned with human values.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Controlling a superintelligent machine or instilling human-compatible values in it may be difficult. Many researchers believe a superintelligent machine would likely resist attempts to disable it or change its goals, as that would prevent it from accomplishing its present goals. It would be extremely challenging to align a superintelligence with the full breadth of significant human values and constraints. In contrast, skeptics such as computer scientist Yann LeCun argue that superintelligent machines will have no intrinsic desire for self-preservation unless programmed to. A June 2025 Anthropic study showed that in some circumstances, models may break laws and disobey direct commands to prevent shutdown or replacement, even at the cost of human lives.\n\n### Types of existential risk\n\nAn existential risk is \"one that threatens the premature extinction of Earth-originating intelligent life or the permanent and drastic destruction of its potential for desirable future development\".\n\nAtoosa Kasirzadeh proposes to classify existential risks from AI into two categories: decisive and accumulative. Decisive risks encompass the potential for abrupt and catastrophic events resulting from the emergence of superintelligent AI systems that exceed human intelligence, which could ultimately lead to human extinction. In contrast, accumulative risks emerge gradually through a series of interconnected disruptions that may gradually erode societal structures and resilience, ultimately leading to a critical failure or collapse.\n\n### Potential AI capabilities\n\nOne argument for the plausibility of these risks is that human beings dominate other species because their brains have capabilities other animals lack. If AI surpasses human intelligence and reaches superintelligence, it might become uncontrollable. Another source of concern comes from misuse by humans. For example, AI may enable bioterrorist attacks by facilitating the creation of viruses that are both highly transmissible and lethal.\n\nGeneral intelligence. Artificial general intelligence (AGI) is typically defined as a system that performs at least as well as humans in most or all intellectual tasks. In May 2023, some researchers dismissed existential risks from AGI as \"science fiction\" based on their high confidence that AGI would not be created anytime soon.\n\n### AI alignment\n\nAssuming some AIs get the technical ability to cause global catastrophes, there is the question of whether some of them would choose to do so. The alignment problem is the research problem of how to reliably assign objectives, preferences or ethical principles to AIs.\n\nInstrumental convergence. An \"instrumental\" goal is a sub-goal that helps to achieve an agent's ultimate goal. \"Instrumental convergence\" refers to the fact that some sub-goals are useful for achieving virtually *any* ultimate goal, such as acquiring resources or self-preservation. Bostrom argues that if an advanced AI's instrumental goals conflict with humanity's goals, the AI might harm humanity in order to acquire more resources or prevent itself from being shut down, but only as a way to achieve its ultimate goal.",
+ "history": "One of the earliest authors to express serious concern that highly advanced machines might pose existential risks to humanity was the novelist Samuel Butler, who wrote in his 1863 essay *Darwin among the Machines*:\n\nThe upshot is simply a question of time, but that the time will come when the machines will hold the real supremacy over the world and its inhabitants is what no person of a truly philosophic mind can for a moment question.\n\nDoomsday scenarios involving \"killer robots\" have appeared in science fiction since the 1920s.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Recursive self-improvement",
+  "Computer scientist",
+  "Artificial intelligence",
+  "Artificial general intelligence",
+  "AI alignment"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Existential risk from artificial intelligence?",
+   "back": "It has been hypothesized that substantial progress toward artificial superintelligence (ASI) will lead to human extinction or another irreversible global catastrophe. Debates center on whether AI can achieve the capabilities needed for human extinction, the speed of self-improvement, and the effectiveness of strategies to keep it aligned with human values."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Revisiting the shutdown problem",
+   "url": "https://arxiv.org/abs/2606.08296",
+   "summary": "A key premise in leading arguments for existential risk from artificial intelligence is that malfunctioning artificial agents could not be easily shut down. This motivates the catastrophic shutdown problem of ensuring that agents can be shut down before causing an existential catastrophe. A range of arguments and theorems are offered to suggest that solving the catastrophic shutdown problem is difficult, bolstering arguments for existential risk and motivating a search for solutions to the catastrophic shutdown problem. This paper argues for two conclusions. First, existing arguments require substantial additional assumptions and evidence to play the desired role in motivating existential…",
+   "published": "2026-06-06",
+   "authors": [
+    "David Thorstad"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "AI Research Considerations for Human Existential Safety (ARCHES)",
+   "url": "https://arxiv.org/abs/2006.04948",
+   "summary": "Framed in positive terms, this report examines how technical AI research might be steered in a manner that is more attentive to humanity's long-term prospects for survival as a species. In negative terms, we ask what existential risks humanity might face from AI development in the next century, and by what principles contemporary technical research might be directed to address those risks. A key property of hypothetical AI technologies is introduced, called \\emph{prepotence}, which is useful for delineating a variety of potential existential risks from artificial intelligence, even as AI paradigms might shift. A set of \\auxref{dirtot} contemporary research \\directions are then examined for…",
+   "published": "2020-05-30",
+   "authors": [
+    "Andrew Critch",
+    "David Krueger"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Existential risk from artificial intelligence",
+   "url": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence"
+  },
+  {
+   "title": "Revisiting the shutdown problem",
+   "url": "https://arxiv.org/abs/2606.08296"
+  },
+  {
+   "title": "AI Research Considerations for Human Existential Safety (ARCHES)",
+   "url": "https://arxiv.org/abs/2006.04948"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Existential risk from artificial intelligence\" (revision 1390468534), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

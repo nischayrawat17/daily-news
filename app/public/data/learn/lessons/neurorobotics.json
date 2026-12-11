@@ -1,0 +1,96 @@
+{
+ "id": "neurorobotics",
+ "title": "Neurorobotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-11T08:58:10+00:00",
+ "tldr": "Neurorobotics is the combined study of neuroscience, robotics, and artificial intelligence. It is the science and technology of embodied autonomous neural systems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Neural systems include brain-inspired algorithms (e.g. connectionist networks), computational models of biological neural networks (e.g. artificial spiking neural networks, large-scale simulations of neural microcircuits) and actual biological systems (e.g. *in vivo* and *in vitro* neural nets). Such neural systems can be embodied in machines with mechanical or any other forms of physical actuation. This includes robots, prosthetic or wearable systems but also, at smaller scale, micro-machines and, at the larger scales, furniture and infrastructures. Neurorobotics is that branch of neuroscience with robotics, which deals with the study and application of science and technology of embodied autonomous neural systems like brain-inspired algorithms. It is based on the idea that the brain is embodied and the body is embedded in the environment. Therefore, most neurorobots are required to function in the real world, as opposed to a simulated environment.\n\n### Major classes of models\n\nNeurorobots can be divided into various major classes based on the robot's purpose. Each class is designed to implement a specific mechanism of interest for study. Common types of neurorobots are those used to study motor control, memory, action selection, and perception.\n\nLocomotion and motor control. Neurorobots are often used to study motor feedback and control systems, and have proved their merit in developing controllers for robots. Locomotion is modeled by a number of neurologically inspired theories on the action of motor systems. Locomotion control has been mimicked using models or central pattern generators, clumps of neurons capable of driving repetitive behavior, to make four-legged walking robots.\n\n### Biological robots\n\nBiological robots are not officially neurorobots in that they are not neurologically inspired AI systems, but actual neuron tissue wired to a robot. This employs the use of cultured neural networks to study brain development or neural interactions. These typically consist of a neural culture raised on a multielectrode array (MEA), which is capable of both recording the neural activity and stimulating the tissue. In some cases, the MEA is connected to a computer which presents a simulated environment to the brain tissue and translates brain activity into actions in the simulation, as well as providing sensory feedback The ability to record neural activity gives researchers a window into a brain, which they can use to learn about a number of the same issues neurorobots are used for.\n\n### Implications for neuroscience\n\nNeuroscientists benefit from neurorobotics because it provides a blank slate to test various possible methods of brain function in a controlled and testable environment. While robots are more simplified versions of the systems they emulate, they are more specific, allowing more direct testing of the issue at hand. They also have the benefit of being accessible at all times, while it is more difficult to monitor large portions of a brain while the human or animal is active, especially individual neurons.\n\nThe development of neuroscience has produced neural treatments. These include pharmaceuticals and neural rehabilitation. Progress is dependent on an intricate understanding of the brain and how exactly it functions.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Neurorobotics?",
+   "back": "Neurorobotics is the combined study of neuroscience, robotics, and artificial intelligence. It is the science and technology of embodied autonomous neural systems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Autonomous Driving Simulator based on Neurorobotics Platform",
+   "url": "https://arxiv.org/abs/2301.00089",
+   "summary": "There are many artificial intelligence algorithms for autonomous driving, but directly installing these algorithms on vehicles is unrealistic and expensive. At the same time, many of these algorithms need an environment to train and optimize. Simulation is a valuable and meaningful solution with training and testing functions, and it can say that simulation is a critical link in the autonomous driving world. There are also many different applications or systems of simulation from companies or academies such as SVL and Carla. These simulators flaunt that they have the closest real-world simulation, but their environment objects, such as pedestrians and other vehicles around the…",
+   "published": "2022-12-31",
+   "authors": [
+    "Wei Cao",
+    "Liguo Zhou",
+    "Yuhong Huang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Neurorobotics Approach to Behaviour Selection based on Human Activity Recognition",
+   "url": "https://arxiv.org/abs/2107.12540",
+   "summary": "Behaviour selection has been an active research topic for robotics, in particular in the field of human-robot interaction. For a robot to interact effectively and autonomously with humans, the coupling between techniques for human activity recognition, based on sensing information, and robot behaviour selection, based on decision-making mechanisms, is of paramount importance. However, most approaches to date consist of deterministic associations between the recognised activities and the robot behaviours, neglecting the uncertainty inherent to sequential predictions in real-time applications. In this paper, we address this gap by presenting a neurorobotics approach based on computational…",
+   "published": "2021-07-27",
+   "authors": [
+    "Caetano M. Ranieri",
+    "Renan C. Moioli",
+    "Patricia A. Vargas",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Nengo and low-power AI hardware for robust, embedded neurorobotics",
+   "url": "https://arxiv.org/abs/2007.10227",
+   "summary": "In this paper we demonstrate how the Nengo neural modeling and simulation libraries enable users to quickly develop robotic perception and action neural networks for simulation on neuromorphic hardware using familiar tools, such as Keras and Python. We identify four primary challenges in building robust, embedded neurorobotic systems: 1) developing infrastructure for interfacing with the environment and sensors; 2) processing task specific sensory signals; 3) generating robust, explainable control signals; and 4) compiling neural networks to run on target hardware. Nengo helps to address these challenges by: 1) providing the NengoInterfaces library, which defines a simple but powerful API…",
+   "published": "2020-07-20",
+   "authors": [
+    "Travis DeWolf",
+    "Pawel Jaworski",
+    "Chris Eliasmith"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Neurorobotics",
+   "url": "https://en.wikipedia.org/wiki/Neurorobotics"
+  },
+  {
+   "title": "Autonomous Driving Simulator based on Neurorobotics Platform",
+   "url": "https://arxiv.org/abs/2301.00089"
+  },
+  {
+   "title": "A Neurorobotics Approach to Behaviour Selection based on Human Activity Recognition",
+   "url": "https://arxiv.org/abs/2107.12540"
+  },
+  {
+   "title": "Nengo and low-power AI hardware for robust, embedded neurorobotics",
+   "url": "https://arxiv.org/abs/2007.10227"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Neurorobotics\" (revision 1385597694), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Neurorobotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

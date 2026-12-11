@@ -1,0 +1,92 @@
+{
+ "id": "bacon-shor-code",
+ "title": "Bacon–Shor code",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-11T08:58:23+00:00",
+ "tldr": "The Bacon–Shor code is a subsystem error correcting code. In a subsystem code, information is encoded in a subsystem of a Hilbert space.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Subsystem codes lend to simplified error correcting procedures unlike codes which encode information in the subspace of a Hilbert space. This simplicity led to the first claim of fault tolerant circuit demonstration on a quantum computer. It is named after Dave Bacon and Peter Shor. Given the stabilizer generators of Shor's code: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><msub><mi>X</mi><mrow><mn>3</mn></mrow></msub><msub><mi>X</mi><mrow><mn>4</mn></mrow></msub><msub><mi>X</mi><mrow><mn>5</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><msub><mi>X</mi><mrow><mn>6</mn></mrow></msub><msub><mi>X</mi><mrow><mn>7</mn></mrow></msub><msub><mi>X</mi><mrow><mn>8</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>0</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>3</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>4</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>4</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>5</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>6</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>7</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>7</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>8</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, 4 stabilizers can be removed from this generator by recognizing gauge symmetries in the code to get: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><msub><mi>X</mi><mrow><mn>3</mn></mrow></msub><msub><mi>X</mi><mrow><mn>4</mn></mrow></msub><msub><mi>X</mi><mrow><mn>5</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><msub><mi>X</mi><mrow><mn>6</mn></mrow></msub><msub><mi>X</mi><mrow><mn>7</mn></mrow></msub><msub><mi>X</mi><mrow><mn>8</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>0</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>3</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>4</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>6</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>7</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>2</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>4</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>5</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>7</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>8</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. Error correction is now simplified because 4 stabilizers are needed to measure errors instead of 8. A gauge group can be created from the stabilizer generators:<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><msub><mi>X</mi><mrow><mn>8</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>4</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>5</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>5</mn></mrow></msub><msub><mi>X</mi><mrow><mn>8</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>0</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>0</mn></mrow></msub><msub><mi>X</mi><mrow><mn>6</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>3</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>4</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>3</mn></mrow></msub><msub><mi>X</mi><mrow><mn>6</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><msub><mi>X</mi><mrow><mn>7</mn></mrow></msub><mo>,</mo><msub><mi>X</mi><mrow><mn>4</mn></mrow></msub><msub><mi>X</mi><mrow><mn>7</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>6</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>7</mn></mrow></msub><mo>,</mo><msub><mi>Z</mi><mrow><mn>7</mn></mrow></msub><msub><mi>Z</mi><mrow><mn>8</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. Given that the Bacon–Shor code is defined on a square lattice where the qubits are placed on the vertices; laying the qubits on a grid in a way that corresponds to the gauge group shows how only 2 qubit nearest-neighbor measurements are needed to infer the error syndromes.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Shor code",
+  "Five-qubit error correcting code",
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bacon–Shor code?",
+   "back": "The Bacon–Shor code is a subsystem error correcting code. In a subsystem code, information is encoded in a subsystem of a Hilbert space."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Approximate Bacon-Shor Code and Holography",
+   "url": "https://arxiv.org/abs/2010.05960",
+   "summary": "We explicitly construct a class of holographic quantum error correction codes with non-trivial centers in the code subalgebra. Specifically, we use the Bacon-Shor codes and perfect tensors to construct a gauge code (or a stabilizer code with gauge-fixing), which we call the holographic hybrid code. This code admits a local log-depth encoding/decoding circuit, and can be represented as a holographic tensor network which satisfies an analog of the Ryu-Takayanagi formula and reproduces features of the sub-region duality. We then construct approximate versions of the holographic hybrid codes by \"skewing\" the code subspace, where the size of skewing is analogous to the size of the gravitational…",
+   "published": "2020-10-12",
+   "authors": [
+    "ChunJun Cao",
+    "Brad Lackey"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimal Bacon-Shor codes",
+   "url": "https://arxiv.org/abs/1209.0794",
+   "summary": "We study the performance of Bacon-Shor codes, quantum subsystem codes which are well suited for applications to fault-tolerant quantum memory because the error syndrome can be extracted by performing two-qubit measurements. Assuming independent noise, we find the optimal block size in terms of the bit-flip error probability p_X and the phase error probability p_Z, and determine how the probability of a logical error depends on p_X and p_Z. We show that a single Bacon-Shor code block, used by itself without concatenation, can provide very effective protection against logical errors if the noise is highly biased (p_Z / p_X >> 1) and the physical error rate p_Z is a few percent or below. We…",
+   "published": "2012-09-04",
+   "authors": [
+    "John Napp",
+    "John Preskill"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Direct measurement of Bacon-Shor code stabilizers",
+   "url": "https://arxiv.org/abs/1804.01127",
+   "summary": "A Bacon-Shor code is a subsystem quantum error-correcting code on an $L \\times L$ lattice where the $2(L-1)$ weight-$2L$ stabilizers are usually inferred from the measurements of $(L-1)^2$ weight-2 gauge operators. Here we show that the stabilizers can be measured directly and fault tolerantly with bare ancillary qubits by constructing circuits that follow the pattern of gauge operators. We then examine the implications of this method for small quantum error-correcting codes by comparing distance 3 versions of the rotated surface code and the Bacon-Shor code with the standard depolarizing model and in the context of a trapped ion quantum computer. We find that for a simple circuit of…",
+   "published": "2018-04-03",
+   "authors": [
+    "Muyuan Li",
+    "Daniel Miller",
+    "Kenneth R. Brown"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bacon–Shor code",
+   "url": "https://en.wikipedia.org/wiki/Bacon%E2%80%93Shor_code"
+  },
+  {
+   "title": "Approximate Bacon-Shor Code and Holography",
+   "url": "https://arxiv.org/abs/2010.05960"
+  },
+  {
+   "title": "Optimal Bacon-Shor codes",
+   "url": "https://arxiv.org/abs/1209.0794"
+  },
+  {
+   "title": "Direct measurement of Bacon-Shor code stabilizers",
+   "url": "https://arxiv.org/abs/1804.01127"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bacon–Shor code\" (revision 1314210574), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bacon%E2%80%93Shor_code",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
