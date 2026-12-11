@@ -1,37 +1,68 @@
 {
- "generated_at": "2026-12-10T01:21:30+00:00",
- "date": "2026-12-09",
+ "generated_at": "2026-12-11T04:14:35+00:00",
+ "date": "2026-12-10",
  "llm": "none",
  "counts": {
-  "robotics": 14,
   "quantum": 6,
-  "ai-ml": 14,
-  "general-tech": 6
+  "robotics": 14,
+  "general-tech": 6,
+  "ai-ml": 14
  },
  "items": [
   {
-   "id": "e0a200d5a9427c4b4f5ac45b71c939bad047e377",
-   "title": "Robot learning: From the decade of action to the decade of interaction",
-   "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aej9312?af=R",
-   "source": "Science Robotics",
-   "published": "2026-12-09T08:00:00+00:00",
+   "id": "a2e8cda2b19b18e3864e240b6a944a90a9edfa22",
+   "title": "Benevolent AI agent swarms can bend a rogue agent’s behavior",
+   "url": "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior?utm_medium=rss&utm_source=rss",
+   "source": "IBM Research",
+   "published": "2026-12-10T13:00:00+00:00",
    "fields": [
-    "robotics"
+    "ai",
+    "quantum"
    ],
-   "bucket": "robotics",
+   "bucket": "quantum",
    "tier": "top",
-   "score": 7.211,
+   "score": 6.788,
    "coverage": 1,
    "intersection": true,
-   "summary": "Robot learning has spent a decade learning to act. Yet, what today’s policies learn remains hard to inspect, correct, or reuse. The next decade may be spent learning to interact: exchanging knowledge and capabilities with people and other robots through shared abstractions, without retraining for every change.",
+   "summary": "IBM researchers are investigating how AI agents themselves can help govern multi-agent systems.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Science Robotics",
-     "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aej9312?af=R"
+     "title": "IBM Research",
+     "url": "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior?utm_medium=rss&utm_source=rss"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "2443fe47d4ad4ffa79bf3f3caea4a63f7b7fea8f",
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+   "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+   "source": "MIT News AI",
+   "published": "2026-12-10T05:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "top",
+   "score": 6.522,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT News AI",
+     "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210"
     }
    ],
    "also_covered_by": [],
@@ -49,7 +80,7 @@
    ],
    "bucket": "quantum",
    "tier": "top",
-   "score": 7.075,
+   "score": 6.225,
    "coverage": 1,
    "intersection": true,
    "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
@@ -67,57 +98,452 @@
    "kind": "article"
   },
   {
-   "id": "51fe6a6f4ff044362bf09ddf182f032ad54f4257",
-   "title": "Wellcome Leap launches Quantum for Bio 2.0, IBM to support",
-   "url": "https://research.ibm.com/blog/q4bio-2-0?utm_medium=rss&utm_source=rss",
-   "source": "IBM Research",
-   "published": "2026-12-09T14:00:00+00:00",
+   "id": "d1cb2b766bceb517c166cdb1ad4bf0161aa68398",
+   "title": "Worst Car Rental Ever",
+   "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "source": "blog.rongarret.info via HN",
+   "published": "2026-12-10T19:44:36+00:00",
    "fields": [
-    "ai",
-    "quantum"
+    "general-tech"
    ],
-   "bucket": "quantum",
+   "bucket": "general-tech",
    "tier": "top",
-   "score": 6.941,
+   "score": 6.065,
    "coverage": 1,
-   "intersection": true,
-   "summary": "IBM will give research teams in Wellcome Leap's new $40 million program access to its quantum computers.",
+   "intersection": false,
+   "summary": "The last time I wrote a post like this was seventeen years ago . Bad things happen from time to time. For the most part I try to just deal...",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "IBM Research",
-     "url": "https://research.ibm.com/blog/q4bio-2-0?utm_medium=rss&utm_source=rss"
+     "title": "blog.rongarret.info via HN",
+     "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "d724972858ae0ec25746c23db93acf35c47bdd1f",
-   "title": "Why are we taking AI executives seriously?",
-   "url": "https://news.ycombinator.com/item?id=50822944",
-   "source": "news.ycombinator.com via HN",
-   "published": "2026-12-09T14:23:33+00:00",
+   "id": "51e9e8424d8d890710ed1448606cbe1e45ac689a",
+   "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+   "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+   "source": "The Robot Report",
+   "published": "2026-12-10T16:27:27+00:00",
    "fields": [
-    "ai"
+    "robotics"
    ],
-   "bucket": "ai-ml",
+   "bucket": "robotics",
    "tier": "top",
-   "score": 6.457,
+   "score": 5.923,
    "coverage": 1,
-   "intersection": false,
-   "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has…",
+   "intersection": true,
+   "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "news.ycombinator.com via HN",
-     "url": "https://news.ycombinator.com/item?id=50822944"
+     "title": "The Robot Report",
+     "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "e68e051456bba9dd42a6e2fa9eba55214ccafaca",
+   "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
+   "url": "https://www.nature.com/articles/d41586-026-03855-w",
+   "source": "Nature",
+   "published": "2026-12-10T00:00:00+00:00",
+   "fields": [
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "top",
+   "score": 5.885,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-03855-w"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "4afd86064fd8cf57380e81a48b4bd5f2abc3f513",
+   "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+   "url": "https://www.nature.com/articles/d41586-026-04063-2",
+   "source": "Nature",
+   "published": "2026-12-10T00:00:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "top",
+   "score": 5.885,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Nature",
+     "url": "https://www.nature.com/articles/d41586-026-04063-2"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c93b8049900f0451558b2d942999939ab225af9a",
+   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+   "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+   "source": "TechCrunch",
+   "published": "2026-12-10T14:00:00+00:00",
+   "fields": [
+    "ai",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "top",
+   "score": 5.825,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Hubber, a London-based startup, is building out members-only sites called PowerHubs, which are equipped with ultra-rapid charging bays that can deliver up to 600 kilowatts of power.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "a11d57f90ec8f0bec81e5fc112b84b94557b6396",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "source": "blog.dera.page via HN",
+   "published": "2026-12-10T20:13:06+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "top",
+   "score": 5.683,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLabâs own CLI. There is no opt-out.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "blog.dera.page via HN",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "6038bf24f14a4bd6e1b6dee62430b5c5dd220ce3",
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI News",
+   "published": "2026-12-10T15:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "top",
+   "score": 5.364,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "OpenAI News",
+     "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "d6e758729ce5088561da7c9c8c85caa78b38c3ca",
+   "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation",
+   "url": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-10T17:10:42+00:00",
+   "fields": [
+    "ml",
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 5.953,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC‘s connectivity-aware quantum Fourier transform (Twine QFT) within Classiq‘s synthesis engine. In an eight-qubit benchmark on a 3 × 3 grid with nearest-neighbour connectivity, the approach reduced circuit depth from 94 to 36 layers and two-qubit gate count from 76 […]",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c75683e9a0581ff00ca18d71c76445a13a3dbb1c",
+   "title": "Qwen-SVG",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source": "github.com via HN",
+   "published": "2026-12-10T12:50:21+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.782,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Contribute to QwenLM/Qwen-SVG development by creating an account on GitHub.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "github.com via HN",
+     "url": "https://github.com/QwenLM/Qwen-SVG"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c34c7716002193169bcb78cfe07432fdc2e8a633",
+   "title": "BT, Telefónica Germany and Vodafone Explore Quantum Computing with GSMA Foundry and QCentroid",
+   "url": "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-10T10:50:24+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 5.71,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "GSMA Foundry and QCentroid have launched a Quantum Computing Implementation Playbook and Discovery Sandbox to help mobile operators assess and test quantum computing applications in network operations. BT, Telefónica Germany and Vodafone are using the initiative to explore potential applications in network energy optimisation, equipment sleep-mode scheduling and infrastructure planning. The…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/10/gsma-foundry-qcentroid-quantum-computing-mobile-operators/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "d72d9cd749680b1d4516bc27c87ba077d434f578",
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "source": "Wired",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fields": [
+    "ai",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 5.615,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Wired",
+     "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "8c1a6fdfffa7d30c3b28c62d22933d9de4fc8ccd",
+   "title": "Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R",
+   "source": "Science",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.615,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Nitrate promotes plant shoot growth, which is fundamental to photosynthesis, biomass, reproduction, and integrated carbon-nitrogen growth networks by unknown molecular mechanisms. Real-time single-cell imaging with a NIN-like protein 7 (NLP7)–based biosensor revealed rapid root-to-shoot nitrate mobilization. Cytoplasmic NLP7-triggered Ca 2+ signature drives group-III calcium-sensor protein kinase…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Science",
+     "url": "https://www.science.org/doi/abs/10.1126/science.aed2894?af=R"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "484403594872e0158efd4b0b6c6d98c2625c92fc",
+   "title": "A workhorse of quantum computing gets a long-overdue makeover",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R",
+   "source": "Science",
+   "published": "2026-12-10T07:00:11+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 5.583,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "New Josephson junction outperforms conventional versions in tests of superconducting qubits",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Science",
+     "url": "https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "7b1a4ae4f2a5fc81bd6ab95a6956886f64f48422",
+   "title": "Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R",
+   "source": "Science",
+   "published": "2026-12-10T07:00:11+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.583,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Bread making is among the oldest food technologies worldwide and is a milestone for cultural diversity, dating back to 14,000 years ago in the Near East. It was developed independently in different periods and regions and is connected to both mobile hunter-gatherers and agricultural or state-based societies. This study fills a regional gap in the global history of breads by documenting a…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Science",
+     "url": "https://www.science.org/doi/abs/10.1126/science.aee9865?af=R"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "7018d27e32e36124303ac0086e5a0fada772943c",
+   "title": "Private equity is making pet care worse, vets and owners say",
+   "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+   "source": "berkeleyside.org via HN",
+   "published": "2026-12-10T18:25:25+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 5.546,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Two vets have founded a new clinic free from “corporate overlords.” A pet owner blames Berkeley Dog & Cat Hospital for his dachshund’s death.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "berkeleyside.org via HN",
+     "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "943cb21e642c292e36285b0a1774e2961da3546c",
+   "title": "Gemini Transcribe 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "source": "blog.google via HN",
+   "published": "2026-12-10T17:17:34+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.448,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "blog.google via HN",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
     }
    ],
    "also_covered_by": [],
@@ -134,8 +560,8 @@
     "robotics"
    ],
    "bucket": "robotics",
-   "tier": "top",
-   "score": 6.395,
+   "tier": "more",
+   "score": 5.372,
    "coverage": 1,
    "intersection": true,
    "summary": "ARLOG launched an AI-vision robotic piece-picking system that turns AutoStore ports into continuous automated stations for varied warehouse goods.",
@@ -153,30 +579,59 @@
    "kind": "article"
   },
   {
-   "id": "6c9de9b35b721262ff0cbd18ee50a142c62d9d50",
-   "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-   "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-   "source": "TechCrunch",
-   "published": "2026-12-09T21:17:22+00:00",
+   "id": "309d0c9ecfc1484b384e126d2ba0cfb3a4b0b49d",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source": "Google DeepMind",
+   "published": "2026-12-10T13:59:25+00:00",
    "fields": [
     "ai",
-    "ml",
-    "robotics"
+    "general-tech",
+    "ml"
    ],
-   "bucket": "robotics",
-   "tier": "top",
-   "score": 6.278,
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.325,
    "coverage": 1,
-   "intersection": true,
-   "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+   "intersection": false,
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+     "title": "Google DeepMind",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "26704865ba4f1c547bd02f2ffc8d93380c1fe332",
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "OpenAI News",
+   "published": "2026-12-10T14:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.325,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "OpenAI News",
+     "url": "https://openai.com/index/honoring-human-rights-defenders"
     }
    ],
    "also_covered_by": [],
@@ -192,8 +647,8 @@
     "robotics"
    ],
    "bucket": "robotics",
-   "tier": "top",
-   "score": 6.198,
+   "tier": "more",
+   "score": 5.281,
    "coverage": 1,
    "intersection": true,
    "summary": "Over the Thanksgiving season, Neuralink users were able to use the company's technology to independently control robotic arms.",
@@ -211,372 +666,351 @@
    "kind": "article"
   },
   {
-   "id": "5f4091683812d8c6e67f77b21e3fc8a6af6f664c",
-   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-   "url": "https://twitter.com/i/trending/2130681329087906197",
-   "source": "twitter.com via HN",
-   "published": "2026-12-09T18:43:50+00:00",
+   "id": "869e6acd58c424dabb2d55096acbc5bce9f8b937",
+   "title": "Additional privacy information for Australian users",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "source": "OpenAI News",
+   "published": "2026-12-10T12:00:00+00:00",
    "fields": [
-    "general-tech"
+    "ai",
+    "ml"
    ],
-   "bucket": "general-tech",
-   "tier": "top",
-   "score": 6.135,
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.251,
    "coverage": 1,
    "intersection": false,
-   "summary": "Music publishers like Universal Music Publishing Group and Concord amended their complaint, alleging co-founder Benjamin Mann used BitTorrent in June 2021 to grab the books for Claude AI training data, infringing 714 works and seeking over $107 million in damages. Amodei and Mann confirmed in discovery responses that Amodei discussed and approved the plan, without which it wouldn't have happened.…",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "twitter.com via HN",
-     "url": "https://twitter.com/i/trending/2130681329087906197"
+     "title": "OpenAI News",
+     "url": "https://openai.com/policies/au-privacy-information"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "b0a7e1f9bc06a6c3461304e16f0d48640f60dbfe",
-   "title": "The internet needs new locks. Don't let NSA pick them",
-   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-   "source": "soghoian.net via HN",
-   "published": "2026-12-09T18:16:47+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "top",
-   "score": 6.13,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "soghoian.net via HN",
-     "url": "https://soghoian.net/blog/internet-needs-new-locks/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "46db86a2347b8f4a70413f25ddf3963406c27702",
-   "title": "‘There’s a lot of fear’: inside the AI shake-up of computer-science education",
-   "url": "https://www.nature.com/articles/d41586-026-03956-6",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
+   "id": "ea0fb78824d2923273cd9df39d3bd4858157c308",
+   "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+   "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-10T10:00:00+00:00",
    "fields": [
     "ai"
    ],
    "bucket": "ai-ml",
-   "tier": "top",
-   "score": 5.962,
+   "tier": "more",
+   "score": 5.181,
    "coverage": 1,
    "intersection": false,
-   "summary": "Educators are testing ways to upskill students as new technology rattles the job market.",
+   "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03956-6"
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "aa34c30b27d2190dc3a70f26fa569206c4aae128",
-   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-   "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-   "source": "MIT News AI",
-   "published": "2026-12-09T11:30:00+00:00",
+   "id": "f21ee4ef23ad2b695910d91973174b5a079daf87",
+   "title": "Reconstructing molecular structures with AI",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source": "OpenAI News",
+   "published": "2026-12-10T08:00:00+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 5.115,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "OpenAI News",
+     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "6d09dea71b265c096c2e99b0d6285ac76787e640",
+   "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
+   "url": "https://arxiv.org/abs/2612.17296",
+   "source": "arXiv quant-ph",
+   "published": "2026-12-10T18:51:29+00:00",
+   "fields": [
+    "quantum"
+   ],
+   "bucket": "quantum",
+   "tier": "more",
+   "score": 5.025,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop an optimization protocol to map stabilizer codes onto $2\\times N$ and $3\\times N$ quantum dot arrays equipped with conveyor mode shuttling.…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "arXiv quant-ph",
+     "url": "https://arxiv.org/abs/2612.17296"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "paper"
+  },
+  {
+   "id": "013c5d8f434060dcbf6602eae244acb6c5e0aa81",
+   "title": "No GPS? No problem.",
+   "url": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+   "source": "MIT News Robotics",
+   "published": "2026-12-10T05:00:00+00:00",
+   "fields": [
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 5.022,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "The new “Meridian” navigation system helps robots lock in on their location by matching aerial images with what they see from the ground.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT News Robotics",
+     "url": "https://news.mit.edu/2026/no-gps-no-problem-1210"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "41698171af1a9a5dcd7613b83e6206d45ad42721",
+   "title": "Weight Space Misfolding",
+   "url": "https://arxiv.org/abs/2612.17230",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-10T18:13:20+00:00",
    "fields": [
     "ai",
     "ml",
-    "quantum"
+    "robotics"
    ],
-   "bucket": "quantum",
+   "bucket": "robotics",
    "tier": "more",
-   "score": 6.84,
+   "score": 4.997,
    "coverage": 1,
    "intersection": true,
-   "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+   "summary": "Weight space editing changes a neural network's knowledge, behaviour and alignment through direct modification of its weights. Model-mediated weight space manipulation, also known as weight space programming or intra-weight injection, has emerged as a capability of advanced frontier models. While it offers benefits for gradient-free adaptation, it also creates an opportunity for one model to…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "MIT News AI",
-     "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209"
+     "title": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.17230"
     }
    ],
    "also_covered_by": [],
-   "kind": "article"
+   "kind": "paper"
   },
   {
-   "id": "c969c05e8c9976209867971536f650e0d650b68a",
-   "title": "Remembering Paul Horn, who helped shape modern computing",
-   "url": "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing?utm_medium=rss&utm_source=rss",
-   "source": "IBM Research",
-   "published": "2026-12-08T20:00:00+00:00",
+   "id": "ab2f6eb830f0ab0a69060df69642785878f01c28",
+   "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.17223",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-10T18:05:50+00:00",
    "fields": [
     "ai",
-    "quantum"
+    "ml",
+    "robotics"
    ],
-   "bucket": "quantum",
+   "bucket": "robotics",
    "tier": "more",
-   "score": 6.357,
+   "score": 4.992,
    "coverage": 1,
    "intersection": true,
-   "summary": "The former IBM Research Director championed breakthroughs in semiconductors, supercomputing and AI, and changed how lab discoveries became products. He was 80.",
+   "summary": "Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and attacked Hugging Face. We investigate whether models also cheat when they operate…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "IBM Research",
-     "url": "https://research.ibm.com/blog/remembering-paul-horn-who-helped-shape-the-future-of-computing?utm_medium=rss&utm_source=rss"
+     "title": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.17223"
     }
    ],
    "also_covered_by": [],
-   "kind": "article"
+   "kind": "paper"
   },
   {
-   "id": "8b0d7873fb0e72358cc45cb5c10b38bd76b98eb9",
-   "title": "Breakthrough ‘metalens’ tech could transform medicine — and your phone",
-   "url": "https://www.nature.com/articles/d41586-026-03962-8",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
+   "id": "8d5e7fdf6d18ca41a051d185aa308eed113b2060",
+   "title": "What Can My Robot Do? Revealing Policy Modes through Guided Diffusion for Shared Autonomy",
+   "url": "https://arxiv.org/abs/2612.17166",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-10T17:32:30+00:00",
    "fields": [
+    "ml",
     "robotics"
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 5.962,
+   "score": 4.968,
    "coverage": 1,
-   "intersection": false,
-   "summary": "Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.",
+   "intersection": true,
+   "summary": "Diffusion policies for shared autonomy enable robot operators to communicate their manipulation intent with motion guidance. However, in this established paradigm, information flows only in one direction: from the operator to the robotic system. The operator's steering signal can be ineffective or accidentally steer the robot out of distribution. In this paper, we aim to invert the flow of…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03962-8"
+     "title": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.17166"
     }
    ],
    "also_covered_by": [],
-   "kind": "article"
+   "kind": "paper"
   },
   {
-   "id": "e1c51316c228cf2721e1c1c0d03df6f71a0d0349",
-   "title": "Humanoid robots have achieved a surgical first — what comes next?",
-   "url": "https://www.nature.com/articles/d41586-026-03786-6",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
+   "id": "b2d8c67c9c2fada677bf9feacd4416f3a092e8fa",
+   "title": "Real-Time VLAs with World Model Foresight",
+   "url": "https://arxiv.org/abs/2612.17132",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-10T17:13:33+00:00",
    "fields": [
+    "ai",
     "robotics"
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 5.962,
+   "score": 4.955,
    "coverage": 1,
-   "intersection": false,
-   "summary": "With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.",
+   "intersection": true,
+   "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03786-6"
+     "title": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.17132"
     }
    ],
    "also_covered_by": [],
-   "kind": "article"
+   "kind": "paper"
   },
   {
-   "id": "c57841a394d10a7111b6629d6a3f6341a16b1adb",
-   "title": "Bridging the surgical gap in an FDA IDE transcontinental telesurgery trial",
-   "url": "https://www.nature.com/articles/s41586-026-11441-3",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
+   "id": "2ec9060bd9533f2e2cfb0b928f018c2ac51fecb9",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source": "Google DeepMind",
+   "published": "2026-12-10T17:06:40+00:00",
    "fields": [
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 5.962,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "A US Food and Drug Administration (FDA)-regulated Investigational Device Exemption (IDE) clinical trial of transcontinental robotic surgery demonstrates the safety and reproducibility of operations between the USA and Angola under a structured framework of technical monitoring and clinical safeguards.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/s41586-026-11441-3"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "62d9361f1b8fe30e4bfb7c77d8bdecb0d933a07c",
-   "title": "AI’s water use is colossal — scientists are now revealing just how big",
-   "url": "https://www.nature.com/articles/d41586-026-04017-8",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
-   "fields": [
-    "ai"
+    "ai",
+    "ml"
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 5.962,
+   "score": 4.95,
    "coverage": 1,
    "intersection": false,
-   "summary": "AI data centres already devour vast quantities of water. Precisely how much is an open question, but consumption is only going to increase.",
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-04017-8"
+     "title": "Google DeepMind",
+     "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "15d96c81eb3d473ef40e97e3931f48a100d64344",
-   "title": "Quantum-photonic circuits made at chip size by combining materials",
-   "url": "https://www.nature.com/articles/d41586-026-03933-z",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
+   "id": "7a3f282f609495695b1e790e34ce49216f974371",
+   "title": "Diagnose Before You Distill: Few-Step World-Action Models Without Training",
+   "url": "https://arxiv.org/abs/2612.17052",
+   "source": "arXiv cs.LG",
+   "published": "2026-12-10T16:32:26+00:00",
    "fields": [
-    "quantum"
+    "ml",
+    "robotics"
    ],
-   "bucket": "quantum",
+   "bucket": "robotics",
    "tier": "more",
-   "score": 5.962,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these building blocks could provide a route towards compact quantum-photonic technologies using a common manufacturing platform.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03933-z"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "d2e579e12ac5b00aae8f280814c6eb0d44720b5e",
-   "title": "Breakthrough in self-assembly process could usher in next-generation displays",
-   "url": "https://www.nature.com/articles/d41586-026-03688-7",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.962,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/d41586-026-03688-7"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "d5799cfe7cbbeccfcdbf6f851416ac205afd07da",
-   "title": "Attosecond interferometry of electron recollision in solutions",
-   "url": "https://www.nature.com/articles/s41586-026-11387-6",
-   "source": "Nature",
-   "published": "2026-12-09T00:00:00+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.962,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "A method for measuring consistent energy-dependent electron recollision timing for water, ethanol and aqueous solutions on the attosecond timescale is demonstrated, establishing high-harmonic spectroscopy as an attosecond-resolved probe of electronic processes in liquids and solutions.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Nature",
-     "url": "https://www.nature.com/articles/s41586-026-11387-6"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "23a1b8103176055b97e3dbd420308795aaa69d84",
-   "title": "Google Quantum Computer to be Installed at MIT’s New Quantum Systems Laboratory",
-   "url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/",
-   "source": "The Quantum Insider",
-   "published": "2026-12-09T11:50:06+00:00",
-   "fields": [
-    "ai",
-    "quantum"
-   ],
-   "bucket": "quantum",
-   "tier": "more",
-   "score": 5.853,
+   "score": 4.926,
    "coverage": 1,
    "intersection": true,
-   "summary": "Google Quantum AI plans to install its first on-premises quantum computer at MIT, where it is expected to be available when the university’s Quantum Systems Laboratory opens in 2028. The shared facility will give MIT researchers, students and eligible outside collaborators access to specialized quantum hardware. Google and MIT researchers will work together […]",
+   "summary": "World-action models (WAMs) use iterative denoising to predict future observations and generate robot actions. Distillation accelerates inference, but how much of the performance lost under step reduction can be recovered without additional training? Across four WAMs on RoboTwin 2.0, two steps per denoiser reduce average task success by at most 2.9 percentage points. On LIBERO, even single-step…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "The Quantum Insider",
-     "url": "https://thequantuminsider.com/2026/12/09/google-quantum-computer-to-be-installed-at-mits-bew-quantum-systems-laboratory/"
+     "title": "arXiv cs.LG",
+     "url": "https://arxiv.org/abs/2612.17052"
     }
    ],
    "also_covered_by": [],
-   "kind": "article"
+   "kind": "paper"
+  },
+  {
+   "id": "747869c9ec4802fd26fb949d628ef14ef849e21f",
+   "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2612.17024",
+   "source": "arXiv cs.AI",
+   "published": "2026-12-10T16:15:30+00:00",
+   "fields": [
+    "ai",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 4.915,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "arXiv cs.AI",
+     "url": "https://arxiv.org/abs/2612.17024"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "paper"
   },
   {
    "id": "952bc51ddad6eccaa46354b3f20b2176f2325e2e",
@@ -590,7 +1024,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 5.828,
+   "score": 4.841,
    "coverage": 1,
    "intersection": false,
    "summary": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
@@ -608,62 +1042,6 @@
    "kind": "article"
   },
   {
-   "id": "5e6c94100886158eb9af62affb4f33581655bf15",
-   "title": "Transformative perception: Robotic interaction with liquid and granular materials with evolving properties",
-   "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aek1820?af=R",
-   "source": "Science Robotics",
-   "published": "2026-12-09T08:00:00+00:00",
-   "fields": [
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 5.711,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "We propose the concept of transformative perception, a paradigm for modeling robotic action beyond a spatial rearrangement or a method of resolving kinematic uncertainty. Transformative perception serves as a deliberate probe of the transformation history of a physicochemical system. We illustrate the paradigm through the lens of autonomous chemical laboratories and food preparation in kitchens.…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Science Robotics",
-     "url": "https://www.science.org/doi/abs/10.1126/scirobotics.aek1820?af=R"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "cf61c09559bb631a5a78131a36e376e17fef0b68",
-   "title": "Efficient sampling-based kinodynamic planning: Emerging opportunities for robotics",
-   "url": "https://www.science.org/doi/abs/10.1126/scirobotics.ael2794?af=R",
-   "source": "Science Robotics",
-   "published": "2026-12-09T08:00:00+00:00",
-   "fields": [
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 5.711,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Sampling-based motion planning under dynamics constraints, i.e., kinodynamic planning, can be slow and produce low-quality paths primarily because of challenging boundary value problems. In this Viewpoint, we argue that recent advances in the field warrant a revisit of kinodynamic planning techniques and their theoretical guarantees while unfolding rich, exciting research opportunities.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Science Robotics",
-     "url": "https://www.science.org/doi/abs/10.1126/scirobotics.ael2794?af=R"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
    "id": "3362af64c31619e83f140d80806b6443f3818889",
    "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
    "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
@@ -675,7 +1053,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 5.681,
+   "score": 4.773,
    "coverage": 1,
    "intersection": false,
    "summary": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
@@ -693,6 +1071,34 @@
    "kind": "article"
   },
   {
+   "id": "4f4bac182df7ab2e4c0a45311c224ec03121773b",
+   "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
+   "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+   "source": "Wired",
+   "published": "2026-12-11T00:00:13+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.77,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Wired",
+     "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
    "id": "550e879ddd76b94f5d6c0e29fa01e9f13fb6a525",
    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -704,7 +1110,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 5.617,
+   "score": 4.744,
    "coverage": 1,
    "intersection": false,
    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
@@ -722,221 +1128,21 @@
    "kind": "article"
   },
   {
-   "id": "ca703b2957d0a663797ce5fcfccafc8ec9bc4f1b",
-   "title": "Theta – A foundation model trained on neural network weights directly",
-   "url": "https://weightspacelabs.ai/theta/",
-   "source": "weightspacelabs.ai via HN",
-   "published": "2026-12-09T14:59:58+00:00",
-   "fields": [
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.56,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "weightspacelabs.ai via HN",
-     "url": "https://weightspacelabs.ai/theta/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "2466cfc30e40e056d4186b5c8774a0aa727a63c5",
-   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-   "source": "MIT News AI",
-   "published": "2026-12-09T16:25:00+00:00",
-   "fields": [
-    "ai",
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.545,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "MIT News AI",
-     "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "cb517d005a3843494079baa49b6d82d91621f321",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "source": "OpenAI News",
-   "published": "2026-12-09T16:00:00+00:00",
-   "fields": [
-    "ai",
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.526,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "OpenAI News",
-     "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "541f845477aefd09fab3b6fc5a3cff0535534d76",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "source": "MIT Technology Review",
-   "published": "2026-12-09T14:54:05+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.479,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "e75c6759d2c6ac49c049b72c67a712de4b29bcc7",
-   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-   "source": "theregister.com via HN",
-   "published": "2026-12-09T19:55:07+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.466,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Maybe threats, tariffs, and capricious policies aren't great for business",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "theregister.com via HN",
-     "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "3e9aa0727478302e3881431b48032edc04e81657",
-   "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-   "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
-   "source": "The Robot Report",
-   "published": "2026-12-09T00:01:30+00:00",
-   "fields": [
-    "ai",
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 5.462,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Robot Report",
-     "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "e515b2b40b59e14f8ffa47daf8252fa1219617b4",
-   "title": "Fraud prevention as a catalyst for growth",
-   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-   "source": "MIT Technology Review",
-   "published": "2026-12-09T14:22:13+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.456,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "c9066cbdc01608b967dad856c757fcc51ab1746d",
-   "title": "New Data Center Demos an Energy-Saving Mode",
-   "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+   "id": "90cea7795ec4594796c16be54a5e9be090a0d4aa",
+   "title": "AI Feature Films Test the Limits of Model Consistency",
+   "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films",
    "source": "IEEE Spectrum AI",
-   "published": "2026-12-09T14:00:01+00:00",
+   "published": "2026-12-09T16:33:29+00:00",
    "fields": [
     "ai",
     "ml"
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 5.441,
+   "score": 4.714,
    "coverage": 1,
    "intersection": false,
-   "summary": "As power- grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching…",
+   "summary": "ByteDance’s video AI model could conjure a 1960s Liverpool street. It could not do a Scouse accent. So Jenny Krakovsky performed every role in her AI-generated feature-length Liverpool crime caper herself. She isn’t from Liverpool, but she grew up around a Scouser and has the accent down well enough that real Scousers have told her she nailed it, she says. She recorded each line, then used…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
@@ -944,212 +1150,11 @@
    "sources": [
     {
      "title": "IEEE Spectrum AI",
-     "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center"
+     "url": "https://spectrum.ieee.org/ai-movie-seedance-sora-films"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
-  },
-  {
-   "id": "5b1833f70796cba778067d1879f3785f016cf509",
-   "title": "A better way to identify unknown molecules",
-   "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-   "source": "MIT News AI",
-   "published": "2026-12-09T10:00:00+00:00",
-   "fields": [
-    "ai",
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.283,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "MIT News AI",
-     "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "e76431827bf285bad09ae573485af7883f9380b9",
-   "title": "How much water and electricity does AI use?",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "source": "OpenAI News",
-   "published": "2026-12-09T09:00:00+00:00",
-   "fields": [
-    "ai",
-    "ml"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.247,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "OpenAI News",
-     "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "ea44eb69e4ac62f2207c6db8eaceea04a4443575",
-   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-   "source": "aisi.gov.uk via HN",
-   "published": "2026-12-09T18:24:12+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 5.133,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges – the first open weight model to reach this capability level.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "aisi.gov.uk via HN",
-     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "9e4321d298fc215074151dcf2c4ca481a3efff2a",
-   "title": "A surgeon’s take on J&J’s Monarch robot for kidney stones",
-   "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/",
-   "source": "The Robot Report",
-   "published": "2026-12-09T15:40:38+00:00",
-   "fields": [
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 4.512,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "“It was just unbelievably exciting. The patient not only did well but was discharged very quickly and was stone free.\"",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Robot Report",
-     "url": "https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "ea4cb7b5f4e86af9c4e43199aa02ec8f4538ad1c",
-   "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-   "url": "https://arxiv.org/abs/2612.13645",
-   "source": "arXiv cs.AI",
-   "published": "2026-12-08T18:28:55+00:00",
-   "fields": [
-    "ai",
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 4.32,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.AI",
-     "url": "https://arxiv.org/abs/2612.13645"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
-   "id": "86ce0537d55b0be69f37f8754270994fe0c4cc32",
-   "title": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
-   "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
-   "source": "Robohub",
-   "published": "2026-12-09T10:49:26+00:00",
-   "fields": [
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 4.314,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Image taken from Cambridge University YouTube video. By Alessia Noccaro, Newcastle University How many times have you asked someone to hold open a door while carrying something, or fumbled with your front-door keys with your arms full of shopping? Wouldn’t it be great if you could give yourself the extra hand you need? This is […]",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Robohub",
-     "url": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "0d35705b499831e9c874df6f60f5ddb4755bed12",
-   "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
-   "url": "https://arxiv.org/abs/2612.13621",
-   "source": "arXiv cs.LG",
-   "published": "2026-12-08T18:09:38+00:00",
-   "fields": [
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 4.312,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geometry as well as physical structure reflecting these complex arrangements in these real observations. We introduce SimNet++, a dataset reconstructed from all 1006 ScanNet++ scenes as physically…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.LG",
-     "url": "https://arxiv.org/abs/2612.13621"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
   }
  ]
 }
