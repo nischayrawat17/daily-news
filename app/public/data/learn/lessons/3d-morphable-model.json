@@ -1,0 +1,97 @@
+{
+ "id": "3d-morphable-model",
+ "title": "3D Morphable Model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T02:21:15+00:00",
+ "tldr": "In computer vision and computer graphics, the 3D Morphable Model (3DMM) is a generative technique that uses methods of statistical shape analysis to model 3D objects. The model follows an analysis-by-synthesis approach over a dataset of 3D example shapes of a single class of objects (e.g., face, hand).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The main prerequisite is that all the 3D shapes are in a dense point-to-point correspondence, namely each point has the same semantical meaning over all the shapes. In this way, we can extract meaningful statistics from the dataset and use them to represent new plausible shapes of the object's class. Given a 2D image, we can represent its 3D shape via a fitting process or generate novel shapes by directly sampling from the statistical shape distribution of that class. The question that initiated the research on 3DMMs was to understand how a visual system could handle the vast variety of images produced by a single class of objects and how these can be represented. The primary assumption in developing 3DMMs was that prior knowledge about object classes was crucial in vision.\n\n### 3D Face Morphable Model\n\nIn computer vision and computer graphics, the 3D Face Morphable Model (3DFMM) is a generative technique for modeling textured 3D faces. The generation of new faces is based on a pre-existing database of example faces acquired through a 3D scanning procedure. All these faces are in dense point-to-point correspondence, which enables the generation of a new realistic face (*morph*) by combining the acquired faces. A new 3D face can be inferred from one or multiple existing images of a face or by arbitrarily combining the example faces. 3DFMM provides a way to represent face shape and texture disentangled from external factors, such as camera parameters and illumination.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "3D computer graphics",
+  "Probability distribution",
+  "Database",
+  "3D scanning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D Morphable Model?",
+   "back": "In computer vision and computer graphics, the 3D Morphable Model (3DMM) is a generative technique that uses methods of statistical shape analysis to model 3D objects. The model follows an analysis-by-synthesis approach over a dataset of 3D example shapes of a single class of objects (e.g., face, hand)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "FitMe: Deep Photorealistic 3D Morphable Model Avatars",
+   "url": "https://arxiv.org/abs/2305.09641",
+   "summary": "In this paper, we introduce FitMe, a facial reflectance model and a differentiable rendering optimization pipeline, that can be used to acquire high-fidelity renderable human avatars from single or multiple images. The model consists of a multi-modal style-based generator, that captures facial appearance in terms of diffuse and specular reflectance, and a PCA-based shape model. We employ a fast differentiable rendering process that can be used in an optimization pipeline, while also achieving photorealistic facial shading. Our optimization process accurately captures both the facial reflectance and shape in high-detail, by exploiting the expressivity of the style-based latent representation…",
+   "published": "2023-05-16",
+   "authors": [
+    "Alexandros Lattas",
+    "Stylianos Moschoglou",
+    "Stylianos Ploumpis",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Unsupervised Training for 3D Morphable Model Regression",
+   "url": "https://arxiv.org/abs/1806.06098",
+   "summary": "We present a method for training a regression network from image pixels to 3D morphable model coordinates using only unlabeled photographs. The training loss is based on features from a facial recognition network, computed on-the-fly by rendering the predicted faces with a differentiable renderer. To make training from features feasible and avoid network fooling effects, we introduce three objectives: a batch distribution loss that encourages the output distribution to match the distribution of the morphable model, a loopback loss that ensures the network can correctly reinterpret its own output, and a multi-view identity loss that compares the features of the predicted 3D face and the…",
+   "published": "2018-06-15",
+   "authors": [
+    "Kyle Genova",
+    "Forrester Cole",
+    "Aaron Maschinot",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Modeling Uncertainty Propagation in 3D Morphable Models",
+   "url": "https://arxiv.org/abs/2610.24646",
+   "summary": "We study the problem of mapping parameter-space variance of a 3D Morphable Model (3DMM) to per-vertex variance. Traditionally, per-vertex variance has been used to visually interpret the learnt parameter uncertainty. However, mapping parameter-space variance to per-vertex using sampling or error propagation is computationally expensive. We address this limitation with Closed-form Local Uncertainty Estimation (CLUE), which transforms the parameter-space distribution of 3DMMs to per-vertex through a closed-form approximation. CLUE emerges from applying the law of total variance to the 3DMM formulation and is modular, computationally inexpensive, and accurate. Subsequently, we study…",
+   "published": "2026-10-17",
+   "authors": [
+    "Megh Shukla",
+    "Edo Collins",
+    "Prashanth Chandran",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D Morphable Model",
+   "url": "https://en.wikipedia.org/wiki/3D_Morphable_Model"
+  },
+  {
+   "title": "FitMe: Deep Photorealistic 3D Morphable Model Avatars",
+   "url": "https://arxiv.org/abs/2305.09641"
+  },
+  {
+   "title": "Unsupervised Training for 3D Morphable Model Regression",
+   "url": "https://arxiv.org/abs/1806.06098"
+  },
+  {
+   "title": "Modeling Uncertainty Propagation in 3D Morphable Models",
+   "url": "https://arxiv.org/abs/2610.24646"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D Morphable Model\" (revision 1390709575), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_Morphable_Model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

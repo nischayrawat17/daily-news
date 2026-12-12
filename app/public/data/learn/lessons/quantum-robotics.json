@@ -1,0 +1,94 @@
+{
+ "id": "quantum-robotics",
+ "title": "Quantum robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T02:21:08+00:00",
+ "tldr": "Quantum robotics is an interdisciplinary field that investigates the intersection of robotics and quantum mechanics. This field, in particular, explores the applications of quantum phenomena such as quantum entanglement within the realm of robotics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Examples of its applications include quantum communication in multi-agent cooperative robotic scenarios, the use of quantum algorithms in performing robotic tasks, and the integration of quantum devices (e.g., quantum detectors) in robotic systems.\n\n### Introduction\n\nThe free-space quantum communication between mobile platforms was proposed for reconfigurable quantum key distribution (QKD) applications using unmanned aerial vehicle (UAVs, a.k.a. drones) in 2017. This technology was later advanced in various aspects in mobile drone and vehicle platforms in several configurations such as drone-to-drone, drone-to-moving vehicle, and vehicle-to-vehicle systems.\n\nSome research has contributed to low-size, low-weight, and low-power quantum key distribution systems for small-form UAVs, the characterization of a polarization-based receiver for mobile free-space optical QKD, and optical-relayed entanglement distribution using drones as mobile nodes.\n\n### Quantum entanglement\n\nAccording to quantum mechanics, entanglement occurs when more than one particle become connected. If the state of one particle changes then it will instantly change the state of other particles regardless of their distance. Entangled sensors do the same kind of work and achieve strong sensitivity. A group of quantum robots can measure magnetic fields, gravitational fields and other physical properties using entangled sensors with high rate of accuracy. Again the connection of one robot to other is increased (become strong) by quantum entanglement.\n\n### Quantum teleportation\n\nQuantum teleportation is the transfer of quantum information (not physical objects). This is used in case of multi robot process. One robot is programmed with a complex quantum update. Then that robot can teleport that complex quantum information (the update) to other robots. This teleportation or communication is very secure because all the work is done in quantum state.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robotics",
+  "Quantum entanglement",
+  "Quantum key distribution",
+  "Unmanned aerial vehicle",
+  "Quantum teleportation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum robotics?",
+   "back": "Quantum robotics is an interdisciplinary field that investigates the intersection of robotics and quantum mechanics. This field, in particular, explores the applications of quantum phenomena such as quantum entanglement within the realm of robotics."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum robot: structure, algorithms and applications",
+   "url": "https://arxiv.org/abs/0810.3283",
+   "summary": "This paper has been withdrawn.",
+   "published": "2008-10-18",
+   "authors": [
+    "Daoyi Dong",
+    "Chunlin Chen",
+    "Chenbin Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Density Matrix-based Dynamics for Quantum Robotic Swarms",
+   "url": "https://arxiv.org/abs/2509.08002",
+   "summary": "In a robotic swarm, parameters such as position and proximity to the target can be described in terms of probability amplitudes. This idea led to recent studies on a quantum approach to the definition of the swarm, including a block-matrix representation. However, the size of such matrix-based representation increases drastically with the swarm size, making them impractical for large swarms. Hence, in this work, we propose a new approach for modeling robotic swarms and robotic networks by considering them as mixed quantum states that can be represented mathematically via density matrices. The size of such an approach only depends on the available degrees of freedom of the robot, and not its…",
+   "published": "2025-09-07",
+   "authors": [
+    "Maria Mannone",
+    "Mahathi Anand",
+    "Peppino Fazio",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "I, Quantum Robot: Quantum Mind control on a Quantum Computer",
+   "url": "https://arxiv.org/abs/0812.4614",
+   "summary": "The logic which describes quantum robots is not orthodox quantum logic, but a deductive calculus which reproduces the quantum tasks (computational processes, and actions) taking into account quantum superposition and quantum entanglement. A way toward the realization of intelligent quantum robots is to adopt a quantum metalanguage to control quantum robots. A physical implementation of a quantum metalanguage might be the use of coherent states in brain signals.",
+   "published": "2008-12-25",
+   "authors": [
+    "Paola Zizzi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum robotics",
+   "url": "https://en.wikipedia.org/wiki/Quantum_robotics"
+  },
+  {
+   "title": "Quantum robot: structure, algorithms and applications",
+   "url": "https://arxiv.org/abs/0810.3283"
+  },
+  {
+   "title": "Density Matrix-based Dynamics for Quantum Robotic Swarms",
+   "url": "https://arxiv.org/abs/2509.08002"
+  },
+  {
+   "title": "I, Quantum Robot: Quantum Mind control on a Quantum Computer",
+   "url": "https://arxiv.org/abs/0812.4614"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum robotics\" (revision 1386698733), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

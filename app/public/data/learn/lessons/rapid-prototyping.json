@@ -1,0 +1,102 @@
+{
+ "id": "rapid-prototyping",
+ "title": "Rapid prototyping",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T02:22:00+00:00",
+ "tldr": "Rapid prototyping is a group of techniques used to quickly fabricate a novel physical part for use in initial product testing. The model is designed using computer aided design (CAD) software.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Construction of the part is usually done using 3D printing technology. The first methods for rapid prototyping became available in mid 1987 and were used to produce models and prototype parts. Today, they are used for a wide range of applications and are used to manufacture production-quality parts in relatively small numbers if desired without the typical unfavorable short-run economics. This economy has encouraged online service bureaus. Historical surveys of RP technology start with discussions of simulacra production techniques used by 19th-century sculptors. Some modern sculptors use the progeny technology to produce exhibitions and various objects. The ability to reproduce designs from a dataset has given rise to issues of rights, as it is now possible to interpolate volumetric data from 2D images.\n\n### Types of Rapid Prototyping\n\n- Stereolithography (SLA) → a laser-cured photopolymer for materials such as thermoplastic-like photopolymers.\n- Selective Laser Sintering (SLS) → a laser-sintered powder for materials such as Nylon or TPU.\n- Direct Metal Laser Sintering (DMLS) → laser-sintered metal powder for materials like stainless steel, titanium, chrome, and aluminum.\n- Fused Deposition Modeling (FDM) → fused extrusions of filaments like ABS, PC, and PPCU.\n- Multi Jet Fusion (MJF) → it is an inkjet array selective fusing across bed of nylon powder for *Black Nylon 12*.\n- PolyJet (PJET) → it is a uv-cured jetted photopolymer to work with acrylic-based and elastomeric photopolymers.\n- Computer Numerical Controlled Machine (CNC) → it is used for manipulating engineering-grade thermoplastics and metals.\n\n### Advantages of Rapid Prototyping\n\nIt accelerates the design process of any product as it allows for both low fidelity prototyping and high fidelity prototyping, to foresee the necessary adjustments to be made before the final production line. As a result of this, it also cuts production costs for the overall product development and allows functionality testing at a fraction of the regular cost. It eliminates the risk of the design team suffering injuries and the prototype from getting damaged during the modeling process. It also allows users or focus groups to have an involvement in the design process through interactions with each of the prototypes, from the initial prototype to the final model.\n\n### Disadvantages of Rapid Prototyping\n\nAlthough there are various benefits that come with rapid prototyping, some of the negative aspects of it are that there can a be a lack of accuracy as it cannot guarantee that the *quality* of the prototype will be high or that the different components will fit well together due to a range of error in the dimensions of the 3D model. Also, the initial cost of using this production technique can be expensive due to the *technology,* which it works with. It can limit the range of materials, which the product can be made with and depending on the level of complexity that the design entails, it can lead to *hard skill labor*.",
+ "history": "In the 1970s, Joseph Henry Condon and others at Bell Labs developed the Unix Circuit Design System (UCDS), automating the laborious and error-prone task of manually converting drawings to fabricate circuit boards for the purpose of research and development.\n\nBy the 1980s, U.S. policy makers and industrial managers were forced to take note that America's dominance in the field of machine tool manufacturing evaporated, in what was named the machine tool crisis. Numerous projects sought to counter these trends in the traditional CNC CAM area, which had begun in the US. Later when Rapid Prototyping Systems moved out of labs to be commercialized, it was recognized that developments were already international and U.S. rapid prototyping companies would not have the luxury of letting a lead slip away.",
+ "researcher_talk": null,
+ "real_world": "Rapid prototyping is also commonly applied in software engineering to try out new business models and application architectures such as Aerospace, Automotive, Financial Services, Product development, and Healthcare. Aerospace design and industrial teams rely on prototyping in order to create new AM methodologies in the industry. Using SLA they can quickly make multiple versions of their projects in a few days and begin testing quicker. Rapid Prototyping allows designers/developers to provide an accurate idea of how the finished product will turn out before putting too much time and money into the prototype. 3D printing being used for Rapid Prototyping allows for Industrial 3D printing to take place. With this, you could have large-scale moulds to spare parts being pumped out quickly within a short period of time.",
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Rapid prototyping?",
+   "back": "Rapid prototyping is a group of techniques used to quickly fabricate a novel physical part for use in initial product testing. The model is designed using computer aided design (CAD) software."
+  }
+ ],
+ "figure": {
+  "file": "3dprinter.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/3dprinter.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:3dprinter.jpg",
+  "description": "w:en:DTM SLS-based rapid prototyping machine, Brazil. Author: en:Renato M.E. Sabbatini",
+  "author": "Rsabbatini at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "PartStickers: Generating Parts of Objects for Rapid Prototyping",
+   "url": "https://arxiv.org/abs/2504.05508",
+   "summary": "Design prototyping involves creating mockups of products or concepts to gather feedback and iterate on ideas. While prototyping often requires specific parts of objects, such as when constructing a novel creature for a video game, existing text-to-image methods tend to only generate entire objects. To address this, we propose a novel task and method of ``part sticker generation\", which entails generating an isolated part of an object on a neutral background. Experiments demonstrate our method outperforms state-of-the-art baselines with respect to realism and text alignment, while preserving object-level generation capabilities. We publicly share our code and models to encourage…",
+   "published": "2025-04-07",
+   "authors": [
+    "Mo Zhou",
+    "Josh Myers-Dean",
+    "Danna Gurari"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Low Cost 3D Printing for Rapid Prototyping and its Application",
+   "url": "https://arxiv.org/abs/1911.10758",
+   "summary": "In the recent years of industrial revolution, 3D printing has shown to grow as an expanding field of new applications. The low cost solutions and short time to market makes it a favorable candidate to be utilized in the dynamic fields of engineering. Additive printing has the vast range of applications in many fields. This study presents the wide range of applications of the 3D printers along with the comparison of the additive printing with the traditional manufacturing methods have been shown. A tutorial is presented explaining the steps involved in the prototype printing using Rhinoceros 3D and Simplify 3D software including the detailed specifications of the end products that were…",
+   "published": "2019-11-25",
+   "authors": [
+    "Taha Hasan Masood Siddique",
+    "Iqra Sami",
+    "Malik Zohaib Nisar",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Automated Image Captioning for Rapid Prototyping and Resource Constrained Environments",
+   "url": "https://arxiv.org/abs/1606.01393",
+   "summary": "Significant performance gains in deep learning coupled with the exponential growth of image and video data on the Internet have resulted in the recent emergence of automated image captioning systems. Ensuring scalability of automated image captioning systems with respect to the ever increasing volume of image and video data is a significant challenge. This paper provides a valuable insight in that the detection of a few significant (top) objects in an image allows one to extract other relevant information such as actions (verbs) in the image. We expect this insight to be useful in the design of scalable image captioning systems. We address two parameters by which the scalability of image…",
+   "published": "2016-06-04",
+   "authors": [
+    "Karan Sharma",
+    "Arun CS Kumar",
+    "Suchendra Bhandarkar"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Rapid prototyping",
+   "url": "https://en.wikipedia.org/wiki/Rapid_prototyping"
+  },
+  {
+   "title": "Wikimedia Commons: 3dprinter.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:3dprinter.jpg"
+  },
+  {
+   "title": "PartStickers: Generating Parts of Objects for Rapid Prototyping",
+   "url": "https://arxiv.org/abs/2504.05508"
+  },
+  {
+   "title": "Low Cost 3D Printing for Rapid Prototyping and its Application",
+   "url": "https://arxiv.org/abs/1911.10758"
+  },
+  {
+   "title": "Automated Image Captioning for Rapid Prototyping and Resource Constrained Environments",
+   "url": "https://arxiv.org/abs/1606.01393"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Rapid prototyping\" (revision 1391021427), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Rapid_prototyping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

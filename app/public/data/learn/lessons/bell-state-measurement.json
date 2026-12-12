@@ -1,0 +1,93 @@
+{
+ "id": "bell-state-measurement",
+ "title": "Bell state",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T02:20:24+00:00",
+ "tldr": "In quantum information science, the Bell's states or EPR pairs are specific quantum states of two qubits that represent the simplest examples of quantum entanglement. The Bell's states are a form of entangled and normalized basis vectors.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This normalization implies that the overall probability of the particles being in one of the mentioned states is 1: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mi mathvariant=\"normal\">Φ</mi><mo stretchy=\"false\">|</mo><mi mathvariant=\"normal\">Φ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>. Entanglement is a basis-independent result of superposition. Due to this superposition, measurement of the qubit will \"collapse\" it into one of its basis states with a given probability. Because of the entanglement, measurement of one qubit will \"collapse\" the other qubit to a state whose measurement will yield one of two possible values, where the value depends on which Bell's state the two qubits are in initially. Bell's states can be generalized to certain quantum states of multi-qubit systems, such as the GHZ state for three or more subsystems. Understanding of Bell's states is useful in analysis of quantum communication, such as superdense coding and quantum teleportation. These mechanisms cannot transmit information faster than the speed of light, a result known as the no-communication theorem.\n\n### Bell states\n\nThe Bell states are four specific maximally entangled quantum states of two qubits. They are in a superposition of 0 and 1 – a linear combination of the two states. Their entanglement means the following:\n\nThe qubit held by Alice (subscript \"A\") can be in a superposition of 0 and 1. If Alice measured her qubit in the standard basis, the outcome would be either 0 or 1, each with probability 1/2; if Bob (subscript \"B\") also measured his qubit, the outcome would be the same as for Alice. Thus, Alice and Bob would each seemingly have random outcome. Through communication they would discover that, although their outcomes separately seemed random, these were perfectly correlated.\n\n### Bell state measurement\n\nThe Bell measurement is an important concept in quantum information science: It is a joint quantum-mechanical measurement of two qubits that determines which of the four Bell states the two qubits are in.\n\nA helpful example of quantum measurement in the Bell basis can be seen in quantum computing. If a CNOT gate is applied to qubits A and B, followed by a Hadamard gate on qubit A, a measurement can be made in the computational basis. The CNOT gate performs the act of un-entangling the two previously entangled qubits. This allows the information to be converted from quantum information to a measurement of classical information.\n\nQuantum measurement obeys two key principles. The first, the principle of deferred measurement, states that any measurement can be moved to the end of the circuit.\n\n### Bell state correlations\n\nIndependent measurements made on two qubits that are entangled in Bell states perfectly anti-correlate if each qubit is measured in the relevant basis. For the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msup><mi mathvariant=\"normal\">Φ</mi><mrow><mo stretchy=\"false\">+</mo></mrow></msup><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> state, this means measuring the first qubit in basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>b</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and the second qubit in basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>b</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo><mi>Z</mi><mo stretchy=\"false\">.</mo><mi>X</mi><mo stretchy=\"false\">.</mo><msub><mi>b</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>. If an experimenter chose to measure both qubits in a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msup><mi mathvariant=\"normal\">Φ</mi><mrow><mo stretchy=\"false\">−</mo></mrow></msup><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> Bell state using the same basis, the qubits would appear positively correlated when measuring in the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math> basis, anti-correlated in the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math> basis, and partially (probabilistically) correlated in other bases.\n\nThe <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msup><mi mathvariant=\"normal\">Ψ</mi><mrow><mo stretchy=\"false\">−</mo></mrow></msup><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> correlations can be understood by measuring both qubits in the same basis and observing perfectly anti-correlated results. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msup><mi mathvariant=\"normal\">Ψ</mi><mrow><mo stretchy=\"false\">+</mo></mrow></msup><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> can be understood by measuring the first qubit in basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>b</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>, the second qubit in basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>b</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo><mi>Z</mi><mo stretchy=\"false\">.</mo><msub><mi>b</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>, and observing perfectly anti-correlated results.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Superdense coding. Superdense coding allows two individuals to communicate two bits of classical information by only sending a single qubit. The basis of this phenomenon is the entangled states or Bell states of a two qubit system. In this example, Alice and Bob are very far from each other, and have each been given one qubit of the entangled state.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">|</mo><mn>00</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>11</mn><mo stretchy=\"false\">⟩</mo></mrow></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow></mstyle></mrow></math>.\n\nIn this example, Alice is trying to communicate two bits of classical information, one of four two bit strings: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow></mrow><mo>′</mo></msup><msup><mn>00</mn><mo>′</mo></msup><msup><mo>,</mo><mo>′</mo></msup><msup><mn>01</mn><mo>′</mo></msup><msup><mo>,</mo><mo>′</mo></msup><msup><mn>10</mn><mo>′</mo></msup><mo>,</mo></mstyle></mrow></math>or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow></mrow><mo>′</mo></msup><msup><mn>11</mn><mo>′</mo></msup></mstyle></mrow></math>. If Alice chooses to send the two bit message <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow></mrow><mo>′</mo></msup><msup><mn>01</mn><mo>′</mo></msup></mstyle></mrow></math>, she would perform the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> gate to her qubit. Similarly, if Alice wants to send <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow></mrow><mo>′</mo></msup><msup><mn>10</mn><mo>′</mo></msup></mstyle></mrow></math>, she would apply the phase flip <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi></mstyle></mrow></math>; if she wanted to send <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow></mrow><mo>′</mo></msup><msup><mn>11</mn><mo>′</mo></msup></mstyle></mrow></math>, she would apply the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mi>Y</mi></mstyle></mrow></math>gate to her qubit; and finally, if Alice wanted to send the two bit message <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow></mrow><mo>′</mo></msup><msup><mn>00</mn><mo>′</mo></msup></mstyle></mrow></math>, she would do nothing to her qubit.",
+ "connections": [
+  "Quantum information science",
+  "Quantum entanglement",
+  "Quantum superposition",
+  "Qubit",
+  "Superdense coding"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bell state?",
+   "back": "In quantum information science, the Bell's states or EPR pairs are specific quantum states of two qubits that represent the simplest examples of quantum entanglement. The Bell's states are a form of entangled and normalized basis vectors."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Bell state measurements in quantum optics: a review of recent progress and open challenges",
+   "url": "https://arxiv.org/abs/2509.18756",
+   "summary": "Bell state measurements, which project bipartite qubit systems onto the maximally entangled Bell basis, are central to a wide range of quantum information processing tasks, including quantum teleportation, entanglement swapping, and fusion-gate quantum computation. In photonic quantum platforms, where information is encoded in optical degrees of freedom, the realization of efficient Bell state measurements is particularly challenging, especially when constrained to linear optical elements. In this review, we provide a comprehensive examination of existing proposals for implementing Bell state measurements, highlighting their fundamental limitations and the strategies developed to overcome…",
+   "published": "2025-09-23",
+   "authors": [
+    "Luca Bianchi",
+    "Carlo Marconi",
+    "Davide Bacco"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Deterministic Bell State Discrimination",
+   "url": "https://arxiv.org/abs/quant-ph/0504183v1",
+   "summary": "We make use of local operations with two ancilla bits to deterministically distinguish all the four Bell states, without affecting the quantum channel containing these Bell states.",
+   "published": "2005-04-25",
+   "authors": [
+    "Manu Gupta",
+    "Prasanta K. Panigrahi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hyperentangled Bell-state analysis",
+   "url": "https://arxiv.org/abs/quant-ph/0703117v2",
+   "summary": "It is known that it is impossible to unambiguously distinguish the four Bell states encoded in pairs of photon polarizations using only linear optics. However, hyperentanglement, the simultaneous entanglement in more than one degree of freedom, has been shown to assist the complete Bell analysis of the four Bell states (given a fixed state of the other degrees of freedom). Yet introducing other degrees of freedom also enlarges the total number of Bell-like states. We investigate the limits for unambiguously distinguishing these Bell-like states. In particular, when the additional degree of freedom is qubit-like, we find that the optimal one-shot discrimination schemes are to group the 16…",
+   "published": "2007-03-14",
+   "authors": [
+    "Tzu-Chieh Wei",
+    "Julio T. Barreiro",
+    "Paul G. Kwiat"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bell state",
+   "url": "https://en.wikipedia.org/wiki/Bell_state"
+  },
+  {
+   "title": "Bell state measurements in quantum optics: a review of recent progress and open challenges",
+   "url": "https://arxiv.org/abs/2509.18756"
+  },
+  {
+   "title": "Deterministic Bell State Discrimination",
+   "url": "https://arxiv.org/abs/quant-ph/0504183v1"
+  },
+  {
+   "title": "Hyperentangled Bell-state analysis",
+   "url": "https://arxiv.org/abs/quant-ph/0703117v2"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bell state\" (revision 1389367017), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bell_state",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

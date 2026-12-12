@@ -1,0 +1,92 @@
+{
+ "id": "spatial-verification",
+ "title": "Spatial verification",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T02:20:17+00:00",
+ "tldr": "Spatial verification is a technique in which similar locations can be identified in an automated way through a sequence of images. The general method involves identifying a correlation between certain points among sets images, using techniques similar to those used for image registration.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The main problem is that outliers (that does not fit or does not match the selected model) affect adjustment called least squares (numerical analysis technique framed in mathematical optimization, which, given an set of ordered pairs: independent variable, dependent variable, and a family of functions, try to find the continuous function).\n\n### Advantages\n\n- Effective when one is able to find safe features without clutter.\n- Good results for correspondence in specific instances.\n\n### Disadvantages\n\n- The scaling models.\n- The spatial verification can not be used as post-processing.\n\n### Methods\n\nThe most widely used for spatial verification and avoid errors caused by these outliers methods are:\n\nRandom sample consensus (RANSAC). Seeks to avoid the impact of outliers, that not fit with the model, so only considers inline which match the model in question. If an outlier is chosen to calculate the current setting, then the resulting line will have little support from the rest of the points. The algorithm that is performed is a loop that performs the following steps:\n\n- Of the entire input data set, takes a subset randomly to estimate the model.\n- Compute model subset. The model is estimated with standard linear algorithms.\n- Find the matching values of transformation.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Image registration",
+  "Mathematical optimization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Spatial verification?",
+   "back": "Spatial verification is a technique in which similar locations can be identified in an automated way through a sequence of images. The general method involves identifying a correlation between certain points among sets images, using techniques similar to those used for image registration."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Dynamic Spatial Verification for Large-Scale Object-Level Image Retrieval",
+   "url": "https://arxiv.org/abs/1903.10019",
+   "summary": "Images from social media can reflect diverse viewpoints, heated arguments, and expressions of creativity, adding new complexity to retrieval tasks. Researchers working onContent-Based Image Retrieval (CBIR) have traditionally tuned their algorithms to match filtered results with user search intent. However, we are now bombarded with composite images of unknown origin, authenticity, and even meaning. With such uncertainty, users may not have an initial idea of what the results of a search query should look like. For instance, hidden people, spliced objects, and subtly altered scenes can be difficult for a user to detect initially in a meme image, but may contribute significantly to its…",
+   "published": "2019-03-24",
+   "authors": [
+    "Joel Brogan",
+    "Aparna Bharati",
+    "Daniel Moreira",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Can we integrate spatial verification methods into neural-network loss functions for atmospheric science?",
+   "url": "https://arxiv.org/abs/2203.11141",
+   "summary": "In the last decade, much work in atmospheric science has focused on spatial verification (SV) methods for gridded prediction, which overcome serious disadvantages of pixelwise verification. However, neural networks (NN) in atmospheric science are almost always trained to optimize pixelwise loss functions, even when ultimately assessed with SV methods. This establishes a disconnect between model verification during vs. after training. To address this issue, we develop spatially enhanced loss functions (SELF) and demonstrate their use for a real-world problem: predicting the occurrence of thunderstorms (henceforth, \"convection\") with NNs. In each SELF we use either a neighbourhood filter,…",
+   "published": "2022-03-21",
+   "authors": [
+    "Ryan Lagerquist",
+    "Imme Ebert-Uphoff"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards Seamless Adaptation of Pre-trained Models for Visual Place Recognition",
+   "url": "https://arxiv.org/abs/2402.14505",
+   "summary": "Recent studies show that vision models pre-trained in generic visual learning tasks with large-scale data can provide useful feature representations for a wide range of visual perception problems. However, few attempts have been made to exploit pre-trained foundation models in visual place recognition (VPR). Due to the inherent difference in training objectives and data between the tasks of model pre-training and VPR, how to bridge the gap and fully unleash the capability of pre-trained models for VPR is still a key issue to address. To this end, we propose a novel method to realize seamless adaptation of pre-trained models for VPR. Specifically, to obtain both global and local features…",
+   "published": "2024-02-22",
+   "authors": [
+    "Feng Lu",
+    "Lijun Zhang",
+    "Xiangyuan Lan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Spatial verification",
+   "url": "https://en.wikipedia.org/wiki/Spatial_verification"
+  },
+  {
+   "title": "Dynamic Spatial Verification for Large-Scale Object-Level Image Retrieval",
+   "url": "https://arxiv.org/abs/1903.10019"
+  },
+  {
+   "title": "Can we integrate spatial verification methods into neural-network loss functions for atmospheric science?",
+   "url": "https://arxiv.org/abs/2203.11141"
+  },
+  {
+   "title": "Towards Seamless Adaptation of Pre-trained Models for Visual Place Recognition",
+   "url": "https://arxiv.org/abs/2402.14505"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Spatial verification\" (revision 1317565165), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Spatial_verification",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

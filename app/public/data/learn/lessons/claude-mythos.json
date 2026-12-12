@@ -1,0 +1,92 @@
+{
+ "id": "claude-mythos",
+ "title": "Claude Mythos",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-12T02:22:08+00:00",
+ "tldr": "Claude Mythos is a series of large language models developed by Anthropic. It is the most complicated set of models in the Claude product line.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The first model in the series was Claude Mythos Preview. Anthropic did not release the model to the public, citing the model's ability to find software vulnerabilities. Starting in April 2026 under the name Project Glasswing, some companies were given access to Claude Mythos to scan for security vulnerabilities in critical software. The public had mixed reactions to the announcement of Claude Mythos Preview. In June 2026, Anthropic publicly released Claude Fable 5, a \"Mythos-class\" model made available for general use with a set of safeguards, alongside Claude Mythos 5, a restricted-access version of the same underlying model with those safeguards lifted in some areas. According to Anthropic, the two models are identical apart from their safeguards; when Fable 5's classifiers flag a request relating to cybersecurity, biology and chemistry, or model distillation, the response is instead handled by the less capable Claude Opus. Mythos 5.1 and Fable 5.1 were released in September 2026.\n\n### Leak\n\nThe existence of a model named Claude Mythos had become publicly known on March 26, 2026 due to leaked blog post drafts. Anthropic later acknowledged the development of Mythos to *Fortune*, and said that the model presented significant risks to cybersecurity. According to *Axios*, Anthropic had issued a warning about Mythos's capabilities to government officials that month.\n\n### Models\n\nMythos Preview. Anthropic publicly disclosed Mythos on April 7. The company stated that it had no plan to release Mythos to the public. It instead launched Project Glasswing, with a consortium of companies using Mythos to find and fix software vulnerabilities. Over forty companies were granted access, including Microsoft, Apple, Google, Amazon Web Services, the Linux Foundation, Cisco, Nvidia, and Broadcom. That day, several unauthorized users gained access to Mythos, according to Bloomberg News.\n\nReportedly, a few users in a private Discord channel gained access to Mythos the same day it was announced, using details from the recent Mercor data breach. The NSA has also used Mythos, despite the fact that the United States Department of Defense, its parent organization, had blacklisted Anthropic after a dispute.\n\n### Specifications and capabilities\n\nClaude Mythos Preview is a large language model designed to fix vulnerabilities within software. The UK AI Security Institute tested Claude Mythos with a cyber range. Claude Mythos ranked highest, with Claude Opus 4.6 coming in second, followed by a tie between GPT-5.4 and GPT-5.3 Codex. According to industry estimates reported by the Financial Times, Mythos has approximately 8 trillion parameters, while Fable 5 has approximately 5 trillion parameters.\n\nReported vulnerabilities. Anthropic stated that Mythos had found vulnerabilities in \"every major operating system and every major web browser\" in its testing. An independent security researcher cast doubt on these claims, as no independent verification of these numbers can be found outside of promotional documents.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Large language model",
+  "Distillation attack"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Claude Mythos?",
+   "back": "Claude Mythos is a series of large language models developed by Anthropic. It is the most complicated set of models in the Claude product line."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Functional Emotions or Situational Contexts? A Discriminating Test from the Mythos Preview System Card",
+   "url": "https://arxiv.org/abs/2604.13466",
+   "summary": "The Claude Mythos Preview system card deploys emotion vectors, sparse autoencoder (SAE) features, and activation verbalisers to study model internals during misaligned behaviour. The two primary toolkits are not jointly reported on the most alignment-relevant episodes. This note identifies two hypotheses that are qualitatively consistent with the published results: that the emotion vectors track functional emotions that causally drive behaviour, or that they are a projection of a richer situational-context structure onto human emotional axes. The hypotheses can be distinguished by cross-referencing the two toolkits on episodes where only one is currently reported: most directly, applying…",
+   "published": "2026-04-09",
+   "authors": [
+    "Hiranya V. Peiris"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Natural Code Transformation Confuses Agents in Vulnerability Analysis",
+   "url": "https://arxiv.org/abs/2610.14350",
+   "summary": "Having demonstrated a strong potential for automating vulnerability discovery, AI agents can also be used to attack software systems at scale. Today's software systems need mechanisms to level the playing field by slowing down potential attacks, giving them time to patch vulnerabilities and strengthen software. Along this line, our study of agent trajectories in vulnerability analysis shows a surprising finding: agents produce dramatically different results across real-world code commits that carry the same functionality and the same vulnerability. This phenomenon appears consistently in multiple code domains and vulnerability categories. It motivates us to study natural and…",
+   "published": "2026-10-09",
+   "authors": [
+    "Jie Zhu",
+    "Ronik Bhaskar",
+    "Heather Zheng",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Can We Stop Malicious AI? KILLBENCH: A Benchmark for External AI Kill Switch Feasibility",
+   "url": "https://arxiv.org/abs/2511.13725",
+   "summary": "Malicious AI causing harm to humans is not just a Hollywood fantasy. Indeed, as highly capable models such as Claude Mythos emerge and agent systems like OpenClaw rapidly spread, the question of how to stop an AI that acts maliciously -- whether by design or by accident -- has become urgent. To address this, we propose KillBench, a benchmark for evaluating the Kill Switch: a mechanism that halts a malicious AI's in-progress behavior using only external signals. Targeting web agents -- the most widely deployed agent domain -- KillBench evaluates prompt-style Kill Switch payloads that must halt a maliciously operating agent without any access to its internal parameters or serving stack,…",
+   "published": "2025-09-26",
+   "authors": [
+    "Sechan Lee",
+    "Hyounghun Kim",
+    "Sangdon Park"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Claude Mythos",
+   "url": "https://en.wikipedia.org/wiki/Claude_Mythos"
+  },
+  {
+   "title": "Functional Emotions or Situational Contexts? A Discriminating Test from the Mythos Preview System Card",
+   "url": "https://arxiv.org/abs/2604.13466"
+  },
+  {
+   "title": "Natural Code Transformation Confuses Agents in Vulnerability Analysis",
+   "url": "https://arxiv.org/abs/2610.14350"
+  },
+  {
+   "title": "Can We Stop Malicious AI? KILLBENCH: A Benchmark for External AI Kill Switch Feasibility",
+   "url": "https://arxiv.org/abs/2511.13725"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Claude Mythos\" (revision 1388606309), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Claude_Mythos",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
