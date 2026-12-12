@@ -1,0 +1,92 @@
+{
+ "id": "robot-as-a-service",
+ "title": "Robot as a service",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T17:49:20+00:00",
+ "tldr": "Robot as a service or robotics as a service (RaaS) is a cloud computing unit that facilitates the seamless integration of robots and embedded devices into Web and cloud computing environments. In terms of service-oriented architecture (SOA), a RaaS unit includes services for performing functionality, a service directory for discovery and publishing, and service clients for user's direct access.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The current RaaS implementation facilitates SOAP and RESTful communications between RaaS units and the other cloud computing units. Hardware support and standards are available to support RaaS implementation. Devices Profile for Web Services (DPWS) defines implementation constraints to enable secure web service messaging, discovery, description, and eventing on resource-constrained devices between web services and devices.\n\n### Architecture\n\nRaaS follows SOA and is a cloud computing unit. A RaaS unit acts as a service provider, a service broker, and as a service client:\n\n- A RaaS cloud unit is a service provider: Each unit hosts a repository of preloaded services. A developer or a client can deploy new services into or remove service from a robot. The services can be used by this robot and can also be shared with other robots.\n- A RaaS cloud contains a set of applications deployed: A developer or client can compose a new application (functionality) based on the services available in the unit and outside the unit.\n- A RaaS unit is a service broker: a client can look up the services and applications available in the unit's directory. A client can search and discover the applications and services deployed on the robot by browsing the directory.",
+ "history": "The initial design and implementation of applying service-oriented computing in embedded systems and robots was presented in the 49th IFIP 10.4 Workgroups meeting in February 2006. In the initial design, a robot is the service client that looks up the service registry and consumes Web services on remote sites. Evolved from service-oriented robot, robot as a service is an all-in-one SOA unit; that is, the unit includes services for performing functionality, service directory for discovery and publishing, and applications for client's direct access. This all-in-one design gives the robot unit tools and capacity to be a self-contained cloud unit in the cloud computing environment. Based on RaaS concepts, a Visual IoT/Robotics Programming Language Environment (VIPLE) has been developed.",
+ "researcher_talk": null,
+ "real_world": "RaaS can be used anywhere SOA, cloud computing, IoT, CPS, and ADS are used. One the application in computer science education. RaaS uses existing services to compose different applications at workflow level, which significantly reduce the learning curve of robotics programming.",
+ "connections": [
+  "Cloud robotics",
+  "Cloud computing",
+  "Web service"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robot as a service?",
+   "back": "Robot as a service or robotics as a service (RaaS) is a cloud computing unit that facilitates the seamless integration of robots and embedded devices into Web and cloud computing environments. In terms of service-oriented architecture (SOA), a RaaS unit includes services for performing functionality, a service directory for discovery and publishing, and service clients for user's direct access."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Visual Servoing for Robotic On-Orbit Servicing: A Survey",
+   "url": "https://arxiv.org/abs/2409.02324",
+   "summary": "On-orbit servicing (OOS) activities will power the next big step for sustainable exploration and commercialization of space. Developing robotic capabilities for autonomous OOS operations is a priority for the space industry. Visual Servoing (VS) enables robots to achieve the precise manoeuvres needed for critical OOS missions by utilizing visual information for motion control. This article presents an overview of existing VS approaches for autonomous OOS operations with space manipulator systems (SMS). We divide the approaches according to their contribution to the typical phases of a robotic OOS mission: a) Recognition, b) Approach, and c) Contact. We also present a discussion on the…",
+   "published": "2024-09-03",
+   "authors": [
+    "Lina María Amaya-Mejía",
+    "Mohamed Ghita",
+    "Jan Dentler",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Comparative Evaluation of an XR Pen-based Control Interface for Semi-Autonomous Mobile Robot Navigation in Service Environments",
+   "url": "https://arxiv.org/abs/2609.31117",
+   "summary": "Service robots remain difficult to deploy in domestic environments, partly because fully autonomous operation is not yet reliable in unpredictable surroundings, and partly because conventional control methods remain inaccessible to novice users. Extended Reality (XR) enables operators to visualize robot information overlaid onto the real world and to interact with augmented elements. Yet, common XR control methods, such as motion controllers and hand gestures, are still perceived as unintuitive. This paper presents a control interface that uses a commercial XR pen to command a semi-autonomous mobile robot in Augmented Reality (AR): the operator points at a position in the room, selects it,…",
+   "published": "2026-09-25",
+   "authors": [
+    "Alicia Torck",
+    "Carl Tornberg",
+    "Eric Piette",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Software-Defined Robotics -- Idea & Approach",
+   "url": "https://arxiv.org/abs/1708.05935",
+   "summary": "The methodology of Software-Defined Robotics hierarchical-based and stand-alone framework can be designed and implemented to program and control different sets of robots, regardless of their manufacturers' parameters and specifications, with unified commands and communications. This framework approach will increase the capability of (re)programming a specific group of robots during the runtime without affecting the others as desired in the critical missions and industrial operations, expand the shared bandwidth, enhance the reusability of code, leverage the computational processing power, decrease the unnecessary analyses of vast supplemental electrical components for each robot, as well as…",
+   "published": "2017-08-20",
+   "authors": [
+    "Ali Al-Bayaty"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robot as a service",
+   "url": "https://en.wikipedia.org/wiki/Robot_as_a_service"
+  },
+  {
+   "title": "Visual Servoing for Robotic On-Orbit Servicing: A Survey",
+   "url": "https://arxiv.org/abs/2409.02324"
+  },
+  {
+   "title": "Comparative Evaluation of an XR Pen-based Control Interface for Semi-Autonomous Mobile Robot Navigation in Service Environments",
+   "url": "https://arxiv.org/abs/2609.31117"
+  },
+  {
+   "title": "Software-Defined Robotics -- Idea & Approach",
+   "url": "https://arxiv.org/abs/1708.05935"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robot as a service\" (revision 1376245260), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robot_as_a_service",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

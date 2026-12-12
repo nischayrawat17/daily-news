@@ -1,0 +1,109 @@
+{
+ "id": "3d-reconstruction",
+ "title": "3D reconstruction",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T17:49:24+00:00",
+ "tldr": "In computer vision and computer graphics, 3D reconstruction is the process of capturing the shape and appearance of real objects. This process can be accomplished either by active or passive methods.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "If the model is allowed to change its shape in time, this is referred to as non-rigid or spatio-temporal reconstruction.\n\n### Motivation and applications\n\nThe research of 3D reconstruction has always been a difficult goal. By Using 3D reconstruction one can determine any object's 3D profile, as well as knowing the 3D coordinate of any point on the profile. The 3D reconstruction of objects is a generally scientific problem and core technology of a wide variety of fields, such as Computer Aided Geometric Design (CAGD), computer graphics, computer animation, computer vision, medical imaging, computational science, virtual reality, digital media, etc. For instance, the lesion information of the patients can be presented in 3D on the computer, which offers a new and accurate approach in diagnosis and thus has vital clinical value. Digital elevation models can be reconstructed using methods such as airborne laser altimetry or synthetic aperture radar.\n\n### Active methods\n\nActive methods, i.e. range data methods, given the depth map, reconstruct the 3D profile by numerical approximation approach and build the object in scenario based on model. These methods actively interfere with the reconstructed object, either mechanically or radiometrically using rangefinders, in order to acquire the depth map, e.g. structured light, laser range finder and other active sensing techniques. A simple example of a mechanical method would use a depth gauge to measure a distance to a rotating object put on a turntable. More applicable radiometric methods emit radiance towards the object and then measure its reflected part. Examples range from moving light sources, colored visible light, time-of-flight lasers to microwaves or 3D ultrasound. See 3D scanning for more details.\n\n### Passive methods\n\nPassive methods of 3D reconstruction do not interfere with the reconstructed object; they only use a sensor to measure the radiance reflected or emitted by the object's surface to infer its 3D structure through image understanding. Typically, the sensor is an image sensor in a camera sensitive to visible light and the input to the method is a set of digital images (one, two or more) or video. In this case we talk about image-based reconstruction and the output is a 3D model. By comparison to active methods, passive methods can be applied to a wider range of situations.\n\nMonocular cues methods. Monocular cues methods refer to using one or more images from one viewpoint (camera) to proceed to 3D construction. It makes use of 2D characteristics(e.g.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "4D reconstruction",
+  "Tomographic reconstruction",
+  "Computer-aided diagnosis",
+  "3D ultrasound"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D reconstruction?",
+   "back": "In computer vision and computer graphics, 3D reconstruction is the process of capturing the shape and appearance of real objects. This process can be accomplished either by active or passive methods."
+  }
+ ],
+ "figure": {
+  "file": "Pseudunela_viatoris_3.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Pseudunela_viatoris_3.png/960px-Pseudunela_viatoris_3.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Pseudunela_viatoris_3.png",
+  "description": "3D reconstruction of the general anatomy of the right side view of small marine slug Pseudunela viatoris from Fiji. ot - oral tube, cns - central nervous system, ph - pharynx, vd - vas deferens, bf - basal finger, p - penis, pr - prostate, pc - pericardium, f - foot, k - kidney, alg - albumen…",
+  "author": "Timea P. Neusser, Katharina M. Jörger, Michael Schrödl",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "A Survey of 3D Reconstruction with Event Cameras",
+   "url": "https://arxiv.org/abs/2505.08438",
+   "summary": "Event cameras are rapidly emerging as powerful vision sensors for 3D reconstruction, uniquely capable of asynchronously capturing per-pixel brightness changes. Compared to traditional frame-based cameras, event cameras produce sparse yet temporally dense data streams, enabling robust and accurate 3D reconstruction even under challenging conditions such as high-speed motion, low illumination, and extreme dynamic range scenarios. These capabilities offer substantial promise for transformative applications across various fields, including autonomous driving, robotics, aerial navigation, and immersive virtual reality. In this survey, we present the first comprehensive review exclusively…",
+   "published": "2025-05-13",
+   "authors": [
+    "Chuanzhi Xu",
+    "Haoxian Zhou",
+    "Langyi Chen",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review of Feed-forward 3D Reconstruction: From DUSt3R to VGGT",
+   "url": "https://arxiv.org/abs/2507.08448",
+   "summary": "3D reconstruction, which aims to recover the dense three-dimensional structure of a scene, is a cornerstone technology for numerous applications, including augmented/virtual reality, autonomous driving, and robotics. While traditional pipelines like Structure from Motion (SfM) and Multi-View Stereo (MVS) achieve high precision through iterative optimization, they are limited by complex workflows, high computational cost, and poor robustness in challenging scenarios like texture-less regions. Recently, deep learning has catalyzed a paradigm shift in 3D reconstruction. A new family of models, exemplified by DUSt3R, has pioneered a feed-forward approach. These models employ a unified deep…",
+   "published": "2025-07-11",
+   "authors": [
+    "Wei Zhang",
+    "Yihang Wu",
+    "Songhua Li",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Survey on Fundamental Deep Learning 3D Reconstruction Techniques",
+   "url": "https://arxiv.org/abs/2407.08137",
+   "summary": "This survey aims to investigate fundamental deep learning (DL) based 3D reconstruction techniques that produce photo-realistic 3D models and scenes, highlighting Neural Radiance Fields (NeRFs), Latent Diffusion Models (LDM), and 3D Gaussian Splatting. We dissect the underlying algorithms, evaluate their strengths and tradeoffs, and project future research trajectories in this rapidly evolving field. We provide a comprehensive overview of the fundamental in DL-driven 3D scene reconstruction, offering insights into their potential applications and limitations.",
+   "published": "2024-07-11",
+   "authors": [
+    "Yonge Bai",
+    "LikHang Wong",
+    "TszYin Twan"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D reconstruction",
+   "url": "https://en.wikipedia.org/wiki/3D_reconstruction"
+  },
+  {
+   "title": "Wikimedia Commons: Pseudunela_viatoris_3.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Pseudunela_viatoris_3.png"
+  },
+  {
+   "title": "A Survey of 3D Reconstruction with Event Cameras",
+   "url": "https://arxiv.org/abs/2505.08438"
+  },
+  {
+   "title": "Review of Feed-forward 3D Reconstruction: From DUSt3R to VGGT",
+   "url": "https://arxiv.org/abs/2507.08448"
+  },
+  {
+   "title": "Survey on Fundamental Deep Learning 3D Reconstruction Techniques",
+   "url": "https://arxiv.org/abs/2407.08137"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D reconstruction\" (revision 1390858531), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_reconstruction",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

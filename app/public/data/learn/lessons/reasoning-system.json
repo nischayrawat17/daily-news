@@ -1,0 +1,99 @@
+{
+ "id": "reasoning-system",
+ "title": "Reasoning system",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-12T17:50:15+00:00",
+ "tldr": "In information technology a reasoning system is a software system that generates conclusions from available knowledge using logical techniques such as deduction and induction. Reasoning systems play an important role in the implementation of artificial intelligence and knowledge-based systems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "By the everyday usage definition of the phrase, all computer systems are reasoning systems in that they all automate some type of logic or decision. In typical use in the Information Technology field however, the phrase is usually reserved for systems that perform more complex kinds of reasoning. For example, not for systems that do fairly straightforward types of reasoning such as calculating a sales tax or customer discount but making logical inferences about a medical diagnosis or mathematical theorem. Reasoning systems come in two modes: interactive and batch processing. Interactive systems interface with the user to ask clarifying questions or otherwise allow the user to guide the reasoning process. Batch systems take in all the available information at once and generate the best answer possible without user feedback or guidance.\n\n### Reasoning under uncertainty\n\nMany reasoning systems provide capabilities for reasoning under uncertainty. This is important when building situated reasoning agents which must deal with uncertain representations of the world. There are several common approaches to handling uncertainty. These include the use of certainty factors, probabilistic methods such as Bayesian inference or Dempster–Shafer theory, multi-valued ('fuzzy') logic and various connectionist approaches.\n\n### Types of reasoning system\n\nThis section provides a non-exhaustive and informal categorisation of common types of reasoning system. These categories are not absolute. They overlap to a significant degree and share a number of techniques, methods and algorithms.\n\nConstraint solvers. Constraint solvers solve constraint satisfaction problems (CSPs). They support constraint programming. A constraint is a which must be met by any valid solution to a problem. Constraints are defined declaratively and applied to variables within given domains. Constraint solvers use search, backtracking and constraint propagation techniques to find solutions and determine optimal solutions. They may employ forms of linear and nonlinear programming. They are often used to perform optimization within highly combinatorial problem spaces.",
+ "history": "The first reasoning systems were theorem provers, systems that represent axioms and statements in First Order Logic and then use rules of logic such as modus ponens to infer new statements. Another early type of reasoning system were general problem solvers. These were systems such as the General Problem Solver designed by Newell and Simon. General problem solvers attempted to provide a generic planning engine that could represent and solve structured problems. They worked by decomposing problems into smaller more manageable sub-problems, solving each sub-problem and assembling the partial answers into one final answer. Another example general problem solver was the SOAR family of systems.\n\nIn practice these theorem provers and general problem solvers were seldom useful for practical applications and required specialised users with knowledge of logic to utilise.",
+ "researcher_talk": null,
+ "real_world": "The term reasoning system can be used to apply to just about any kind of sophisticated decision support system as illustrated by the specific areas described below. However, the most common use of the term reasoning system implies the computer representation of logic. Various implementations demonstrate significant variation in terms of systems of logic and formality. Most reasoning systems implement variations of propositional and symbolic (predicate) logic. These variations may be mathematically precise representations of formal logic systems (e.g., FOL), or extended and hybrid versions of those systems (e.g., Courteous logic). Reasoning systems may explicitly implement additional logic types (e.g., modal, deontic, temporal logics). However, many reasoning systems implement imprecise and semi-formal approximations to recognised logic systems.",
+ "connections": [
+  "Case-based reasoning",
+  "Commonsense knowledge (artificial intelligence)",
+  "Applications of artificial intelligence",
+  "Regulation of artificial intelligence",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Reasoning system?",
+   "back": "In information technology a reasoning system is a software system that generates conclusions from available knowledge using logical techniques such as deduction and induction. Reasoning systems play an important role in the implementation of artificial intelligence and knowledge-based systems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Towards Agentic RAG with Deep Reasoning: A Survey of RAG-Reasoning Systems in LLMs",
+   "url": "https://arxiv.org/abs/2507.09477",
+   "summary": "Retrieval-Augmented Generation (RAG) lifts the factuality of Large Language Models (LLMs) by injecting external knowledge, yet it falls short on problems that demand multi-step inference; conversely, purely reasoning-oriented approaches often hallucinate or mis-ground facts. This survey synthesizes both strands under a unified reasoning-retrieval perspective. We first map how advanced reasoning optimizes each stage of RAG (Reasoning-Enhanced RAG). Then, we show how retrieved knowledge of different type supply missing premises and expand context for complex inference (RAG-Enhanced Reasoning). Finally, we spotlight emerging Synergized RAG-Reasoning frameworks, where (agentic) LLMs iteratively…",
+   "published": "2025-07-13",
+   "authors": [
+    "Yangning Li",
+    "Weizhi Zhang",
+    "Yuyao Yang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "KompaRe: A Knowledge Graph Comparative Reasoning System",
+   "url": "https://arxiv.org/abs/2011.03189",
+   "summary": "Reasoning is a fundamental capability for harnessing valuable insight, knowledge and patterns from knowledge graphs. Existing work has primarily been focusing on point-wise reasoning, including search, link predication, entity prediction, subgraph matching and so on. This paper introduces comparative reasoning over knowledge graphs, which aims to infer the commonality and inconsistency with respect to multiple pieces of clues. We envision that the comparative reasoning will complement and expand the existing point-wise reasoning over knowledge graphs. In detail, we develop KompaRe, the first of its kind prototype system that provides comparative reasoning capability over large knowledge…",
+   "published": "2020-11-06",
+   "authors": [
+    "Lihui Liu",
+    "Boxin Du",
+    "Heng Ji",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "State Representation and Termination for Recursive Reasoning Systems",
+   "url": "https://arxiv.org/abs/2605.06690",
+   "summary": "Recursive reasoning systems alternate between acquiring new evidence and refining an accumulated understanding. Two design choices are typically left implicit: how to represent the evolving reasoning state, and when to stop iterating. This paper addresses both. We represent the reasoning state as an epistemic state graph encoding extracted claims, evidential relations, open questions, and confidence weights. We define the order-gap as the distance between the states reached by expand-then-consolidate versus consolidate-then-expand; a small order-gap suggests that the two orderings agree and further iteration is unlikely to help. Our main result gives a necessary and sufficient condition for…",
+   "published": "2026-05-02",
+   "authors": [
+    "Debashis Guha",
+    "Amritendu Mukherjee",
+    "Sanjay Kukreja",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Reasoning system",
+   "url": "https://en.wikipedia.org/wiki/Reasoning_system"
+  },
+  {
+   "title": "Towards Agentic RAG with Deep Reasoning: A Survey of RAG-Reasoning Systems in LLMs",
+   "url": "https://arxiv.org/abs/2507.09477"
+  },
+  {
+   "title": "KompaRe: A Knowledge Graph Comparative Reasoning System",
+   "url": "https://arxiv.org/abs/2011.03189"
+  },
+  {
+   "title": "State Representation and Termination for Recursive Reasoning Systems",
+   "url": "https://arxiv.org/abs/2605.06690"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Reasoning system\" (revision 1388364645), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Reasoning_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

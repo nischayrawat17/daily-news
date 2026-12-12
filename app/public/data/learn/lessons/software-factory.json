@@ -1,0 +1,93 @@
+{
+ "id": "software-factory",
+ "title": "Software factory",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-12T17:49:10+00:00",
+ "tldr": "A software factory is a structured collection of related software assets that aids in producing computer software applications or software components according to specific, externally defined end-user requirements through an assembly process. A software factory applies manufacturing techniques and principles to software development to mimic the benefits of traditional manufacturing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Software factories are generally involved with outsourced software creation.\n\n### Description\n\nIn software engineering and enterprise software architecture, a software factory is a software product line that configures extensive tools, processes, and content using a template based on a schema to automate the development and maintenance of variants of an archetypical product by adapting, assembling, and configuring framework-based components.\n\nSince coding requires a software engineer (or the parallel in traditional manufacturing, a skilled craftsman) it is eliminated from the process at the application layer, and the software is created by assembling predefined components instead of using traditional IDEs. Traditional coding is left only for creating new components or services. As with traditional manufacturing, the engineering is left to creation of the components and the requirements gathering for the system.\n\n### Purpose\n\nSoftware-factory-based application development addresses the problem of traditional application development where applications are developed and delivered without taking advantage of the knowledge gained and the assets produced from developing similar applications. Many approaches, such as training, documentation, and frameworks, are used to address this problem; however, using these approaches to consistently apply the valuable knowledge previously gained during development of multiple applications can be an inefficient and error-prone process.\n\nSoftware factories address this problem by encoding proven practices for developing a specific style of application within a package of integrated guidance that is easy for project teams to adopt.\n\n### Components\n\nSoftware factories are unique and therefore contain a unique set of assets designed to help build a specific type of application. In general, most software factories contain interrelated assets of the following types:\n\n- *Factory Schema:* A document that categorizes and summarizes the assets used to build and maintain a system (such as XML documents, models, etc.) in an orderly way, and defines relationships between them.\n- *Reference implementation:* Provides an example of a realistic, finished product that the software factory helps developers build.\n- *Architecture guidance and patterns:* Help explain application design choices and the motivation for those choices.\n- *How-to topics:* Provide procedures and instructions for completing tasks.",
+ "history": "- The first company to adopt this term was Hitachi in 1969 with its Hitachi Software Works. Later, other companies such as System Development Corporation in 1975,\n- NEC, Toshiba and Fujitsu in 1976 and 1977 followed the same organizational approach.\n\nCusumano suggests that there are six phases for software factories:\n\n- Basic organization and management structure (mid-1960s to early 1970s)\n- Technology tailoring and standardization (early 1970s to early 1980s)\n- Process mechanization and support (late 1970s)\n- Process refinement and extension (early 1980s)\n- Integrated and flexible automation (mid-1980s)\n- Incremental product / variety improvement (late 1980s)",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Software engineering"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Software factory?",
+   "back": "A software factory is a structured collection of related software assets that aids in producing computer software applications or software components according to specific, externally defined end-user requirements through an assembly process. A software factory applies manufacturing techniques and principles to software development to mimic the benefits of traditional manufacturing."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "(When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection",
+   "url": "https://arxiv.org/abs/2610.13668",
+   "summary": "With the advances of coding agents, software developers are spending more time reviewing code than writing code. As human review velocity falls behind agentic code generation, it is tempting to build automated review agents towards a future of \"lights-off\" software factory with little to no human supervision. To assess the practicality of such a fully autonomous software factory, we construct CRBugBench, a new benchmark that evaluates whether review agents detect human-verified bugs. We build a data pipeline that mines bugs from repository history, and pair each bug with its introducing PR to form a review task. CRBugBench consists of 1,000 review tasks across 98 open-source GitHub…",
+   "published": "2026-10-09",
+   "authors": [
+    "Chenyang Yang",
+    "Hao He",
+    "Ti-Chung Cheng",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Instant Software Factories",
+   "url": "https://arxiv.org/abs/2610.36254",
+   "summary": "Coding agents can quickly build prototypes, but a long tail of fixes, optimizations, tests, and releases separates a prototype from a product. A software factory handles this ongoing work through a repeatable process. We ask whether this work needs dedicated orchestration and how such factories should be judged. Given a tested repository and a coding agent, an instant software factory uses only two coordination inputs, a swarm of cron-job agents with standing objectives and a shared communication board, such as GitHub, where agents coordinate through the traces they leave. We developed a bootstrap prompt designed to set up both inputs from one round of human input, with governance as a…",
+   "published": "2026-10-26",
+   "authors": [
+    "Wenxin Jiang",
+    "Mikola Lysenko"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards an AI Software Factory for Data Systems",
+   "url": "https://arxiv.org/abs/2609.36323",
+   "summary": "AI-assisted coding tools deliver significant acceleration of coding, but only limited impact across the end-to-end software development lifecycle (SDLC)--an Amdahl's law effect! In this paper, we discuss our progress towards building an AI SW Factory that accelerates all the stages of SDLC-Targeting, Coding, Reviewing, and Ops. The AI SW Factory produces a metadata exhaust that enables self-improvement by fine-tuning model weights and updating our World Model (a rich data substrate). We focus on Data Systems and the important class of Evolutionary Coding Tasks (i.e., those with a measurable objective to hill-climb) and report on 1) scaled deployments at Microsoft (tens of repositories)…",
+   "published": "2026-09-28",
+   "authors": [
+    "Anna Pavlenko",
+    "Bogdan Crivat",
+    "Brandon Haynes",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Software factory",
+   "url": "https://en.wikipedia.org/wiki/Software_factory"
+  },
+  {
+   "title": "(When) Should a Software Factory be Lights-off? Benchmarking Code Review Agents on Bug Detection",
+   "url": "https://arxiv.org/abs/2610.13668"
+  },
+  {
+   "title": "Instant Software Factories",
+   "url": "https://arxiv.org/abs/2610.36254"
+  },
+  {
+   "title": "Towards an AI Software Factory for Data Systems",
+   "url": "https://arxiv.org/abs/2609.36323"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Software factory\" (revision 1390942950), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Software_factory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

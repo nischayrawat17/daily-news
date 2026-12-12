@@ -1,0 +1,95 @@
+{
+ "id": "3d-pose-estimation",
+ "title": "3D pose estimation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T17:48:24+00:00",
+ "tldr": "3D pose estimation is a process of predicting the transformation of an object from a user-defined reference pose, given an image or a 3D scan. It arises in computer vision or robotics where the pose or transformation of an object can be used for alignment of a computer-aided design models, identification, grasping, or manipulation of the object.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The image data from which the pose of an object is determined can be either a single image, a stereo image pair, or an image sequence where, typically, the camera is moving with a known velocity. The objects which are considered can be rather general, including a living being or body parts, e.g., a head or hands. The methods which are used for determining the pose of an object, however, are usually specific for a class of objects and cannot generally be expected to work well for other types of objects.\n\n### From an uncalibrated 2D camera\n\nIt is possible to estimate the 3D rotation and translation of a 3D object from a single 2D photo, if an approximate 3D model of the object is known and the corresponding points in the 2D image are known. A common technique developed in 1995 for solving this is POSIT, where the 3D pose is estimated directly from the 3D model points and the 2D image points, and corrects the errors iteratively until a good estimate is found from a single image. Most implementations of POSIT only work on non-coplanar points (in other words, it won't work with flat objects or planes).\n\nAnother approach is to register a 3D CAD model over the photograph of a known object by optimizing a suitable distance measure with respect to the pose parameters.\n\n### From a calibrated 2D camera\n\nGiven a 2D image of an object, and the camera that is calibrated with respect to a world coordinate system, it is also possible to find the pose which gives the 3D object in its object coordinate system. This works as follows.\n\nExtracting 3D from 2D. Starting with a 2D image, image points are extracted which correspond to corners in an image. The projection rays from the image points are reconstructed from the 2D points so that the 3D points, which must be incident with the reconstructed rays, can be determined.\n\nPseudocode. The algorithm for determining pose estimation is based on the iterative closest point algorithm. The main idea is to determine the correspondences between 2D image features and points on the 3D model curve.\n\n### Estimating pose through comparison\n\nSystems exist which use a database of an object at different rotations and translations to compare an input image against to estimate pose. These systems accuracy is limited to situations which are represented in their database of images, however the goal is to recognize a pose, rather than determine it.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Pose (computer vision)",
+  "Computer vision",
+  "Robotics",
+  "Iterative closest point"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D pose estimation?",
+   "back": "3D pose estimation is a process of predicting the transformation of an object from a user-defined reference pose, given an image or a 3D scan. It arises in computer vision or robotics where the pose or transformation of an object can be used for alignment of a computer-aided design models, identification, grasping, or manipulation of the object."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Sound-based Multi-Person 3D Pose Estimation",
+   "url": "https://arxiv.org/abs/2609.04902",
+   "summary": "Can we recover the 3D poses of multiple people using only sound? This paper presents the first attempt to estimate multi-person 3D poses solely from acoustic signals. Estimating the poses of multiple individuals using acoustic signals is inherently challenging due to the superposition of motion-dependent signal variations. Unlike single-person scenarios, the presence of multiple subjects leads to overlapping acoustic signatures, making it difficult to attribute specific signal changes to an individual's pose. Furthermore, the complexity is compounded by inter-person reflections, which introduce intricate propagation delays that obscure the temporal motion-acoustic relationship. To address…",
+   "published": "2026-09-04",
+   "authors": [
+    "Yusuke Oumi",
+    "Yuto Shibata",
+    "Go Irie",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "2D Pre-Training for 3D Pose Estimation",
+   "url": "https://arxiv.org/abs/2604.22830",
+   "summary": "Pre-training is a general method that is used in a range of deep learning tasks. By first training a model on one task, and then further training on the downstream task used for final evaluation, the model is forced to learn a more general understanding of the input data. While pre-training has been applied to 3D Human Pose Estimation (HPE) previously, the scope of datasets used is typically very limited to some strong benchmarks, like Human3.6M. Therefore, in this project, we expand the scope of an existing 3D HPE scheme to be compatible with additional 2D and 3D HPE datasets, like Occlusion Person. We perform an extensive study on how aspects of 2D pre-training, such as model size, affect…",
+   "published": "2026-04-19",
+   "authors": [
+    "Liyao Jiang",
+    "Ruichen Chen",
+    "Keith G. Mills"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Multi-person 3D pose estimation from unlabelled data",
+   "url": "https://arxiv.org/abs/2212.08731",
+   "summary": "Its numerous applications make multi-human 3D pose estimation a remarkably impactful area of research. Nevertheless, assuming a multiple-view system composed of several regular RGB cameras, 3D multi-pose estimation presents several challenges. First of all, each person must be uniquely identified in the different views to separate the 2D information provided by the cameras. Secondly, the 3D pose estimation process from the multi-view 2D information of each person must be robust against noise and potential occlusions in the scenario. In this work, we address these two challenges with the help of deep learning. Specifically, we present a model based on Graph Neural Networks capable of…",
+   "published": "2022-12-16",
+   "authors": [
+    "Daniel Rodriguez-Criado",
+    "Pilar Bachiller",
+    "George Vogiatzis",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D pose estimation",
+   "url": "https://en.wikipedia.org/wiki/3D_pose_estimation"
+  },
+  {
+   "title": "Sound-based Multi-Person 3D Pose Estimation",
+   "url": "https://arxiv.org/abs/2609.04902"
+  },
+  {
+   "title": "2D Pre-Training for 3D Pose Estimation",
+   "url": "https://arxiv.org/abs/2604.22830"
+  },
+  {
+   "title": "Multi-person 3D pose estimation from unlabelled data",
+   "url": "https://arxiv.org/abs/2212.08731"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D pose estimation\" (revision 1388178902), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_pose_estimation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

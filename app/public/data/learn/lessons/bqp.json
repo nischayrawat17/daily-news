@@ -1,0 +1,103 @@
+{
+ "id": "bqp",
+ "title": "BQP",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-12T17:49:05+00:00",
+ "tldr": "In computational complexity theory, bounded-error quantum polynomial time (BQP) is the class of decision problems solvable by a quantum computer in polynomial time, with an error probability of at most 1/3 for all instances. It is the quantum analogue to the complexity class BPP.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A decision problem is a member of BQP if there exists a quantum algorithm (an algorithm that runs on a quantum computer) that solves the decision problem with high probability and is guaranteed to run in polynomial time. A run of the algorithm will correctly solve the decision problem with a probability of at least 2/3.\n\n### Definition\n\nBQP can be viewed as the languages associated with certain bounded-error uniform families of quantum circuits. A language *L* is in BQP if and only if there exists a polynomial-time uniform family of quantum circuits <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><msub><mi>Q</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">:</mo><mi>n</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℕ</mi></mrow><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, such that\n\n- For all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℕ</mi></mrow></mstyle></mrow></math>, *Qn* takes *n* qubits as input and outputs 1 bit\n- For all *x* in *L*, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">r</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msub><mi>Q</mi><mrow><mrow><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">|</mo></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≥</mo><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></mstyle></mrow></mstyle></mrow></math>\n- For all *x* not in *L*, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">P</mi><mi mathvariant=\"normal\">r</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msub><mi>Q</mi><mrow><mrow><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">|</mo></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≥</mo><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></mstyle></mrow></mstyle></mrow></math>\n\nAlternatively, one can define BQP in terms of quantum Turing machines. A language *L* is in BQP if and only if there exists a polynomial quantum Turing machine that accepts *L* with an error probability of at most 1/3 for all instances.\n\nSimilarly to other \"bounded error\" probabilistic classes, the choice of 1/3 in the definition is arbitrary.\n\n### Relationship to other complexity classes\n\nBQP is defined for quantum computers; the corresponding complexity class for classical computers (or more formally for probabilistic Turing machines) is BPP. Just like P and BPP, BQP is low for itself, which means BQPBQP = BQP. Informally, this is true because polynomial time algorithms are closed under composition. If a polynomial time algorithm calls polynomial time algorithms as subroutines, the resulting algorithm is still polynomial time.\n\nBQP contains P and BPP and is contained in AWPP, PP and PSPACE. In fact, BQP is low for PP, meaning that a PP machine achieves no benefit from being able to solve BQP problems instantly, an indication of the possible difference in power between these similar classes.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer",
+  "Trapped-ion quantum computer",
+  "Quantum algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is BQP?",
+   "back": "In computational complexity theory, bounded-error quantum polynomial time (BQP) is the class of decision problems solvable by a quantum computer in polynomial time, with an error probability of at most 1/3 for all instances. It is the quantum analogue to the complexity class BPP."
+  }
+ ],
+ "figure": {
+  "file": "Randomised_Complexity_Classes_2.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Randomised_Complexity_Classes_2.svg/960px-Randomised_Complexity_Classes_2.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Randomised_Complexity_Classes_2.svg",
+  "description": "Extension of File:Randomized Complexity Classes.svg. An illustration of known containments of some simple randomised complexity classes: P is a subset of ZPP, which is the intersection of RP and coRP, each of which is contained in BPP, which is contained in the ascending classes BQP, PP and PSPACE.",
+  "author": "Bilorv",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "The Acrobatics of BQP",
+   "url": "https://arxiv.org/abs/2111.10409",
+   "summary": "One can fix the randomness used by a randomized algorithm, but there is no analogous notion of fixing the quantumness used by a quantum algorithm. Underscoring this fundamental difference, we show that, in the black-box setting, the behavior of quantum polynomial-time ($\\mathsf{BQP}$) can be remarkably decoupled from that of classical complexity classes like $\\mathsf{NP}$. Specifically: -There exists an oracle relative to which $\\mathsf{NP^{BQP}}\\not\\subset\\mathsf{BQP^{PH}}$, resolving a 2005 problem of Fortnow. As a corollary, there exists an oracle relative to which $\\mathsf{P}=\\mathsf{NP}$ but $\\mathsf{BQP}\\neq\\mathsf{QCMA}$. -Conversely, there exists an oracle relative to which…",
+   "published": "2021-11-19",
+   "authors": [
+    "Scott Aaronson",
+    "DeVon Ingram",
+    "William Kretschmer"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "BQP is not in NP",
+   "url": "https://arxiv.org/abs/2209.10398",
+   "summary": "Quantum computers are widely believed have an advantage over classical computers, and some have even published some empirical evidence that this is the case. However, these publications do not include a rigorous proof of this advantage, which would have to minimally state that the class of problems decidable by a quantum computer in polynomial time, BQP, contains problems that are not in the class of problems decidable by a classical computer with similar time bounds, P. Here, I provide the proof of a stronger result that implies this result: BQP contains problems that lie beyond the much larger classical computing class NP. This proves that quantum computation is able to efficiently solve…",
+   "published": "2022-09-19",
+   "authors": [
+    "Jonah Librande"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "BQP and PPAD",
+   "url": "https://arxiv.org/abs/1108.0223",
+   "summary": "We initiate the study of the relationship between two complexity classes, BQP (Bounded-Error Quantum Polynomial-Time) and PPAD (Polynomial Parity Argument, Directed). We first give a conjecture that PPAD is contained in BQP, and show a necessary and sufficient condition for the conjecture to hold. Then we prove that the conjecture is not true under the oracle model. In the end, we raise some interesting open problems/future directions.",
+   "published": "2011-08-01",
+   "authors": [
+    "Yang D. Li"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: BQP",
+   "url": "https://en.wikipedia.org/wiki/BQP"
+  },
+  {
+   "title": "Wikimedia Commons: Randomised_Complexity_Classes_2.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Randomised_Complexity_Classes_2.svg"
+  },
+  {
+   "title": "The Acrobatics of BQP",
+   "url": "https://arxiv.org/abs/2111.10409"
+  },
+  {
+   "title": "BQP is not in NP",
+   "url": "https://arxiv.org/abs/2209.10398"
+  },
+  {
+   "title": "BQP and PPAD",
+   "url": "https://arxiv.org/abs/1108.0223"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"BQP\" (revision 1389792298), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/BQP",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
