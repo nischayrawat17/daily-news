@@ -1,0 +1,106 @@
+{
+ "id": "analysis-of-algorithms",
+ "title": "Analysis of algorithms",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-13T07:24:07+00:00",
+ "tldr": "In computer science, the analysis of algorithms is the process of finding the computational complexity of algorithms—the amount of time, storage, or other resources needed to execute them. Usually, this involves determining a function that relates the size of an algorithm's input to the number of steps it takes (its time complexity) or the number of storage locations it uses (its space complexity).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "An algorithm is said to be efficient when this function's values are small, or grow slowly compared to a growth in the size of the input. Different inputs of the same size may cause the algorithm to have different behavior, so best, worst and average case descriptions might all be of practical interest. When not otherwise specified, the function describing the performance of an algorithm is usually an upper bound, determined from the worst case inputs to the algorithm. The term \"analysis of algorithms\" was coined by Donald Knuth. Algorithm analysis is an important part of a broader computational complexity theory, which provides theoretical estimates for the resources needed by any algorithm which solves a given computational problem.\n\n### Cost models\n\nTime efficiency estimates depend on what we define to be a step. For the analysis to correspond usefully to the actual run-time, the time required to perform a step must be guaranteed to be bounded above by a constant. One must be careful here; for instance, some analyses count an addition of two numbers as one step. This assumption may not be warranted in certain contexts. For example, if the numbers involved in a computation may be arbitrarily large, the time required by a single addition can no longer be assumed to be constant.\n\n### Run-time analysis\n\nRun-time analysis is a theoretical classification that estimates and anticipates the increase in *running time* (or run-time or execution time) of an algorithm as its *input size* (usually denoted as *n*) increases. Run-time efficiency is a topic of great interest in computer science: A program can take seconds, hours, or even years to finish executing, depending on which algorithm it implements. While software profiling techniques can be used to measure an algorithm's run-time in practice, they cannot provide timing data for all infinitely many possible inputs; the latter can only be achieved by the theoretical methods of run-time analysis.\n\nShortcomings of empirical metrics. Since algorithms are platform-independent (i.e.\n\n### Relevance\n\nAlgorithm analysis is important in practice because the accidental or unintentional use of an inefficient algorithm can significantly impact system performance. In time-sensitive applications, an algorithm taking too long to run can render its results outdated or useless. An inefficient algorithm can also end up requiring an uneconomical amount of computing power or storage in order to run, again rendering it practically useless.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer science",
+  "Theoretical computer science",
+  "Smoothed analysis",
+  "Cloud computing",
+  "Edge computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Analysis of algorithms?",
+   "back": "In computer science, the analysis of algorithms is the process of finding the computational complexity of algorithms—the amount of time, storage, or other resources needed to execute them. Usually, this involves determining a function that relates the size of an algorithm's input to the number of steps it takes (its time complexity) or the number of storage locations it uses (its space complexity)."
+  }
+ ],
+ "figure": {
+  "file": "Comparison_computational_complexity.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Comparison_computational_complexity.svg/960px-Comparison_computational_complexity.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Comparison_computational_complexity.svg",
+  "description": "Graphs of number of operations, N vs input size, n for common complexities, assuming a coefficient of 1",
+  "author": "Cmglee",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Beyond the Worst-Case Analysis of Algorithms (Introduction)",
+   "url": "https://arxiv.org/abs/2007.13241",
+   "summary": "One of the primary goals of the mathematical analysis of algorithms is to provide guidance about which algorithm is the \"best\" for solving a given computational problem. Worst-case analysis summarizes the performance profile of an algorithm by its worst performance on any input of a given size, implicitly advocating for the algorithm with the best-possible worst-case performance. Strong worst-case guarantees are the holy grail of algorithm design, providing an application-agnostic certification of an algorithm's robustly good performance. However, for many fundamental problems and performance measures, such guarantees are impossible and a more nuanced analysis approach is called for. This…",
+   "published": "2020-07-26",
+   "authors": [
+    "Tim Roughgarden"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Comprehensive Survey of QML: From Data Analysis to Algorithmic Advancements",
+   "url": "https://arxiv.org/abs/2501.09528",
+   "summary": "Quantum Machine Learning represents a paradigm shift at the intersection of Quantum Computing and Machine Learning, leveraging quantum phenomena such as superposition, entanglement, and quantum parallelism to address the limitations of classical approaches in processing high-dimensional and large-scale datasets. This survey provides a comprehensive analysis of Quantum Machine Learning, detailing foundational concepts, algorithmic advancements, and their applications across domains such as healthcare, finance, and quantum chemistry. Key techniques, including Quantum Support Vector Machine, Quantum Neural Network, Quantum Decision Trees, and hybrid quantum-classical models, are explored with…",
+   "published": "2025-01-16",
+   "authors": [
+    "Sahil Tomar",
+    "Rajeshwar Tripathi",
+    "Sandeep Kumar"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Smoothed analysis of algorithms",
+   "url": "https://arxiv.org/abs/math/0212413v1",
+   "summary": "Spielman and Teng introduced the smoothed analysis of algorithms to provide a framework in which one could explain the success in practice of algorithms and heuristics that could not be understood through the traditional worst-case and average-case analyses. In this talk, we survey some of the smoothed analyses that have been performed.",
+   "published": "2002-12-01",
+   "authors": [
+    "Daniel A. Spielman",
+    "Shang-Hua Teng"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Analysis of algorithms",
+   "url": "https://en.wikipedia.org/wiki/Analysis_of_algorithms"
+  },
+  {
+   "title": "Wikimedia Commons: Comparison_computational_complexity.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Comparison_computational_complexity.svg"
+  },
+  {
+   "title": "Beyond the Worst-Case Analysis of Algorithms (Introduction)",
+   "url": "https://arxiv.org/abs/2007.13241"
+  },
+  {
+   "title": "Comprehensive Survey of QML: From Data Analysis to Algorithmic Advancements",
+   "url": "https://arxiv.org/abs/2501.09528"
+  },
+  {
+   "title": "Smoothed analysis of algorithms",
+   "url": "https://arxiv.org/abs/math/0212413v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Analysis of algorithms\" (revision 1365706079), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Analysis_of_algorithms",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

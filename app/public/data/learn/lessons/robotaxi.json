@@ -1,0 +1,103 @@
+{
+ "id": "robotaxi",
+ "title": "Robotaxi",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-13T07:25:05+00:00",
+ "tldr": "A robotaxi, also known as robot taxi, robo-taxi, self-driving taxi or driverless taxi, is an autonomous car (SAE automation level 4 or 5) operated for a ridesharing company. Consultancy firms predict that robotaxis operated in an autonomous mobility on demand (AMoD) service could be a large application of autonomous cars at scale, especially in urban areas.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Market forecasts suggest they have a positive impact on congestion and parking over private cars, while some firms such as Kearney predict a negative impact due to induced demand. Studies on the impacts on road safety are mixed, with crash rates higher than humans in certain pilots. Robotaxis could also reduce urban pollution and energy consumption, since less weight and range is necessary compared to individually owned vehicles. The expected reduction in number of vehicles means less embodied energy; however energy consumption for redistribution of empty vehicles must be taken into account.\n\n### Status\n\nServices. Companies with active robotaxi services include Avride, Baidu, Motional, Pony.ai, Tesla, Waymo, WeRide and Zoox.\n\nVehicle costs. So far, most trials have involved specially modified passenger cars with space for two or four passengers sitting in the back seats behind a partition. LIDAR, cameras and other sensors have been used on most vehicles. The cost of early vehicles was estimated in 2020 at up to US$400,000 due to custom manufacture and specialized sensors. However, the prices of some components such as LIDAR have fallen significantly. In January 2021, Waymo stated its costs were approximately $180,000 per vehicle, and its operating cost at $0.30 per mile (~$0.19 per km), well below Uber and Lyft, but this excludes the cost of fleet technicians and customer support.\n\n### Notable commercial ventures\n\nBaidu Apollo. In September 2019, Baidu's autonomous driving unit Apollo launched Apollo Go robotaxi service, with an initial fleet of 45 autonomous vehicles. Apollo Go has since expanded to more than 10 Chinese cities.\n\nIn August 2022, Baidu secured the first permits in China to deploy fully driverless taxis in the cities of Wuhan and Chongqing.\n\nIn May 2024, Baidu unveiled the Apollo ADFM, claimed to be the world's first Level 4 autonomous driving foundation model, along with the sixth-generation Apollo Go robotaxi, which can be produced for under $30,000. The company also said by April 2024, Apollo had accumulated over 100 million kilometers of autonomous driving without major accidents.\n\n### Profitability\n\nRobotaxi services operate at a loss as of 2025, with operating costs per mile of about $7 to $9, compared to $1 a mile for personal cars. The consultancy McKinsey estimated that bringing costs down to less than $2 a mile would take until 2035.",
+ "history": "First trials. On 18 August 2016, Uber CEO Travis Kalanick announced the company would be opening their autonomous taxi fleet to the public in Pittsburgh, Pennsylvania in the next few weeks. In a race to be first, NuTonomy surprise-launched their robotaxi service a week later, though only to select members of the public through a closed-invitation and in a limited district in Singapore. Uber proceeded with their public launch in September 2016, with customers being assigned human or autonomous cars interchangeably when requesting rides through the regular Uber app in Pittsburgh.\n\nNuTonomy later signed three significant partnerships to develop its robotaxi service: with Grab, Uber’s rival in Southeast Asia, with Groupe PSA, which is supposed to provide the company with Peugeot 3008 SUVs and the last one with Lyft to launch a robotaxi service in Boston, Massachusetts.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Vehicular automation",
+  "Lidar",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotaxi?",
+   "back": "A robotaxi, also known as robot taxi, robo-taxi, self-driving taxi or driverless taxi, is an autonomous car (SAE automation level 4 or 5) operated for a ridesharing company. Consultancy firms predict that robotaxis operated in an autonomous mobility on demand (AMoD) service could be a large application of autonomous cars at scale, especially in urban areas."
+  }
+ ],
+ "figure": {
+  "file": "SZ_深圳_Shenzhen_南山_Nanshan_前海大道_Qianhai_Blvd_May_2024_R12S_27.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_27.jpg/960px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_27.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_27.jpg",
+  "description": "SZ 深圳 Shenzhen 南山 Nanshan 前海大道 Qianhai Blvd in May 2024 Tesla Robotaxi service",
+  "author": "LAUDM Hausdb RIWAMo",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A User-driven Design Framework for Robotaxi",
+   "url": "https://arxiv.org/abs/2602.19107",
+   "summary": "Robotaxis are emerging as a promising form of urban mobility, but removing human drivers fundamentally reshapes passenger-vehicle interaction and raises new design challenges. To inform robotaxi design based on real-world experience, we conducted 18 semi-structured interviews and autoethnographic ride experiences to examine users' perceptions, experiences, and expectations for robotaxi design. We found that users valued benefits such as increased agency and consistent driving. However, they also encountered challenges such as limited flexibility, insufficient transparency, and emergency handling concerns. Notably, users perceived robotaxis not merely as a mode of transportation, but as…",
+   "published": "2026-02-22",
+   "authors": [
+    "Yue Deng",
+    "Changyang He"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Lessons from the Cruise Robotaxi Pedestrian Dragging Mishap",
+   "url": "https://arxiv.org/abs/2406.05281",
+   "summary": "A robotaxi dragged a pedestrian 20 feet down a San Francisco street on the evening of October 2, 2023, coming to rest with its rear wheel on that woman's legs. The mishap was complex, involving a first impact by a different, human-driven vehicle. The following weeks saw Cruise stand down its road operations amid allegations of withholding crucial mishap information from regulators. The pedestrian has survived her severe injuries, but the robotaxi industry is still wrestling with the aftermath. Key observations include that the robotaxi had multiple possible ways available to avoid initial impact with the pedestrian. Limitations to the computer driver's programming prevented it from…",
+   "published": "2024-06-07",
+   "authors": [
+    "Philip Koopman"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Investigating Robotaxi Crash Severity with Geographical Random Forest and the Urban Environment",
+   "url": "https://arxiv.org/abs/2505.06762",
+   "summary": "This paper quantitatively investigates the crash severity of Autonomous Vehicles (AVs) with spatially localized machine learning and macroscopic measures of the urban built environment. Extending beyond the microscopic effects of individual infrastructure elements, we focus on the city-scale land use and behavioral patterns, while addressing spatial heterogeneity and spatial autocorrelation. We implemented a spatially localized machine learning technique called Geographical Random Forest (GRF) on the California AV collision dataset. Analyzing multiple urban measures, including points of interest, building footprint, and land use, we built a GRF model and visualized it as a crash severity…",
+   "published": "2025-05-10",
+   "authors": [
+    "Junfeng Jiao",
+    "Seung Gyu Baik",
+    "Seung Jun Choi",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotaxi",
+   "url": "https://en.wikipedia.org/wiki/Robotaxi"
+  },
+  {
+   "title": "Wikimedia Commons: SZ_深圳_Shenzhen_南山_Nanshan_前海大道_Qianhai_Blvd_May_2024_R12S_27.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%8D%97%E5%B1%B1_Nanshan_%E5%89%8D%E6%B5%B7%E5%A4%A7%E9%81%93_Qianhai_Blvd_May_2024_R12S_27.jpg"
+  },
+  {
+   "title": "A User-driven Design Framework for Robotaxi",
+   "url": "https://arxiv.org/abs/2602.19107"
+  },
+  {
+   "title": "Lessons from the Cruise Robotaxi Pedestrian Dragging Mishap",
+   "url": "https://arxiv.org/abs/2406.05281"
+  },
+  {
+   "title": "Investigating Robotaxi Crash Severity with Geographical Random Forest and the Urban Environment",
+   "url": "https://arxiv.org/abs/2505.06762"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotaxi\" (revision 1387521560), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotaxi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

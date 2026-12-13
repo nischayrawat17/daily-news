@@ -1,0 +1,109 @@
+{
+ "id": "ai-boom",
+ "title": "AI boom",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-13T07:25:16+00:00",
+ "tldr": "The AI boom refers to an ongoing period of rapid growth in the field of artificial intelligence beginning in the early 2020s, while its roots trace back to the mid-2010s. Generative AI technologies include large language models (LLM), which generate text and code, image models, video models, and world models.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This period is sometimes referred to as an AI spring, a term used to contrast it with previous AI winters. Key advances preceding the boom include the transformer (2017), generative pre-trained transformer (2018) and reinforcement learning from human feedback. During the boom, LLMs have evolved via the reasoning model, mixture of experts technique, and multimodal learning. As of 2026, leading proprietary LLMs have been released by Anthropic, OpenAI, and divisions of Google, Meta, and SpaceX in the United States. In China, companies favour open weights releases, led by Alibaba Cloud, DeepSeek, Moonshot AI, and Z.ai.\n\n### Advances\n\nBiomedical. In 2020, DeepMind's AlphaFold program, which is designed to predict a protein's three-dimensional structure from its amino acid sequence, achieved a median global distance test score of 92.4 across targets in CASP14. The structural biologist and Nobel Prize winner Venki Ramakrishnan called the result \"a stunning advance on the protein folding problem\". The ability to predict protein structures accurately based on the constituent amino acid sequence may accelerate drug discovery and enable a better understanding of diseases.\n\nImages and videos. In 2015, Google released DeepDream, a generative AI that takes inputs from a previous image and morphs them to produce psychedelic images.\n\nIn January 2021, OpenAI introduced DALL-E, a text-to-image model that generated images from written descriptions.\n\n### Impact\n\nEnergy. To meet the large energy demand driven by the build-out of AI data centers, the National Center for Energy Analytics expects the U.S. gas production to increase by 10 to 20% by 2030, with most of the additional electricity generation coming from burning natural gas. After 2030, those demands are projected to increasingly be met by additional solar capacity and nuclear energy.\n\nRising demand from data centers has put pressure on some power grids. In parts of the United States, utilities have delayed plans to retire fossil fuel power plants to help meet that demand. The International Energy Agency estimated that data centers worldwide consumed 485 TWh of electricity in 2025 and projected that they would consume about 950 TWh in 2030.\n\n### Concerns\n\nInaccuracy, cybersecurity and intellectual property infringement are considered to be the main risks associated with the boom, although not many actively attempt to mitigate the risk. Large language models have been criticized for reproducing biases inherited from their training data, including discriminatory biases related to ethnicity or gender. As a dual-use technology, AI carries risks of misuse by malicious actors. As AI becomes more sophisticated, it may eventually become cheaper and more efficient than human workers, which could cause technological unemployment and a transition period of economic turmoil.",
+ "history": "Background. AI research went through two periods of declining funding and interest, often called AI winters, one in the 1970s and another from the late 1980s into the early 1990s. The term came into use in the 1980s as researchers discussed the consequences of unmet expectations. AI gradually restored its reputation in the late 1990s and early 21st century by exploiting formal mathematical methods and by finding specific solutions to specific problems. By 2000, solutions developed by AI researchers were widely used.\n\nRise of deep learning (2010–2019). Deep learning began to dominate industry benchmarks in 2012 and was adopted throughout the field. Neural-network approaches also advanced natural language processing. In 2013, word2vec introduced efficient methods for learning distributed word representations.\n\nBeginning in the mid-2010s, generative AI systems began to rapidly improve.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Applications of artificial intelligence",
+  "Regulation of artificial intelligence",
+  "Artificial intelligence",
+  "Explainable artificial intelligence",
+  "Friendly artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is AI boom?",
+   "back": "The AI boom refers to an ongoing period of rapid growth in the field of artificial intelligence beginning in the early 2020s, while its roots trace back to the mid-2010s. Generative AI technologies include large language models (LLM), which generate text and code, image models, video models, and world models."
+  }
+ ],
+ "figure": {
+  "file": "The_AI_Arms_Race_Is_Changing_Everything.webp",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/The_AI_Arms_Race_Is_Changing_Everything.webp/960px-The_AI_Arms_Race_Is_Changing_Everything.webp",
+  "page": "https://commons.wikimedia.org/wiki/File:The_AI_Arms_Race_Is_Changing_Everything.webp",
+  "description": "In February 2023 Time magazine placed a screenshot of a conversation with ChatGPT on its cover, writing that \"The AI Arms Race Is Changing Everything\" and \"The AI Arms Race Is On. Start Worrying\".",
+  "author": "ChatGPT",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/webp"
+ },
+ "further_reading": [
+  {
+   "title": "Reduced AI Acceptance After the Generative AI Boom: Evidence From a Two-Wave Survey Study",
+   "url": "https://arxiv.org/abs/2510.23578",
+   "summary": "The rapid adoption of generative artificial intelligence (GenAI) technologies has led many organizations to integrate AI into their products and services, often without considering user preferences. Yet, public attitudes toward AI use, especially in impactful decision-making scenarios, are underexplored. Using a large-scale two-wave survey study (n_wave1=1514, n_wave2=1488) representative of the Swiss population, we examine shifts in public attitudes toward AI before and after the launch of ChatGPT. We find that the GenAI boom is significantly associated with reduced public acceptance of AI (see Figure 1) and increased demand for human oversight in various decision-making contexts. The…",
+   "published": "2025-10-27",
+   "authors": [
+    "Joachim Baumann",
+    "Aleksandra Urman",
+    "Ulrich Leicht-Deobald",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Anchoring AI Capabilities in Market Valuations: The Capability Realization Rate Model and Valuation Misalignment Risk",
+   "url": "https://arxiv.org/abs/2505.10590",
+   "summary": "Recent breakthroughs in artificial intelligence (AI) have triggered surges in market valuations for AI-related companies, often outpacing the realization of underlying capabilities. We examine the anchoring effect of AI capabilities on equity valuations and propose a Capability Realization Rate (CRR) model to quantify the gap between AI potential and realized performance. Using data from the 2023--2025 generative AI boom, we analyze sector-level sensitivity and conduct case studies (OpenAI, Adobe, NVIDIA, Meta, Microsoft, Goldman Sachs) to illustrate patterns of valuation premium and misalignment. Our findings indicate that AI-native firms commanded outsized valuation premiums anchored to…",
+   "published": "2025-05-15",
+   "authors": [
+    "Xinmin Fang",
+    "Lingfeng Tao",
+    "Zhengxiong Li"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Agency, Affordances, and Enculturation of Augmentation Technologies",
+   "url": "https://arxiv.org/abs/2508.04725",
+   "summary": "Augmentation technologies are undergoing a process of enculturation due to many factors, one being the rise of artificial intelligence (AI), or what the World Intellectual Property Organization (WIPO) terms the AI wave or AI boom. Chapter 3 focuses critical attention on the hyped assumption that sophisticated, emergent, and embodied augmentation technologies will improve lives, literacy, cultures, arts, economies, and social contexts. The chapter begins by discussing the problem of ambiguity with AI terminology, which it aids with a description of the WIPO Categorization of AI Technologies Scheme. It then draws on media and communication studies to explore concepts such as agents, agency,…",
+   "published": "2025-08-05",
+   "authors": [
+    "Ann Hill Duin",
+    "Isabel Pedersen"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: AI boom",
+   "url": "https://en.wikipedia.org/wiki/AI_boom"
+  },
+  {
+   "title": "Wikimedia Commons: The_AI_Arms_Race_Is_Changing_Everything.webp",
+   "url": "https://commons.wikimedia.org/wiki/File:The_AI_Arms_Race_Is_Changing_Everything.webp"
+  },
+  {
+   "title": "Reduced AI Acceptance After the Generative AI Boom: Evidence From a Two-Wave Survey Study",
+   "url": "https://arxiv.org/abs/2510.23578"
+  },
+  {
+   "title": "Anchoring AI Capabilities in Market Valuations: The Capability Realization Rate Model and Valuation Misalignment Risk",
+   "url": "https://arxiv.org/abs/2505.10590"
+  },
+  {
+   "title": "Agency, Affordances, and Enculturation of Augmentation Technologies",
+   "url": "https://arxiv.org/abs/2508.04725"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"AI boom\" (revision 1390642454), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/AI_boom",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

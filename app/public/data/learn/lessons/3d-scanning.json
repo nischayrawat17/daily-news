@@ -1,0 +1,108 @@
+{
+ "id": "3d-scanning",
+ "title": "3D scanning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-13T07:23:20+00:00",
+ "tldr": "3D scanning is the process of analyzing a real-world object or environment to collect three dimensional data of its shape and possibly its appearance (e.g. color). The collected data can then be used to construct digital 3D models.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A 3D scanner can be based on many different technologies, each with its own limitations, advantages and costs. Many limitations in the kind of objects that can be digitized are still present. For example, optical technology may encounter difficulties with dark, shiny, reflective or transparent objects while industrial computed tomography scanning, structured-light 3D scanners, LiDAR and Time Of Flight 3D Scanners can be used to construct digital 3D models, without destructive testing. Collected 3D data is useful for a wide variety of applications. These devices are used extensively by the entertainment industry in the production of movies and video games, including virtual reality.\n\n### Functionality\n\nThe purpose of a 3D scanner is usually to create a 3D model. This 3D model consists of a polygon mesh or point cloud of geometric samples on the surface of the subject. These points can then be used to extrapolate the shape of the subject (a process called reconstruction). If color information is collected at each point, then the colors or textures on the surface of the subject can also be determined.\n\n3D scanners share several traits with cameras. Like most cameras, they have a cone-like field of view, and like cameras, they can only collect information about surfaces that are not obscured. While a camera collects color information about surfaces within its field of view, a 3D scanner collects distance information about surfaces within its field of view.\n\n### Technology\n\nThere are a variety of technologies for digitally acquiring the shape of a 3D object. The techniques work with most or all sensor types including optical, acoustic, laser scanning, radar, thermal, and seismic. 3D scan technologies can be split in 2 categories: contact and non-contact. Non-contact solutions can be further divided into two main categories, active and passive. There are a variety of technologies that fall under each of these categories.\n\nContact. Contact 3D scanners work by physically probing (touching) the part and recording the position of the sensor as the probe moves around the part.\n\nThere are two main types of contact 3D scanners:\n\n- Coordinate measuring machines (CMMs) which traditionally have 3 perpendicular moving axis with a touch probe mounted on the Z axis.\n\n### Reconstruction\n\nFrom point clouds. The point clouds produced by 3D scanners and 3D imaging can be used directly for measurement and visualisation in the architecture and construction world.\n\nFrom models. Most applications, however, use instead polygonal 3D models, NURBS surface models, or editable feature-based CAD models (aka solid models).\n\n- Polygon mesh models: In a polygonal representation of a shape, a curved surface is modeled as many small faceted flat surfaces (think of a sphere modeled as a disco ball). Polygon models—also called Mesh models, are useful for visualisation, for some CAM (i.e., machining), but are generally \"heavy\" ( i.e., very large data sets), and are relatively un-editable in this form.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Space experiments. 3D scanning technology has been used to scan space rocks for the European Space Agency.\n\nConstruction industry and civil engineering. - Robotic control: e.g. a laser scanner may function as the \"eye\" of a robot.\n- As-built drawings of bridges, industrial plants, and monuments\n- Documentation of historical sites\n- Site modelling and lay outing\n- Quality control\n- Quantity surveys\n- Payload monitoring\n- Freeway redesign\n- Establishing a bench mark of pre-existing shape/state in order to detect structural changes resulting from exposure to extreme loadings such as earthquake, vessel/truck impact or fire.\n- Create GIS (geographic information system) maps and geomatics.\n- Subsurface laser scanning in mines and karst voids.\n- Forensic documentation\n\nDesign process.",
+ "connections": [
+  "Structured-light 3D scanner",
+  "Lidar",
+  "3D reconstruction"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D scanning?",
+   "back": "3D scanning is the process of analyzing a real-world object or environment to collect three dimensional data of its shape and possibly its appearance (e.g. color). The collected data can then be used to construct digital 3D models."
+  }
+ ],
+ "figure": {
+  "file": "VIUscan_handheld_3D_scanner_in_use.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/VIUscan_handheld_3D_scanner_in_use.jpg/960px-VIUscan_handheld_3D_scanner_in_use.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:VIUscan_handheld_3D_scanner_in_use.jpg",
+  "description": "Making a 3D-model of an Viking belt buckle using a hand held VIUscan 3D laser scanner. As the device uses a laser scanner to create a 3D model it also uses a camera to accurately texture map the object. Original Flickr description: This 3D-file is the result of a project in which a 1000-year-old…",
+  "author": "Creative Tools from Halmdstad, Sweden",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "3D Scanning: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/1801.08863",
+   "summary": "This paper provides an overview of 3D scanning methodologies and technologies proposed in the existing scientific and industrial literature. Throughout the paper, various types of the related techniques are reviewed, which consist, mainly, of close-range, aerial, structure-from-motion and terrestrial photogrammetry, and mobile, terrestrial and airborne laser scanning, as well as time-of-flight, structured-light and phase-comparison methods, along with comparative and combinational studies, the latter being intended to help make a clearer distinction on the relevance and reliability of the possible choices. Moreover, outlier detection and surface fitting procedures are discussed concisely,…",
+   "published": "2018-01-24",
+   "authors": [
+    "Morteza Daneshmand",
+    "Ahmed Helmi",
+    "Egils Avots",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "LookUp3D: Data-Driven 3D Scanning",
+   "url": "https://arxiv.org/abs/2405.14882",
+   "summary": "High speed, high-resolution, and accurate 3D scanning would open doors to many new applications in graphics, robotics, science, and medicine by enabling the accurate scanning of deformable objects during interactions. Past attempts to use structured light, time-of-flight, and stereo in high-speed settings have usually required tradeoffs in resolution or inaccuracy. In this paper, we introduce a method that enables, for the first time, 3D scanning at 450 frames per second at 1~Megapixel, or 1,450 frames per second at 0.4~Megapixel in an environment with controlled lighting. The key idea is to use a per-pixel lookup table that maps colors to depths, which is built using a linear stage.…",
+   "published": "2024-04-05",
+   "authors": [
+    "Giancarlo Pereira",
+    "Yidan Gao",
+    "Yurii Piadyk",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Submodular Trajectory Optimization for Aerial 3D Scanning",
+   "url": "https://arxiv.org/abs/1705.00703",
+   "summary": "Drones equipped with cameras are emerging as a powerful tool for large-scale aerial 3D scanning, but existing automatic flight planners do not exploit all available information about the scene, and can therefore produce inaccurate and incomplete 3D models. We present an automatic method to generate drone trajectories, such that the imagery acquired during the flight will later produce a high-fidelity 3D model. Our method uses a coarse estimate of the scene geometry to plan camera trajectories that: (1) cover the scene as thoroughly as possible; (2) encourage observations of scene geometry from a diverse set of viewing angles; (3) avoid obstacles; and (4) respect a user-specified flight time…",
+   "published": "2017-05-01",
+   "authors": [
+    "Mike Roberts",
+    "Debadeepta Dey",
+    "Anh Truong",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D scanning",
+   "url": "https://en.wikipedia.org/wiki/3D_scanning"
+  },
+  {
+   "title": "Wikimedia Commons: VIUscan_handheld_3D_scanner_in_use.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:VIUscan_handheld_3D_scanner_in_use.jpg"
+  },
+  {
+   "title": "3D Scanning: A Comprehensive Survey",
+   "url": "https://arxiv.org/abs/1801.08863"
+  },
+  {
+   "title": "LookUp3D: Data-Driven 3D Scanning",
+   "url": "https://arxiv.org/abs/2405.14882"
+  },
+  {
+   "title": "Submodular Trajectory Optimization for Aerial 3D Scanning",
+   "url": "https://arxiv.org/abs/1705.00703"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D scanning\" (revision 1389524480), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_scanning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

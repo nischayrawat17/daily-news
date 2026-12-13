@@ -1,0 +1,73 @@
+{
+ "id": "cat-qubit-quantum-computer",
+ "title": "Cat qubit quantum computer",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-13T07:24:01+00:00",
+ "tldr": "A cat qubit quantum computer is one proposed approach to a large-scale quantum computer based on Schrödinger cat states. Cat states are superpositions of two coherent states of light.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Cat qubits encode quantum information in these states. They are designed to provide built in protection against certain types of errors, particularly bit flips, making quantum error correction more efficient in superconducting circuits. The approach is being developed by Alice &amp; Bob and Amazon Web Services (AWS), among others.",
+ "history": "Cat qubits use coherent states of a quantum harmonic oscillator—microwave photons trapped in a superconducting resonator—as their logical 0 and 1 states. The name derives from the Schrödinger's cat thought experiment, in which a system exists in a superposition of two macroscopically distinct states.\n\nErrors in quantum computation generally occur as bit-flip errors — changing a qubit's logical state from 0 to 1 or vice versa — and phase-flip errors, which alter the relative phase between superposed states.\n\nThe key property of cat qubits is that the probability of a bit-flip decreases exponentially with the number of photons in the coherent state. In conventional superconducting transmon-based architectures using surface codes, correcting both types of errors can require a significant number of physical qubits to realize a single error-free logical qubit.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum error correction",
+  "Cat state",
+  "Transmon"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cat qubit quantum computer?",
+   "back": "A cat qubit quantum computer is one proposed approach to a large-scale quantum computer based on Schrödinger cat states. Cat states are superpositions of two coherent states of light."
+  }
+ ],
+ "figure": {
+  "file": "Cat_Qubit_Boson_Chip.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cat_Qubit_Boson_Chip.jpg/960px-Cat_Qubit_Boson_Chip.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cat_Qubit_Boson_Chip.jpg",
+  "description": "Cat qubit quantum chips use superconducting circuits to generate, stabilize, and control cat qubits.",
+  "author": "SachaAB",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Unveiling Energetic Advantage in Superconducting Cat-Qubits Quantum Computation",
+   "url": "https://arxiv.org/abs/2605.19854",
+   "summary": "Quantum computers are emerging as a promising new technology due to their ability to solve complex problems that exceed the capabilities of classical systems in terms of time. Among various implementations, superconducting qubits have become the leading technology due to their scalability and compatibility with quantum error correction mechanisms. Although time has traditionally been the primary focus, energetic efficiency is becoming an increasingly important consideration, especially with the possibility of a quantum energetic advantage. In this article, the energy consumption of the Semiclassical Quantum Fourier Transform was analyzed on a superconducting quantum computing platform based…",
+   "published": "2026-05-19",
+   "authors": [
+    "Pedro Ramos",
+    "Marco Pezzutto",
+    "Yasser Omar"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cat qubit quantum computer",
+   "url": "https://en.wikipedia.org/wiki/Cat_qubit_quantum_computer"
+  },
+  {
+   "title": "Wikimedia Commons: Cat_Qubit_Boson_Chip.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cat_Qubit_Boson_Chip.jpg"
+  },
+  {
+   "title": "Unveiling Energetic Advantage in Superconducting Cat-Qubits Quantum Computation",
+   "url": "https://arxiv.org/abs/2605.19854"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cat qubit quantum computer\" (revision 1358353655), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cat_qubit_quantum_computer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

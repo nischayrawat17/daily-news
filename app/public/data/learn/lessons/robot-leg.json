@@ -1,0 +1,105 @@
+{
+ "id": "robot-leg",
+ "title": "Robot leg",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-13T07:23:13+00:00",
+ "tldr": "A robot leg (or robotic leg) is a mechanical leg that performs the same functions that a human leg can. The robotic leg is typically programmed to execute similar functions as a human leg.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A robotic leg is similar to a prosthetic leg. However, a robotic leg can be controlled electrically or mechanically. To have the robotic leg emulate human leg behaviors, surgeons must redirect the nerves that previously controlled some of the person’s lower-leg muscles to cause the thigh muscles to contract. Sensors embedded in the robotic leg measure the electrical pulses created by both a re-innervated muscle contraction, and the existing thigh muscle.\n\n### Mechanism\n\nA robotic leg attaches to an individual who has had a lower extremity amputation—of a portion of a leg or foot. Doctors and technicians measure the remaining limb structure and of the person’s prosthesis to ideally fit the robotic leg. After they attach the robotic leg, they embed the sensors in the robotic leg that measure the electrical activity created by re-innervated muscle contraction, and existing thigh muscle.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Robotic legs have become a popular target of research and development in the past few years. Robotic legs can be applied to people who have had limb amputation surgery caused by a major trauma, or a disease like cancer. Robotic legs have also seen much applicable use in military combat injuries. Massachusetts Institute of Technology (MIT) has been working to create a “bionic” or robotic leg that can function as if it had organic muscles.",
+ "connections": [
+  "Legged robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robot leg?",
+   "back": "A robot leg (or robotic leg) is a mechanical leg that performs the same functions that a human leg can. The robotic leg is typically programmed to execute similar functions as a human leg."
+  }
+ ],
+ "figure": {
+  "file": "2005-11-14_ShadowLeg_Finished_medium.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/07/2005-11-14_ShadowLeg_Finished_medium.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2005-11-14_ShadowLeg_Finished_medium.jpg",
+  "description": "Robot leg, with Air Muscles. Designed and built by David Buckley for The Shadow Robot company Ltd.",
+  "author": "David Buckley",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Tensegrity-based Robot Leg Design with Variable Stiffness",
+   "url": "https://arxiv.org/abs/2504.19685",
+   "summary": "Animals can finely modulate their leg stiffness to interact with complex terrains and absorb sudden shocks. In feats like leaping and sprinting, animals demonstrate a sophisticated interplay of opposing muscle pairs that actively modulate joint stiffness, while tendons and ligaments act as biological springs storing and releasing energy. Although legged robots have achieved notable progress in robust locomotion, they still lack the refined adaptability inherent in animal motor control. Integrating mechanisms that allow active control of leg stiffness presents a pathway towards more resilient robotic systems. This paper proposes a novel mechanical design to integrate compliancy into robot…",
+   "published": "2025-04-28",
+   "authors": [
+    "Erik Mortensen",
+    "Jan Petrs",
+    "Alexander Dittrich",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Tactile Sensing Foot for Single Robot Leg Stabilization",
+   "url": "https://arxiv.org/abs/2103.14359",
+   "summary": "Tactile sensing on human feet is crucial for motion control, however, has not been explored in robotic counterparts. This work is dedicated to endowing tactile sensing to legged robot's feet and showing that a single-legged robot can be stabilized with only tactile sensing signals from its foot. We propose a robot leg with a novel vision-based tactile sensing foot system and implement a processing algorithm to extract contact information for feedback control in stabilizing tasks. A pipeline to convert images of the foot skin into high-level contact information using a deep learning framework is presented. The leg was quantitatively evaluated in a stabilization task on a tilting surface to…",
+   "published": "2021-03-26",
+   "authors": [
+    "Guanlan Zhang",
+    "Yipai Du",
+    "Yazhan Zhan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Performance Evaluation of Trajectory Tracking Controllers for a Quadruped Robot Leg",
+   "url": "https://arxiv.org/abs/2504.08698",
+   "summary": "The complexities in the dynamic model of the legged robots make it necessary to utilize model-free controllers in the task of trajectory tracking. In This paper, an adaptive transpose Jacobian approach is proposed to deal with the dynamic model complexity, which utilizes an adaptive PI-algorithm to adjust the control gains. The performance of the proposed control algorithm is compared with the conventional transpose Jacobian and sliding mode control algorithms and evaluated by the root mean square of the errors and control input energy criteria. In order to appraise the effectiveness of the proposed control system, simulations are carried out in MATLAB/Simulink software for a quadruped…",
+   "published": "2025-04-11",
+   "authors": [
+    "Hossein Shojaei",
+    "Hamid Rahmanei",
+    "Seyed Hossein Sadati"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robot leg",
+   "url": "https://en.wikipedia.org/wiki/Robot_leg"
+  },
+  {
+   "title": "Wikimedia Commons: 2005-11-14_ShadowLeg_Finished_medium.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:2005-11-14_ShadowLeg_Finished_medium.jpg"
+  },
+  {
+   "title": "Tensegrity-based Robot Leg Design with Variable Stiffness",
+   "url": "https://arxiv.org/abs/2504.19685"
+  },
+  {
+   "title": "A Tactile Sensing Foot for Single Robot Leg Stabilization",
+   "url": "https://arxiv.org/abs/2103.14359"
+  },
+  {
+   "title": "Performance Evaluation of Trajectory Tracking Controllers for a Quadruped Robot Leg",
+   "url": "https://arxiv.org/abs/2504.08698"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robot leg\" (revision 1368208062), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robot_leg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
