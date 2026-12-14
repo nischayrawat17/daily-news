@@ -1,0 +1,103 @@
+{
+ "id": "transistor",
+ "title": "Transistor",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T01:06:45+00:00",
+ "tldr": "A transistor is a semiconductor device used to amplify or switch electrical signals and power. It is one of the fundamental building blocks of modern electronics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A transistor is composed of semiconductor material, often with at least three terminals for connection to an electronic circuit. A voltage or current applied to one pair of the transistor's terminals controls the current through another pair of terminals. Because the controlled (output) power can be higher than the controlling (input) power, a transistor can be used to amplify a signal. Some transistors are packaged individually, but many more in miniature form are found embedded in integrated circuits. Because transistors are the key active components in practically all modern electronics, they are considered one of the 20th century's greatest inventions. Physicist Julius Edgar Lilienfeld proposed the concept of a field-effect transistor (FET) in 1925, but it was not possible to construct a working device at that time.\n\n### Importance\n\nBecause transistors are the key active components in practically all modern electronics, many people consider them one of the 20th century's greatest inventions.\n\nThe 1947 invention of the first transistor at Bell Labs was named an IEEE Milestone in 2009. Other Milestones include the inventions of the junction transistor in 1948 and the MOSFET in 1959.\n\nThe MOSFET is by far the most widely used transistor, in applications ranging from computers and electronics to communications technology such as smartphones. It has been considered the most important transistor, possibly the most important invention in electronics, and the device that enabled modern electronics. It has been the basis of modern digital electronics since the late 20th century, paving the way for the digital age.\n\n### Simplified operation\n\nA transistor can use a small signal applied between one pair of its terminals to control a much larger signal at another pair of terminals, a property called gain. It can produce a stronger output signal, a voltage or current, proportional to a weaker input signal, acting as an amplifier. It can also be used as an electrically controlled switch, where the amount of current is determined by other circuit elements.\n\nThere are two types of transistors, with slight differences in how they are used:\n\n- A *bipolar junction transistor (BJT)* has terminals labeled base, collector and emitter. A small current at the base terminal, flowing between the base and the emitter, can control or switch a much larger current between the collector and emitter.\n\n- A *field-effect transistor (FET)* has terminals labeled gate, source and drain.\n\n### Comparison with vacuum tubes\n\nBefore transistors were developed, vacuum tubes (or in the UK *thermionic valves* or just *valves*) were the main active components in electronic equipment.\n\nAdvantages. The key advantages that have allowed transistors to replace vacuum tubes in most applications are\n\n- No cathode heater (which produces the characteristic orange glow of tubes), reducing power consumption, eliminating delay as tube heaters warm up, and immune from cathode poisoning and depletion.\n- Very small size and weight, reducing equipment size.\n- Large numbers of extremely small transistors can be manufactured as a single integrated circuit.\n- Low operating voltages compatible with batteries of only a few cells.\n- Circuits with greater energy efficiency are usually possible.",
+ "history": "The thermionic triode, a vacuum tube invented in 1907, enabled amplified radio technology and long-distance telephony. The triode, however, was a fragile device that consumed a substantial amount of power. In 1909, physicist William Eccles discovered the crystal diode oscillator. Physicist Julius Edgar Lilienfeld filed a patent for a field-effect transistor (FET) in Canada in 1925, intended as a solid-state replacement for the triode. He filed identical patents in the United States in 1926 and 1928. However, he did not publish any research articles about his devices nor did his patents cite any specific examples of a working prototype. Because the production of high-quality semiconductor materials was still decades away, Lilienfeld's solid-state amplifier ideas would not have found practical use in the 1920s and 1930s, even if such a device had been built.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Integrated circuit",
+  "Bandwidth (signal processing)",
+  "Computer program"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Transistor?",
+   "back": "A transistor is a semiconductor device used to amplify or switch electrical signals and power. It is one of the fundamental building blocks of modern electronics."
+  }
+ ],
+ "figure": {
+  "file": "Transbauformen.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Transbauformen.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Transbauformen.jpg",
+  "description": "Bauformen von Transistoren",
+  "author": "Ulfbastel",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Tutorial on Design Obfuscation: from Transistors to Systems",
+   "url": "https://arxiv.org/abs/2108.11335",
+   "summary": "The recent advances in the area of design obfuscation are encouraging, but may present themselves as hard to read for a non-specialist audience. This tutorial uncovers these advances in a clear language, contrasting the approaches that can be implemented at layout level, in the netlist of a circuit, or even at chip level. This tutorial also highlights the available support, both from the tooling side and the logistics of fabricating an obfuscated integrated circuit.",
+   "published": "2021-08-19",
+   "authors": [
+    "Samuel Pagliarini"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Graphene Field Effect Transistors: A Review",
+   "url": "https://arxiv.org/abs/2010.10382",
+   "summary": "The past decade has seen rapid growth in the research area of graphene and its application to novel electronics. With Moore's law beginning to plateau, the need for post-silicon technology in industry is becoming more apparent. Moreover, existing technology is insufficient for implementing terahertz detectors and receivers, which are required for a number of applications including medical imaging and security scanning. Graphene is considered to be a key potential candidate for replacing silicon in existing CMOS technology as well as realizing field effect transistors for terahertz detection, due to its remarkable electronic properties, with observed electronic mobilities reaching up to $2…",
+   "published": "2020-10-19",
+   "authors": [
+    "Mohamed Warda",
+    "Khodr Badih"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Graphene Electronics -- A New Era of Digital Transistors and Devices",
+   "url": "https://arxiv.org/abs/1309.0205",
+   "summary": "The speed of silicon-based transistors has reached an impasse in the recent decade, primarily due to scaling techniques and the short-channel effect. Conversely, graphene (a revolutionary new material possessing an atomic thickness) has been shown to exhibit a promising value for electrical conductivity. Graphene would thus appear to alleviate some of the drawbacks associated with silicon-based transistors. It is for this reason why such a material is considered one of the most prominent candidates to replace silicon within nano-scale transistors. The major crux here, is that graphene is intrinsically gapless, and yet, transistors require a band-gap pertaining to a well-defined ON/OFF…",
+   "published": "2013-09-01",
+   "authors": [
+    "K. C. Yung",
+    "W. M. Wu",
+    "M. P. Pierpoint",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Transistor",
+   "url": "https://en.wikipedia.org/wiki/Transistor"
+  },
+  {
+   "title": "Wikimedia Commons: Transbauformen.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Transbauformen.jpg"
+  },
+  {
+   "title": "A Tutorial on Design Obfuscation: from Transistors to Systems",
+   "url": "https://arxiv.org/abs/2108.11335"
+  },
+  {
+   "title": "Graphene Field Effect Transistors: A Review",
+   "url": "https://arxiv.org/abs/2010.10382"
+  },
+  {
+   "title": "Introduction to Graphene Electronics -- A New Era of Digital Transistors and Devices",
+   "url": "https://arxiv.org/abs/1309.0205"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Transistor\" (revision 1387673011), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Transistor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

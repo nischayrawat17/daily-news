@@ -1,0 +1,91 @@
+{
+ "id": "chemical-computer",
+ "title": "Chemical computer",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T01:06:28+00:00",
+ "tldr": "A chemical computer, also called a reaction-diffusion computer, Belousov–Zhabotinsky (BZ) computer, or gooware computer, is an unconventional computer based on a semi-solid chemical \"soup\" where data are represented by varying concentrations of chemicals. The computations are performed by naturally occurring chemical reactions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Current research\n\nIn 1989 it was demonstrated how light-sensitive chemical reactions could perform image processing. This led to an upsurge in the field of chemical computing. Andrew Adamatzky at the University of the West of England has demonstrated simple logic gates using reaction–diffusion processes. Furthermore, he has theoretically shown how a hypothetical \"2+ medium\" modelled as a cellular automaton can perform computation. Adamatzky was inspired by a theoretical article on computation by using balls on a billiard table to transfer this principle to the BZ-chemicals and replace the billiard balls with waves: if two waves meet in the solution, they create a third wave which is registered as a 1.",
+ "history": "Originally chemical reactions were seen as a simple move towards a stable equilibrium which was not very promising for computation. This was changed by a discovery made by Boris Belousov, a Soviet scientist, in the 1950s. He created a chemical reaction between different salts and acids that swing back and forth between being yellow and clear because the concentration of the different components changes up and down in a cyclic way. At the time this was considered impossible because it seemed to go against the second law of thermodynamics, which says that in a closed system the entropy will only increase over time, causing the components in the mixture to distribute themselves until equilibrium is gained and making any changes in the concentration impossible.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Entropy (information theory)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Chemical computer?",
+   "back": "A chemical computer, also called a reaction-diffusion computer, Belousov–Zhabotinsky (BZ) computer, or gooware computer, is an unconventional computer based on a semi-solid chemical \"soup\" where data are represented by varying concentrations of chemicals. The computations are performed by naturally occurring chemical reactions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Reducing the Quantum Many-electron Problem to Two Electrons with Machine Learning",
+   "url": "https://arxiv.org/abs/2301.00672",
+   "summary": "An outstanding challenge in chemical computation is the many-electron problem where computational methodologies scale prohibitively with system size. The energy of any molecule can be expressed as a weighted sum of the energies of two-electron wave functions that are computable from only a two-electron calculation. Despite the physical elegance of this extended ``aufbau'' principle, the determination of the distribution of weights -- geminal occupations -- for general molecular systems has remained elusive. Here we introduce a new paradigm for electronic structure where approximate geminal-occupation distributions are ``learned'' via a convolutional neural network. We show that the neural…",
+   "published": "2022-12-29",
+   "authors": [
+    "LeeAnn M. Sager-Smith",
+    "David A. Mazziotti"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Landauer Formula for Bioelectronic Applications",
+   "url": "https://arxiv.org/abs/1909.01196",
+   "summary": "Recent electronic transport experiments using metallic contacts attached to proteins identified some 'stylized facts' which contradict conventional wisdom that increasing either the spatial distance between the electrodes or the temperature suppresses conductance exponentially. These include nearly temperature independent conductance over the protein in the 30-300K range, distance independent conductance within a single-protein in the 1-10 nm range and an anomalously large conductance in the 0.1-10 nS range. In this paper we develop a generalization of the low temperature Landauer formula which can account for the joint effects of tunneling and decoherence and can explain these new…",
+   "published": "2019-09-03",
+   "authors": [
+    "Eszter Papp",
+    "Dávid P. Jelenfi",
+    "Máté T. Veszeli",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Analytical model for polarization transfer during gas-phase collision events in spin-exchange optical pumping: Spin-$\\frac{1}{2}$ $^{129}$Xe versus spin-$\\frac{3}{2}$ $^{131}$Xe",
+   "url": "https://arxiv.org/abs/2609.04743",
+   "summary": "Spin-exchange optical pumping (SEOP) is a method for producing spin-hyperpolarized noble gas nuclei, such as 129Xe and 131Xe, which are used in various magnetic resonance applications from fundamental physics to quantum sensing and medical imaging. In SEOP, optically polarized alkali-metal atoms transfer their spin polarization to the noble gas nuclei in gas-phase collision events via the hyperfine coupling (HFC) between the alkali valence electron and the noble gas nucleus. While the polarization transfer physics of spin $I = 1/2$ nuclei, such as 129Xe, is relatively well understood, that of spin $I > 1/2$ nuclei, such as 131Xe ($I = 3/2$), has been far less studied, and no rigorous…",
+   "published": "2026-09-04",
+   "authors": [
+    "Perttu Hilla",
+    "Rajgowrav Cheenikundil",
+    "Juha Vaara"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Chemical computer",
+   "url": "https://en.wikipedia.org/wiki/Chemical_computer"
+  },
+  {
+   "title": "Reducing the Quantum Many-electron Problem to Two Electrons with Machine Learning",
+   "url": "https://arxiv.org/abs/2301.00672"
+  },
+  {
+   "title": "A Landauer Formula for Bioelectronic Applications",
+   "url": "https://arxiv.org/abs/1909.01196"
+  },
+  {
+   "title": "Analytical model for polarization transfer during gas-phase collision events in spin-exchange optical pumping: Spin-$\\frac{1}{2}$ $^{129}$Xe versus spin-$\\frac{3}{2}$ $^{131}$Xe",
+   "url": "https://arxiv.org/abs/2609.04743"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Chemical computer\" (revision 1390482501), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Chemical_computer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

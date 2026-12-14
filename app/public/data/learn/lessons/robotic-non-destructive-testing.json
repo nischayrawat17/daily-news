@@ -1,0 +1,58 @@
+{
+ "id": "robotic-non-destructive-testing",
+ "title": "Robotic non-destructive testing",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T01:08:12+00:00",
+ "tldr": "Robotic non-destructive testing (NDT) is a method of inspection used to assess the structural integrity of petroleum, natural gas, and water installations. Crawler-based robotic tools are commonly used for in-line inspection (ILI) applications in pipelines that cannot be inspected using traditional intelligent pigging tools (or unpiggable pipelines).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Robotic NDT tools can also be used for mandatory inspections in inhospitable areas (e.g., tank interiors, subsea petroleum installations) to minimize danger to human inspectors, as these tools are operated remotely by a trained technician or NDT analyst. These systems transmit data and commands via either a wire (typically called an umbilical cable or tether) or wirelessly (in the case of battery-powered tetherless crawlers).\n\n### Robotic ILI crawler variants\n\nTethered tool overview. Tethered robotic inspection tools have an umbilical cable attached to them, which provides power and control commands to the tool while relaying sensor data back to the technician.\n\n### Inspection technologies\n\nRobotic NDT tools employ suites of inspection sensors. This section describes common sensor types; most tools combine several types of sensor depending on factors such as robot size, design, and application.\n\nElectromagnetic Acoustic Transducers (EMAT) – milled steel. Main article – Electromagnetic acoustic transducers\n\nElectromagnetic acoustic transducers (EMAT) induce ultrasonic waves into uniformly-milled metal inspection objects (e.g., pipe walls, tank floors). Technicians can assess metal condition and detect anomalies based on the reflections of these waves – when the transducer passes over an anomaly, a new reflection appears between the initial pulse and the normal reflection.\n\n### Case studies\n\nUnited States federal law requires baseline inspections to establish pipeline as-built statistics and subsequent periodic inspections to monitor asset deterioration. Pipeline operators also are responsible to designate high-consequence areas (HCAs) in all pipelines, perform regular assessments to monitor pipeline conditions, and develop preventive actions and response plans.\n\nState regulations for inspecting pipelines vary based on the level of public safety concerns. For example, a 2010 natural gas pipeline explosion in a San Bruno residential neighborhood led the California Public Utilities Commission to require safety enhancement plans from California natural gas transmission operators. The safety plan included numerous pipeline replacements and in-line inspections.\n\nTethered robotic ILI crawler application examples.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Robotic NDT tools help pipeline operators and utility companies complete required structural integrity data sets for maintenance purposes in the following applications:\n\n- Petroleum and public utility pipelines\n\n- Pipe walls\n- Girth welds\n- Nuclear cooling systems\n- Storage tanks\n\n- Floor plates\n- Shell plates\n- Welds\n\nPipeline conditions that may prevent or hinder a flow-driven pig inspection include:\n\n- Some pipe fittings (e.g., small-radius bends, tees, butterfly valves, reducers) may be impassable for bulky inspection pigs.\n\n- Technicians can manually adjust robotic tool travel speed, orientation, and configuration to navigate fittings that might trap or damage a free-flowing pig.\n- Product flow may not be conducive to pig travel.\n\n- Technician control of self-propelled crawler travel reduces the risk of velocity-based sensor malfunction.",
+ "connections": [
+  "Crawler (BEAM)",
+  "Time–frequency analysis"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotic non-destructive testing?",
+   "back": "Robotic non-destructive testing (NDT) is a method of inspection used to assess the structural integrity of petroleum, natural gas, and water installations. Crawler-based robotic tools are commonly used for in-line inspection (ILI) applications in pipelines that cannot be inspected using traditional intelligent pigging tools (or unpiggable pipelines)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Robotic Non-Destructive Testing of Manmade Structures: A Review of the Literature",
+   "url": "https://arxiv.org/abs/2007.06080",
+   "summary": "This literature review investigates how robots can be used for the maintenance of manmade structures, such as pipes, reinforced concrete decks, and space stations as a sampling of the broad spectrum of robotic non-destructive testing (NDT) applications. Robotic NDT can be used to find plaque in pipes, corrosion in steel buildings, and impact damage in space stations, which would normally be invisible to the eye. After inspection, the inspected material is preserved in its original condition. The paper's structure is as follows: first, the definition of NDT is elaborated upon with the discussion of specific methods that will be used in the inspection of the structures mentioned above.…",
+   "published": "2020-07-12",
+   "authors": [
+    " Jiangda",
+    " Zhao"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotic non-destructive testing",
+   "url": "https://en.wikipedia.org/wiki/Robotic_non-destructive_testing"
+  },
+  {
+   "title": "Robotic Non-Destructive Testing of Manmade Structures: A Review of the Literature",
+   "url": "https://arxiv.org/abs/2007.06080"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotic non-destructive testing\" (revision 1385910726), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotic_non-destructive_testing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

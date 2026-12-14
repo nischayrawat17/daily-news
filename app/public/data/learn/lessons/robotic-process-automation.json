@@ -1,0 +1,94 @@
+{
+ "id": "robotic-process-automation",
+ "title": "Robotic process automation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T01:12:57+00:00",
+ "tldr": "Robotic process automation (RPA) is a type of business process automation that automates tasks within business and IT processes using scripts that mimic human interaction with application user interfaces. RPA should not be confused with artificial intelligence as it is based on automation technology following a predefined workflow.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is sometimes referred to as *software robotics* (not to be confused with robot software). In traditional workflow automation tools, a software developer produces a list of actions to automate a task and interface to the back end system using internal application programming interfaces (APIs) or dedicated scripting language. In contrast, RPA systems develop the action list by watching the user perform that task in the application's graphical user interface (GUI) and then perform the automation by repeating those tasks directly in the GUI. This can lower the barrier to the use of automation in products that might not otherwise feature APIs for this purpose. RPA tools have strong technical similarities to graphical user interface testing tools.\n\n### Historic evolution\n\nAs a form of automation, the concept has been around for a long time in the form of screen scraping, so long that to early PC users the reminder of it often blurs with the idea of malware infection. Yet compared to screen scraping, RPA is much more extensible, consisting of API integration into other enterprise applications, connectors into ITSM systems, terminal services and even some types of AI (e.g. machine learning) services such as image recognition. It is considered to be a significant technological evolution in the sense that new software platforms are emerging which are sufficiently mature, resilient, scalable and reliable to make this approach viable for use in large enterprises (who would otherwise be reluctant due to perceived risks to quality and reputation).\n\n### Impact on employment\n\nAccording to *Harvard Business Review*, most operations groups adopting RPA have promised their employees that automation would not result in layoffs. Instead, workers have been redeployed to do more interesting work. One academic study highlighted that knowledge workers did not feel threatened by automation: they embraced it and viewed the robots as team-mates. The same study highlighted that, rather than resulting in a lower \"headcount\", the technology was deployed in such a way as to achieve more work and greater productivity with the same number of people.\n\nConversely, however, some analysts proffer that RPA represents a threat to the business process outsourcing (BPO) industry.\n\n### Unassisted RPA\n\nUnassisted RPA, or RPAAI, is the next generation of RPA related technologies. Technological advancements around artificial intelligence allow a process to be run on a computer without needing input from a user.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The hosting of RPA services also aligns with the metaphor of a software robot, with each robotic instance having its own virtual workstation, much like a human worker. The robot uses keyboard and mouse controls to take actions and execute automations. Normally, all of these actions take place in a virtual environment and not on screen; the robot does not need a physical screen to operate, rather it interprets the screen display electronically. The scalability of modern solutions based on architectures such as these owes much to the advent of virtualization technology, without which the scalability of large deployments would be limited by the available capacity to manage physical hardware and by the associated costs. The implementation of RPA in business enterprises has shown dramatic cost savings when compared to traditional non-RPA solutions.\n\nRPA actual use.",
+ "connections": [
+  "Business process automation",
+  "Automation",
+  "Laboratory automation",
+  "Vehicular automation",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotic process automation?",
+   "back": "Robotic process automation (RPA) is a type of business process automation that automates tasks within business and IT processes using scripts that mimic human interaction with application user interfaces. RPA should not be confused with artificial intelligence as it is based on automation technology following a predefined workflow."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A systematic literature review on Robotic Process Automation security",
+   "url": "https://arxiv.org/abs/2212.05544",
+   "summary": "The technocrat epoch is overflowing with new technologies and such cutting-edge facilities accompany the risks and pitfalls. Robotic process automation is another innovation that empowers the computerization of high-volume, manual, repeatable, everyday practice, rule-based, and unmotivating human errands. The principal objective of Robotic Process Automation is to supplant monotonous human errands with a virtual labor force or a computerized specialist playing out a similar work as the human laborer used to perform. This permits human laborers to zero in on troublesome undertakings and critical thinking. Robotic Process Automation instruments are viewed as straightforward and strong for…",
+   "published": "2022-12-11",
+   "authors": [
+    "Nishith Gajjar",
+    "Keyur Rathod",
+    "Khushali Jani"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Robotic Process Automation -- A Systematic Literature Review and Assessment Framework",
+   "url": "https://arxiv.org/abs/2012.11951",
+   "summary": "Robotic Process Automation (RPA) is the automation of rule-based routine processes to increase efficiency and to reduce costs. Due to the utmost importance of process automation in industry, RPA attracts increasing attention in the scientific field as well. This paper presents the state-of-the-art in the RPA field by means of a Systematic Literature Review (SLR). In this SLR, 63 publications are identified, categorised, and analysed along well-defined research questions. From the SLR findings, moreover, a framework for systematically analysing, assessing, and comparing existing as well as upcoming RPA works is derived. The discovered thematic clusters advise further investigations in order…",
+   "published": "2020-12-22",
+   "authors": [
+    "Judith Wewerka",
+    "Manfred Reichert"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "SmartFlow: Robotic Process Automation using LLMs",
+   "url": "https://arxiv.org/abs/2405.12842",
+   "summary": "Robotic Process Automation (RPA) systems face challenges in handling complex processes and diverse screen layouts that require advanced human-like decision-making capabilities. These systems typically rely on pixel-level encoding through drag-and-drop or automation frameworks such as Selenium to create navigation workflows, rather than visual understanding of screen elements. In this context, we present SmartFlow, an AI-based RPA system that uses pre-trained large language models (LLMs) coupled with deep-learning based image understanding. Our system can adapt to new scenarios, including changes in the user interface and variations in input data, without the need for human intervention.…",
+   "published": "2024-05-21",
+   "authors": [
+    "Arushi Jain",
+    "Shubham Paliwal",
+    "Monika Sharma",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotic process automation",
+   "url": "https://en.wikipedia.org/wiki/Robotic_process_automation"
+  },
+  {
+   "title": "A systematic literature review on Robotic Process Automation security",
+   "url": "https://arxiv.org/abs/2212.05544"
+  },
+  {
+   "title": "Robotic Process Automation -- A Systematic Literature Review and Assessment Framework",
+   "url": "https://arxiv.org/abs/2012.11951"
+  },
+  {
+   "title": "SmartFlow: Robotic Process Automation using LLMs",
+   "url": "https://arxiv.org/abs/2405.12842"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotic process automation\" (revision 1383697165), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotic_process_automation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

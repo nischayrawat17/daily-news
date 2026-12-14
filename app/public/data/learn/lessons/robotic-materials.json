@@ -1,0 +1,94 @@
+{
+ "id": "robotic-materials",
+ "title": "Robotic materials",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T01:02:51+00:00",
+ "tldr": "Robotic materials are composite materials that combine sensing, actuation, computation, and communication in a repeatable or amorphous pattern. Robotic materials can be considered *computational metamaterials* in that they extend the original definition of a metamaterial as \"macroscopic composites having a man-made, three-dimensional, periodic cellular architecture designed to produce an optimized combination, not available in nature, of two or more responses to specific excitation\" by being fully programmable.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "That is, unlike in a conventional metamaterial, the relationship between a specific excitation and response is governed by sensing, actuation, and a computer program that implements the desired logic.\n\n### Research challenges\n\nResearch in robotic materials ranges from the device-level and manufacturing to the distributed algorithms that equip robotic materials with intelligence. As such it intersects the fields of composite materials, sensor networks, distributed algorithms, and due to the scale of the involved computation, swarm intelligence. Unlike any individual field, the design of the structure, sensors, actuators, communication infrastructure, and distributed algorithms are tightly intertwined. For example, the material properties of the structural material will affect how signals to be sensed propagate through the material, at which distance computational elements need to be spaced, and what signal processing needs to be done.",
+ "history": "The idea of creating materials that embed computation is closely related to the concept of programmable matter, a term coined in 1991 by Toffoli and Margolus, describing dense arrays of computing elements that could solve complex finite-element like simulations of material systems, and then later developed to describe a class of materials consisting of identical, mobile building blocks, also known as catoms that are fully reconfigurable, therefore allowing materials to arbitrarily change their physical properties.\n\nRobotic materials build up on the original concept of programmable matter, but focus on the structural properties of the embedding polymers without claim of universal property changes.",
+ "researcher_talk": null,
+ "real_world": "Robotic materials allow for off-loading computation inside the material, most notably signal processing that arises during high-bandwidth sensing applications or feedback control that is required by fine-grained distributed actuation. Examples for such applications include camouflage, shape change, load balancing, and robotic skins as well as equipping robots with more autonomy by off-loading some of the signal processing and controls into the material, creating \"materials that make robots smart\"",
+ "connections": [
+  "Signal processing",
+  "Feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotic materials?",
+   "back": "Robotic materials are composite materials that combine sensing, actuation, computation, and communication in a repeatable or amorphous pattern. Robotic materials can be considered *computational metamaterials* in that they extend the original definition of a metamaterial as \"macroscopic composites having a man-made, three-dimensional, periodic cellular architecture designed to produce an optimized combination, not available in nature, of two or more responses to specific excitation\" by being fully programmable."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Robotic Materials",
+   "url": "https://arxiv.org/abs/1903.10480",
+   "summary": "The Computing Community Consortium (CCC) sponsored a workshop on \"Robotic Materials\" in Washington, DC, that was held from April 23-24, 2018. This workshop was the second in a series of interdisciplinary workshops aimed at transforming our notion of materials to become \"robotic\", that is have the ability to sense and impact their environment. Results of the first workshop held from March 10-12, 2017, at the University of Colorado have been summarized in a visioning paper (Correll, 2017) and have identified the key technological challenges of \"Robotic Materials\", namely the ability to create smart functionality with a minimum of additional wiring by relying on wireless power and…",
+   "published": "2019-03-25",
+   "authors": [
+    "Nikolaus Correll",
+    "Ray Baughman",
+    "Richard Voyles",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "New Directions: Wireless Robotic Materials",
+   "url": "https://arxiv.org/abs/1708.04677",
+   "summary": "We describe opportunities and challenges with wireless robotic materials. Robotic materials are multi-functional composites that tightly integrate sensing, actuation, computation and communication to create smart composites that can sense their environment and change their physical properties in an arbitrary programmable manner. Computation and communication in such materials are based on miniature, possibly wireless, devices that are scattered in the material and interface with sensors and actuators inside the material. Whereas routing and processing of information within the material build upon results from the field of sensor networks, robotic materials are pushing the limits of sensor…",
+   "published": "2017-08-15",
+   "authors": [
+    "Nikolaus Correll",
+    "Prabal Dutta",
+    "Richard Han",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Dynamic Throwing with Robotic Material Handling Machines",
+   "url": "https://arxiv.org/abs/2405.19001",
+   "summary": "Automation of hydraulic material handling machinery is currently limited to semi-static pick-and-place cycles. Dynamic throwing motions which utilize the passive joints, can greatly improve time efficiency as well as increase the dumping workspace. In this work, we use Reinforcement Learning (RL) to design dynamic controllers for material handlers with underactuated arms as commonly used in logistics. The controllers are tested both in simulation and in real-world experiments on a 12-ton test platform. The method is able to exploit the passive joints of the gripper to perform dynamic throwing motions. With the proposed controllers, the machine is able to throw individual objects to targets…",
+   "published": "2024-05-29",
+   "authors": [
+    "Lennart Werner",
+    "Fang Nan",
+    "Pol Eyschen",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotic materials",
+   "url": "https://en.wikipedia.org/wiki/Robotic_materials"
+  },
+  {
+   "title": "Robotic Materials",
+   "url": "https://arxiv.org/abs/1903.10480"
+  },
+  {
+   "title": "New Directions: Wireless Robotic Materials",
+   "url": "https://arxiv.org/abs/1708.04677"
+  },
+  {
+   "title": "Dynamic Throwing with Robotic Material Handling Machines",
+   "url": "https://arxiv.org/abs/2405.19001"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotic materials\" (revision 1379085778), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotic_materials",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

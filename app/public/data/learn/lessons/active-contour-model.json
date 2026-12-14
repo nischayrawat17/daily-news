@@ -1,0 +1,103 @@
+{
+ "id": "active-contour-model",
+ "title": "Active contour model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T01:12:11+00:00",
+ "tldr": "Active contour model, also called snakes, is a framework in computer vision introduced by Michael Kass, Andrew Witkin, and Demetri Terzopoulos for delineating an object outline from a possibly noisy 2D image. The snakes model is popular in computer vision, and snakes are widely used in applications like object tracking, shape recognition, segmentation, edge detection and stereo matching.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A snake is an energy minimizing, deformable spline influenced by constraint and image forces that pull it towards object contours and internal forces that resist deformation. Snakes may be understood as a special case of the general technique of matching a deformable model to an image by means of energy minimization. In two dimensions, the active shape model represents a discrete version of this approach, taking advantage of the point distribution model to restrict the shape range to an explicit domain learnt from a training set. Snakes do not solve the entire problem of finding contours in images, since the method requires knowledge of the desired contour shape beforehand.\n\n### Motivation\n\nIn computer vision, contour models describe the boundaries of shapes in an image. Snakes in particular are designed to solve problems where the approximate shape of the boundary is known. By being a deformable model, snakes can adapt to differences and noise in stereo matching and motion tracking. Additionally, the method can find Illusory contours in the image by ignoring missing boundary information.\n\nCompared to classical feature extraction techniques, snakes have multiple advantages:\n\n- They autonomously and adaptively search for the minimum state.\n- External image forces act upon the snake in an intuitive manner.\n- Incorporating Gaussian smoothing in the image energy function introduces scale sensitivity.\n- They can be used to track dynamic objects.\n\n### Energy formulation\n\nA simple elastic snake is defined by a set of *n* points <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐯</mi></mrow><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>, the internal elastic energy term <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mrow><mtext>internal</mtext></mrow></mrow></msub></mstyle></mrow></math>, and the external edge-based energy term <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mrow><mtext>external</mtext></mrow></mrow></msub></mstyle></mrow></math>. The purpose of the internal energy term is to control the deformations made to the snake, and the purpose of the external energy term is to control the fitting of the contour onto the image. The external energy is usually a combination of the forces due to the image itself <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mrow><mtext>image</mtext></mrow></mrow></msub></mstyle></mrow></math> and the constraint forces introduced by the user <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mrow><mtext>con</mtext></mrow></mrow></msub></mstyle></mrow></math>\n\nThe energy function of the snake is the sum of its external energy and internal energy, or\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>E</mi><mrow><mrow><mtext>snake</mtext></mrow></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><mo stretchy=\"false\">=</mo><munderover><mo stretchy=\"false\">∫</mo><mrow><mn>0</mn></mrow><mrow><mn>1</mn></mrow></munderover><msub><mi>E</mi><mrow><mrow><mtext>snake</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>s</mi><mo stretchy=\"false\">=</mo><munderover><mo stretchy=\"false\">∫</mo><mrow><mn>0</mn></mrow><mrow><mn>1</mn></mrow></munderover><mo stretchy=\"false\">(</mo><msub><mi>E</mi><mrow><mrow><mtext>internal</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>E</mi><mrow><mrow><mtext>image</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>E</mi><mrow><mrow><mtext>con</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>s</mi></mstyle></mrow></math>\n\nInternal energy. The internal energy of the snake is composed of the continuity of the contour <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mrow><mtext>cont</mtext></mrow></mrow></msub></mstyle></mrow></math> and the smoothness of the contour <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mrow><mtext>curv</mtext></mrow></mrow></msub></mstyle></mrow></math>.\n\n### Optimization through gradient descent\n\nGiven an initial guess for a snake, the energy function of the snake is iteratively minimized. Gradient descent minimization is one of the simplest optimizations which can be used to minimize snake energy. Each iteration takes one step in the negative gradient of the point with controlled step size <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi></mstyle></mrow></math> to find local minima. This gradient-descent minimization can be implemented as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">←</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>F</mi><mrow><mrow><mtext>snake</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nWhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mrow><mtext>snake</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the force on the snake, which is defined by the negative of the gradient of the energy field.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mrow><mtext>snake</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∇</mi><msub><mi>E</mi><mrow><mrow><mtext>snake</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mo maxsize=\"2.471em\" minsize=\"2.471em\">(</mo><msub><mi>w</mi><mrow><mrow><mtext>internal</mtext></mrow></mrow></msub><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">∇</mi><msub><mi>E</mi><mrow><mrow><mtext>internal</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>w</mi><mrow><mrow><mtext>external</mtext></mrow></mrow></msub><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">∇</mi><msub><mi>E</mi><mrow><mrow><mtext>external</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo maxsize=\"2.471em\" minsize=\"2.471em\">)</mo></mstyle></mrow></math>\n\nAssuming the weights <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>β</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> are constant with respect to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>, this iterative method can be simplified to\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">←</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>γ</mi><mo maxsize=\"2.471em\" minsize=\"2.471em\">{</mo><msub><mi>w</mi><mrow><mrow><mtext>internal</mtext></mrow></mrow></msub><mo maxsize=\"2.047em\" minsize=\"2.047em\">[</mo><mi>α</mi><mrow><mfrac><mrow><mrow><msup><mi>∂</mi><mrow><mn>2</mn></mrow></msup><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover></mrow></mrow><mrow><mrow><mi>∂</mi><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>β</mi><mrow><mfrac><mrow><mrow><msup><mi>∂</mi><mrow><mn>4</mn></mrow></msup><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover></mrow></mrow><mrow><mrow><mi>∂</mi><msup><mi>s</mi><mrow><mn>4</mn></mrow></msup></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo maxsize=\"2.047em\" minsize=\"2.047em\">]</mo><mo stretchy=\"false\">+</mo><mi mathvariant=\"normal\">∇</mi><msub><mi>E</mi><mrow><mrow><mtext>ext</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mover><mi>v</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo maxsize=\"2.471em\" minsize=\"2.471em\">}</mo></mstyle></mrow></math>",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Active shape model",
+  "Point distribution model",
+  "Gradient descent"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Active contour model?",
+   "back": "Active contour model, also called snakes, is a framework in computer vision introduced by Michael Kass, Andrew Witkin, and Demetri Terzopoulos for delineating an object outline from a possibly noisy 2D image. The snakes model is popular in computer vision, and snakes are widely used in applications like object tracking, shape recognition, segmentation, edge detection and stereo matching."
+  }
+ ],
+ "figure": {
+  "file": "Snake-contour-example.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/00/Snake-contour-example.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Snake-contour-example.jpg",
+  "description": "",
+  "author": "Unknown",
+  "license": "CC BY-SA 2.5",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "An Active Contour Model for Silhouette Vectorization using Bézier Curves",
+   "url": "https://arxiv.org/abs/2505.05132",
+   "summary": "In this paper, we propose an active contour model for silhouette vectorization using cubic Bézier curves. Among the end points of the Bézier curves, we distinguish between corner and regular points where the orientation of the tangent vector is prescribed. By minimizing the distance of the Bézier curves to the silhouette boundary, the active contour model optimizes the location of the Bézier curves end points, the orientation of the tangent vectors in the regular points, and the estimation of the Bézier curve parameters. This active contour model can use the silhouette vectorization obtained by any method as an initial guess. The proposed method significantly reduces the average distance…",
+   "published": "2025-05-08",
+   "authors": [
+    "Luis Alvarez",
+    "Jean-Michel Morel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Active Contour Models for Manifold Valued Image Segmentation",
+   "url": "https://arxiv.org/abs/1306.6269",
+   "summary": "Image segmentation is the process of partitioning a image into different regions or groups based on some characteristics like color, texture, motion or shape etc. Active contours is a popular variational method for object segmentation in images, in which the user initializes a contour which evolves in order to optimize an objective function designed such that the desired object boundary is the optimal solution. Recently, imaging modalities that produce Manifold valued images have come up, for example, DT-MRI images, vector fields. The traditional active contour model does not work on such images. In this paper, we generalize the active contour model to work on Manifold valued images. As…",
+   "published": "2013-06-26",
+   "authors": [
+    "Sumukh Bansal",
+    "Aditya Tatu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Finite Element Computational Framework for Active Contours on Graphs",
+   "url": "https://arxiv.org/abs/1710.04346",
+   "summary": "In this paper we present a new framework for the solution of active contour models on graphs. With the use of the Finite Element Method we generalize active contour models on graphs and reduce the problem from a partial differential equation to the solution of a sparse non-linear system. Additionally, we extend the proposed framework to solve models where the curve evolution is locally constrained around its current location. Based on the previous extension, we propose a fast algorithm for the solution of a wide range active contour models. Last, we present a supervised extension of Geodesic Active Contours for image segmentation and provide experimental evidence for the effectiveness of…",
+   "published": "2017-10-12",
+   "authors": [
+    "Nikolaos Kolotouros",
+    "Petros Maragos"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Active contour model",
+   "url": "https://en.wikipedia.org/wiki/Active_contour_model"
+  },
+  {
+   "title": "Wikimedia Commons: Snake-contour-example.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Snake-contour-example.jpg"
+  },
+  {
+   "title": "An Active Contour Model for Silhouette Vectorization using Bézier Curves",
+   "url": "https://arxiv.org/abs/2505.05132"
+  },
+  {
+   "title": "Active Contour Models for Manifold Valued Image Segmentation",
+   "url": "https://arxiv.org/abs/1306.6269"
+  },
+  {
+   "title": "A Finite Element Computational Framework for Active Contours on Graphs",
+   "url": "https://arxiv.org/abs/1710.04346"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Active contour model\" (revision 1374738424), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Active_contour_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

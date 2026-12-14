@@ -1,0 +1,104 @@
+{
+ "id": "active-shape-model",
+ "title": "Active shape model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T01:14:17+00:00",
+ "tldr": "Active shape models (ASMs) are statistical models of the shape of objects which iteratively deform to fit to an example of the object in a new image, developed by Tim Cootes and Chris J. Taylor in 1995. The shapes are constrained by the point distribution model (PDM) statistical shape analysis to vary only in ways seen in a training set of labelled examples.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The shape of an object is represented by a set of points (controlled by the shape model). The ASM algorithm aims to match the model to a new image. The ASM works by alternating the following steps:\n\n- Generate a suggested shape by looking in the image around each point for a better position for the point. This is commonly done using what is called a \"profile model\", which looks for strong edges or uses the Mahalanobis distance to match a model template for the point.\n- Conform the suggested shape to the point distribution model, commonly called a \"shape model\" in this context. The figure to the right shows an example. The technique has been widely used to analyse images of faces, mechanical assemblies and medical images (in 2D and 3D). It is closely related to the active appearance model.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Point distribution model",
+  "Active appearance model",
+  "Active contour model"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Active shape model?",
+   "back": "Active shape models (ASMs) are statistical models of the shape of objects which iteratively deform to fit to an example of the object in a new image, developed by Tim Cootes and Chris J. Taylor in 1995. The shapes are constrained by the point distribution model (PDM) statistical shape analysis to vary only in ways seen in a training set of labelled examples."
+  }
+ ],
+ "figure": {
+  "file": "Operation_Of_Shape_Model_In_Active_Shape_Model.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Operation_Of_Shape_Model_In_Active_Shape_Model.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Operation_Of_Shape_Model_In_Active_Shape_Model.jpg",
+  "description": "Operation of the shape model",
+  "author": "Richard Peralta Vinas",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A weighting strategy for Active Shape Models",
+   "url": "https://arxiv.org/abs/1707.09233",
+   "summary": "Active Shape Models (ASM) are an iterative segmentation technique to find a landmark-based contour of an object. In each iteration, a least-squares fit of a plausible shape to some detected target landmarks is determined. Finding these targets is a critical step: some landmarks are more reliably detected than others, and some landmarks may not be within the field of view of their detectors. To add robustness while preserving simplicity at the same time, a generalized least-squares approach can be used, where a weighting matrix incorporates reliability information about the landmarks. We propose a strategy to choose this matrix, based on the covariance of empirically determined residuals of…",
+   "published": "2017-07-28",
+   "authors": [
+    "Alma Eguizabal",
+    "Peter J. Schreier"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Face Alignment Using Active Shape Model And Support Vector Machine",
+   "url": "https://arxiv.org/abs/1209.6151",
+   "summary": "The Active Shape Model (ASM) is one of the most popular local texture models for face alignment. It applies in many fields such as locating facial features in the image, face synthesis, etc. However, the experimental results show that the accuracy of the classical ASM for some applications is not high. This paper suggests some improvements on the classical ASM to increase the performance of the model in the application: face alignment. Four of our major improvements include: i) building a model combining Sobel filter and the 2-D profile in searching face in image; ii) applying Canny algorithm for the enhancement edge on image; iii) Support Vector Machine (SVM) is used to classify landmarks…",
+   "published": "2012-09-27",
+   "authors": [
+    "Thai Hoang Le",
+    "Truong Nhat Vo"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "ASMCNN: An Efficient Brain Extraction Using Active Shape Model and Convolutional Neural Networks",
+   "url": "https://arxiv.org/abs/1802.01268",
+   "summary": "Brain extraction (skull stripping) is a challenging problem in neuroimaging. It is due to the variability in conditions from data acquisition or abnormalities in images, making brain morphology and intensity characteristics changeable and complicated. In this paper, we propose an algorithm for skull stripping in Magnetic Resonance Imaging (MRI) scans, namely ASMCNN, by combining the Active Shape Model (ASM) and Convolutional Neural Network (CNN) for taking full of their advantages to achieve remarkable results. Instead of working with 3D structures, we process 2D image sequences in the sagittal plane. First, we divide images into different groups such that, in each group, shapes and…",
+   "published": "2018-02-05",
+   "authors": [
+    "Duy H. M. Nguyen",
+    "Duy M. Nguyen",
+    "Mai T. N. Truong",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Active shape model",
+   "url": "https://en.wikipedia.org/wiki/Active_shape_model"
+  },
+  {
+   "title": "Wikimedia Commons: Operation_Of_Shape_Model_In_Active_Shape_Model.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Operation_Of_Shape_Model_In_Active_Shape_Model.jpg"
+  },
+  {
+   "title": "A weighting strategy for Active Shape Models",
+   "url": "https://arxiv.org/abs/1707.09233"
+  },
+  {
+   "title": "Face Alignment Using Active Shape Model And Support Vector Machine",
+   "url": "https://arxiv.org/abs/1209.6151"
+  },
+  {
+   "title": "ASMCNN: An Efficient Brain Extraction Using Active Shape Model and Convolutional Neural Networks",
+   "url": "https://arxiv.org/abs/1802.01268"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Active shape model\" (revision 1360072980), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Active_shape_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
