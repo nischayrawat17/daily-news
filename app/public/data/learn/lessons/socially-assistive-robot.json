@@ -1,0 +1,93 @@
+{
+ "id": "socially-assistive-robot",
+ "title": "Socially assistive robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T19:07:22+00:00",
+ "tldr": "A socially assistive robot (SAR) aids users through social engagement and support rather than through physical tasks and interactions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Characteristics of interaction\n\nSARs rely on artificial intelligence (AI) to generate real-time, responsive, natural, and meaningful robot behaviors during interactions with humans. The robots employ various forms of communication, such as facial expressions, gestures, body movements, and speech. In contrast to robots intended for physical tasks, SARs are designed to support and motivate users to perform their own tasks. The tasks a user engages in can be physical (e.g., rehabilitation exercises for post-stroke users), cognitive (e.g., dementia screening for elderly users), or social (e.g., turn-taking for users with autism spectrum disorders). This complex interaction involves detecting and interpreting the user's movement, behavior, intent, goals, speech, and preferences.",
+ "history": "The field of socially assistive robotics emerged in the early 2000s, following the emergence of the field of social robots. In contrast to social robots, SARs aid users with specific goals related to behavior change rather than serving as purely social entities. The term \"Socially assistive robot\" was initially defined by Maja Matarić and David Feil-Seifer in 2005. Since its inception, the field has gained substantial recognition, featuring numerous research projects, a wealth of global research publications, startup companies, and a growing array of products on the consumer market.",
+ "researcher_talk": null,
+ "real_world": "SARs have been developed and validated in a wide array of applications, including healthcare, elder care, education, and training. For example, SARs have been developed to support children on the autism spectrum in acquiring and practicing social and cognitive skills, to motivate and coach stroke patients throughout their rehabilitation exercises, monitoring individuals health (ex. fall detection), and to encourage elderly users to be more physically and socially active.\n\nThere is a concern that technophobia and lack of trust in robots will pose a barrier to the effectiveness of SARs in older adults.",
+ "connections": [
+  "Artificial intelligence",
+  "Machine learning",
+  "Robot learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Socially assistive robot?",
+   "back": "A socially assistive robot (SAR) aids users through social engagement and support rather than through physical tasks and interactions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Systematic Literature Review of Experiments in Socially Assistive Robotics using Humanoid Robots",
+   "url": "https://arxiv.org/abs/1711.05379",
+   "summary": "We perform a Systematic Literature Review to discover how Humanoid robots are being applied in Socially Assistive Robotics experiments. Our search returned 24 papers, from which 16 were included for closer analysis. To do this analysis we used a conceptual framework inspired by Behavior-based Robotics. We were interested in finding out which robot was used (most use the robot NAO), what the goals of the application were (teaching, assisting, playing, instructing), how the robot was controlled (manually in most of the experiments), what kind of behaviors the robot exhibited (reacting to touch, pointing at body parts, singing a song, dancing, among others), what kind of actuators the robot…",
+   "published": "2017-11-15",
+   "authors": [
+    "Floris Erich",
+    "Masakazu Hirokawa",
+    "Kenji Suzuki"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "SAR4SLPs: An Asynchronous Survey of Speech-Language Pathologists' Perspectives on Socially Assistive Robots",
+   "url": "https://arxiv.org/abs/2504.16055",
+   "summary": "Socially Assistive Robots (SARs) offer unique opportunities within speech language pathology (SLP) education and practice by supporting interactive interventions for children with communication disorders. This paper explores the implementation of SAR4SLPs (Socially Assistive Robots for Speech-Language Pathologists) to investigate aspects such as engagement, therapeutic strategy discipline, and consistent intervention support. We assessed the current application of technology to clinical and educational settings, especially with respect to how SLPs might use SAR in their therapeutic work. An asynchronous remote community (ARC) collaborated with a cohort of practicing SLPs to consider the…",
+   "published": "2025-04-22",
+   "authors": [
+    "Denielle Oliva",
+    "Abbie Olszewski",
+    "David Feil-Seifer"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Designing Personalized Interaction of a Socially Assistive Robot for Stroke Rehabilitation Therapy",
+   "url": "https://arxiv.org/abs/2007.06473",
+   "summary": "The research of a socially assistive robot has a potential to augment and assist physical therapy sessions for patients with neurological and musculoskeletal problems (e.g. stroke). During a physical therapy session, generating personalized feedback is critical to improve patient's engagement. However, prior work on socially assistive robotics for physical therapy has mainly utilized pre-defined corrective feedback even if patients have various physical and functional abilities. This paper presents an interactive approach of a socially assistive robot that can dynamically select kinematic features of assessment on individual patient's exercises to predict the quality of motion and provide…",
+   "published": "2020-07-13",
+   "authors": [
+    "Min Hun Lee",
+    "Daniel P. Siewiorek",
+    "Asim Smailagic",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Socially assistive robot",
+   "url": "https://en.wikipedia.org/wiki/Socially_assistive_robot"
+  },
+  {
+   "title": "A Systematic Literature Review of Experiments in Socially Assistive Robotics using Humanoid Robots",
+   "url": "https://arxiv.org/abs/1711.05379"
+  },
+  {
+   "title": "SAR4SLPs: An Asynchronous Survey of Speech-Language Pathologists' Perspectives on Socially Assistive Robots",
+   "url": "https://arxiv.org/abs/2504.16055"
+  },
+  {
+   "title": "Designing Personalized Interaction of a Socially Assistive Robot for Stroke Rehabilitation Therapy",
+   "url": "https://arxiv.org/abs/2007.06473"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Socially assistive robot\" (revision 1388828099), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Socially_assistive_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

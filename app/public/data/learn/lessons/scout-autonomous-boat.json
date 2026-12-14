@@ -1,0 +1,86 @@
+{
+ "id": "scout-autonomous-boat",
+ "title": "Scout (autonomous boat)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T19:07:06+00:00",
+ "tldr": "Scout is an autonomous robotic boat designed to complete the first autonomous transatlantic crossing. The project was started by Tiverton students Dylan Rodriguez and Max Kramers in 2010 with the goal of creating an autonomous craft to make the journey from Rhode Island to Sanlucar de Barrameda, Spain.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "After several iterations, Scout's first transatlantic attempt was launched from Sakonnet Point on June 29, 2013, but unfavourable weather conditions forced the team to recover the craft the same day. A second launch was made July 4, 2013 but after two days a technical failure forced another recovery effort and a redesign of parts of the vessel. The third attempt was launched during the early morning of August 24, 2013 and is currently in progress but has already earned the record for distance of an unmanned Atlantic naval voyage.\n\n### Technical specifications\n\nScout is based on a custom carbon fiber hull with a Divinycell foam core and measures 12.8 feet long, 25 inches wide and weighs 160 pounds. The vessel design incorporates a bulb keel to right the craft in heavy seas, and propulsion is provided by an electric trolling motor powered by a bank of solar-charged lithium iron phosphate batteries. On-board control and navigation is provided by two Arduino microcontrollers and a GPS receiver, and telemetry data is sent back to the team using the Iridium satellite constellation and provided live on the World Wide Web.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Scout?",
+   "back": "Scout is an autonomous robotic boat designed to complete the first autonomous transatlantic crossing. The project was started by Tiverton students Dylan Rodriguez and Max Kramers in 2010 with the goal of creating an autonomous craft to make the journey from Rhode Island to Sanlucar de Barrameda, Spain."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Scout-It: Interior tomography using modified scout acquisition",
+   "url": "https://arxiv.org/abs/1608.04059",
+   "summary": "Global scout views have been previously used to reduce interior reconstruction artifacts in high-resolution micro-CT and C-arm systems. However these methods cannot be directly used in the all-important domain of clinical CT. This is because when the CT scan is truncated, the scout views are also truncated. However many cases of truncation in clinical CT involve partial truncation, where the anterio-posterior (AP) scout is truncated, but the medio-lateral (ML) scout is non-truncated. In this paper, we show that in such cases of partially truncated CT scans, a modified configuration may be used to acquire non-truncated AP scout view, and ultimately allow for highly accurate interior…",
+   "published": "2016-08-14",
+   "authors": [
+    "Kriti Sen Sharma"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Scout-Net: Prospective Personalized Estimation of CT Organ Doses from Scout Views",
+   "url": "https://arxiv.org/abs/2312.15354",
+   "summary": "Purpose: Estimation of patient-specific organ doses is required for more comprehensive dose metrics, such as effective dose. Currently, available methods are performed retrospectively using the CT images themselves, which can only be done after the scan. To optimize CT acquisitions before scanning, rapid prediction of patient-specific organ dose is needed prospectively, using available scout images. We, therefore, devise an end-to-end, fully-automated deep learning solution to perform real-time, patient-specific, organ-level dosimetric estimation of CT scans. Approach: We propose the Scout-Net model for CT dose prediction at six different organs as well as for the overall patient body,…",
+   "published": "2023-12-23",
+   "authors": [
+    "Abdullah-Al-Zubaer Imran",
+    "Sen Wang",
+    "Debashish Pal",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SCOUT: Self-aware Discriminant Counterfactual Explanations",
+   "url": "https://arxiv.org/abs/2004.07769",
+   "summary": "The problem of counterfactual visual explanations is considered. A new family of discriminant explanations is introduced. These produce heatmaps that attribute high scores to image regions informative of a classifier prediction but not of a counter class. They connect attributive explanations, which are based on a single heat map, to counterfactual explanations, which account for both predicted class and counter class. The latter are shown to be computable by combination of two discriminant explanations, with reversed class pairs. It is argued that self-awareness, namely the ability to produce classification confidence scores, is important for the computation of discriminant explanations,…",
+   "published": "2020-04-16",
+   "authors": [
+    "Pei Wang",
+    "Nuno Vasconcelos"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Scout (autonomous boat)",
+   "url": "https://en.wikipedia.org/wiki/Scout_(autonomous_boat)"
+  },
+  {
+   "title": "Scout-It: Interior tomography using modified scout acquisition",
+   "url": "https://arxiv.org/abs/1608.04059"
+  },
+  {
+   "title": "Scout-Net: Prospective Personalized Estimation of CT Organ Doses from Scout Views",
+   "url": "https://arxiv.org/abs/2312.15354"
+  },
+  {
+   "title": "SCOUT: Self-aware Discriminant Counterfactual Explanations",
+   "url": "https://arxiv.org/abs/2004.07769"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Scout (autonomous boat)\" (revision 1388631089), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Scout_(autonomous_boat)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

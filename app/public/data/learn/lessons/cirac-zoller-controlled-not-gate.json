@@ -1,0 +1,63 @@
+{
+ "id": "cirac-zoller-controlled-not-gate",
+ "title": "Cirac–Zoller controlled-NOT gate",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T19:06:26+00:00",
+ "tldr": "The Cirac–Zoller controlled-NOT gate is an implementation of the controlled-NOT (CNOT) quantum logic gate using cold trapped ions that was proposed by Ignacio Cirac and Peter Zoller in 1995 and represents the central ingredient of the Cirac–Zoller proposal for a trapped-ion quantum computer. The key idea of the Cirac–Zoller proposal is to mediate the interaction between the two qubits through the joint motion of the complete chain of trapped ions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The quantum CNOT gate acts on two qubits and can entangle them. It forms part of the standard universal set of gates, meaning that any gate (unitary transformation) on the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math>-qubit Hilbert space can be approximated to arbitrary precision by a sequence of gates from the universal set. The Cirac–Zoller gate was experimentally first realized in 2003 (in slightly modified form) at the University of Innsbruck, Austria by Ferdinand Schmidt-Kaler and coworkers in the group of Rainer Blatt using two calcium ions.\n\n### Procedure\n\nThe qubits on which the Cirac–Zoller gate operates are represented by two internal states, ground state and excited state (called in the following *g* and *e*) of trapped ions. An additional auxiliary excited state *a* is used to implement the gate. Due to their mutual Coulomb repulsion the ions line up in a linear chain. The ions are cooled to their collective ground state, so that the quantization of the motion of the chain becomes relevant. The proposal assumes that each ion can be individually addressed by laser pulses. Both the transitions \"<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">→</mo><mi>e</mi></mstyle></mrow></math>\" and \"<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">→</mo><mi>a</mi></mstyle></mrow></math>\" can be driven by choosing different laser polarizations. For each transition, one can distinguish two kinds of such pulses.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Controlled NOT gate",
+  "Quantum logic gate",
+  "Trapped-ion quantum computer",
+  "Kane quantum computer",
+  "One-way quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cirac–Zoller controlled-NOT gate?",
+   "back": "The Cirac–Zoller controlled-NOT gate is an implementation of the controlled-NOT (CNOT) quantum logic gate using cold trapped ions that was proposed by Ignacio Cirac and Peter Zoller in 1995 and represents the central ingredient of the Cirac–Zoller proposal for a trapped-ion quantum computer. The key idea of the Cirac–Zoller proposal is to mediate the interaction between the two qubits through the joint motion of the complete chain of trapped ions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Demonstration of a quantum logic gate in a cryogenic surface-electrode ion trap",
+   "url": "https://arxiv.org/abs/0912.4892",
+   "summary": "We demonstrate quantum control techniques for a single trapped ion in a cryogenic, surface-electrode trap. A narrow optical transition of Sr+ along with the ground and first excited motional states of the harmonic trapping potential form a two-qubit system. The optical qubit transition is susceptible to magnetic field fluctuations, which we stabilize with a simple and compact method using superconducting rings. Decoherence of the motional qubit is suppressed by the cryogenic environment. AC Stark shift correction is accomplished by controlling the laser phase in the pulse sequencer, eliminating the need for an additional laser. Quantum process tomography is implemented on atomic and…",
+   "published": "2009-12-24",
+   "authors": [
+    "Shannon X. Wang",
+    "Jaroslaw Labaziewicz",
+    "Yufei Ge",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cirac–Zoller controlled-NOT gate",
+   "url": "https://en.wikipedia.org/wiki/Cirac%E2%80%93Zoller_controlled-NOT_gate"
+  },
+  {
+   "title": "Demonstration of a quantum logic gate in a cryogenic surface-electrode ion trap",
+   "url": "https://arxiv.org/abs/0912.4892"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cirac–Zoller controlled-NOT gate\" (revision 1280116170), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cirac%E2%80%93Zoller_controlled-NOT_gate",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

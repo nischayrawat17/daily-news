@@ -1,0 +1,57 @@
+{
+ "id": "salvius-robot",
+ "title": "Salvius (robot)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-14T19:06:08+00:00",
+ "tldr": "Salvius is an open source humanoid robot built in the United States in 2008, the first of its kind. Its name is derived from the word 'salvaged', being constructed with an emphasis on using recycled components and materials to reduce the costs of designing and construction.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The robot is designed to be able to perform a wide range of tasks due to its humanoid body structure planning. The primary goal for the Salvius project is to create a robot that can function dynamically in a domestic environment. Salvius is a part of the open source movement, meaning the robot's source code is freely available for others to use, alter, add and learn. Unlike other humanoid robots, Salvius benefits from the advantages of open source software allowing problems to be quickly addressed by a community of developers. Salvius has been used as a resource by STEM educators to enable students to learn about subjects in science and technology. The name \"Salvius\" dates back to the time of the Roman Empire, however, it was chosen for this robot because of its similarity to the word \"salvage\". Names have been a significant part of this robot's development.\n\n### Software\n\nThe robot's computer runs Raspbian Linux and primarily uses open source software. Salvius is able to operate autonomously as well as controlled remotely using an online interface. The robot's programming languages include: Python, Arduino, and JavaScript. Python is the supported language of the Raspberry Pi. C is used for programming the Arduino micro-controllers that the robot's main computer, a Raspberry Pi, communicates with. By sending tasks off to other boards it allows the robot to do parallel processing and distribute work load. The [star network] topography prevents a failure in the Arduino procession nodes from damaging the robot.\n\nSalvius's API allows users to send and retrieve data. Its wireless connection allows control through a web interface to view what the robot sees.\n\n### Hardware\n\nThe robot is controlled by a network of Raspberry Pi and Arduino microcontrollers. The Raspberry Pi acts as a server for [high level programming languages] as its control function. The robot uses Grove motor controllers to control motors. Most of the robots motors have been salvaged from alternate sources and reused to construct the robot.\n\n### Sensors\n\nSensors allow the robot to successfully interact with its environment. Sensors that have been used on the robot include: touch, sound, light, ultrasonic, and a PIR (Passive infrared sensor). The robot also has an Ethernet-connected IP camera which serves as its primary optical input device.",
+ "history": "The robots construction has been documented since 2010. Its creation used recycling, and any commercially available parts used on the robot were chosen with availability and economic affordability in mind. Hardware items such as the Raspberry Pi and Arduino microcontrollers were selected for their open source design and their support communities. The robot uses multiple Arduino microcontrollers which were chosen based on the versatility and popularity of the platform across communities.",
+ "researcher_talk": null,
+ "real_world": "Salvius is intended to be a resource for developers to experiment with machine learning and kinematic applications for humanoid robots. The robot is designed to allow new hardware features to be added or removed as needed using plug and play USB connections. Recent changes to the robots design have improved the robot's ability to connect to other devices so that developers can also investigate new ways that robots can interact with the Internet of Things (IoT).",
+ "connections": [
+  "Humanoid robot",
+  "Robot",
+  "Motion planning",
+  "Open-source software"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Salvius?",
+   "back": "Salvius is an open source humanoid robot built in the United States in 2008, the first of its kind. Its name is derived from the word 'salvaged', being constructed with an emphasis on using recycled components and materials to reduce the costs of designing and construction."
+  }
+ ],
+ "figure": {
+  "file": "Salvius_robot_head.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Salvius_robot_head.png/960px-Salvius_robot_head.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Salvius_robot_head.png",
+  "description": "The head of the open-source robot named Salvius",
+  "author": "Gunthercx",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Salvius (robot)",
+   "url": "https://en.wikipedia.org/wiki/Salvius_(robot)"
+  },
+  {
+   "title": "Wikimedia Commons: Salvius_robot_head.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Salvius_robot_head.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Salvius (robot)\" (revision 1333826105), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Salvius_(robot)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

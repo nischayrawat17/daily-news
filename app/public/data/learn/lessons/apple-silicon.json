@@ -1,0 +1,105 @@
+{
+ "id": "apple-silicon",
+ "title": "Apple silicon",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-14T19:07:02+00:00",
+ "tldr": "Apple silicon is a series of system on a chip (SoC) and system in a package (SiP) designs by Apple Inc., primarily using the ARM architecture, along with a range of more specialized chips for other devices and wireless connectivity functions. They are used across nearly all Apple devices, including Mac, iPhone, iPad, Apple TV, Apple Watch, AirPods, AirTag, HomePod, and Apple Vision Pro.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The first Apple-designed SoC was the Apple A4, introduced in 2010 with the first-generation iPad and subsequently used in the iPhone 4, fourth-generation iPod Touch, and second-generation Apple TV. At WWDC 2020, Apple announced the transition of the Mac to its own chips and adopted the name *Apple silicon* for its chip lineup. The first Macs with Apple silicon, built around the Apple M1, were unveiled on November 10, 2020. The Mac lineup completed its transition to Apple silicon in June 2023. As a fabless manufacturer, Apple designs its chips in-house but outsources production to contract foundries including TSMC and Samsung. Apple controls the integration of its silicon across both its hardware and software products. Apple also employs chip binning as a cost-reduction strategy.\n\n### A-series SoCs\n\nThe *A* series is a family of SoCs used in the iPhone, certain iPad models (including iPad Mini and entry-level iPad), MacBook Neo, and the Apple TV. *A*-series chips were also used in the discontinued iPod Touch line and the original HomePod. They integrate one or more ARM-based processing cores (CPU), a graphics processing unit (GPU), cache memory and other electronics necessary to provide mobile computing functions within a single physical package.\n\nApple A4. The Apple A4 is a PoP SoC manufactured by Samsung, the first SoC Apple designed in-house. It combines an ARM Cortex-A8 CPU – also used in Samsung's S5PC110A01 SoC – and a PowerVR SGX 535 graphics processor (GPU), all built on Samsung's 45-nanometer silicon chip fabrication process. The design emphasizes power efficiency.\n\n### M-series SoCs\n\nThe *M* series is a family of system on a chip (SoC) used in Mac computers from November 2020 and later, iPad Pro tablets from April 2021 and later, iPad Air tablets from March 2022 and later, and Apple Vision Pro. The *M* designation was previously used for Apple motion coprocessors.\n\nApple M1. The M1, Apple's first system on a chip designed for use in Macs, is manufactured using TSMC's 5 nm process. Announced on November 10, 2020, it was first used in the MacBook Air, Mac mini and 13-inch MacBook Pro, and later used in the iMac, 5th-generation iPad Pro and 5th-generation iPad Air. It comes with 4 performance cores and 4 efficiency cores, for a total of 8 CPU cores. It comes with up to 8 GPU cores, with the entry level MacBook Air having only 7 GPU cores.\n\n### R-series SoCs\n\nThe *R* series is a family of low-latency system on a chip (SoC) for real-time processing of sensor inputs.\n\nApple R1. The Apple R1 was announced by Apple on June 5, 2023, at its Worldwide Developers Conference. It is used in the Apple Vision Pro headset. The R1 chip is dedicated to real-time processing of sensor inputs and delivers extremely low-latency images to the display.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Graphics processing unit",
+  "Android (robot)",
+  "Audio signal processing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Apple silicon?",
+   "back": "Apple silicon is a series of system on a chip (SoC) and system in a package (SiP) designs by Apple Inc., primarily using the ARM architecture, along with a range of more specialized chips for other devices and wireless connectivity functions. They are used across nearly all Apple devices, including Mac, iPhone, iPad, Apple TV, Apple Watch, AirPods, AirTag, HomePod, and Apple Vision Pro."
+  }
+ ],
+ "figure": {
+  "file": "Apple_A16.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Apple_A16.jpg/960px-Apple_A16.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apple_A16.jpg",
+  "description": "Illustration of the Apple A16 Bionic system-on-a-chip.",
+  "author": "Henriok",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Apple Silicon Performance in Scientific Computing",
+   "url": "https://arxiv.org/abs/2211.00720",
+   "summary": "With the release of the Apple Silicon System-on-a-Chip processors, and the impressive performance shown in general use by both the M1 and M1 Ultra, the potential use for Apple Silicon processors in scientific computing is explored. Both the M1 and M1 Ultra are compared to current state-of-the-art data-center GPUs, including an NVIDIA V100 with PCIe, an NVIDIA V100 with NVLink, and an NVIDIA A100 with PCIe. The scientific performance is measured using the Scalable Heterogeneous Computing (SHOC) benchmark suite using OpenCL benchmarks. We find that both M1 processors outperform the GPUs in all benchmarks.",
+   "published": "2022-11-01",
+   "authors": [
+    "Connor Kenyon",
+    "Collin Capano"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Profiling Apple Silicon Performance for ML Training",
+   "url": "https://arxiv.org/abs/2501.14925",
+   "summary": "Apple Silicon has attracted much attention for its performance and role in machine learning (ML) training. Unlike NVIDIA GPUs, which have traditionally dominated ML training, Apple Silicon has a significant difference in memory architecture. It uses Unified Memory, which integrates CPU and GPU memory instead of separate CPU memory and GPU VRAM. However, it is difficult to tell whether Unified Memory means more performance benefits. This paper investigates the performance differences by training several large language model (LLM) workloads end-to-end under different memory scenarios. The results show a significant performance gap between Apple Silicon and NVIDIA GPUs. This paper attributes…",
+   "published": "2025-01-24",
+   "authors": [
+    "Dahua Feng",
+    "Zhiming Xu",
+    "Rongxiang Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "mlx-vis: GPU-Native Dimensionality Reduction on Apple Silicon",
+   "url": "https://arxiv.org/abs/2603.04035",
+   "summary": "Dimensionality reduction is a foundational tool for visualizing high-dimensional data, yet its reference implementations span a fragmented stack of CPU-bound Python packages that leaves the Metal GPU on Apple Silicon entirely unused. We present mlx-vis, a library that reimplements seven widely used dimensionality reduction methods and k-nearest neighbor graph construction in pure MLX, with every stage -- from PCA preprocessing through embedding optimization to a circle-splatting renderer -- executing on GPU. On Fashion-MNIST 70K, all seven methods embed in 2.1--4.6 s on an M3 Ultra, achieving 3--13x speedups over CPU baselines while reducing the entire dependency stack to MLX and NumPy. The…",
+   "published": "2026-03-04",
+   "authors": [
+    "Han Xiao"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Apple silicon",
+   "url": "https://en.wikipedia.org/wiki/Apple_silicon"
+  },
+  {
+   "title": "Wikimedia Commons: Apple_A16.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Apple_A16.jpg"
+  },
+  {
+   "title": "Apple Silicon Performance in Scientific Computing",
+   "url": "https://arxiv.org/abs/2211.00720"
+  },
+  {
+   "title": "Profiling Apple Silicon Performance for ML Training",
+   "url": "https://arxiv.org/abs/2501.14925"
+  },
+  {
+   "title": "mlx-vis: GPU-Native Dimensionality Reduction on Apple Silicon",
+   "url": "https://arxiv.org/abs/2603.04035"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Apple silicon\" (revision 1389872330), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Apple_silicon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
