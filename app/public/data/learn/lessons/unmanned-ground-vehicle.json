@@ -1,0 +1,105 @@
+{
+ "id": "unmanned-ground-vehicle",
+ "title": "Unmanned ground vehicle",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-15T15:33:16+00:00",
+ "tldr": "An unmanned ground vehicle (UGV) also known colloquially as armored robot (ARB) is a vehicle that operates while in contact with the ground without an onboard human presence. UGVs can be used for many applications where it is inconvenient, dangerous, expensive, or impossible to use an onboard human operator.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Typically, the vehicle has sensors to observe the environment, and autonomously controls its behavior or uses a remote human operator to control the vehicle via teleoperation. The UGV is the land-based counterpart to unmanned aerial vehicles, unmanned underwater vehicles and unmanned surface vehicles. Unmanned robots are used in war and by civilians.\n\n### Design\n\nUGVs generally include: a vehicle platform, sensors, control systems, guidance interface, communication links, and systems integration features.\n\nPlatform. The platform can be a car, truck, all-terrain vehicle, etc., and includes the locomotive apparatus, sensors, and power source. Tracks, wheels, and legs are common forms of locomotion. The platform may include an articulated body and may join with other units. Power sources can be internal combustion engines, batteries, or hydrogen.\n\nSensors. Sensors create a model of the environment, showing other vehicles, pedestrians, and obstacles. They also locate the vehicle on the navigation path. Sensors can include compasses, odometers, inclinometers, gyroscopes, cameras, laser and ultrasound rangefinders, GPS radios, and infrared technology.\n\nControl systems.",
+ "history": "In 1904, Spanish engineer Leonardo Torres Quevedo was developing a radio-based control system, which he named *Telekino*. He chose to conduct an initial test in the form of a three-wheeled land vehicle (tricycle), which had an effective range of 20 to 30 meters, the first known example of an unmanned ground vehicle.\n\nThe first prototypes of explosive robotic drones were Aubriot-Gabet 'land torpedoes' invented in France in 1915 and the Crocodile Schneider-Creusot. Twenty examples were put into service with the 2nd French Army in July 1915.\n\nA working remote-controlled car was reported in the October 1921 issue of RCA's *World Wide Wireless* magazine. The car was controlled wirelessly via radio; it was thought the technology could be adapted to tanks. In the 1930s, the USSR developed the Teletank, a small tank, armed with a machine gun.",
+ "researcher_talk": null,
+ "real_world": "A wide variety of UGVs were in use as of 2025. They typically replace humans in hazardous situations, such as handling explosives and in bomb disabling vehicles, where additional strength or smaller size is needed, or where humans cannot safely go. Military applications include surveillance, reconnaissance, and target acquisition. They are used in industries such as agriculture, mining, and construction. UGVs are effective in naval operations, and for the Marine Corps in combat; they can help in logistics operations on land and sea.\n\nUGVs are under development for peacekeeping operations, ground surveillance, gatekeeper/checkpoint operations, urban street presence and to enhance police and military raids in urban settings. UGVs can \"draw first fire\" from adversaries—reducing military and police casualties.",
+ "connections": [
+  "Teleoperation",
+  "Robot locomotion",
+  "4D-RCS Reference Model Architecture"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Unmanned ground vehicle?",
+   "back": "An unmanned ground vehicle (UGV) also known colloquially as armored robot (ARB) is a vehicle that operates while in contact with the ground without an onboard human presence. UGVs can be used for many applications where it is inconvenient, dangerous, expensive, or impossible to use an onboard human operator."
+  }
+ ],
+ "figure": {
+  "file": "Gladiator_240G.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Gladiator_240G.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gladiator_240G.jpg",
+  "description": "Gladiator Tactical Unmanned Ground Vehicle at Redstone Arsenal.",
+  "author": "http://www.redstone.army.mil/ugvsjpo/images/Gladiator%20240G.jpg",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Survey on Sensor Technologies for Unmanned Ground Vehicles",
+   "url": "https://arxiv.org/abs/2007.01992",
+   "summary": "Unmanned ground vehicles have a huge development potential in both civilian and military fields, and have become the focus of research in various countries. In addition, high-precision, high-reliability sensors are significant for UGVs' efficient operation. This paper proposes a brief review on sensor technologies for UGVs. Firstly, characteristics of various sensors are introduced. Then the strengths and weaknesses of different sensors as well as their application scenarios are compared. Furthermore, sensor applications in some existing UGVs are summarized. Finally, the hotspots of sensor technologies are forecasted to point the development direction.",
+   "published": "2020-07-04",
+   "authors": [
+    "Qi Liu",
+    "Shihua Yuan",
+    "Zirui Li"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Affine Transformable Unmanned Ground Vehicle",
+   "url": "https://arxiv.org/abs/2602.07677",
+   "summary": "This paper develops the proof of concept for a novel affine transformable unmanned ground vehicle (ATUGV) with the capability of safe and aggressive deformation while carrying multiple payloads. The ATUGV is a multi-body system with mobile robots that can be used to power the ATUGV morphable motion, powered cells to enclose the mobile robots, unpowered cells to contain payloads, and a deformable structure to integrate cells through bars and joints. The objective is that all powered and unpowered cells motion can safely track a desired affine transformation, where an affine transformation can be decomposed into translation, rigid body rotation, and deformation. To this end, the paper first…",
+   "published": "2026-02-07",
+   "authors": [
+    "Aron Mathias",
+    "Mohammad Ghufran",
+    "Jack Hughes",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Design of a Smart Unmanned Ground Vehicle for Hazardous Environments",
+   "url": "https://arxiv.org/abs/1002.4180",
+   "summary": "A smart Unmanned Ground Vehicle (UGV) is designed and developed for some application specific missions to operate predominantly in hazardous environments. In our work, we have developed a small and lightweight vehicle to operate in general cross-country terrains in or without daylight. The UGV can send visual feedbacks to the operator at a remote location. Onboard infrared sensors can detect the obstacles around the UGV and sends signals to the operator.",
+   "published": "2010-02-22",
+   "authors": [
+    "Saurav Chakraborty",
+    "Subhadip Basu"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Unmanned ground vehicle",
+   "url": "https://en.wikipedia.org/wiki/Unmanned_ground_vehicle"
+  },
+  {
+   "title": "Wikimedia Commons: Gladiator_240G.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Gladiator_240G.jpg"
+  },
+  {
+   "title": "A Survey on Sensor Technologies for Unmanned Ground Vehicles",
+   "url": "https://arxiv.org/abs/2007.01992"
+  },
+  {
+   "title": "Affine Transformable Unmanned Ground Vehicle",
+   "url": "https://arxiv.org/abs/2602.07677"
+  },
+  {
+   "title": "Design of a Smart Unmanned Ground Vehicle for Hazardous Environments",
+   "url": "https://arxiv.org/abs/1002.4180"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Unmanned ground vehicle\" (revision 1389421199), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Unmanned_ground_vehicle",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

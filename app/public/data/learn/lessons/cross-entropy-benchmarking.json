@@ -1,0 +1,97 @@
+{
+ "id": "cross-entropy-benchmarking",
+ "title": "Cross-entropy benchmarking",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-15T15:32:11+00:00",
+ "tldr": "Cross-entropy benchmarking (XEB) is a statistical measure used to evaluate the performance in random circuit sampling experiments. It quantifies how strongly experimental samples correlate with the ideal output distribution and has been used in demonstrations of quantum supremacy.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Definition\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math> be an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-qubit quantum circuit. The output probability for bitstrings <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math> acting on all 0 input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>0</mn><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>x</mi><mo stretchy=\"false\">|</mo><mi>C</mi><mo stretchy=\"false\">|</mo><msup><mn>0</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">⟩</mo><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>. Given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> samples <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><msubsup><mo stretchy=\"false\">}</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>k</mi></mrow></msubsup></mstyle></mrow></math> obtained from an experimental device, the (linear) cross-entropy benchmarking fidelity is defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mrow><mi mathvariant=\"normal\">X</mi><mi mathvariant=\"normal\">E</mi><mi mathvariant=\"normal\">B</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">⟨</mo><mi>P</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></mrow><mrow><mi>k</mi></mrow></mfrac></mrow><mrow><mo>(</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>k</mi></mrow></munderover><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><msup><mn>0</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">|</mo><mi>C</mi><mo stretchy=\"false\">|</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup><mo>)</mo></mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>\n\n### Interpretation\n\nIf <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mrow><mi>X</mi><mi>E</mi><mi>B</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>, the samples were collected from a noiseless quantum computer. If <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mrow><mi mathvariant=\"normal\">X</mi><mi mathvariant=\"normal\">E</mi><mi mathvariant=\"normal\">B</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, then the samples could have been obtained via random guessing. This means that if a quantum computer did generate those samples, then the quantum computer is too noisy and thus has no chance of performing beyond-classical computations. Since it takes an exponential amount of resources to classically simulate a quantum circuit, there comes a point when the biggest supercomputer that runs the best classical algorithm for simulating quantum circuits can't compute the XEB. Crossing this point is known as achieving quantum supremacy; and after entering the quantum supremacy regime, XEB can only be estimated.\n\n### Sampling-based quantum supremacy experiments\n\nThe Sycamore processor was the first to demonstrate quantum supremacy via XEB. Instances of random circuits with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><mn>53</mn></mstyle></mrow></math> and 20 cycles were run to obtain an XEB of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0.0024</mn></mstyle></mrow></math>. Generating samples took 200 seconds on the quantum processor when it would have taken 10,000 years on Summit at the time of the experiment. Improvements in classical algorithms have shortened the runtime to about a week on Sunway TaihuLight thus collapsing Sycamore's claim to quantum supremacy. As of 2021, the latest demonstration of quantum supremacy by Zuchongzhi 2.1 with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><mn>60</mn></mstyle></mrow></math>, 24 cycles and an XEB of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0.000366</mn></mstyle></mrow></math> holds. It takes around 4 hours to generate samples on Zuchongzhi 2.1 when it would take 10,000 years on Sunway.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Boson sampling",
+  "Quantum supremacy",
+  "Qubit",
+  "Quantum circuit",
+  "Kane quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cross-entropy benchmarking?",
+   "back": "Cross-entropy benchmarking (XEB) is a statistical measure used to evaluate the performance in random circuit sampling experiments. It quantifies how strongly experimental samples correlate with the ideal output distribution and has been used in demonstrations of quantum supremacy."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Linear Cross Entropy Benchmarking with Clifford Circuits",
+   "url": "https://arxiv.org/abs/2206.08293",
+   "summary": "With the advent of quantum processors exceeding $100$ qubits and the high engineering complexities involved, there is a need for holistically benchmarking the processor to have quality assurance. Linear cross-entropy benchmarking (XEB) has been used extensively for systems with $50$ or more qubits but is fundamentally limited in scale due to the exponentially large computational resources required for classical simulation. In this work we propose conducting linear XEB with Clifford circuits, a scheme we call Clifford XEB. Since Clifford circuits can be simulated in polynomial time, Clifford XEB can be scaled to much larger systems. To validate this claim, we run numerical simulations for…",
+   "published": "2022-06-16",
+   "authors": [
+    "Jianxin Chen",
+    "Dawei Ding",
+    "Cupjin Huang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A sharp phase transition in linear cross-entropy benchmarking",
+   "url": "https://arxiv.org/abs/2305.04954",
+   "summary": "Demonstrations of quantum computational advantage and benchmarks of quantum processors via quantum random circuit sampling are based on evaluating the linear cross-entropy benchmark (XEB). A key question in the theory of XEB is whether it approximates the fidelity of the quantum state preparation. Previous works have shown that the XEB generically approximates the fidelity in a regime where the noise rate per qudit $\\varepsilon$ satisfies $\\varepsilon N \\ll 1$ for a system of $N$ qudits and that this approximation breaks down at large noise rates. Here, we show that the breakdown of XEB as a fidelity proxy occurs as a sharp phase transition at a critical value of $\\varepsilon N$ that…",
+   "published": "2023-05-08",
+   "authors": [
+    "Brayden Ware",
+    "Abhinav Deshpande",
+    "Dominik Hangleiter",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Generalized Cross-Entropy Benchmarking for Random Circuits with Ergodicity",
+   "url": "https://arxiv.org/abs/2502.09015",
+   "summary": "Cross-entropy benchmarking is a central technique used to certify a quantum chip in recent experiments. To better understand its mathematical foundation and develop new benchmarking schemes, we introduce the concept of ergodicity to random circuit sampling and find that the Haar random quantum circuit satisfies an ergodicity condition -- the average of certain types of post-processing function over the output bit strings is close to the average over the unitary ensemble. For noiseless random circuits, we prove that the ergodicity holds for polynomials of degree $t$ with positive coefficients and when the random circuits form a unitary $2t$-design. For strong enough noise, the ergodicity…",
+   "published": "2025-02-13",
+   "authors": [
+    "Bin Cheng",
+    "Fei Meng",
+    "Zhi-Jiong Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cross-entropy benchmarking",
+   "url": "https://en.wikipedia.org/wiki/Cross-entropy_benchmarking"
+  },
+  {
+   "title": "Linear Cross Entropy Benchmarking with Clifford Circuits",
+   "url": "https://arxiv.org/abs/2206.08293"
+  },
+  {
+   "title": "A sharp phase transition in linear cross-entropy benchmarking",
+   "url": "https://arxiv.org/abs/2305.04954"
+  },
+  {
+   "title": "Generalized Cross-Entropy Benchmarking for Random Circuits with Ergodicity",
+   "url": "https://arxiv.org/abs/2502.09015"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cross-entropy benchmarking\" (revision 1331179033), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cross-entropy_benchmarking",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "captcha",
+ "title": "CAPTCHA",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-15T15:32:05+00:00",
+ "tldr": "A CAPTCHA ( *KAP-chə*), a type of challenge-response Turing test, aims to protect computing user-interfaces. It attempts to deter bot attacks and spam by determining whether a user is a human.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term \"CAPTCHA\" was coined in 2003 by Luis von Ahn, Manuel Blum, Nicholas J. Hopper, and John Langford. It is a contrived acronym for \"Completely Automated Public Turing test to tell Computers and Humans Apart\". A historically common type of CAPTCHA (displayed as reCAPTCHA v1) was first invented in 1997 by two groups working in parallel. This form of CAPTCHA requires interpreting a sequence of letters or numbers from a distorted image. Because the test is administered by a computer, in contrast to the standard Turing test that is administered by a human, CAPTCHAs are sometimes described as reverse Turing tests. Two widely-used CAPTCHA services are Google's reCAPTCHA and Intuition Machines' hCaptcha. Cloudflare, a major website-security service provider, reported in 2021 that it takes the average person approximately 32 seconds to complete a typical CAPTCHA challenge, although an earlier estimate from Stanford University in 2018 reported a shorter solving-time of about 10 seconds.\n\n### Purpose\n\nThe purpose of CAPTCHAs is to prevent bots from using services intended for human use, prevent denial-of-service attacks, prevent distortion of collected usage information, prevent automated entry of false information, and prevent data scraping. Many websites use CAPTCHA effectively to prevent bot raiding. CAPTCHAs are designed so that humans can complete them, while most robots cannot. Newer CAPTCHAs look at the user's behaviour on the internet, to prove that they are a human. Ideally, a CAPTCHA test only appears if the user's actions resemble those by a bot, such as if they request webpages from suspicious IP addresses, access many pages, or click links too quickly.\n\n### Characteristics\n\nCAPTCHAs are automated, requiring little human maintenance or intervention to administer, producing benefits in cost and reliability.\n\nText-based CAPTCHAs are designed such that they require the simultaneous use of three separate abilities—invariant recognition, segmentation, and parsing to complete the task.\n\n- Invariant recognition refers to the ability to recognize letters despite a large amount of variation in their shapes.\n- Segmentation is the ability to separate one letter from another, made difficult in CAPTCHAs.\n- Parsing refers to the ability to understand the CAPTCHA holistically, in order to correctly identify each character.\n\nEach of these problems poses a significant challenge for a computer, even in isolation. Therefore, these three techniques in tandem make CAPTCHAs difficult for computers to solve.\n\n### Accessibility\n\nCAPTCHAs based on reading text—or other visual-perception tasks—prevent blind or visually impaired users from accessing the protected resource. Because CAPTCHAs are designed to be unreadable by machines, common assistive technology tools such as screen readers cannot interpret them. The use of CAPTCHA thus excludes a small percentage of users from using significant subsets of such common Web-based services as PayPal, Gmail, Orkut, Yahoo!, many forum and weblog systems, etc. In certain jurisdictions, site owners could become targets of litigation if they are using CAPTCHAs that discriminate against certain people with disabilities. For example, a CAPTCHA may make a site incompatible with Section 508 in the United States.\n\nCAPTCHAs do not have to be visual.",
+ "history": "Since the 1980s–1990s, users have wanted to make text illegible to computers. The first such people were hackers, posting about sensitive topics to Internet forums they thought were being automatically monitored on keywords. To circumvent such filters, they replaced a word with look-alike characters. *HELLO* could become |-|3|_|_ or )-(3££0, and others, such that a filter could not detect *all* of them. This later became known as leetspeak.\n\nOne of the earliest commercial uses of CAPTCHAs was in the Gausebeck–Levchin test. In 2000, idrive.com began to protect its signup page with a CAPTCHA and prepared to file a patent. In 2001, PayPal used such tests as part of a fraud prevention strategy in which they asked humans to \"retype distorted text that programs have difficulty recognizing\". PayPal co founder and CTO Max Levchin helped commercialize this use.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Turing test",
+  ".ai",
+  "AI-complete"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is CAPTCHA?",
+   "back": "A CAPTCHA ( *KAP-chə*), a type of challenge-response Turing test, aims to protect computing user-interfaces. It attempts to deter bot attacks and spam by determining whether a user is a human."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey of Adversarial CAPTCHAs on its History, Classification and Generation",
+   "url": "https://arxiv.org/abs/2311.13233",
+   "summary": "Completely Automated Public Turing test to tell Computers and Humans Apart, short for CAPTCHA, is an essential and relatively easy way to defend against malicious attacks implemented by bots. The security and usability trade-off limits the use of massive geometric transformations to interfere deep model recognition and deep models even outperformed humans in complex CAPTCHAs. The discovery of adversarial examples provides an ideal solution to the security and usability trade-off by integrating adversarial examples and CAPTCHAs to generate adversarial CAPTCHAs that can fool the deep models. In this paper, we extend the definition of adversarial CAPTCHAs and propose a classification method…",
+   "published": "2023-11-22",
+   "authors": [
+    "Zisheng Xu",
+    "Qiao Yan",
+    "F. Richard Yu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Captcha Attack: Turning Captchas Against Humanity",
+   "url": "https://arxiv.org/abs/2201.04014",
+   "summary": "Nowadays, people generate and share massive content on online platforms (e.g., social networks, blogs). In 2021, the 1.9 billion daily active Facebook users posted around 150 thousand photos every minute. Content moderators constantly monitor these online platforms to prevent the spreading of inappropriate content (e.g., hate speech, nudity images). Based on deep learning (DL) advances, Automatic Content Moderators (ACM) help human moderators handle high data volume. Despite their advantages, attackers can exploit weaknesses of DL components (e.g., preprocessing, model) to affect their performance. Therefore, an attacker can leverage such techniques to spread inappropriate content by…",
+   "published": "2022-01-11",
+   "authors": [
+    "Mauro Conti",
+    "Luca Pajola",
+    "Pier Paolo Tricomi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Deep-CAPTCHA: a deep learning based CAPTCHA solver for vulnerability assessment",
+   "url": "https://arxiv.org/abs/2006.08296",
+   "summary": "CAPTCHA is a human-centred test to distinguish a human operator from bots, attacking programs, or other computerised agents that tries to imitate human intelligence. In this research, we investigate a way to crack visual CAPTCHA tests by an automated deep learning based solution. The goal of this research is to investigate the weaknesses and vulnerabilities of the CAPTCHA generator systems; hence, developing more robust CAPTCHAs, without taking the risks of manual try and fail efforts. We develop a Convolutional Neural Network called Deep-CAPTCHA to achieve this goal. The proposed platform is able to investigate both numerical and alphanumerical CAPTCHAs. To train and develop an efficient…",
+   "published": "2020-06-15",
+   "authors": [
+    "Zahra Noury",
+    "Mahdi Rezaei"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: CAPTCHA",
+   "url": "https://en.wikipedia.org/wiki/CAPTCHA"
+  },
+  {
+   "title": "A Survey of Adversarial CAPTCHAs on its History, Classification and Generation",
+   "url": "https://arxiv.org/abs/2311.13233"
+  },
+  {
+   "title": "Captcha Attack: Turning Captchas Against Humanity",
+   "url": "https://arxiv.org/abs/2201.04014"
+  },
+  {
+   "title": "Deep-CAPTCHA: a deep learning based CAPTCHA solver for vulnerability assessment",
+   "url": "https://arxiv.org/abs/2006.08296"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"CAPTCHA\" (revision 1386327687), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/CAPTCHA",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

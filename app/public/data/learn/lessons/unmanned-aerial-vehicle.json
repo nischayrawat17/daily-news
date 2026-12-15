@@ -1,0 +1,104 @@
+{
+ "id": "unmanned-aerial-vehicle",
+ "title": "Unmanned aerial vehicle",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-15T15:33:03+00:00",
+ "tldr": "An unmanned aerial vehicle or uncrewed aerial vehicle (UAV), also known as unmanned aircraft system or uncrewed aircraft system (UAS) or , commonly known as an aerial drone or a drone, is an aircraft with no human pilot, crew, or passengers on board, which instead is either autonomous or controlled remotely. UAVs were originally developed through the twentieth century for military missions too \"dull, dirty or dangerous\" for humans, and by the twenty-first had become essential assets to most militaries.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "As control technologies improved and costs fell, their use expanded to many non-military applications. These include aerial photography, area coverage, precision agriculture, forest fire monitoring, river monitoring, environmental monitoring, weather observation, policing and surveillance, infrastructure inspections, smuggling, product deliveries, entertainment, and drone racing.\n\n### Terminology\n\nMany terms are used for aircraft which fly without any persons on board.\n\n***Unmanned aerial vehicle*** (***UAV***) is defined as a \"powered, aerial vehicle that does not carry a human operator, uses aerodynamic forces to provide vehicle lift, can fly autonomously or be piloted remotely, can be expendable or recoverable, and can carry a lethal or nonlethal payload\". *UAV* is a term that is commonly applied in military use cases. A missile with a warhead is generally not considered a UAV because the vehicle itself is a munition, but certain types of propeller-based missile are often called \"kamikaze drones\" by the public and media. Also, the relation of UAVs to remote controlled model aircraft is unclear in some jurisdictions. The US FAA now defines any unmanned flying craft as a UAV regardless of mass.\n\n### Classification types\n\nUAVs may be classified like any other aircraft, according to design configuration such as weight or engine type, maximum flight altitude, degree of operational autonomy, operational role, etc. According to the United States Department of Defense, UAVs are classified into five categories below:\n\nOther classifications of UAVs include:\n\nRange and endurance. There are usually five categories when UAVs are classified by range and endurance:\n\nSize. There are usually four categories when UAVs are classified by size, with at least one of the dimensions (length or wingspan) meet the following respective limits:\n\nWeight. Based on their weight, drones can be classified into five categories:\n\nNATO uses a similar classification shown below:\n\nDegree of autonomy.\n\n### Design\n\nCrewed and uncrewed aircraft of the same type generally have recognizably similar physical components. The main exceptions are the cockpit and environmental control system or life-support systems. Some UAVs carry payloads (such as a camera) that weigh considerably less than an adult human, and as a result, can be considerably smaller. Though they carry heavy payloads, weaponized military UAVs are lighter than their crewed counterparts with comparable armaments.\n\nSmall civilian UAVs have no life-critical systems, and can thus be built out of lighter but less sturdy materials and shapes, and can use less robustly tested electronic control systems. For small UAVs, the quadcopter design has become popular, though this layout is rarely used for crewed aircraft.",
+ "history": "Early drones. The earliest recorded use of an unmanned aerial vehicle for warfighting occurred in July 1849, with a balloon carrier (the precursor to the aircraft carrier) in the first offensive use of air power in naval aviation. Austrian forces besieging Venice attempted to launch some 200 incendiary balloons at the besieged city. The balloons were launched mainly from land; however, some were also launched from the Austrian ship SMS *Vulcano*. At least one bomb fell in the city; however, due to the wind changing after launch, most of the balloons missed their target, and some drifted back over Austrian lines and the launching ship *Vulcano*.\n\nThe Spanish engineer Leonardo Torres Quevedo introduced a radio-based control-system called the *Telekino* at the Paris Academy of Science in 1903, as a way of testing airships without risking human life.",
+ "researcher_talk": null,
+ "real_world": "In recent years, autonomous drones have begun to transform various application areas as they can fly beyond visual line of sight (BVLOS) while maximizing production, reducing costs and risks, ensuring site safety, security and regulatory compliance, and protecting the human workforce in times of a pandemic. They can also be used for consumer-related missions like package delivery, as demonstrated by Amazon Prime Air, and critical deliveries of health supplies.\n\nThere are numerous civilian, commercial, military, and aerospace applications for UAVs. These include:\n\nGeneral\nRecreation, disaster relief, road traffic monitoring and maritime transportation, archeology, conservation of biodiversity and habitat, law enforcement, crime, and terrorism.",
+ "connections": [
+  "Autonomous aircraft",
+  "Actuator",
+  "Agricultural drone"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Unmanned aerial vehicle?",
+   "back": "An unmanned aerial vehicle or uncrewed aerial vehicle (UAV), also known as unmanned aircraft system or uncrewed aircraft system (UAS) or , commonly known as an aerial drone or a drone, is an aircraft with no human pilot, crew, or passengers on board, which instead is either autonomous or controlled remotely. UAVs were originally developed through the twentieth century for military missions too \"dull, dirty or dangerous\" for humans, and by the twenty-first had become essential assets to most militaries."
+  }
+ ],
+ "figure": {
+  "file": "MQ-9_Reaper_UAV_(cropped).jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MQ-9_Reaper_UAV_%28cropped%29.jpg/960px-MQ-9_Reaper_UAV_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_(cropped).jpg",
+  "description": "An MQ-9 Reaper unmanned aerial vehicle flies a combat mission over southern Afghanistan",
+  "author": "Lt. Col. Leslie Pratt",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Companion Unmanned Aerial Vehicles: A Survey",
+   "url": "https://arxiv.org/abs/2001.04637",
+   "summary": "Recent technological advancements in small-scale unmanned aerial vehicles (UAVs) have led to the development of companion UAVs. Similar to conventional companion robots, companion UAVs have the potential to assist us in our daily lives and to help alleviating social loneliness issue. In contrast to ground companion robots, companion UAVs have the capability to fly and possess unique interaction characteristics. Our goals in this work are to have a bird's-eye view of the companion UAV works and to identify lessons learned and guidelines for the design of companion UAVs. We tackle two major challenges towards these goals, where we first use a coordinated way to gather top-quality human-drone…",
+   "published": "2020-01-14",
+   "authors": [
+    "Chun Fui Liew",
+    "Takehisa Yairi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A survey on unmanned aerial vehicle collision avoidance systems",
+   "url": "https://arxiv.org/abs/1508.07723",
+   "summary": "Collision avoidance is a key factor in enabling the integration of unmanned aerial vehicle into real life use, whether it is in military or civil application. For a long time there have been a large number of works to address this problem; therefore a comparative summary of them would be desirable. This paper presents a survey on the major collision avoidance systems developed in up to date publications. Each collision avoidance system contains two main parts: sensing and detection, and collision avoidance. Based on their characteristics each part is divided into different categories; and those categories are explained, compared and discussed about advantages and disadvantages in this paper.",
+   "published": "2015-08-31",
+   "authors": [
+    "Hung Pham",
+    "Scott A. Smolka",
+    "Scott D. Stoller",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Autonomous Unmanned Aerial Vehicle Navigation using Reinforcement Learning: A Systematic Review",
+   "url": "https://arxiv.org/abs/2208.12328",
+   "summary": "There is an increasing demand for using Unmanned Aerial Vehicle (UAV), known as drones, in different applications such as packages delivery, traffic monitoring, search and rescue operations, and military combat engagements. In all of these applications, the UAV is used to navigate the environment autonomously - without human interaction, perform specific tasks and avoid obstacles. Autonomous UAV navigation is commonly accomplished using Reinforcement Learning (RL), where agents act as experts in a domain to navigate the environment while avoiding obstacles. Understanding the navigation environment and algorithmic limitations plays an essential role in choosing the appropriate RL algorithm…",
+   "published": "2022-08-25",
+   "authors": [
+    "Fadi AlMahamid",
+    "Katarina Grolinger"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Unmanned aerial vehicle",
+   "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle"
+  },
+  {
+   "title": "Wikimedia Commons: MQ-9_Reaper_UAV_(cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:MQ-9_Reaper_UAV_(cropped).jpg"
+  },
+  {
+   "title": "Companion Unmanned Aerial Vehicles: A Survey",
+   "url": "https://arxiv.org/abs/2001.04637"
+  },
+  {
+   "title": "A survey on unmanned aerial vehicle collision avoidance systems",
+   "url": "https://arxiv.org/abs/1508.07723"
+  },
+  {
+   "title": "Autonomous Unmanned Aerial Vehicle Navigation using Reinforcement Learning: A Systematic Review",
+   "url": "https://arxiv.org/abs/2208.12328"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Unmanned aerial vehicle\" (revision 1391670084), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

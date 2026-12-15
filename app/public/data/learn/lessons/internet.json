@@ -1,0 +1,110 @@
+{
+ "id": "internet",
+ "title": "Internet",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-15T15:32:18+00:00",
+ "tldr": "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The internet carries a vast range of information services and resources, such as the interlinked hypertext documents and applications of the World Wide Web (WWW), electronic mail, discussion groups, internet telephony, streaming media and file sharing. Most traditional communication media, including telephone, radio, television, paper mail, newspapers, and print publishing, have been transformed by the internet, giving rise to new media such as email, online music, digital newspapers, news aggregators, and audio and video streaming websites. The internet has enabled and accelerated new forms of personal interaction through instant messaging, internet forums, and social networking services.\n\n### Terminology\n\nThe word *internetted* was used as early as 1849, meaning *interconnected* or *interwoven*. The word *internet* was used in 1945 by the United States War Department in a radio operator's manual, and in 1974 as the shorthand form of internetwork. Today, the term *internet* most commonly refers to the global system of interconnected computer networks, though it may also refer to any group of smaller networks.\n\nThe word *internet* may be capitalized as a proper noun, although this is becoming less common. This reflects the tendency in English to capitalize new terms and move them to lowercase as they become familiar. The word is sometimes still capitalized to distinguish the global internet from smaller networks, though many publications, including the *AP Stylebook* since 2016, recommend the lowercase form in every case.\n\n### Social impact\n\nThe internet has enabled new forms of social interaction, activities, and social associations, giving rise to the scholarly study of the sociology of the internet.\n\nUsers. Between 2000 and 2009, the number of internet users globally rose from 390 million to 1.9 billion. By 2010, 22% of the world's population had access to computers with 1 billion Google searches every day, 300 million internet users reading blogs, and 2 billion videos viewed daily on YouTube. In 2014 the world's internet users surpassed 3 billion or 44 percent of world population, but two-thirds came from the richest countries, with 78 percent of Europeans using the internet, followed by 57 percent of the Americas. However, by 2018, Asia alone accounted for 51% of all internet users, with 2.2 billion out of the 4.3 billion internet users in the world.\n\n### Governance\n\nThe internet is a global network that comprises many voluntarily interconnected autonomous networks. It operates without a central governing body.\n\nIETF. The technical underpinning and standardization of the core protocols (IPv4 and IPv6) is an activity of the Internet Engineering Task Force (IETF), a non-profit organization of loosely affiliated international participants that anyone may associate with by contributing technical expertise.\n\nWhile the hardware components in the internet infrastructure can often be used to support other software systems, it is the design and the standardization process of the software that characterizes the internet and provides the foundation for its scalability and success. The responsibility for the architectural design of the internet software systems has been assumed by the IETF.",
+ "history": "1960s. In the 1960s, computer scientists began developing systems for time-sharing of computer resources. J. C. R. Licklider proposed the idea of a universal network while working at Bolt Beranek &amp; Newman and, later, leading the Information Processing Techniques Office at the Advanced Research Projects Agency (ARPA) of the United States Department of Defense. Research into packet switching, one of the fundamental internet technologies, started in the work of Paul Baran at RAND in the early 1960s and, independently, Donald Davies at the United Kingdom's National Physical Laboratory (NPL) in 1965.\n\nAfter the Symposium on Operating Systems Principles in 1967, packet switching from the proposed NPL network was incorporated into the design of the ARPANET, an experimental resource sharing network proposed by ARPA.",
+ "researcher_talk": null,
+ "real_world": "The internet carries many applications and services, most prominently the World Wide Web, including social media, electronic mail, mobile applications, multiplayer online games, internet telephony, file sharing, and streaming media services.\n\nWorld Wide Web. The World Wide Web is a global collection of documents, images, multimedia, applications, and other resources, logically interrelated by hyperlinks and referenced with Uniform Resource Identifiers (URIs), which provide a global system of named references. URIs symbolically identify services, web servers, databases, and the documents and resources that they can provide.\n\nHyperText Transfer Protocol (HTTP) is the main access protocol of the World Wide Web.",
+ "connections": [
+  "Bandwidth (signal processing)",
+  "Cloud computing",
+  "Communications satellite"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Internet?",
+   "back": "The internet (or Internet) is the global system of interconnected computer networks that uses the internet protocol suite (TCP/IP) to communicate between networks and devices. It is a network of networks that comprises private, public, academic, business, and government networks of local to global scope, linked by electronic, wireless, and optical networking technologies."
+  }
+ ],
+ "figure": {
+  "file": "Internet_map_1024_-_transparent,_inverted.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Internet_map_1024_-_transparent%2C_inverted.png/960px-Internet_map_1024_-_transparent%2C_inverted.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png",
+  "description": "Partial map of the Internet based on the January 15, 2005 data found on opte.org. Each line is drawn between two nodes, representing two IP addresses. The length of the lines are indicative of the delay between those two nodes. This graph represents less than 30% of the Class C networks reachable…",
+  "author": "The Opte Project",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "The Internet of People: A Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2104.04079",
+   "summary": "Along with the rapid development of Internet and cyber techniques, the Internet of People (IoP) has been emerging as a novel paradigm which establishes ubiquitous connections between social space and cyberspace. Unlike the Internet of Things (IoT), human nodes in IoP are not only terminal users, but also significant participants bonded with tighter relationships. Note that IoP has deeply influenced our lives. For example, the prosperity of social media enables us to build and maintain new relationships without considering physical boundaries. In this paper, we give a comprehensive overview of IoP by comparing it with IoT, introduce its enabling techniques from aspects of sensing,…",
+   "published": "2021-04-06",
+   "authors": [
+    "Feifei Shi",
+    "Wenxi Wang",
+    "Hang Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The Quantum Internet: A Hardware Review",
+   "url": "https://arxiv.org/abs/2206.15376",
+   "summary": "In the century following its discovery, applications for quantum physics are opening a new world of technological possibilities. With the current decade witnessing quantum supremacy, quantum technologies are already starting to change the ways information is generated, transmitted, stored and processed. The next major milestone in quantum technology is already rapidly emerging -- the quantum internet. Since light is the most logical candidate for quantum communication, quantum photonics is a critical enabling technology. This paper reviews the hardware aspects of the quantum internet, mainly from a photonics perspective. Though a plethora of quantum technologies and devices have emerged in…",
+   "published": "2022-06-30",
+   "authors": [
+    "Rohit K. Ramakrishnan",
+    "Aravinth Balaji Ravichandran",
+    "Ishwar Kaushik",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Internet of Behaviors: A Survey",
+   "url": "https://arxiv.org/abs/2211.15588",
+   "summary": "The Internet of Behavior is a research theme that aims to analyze human behavior data on the Internet from the perspective of behavioral psychology, obtain insights about human behavior, and better understand the intention behind the behavior. In this way, the Internet of Behavior can predict human behavioral trends in the future and even change human behavior, which can provide more convenience for human life. With the increasing prosperity of the Internet of Things, more and more behavior-related data is collected on the Internet by connected devices such as sensors. People and behavior are connected through the extension of the Internet of Things -- the Internet of Behavior. At present,…",
+   "published": "2022-11-28",
+   "authors": [
+    "Jiayi Sun",
+    "Wensheng Gan",
+    "Han-Chieh Chao",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Internet",
+   "url": "https://en.wikipedia.org/wiki/Internet"
+  },
+  {
+   "title": "Wikimedia Commons: Internet_map_1024_-_transparent,_inverted.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png"
+  },
+  {
+   "title": "The Internet of People: A Survey and Tutorial",
+   "url": "https://arxiv.org/abs/2104.04079"
+  },
+  {
+   "title": "The Quantum Internet: A Hardware Review",
+   "url": "https://arxiv.org/abs/2206.15376"
+  },
+  {
+   "title": "Internet of Behaviors: A Survey",
+   "url": "https://arxiv.org/abs/2211.15588"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Internet\" (revision 1388732617), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Internet",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

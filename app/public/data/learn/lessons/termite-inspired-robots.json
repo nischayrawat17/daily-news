@@ -1,0 +1,43 @@
+{
+ "id": "termite-inspired-robots",
+ "title": "Termite-inspired robots",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-15T15:32:00+00:00",
+ "tldr": "Termite-inspired robots or TERMES robots are biomimetic autonomous robots capable of building complex structures without a central controller. A prototype team of termite-inspired robots was demonstrated by Harvard University researchers in 2014, following four years of development.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Their engineering was inspired by the complex mounds that termites build, and was accomplished by developing simple rules to allow the robots to navigate and move building blocks in their environment. By following these simple rules, the robots could construct complex structures through a process called *stigmergy*, without requiring constant human instruction or supervision.\n\n### Robots\n\nAs part of the TERMES project, the Harvard team designed each robot to perform a few simple behaviors: to move forward, move backward, turn, move up or down a step the size of a specially designed brick, and to move while carrying a brick on top of it. To perform these locomotor behaviors, each robot was equipped with whegs. To detect features of its environment and other robots, each robot was equipped with the following sensors: seven infrared sensors to detect black and white patterns for navigation; an accelerometer to detect tilt angle for climbing; and five ultrasound sonar detectors for determining distance from the perimeter and nearby robots. To lift, lower, and place the specially designed bricks, each robot had an arm with a spring-loaded gripper to hold a brick while carried.\n\n### Constructing structures\n\nDuring the Harvard trials, groups of termite-inspired robots constructed structures by stigmergy. That is, instead of directly communicating with each other, the robots detected features of their environment and followed simple rules for moving and placing bricks in response to the configuration of bricks that existed at a given time. The rules for constructing a given structure were designed to guarantee that different structures emerged depending on the number of robots involved and on the initial placement of bricks.\n\nThe TERMES robots constitute a proof of concept for the development of relatively simple teams of robots that are capable of constructing complex structures in, for example, remote or hostile locations.",
+ "history": "Social insects such as termites are capable of constructing elaborate structures such as mounds with complex tunnel systems. They are capable of doing so without an overall plan for the design of a structure, without directly communicating information with each other about how to construct a structure, and without a leader to guide them in constructing a specific structure. Roboticists have been interested in the problem of whether robots can be designed with the limited sensory and motor capabilities of insects such as termites and yet, by following simple rules, construct elaborate and complex structures.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Whegs",
+  "Actuator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Termite-inspired robots?",
+   "back": "Termite-inspired robots or TERMES robots are biomimetic autonomous robots capable of building complex structures without a central controller. A prototype team of termite-inspired robots was demonstrated by Harvard University researchers in 2014, following four years of development."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Termite-inspired robots",
+   "url": "https://en.wikipedia.org/wiki/Termite-inspired_robots"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Termite-inspired robots\" (revision 1376318316), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Termite-inspired_robots",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

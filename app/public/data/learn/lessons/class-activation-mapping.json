@@ -1,0 +1,94 @@
+{
+ "id": "class-activation-mapping",
+ "title": "Class activation mapping",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-15T15:33:08+00:00",
+ "tldr": "Class activation mapping methods are explainable AI (XAI) techniques used to visualize the regions of an input image that are the most relevant for a particular task, especially image classification, in convolutional neural networks (CNNs). These methods generate heatmaps by weighting the feature maps from a convolutional layer according to their relevance to the target class.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "CNNs are designed to process spatially structured data, such as images, exploiting a series of convolution, non-linear activation, and pooling operations to extract relevant features contained in the so-called feature maps from input data. CNNs have proven to be highly effective in a variety of computer vision and image processing tasks. Despite their strengths, CNNs (and deep-learning models more broadly) are described as black boxes due to their complex and non-transparent internal layers of representation. The need to interpret decision-making processes gave birth to XAI techniques.\n\n### Base versions\n\nClass-activation mapping and gradient-weighted class-activation mapping are the original, and most widely used, methods for visual explanations in convolutional neural networks. These methods serve as the foundation for many later developments in explainable AI.\n\nNotation: In this article, the symbols i and j represent integer indices that disappear inside sums or averages, while x and y are the continuous (or up-sampled integer) coordinates of the final heatmap that is plotted.\n\nClass activation mapping (CAM). Class activation mapping (CAM) was the first, and the original, version of CAM methods; and it gave its name to the whole category. The approach was first introduced by Zhou et al. in their seminal work \"Learning Deep Features for Discriminative Localization\".\n\n### Fine-tuned versions\n\nSeveral methods have refined Grad-CAM to improve clarity and flexibility. Guided Grad-CAM, Grad-CAM++, Score-CAM, and Layer-CAM enhance aspects such as localization accuracy, gradient independence, and multi-layer visualization. These techniques build directly on the principles of CAM and Grad-CAM.\n\nGuided Grad-CAM. Guided Grad-CAM fuses the coarse, class‐discriminative localization of Grad-CAM with the high‐resolution details of guided backpropagation. A Grad-CAM heatmap is first computed for the target class, and it is upsampled to the input size. Then, a Guided Backpropagation saliency map for the same class is computed.",
+ "history": "The following methods laid the groundwork for the class activation maps approaches, forming the conceptual basis of using gradients to highlight class-discriminative regions.\n\nClass model visualization and saliency maps for convolutional neural networks. The class model visualization and image-specific saliency maps approaches have been presented in the foundational work \"Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps\" by Karen Simonyan, Andrea Vedaldi, and Andrew Zisserman; and it generalizes the DeconvNet method by Zeiler and Fergus.\n\n- Class model visualization synthesizes an artificial input image that strongly activates the output neurons associated with a target class.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Digital image processing",
+  "Deep learning",
+  "Imitation learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Class activation mapping?",
+   "back": "Class activation mapping methods are explainable AI (XAI) techniques used to visualize the regions of an input image that are the most relevant for a particular task, especially image classification, in convolutional neural networks (CNNs). These methods generate heatmaps by weighting the feature maps from a convolutional layer according to their relevance to the target class."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Tutorial on Explainable Image Classification for Dementia Stages Using Convolutional Neural Network and Gradient-weighted Class Activation Mapping",
+   "url": "https://arxiv.org/abs/2408.10572",
+   "summary": "This paper presents a tutorial of an explainable approach using Convolutional Neural Network (CNN) and Gradient-weighted Class Activation Mapping (Grad-CAM) to classify four progressive dementia stages based on open MRI brain images. The detailed implementation steps are demonstrated with an explanation. Whilst the proposed CNN architecture is demonstrated to achieve more than 99% accuracy for the test dataset, the computational procedure of CNN remains a black box. The visualisation based on Grad-CAM is attempted to explain such very high accuracy and may provide useful information for physicians. Future motivation based on this work is discussed.",
+   "published": "2024-08-20",
+   "authors": [
+    "Kevin Kam Fung Yuen"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Class Activation Mapping in Explainable Computer Vision: A Method-Centered Review of CNN, Transformer, and Foundation-Model-Era Visual Explanations",
+   "url": "https://arxiv.org/abs/2608.12299",
+   "summary": "Class activation mapping (CAM) is one of the most widely used visual explanation families in explainable artificial intelligence. Its purpose is intuitive: it converts internal model evidence into a heatmap that highlights the image regions, convolutional channels, tokens, or patches that support a target class or concept. Since the first CAM formulation in 2016, the field has moved far beyond global-average-pooled CNN classifiers. CAM-style methods now include gradient-based post-hoc explanations, gradient-free score and ablation methods, high-resolution upscaling, weakly supervised localization and segmentation, transformer token attribution, causal and debiasing methods, and…",
+   "published": "2026-08-12",
+   "authors": [
+    "AmirHossein Eshghi",
+    "Hamid Saadatfar",
+    "Seyyed Ali Hoseini",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Conceptor Learning for Class Activation Mapping",
+   "url": "https://arxiv.org/abs/2201.08636",
+   "summary": "Class Activation Mapping (CAM) has been widely adopted to generate saliency maps which provides visual explanations for deep neural networks (DNNs). The saliency maps are conventionally generated by fusing the channels of the target feature map using a weighted average scheme. It is a weak model for the inter-channel relation, in the sense that it only models the relation among channels in a contrastive way (i.e., channels that play key roles in the prediction are given higher weights for them to stand out in the fusion). The collaborative relation, which makes the channels work together to provide cross reference, has been ignored. Furthermore, the model has neglected the intra-channel…",
+   "published": "2022-01-21",
+   "authors": [
+    "Guangwu Qian",
+    "Zhen-Qun Yang",
+    "Xu-Lu Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Class activation mapping",
+   "url": "https://en.wikipedia.org/wiki/Class_activation_mapping"
+  },
+  {
+   "title": "A Tutorial on Explainable Image Classification for Dementia Stages Using Convolutional Neural Network and Gradient-weighted Class Activation Mapping",
+   "url": "https://arxiv.org/abs/2408.10572"
+  },
+  {
+   "title": "Class Activation Mapping in Explainable Computer Vision: A Method-Centered Review of CNN, Transformer, and Foundation-Model-Era Visual Explanations",
+   "url": "https://arxiv.org/abs/2608.12299"
+  },
+  {
+   "title": "Conceptor Learning for Class Activation Mapping",
+   "url": "https://arxiv.org/abs/2201.08636"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Class activation mapping\" (revision 1376421128), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Class_activation_mapping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
