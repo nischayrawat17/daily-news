@@ -1,0 +1,102 @@
+{
+ "id": "wired-intelligence",
+ "title": "Braitenberg vehicle",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T08:27:01+00:00",
+ "tldr": "A Braitenberg vehicle is an imaginary robot or creature used as the subject of a thought experiment to study embodied cognition. It was introduced by the Italian cyberneticist Valentino Braitenberg in his 1984 book *Vehicles: Experiments in Synthetic Psychology*.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In the thought experiment, a vehicle equipped with sensors and actuators moves through a hypothetical environment, where orienting behaviors such as pursuit or avoidance are achieved by differential steering based on sensory input. A researcher may then analyze the vehicle's behavior to better understand how it relates to the wiring. Braitenberg presented fourteen vehicle types of increasing complexity, from simple creatures that demonstrate phototaxis to complex creatures that show behavior suggestive of psychological phenomena, such the formation of concepts and generation of ideas. The thought experiment has been used in neuroscience, artificial life, and robotics, in simulated and real environments.\n\n### Overview\n\nA Braitenberg vehicle is an autonomous agent that moves through its environment based on sensory input. Its locomotion behavior is determined by the pattern of wiring that connects its sensors, such as light or odor sensors, to the actuators, often imagined or realized as wheels. In an environment with multiple stimuli, a vehicle can exhibit complex and dynamic behavior. Depending on the connections between sensors and actuators, it might move close to a source, but not touch it, run away very fast, or make circles or figures-of-eight around a point. Vehicles can be considered singly in their environment, or as part of a multi-agent system.\n\nUses. Braitenberg vehicles have been incorporated into a variety of fields of research, such as robotics, artificial life, and neuroscience.\n\n### Original formulations\n\nBraitenberg outlined 14 types of vehicles, in increasing complexity, and deliberately used cognitive and psychological terms when describing their behaviors. For example, Vehicle 1 illustrates a 1-dimensional creature that responds to a simple stimulus by moving forward, akin to kinesis. Vehicles 2a, 2b, 3a, and 3b exemplify the 4 main ways vehicles navigate their environment, usually the basis for behavioral observation and analysis. These vehicle types introduce taxis. Subsequent vehicles elaborate on these basic principles, including hardware upgrades and more complex connections between sensors and actuators.\n\nVehicle 1. In Braitenberg's simplest configuration, a temperature sensor is connected directly to the vehicle's only wheel.\n\n### Extensions\n\nThe vehicle idea has been extended by researchers across many fields. Theoretical work has put the vehicle concept into a mathematical framework. Researchers have also built and studied multi-agent systems, such as pairs and larger systems. In robotics, the idea has been realized in many variants, including molecular robotics.\n\nTheory. Vehicles have been considered in mathematical frameworks. In their 2024 book *The Open Dynamics of Braitenberg Vehicles*, Scott Hotton and Jeff Yoshimi apply dynamical systems theory and numerical analysis to study pairs of vehicles sense each other along with the environment. They described \"moving\" attractors for behavior, which they called paths, that change with changes in the environment.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Embodied cognition",
+  "BEAM robotics",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Braitenberg vehicle?",
+   "back": "A Braitenberg vehicle is an imaginary robot or creature used as the subject of a thought experiment to study embodied cognition. It was introduced by the Italian cyberneticist Valentino Braitenberg in his 1984 book *Vehicles: Experiments in Synthetic Psychology*."
+  }
+ ],
+ "figure": {
+  "file": "Braitenberg_Vehicle_2ab.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/38/Braitenberg_Vehicle_2ab.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Braitenberg_Vehicle_2ab.png",
+  "description": "Braitenberg vehicle 2a and 2b",
+  "author": "Thomas Schoch – www.retas.de",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "On the Formal Development of Behavioral Reactive Agents: A Systematic Braitenberg-Vehicle Approach",
+   "url": "https://arxiv.org/abs/1612.03979",
+   "summary": "In this paper, a novel process has been developed to realize high-level complex cognitive behaviors into reactive agents, efficiently. This method paves the way for deducting high-level reactive behaviors from low-level perceptive information by autonomous robots. The aforementioned process lets us actualize different generations of Braitenberg vehicles, are which able to mimic desired behaviors to survive in complex environments with high degrees of flexibility in perception and emergence of high-level cognitive actions. The approach has been used to engineer a Braitenberg vehicle with a wide range of perception-action capabilities. Verification would be realized within this framework, due…",
+   "published": "2016-12-13",
+   "authors": [
+    "Matin Macktoobian",
+    "Ahmad T Khataminejad"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Applied Neural Cross-Correlation into the Curved Trajectory Detection Process for Braitenberg Vehicles",
+   "url": "https://arxiv.org/abs/1410.3199",
+   "summary": "Curved Trajectory Detection (CTD) process could be considered among high-level planned capabilities for cognitive agents, has which been acquired under aegis of embedded artificial spiking neuronal circuits. In this paper, hard-wired implementation of the cross-correlation, as the most common comparison-driven scheme for both natural and artificial bionic constructions named Depth Detection Module(DDM), has been taken into account. It is manifestation of efficient handling upon epileptic seizures due to application of both excitatory and inhibitory connections within the circuit structure. Presented traditional analytic approach of the cross-correlation computation with regard to our neural…",
+   "published": "2014-10-13",
+   "authors": [
+    "Matin Macktoobian",
+    "Mohammad Jafari",
+    "Erfan Attarzadeh Gh"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Curved Trajectory Detection : A Novel Neurocognitive Perception Approach for Autonomous Smart Robots",
+   "url": "https://arxiv.org/abs/1407.1461",
+   "summary": "Braitenberg vehicles could be mentioned as the seminal elements for cognitive studies in robotics fields especially neurorobotics to invent more smart robots. Motion detection of dynamic objects could be taken as one of the most inspiring abilities into account which can lead to evolve more intelligent Braitenberg vehicles. In this paper, a new neuronal circuit is established in order to detect curved movements of the objects wandering around Braitenberg vehicles. Modular structure of the novel circuit provides the opportunity to expand the model into huge sensory-biosystems. Furthermore, robust performance of the circuit against epileptic seizures is beholden to simultaneous utilization of…",
+   "published": "2014-07-06",
+   "authors": [
+    "Matin Macktoobian"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Braitenberg vehicle",
+   "url": "https://en.wikipedia.org/wiki/Braitenberg_vehicle"
+  },
+  {
+   "title": "Wikimedia Commons: Braitenberg_Vehicle_2ab.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Braitenberg_Vehicle_2ab.png"
+  },
+  {
+   "title": "On the Formal Development of Behavioral Reactive Agents: A Systematic Braitenberg-Vehicle Approach",
+   "url": "https://arxiv.org/abs/1612.03979"
+  },
+  {
+   "title": "Applied Neural Cross-Correlation into the Curved Trajectory Detection Process for Braitenberg Vehicles",
+   "url": "https://arxiv.org/abs/1410.3199"
+  },
+  {
+   "title": "Curved Trajectory Detection : A Novel Neurocognitive Perception Approach for Autonomous Smart Robots",
+   "url": "https://arxiv.org/abs/1407.1461"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Braitenberg vehicle\" (revision 1386932521), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Braitenberg_vehicle",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

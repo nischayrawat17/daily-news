@@ -1,0 +1,109 @@
+{
+ "id": "video-game",
+ "title": "Video game",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-16T08:26:03+00:00",
+ "tldr": "A video game or computer game is an electronic game that involves interaction with a user interface or input device (such as a joystick, controller, keyboard, or motion sensing device) to generate visual feedback from a display device, most commonly shown in a video format on a television set, computer monitor, flat-panel display or touchscreen on handheld devices, or a virtual reality headset. Most modern video games are audiovisual, with audio complement delivered through speakers or headphones, and sometimes also with other types of sensory feedback (e.g., haptic technology that provides tactile sensations).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some video games also allow microphone and webcam inputs for in-game chatting and livestreaming. Video games are typically categorized according to their hardware platform, which traditionally includes arcade video games, console games, and computer games (which includes LAN games, online games, and browser games). More recently, the video game industry has expanded onto mobile gaming through mobile devices (such as smartphones and tablet computers), virtual and augmented reality systems, and remote cloud gaming.\n\n### Terminology\n\nThe term \"video game\" was developed to describe electronic games played on a video display rather than on a teletype printer, audio speaker, or similar device. This also distinguished from handheld electronic games such as *Merlin,* which commonly used LED lights for indicators not in combination for imaging purposes.\n\n\"Computer game\" may also be used as a descriptor, as all these types of games essentially require the use of a computer processor; in some cases, it is used interchangeably with \"video game\". Particularly in the United Kingdom and Western Europe, this is common due to the historic relevance of domestically produced microcomputers. Other terms used include digital game, for example, by the Australian Bureau of Statistics.\n\n### Components\n\nTo distinguish from electronic games, a video game is generally considered to require a platform, the hardware which contains computing elements, to process player interaction from some type of input device and displays the results to a video output display.\n\nPlatform. Video games require a platform, a specific combination of electronic components or computer hardware and associated software, to operate. The term system is also commonly used. These platforms may include multiple brandsheld by platform holders, such as Nintendo or Sony, seeking to gain larger market shares. Games are typically designed to be played on one or a limited number of platforms, and exclusivity to a platform or brand is used by platform holders as a competitive edge in the video game market.\n\n### Classifications\n\nVideo games are frequently classified by a number of factors related to how one plays them.\n\nGenre. A video game, like most other forms of media, may be categorized into genres. However, unlike film or television which use visual or narrative elements, video games are generally categorized into genres based on their gameplay interaction, since this is the primary means which one interacts with a video game. The narrative setting does not impact gameplay; a shooter game is still a shooter game, regardless of whether it takes place in a fantasy world or in outer space. An exception is the horror game genre, used for games that are based on narrative elements of horror fiction, the supernatural, and psychological horror.",
+ "history": "Early video games used interactive electronic devices with various display formats. The earliest example dates to 1947—a \"cathode-ray tube amusement device\" was filed for a patent on 25 January 1947, by Thomas T. Goldsmith Jr. and Estle Ray Mann, and issued on 14 December 1948, as U.S. Patent 2455992. Inspired by radar display technology, it consisted of an analog device allowing a user to control the parabolic arc of a dot on the screen to simulate a missile being fired at targets, which were paper drawings fixed to the screen. Other early examples include the Nimrod computer at the 1951 Festival of Britain; Christopher Strachey's *Checkers*, possibly the first game to display visuals on an electronic screen in 1952; *OXO*, a tic-tac-toe computer game by Alexander S.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Feedback",
+  "Haptic technology",
+  "Augmented reality",
+  "Cloud computing",
+  "Open-source software"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Video game?",
+   "back": "A video game or computer game is an electronic game that involves interaction with a user interface or input device (such as a joystick, controller, keyboard, or motion sensing device) to generate visual feedback from a display device, most commonly shown in a video format on a television set, computer monitor, flat-panel display or touchscreen on handheld devices, or a virtual reality headset. Most modern video games are audiovisual, with audio complement delivered through speakers or headphones, and sometimes also with other types of sensory feedback (e.g., haptic technology that provides tactile sensations)."
+  }
+ ],
+ "figure": {
+  "file": "Universum_TV_Multispiel_2006.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Universum_TV_Multispiel_2006.jpg/960px-Universum_TV_Multispiel_2006.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Universum_TV_Multispiel_2006.jpg",
+  "description": "\"Universum TV Multispiel 2006\" first generation pong console. Released 1978, uses the AY-3-8500 General Instrument chip",
+  "author": "Shadowgate",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Survey of Video Game Testing",
+   "url": "https://arxiv.org/abs/2103.06431",
+   "summary": "Video-game projects are notorious for having day-one bugs, no matter how big their budget or team size. The quality of a game is essential for its success. This quality could be assessed and ensured through testing. However, to the best of our knowledge, little is known about video-game testing. In this paper, we want to understand how game developers perform game testing. We investigate, through a survey, the academic and gray literature to identify and report on existing testing processes and how they could automate them. We found that game developers rely, almost exclusively, upon manual play-testing and the testers' intrinsic knowledge. We conclude that current testing processes fall…",
+   "published": "2021-03-11",
+   "authors": [
+    "Cristiano Politowski",
+    "Fabio Petrillo",
+    "Yann-Gäel Guéhéneuc"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "\"Press Space to Fire\": Automatic Video Game Tutorial Generation",
+   "url": "https://arxiv.org/abs/1805.11768",
+   "summary": "We propose the problem of tutorial generation for games, i.e. to generate tutorials which can teach players to play games, as an AI problem. This problem can be approached in several ways, including generating natural language descriptions of game rules, generating instructive game levels, and generating demonstrations of how to play a game using agents that play in a human-like manner. We further argue that the General Video Game AI framework provides a useful testbed for addressing this problem.",
+   "published": "2018-05-30",
+   "authors": [
+    "Michael Cerny Green",
+    "Ahmed Khalifa",
+    "Gabriella A. B. Barros",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Understanding Currencies in Video Games: A Review",
+   "url": "https://arxiv.org/abs/2203.14253",
+   "summary": "This paper presents a review of the status of currencies in video games. The business of video games is a multibillion-dollar industry, and its internal economy design is an important field to investigate. In this study, we have distinguished virtual currencies in terms of game mechanics and virtual currency schema, and we have examined 11 games that have used virtual currencies in a significant way and have provided insight for game designers on the internal game economy by showing tangible examples of game mechanics presented in our model",
+   "published": "2022-03-27",
+   "authors": [
+    "Amir Reza Asadi",
+    "Reza Hemadi"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Video game",
+   "url": "https://en.wikipedia.org/wiki/Video_game"
+  },
+  {
+   "title": "Wikimedia Commons: Universum_TV_Multispiel_2006.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Universum_TV_Multispiel_2006.jpg"
+  },
+  {
+   "title": "A Survey of Video Game Testing",
+   "url": "https://arxiv.org/abs/2103.06431"
+  },
+  {
+   "title": "\"Press Space to Fire\": Automatic Video Game Tutorial Generation",
+   "url": "https://arxiv.org/abs/1805.11768"
+  },
+  {
+   "title": "Understanding Currencies in Video Games: A Review",
+   "url": "https://arxiv.org/abs/2203.14253"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Video game\" (revision 1390270624), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Video_game",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

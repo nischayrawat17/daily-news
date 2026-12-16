@@ -1,0 +1,76 @@
+{
+ "id": "vex-robotics",
+ "title": "VEX Robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T08:26:11+00:00",
+ "tldr": "VEX Robotics is an educational robotics program for elementary through university students, and a subset of Innovation First International. The VEX Robotics competitions and programs were overseen by the Robotics Education &amp; Competition Foundation (RECF) until May 2026, when VEX split from the foundation and created the Global Robotics &amp; Science Foundation (GRSF) to oversee competition.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "VEX Robotics Competition was named the largest robotics competition in the world by Guinness World Records. There are five leagues of VEX Robotics competitions designed for different age groups and skill levels. The VEX V5 Robotics Competition (V5RC), the largest, is targeted toward middle and high school students. The VEX IQ Robotics Competition (VIQRC) is targeted toward elementary and middle school students. The VEX AI Robotics Competition is a 'spinoff' for high school and college-level students. The competition features no driver control periods, hence the name 'VEX AI'. VEX U is a robotics competition for university students.\n\n### VEX V5\n\nVEX V5 is a STEM learning system designed by VEX Robotics and the REC Foundation to help middle and high school students develop problem-solving and computational thinking skills. It was introduced at the VEX Robotics World Championship in April 2019 as a replacement for a previous system called VEX EDR (VEX Cortex). The program utilizes the VEX V5 Construction and Control System as a standardized hardware, firmware, and software compatibility platform. Robotics teams and clubs can use the VEX V5 system to build robots to compete in the annual VEX V5 Robotics Competition.\n\nConstruction and Control System. The VEX V5 Construction and Control System is a metal-based robotics platform with machinable, bolt-together pieces that can be used to construct custom robotic mechanisms.\n\n### VEX V5 Robotics Competition\n\nVEX V5 Robotics Competition (V5RC) (formerly the VEX Robotics Competition, VRC, and VEX EDR) is a robotics competition for registered middle and high school teams that utilize the VEX V5 Construction and Control System. Previously under the Robotics Education &amp; Competition Foundation, the competition is now managed by the Global Robotics &amp; Science Foundation.\n\nIn this competition, teams design, CAD, build, and program robots to compete in tournaments. At tournaments, teams participate in qualifying matches where two randomly chosen alliances of two teams each compete for the highest team ranking. Before the Elimination Rounds, the top-ranking teams choose their permanent alliance partners, starting with the highest-ranked team, and continuing until the alliance capacity for the tournament is reached.\n\n### VEX IQ Robotics Competition\n\nThe VEX IQ Robotics Competition is a robotics competition tailored for grades 5–8. in which students work in teams to design, build, and program a robot. A VEX IQ Robotics set contains plastic pieces that snap together using pins and electrical components such as motors and sensors. Students use a coding software called VEXcode IQ to program the robot. It can be programmed with block-based coding or Python. There are two parts to the contests: Robot Skills, which is a single robot trying to score as many points as possible, and the Teamwork Challenge, where two robots attempt to work together to complete the same task. Robot Skills is further divided into driving skills, in which students drive the robot via a controller, and autonomous, in which the students run an autonomous program to control their robot.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robotics",
+  "Depth perception"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is VEX Robotics?",
+   "back": "VEX Robotics is an educational robotics program for elementary through university students, and a subset of Innovation First International. The VEX Robotics competitions and programs were overseen by the Robotics Education &amp; Competition Foundation (RECF) until May 2026, when VEX split from the foundation and created the Global Robotics &amp; Science Foundation (GRSF) to oversee competition."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Pac-Man Pete: An extensible framework for building AI in VEX Robotics",
+   "url": "https://arxiv.org/abs/2211.14385",
+   "summary": "This technical report details VEX Robotics team BLRSAI's development of a fully autonomous robot for VEX Robotics' Tipping Point AI Competition. We identify and develop three separate critical components. This includes a Unity simulation and reinforcement learning model training pipeline, a malleable computer vision pipeline, and a data transfer pipeline to offload large computations from the VEX V5 Brain/micro-controller to an external computer. We give the community access to all of these components in hopes they can reuse and improve upon them in the future, and that it'll spark new ideas for autonomy as well as the necessary infrastructure and programs for AI in educational robotics.",
+   "published": "2022-11-25",
+   "authors": [
+    "Jacob Zietek",
+    "Nicholas Wade",
+    "Cole Roberts",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Practical Realization of the Self-Balancing Robot Using Infrared Sensors",
+   "url": "https://arxiv.org/abs/1503.03818",
+   "summary": "The idea of a two wheel self-balancing robot has become very popular among control system researchers worldwide over the last decade. This paper presents a one variant of the implementation of the self-balancing robot using the VEX Robotics Kit.",
+   "published": "2015-03-12",
+   "authors": [
+    "Bauyrzhan Aubakir",
+    "Zhanat Kappasov",
+    "Almas Shintemirov"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: VEX Robotics",
+   "url": "https://en.wikipedia.org/wiki/VEX_Robotics"
+  },
+  {
+   "title": "Pac-Man Pete: An extensible framework for building AI in VEX Robotics",
+   "url": "https://arxiv.org/abs/2211.14385"
+  },
+  {
+   "title": "Practical Realization of the Self-Balancing Robot Using Infrared Sensors",
+   "url": "https://arxiv.org/abs/1503.03818"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"VEX Robotics\" (revision 1390991130), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/VEX_Robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "color-histogram",
+ "title": "Color histogram",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T08:25:20+00:00",
+ "tldr": "In image processing and photography, a color histogram is a representation of the distribution of colors in an image. For digital images, a color histogram represents the number of pixels that have colors in each of a fixed list of color ranges that span the image's color space (the set of all possible colors).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A color histogram can be built for any kind of color space, although the term is more often used for three-dimensional spaces such as RGB or HSV. For monochromatic images, the term intensity histogram may be used instead. For multi-spectral images, where each pixel is represented by an arbitrary number of measurements (for example, beyond the three measurements in RGB), a color histogram is *N*-dimensional, with N being the number of measurements taken. Each measurement has its own wavelength range of the light spectrum, some of which may be outside the visible spectrum. If the set of possible color values is sufficiently small, each of those colors may be placed on a range by itself; then the histogram is merely the count of pixels that have each possible color.\n\n### Overview\n\nColor histograms are flexible constructs that can be built from images in various color spaces, whether RGB, rg chromaticity or any other color space of any dimension. A histogram of an image is produced first by discretization of the colors in the image into a number of bins, and counting the number of image pixels in each bin. For example, a red–blue chromaticity histogram can be formed by first normalizing color pixel values by dividing RGB values by R+G+B, then quantizing the normalized R and B coordinates into N bins each. A two-dimensional histogram of red–blue chromaticity divided into four bins (*N*=4) may yield a histogram similar to this table:\n\nA histogram can be N-dimensional.\n\n### Characteristics of a color histogram\n\nA color histogram focuses only on the proportion of the number of different types of colors, regardless of the spatial location of the colors. The values of a color histogram are from statistics. They show the statistical distribution of colors and the essential tone of an image.\n\nIn general, as the color distributions of the foreground and background in an image are different, there might be a bimodal distribution in the histogram.\n\nFor the luminance histogram alone, there is no perfect histogram and in general, the histogram can tell whether it is over-exposure or not, but there are times when you might think the image is over exposed by viewing the histogram; however, in reality it is not.\n\n### Principles of the formation of a color histogram\n\nThe formation of a color histogram is rather simple. From the definition above, we can simply count the number of pixels for each 256 scales in each of the 3 RGB channel, and plot them on 3 individual bar graphs.\n\nIn general, a color histogram is based on a certain color space, such as RGB or HSV. When we compute the pixels of different colors in an image, if the color space is large, then we can first divide the color space into certain numbers of small intervals. Each of the intervals is called a bin. This process is called color quantization. Then, by counting the number of pixels in each of the bins, we get a color histogram of the image.\n\nThe concrete steps of the principles can be viewed in Example 1.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Example 1. Given the following image of a cat (an original version and a version that has been reduced to 256 colors for easy histogram purposes), the following data represents a color histogram in the RGB color space, using four bins.\n\nBin 0 corresponds to intensities 0–63\n\nBin 1 is 64–127\n\nBin 2 is 128–191 and Bin 3 is 192–255.\n\nExample 2. Application in camera:\n\nNowadays, some cameras have the ability to show the 3 color histograms when we take photos.\n\nWe can examine clips (spikes on either the black or white side of the scale) in each of the 3 RGB color histograms. If we find one or more clipping on a channel of the 3 RGB channels, then this would result in a loss of detail for that color.\n\nTo illustrate this, consider this example:\n\n- We know that each of the three R, G, B channels has a range of values from 0 to 255 (8 bit). So consider a photo that has a luminance range of 0–255.",
+ "connections": [
+  "Content-based image retrieval"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Color histogram?",
+   "back": "In image processing and photography, a color histogram is a representation of the distribution of colors in an image. For digital images, a color histogram represents the number of pixels that have colors in each of a fixed list of color ranges that span the image's color space (the set of all possible colors)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "DeepHist: Differentiable Joint and Color Histogram Layers for Image-to-Image Translation",
+   "url": "https://arxiv.org/abs/2005.03995",
+   "summary": "We present the DeepHist - a novel Deep Learning framework for augmenting a network by histogram layers and demonstrate its strength by addressing image-to-image translation problems. Specifically, given an input image and a reference color distribution we aim to generate an output image with the structural appearance (content) of the input (source) yet with the colors of the reference. The key idea is a new technique for a differentiable construction of joint and color histograms of the output images. We further define a color distribution loss based on the Earth Mover's Distance between the output's and the reference's color histograms and a Mutual Information loss based on the joint…",
+   "published": "2020-05-06",
+   "authors": [
+    "Mor Avi-Aharon",
+    "Assaf Arbelle",
+    "Tammy Riklin Raviv"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Integrating Color Histogram Analysis and Convolutional Neural Network for Skin Lesion Classification",
+   "url": "https://arxiv.org/abs/2601.20869",
+   "summary": "The color of skin lesions is an important diagnostic feature for identifying malignant melanoma and other skin diseases. Typical colors associated with melanocytic lesions include tan, brown, black, red, white, and blue gray. This study introduces a novel feature: the number of colors present in a lesion, which can indicate the severity of disease and help distinguish melanomas from benign lesions. We propose a color histogram analysis method to examine lesion pixel values from three publicly available datasets: PH2, ISIC2016, and Med Node. The PH2 dataset contains ground truth annotations of lesion colors, while ISIC2016 and Med Node do not; our algorithm estimates the ground truth using…",
+   "published": "2026-01-16",
+   "authors": [
+    "M. A. Rasel",
+    "Sameem Abdul Kareem",
+    "Unaizah Obaidellah"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Wavelet-based Reflection Symmetry Detection via Textural and Color Histograms",
+   "url": "https://arxiv.org/abs/1707.02931",
+   "summary": "Symmetry is one of the significant visual properties inside an image plane, to identify the geometrically balanced structures through real-world objects. Existing symmetry detection methods rely on descriptors of the local image features and their neighborhood behavior, resulting incomplete symmetrical axis candidates to discover the mirror similarities on a global scale. In this paper, we propose a new reflection symmetry detection scheme, based on a reliable edge-based feature extraction using Log-Gabor filters, plus an efficient voting scheme parameterized by their corresponding textural and color neighborhood information. Experimental evaluation on four single-case and three…",
+   "published": "2017-07-10",
+   "authors": [
+    "Mohamed Elawady",
+    "Christophe Ducottet",
+    "Olivier Alata",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Color histogram",
+   "url": "https://en.wikipedia.org/wiki/Color_histogram"
+  },
+  {
+   "title": "DeepHist: Differentiable Joint and Color Histogram Layers for Image-to-Image Translation",
+   "url": "https://arxiv.org/abs/2005.03995"
+  },
+  {
+   "title": "Integrating Color Histogram Analysis and Convolutional Neural Network for Skin Lesion Classification",
+   "url": "https://arxiv.org/abs/2601.20869"
+  },
+  {
+   "title": "Wavelet-based Reflection Symmetry Detection via Textural and Color Histograms",
+   "url": "https://arxiv.org/abs/1707.02931"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Color histogram\" (revision 1323754814), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Color_histogram",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

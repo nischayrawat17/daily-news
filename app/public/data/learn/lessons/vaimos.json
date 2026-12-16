@@ -1,0 +1,52 @@
+{
+ "id": "vaimos",
+ "title": "Vaimos",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T08:25:15+00:00",
+ "tldr": "Vaimos (Voilier Autonome Instrumenté pour Mesures Océanographiques de Surface) is an autonomous sailing boat with embedded instrumentation for ocean surface measurements. Its goal is to collect measurements at the surface of the ocean.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This robot is the result of a collaboration between ENSTA Bretagne and IFREMER. ENSTA-Bretagne (OSM Team) develops control algorithms and the software architecture, IFREMER (LPO+RDT) builds the mechanics, the embedded instrumentation. Brest-Douarnenez. One of the longest trips the robot has done is Brest-Douarnenez where Vaimos has done more than 100 km in an autonomous mode. Since Vaimos has made trips more than 350 km long. In 2013, Vaimos participated in the World Robotic Sailing Championship (WRSC) 2013 in Brest, France .\n\n### Control\n\nThe robot follows a desired trajectory which is a sequence of lines. When following a line, the robot has two modes.\n\n- the *direct mode*: the direction to be followed is consistent with the direction of the wind and the distance between the robot and its line corresponds to the GPS error (approx. 10 meters),\n- the *tack mode*: the direction to be followed is in the no-go zone and the distance to the line is less than 70 meters.\n\nTwo nested control loops are implemented in the computer of Vaimos. The first loop corresponds to a low level controller which tunes the rudder and the sail provided in order to have a desired heading. The second loop generates the desired heading to make the line to follow attractive.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Vaimos?",
+   "back": "Vaimos (Voilier Autonome Instrumenté pour Mesures Océanographiques de Surface) is an autonomous sailing boat with embedded instrumentation for ocean surface measurements. Its goal is to collect measurements at the surface of the ocean."
+  }
+ ],
+ "figure": {
+  "file": "Vaimosluc.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Vaimosluc.jpg/960px-Vaimosluc.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vaimosluc.jpg",
+  "description": "Vaimos during its autonomous mission between Brest to Douarnenez (more than 100 km)",
+  "author": "Luc Jaulin",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Vaimos",
+   "url": "https://en.wikipedia.org/wiki/Vaimos"
+  },
+  {
+   "title": "Wikimedia Commons: Vaimosluc.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Vaimosluc.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Vaimos\" (revision 1328444885), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Vaimos",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

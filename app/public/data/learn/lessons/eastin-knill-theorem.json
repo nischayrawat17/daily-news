@@ -1,0 +1,90 @@
+{
+ "id": "eastin-knill-theorem",
+ "title": "Eastin–Knill theorem",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T08:25:29+00:00",
+ "tldr": "The Eastin–Knill theorem is a no-go theorem that states: \"No quantum error correcting code can have a continuous symmetry which acts transversely on physical qubits\". In other words, no quantum error correcting code can transversely implement a universal gate set that contains only unitary gates, where a transversal logical gate is one that can be implemented on a logical qubit by the independent action of separate physical gates on corresponding physical qubits.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In addition to investigating fault tolerant quantum computation, the Eastin–Knill theorem is also useful for studying quantum gravity via the AdS/CFT correspondence and in condensed matter physics via quantum reference frame or many-body theory. The theorem is named after Bryan Eastin and Emanuel Knill, who published it in 2009.\n\n### Description\n\nSince quantum computers are inherently noisy, quantum error correcting codes are used to correct errors that affect information due to decoherence and dissipation. Decoding error corrected data in order to perform gates on the qubits makes it prone to errors. Fault tolerant quantum computation avoids this by performing gates on encoded data. Transversal gates, which perform a gate between two logical qubits each of which is encoded in *N* physical qubits by pairing up the physical qubits of each encoded qubit (\"code block\"), and performing independent gates on each pair, can be used to perform fault tolerant but not universal quantum computation because they guarantee that errors don't spread uncontrollably through the computation.\n\n### Approximate Eastin–Knill theorem\n\nThe approximate version of the Eastin–Knill theorem states: \"If a code admits a continuous symmetry pertaining to a Lie group and corrects erasure with fixed accuracy, then for each logical qubit, a number of physical qubits per subsystem that is inversely proportional to the error parameter is needed\". The approximate version of the Eastin–Knill theorem is more robust than the original because it explains why it's impossible to have continuous symmetries for transversal gates on the microscopic scale while also explaining how it's possible to have continuous symmetries for transversal gates on the macroscopic scale.\n\n### Circumventing the theorem\n\nThe Eastin–Knill theorem does not prohibit protocols that provide fault tolerant quantum computation. Some methods of getting around Eastin–Knill are:\n\n- Code switching\n- Code drift\n- Using continuous variables\n- Shor's fault tolerant toffoli gate\n- Teleportation of gates\n- Magic state distillation\n- Multiple partitions\n- Pieceable fault tolerance\n- Universal braiding",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Five-qubit error correcting code",
+  "Qubit",
+  "Adiabatic quantum computation",
+  "Hamiltonian quantum computation",
+  "Quantum gravity"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Eastin–Knill theorem?",
+   "back": "The Eastin–Knill theorem is a no-go theorem that states: \"No quantum error correcting code can have a continuous symmetry which acts transversely on physical qubits\". In other words, no quantum error correcting code can transversely implement a universal gate set that contains only unitary gates, where a transversal logical gate is one that can be implemented on a logical qubit by the independent action of separate physical gates on corresponding physical qubits."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A new approximate Eastin-Knill theorem",
+   "url": "https://arxiv.org/abs/2505.00427",
+   "summary": "Transversal encoded gatesets are highly desirable for fault tolerant quantum computing. However, a quantum error correcting code which exactly corrects for local erasure noise and supports a universal set of transversal gates is ruled out by the Eastin-Knill theorem. Here we provide a new approximate Eastin-Knill theorem for the single-shot regime when we allow for some probability of error in the decoding. In particular, we show that a quantum error correcting code can support a universal set of transversal gates and approximately correct for local erasure if and only if the conditional min-entropy of the Choi state of the encoding and noise channel is upper bounded by a simple function of…",
+   "published": "2025-05-01",
+   "authors": [
+    "Rhea Alexander"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Using Quantum Metrological Bounds in Quantum Error Correction: A Simple Proof of the Approximate Eastin-Knill Theorem",
+   "url": "https://arxiv.org/abs/2004.11893",
+   "summary": "We present a simple proof of the approximate Eastin-Knill theorem, which connects the quality of a quantum error-correcting code (QECC) with its ability to achieve a universal set of transversal logical gates. Our derivation employs powerful bounds on the quantum Fisher information in generic quantum metrological protocols to characterize the QECC performance measured in terms of the worst-case entanglement fidelity. The theorem is applicable to a large class of decoherence models, including independent erasure and depolarizing noise. Our approach is unorthodox, as instead of following the established path of utilizing QECCs to mitigate noise in quantum metrological protocols, we apply…",
+   "published": "2020-04-24",
+   "authors": [
+    "Aleksander Kubica",
+    "Rafal Demkowicz-Dobrzanski"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Structure theorem and angle bound for transversal gates of quantum codes",
+   "url": "https://arxiv.org/abs/2612.16341",
+   "summary": "For every quantum code on a finite-dimensional Hilbert space, we show that the group of logical actions of the transversal diagonal gates is the Pontryagin dual of a quotient of two integer lattices determined by the code projector. The logical actions of all transversal gates form a finite group exactly when every sum of single-qudit Hermitian operators preserving the code is detectable, which strengthens the Eastin-Knill theorem. We derive a tight lower bound on the total rotation angle of a transversal diagonal gate in terms of its logical phase difference and the diagonal distance.",
+   "published": "2026-12-10",
+   "authors": [
+    "Koki Ehara",
+    "Junichi Haruna"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Eastin–Knill theorem",
+   "url": "https://en.wikipedia.org/wiki/Eastin%E2%80%93Knill_theorem"
+  },
+  {
+   "title": "A new approximate Eastin-Knill theorem",
+   "url": "https://arxiv.org/abs/2505.00427"
+  },
+  {
+   "title": "Using Quantum Metrological Bounds in Quantum Error Correction: A Simple Proof of the Approximate Eastin-Knill Theorem",
+   "url": "https://arxiv.org/abs/2004.11893"
+  },
+  {
+   "title": "Structure theorem and angle bound for transversal gates of quantum codes",
+   "url": "https://arxiv.org/abs/2612.16341"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Eastin–Knill theorem\" (revision 1353641779), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Eastin%E2%80%93Knill_theorem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

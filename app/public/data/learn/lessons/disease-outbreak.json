@@ -1,0 +1,103 @@
+{
+ "id": "disease-outbreak",
+ "title": "Disease outbreak",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-16T08:27:07+00:00",
+ "tldr": "In epidemiology, an outbreak is a sudden increase in occurrences of a disease when cases are in excess of normal expectancy for the location or season. It may affect a small and localized group or impact upon thousands of people across an entire continent.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The number of cases varies according to the disease-causing agent, and the size and type of previous and existing exposure to the agent. Outbreaks include many epidemics, which is a term normally only used for infectious diseases, as well as diseases with an environmental origin, such as a water or foodborne disease. They may affect a region in a country or a group of countries. Pandemics are near-global disease outbreaks when multiple and various countries around the Earth are soon infected.\n\n### Definition\n\nThe terms \"outbreak\" and \"epidemic\" have often been used interchangeably. Researchers Manfred S. Green and colleagues propose that the latter term be restricted to larger events, pointing out that *Chambers Concise Dictionary* and *Stedman's Medical Dictionary* acknowledge this distinction.\n\n### Outbreak investigation\n\nWhen investigating disease outbreaks, the epidemiology profession has developed a number of widely accepted steps.\n\n### Types\n\nThere are several outbreak patterns, which can be useful in identifying the transmission method or source, and predicting the future rate of infection. Each has a distinctive epidemic curve, or histogram of case infections and deaths.\n\n- Common source – All victims acquire the infection from the same source (e.g. a contaminated water supply).\n\n- Continuous source – Common source outbreak where the exposure occurs over multiple incubation periods\n- Point source – Common source outbreak where the exposure occurs in less than one incubation period\n- Propagated – Transmission occurs from person to person.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Disease outbreak?",
+   "back": "In epidemiology, an outbreak is a sudden increase in occurrences of a disease when cases are in excess of normal expectancy for the location or season. It may affect a small and localized group or impact upon thousands of people across an entire continent."
+  }
+ ],
+ "figure": {
+  "file": "Difference_between_outbreak,_endemic,_epidemic_and_pandemic-en.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Difference_between_outbreak%2C_endemic%2C_epidemic_and_pandemic-en.png/960px-Difference_between_outbreak%2C_endemic%2C_epidemic_and_pandemic-en.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Difference_between_outbreak,_endemic,_epidemic_and_pandemic-en.png",
+  "description": "Difference between outbreak, endemic, epidemic and pandemic",
+  "author": "Alaa Najjar",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Disease Outbreak Detection and Forecasting: A Review of Methods and Data Sources",
+   "url": "https://arxiv.org/abs/2410.17290",
+   "summary": "Infectious diseases occur when pathogens from other individuals or animals infect a person, resulting in harm to both individuals and society as a whole. The outbreak of such diseases can pose a significant threat to human health. However, early detection and tracking of these outbreaks have the potential to reduce the mortality impact. To address these threats, public health authorities have endeavored to establish comprehensive mechanisms for collecting disease data. Many countries have implemented infectious disease surveillance systems, with the detection of epidemics being a primary objective. The clinical healthcare system, local/state health agencies, federal agencies,…",
+   "published": "2024-10-21",
+   "authors": [
+    "Ghazaleh Babanejaddehaki",
+    "Aijun An",
+    "Manos Papagelis"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Supervised learning improves disease outbreak detection",
+   "url": "https://arxiv.org/abs/1902.10061",
+   "summary": "The early detection of infectious disease outbreaks is a crucial task to protect population health. To this end, public health surveillance systems have been established to systematically collect and analyse infectious disease data. A variety of statistical tools are available, which detect potential outbreaks as abberations from an expected endemic level using these data. Here, we develop the first supervised learning approach based on hidden Markov models for disease outbreak detection, which leverages data that is routinely collected within a public health surveillance system. We evaluate our model using real Salmonella and Campylobacter data, as well as simulations. In comparison to a…",
+   "published": "2019-02-06",
+   "authors": [
+    "Benedikt Zacher",
+    "Irina Czogiel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "IDOBE: Infectious Disease Outbreak forecasting Benchmark Ecosystem",
+   "url": "https://arxiv.org/abs/2604.18521",
+   "summary": "Epidemic forecasting has become an integral part of real-time infectious disease outbreak response. While collaborative ensembles composed of statistical and machine learning models have become the norm for real-time forecasting, standardized benchmark datasets for evaluating such methods are lacking. Further, there is limited understanding on performance of these methods for novel outbreaks with limited historical data. In this paper, we propose IDOBE, a curated collection of epidemiological time series focused on outbreak forecasting. IDOBE compiles from multiple data repositories spanning over a century of surveillance and across U.S. states and global locations. We perform…",
+   "published": "2026-04-20",
+   "authors": [
+    "Aniruddha Adiga",
+    "Jingyuan Chou",
+    "Anshul Chiranth",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Disease outbreak",
+   "url": "https://en.wikipedia.org/wiki/Disease_outbreak"
+  },
+  {
+   "title": "Wikimedia Commons: Difference_between_outbreak,_endemic,_epidemic_and_pandemic-en.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Difference_between_outbreak,_endemic,_epidemic_and_pandemic-en.png"
+  },
+  {
+   "title": "Disease Outbreak Detection and Forecasting: A Review of Methods and Data Sources",
+   "url": "https://arxiv.org/abs/2410.17290"
+  },
+  {
+   "title": "Supervised learning improves disease outbreak detection",
+   "url": "https://arxiv.org/abs/1902.10061"
+  },
+  {
+   "title": "IDOBE: Infectious Disease Outbreak forecasting Benchmark Ecosystem",
+   "url": "https://arxiv.org/abs/2604.18521"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Disease outbreak\" (revision 1376767840), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Disease_outbreak",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
