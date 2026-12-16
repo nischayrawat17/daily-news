@@ -1,0 +1,94 @@
+{
+ "id": "feature-selection",
+ "title": "Feature selection",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-16T19:22:27+00:00",
+ "tldr": "In machine learning, feature selection is the process of selecting a subset of relevant features (variables, predictors) for use in model construction. Feature selection techniques are used for several reasons:\n\n- simplification of models to make them easier to interpret,\n- shorter training times,\n- to avoid the curse of dimensionality,\n- improve the compatibility of the data with a certain learning model class,\n- to encode inherent symmetries present in the input space.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The central premise when using feature selection is that data sometimes contains features that are *redundant* or *irrelevant*, and can thus be removed without incurring much loss of information. Redundancy and irrelevance are two distinct notions, since one relevant feature may be redundant in the presence of another relevant feature with which it is strongly correlated. Feature extraction creates new features from functions of the original features, whereas feature selection finds a subset of the features. Feature selection techniques are often used in domains where there are many features and comparatively few samples (data points).\n\n### Introduction\n\nA feature selection algorithm can be seen as the combination of a search technique for proposing new feature subsets, along with an evaluation measure which scores the different feature subsets. The simplest algorithm is to test each possible subset of features finding the one which minimizes the error rate. This is an exhaustive search of the space, and is computationally intractable for all but the smallest of feature sets. The choice of evaluation metric heavily influences the algorithm, and it is these evaluation metrics which distinguish between the three main categories of feature selection algorithms: wrappers, filters and embedded methods.\n\n- Wrapper methods use a predictive model to score feature subsets. Each new subset is used to train a model, which is tested on a hold-out set.\n\n### Subset selection\n\nSubset selection evaluates a subset of features as a group for suitability. Subset selection algorithms can be broken up into wrappers, filters, and embedded methods. Wrappers use a search algorithm to search through the space of possible features and evaluate each subset by running a model on the subset. Wrappers can be computationally expensive and have a risk of over fitting to the model. Filters are similar to wrappers in the search approach, but instead of evaluating against a model, a simpler filter is evaluated. Embedded techniques are embedded in, and specific to, a model.\n\nMany popular search approaches use greedy hill climbing, which iteratively evaluates a candidate subset of features, then modifies the subset and evaluates if the new subset is an improvement over the old.\n\n### Optimality criteria\n\nThe choice of optimality criteria is difficult as there are multiple objectives in a feature selection task. Many common criteria incorporate a measure of accuracy, penalised by the number of features selected. Examples include Akaike information criterion (AIC) and Mallows's *Cp*, which have a penalty of 2 for each added feature. AIC is based on information theory, and is effectively derived via the maximum entropy principle.\n\nOther criteria are Bayesian information criterion (BIC), which uses a penalty of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mrow><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow></msqrt></mrow></mstyle></mrow></math> for each added feature, minimum description length (MDL) which asymptotically uses <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mrow><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow></msqrt></mrow></mstyle></mrow></math>, Bonferroni / RIC which use <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mrow><mn>2</mn><mi>log</mi><mo>⁡</mo><mi>p</mi></mrow></msqrt></mrow></mstyle></mrow></math>, maximum dependency feature selection, and a variety of new criteria that are motivated by false discovery rate (FDR), which use something close to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mrow><mn>2</mn><mi>log</mi><mo>⁡</mo><mrow><mfrac><mrow><mi>p</mi></mrow><mrow><mi>q</mi></mrow></mfrac></mrow></mrow></msqrt></mrow></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Feature (machine learning)",
+  "Curse of dimensionality",
+  "Entropy (information theory)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Feature selection?",
+   "back": "In machine learning, feature selection is the process of selecting a subset of relevant features (variables, predictors) for use in model construction. Feature selection techniques are used for several reasons:\n\n- simplification of models to make them easier to interpret,\n- shorter training times,\n- to avoid the curse of dimensionality,\n- improve the compatibility of the data with a certain learning model class,\n- to encode inherent symmetries present in the input space."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Relief-Based Feature Selection: Introduction and Review",
+   "url": "https://arxiv.org/abs/1711.08421",
+   "summary": "Feature selection plays a critical role in biomedical data mining, driven by increasing feature dimensionality in target problems and growing interest in advanced but computationally expensive methodologies able to model complex associations. Specifically, there is a need for feature selection methods that are computationally efficient, yet sensitive to complex patterns of association, e.g. interactions, so that informative features are not mistakenly eliminated prior to downstream modeling. This paper focuses on Relief-based algorithms (RBAs), a unique family of filter-style feature selection algorithms that have gained appeal by striking an effective balance between these objectives while…",
+   "published": "2017-11-22",
+   "authors": [
+    "Ryan J. Urbanowicz",
+    "Melissa Meeker",
+    "William LaCava",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Feature Selection Tutorial with Python Examples",
+   "url": "https://arxiv.org/abs/2106.06437",
+   "summary": "In Machine Learning, feature selection entails selecting a subset of the available features in a dataset to use for model development. There are many motivations for feature selection, it may result in better models, it may provide insight into the data and it may deliver economies in data gathering or data processing. For these reasons feature selection has received a lot of attention in data analytics research. In this paper we provide an overview of the main methods and present practical examples with Python implementations. While the main focus is on supervised feature selection techniques, we also cover some feature transformation methods.",
+   "published": "2021-06-11",
+   "authors": [
+    "Padraig Cunningham",
+    "Bahavathy Kathirgamanathan",
+    "Sarah Jane Delany"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Survey on Feature Selection",
+   "url": "https://arxiv.org/abs/1510.02892",
+   "summary": "Feature selection plays an important role in the data mining process. It is needed to deal with the excessive number of features, which can become a computational burden on the learning algorithms. It is also necessary, even when computational resources are not scarce, since it improves the accuracy of the machine learning tasks, as we will see in the upcoming sections. In this review, we discuss the different feature selection approaches, and the relation between them and the various machine learning algorithms.",
+   "published": "2015-10-10",
+   "authors": [
+    "Tarek Amr Abdallah",
+    "Beatriz de La Iglesia"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Feature selection",
+   "url": "https://en.wikipedia.org/wiki/Feature_selection"
+  },
+  {
+   "title": "Relief-Based Feature Selection: Introduction and Review",
+   "url": "https://arxiv.org/abs/1711.08421"
+  },
+  {
+   "title": "Feature Selection Tutorial with Python Examples",
+   "url": "https://arxiv.org/abs/2106.06437"
+  },
+  {
+   "title": "Survey on Feature Selection",
+   "url": "https://arxiv.org/abs/1510.02892"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Feature selection\" (revision 1391415157), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Feature_selection",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

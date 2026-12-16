@@ -1,0 +1,95 @@
+{
+ "id": "agricultural-robot",
+ "title": "Agricultural robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T19:22:05+00:00",
+ "tldr": "An agricultural robot is a robot deployed for agricultural purposes. The main area of application of robots in agriculture today is at the harvesting stage.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Emerging applications of robots or drones in agriculture include weed control, planting seeds, harvesting, environmental monitoring and soil analysis. According to a 2025 study, the agricultural robot market is expected to reach US$170 billion by 2032.\n\n### General\n\nFruit picking robots, driverless tractor / sprayers, and sheep shearing robots are designed to replace human labor. In most cases, a lot of factors have to be considered (e.g., the size and color of the fruit to be picked) before the commencement of a tasks. Robots can be used for other horticultural tasks such as pruning, weeding, spraying, etc. In addition to the physical task, many robots may also have sensors that collect data which may later be used to monitor different aspects of the crop, such as its health, pest and disease control, etc.\n\nRobots can also be used in livestock applications (livestock robotics) such as automatic milking, washing and castrating.\n\n### Designs\n\nIn general, the mechanical design consists of an end effector, manipulator, and gripper. Several factors must be considered in the design of the manipulator, including the task, economic efficiency, and required motions. However, the designs of agricultural robots are as diverse as the purposes they serve. For example, the design of a robot that spreads herbicide has little in common with a robot that milks cows.\n\nEnd effector. An end effector in a robot is the device found at the end of the robotic arm, used for various agricultural operations. Several different kinds of end effectors have been developed. In an agricultural operation involving grapes in Japan, end effectors were developed for harvesting, berry-thinning, spraying, and bagging.",
+ "history": "The first development of robotics in agriculture can be dated as early as the 1920s, with research to incorporate automatic vehicle guidance into agriculture beginning to take shape. This research led to the advancements between the 1950s and 60s of autonomous agricultural vehicles. The concept was not perfect however, with the vehicles still needing a cable system to guide their path. Robots in agriculture continued to develop as technologies in other sectors began to develop as well. It was not until the 1980s, following the development of the computer, that machine vision guidance became possible.\n\nOther developments over the years included the harvesting of oranges using a robot both in France and the US.\n\nWhile robots have been incorporated in indoor industrial settings for decades, outdoor robots for the use of agriculture are considered more complex and difficult to develop.",
+ "researcher_talk": null,
+ "real_world": "Weed control / pest control / herbicide application. - Weed control using lasers (e.g. LaserWeeder by Carbon Robotics)\n- Luna robots by TRIC Robotics use ultraviolet-C light to damage the DNA of pests, and vacuum up insects\n- Precision agriculture robots applying low amounts of herbicides and fertilizers with precision while mapping plant locations\n- Blue River Technology has developed a farm implement for a tractor which only sprays plants that require spraying, reducing herbicide use by 90%\n- Lettuce Bot - Organic Weed Elimination and Thinning of Lettuce\n- The IBEX autonomous weed spraying robot for extreme terrain, under development\n- ecoRobotix has made a solar-powered weeding and spraying robot\n\nPicking / harvest.",
+ "connections": [
+  "Robot",
+  "Driverless tractor",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Agricultural robot?",
+   "back": "An agricultural robot is a robot deployed for agricultural purposes. The main area of application of robots in agriculture today is at the harvesting stage."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Autonomous Agriculture Robot for Smart Farming",
+   "url": "https://arxiv.org/abs/2208.01708",
+   "summary": "This project aims to develop and demonstrate a ground robot with intelligence capable of conducting semi-autonomous farm operations for different low-heights vegetable crops referred as Agriculture Application Robot(AAR). AAR is a lightweight, solar-electric powered robot that uses intelligent perception for conducting detection and classification of plants and their characteristics. The system also has a robotic arm for the autonomous weed cutting process. The robot can deliver fertilizer spraying, insecticide, herbicide, and other fluids to the targets such as crops, weeds, and other pests. Besides, it provides information for future research into higher-level tasks such as yield…",
+   "published": "2022-08-02",
+   "authors": [
+    "Vinay Ummadi",
+    "Aravind Gundlapalle",
+    "Althaf Shaik",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Ambient awareness for agricultural robotic vehicles",
+   "url": "https://arxiv.org/abs/2104.05270",
+   "summary": "In the last few years, robotic technology has been increasingly employed in agriculture to develop intelligent vehicles that can improve productivity and competitiveness. Accurate and robust environmental perception is a critical requirement to address unsolved issues including safe interaction with field workers and animals, obstacle detection in controlled traffic applications, crop row guidance, surveying for variable rate applications, and situation awareness, in general, towards increased process automation. Given the variety of conditions thatmay be encountered in the field, no single sensor exists that can guarantee reliable results in every scenario. The development of a…",
+   "published": "2021-04-12",
+   "authors": [
+    "Giulio Reina",
+    "Annalisa Milella",
+    "Raphael Rouveure",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Navigational Path-Planning For All-Terrain Autonomous Agricultural Robot",
+   "url": "https://arxiv.org/abs/2109.02015",
+   "summary": "The shortage of workforce and increasing cost of maintenance has forced many farm industrialists to shift towards automated and mechanized approaches. The key component for autonomous systems is the path planning techniques used. Coverage path planning (CPP) algorithm is used for navigating over farmlands to perform various agricultural operations such as seeding, ploughing, or spraying pesticides and fertilizers. This report paper compares novel algorithms for autonomous navigation of farmlands. For reduction of navigational constraints, a high-resolution grid map representation is taken into consideration specific to Indian environments. The free space is covered by distinguishing the…",
+   "published": "2021-09-05",
+   "authors": [
+    "Vedant Ghodke",
+    "Jyoti Madake"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Agricultural robot",
+   "url": "https://en.wikipedia.org/wiki/Agricultural_robot"
+  },
+  {
+   "title": "Autonomous Agriculture Robot for Smart Farming",
+   "url": "https://arxiv.org/abs/2208.01708"
+  },
+  {
+   "title": "Ambient awareness for agricultural robotic vehicles",
+   "url": "https://arxiv.org/abs/2104.05270"
+  },
+  {
+   "title": "Navigational Path-Planning For All-Terrain Autonomous Agricultural Robot",
+   "url": "https://arxiv.org/abs/2109.02015"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Agricultural robot\" (revision 1391262614), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Agricultural_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

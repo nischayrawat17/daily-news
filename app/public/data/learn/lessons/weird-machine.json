@@ -1,0 +1,94 @@
+{
+ "id": "weird-machine",
+ "title": "Weird machine",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-16T19:21:27+00:00",
+ "tldr": "In computer security, a weird machine is a computational artifact where additional code execution can happen outside the original specification of the program. It is closely related to the concept of weird instructions, which are the building blocks of an exploit based on crafted input data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The concept of weird machine is a theoretical framework to understand the existence of exploits for security vulnerabilities. Exploits exist empirically, but were not studied from a theoretical perspective prior to the emergence of the framework of weird machines.\n\n### Theory\n\nWeird machines emerge because of complexities in the computation model and externalities to the intended model of computation. For example, a weird machine may exist because an input format is Turing-complete, because of memory corruption vulnerabilities in the program, or because the hardware the program is running on can behave in ways that are not anticipated by the computation model.\n\nFrom a theoretical perspective, the emergence of weird machines becomes clear when one considers software as a way to *restrict* the number of reachable states and state transitions of a computer: The general-purpose CPU is, through software, specialized to simulate a finite-state machine (with potentially very large state space).\n\n### Mitigation\n\nTwo central categories of mitigation to the problems caused by weird machine functionality include input validation within the software and protecting against problems arising from the platform on which the program runs, such as memory errors. Input validation aims to limit the scope and forms of unexpected inputs e.g. through whitelists of allowed inputs, so that the software program itself would not end up in an unexpected state by interpreting the data internally. Equally importantly, secure programming practices such as protecting against buffer overflows make it less likely that input data becomes interpreted in unintended ways by lower layers, such as the hardware on which the program is executed.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "While expected, valid input activates the normal, intended functionality in a computer program, input that was unexpected by the program developer may activate unintended functionality. The weird machine consists of this unintended functionality that can be programmed with selected inputs in an exploit.\n\nIn a classical attack taking advantage of a stack buffer overflow, the input given to a vulnerable program is crafted and delivered so that it itself becomes executed as program code. However, if the data areas of the program memory have been protected so that they cannot be executed directly like this, the input may instead take the form of pointers into pieces of existing program code that then become executed in an unexpected order to generate the functionality of the exploit.",
+ "connections": [
+  "Computer programming",
+  "Computer program"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Weird machine?",
+   "back": "In computer security, a weird machine is a computational artifact where additional code execution can happen outside the original specification of the program. It is closely related to the concept of weird instructions, which are the building blocks of an exploit based on crafted input data."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Weird Machines as Insecure Compilation",
+   "url": "https://arxiv.org/abs/1911.00157",
+   "summary": "Weird machines---the computational models accessible by exploiting security vulnerabilities---arise from the difference between the model a programmer has in her head of how her program should run and the implementation that actually executes. Previous attempts to reason about or identify weird machines have viewed these models through the lens of formal computational structures such as state machines and Turing machines. But because programmers rarely think about programs in this way, it is difficult to effectively apply insights about weird machines to improve security. We present a new view of weird machines based on techniques from programming languages theory and secure compilation.…",
+   "published": "2019-11-01",
+   "authors": [
+    "Jennifer Paykin",
+    "Eric Mertens",
+    "Mark Tullsen",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Weird Machines in Transport Layer Security",
+   "url": "https://arxiv.org/abs/2608.13685",
+   "summary": "Weird machines are latent computational capabilities that emerge from the composition of architectural components. Prior work has studied this phenomenon extensively in software systems, including x86 instructions, ELF metadata, and page tables, and more recently in cyber-physical systems such as industrial control networks. This paper extends weird machine theory to a new domain: the Transport Layer Security (TLS) handshake and its two dominant implementations, OpenSSL and BoringSSL. We show that legitimate TLS primitives, including session cache entries, renegotiation logic, extension parsing, and certificate verification steps, compose into Turing-complete systems whose computation is…",
+   "published": "2026-08-13",
+   "authors": [
+    "Michael Collins",
+    "Jada Cumberland",
+    "Brianne Dunn",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Casting exploit analysis as a Weird Machine reconstruction problem",
+   "url": "https://arxiv.org/abs/2109.13100",
+   "summary": "Exploits constitute malware in the form of application inputs. They take advantage of security vulnerabilities inside programs in order to yield execution control to attackers. The root cause of successful exploitation lies in emergent functionality introduced when programs are compiled and loaded in memory for execution, called `Weird Machines' (WMs). Essentially WMs are unexpected virtual machines that execute attackers' bytecode, complicating malware analysis whenever the bytecode set is unknown. We take the direction that WM bytecode is best understood at the level of the process memory layout attained by exploit execution. Each step building towards this memory layout comprises an…",
+   "published": "2021-09-27",
+   "authors": [
+    "Robert Abela",
+    "Mark Vella"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Weird machine",
+   "url": "https://en.wikipedia.org/wiki/Weird_machine"
+  },
+  {
+   "title": "Weird Machines as Insecure Compilation",
+   "url": "https://arxiv.org/abs/1911.00157"
+  },
+  {
+   "title": "Weird Machines in Transport Layer Security",
+   "url": "https://arxiv.org/abs/2608.13685"
+  },
+  {
+   "title": "Casting exploit analysis as a Weird Machine reconstruction problem",
+   "url": "https://arxiv.org/abs/2109.13100"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Weird machine\" (revision 1387274766), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Weird_machine",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

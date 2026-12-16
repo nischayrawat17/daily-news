@@ -1,0 +1,74 @@
+{
+ "id": "electron-on-helium-qubit",
+ "title": "Electron-on-helium qubit",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T19:21:22+00:00",
+ "tldr": "An electron-on-helium qubit is a quantum bit for which the orthonormal basis states |0⟩ and |1⟩ are defined by quantized motional states or alternatively the spin states of an electron trapped above the surface of liquid helium. The electron-on-helium qubit was proposed as the basic element for building quantum computers with electrons on helium by Platzman and Dykman in 1999.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Proposed quantum computing schemes – Rydberg, spin and orbital states\n\nIn the Platzman and Dykman proposal, the ground and first excited Rydberg energy levels of electrons, trapped above electrodes submerged under the helium surface, were proposed as the qubit basis states. The intrinsic low temperature of the system allowed the straightforward preparation of the qubit in the ground state. Qubit operations were performed via the excitation of the Rydberg transition with resonant microwave fields at frequencies ~120 GHz. Qubit interactions were facilitated by the long-range Coulomb interaction between electrons. Qubit read-out was achieved by the selective ionisation of excited electrons from the helium surface. In 2000, Lea and co-authors proposed that the qubit read-out could be achieved using a single electron transistor (SET) device positioned beneath the helium.\n\n### Decoherence\n\nIn any quantum computer the decoherence of the qubit wavefunction, due to energy relaxation or dephasing effects, must be limited to a suitably low rate. For electron-on-helium qubits, deformations of the helium surface due to surface or bulk excitations (ripplons or phonons) modify the image charge potential and distort the electron wavefunction. Therefore, for Rydberg and orbital states, the primary source of decoherence is expected to be the emission of ripplons or phonons in the helium substrate. However, the decay rate due to these processes is expected to be slow (~100 μs) compared with the rate at which qubit operations can be performed (~10 ns).\n\n### Current developments\n\nThe first trapping and detection of single electrons on helium was demonstrated by Lea and co-workers in 2005, using a micrometer-scale helium-filled trap and a single electron transistor beneath the surface to count the electrons. This experiment also demonstrated the first coupling between an electron on helium and a superconducting quantum circuit. Subsequently, other experiments have demonstrated progress towards the coherent control of single electrons on helium.",
+ "history": "The electrostrictive binding of electrons to the surface of liquid helium was first demonstrated experimentally by Bruschi and co-workers in 1966. A theoretical treatment of the electron-helium interaction was developed by Cole and Cohen in 1969 and, independently, by Shikin in 1970. An electron close to the surface of liquid helium experiences an attractive force due to the formation of a weak (~0.01*e*) image charge in the dielectric liquid. However, the electron is prevented from entering the liquid by a high (~1 eV) barrier formed at the surface due to the hard-core repulsion of the electron by the helium atoms. As a result, the electron remains trapped outside the liquid. The energy of the electron in this potential well is quantised in a Hydrogen-like series with the modified Rydberg constant *R*He <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">≈</mo></mstyle></mrow></math> 10−4 *R*H.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Qubit",
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Quantum decoherence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Electron-on-helium qubit?",
+   "back": "An electron-on-helium qubit is a quantum bit for which the orthonormal basis states |0⟩ and |1⟩ are defined by quantized motional states or alternatively the spin states of an electron trapped above the surface of liquid helium. The electron-on-helium qubit was proposed as the basic element for building quantum computers with electrons on helium by Platzman and Dykman in 1999."
+  }
+ ],
+ "figure": {
+  "file": "Electron-on-helium_qubits.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Electron-on-helium_qubits.jpg/960px-Electron-on-helium_qubits.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Electron-on-helium_qubits.jpg",
+  "description": "The Rydberg (left), spin (centre) and orbital (right) degrees of freedom have been proposed as basis states for quantum computing.",
+  "author": "Prixz5nu",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Cryogenic resonant amplifier for electron-on-helium image charge readout",
+   "url": "https://arxiv.org/abs/2311.04437",
+   "summary": "An electron-on-helium qubit is a promising physical platform for quantum information technologies. Among all the \"blueprints\" for the qubit realization, a hybrid Rydberg-spin qubit seems to be a promising one towards quantum computing using electron spins. The main technological challenge on the way to such qubits is a detection of fA range image current induced by Rydberg transition of a single electron. To address this problem we aim to use a tank LC-circuit in conjunction with a high impedance and low power dissipation cryogenic amplifier. Here, we report our progress towards realization of a resonant image current detector with a home-made cryogenic amplifier based on FHX13LG HEMT. We…",
+   "published": "2023-11-08",
+   "authors": [
+    "Mikhail Belianchikov",
+    "Jakob A. Kraus",
+    "Denis Konstantinov"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Electron-on-helium qubit",
+   "url": "https://en.wikipedia.org/wiki/Electron-on-helium_qubit"
+  },
+  {
+   "title": "Wikimedia Commons: Electron-on-helium_qubits.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Electron-on-helium_qubits.jpg"
+  },
+  {
+   "title": "Cryogenic resonant amplifier for electron-on-helium image charge readout",
+   "url": "https://arxiv.org/abs/2311.04437"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Electron-on-helium qubit\" (revision 1391390832), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Electron-on-helium_qubit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

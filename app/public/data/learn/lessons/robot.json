@@ -1,0 +1,110 @@
+{
+ "id": "robot",
+ "title": "Robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T19:21:03+00:00",
+ "tldr": "A robot is a machine, especially one programmable via a computer, capable of automatically carrying out a complex series of actions. A robot can be guided by an external or internal control device.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Robots may be humanoid, but most are task-performing machines prioritizing functionality over aesthetics. Robots can be autonomous or semi-autonomous and range from humanoids such as Honda's *Advanced Step in Innovative Mobility* (ASIMO) and TOSY's *TOSY Ping Pong Playing Robot* (TOPIO) to industrial robots, medical operating robots, patient assist robots, dog therapy robots, collectively programmed *swarm* robots, UAV drones such as General Atomics MQ-1 Predator, and even microscopic nanorobots. By mimicking a lifelike appearance or automating movements, a robot may convey a sense of intelligence or thought of its own. Autonomous things are expected to proliferate in the future, with home robotics and the autonomous car as some of the main drivers. The branch of technology that deals with the design, construction, operation, and application of robots, as well as computer systems for their control, sensory feedback, and information processing is robotics.\n\n### Etymology\n\nThe term *robot* came from the Czech language in 1923. The word was coined by Czech author Karel Capek, first used in his play *R.U.R.* (translated as *Rossum's Universal Robots*). The term comes from the Czech word *robotník* ('forced worker'), from *robota* 'forced labor, compulsory service, drudgery,' from *robotiti* 'to work, drudge', from an Old Czech source akin to Old Church Slavonic *rabota* (работа) 'servitude,' from *rabu* 'slave'. From Old Slavic orbu-*, from PIE orbh-* 'pass from one status to another'.\n\n### Summary\n\nThere is no consensus on which machines qualify as robots but there is general agreement among experts, and the public, that robots tend to possess some or all of the following abilities and functions: accept electronic programming, process data or physical perceptions electronically, operate autonomously to some degree, move around, operate physical parts of itself or physical processes, sense and manipulate their environment, and exhibit intelligent behavior, especially behavior which mimics humans or other animals.\n\nThe word *robot* can refer to both physical robots and virtual software agents, but the latter are usually referred to as bots. Related to the concept of a *robot* is the field of synthetic biology, which studies entities whose nature is more comparable to living things than to machines.\n\n### Future development and trends\n\nVarious techniques have emerged to develop the science of robotics and robots. One method is evolutionary robotics, in which a number of differing robots are submitted to tests. Those which perform best are used as a model to create a subsequent \"generation\" of robots. Another method is developmental robotics, which tracks changes and development within a single robot in the areas of problem-solving and other functions. Another new type of robot is just recently introduced which acts both as a smartphone and robot and is named RoboHon.\n\nAs robots become more advanced, eventually there may be a standard computer operating system designed mainly for robots.",
+ "history": "Early beginnings. Many ancient cultures described artificial people in their writings. Examples from Greek mythology include Galatea (the mythical statue carved by Pygmalion that came to life), Talos (a man of bronze who guarded Crete from pirates), and the mechanical servants built by the Greek god Hephaestus.\n\nGiants made of stone or clay are found in Jewish and Norse mythology.\n\nGreek engineers. During classical antiquity, Greek engineers contributed many innovations. For example, in the 4th century BCE, Archytas described a steam-operated mechanical bird he called \"The Pigeon\", while Ctesibius improved the *clepsydra* and produced the first *hydraulus* several decades later.\n\nPhilo of Byzantium described a washstand automaton.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Cognitive robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robot?",
+   "back": "A robot is a machine, especially one programmable via a computer, capable of automatically carrying out a complex series of actions. A robot can be guided by an external or internal control device."
+  }
+ ],
+ "figure": {
+  "file": "HONDA_ASIMO.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/05/HONDA_ASIMO.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg",
+  "description": "Taken at Expo 2005, in Japan. ASIMO (アシモ) is a humanoid robot created by Honda. Standing at 130 centimeters and weighing 54 kilograms, the robot resembles a small astronaut wearing a backpack and can walk on two feet in a manner resembling human locomotion at up to 6 km/h. ASIMO was created at…",
+  "author": "Gnsin",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "SE(3)-Equivariant Robot Learning and Control: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2503.09829",
+   "summary": "Recent advances in deep learning and Transformers have driven major breakthroughs in robotics by employing techniques such as imitation learning, reinforcement learning, and LLM-based multimodal perception and decision-making. However, conventional deep learning and Transformer models often struggle to process data with inherent symmetries and invariances, typically relying on large datasets or extensive data augmentation. Equivariant neural networks overcome these limitations by explicitly integrating symmetry and invariance into their architectures, leading to improved efficiency and generalization. This tutorial survey reviews a wide range of equivariant deep learning and control methods…",
+   "published": "2025-03-12",
+   "authors": [
+    "Joohwan Seo",
+    "Soochul Yoo",
+    "Junwoo Chang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial",
+   "url": "https://arxiv.org/abs/2609.13295",
+   "summary": "Diffusion learning leverages the statistical mechanism of diffusion processes for learning, reasoning, and inferring complex distributions from data. Recent advances in diffusion learning have been transformative, with robot learning emerging as a key opportunity area, with applications spanning perception, control, and decision-making. At the same time, the statistical mechanism of diffusion processes can be controlled to shape the temporal evolution of the state distribution underlying robot trajectories, inducing ergodic behavior in robotic systems. The frameworks of controlled diffusion and ergodic control were developed around the same time as diffusion learning, and their theories and…",
+   "published": "2026-09-09",
+   "authors": [
+    "Max Muchen Sun",
+    "Cem Bilaloglu",
+    "Ananya Rao",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Dynamic Movement Primitives in Robotics: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2102.03861",
+   "summary": "Biological systems, including human beings, have the innate ability to perform complex tasks in versatile and agile manner. Researchers in sensorimotor control have tried to understand and formally define this innate property. The idea, supported by several experimental findings, that biological systems are able to combine and adapt basic units of motion into complex tasks finally lead to the formulation of the motor primitives theory. In this respect, Dynamic Movement Primitives (DMPs) represent an elegant mathematical formulation of the motor primitives as stable dynamical systems, and are well suited to generate motor commands for artificial systems like robots. In the last decades, DMPs…",
+   "published": "2021-02-07",
+   "authors": [
+    "Matteo Saveriano",
+    "Fares J. Abu-Dakka",
+    "Aljaz Kramberger",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robot",
+   "url": "https://en.wikipedia.org/wiki/Robot"
+  },
+  {
+   "title": "Wikimedia Commons: HONDA_ASIMO.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg"
+  },
+  {
+   "title": "SE(3)-Equivariant Robot Learning and Control: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2503.09829"
+  },
+  {
+   "title": "Ergodic Control and Controlled Diffusion for Robot Learning: Review and Tutorial",
+   "url": "https://arxiv.org/abs/2609.13295"
+  },
+  {
+   "title": "Dynamic Movement Primitives in Robotics: A Tutorial Survey",
+   "url": "https://arxiv.org/abs/2102.03861"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robot\" (revision 1391274129), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

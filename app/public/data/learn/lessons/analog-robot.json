@@ -1,0 +1,92 @@
+{
+ "id": "analog-robot",
+ "title": "Analog robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T19:22:24+00:00",
+ "tldr": "An analog robot is a type of robot which uses analog circuitry to go toward a simple goal such as finding more light or responding to sound. The first real analog robot was invented in the 1940s by William Grey Walter.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The name of these robots were Elmer and Elsie (ELectroMEchanical Robot, Light-Sensitive). The original circuitry was developed using two vacuum tubes and a photocell to search and follow a light. Recently a kind of analog robots was developed by Mark Tilden. Some modern analog robots are BEAM robots. Braitenberg Vehicles (described by Valentino Braitenberg) also are frequently analog, consisting of the output of sensors connected to motors without any form of signal processing.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "BEAM robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Analog robot?",
+   "back": "An analog robot is a type of robot which uses analog circuitry to go toward a simple goal such as finding more light or responding to sound. The first real analog robot was invented in the 1940s by William Grey Walter."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Demonstration of Space Robot Teleoperation over a Lossy and Delayed Network using ATMOS",
+   "url": "https://arxiv.org/abs/2608.14031",
+   "summary": "We present a demonstration showcasing the Autonomy Testbed for Multi-purpose Orbiting Systems (ATMOS), a planar spacecraft-analog robot designed for hardware-in-the-loop evaluation of guidance and control strategies in microgravity-like conditions. Using ATMOS as the physical test platform, we investigate the design, analysis, and performance evaluation of control architectures for remotely operated spacecraft under round-trip communication delays. In this work, we develop and experimentally validate a control strategy that combines state prediction and trajectory tracking control to perform a docking maneuver, accounting for time-varying random communication latency between ground…",
+   "published": "2026-08-14",
+   "authors": [
+    "Inkyu Jang",
+    "Gregorio Marchesini",
+    "Nicola De Carli",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Clarke Transform and Encoder-Decoder Architecture for Arbitrary Joints Locations in Displacement-Actuated Continuum Robots",
+   "url": "https://arxiv.org/abs/2412.16401",
+   "summary": "In this paper, we consider an arbitrary number of joints and their arbitrary joint locations along the center line of a displacement-actuated continuum robot. To achieve this, we revisit the derivation of the Clarke transform leading to a formulation capable of considering arbitrary joint locations. The proposed modified Clarke transform opens new opportunities in mechanical design and algorithmic approaches beyond the current limiting dependency on symmetric arranged joint locations. By presenting an encoder-decoder architecture based on the Clarke transform, joint values between different robot designs can be transformed enabling the use of an analogous robot design and direct knowledge…",
+   "published": "2024-12-20",
+   "authors": [
+    "Reinhard M. Grassmann",
+    "Jessica Burgner-Kahrs"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SPOT: Point Cloud Based Stereo Visual Place Recognition for Similar and Opposing Viewpoints",
+   "url": "https://arxiv.org/abs/2404.12339",
+   "summary": "Recognizing places from an opposing viewpoint during a return trip is a common experience for human drivers. However, the analogous robotics capability, visual place recognition (VPR) with limited field of view cameras under 180 degree rotations, has proven to be challenging to achieve. To address this problem, this paper presents Same Place Opposing Trajectory (SPOT), a technique for opposing viewpoint VPR that relies exclusively on structure estimated through stereo visual odometry (VO). The method extends recent advances in lidar descriptors and utilizes a novel double (similar and opposing) distance matrix sequence matching method. We evaluate SPOT on a publicly available dataset with…",
+   "published": "2024-04-18",
+   "authors": [
+    "Spencer Carmichael",
+    "Rahul Agrawal",
+    "Ram Vasudevan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Analog robot",
+   "url": "https://en.wikipedia.org/wiki/Analog_robot"
+  },
+  {
+   "title": "Demonstration of Space Robot Teleoperation over a Lossy and Delayed Network using ATMOS",
+   "url": "https://arxiv.org/abs/2608.14031"
+  },
+  {
+   "title": "Clarke Transform and Encoder-Decoder Architecture for Arbitrary Joints Locations in Displacement-Actuated Continuum Robots",
+   "url": "https://arxiv.org/abs/2412.16401"
+  },
+  {
+   "title": "SPOT: Point Cloud Based Stereo Visual Place Recognition for Similar and Opposing Viewpoints",
+   "url": "https://arxiv.org/abs/2404.12339"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Analog robot\" (revision 1168852483), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Analog_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "condensation-algorithm",
+ "title": "Condensation algorithm",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-16T19:22:13+00:00",
+ "tldr": "The condensation algorithm (Conditional Density Propagation) is a computer vision algorithm. The principal application is to detect and track the contour of objects moving in a cluttered environment.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Object tracking is one of the more basic and difficult aspects of computer vision and is generally a prerequisite to object recognition. Being able to identify which pixels in an image make up the contour of an object is a non-trivial problem. Condensation is a probabilistic algorithm that attempts to solve this problem. The algorithm itself is described in detail by Isard and Blake in a publication in the *International Journal of Computer Vision* in 1998. One of the most interesting facets of the algorithm is that it does not compute on every pixel of the image. Rather, pixels to process are chosen at random, and only a subset of the pixels end up being processed. Multiple hypotheses about what is moving are supported naturally by the probabilistic nature of the approach. The evaluation functions come largely from previous work in the area and include many standard statistical approaches. The original part of this work is the application of particle filter estimation techniques.\n\n### Algorithm overview\n\nThe condensation algorithm seeks to solve the problem of estimating the conformation of an object described by a vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msub><mi>𝐱</mi><mrow><mi>𝐭</mi></mrow></msub></mrow></mstyle></mrow></math> at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, given observations <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><msub><mi>𝐳</mi><mrow><mn>𝟏</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>𝐳</mi><mrow><mi>𝐭</mi></mrow></msub></mrow></mrow></mstyle></mrow></math> of the detected features in the images up to and including the current time. The algorithm outputs an estimate to the state conditional probability density <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><msub><mi>𝐱</mi><mrow><mi>𝐭</mi></mrow></msub></mrow><mo stretchy=\"false\">|</mo><mrow><mrow><msub><mi>𝐳</mi><mrow><mn>𝟏</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>𝐳</mi><mrow><mi>𝐭</mi></mrow></msub></mrow></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> by applying a nonlinear filter based on factored sampling and can be thought of as a development of a Monte-Carlo method. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><msub><mi>𝐱</mi><mrow><mi>𝐭</mi></mrow></msub></mrow><mo stretchy=\"false\">|</mo><mrow><mrow><msub><mi>𝐳</mi><mrow><mn>𝟏</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>𝐳</mi><mrow><mi>𝐭</mi></mrow></msub></mrow></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a representation of the probability of possible conformations for the objects based on previous conformations and measurements. The condensation algorithm is a generative model since it models the joint distribution of the object and the observer.\n\n### Implementation considerations\n\nSince object-tracking can be a real-time objective, consideration of algorithm efficiency becomes important. The condensation algorithm is relatively simple when compared to the computational intensity of the Ricatti equation required for Kalman filtering. The parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math>, which determines the number of samples in the sample set, will clearly hold a trade-off in efficiency versus performance.\n\nOne way to increase efficiency of the algorithm is by selecting a low degree of freedom model for representing the shape of the object. The model used by Isard 1998 is a linear parameterization of B-splines in which the splines are limited to certain configurations.\n\n### Resources\n\nAn implementation of the condensation algorithm in C can be found on Michael Isard's website.\n\nAn implementation in MATLAB can be found on the Mathworks File Exchange.\n\nAn example of implementation using the OpenCV library can be found on the OpenCV forums.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The algorithm can be used for vision-based robot localization of mobile robots. Instead of tracking the position of an object in the scene, however, the position of the camera platform is tracked. This allows the camera platform to be globally localized given a visual map of the environment.\n\nExtensions of the condensation algorithm have also been used to recognize human gestures in image sequences. This application of the condensation algorithm impacts the range of human–computer interactions possible. It has been used to recognize simple gestures of a user at a whiteboard to control actions such as selecting regions of the boards to print or save them. Other extensions have also been used for tracking multiple cars in the same scene.\n\nThe condensation algorithm has also been used for face recognition in a video sequence.",
+ "connections": [
+  "Computer vision",
+  "Gesture recognition",
+  "Particle filter",
+  "Monte Carlo method",
+  "Generative model"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Condensation algorithm?",
+   "back": "The condensation algorithm (Conditional Density Propagation) is a computer vision algorithm. The principal application is to detect and track the contour of objects moving in a cluttered environment."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "PixOOD: Pixel-Level Out-of-Distribution Detection",
+   "url": "https://arxiv.org/abs/2405.19882",
+   "summary": "We propose a dense image prediction out-of-distribution detection algorithm, called PixOOD, which does not require training on samples of anomalous data and is not designed for a specific application which avoids traditional training biases. In order to model the complex intra-class variability of the in-distribution data at the pixel level, we propose an online data condensation algorithm which is more robust than standard K-means and is easily trainable through SGD. We evaluate PixOOD on a wide range of problems. It achieved state-of-the-art results on four out of seven datasets, while being competitive on the rest. The source code is available at https://github.com/vojirt/PixOOD.",
+   "published": "2024-05-30",
+   "authors": [
+    "Tomáš Vojíř",
+    "Jan Šochman",
+    "Jiří Matas"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Efficient Dataset Distillation Using Random Feature Approximation",
+   "url": "https://arxiv.org/abs/2210.12067",
+   "summary": "Dataset distillation compresses large datasets into smaller synthetic coresets which retain performance with the aim of reducing the storage and computational burden of processing the entire dataset. Today's best-performing algorithm, \\textit{Kernel Inducing Points} (KIP), which makes use of the correspondence between infinite-width neural networks and kernel-ridge regression, is prohibitively slow due to the exact computation of the neural tangent kernel matrix, scaling $O(|S|^2)$, with $|S|$ being the coreset size. To improve this, we propose a novel algorithm that uses a random feature approximation (RFA) of the Neural Network Gaussian Process (NNGP) kernel, which reduces the kernel…",
+   "published": "2022-10-21",
+   "authors": [
+    "Noel Loo",
+    "Ramin Hasani",
+    "Alexander Amini",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bonsai: Gradient-free Graph Condensation for Node Classification",
+   "url": "https://arxiv.org/abs/2410.17579",
+   "summary": "Graph condensation has emerged as a promising avenue to enable scalable training of GNNs by compressing the training dataset while preserving essential graph characteristics. Our study uncovers significant shortcomings in current graph condensation techniques. First, the majority of the algorithms paradoxically require training on the full dataset to perform condensation. Second, due to their gradient-emulating approach, these methods require fresh condensation for any change in hyperparameters or GNN architecture, limiting their flexibility and reusability. Finally, they fail to achieve substantial size reduction due to synthesizing fully-connected, edge-weighted graphs. To address these…",
+   "published": "2024-10-23",
+   "authors": [
+    "Mridul Gupta",
+    "Samyak Jain",
+    "Vansh Ramani",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Condensation algorithm",
+   "url": "https://en.wikipedia.org/wiki/Condensation_algorithm"
+  },
+  {
+   "title": "PixOOD: Pixel-Level Out-of-Distribution Detection",
+   "url": "https://arxiv.org/abs/2405.19882"
+  },
+  {
+   "title": "Efficient Dataset Distillation Using Random Feature Approximation",
+   "url": "https://arxiv.org/abs/2210.12067"
+  },
+  {
+   "title": "Bonsai: Gradient-free Graph Condensation for Node Classification",
+   "url": "https://arxiv.org/abs/2410.17579"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Condensation algorithm\" (revision 1374065241), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Condensation_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
