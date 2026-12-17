@@ -1,0 +1,92 @@
+{
+ "id": "facial-age-estimation",
+ "title": "Facial age estimation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T21:53:21+00:00",
+ "tldr": "Facial age estimation is the use of artificial intelligence to estimate the age of a person based on their facial features. Computer vision techniques are used to analyse the facial features in the images of millions of people whose age is known and then deep learning is used to create an algorithm that tries to predict the age of an unknown person.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The key use of the technology is to prevent access to age-restricted goods and services. Examples include restricting children from accessing internet pornography, checking that they meet a mandatory minimum age when registering for an account on social media, or preventing adults from accessing websites, online chat or games designed only for use by children. The technology is distinct from facial recognition systems as the software does not attempt to uniquely identify the individual. Researchers have applied neural networks for age estimation since at least 2010.\n\n### Evaluation\n\nAn ongoing study by the National Institute of Standards and Technology (NIST) entitled 'Face Analysis Technology Evaluation' seeks to establish the technical performance of prototype age estimation algorithms submitted by academic teams and software vendors including Brno University of Technology, Czech Technical University in Prague, IDEMIA, Jumio, Nominder, Rank One Computing and Yoti.\n\n### Public sector use\n\nThe UK government has explored using facial age estimation at the UK border as an alternative to bone X-rays and MRI scans when determining child status of asylum seekers.\n\n### Commercial use\n\nCommercial users of facial age estimation include Instagram and OnlyFans. In January 2025, John Lewis &amp; Partners announced that had started using the technology to check the age of people shopping for knives on its website, to comply with UK legislation to limit knife crime.\n\nIn the UK, several supermarket chains have taken part in Home Office trials of the technology to automate the checking of a customer's age when buying age-restricted goods such as alcohol. UK legislation introduced in January 2025 mandates robust forms of age verification hosting adult content viewable in the UK by July 2025. Allowable methods include facial age estimation.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Computer vision",
+  "Deep learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Facial age estimation?",
+   "back": "Facial age estimation is the use of artificial intelligence to estimate the age of a person based on their facial features. Computer vision techniques are used to analyse the facial features in the images of millions of people whose age is known and then deep learning is used to create an algorithm that tries to predict the age of an unknown person."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Facial Age Estimation using Convolutional Neural Networks",
+   "url": "https://arxiv.org/abs/2105.06746",
+   "summary": "This paper is a part of a student project in Machine Learning at the Norwegian University of Science and Technology. In this paper, a deep convolutional neural network with five convolutional layers and three fully-connected layers is presented to estimate the ages of individuals based on images. The model is in its entirety trained from scratch, where a combination of three different datasets is used as training data. These datasets are the APPA dataset, UTK dataset, and the IMDB dataset. The images were preprocessed using a proprietary face-recognition software. Our model is evaluated on both a held-out test set, and on the Adience benchmark. On the test set, our model achieves a…",
+   "published": "2021-05-14",
+   "authors": [
+    "Adrian Kjærran",
+    "Christian Bakke Vennerød",
+    "Erling Stray Bugge"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Facial age estimation by deep residual decision making",
+   "url": "https://arxiv.org/abs/1908.10737",
+   "summary": "Residual representation learning simplifies the optimization problem of learning complex functions and has been widely used by traditional convolutional neural networks. However, it has not been applied to deep neural decision forest (NDF). In this paper we incorporate residual learning into NDF and the resulting model achieves state-of-the-art level accuracy on three public age estimation benchmarks while requiring less memory and computation. We further employ gradient-based technique to visualize the decision-making process of NDF and understand how it is influenced by facial image inputs. The code and pre-trained models will be available at…",
+   "published": "2019-08-28",
+   "authors": [
+    "Shichao Li",
+    "Kwang-Ting Cheng"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "MobileAgeNet: Lightweight Facial Age Estimation for Mobile Deployment",
+   "url": "https://arxiv.org/abs/2604.17007",
+   "summary": "Mobile deployment of facial age estimation requires models that balance predictive accuracy with low latency and compact size. In this work, we present MobileAgeNet, a lightweight age-regression framework that achieves an MAE of 4.65 years on the UTKFace held-out test set while maintaining efficient on-device inference with an average latency of 14.4 ms measured using the AI Benchmark application. The model is built on a pretrained MobileNetV3-Large backbone combined with a compact regression head, enabling real-time prediction on mobile devices. The training and evaluation pipeline is integrated into the NN LEMUR Dataset framework, supporting reproducible experimentation, structured…",
+   "published": "2026-04-18",
+   "authors": [
+    "Arun Kumar",
+    "Aswathy Baiju",
+    "Radu Timofte",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Facial age estimation",
+   "url": "https://en.wikipedia.org/wiki/Facial_age_estimation"
+  },
+  {
+   "title": "Facial Age Estimation using Convolutional Neural Networks",
+   "url": "https://arxiv.org/abs/2105.06746"
+  },
+  {
+   "title": "Facial age estimation by deep residual decision making",
+   "url": "https://arxiv.org/abs/1908.10737"
+  },
+  {
+   "title": "MobileAgeNet: Lightweight Facial Age Estimation for Mobile Deployment",
+   "url": "https://arxiv.org/abs/2604.17007"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Facial age estimation\" (revision 1360231848), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Facial_age_estimation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

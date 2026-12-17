@@ -1,0 +1,89 @@
+{
+ "id": "hidden-subgroup-problem",
+ "title": "Hidden subgroup problem",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T21:53:00+00:00",
+ "tldr": "The hidden subgroup problem (HSP) is a topic of research in mathematics and theoretical computer science. It is a generalization of problems including factoring, discrete logarithm, graph isomorphism, and the shortest vector problem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This makes it especially important in the theory of quantum computing because Shor's algorithms for factoring and finding discrete logarithms in quantum computing are instances of the hidden subgroup problem for finite abelian groups, while the other problems correspond to finite groups that are not abelian.\n\n### Problem statement\n\nGiven a group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>, a subgroup <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">≤</mo><mi>G</mi></mstyle></mrow></math>, and a set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>, we say a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mi>G</mi><mo stretchy=\"false\">→</mo><mi>X</mi></mstyle></mrow></math> hides the subgroup <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math> if for all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>g</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>g</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">∈</mo><mi>G</mi><mo>,</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>g</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mi>g</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> if and only if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>g</mi><mrow><mn>1</mn></mrow></msub><mi>H</mi><mo stretchy=\"false\">=</mo><msub><mi>g</mi><mrow><mn>2</mn></mrow></msub><mi>H</mi></mstyle></mrow></math>. Equivalently, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is constant on each coset of *H*, while it is different between the different cosets of *H*.\n\nHidden subgroup problem: Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> be a group, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> a finite set, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mi>G</mi><mo stretchy=\"false\">→</mo><mi>X</mi></mstyle></mrow></math> a function that hides a subgroup <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">≤</mo><mi>G</mi></mstyle></mrow></math>. The function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is given via an oracle, which uses <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>log</mi><mo>⁡</mo><mo stretchy=\"false\">|</mo><mi>G</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mi>log</mi><mo>⁡</mo><mo stretchy=\"false\">|</mo><mi>X</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> bits. Using information gained from evaluations of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> via its oracle, determine a generating set for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math>.\n\nA special case is when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> is a group and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is a group homomorphism in which case <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math> corresponds to the kernel of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>.\n\n### Motivation\n\nThe hidden subgroup problem is especially important in the theory of quantum computing for the following reasons.\n\n- Shor's algorithm for factoring and for finding discrete logarithms (as well as several of its extensions) relies on the ability of quantum computers to solve the HSP for finite abelian groups.\n- The existence of efficient quantum algorithms for HSPs for certain non-abelian groups would imply efficient quantum algorithms for two major problems: the graph isomorphism problem and certain shortest vector problems (SVPs) in lattices. More precisely, an efficient quantum algorithm for the HSP for the symmetric group would give a quantum algorithm for the graph isomorphism. An efficient quantum algorithm for the HSP for the dihedral group would give a quantum algorithm for the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">poly</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> unique SVP.\n\n### Quantum algorithms\n\nThere is an efficient quantum algorithm for solving HSP over finite abelian groups in time polynomial in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>log</mi><mo>⁡</mo><mo stretchy=\"false\">|</mo><mi>G</mi><mo stretchy=\"false\">|</mo></mstyle></mrow></math>. For arbitrary groups, it is known that the hidden subgroup problem is solvable using a polynomial number of evaluations of the oracle. However, the circuits that implement this may be exponential in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>log</mi><mo>⁡</mo><mo stretchy=\"false\">|</mo><mi>G</mi><mo stretchy=\"false\">|</mo></mstyle></mrow></math>, making the algorithm not efficient overall; efficient algorithms must be polynomial in the number of oracle evaluations and running time. The existence of such an algorithm for arbitrary groups is open. Quantum polynomial time algorithms exist for certain subclasses of groups, such as semi-direct products of some abelian groups.\n\nAlgorithm for abelian groups. The algorithm for abelian groups uses representations, i.e. homomorphisms from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mrow><mi mathvariant=\"normal\">G</mi><mi mathvariant=\"normal\">L</mi></mrow></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>ℂ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the general linear group over the complex numbers.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Theoretical computer science",
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Shor's algorithm",
+  "BHT algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hidden subgroup problem?",
+   "back": "The hidden subgroup problem (HSP) is a topic of research in mathematics and theoretical computer science. It is a generalization of problems including factoring, discrete logarithm, graph isomorphism, and the shortest vector problem."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Hidden Subgroup Problem - Review and Open Problems",
+   "url": "https://arxiv.org/abs/quant-ph/0411037v1",
+   "summary": "An overview of quantum computing and in particular the Hidden Subgroup Problem are presented from a mathematical viewpoint. Detailed proofs are supplied for many important results from the literature, and notation is unified, making it easier to absorb the background necessary to begin research on the Hidden Subgroup Problem. Proofs are provided which give very concrete algorithms and bounds for the finite abelian case with little outside references, and future directions are provided for the nonabelian case. This summary is current as of October 2004.",
+   "published": "2004-11-04",
+   "authors": [
+    "Chris Lomont"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The Hidden Subgroup Problem",
+   "url": "https://arxiv.org/abs/1008.0010",
+   "summary": "We give an overview of the Hidden Subgroup Problem (HSP) as of July 2010, including new results discovered since the survey of arXiv:quant-ph/0411037v1. We recall how the problem provides a framework for efficient quantum algorithms and present the standard methods based on coset sampling. We study the Dihedral and Symmetric HSPs and how they relate to hard problems on lattices and graphs. Finally, we conclude with the known solutions and techniques, describe connections with efficient algorithms as well as miscellaneous variants of HSP. We also bring various contributions to the topic. We show that in theory, we can solve HSP over a given group inductively: the base case is solving HSP…",
+   "published": "2010-07-30",
+   "authors": [
+    "Frédéric Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The dihedral hidden subgroup problem",
+   "url": "https://arxiv.org/abs/2106.09907",
+   "summary": "We give an exposition of the hidden subgroup problem for dihedral groups from the point of view of the standard hidden subgroup quantum algorithm for finite groups. In particular, we recall the obstructions for strong Fourier sampling to succeed, but at the same time, show how the standard algorithm can be modified to establish polynomial quantum query complexity. Finally, we explain a new connection between the dihedral coset problem and cloning of quantum states.",
+   "published": "2021-06-18",
+   "authors": [
+    "Imin Chen",
+    "David Sun"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hidden subgroup problem",
+   "url": "https://en.wikipedia.org/wiki/Hidden_subgroup_problem"
+  },
+  {
+   "title": "The Hidden Subgroup Problem - Review and Open Problems",
+   "url": "https://arxiv.org/abs/quant-ph/0411037v1"
+  },
+  {
+   "title": "The Hidden Subgroup Problem",
+   "url": "https://arxiv.org/abs/1008.0010"
+  },
+  {
+   "title": "The dihedral hidden subgroup problem",
+   "url": "https://arxiv.org/abs/2106.09907"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hidden subgroup problem\" (revision 1370171150), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hidden_subgroup_problem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

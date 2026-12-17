@@ -1,0 +1,96 @@
+{
+ "id": "adaptable-robotics",
+ "title": "Adaptable robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T21:54:00+00:00",
+ "tldr": "Adaptable Robotics refers to a field of robotics with a focus on creating robotic systems capable of adjusting their hardware and software components to perform a wide range of tasks while adapting to varying environments. The 1960s introduced robotics into the industrial field.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Since then, the need to make robots with new forms of actuation, adaptability, sensing and perception, and even the ability to learn stemmed the field of adaptable robotics. Significant developments such as the PUMA robot, manipulation research, soft robotics, swarm robotics, AI, cobots, bio-inspired approaches, and more ongoing research have advanced the adaptable robotics field tremendously. Adaptable robots are usually associated with their development kit, typically used to create autonomous mobile robots. In some cases, an adaptable kit will still be functional even when certain components break. Adaptable robotics systems successfully adapt to their environment using techniques such as modular design, machine learning, and sensor feedback.\n\n### Fundamental concepts\n\nAn adaptable robot typically has attributes that distinguish it from robots that perform their task regardless of external factors. Four concepts that adaptable robots utilize to make this distinction are adaptability, sensing and perception, learning and intelligence, and actuation.\n\nAdaptability. A robot can be defined as adaptive when it has capabilities such as intrinsic safety and performance without compromise, the ability to learn, and the capacity to perform tasks traditional robots are not capable of. These capabilities can be achieved through force control technology, hierarchical intelligence, and other innovative approaches. John Adler’s invention in 1994, the cyberknife, is a robotic surgery system that is capable of using ultra-fine precision in medical procedures which demonstrates such adaptations.\n\n### Software\n\nThe kits come with an open software platform tailored to a range of common robotic functions. The kits also come with common robotics hardware that connects easily with the software (infrared sensors, motors, microphone and video camera), which add to the capabilities of the robot.\n\nThe process of modifying a robot to achieve varying capabilities such as collaboration could merely include the selection of a module, the exchange of modules, robotic instruction via software, and execution.\n\n### Types\n\nSoft Robots. Robotics with soft grippers is an emerging field in the adaptable robotic scene which is based on the Venus flytrap. Two soft robotic surfaces provide enveloping and pinching grasp modules. This technology is tested in a variety of environments to determine the effects of diverse objects, errors of object position, and soft robotic surface installation on grasping capacity. Untethered actuation is achievable, especially in soft robots with liquid crystal polymers, a category of stimuli-responsive materials with two way shape memory effect. This can allow the liquid crystal polymers to generate mechanical energy by changing shape in response to external stimuli, hence untethered actuation.\n\nModular Robots. Robots designed for the outdoors that adapt to changing landscapes and obstacles.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Adaptable robotics possess capabilities that have made them applicable to many fields including, but not limited to, the medical, industrial, and experimental fields.\n\nLearning from demonstration is a strategy for transferring human motion skills to robots. The primary goal is to identify significant movement primitives, significant movements humans make, from demonstration and remake these motions to adapt the robot to that motion. There have been a few issues with robots being unable to adapt skills learned by learning from demonstration to new environments (a change from the scenario in which the robot was given initial demonstrations).",
+ "connections": [
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics",
+  "Educational robotics",
+  "Evolutionary robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Adaptable robotics?",
+   "back": "Adaptable Robotics refers to a field of robotics with a focus on creating robotic systems capable of adjusting their hardware and software components to perform a wide range of tasks while adapting to varying environments. The 1960s introduced robotics into the industrial field."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "TARC: Time-Adaptive Robotic Control",
+   "url": "https://arxiv.org/abs/2510.23176",
+   "summary": "Most robotic systems rely on fixed-frequency discrete-time controllers, creating a trade-off between the efficiency of low-frequency control and the responsiveness of high-frequency feedback. As a result, systems typically default to high control rates for robustness, at the cost of wasted inference and unnecessary actuation. Addressing this, we introduce Time-Adaptive Robotic Control (TARC), a reinforcement learning framework in which the policy jointly predicts a control action and its duration of application. TARC learns temporally extended actions by optimizing task performance under soft or hard constraints on the number of control switches, enabling adaptive modulation of control…",
+   "published": "2025-10-27",
+   "authors": [
+    "Arnav Sukhija",
+    "Lenart Treven",
+    "Jin Cheng",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Successive-Elimination Approach to Adaptive Robotic Sensing",
+   "url": "https://arxiv.org/abs/1809.10611",
+   "summary": "We study an adaptive source seeking problem, in which a mobile robot must identify the strongest emitter(s) of a signal in an environment with background emissions. Background signals may be highly heterogeneous and can mislead algorithms that are based on receding horizon control. We propose AdaSearch, a general algorithm for adaptive source seeking in the face of heterogeneous background noise. AdaSearch combines global trajectory planning with principled confidence intervals in order to concentrate measurements in promising regions while guaranteeing sufficient coverage of the entire area. Theoretical analysis shows that AdaSearch confers gains over a uniform sampling strategy when the…",
+   "published": "2018-09-27",
+   "authors": [
+    "Esther Rolf",
+    "David Fridovich-Keil",
+    "Max Simchowitz",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Spacetime Splines for Adaptive Robot Motions",
+   "url": "https://arxiv.org/abs/2610.29839",
+   "summary": "Movement primitives commonly represent robot mo- tions through basis functions indexed by time or phase. Inspired by spacetime representations employed in physics, we propose a spline-based formulation in which spatial geometry and temporal progression are represented within a common set of continuous variables. The proposed method jointly estimates a shared Bezier curve, while allowing spatial and temporal model complexity to be adapted independently (e.g., demonstration-specific phase modulation). As use case, we consider an alternating optimization process that simultaneously estimates path intervals observed in partial demonstrations. Simulation experiments demonstrate accurate joint…",
+   "published": "2026-10-21",
+   "authors": [
+    "Boxuan Zhang",
+    "Ante Marić",
+    "Sylvain Calinon"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Adaptable robotics",
+   "url": "https://en.wikipedia.org/wiki/Adaptable_robotics"
+  },
+  {
+   "title": "TARC: Time-Adaptive Robotic Control",
+   "url": "https://arxiv.org/abs/2510.23176"
+  },
+  {
+   "title": "A Successive-Elimination Approach to Adaptive Robotic Sensing",
+   "url": "https://arxiv.org/abs/1809.10611"
+  },
+  {
+   "title": "Spacetime Splines for Adaptive Robot Motions",
+   "url": "https://arxiv.org/abs/2610.29839"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Adaptable robotics\" (revision 1307708536), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Adaptable_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

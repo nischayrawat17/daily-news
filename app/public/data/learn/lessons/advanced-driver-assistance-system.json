@@ -1,0 +1,106 @@
+{
+ "id": "advanced-driver-assistance-system",
+ "title": "Advanced driver-assistance system",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-17T21:53:06+00:00",
+ "tldr": "Advanced driver-assistance systems (ADAS) are technologies that assist drivers with the safe operation of a vehicle. Through a human-machine interface, ADAS increases car and road safety.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "ADAS uses automated technology, such as sensors and cameras, to detect nearby obstacles or driver errors and respond accordingly. ADAS can enable various levels of autonomous driving. As most road crashes occur due to human error, ADAS are developed to automate, adapt, and enhance vehicle technology for safety and better driving. ADAS is proven to reduce road fatalities by minimizing human error. Safety features are designed to avoid crashes and collisions by offering technologies that alert the driver to problems, implementing safeguards, and taking control of the vehicle if necessary. ADAS may provide adaptive cruise control, assist in avoiding collisions, alert drivers to possible obstacles, warn of lane departure, assist in lane centering, incorporate satellite navigation, provide traffic warnings, provide navigational assistance through smartphones, automate lighting, or provide other features.\n\n### Terminology\n\nSome safety groups advocate standardization of the name, such as \"forward collision warning\" and \"automatic emergency braking\", rather than \"forward collision alert\" or \"smart city brake support\". These groups include AAA, Consumer Reports, J.D. Power, National Safety Council, PAVE, and SAE International.\n\n### Concept, history and development\n\nAfter WWII, an engineer named Nathaniel Korman, who worked on radar systems during WWII, experimented with a system to control the speed of a train based on the speed of a train in front of it, using radar. He noted that it could also be used for on-road vehicles.\n\nIn 1948, Ralph Teetor applied for a US patent in a \"speed control device for resisting operation of the accelerator\", or what is now known as cruise control, granted in 1950. General Motors later displayed a concept car in 1959, which used some variation of the system, with radar embedded in the front nacelles of the car.\n\nADAS were first used in production vehicles in the 1970s with the adoption of the anti-lock braking system.\n\n### Feature examples\n\nThis list is not a comprehensive list of all of the ADAS. Instead, it provides information on critical examples of ADAS that have progressed and become more commonly available since 2015.\n\nAlerts and warnings. - Blind spot monitor involves cameras that monitor the driver's blind spots and notify the driver if any obstacles come close to the vehicle. Blind spots are defined as the areas behind or at the side of the vehicle that the driver cannot see from the driver's seat. Blind-spot monitoring systems typically work in conjunction with emergency braking systems to act accordingly if any obstacles come into the vehicle's path. A rear cross-traffic alert (RCTA) typically works in conjunction with the blind spot monitoring system, warning the driver of approaching cross traffic when reversing out of a parking spot.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Actuator",
+  "Ambient intelligence",
+  "Computer vision"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Advanced driver-assistance system?",
+   "back": "Advanced driver-assistance systems (ADAS) are technologies that assist drivers with the safe operation of a vehicle. Through a human-machine interface, ADAS increases car and road safety."
+  }
+ ],
+ "figure": {
+  "file": "Tesla_Autopilot_Engaged_in_Model_X.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tesla_Autopilot_Engaged_in_Model_X.jpg/960px-Tesla_Autopilot_Engaged_in_Model_X.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_Engaged_in_Model_X.jpg",
+  "description": "Driving in traffic with Tesla's autopilot controlling distance from the lead car and centering the vehicle in the lane. Vehicle is a 2017 Model X 75D with dark interior.",
+  "author": "Ian Maddox",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Review on Trajectory Datasets on Advanced Driver Assistance System",
+   "url": "https://arxiv.org/abs/2402.05009",
+   "summary": "This paper presents a comprehensive review of trajectory data of Advanced Driver Assistance System equipped-vehicle, with the aim of precisely model of Autonomous Vehicles (AVs) behavior. This study emphasizes the importance of trajectory data in the development of AV models, especially in car-following scenarios. We introduce and evaluate several datasets: the OpenACC Dataset, the Connected & Autonomous Transportation Systems Laboratory Open Dataset, the Vanderbilt ACC Dataset, the Central Ohio Dataset, and the Waymo Open Dataset. Each dataset offers unique insights into AV behaviors, yet they share common challenges in terms of data availability, processing, and standardization. After a…",
+   "published": "2024-02-07",
+   "authors": [
+    "Hang Zhou",
+    "Ke Ma",
+    "Xiaopeng Li"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Embedded Platforms for Computer Vision-based Advanced Driver Assistance Systems: a Survey",
+   "url": "https://arxiv.org/abs/1504.07442",
+   "summary": "Computer Vision, either alone or combined with other technologies such as radar or Lidar, is one of the key technologies used in Advanced Driver Assistance Systems (ADAS). Its role understanding and analysing the driving scene is of great importance as it can be noted by the number of ADAS applications that use this technology. However, porting a vision algorithm to an embedded automotive system is still very challenging, as there must be a trade-off between several design requisites. Furthermore, there is not a standard implementation platform, so different alternatives have been proposed by both the scientific community and the industry. This paper aims to review the requisites and the…",
+   "published": "2015-04-28",
+   "authors": [
+    "Gorka Velez",
+    "Oihana Otaegui"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Augmented Reality-Based Advanced Driver-Assistance System for Connected Vehicles",
+   "url": "https://arxiv.org/abs/2008.13381",
+   "summary": "With the development of advanced communication technology, connected vehicles become increasingly popular in our transportation systems, which can conduct cooperative maneuvers with each other as well as road entities through vehicle-to-everything communication. A lot of research interests have been drawn to other building blocks of a connected vehicle system, such as communication, planning, and control. However, less research studies were focused on the human-machine cooperation and interface, namely how to visualize the guidance information to the driver as an advanced driver-assistance system (ADAS). In this study, we propose an augmented reality (AR)-based ADAS, which visualizes the…",
+   "published": "2020-08-31",
+   "authors": [
+    "Ziran Wang",
+    "Kyungtae Han",
+    "Prashant Tiwari"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Advanced driver-assistance system",
+   "url": "https://en.wikipedia.org/wiki/Advanced_driver-assistance_system"
+  },
+  {
+   "title": "Wikimedia Commons: Tesla_Autopilot_Engaged_in_Model_X.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Tesla_Autopilot_Engaged_in_Model_X.jpg"
+  },
+  {
+   "title": "A Review on Trajectory Datasets on Advanced Driver Assistance System",
+   "url": "https://arxiv.org/abs/2402.05009"
+  },
+  {
+   "title": "Embedded Platforms for Computer Vision-based Advanced Driver Assistance Systems: a Survey",
+   "url": "https://arxiv.org/abs/1504.07442"
+  },
+  {
+   "title": "Augmented Reality-Based Advanced Driver-Assistance System for Connected Vehicles",
+   "url": "https://arxiv.org/abs/2008.13381"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Advanced driver-assistance system\" (revision 1387392531), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Advanced_driver-assistance_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

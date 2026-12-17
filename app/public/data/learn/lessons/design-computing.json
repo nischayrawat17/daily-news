@@ -1,0 +1,91 @@
+{
+ "id": "design-computing",
+ "title": "Design computing",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-17T21:54:05+00:00",
+ "tldr": "Design computing (also known as design and computation and computational design) is the study and practice of design activities through the application and development of novel ideas and techniques in computing. One of the early groups to coin this term was the Key Centre of Design Computing and Cognition at the University of Sydney in Australia, which for more than fifty years (since the late 1960s) pioneered the research, teaching, and consulting of design and computational technologies.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This group organised the academic conference series \"Artificial Intelligence in Design (AID)\" published by Springer during that period. AID was later renamed \"Design Computing and Cognition (DCC)\" and is currently a leading biannual conference in the field. Other notable groups in this area are the Design and Computation group at Massachusetts Institute of Technology's School of Architecture + Planning and the Computational Design group at Georgia Tech. Whilst these terms share in general an interest in computational technologies and design activity, there are important differences in the various approaches, theories, and applications.\n\n### Areas\n\nIn recent years a number of research and education areas have been grouped under the umbrella term \"design computing\", namely:\n\n- Building Automation Systems\n- Artificial intelligence in design\n- Expert systems and knowledge-based systems\n- Computational creativity\n- Computer-aided design\n- Responsive computer-aided design\n- Digital architecture\n- Digital morphogenesis\n- Visual and spatial modelling\n- Computational analogy\n- Automated design systems\n- Design support systems\n- Computer-supported cooperative work (CSCW)\n- Building information modeling (BIM)\n- Extended reality (XR) and spatial computing\n- Digital place-making\n\n### Research groups\n\nThe main research groups working in this area span from Faculties of Architecture, Engineering and Computer Science. Australia has been a pioneer in this area. For the last five decades the Key Centre of Design Computing and Cognition (KCDC), currently known as the Design Lab, at the University of Sydney has been active in establishing this area of research and teaching. The University of Sydney offers a Bachelor of Design Computing ([1]) and the University of New South Wales also in Sydney a Bachelor of Computational Design ([2]). In the US this research area is also known as \"Design and Computation\", namely at the Massachusetts Institute of Technology (MIT).\n\n### Conferences\n\nThe biannual International Conference on Design Computing and Cognition (DCC) brings together high quality research on this area, as do annual conferences by the Association for Computer Aided Design In Architecture and others.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Design computing?",
+   "back": "Design computing (also known as design and computation and computational design) is the study and practice of design activities through the application and development of novel ideas and techniques in computing. One of the early groups to coin this term was the Key Centre of Design Computing and Cognition at the University of Sydney in Australia, which for more than fifty years (since the late 1960s) pioneered the research, teaching, and consulting of design and computational technologies."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Distilling Knowledge for Designing Computational Imaging Systems",
+   "url": "https://arxiv.org/abs/2501.17898",
+   "summary": "Designing the physical encoder is crucial for accurate image reconstruction in computational imaging (CI) systems. Currently, these systems are designed via end-to-end (E2E) optimization, where the encoder is modeled as a neural network layer and is jointly optimized with the decoder. However, the performance of E2E optimization is significantly reduced by the physical constraints imposed on the encoder. Also, since the E2E learns the parameters of the encoder by backpropagating the reconstruction error, it does not promote optimal intermediate outputs and suffers from gradient vanishing. To address these limitations, we reinterpret the concept of knowledge distillation (KD) for designing a…",
+   "published": "2025-01-29",
+   "authors": [
+    "Leon Suarez-Rodriguez",
+    "Roman Jacome",
+    "Henry Arguello"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Semantic Rate Distortion and Posterior Design: Compute Constraints, Multimodality, and Strategic Inference",
+   "url": "https://arxiv.org/abs/2602.03949",
+   "summary": "We study strategic Gaussian semantic compression under rate and compute constraints, where an encoder and decoder optimize distinct quadratic objectives. A latent Gaussian state generates a task dependent semantic variable, and the decoder best responds via MMSE estimation, reducing the encoder's problem to posterior covariance design under an information rate constraint. We characterize the strategic rate distortion function in direct, remote, and full information regimes, derive semantic waterfilling and rate constrained Gaussian persuasion solutions, and establish Gaussian optimality under misaligned objectives. We further show that architectural compute limits act as implicit rate…",
+   "published": "2026-02-03",
+   "authors": [
+    "Emrah Akyol"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Designing Computational Tools for Exploring Causal Relationships in Qualitative Data",
+   "url": "https://arxiv.org/abs/2602.06506",
+   "summary": "Exploring causal relationships for qualitative data analysis in HCI and social science research enables the understanding of user needs and theory building. However, current computational tools primarily characterize and categorize qualitative data; the few systems that analyze causal relationships either inadequately consider context, lack credibility, or produce overly complex outputs. We first conducted a formative study with 15 participants interested in using computational tools for exploring causal relationships in qualitative data to understand their needs and derive design guidelines. Based on these findings, we designed and implemented QualCausal, a system that extracts and…",
+   "published": "2026-02-06",
+   "authors": [
+    "Han Meng",
+    "Qiuyuan Lyu",
+    "Peinuan Qin",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Design computing",
+   "url": "https://en.wikipedia.org/wiki/Design_computing"
+  },
+  {
+   "title": "Distilling Knowledge for Designing Computational Imaging Systems",
+   "url": "https://arxiv.org/abs/2501.17898"
+  },
+  {
+   "title": "Semantic Rate Distortion and Posterior Design: Compute Constraints, Multimodality, and Strategic Inference",
+   "url": "https://arxiv.org/abs/2602.03949"
+  },
+  {
+   "title": "Designing Computational Tools for Exploring Causal Relationships in Qualitative Data",
+   "url": "https://arxiv.org/abs/2602.06506"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Design computing\" (revision 1384531883), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Design_computing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "id": "thymio",
+ "title": "Thymio",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T21:52:14+00:00",
+ "tldr": "Thymio II is an educational robot in the 100 Euros price range. The robot was developed at the EPFL in collaboration with ECAL, both in Lausanne, Switzerland.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A purely-visual programming language was developed at ETH Zurich. One of the unique features of these robots is its design, production, and commercialization by a full open-source and non-profit chain of actors. This very alternative approach has been justified by the educational goal of the project. The design has been mainly made by universities (EPFL, écal and ETHZ) within research programs (NCCR Robotics). Mechanics, electronics and software are open source. The company producing Thymio, called Mobsya is a non-profit organization. Many articles have been written about how to teach with Thymio in the classroom including the article, \"Classroom robotics: Motivating independent learning and discovery\" on Robohub. Research and new Thymio projects are constantly being done as noted by IEEE. In 2020 Thymio's pedagogical design was evaluated by Education Alliance Finland.\n\n### Simulation\n\nA simulation model of the Thymio II compatible with Aseba Studio is available in Webots and a 3D interactive model of the robot can be found here.\n\n### Contests\n\nSince August 18, 2017, the Thymio II robot is used in various international online contest on Robotbenchmark.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Educational robotics",
+  "Robotics simulator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Thymio?",
+   "back": "Thymio II is an educational robot in the 100 Euros price range. The robot was developed at the EPFL in collaboration with ECAL, both in Lausanne, Switzerland."
+  }
+ ],
+ "figure": {
+  "file": "Thymio_Simulation.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/87/Thymio_Simulation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thymio_Simulation.jpg",
+  "description": "A Thymio II simulation model in Webots",
+  "author": "OlivierMichel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Sthymuli: a Static Educational Robot. Leveraging the Thymio II Platform",
+   "url": "https://arxiv.org/abs/2501.07013",
+   "summary": "The use of robots in education represents a challenge for teachers and a fixed vision of what robots can do for students. This paper presents the development of Sthymuli, a static educational robot designed to explore new classroom interactions between robots, students and teachers. We propose the use of the Thymio II educational platform as a base, ensuring a robust benchmark for a fair comparison of the commonly available wheeled robots and our exploratory approach with Sthymuli. This paper outlines the constraints and requirements for developing such a robot, the current state of development and future work.",
+   "published": "2025-01-13",
+   "authors": [
+    "Manuel Bernal-Lecina",
+    "Alejandrina Hernández",
+    "Adrien Pannatier",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Achieving Connectivity Between Wide Areas Through Self-Organising Robot Swarm Using Embodied Evolution",
+   "url": "https://arxiv.org/abs/1807.04505",
+   "summary": "Abruptions to the communication infrastructure happens occasionally, where manual dedicated personnel will go out to fix the interruptions, restoring communication abilities. However, sometimes this can be dangerous to the personnel carrying out the task, which can be the case in war situations, environmental disasters like earthquakes or toxic spills or in the occurrence of fire. Therefore, human casualties can be minimised if autonomous robots are deployed that can achieve the same outcome: to establish a communication link between two previously distant but connected sites. In this paper we investigate the deployment of mobile ad hoc robots which relay traffic between them. In order to…",
+   "published": "2018-07-12",
+   "authors": [
+    "Erik Aaron Hansen",
+    "Stefano Nichele",
+    "Anis Yazidi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Investigating the role of educational robotics in formal mathematics education: the case of geometry for 15-year-old students",
+   "url": "https://arxiv.org/abs/2106.10925",
+   "summary": "Research has shown that Educational Robotics (ER) enhances student performance, interest, engagement and collaboration. However, until now, the adoption of robotics in formal education has remained relatively scarce. Among other causes, this is due to the difficulty of determining the alignment of educational robotic learning activities with the learning outcomes envisioned by the curriculum, as well as their integration with traditional, non-robotics learning activities that are well established in teachers' practices. This work investigates the integration of ER into formal mathematics education, through a quasi-experimental study employing the Thymio robot and Scratch programming to…",
+   "published": "2021-06-21",
+   "authors": [
+    "Jérôme Brender",
+    "Laila El-Hamamsy",
+    "Barbara Bruno",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Thymio",
+   "url": "https://en.wikipedia.org/wiki/Thymio"
+  },
+  {
+   "title": "Wikimedia Commons: Thymio_Simulation.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Thymio_Simulation.jpg"
+  },
+  {
+   "title": "Sthymuli: a Static Educational Robot. Leveraging the Thymio II Platform",
+   "url": "https://arxiv.org/abs/2501.07013"
+  },
+  {
+   "title": "Achieving Connectivity Between Wide Areas Through Self-Organising Robot Swarm Using Embodied Evolution",
+   "url": "https://arxiv.org/abs/1807.04505"
+  },
+  {
+   "title": "Investigating the role of educational robotics in formal mathematics education: the case of geometry for 15-year-old students",
+   "url": "https://arxiv.org/abs/2106.10925"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Thymio\" (revision 1359241342), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Thymio",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
