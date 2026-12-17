@@ -1,0 +1,44 @@
+{
+ "id": "computer-security-incident-management",
+ "title": "Computer security incident management",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-17T09:22:08+00:00",
+ "tldr": "In the fields of computer security and information technology, computer security incident management involves the monitoring and detection of security events on a computer or computer network, and the execution of proper responses to those events. Computer security incident management is a specialized form of incident management, the primary purpose of which is the development of a well understood and predictable response to damaging events and computer intrusions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Incident management requires a process and a response team which follows this process. In the United States, This definition of computer security incident management follows the standards and definitions described in the National Incident Management System (NIMS). The incident coordinator manages the response to an emergency security incident. In a Natural Disaster or other event requiring response from Emergency services, the incident coordinator would act as a liaison to the emergency services incident manager.\n\n### Incident response plans\n\nAn incident response plan (IRP) is a group of policies that dictate an organizations reaction to a cyber attack. Once a security breach has been identified, for example by network intrusion detection system (NIDS) or host-based intrusion detection system (HIDS) (if configured to do so), the plan is initiated. There can be legal implications to a data breach. Knowing local and federal laws is critical. Every plan is unique to the needs of the organization, and it can involve skill sets that are not part of an IT team. For example, a lawyer may be included in the response plan to help navigate legal implications to a data breach.\n\nAs mentioned above every plan is unique but most plans will include instructions for the phases of preparation, identification, containment, eradication, recovery and lessons learned.\n\n### Phases\n\nPreparation. Good preparation includes the development of an incident response team (IRT). Skills need to be used by the IRT would be, penetration testing, computer forensics, network security, etc. The IRT should also keep track of trends in cybersecurity and modern attack strategies. A training program for end users is important as well as most modern attack strategies target users on the network.\n\n### Sector-specific requirements\n\nIncident response requirements vary by industry. In the United States healthcare sector, the Health Insurance Portability and Accountability Act (HIPAA) Security Rule requires covered entities to implement security incident procedures, including mechanisms to identify and respond to suspected or known security incidents and to mitigate harmful effects. The 2024 Change Healthcare cyberattack, which disrupted claims processing for healthcare providers across the United States for several weeks, highlighted the importance of robust incident response planning in the healthcare sector. Under rules adopted by the U.S. Securities and Exchange Commission in July 2023, public companies in the United States must report cybersecurity incidents they judge to be material on Item 1.05 of Form 8-K.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Anomaly detection",
+  "Cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Computer security incident management?",
+   "back": "In the fields of computer security and information technology, computer security incident management involves the monitoring and detection of security events on a computer or computer network, and the execution of proper responses to those events. Computer security incident management is a specialized form of incident management, the primary purpose of which is the development of a well understood and predictable response to damaging events and computer intrusions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Computer security incident management",
+   "url": "https://en.wikipedia.org/wiki/Computer_security_incident_management"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Computer security incident management\" (revision 1386268766), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Computer_security_incident_management",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

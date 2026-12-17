@@ -1,0 +1,108 @@
+{
+ "id": "personal-robot",
+ "title": "Personal robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T09:21:11+00:00",
+ "tldr": "A personal robot is one whose human interface and design make it useful for individuals. This is by contrast to industrial robots which are generally configured and operated by robotics specialists.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A personal robot is one that enables an individual to automate the repetitive or menial part of home or work life making them more productive. Similar to the way that the transition from mainframe computers to the personal computers revolutionized personal productivity, the transition from industrial robotics to personal robotics is changing productivity in home and work settings. Turning a robot like ASIMO or Atlas into a universally applicable personal robot or artificial servant is mainly a programming task. Vast improvements in motion planning, computer vision (esp. scene recognition), natural language processing, and automated reasoning are indispensable to make this a possibility.\n\n### Toys\n\nRobotic toys, such as the well known Furby, have been popular since 1998. There are also small humanoid remote controlled robots. Electronic pets, such as robotic dogs, can be good companions. They have also been used by many universities in competitions such as the RoboCup.\n\nThere are many different kinds of toy robots that have been invented since the late 1900s. There were many robotic toys invented that were used for entertainment. One popular example was called the Furby, a toy that children nourished every day. The toy robot made it seem like it was alive, like a pet that you have to watch and give attention to. There are many different kinds of toy robots that are animal related, such as robotic dogs. Another type of robotic toy is the phone-powered robot.\n\n### Social robots\n\nSocial robots take on the function of social communication. Domestic humanoid robots are used by elderly and immobilized residents to keep them company. Wakamaru is a domestic humanoid robot developed in Japan. Its function is to act as a care taker. Wakamaru has a number of operations and “can be programmed to remind patients to take their medicine and even call a doctor when it appears that someone is in distress.” Paro, a robotic baby seal, is intended to provide comfort to nursing home patients.\n\nHome-telepresence robots can move around in a remote location and let one communicate with people there via its camera, speaker, and microphone. Through other remote-controlled telepresence robots, the user can visit a distant location and explore it as if they were physically present.",
+ "history": "- iRobot Corp. introduced the Roomba in 2002\n- The Institute for Personal Robots in Education introduced the concept to teach computing using personal robots in 2006.\n- Stanford University Personal Robotics Program introduced PR1 in 2007.\n- Willow Garage introduced the PR2 robot in 2010.\n- RoboDynamics introduced Luna in 2011.\n- Milagrow HumanTech introduced India's 1st Robotic vacuum cleaner, the RedHawk in 2011 and then the World's 1st Body Massaging Robot in 2012.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Personal robot?",
+   "back": "A personal robot is one whose human interface and design make it useful for individuals. This is by contrast to industrial robots which are generally configured and operated by robotics specialists."
+  }
+ ],
+ "figure": {
+  "file": "Personal_Robot_Pictogram.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Personal_Robot_Pictogram.svg/960px-Personal_Robot_Pictogram.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Personal_Robot_Pictogram.svg",
+  "description": "Pictogram showing a personal robot (PR).",
+  "author": "Tradeplus",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "An Intelligent Personal Robot Assistant",
+   "url": "https://arxiv.org/abs/1411.1170",
+   "summary": "Recent development in developing humanoid robot poses new challenges to human-machine interaction communication. A major challenge is to develop robots that can behave like and interact with human in the most natural way possible. This paper proposes a system to develop a robot that can receive command, and talk to people in natural language. In addition, the robot can also be \"trained\" to become an expert in sepcific areas to provide expert advice to human-beings. Most important of all, the robot can display emotions through facial expression, speech and gesture so that the interaction process will become more comprehensive and compelling.",
+   "published": "2014-11-05",
+   "authors": [
+    "Ong Sing Goh",
+    "Lance Fung"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "TidyBot: Personalized Robot Assistance with Large Language Models",
+   "url": "https://arxiv.org/abs/2305.05658",
+   "summary": "For a robot to personalize physical assistance effectively, it must learn user preferences that can be generally reapplied to future scenarios. In this work, we investigate personalization of household cleanup with robots that can tidy up rooms by picking up objects and putting them away. A key challenge is determining the proper place to put each object, as people's preferences can vary greatly depending on personal taste or cultural background. For instance, one person may prefer storing shirts in the drawer, while another may prefer them on the shelf. We aim to build systems that can learn such preferences from just a handful of examples via prior interactions with a particular person.…",
+   "published": "2023-05-09",
+   "authors": [
+    "Jimmy Wu",
+    "Rika Antonova",
+    "Adam Kan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2610.22372",
+   "summary": "Personalization is essential for general-purpose robots to transition into household environments and achieve true practicality. While general robotic manipulation has been extensively studied, personalized robotic manipulation (PeRM) lacks a controlled benchmark for separating task completion from preference satisfaction. We introduce LIBERO-PeRM, a benchmark for preference learning in embodied agents. LIBERO-PeRM studies five questions: 1) how policies follow preferences in zero-shot settings; 2) how they learn single preferences from demonstrations; 3) how efficiently they acquire preferences as demonstrations increase; 4) how learned preferences generalize across layouts and tasks; and…",
+   "published": "2026-10-15",
+   "authors": [
+    "Zhixu Li",
+    "Keqian Tang",
+    "Litian Gong",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Personal robot",
+   "url": "https://en.wikipedia.org/wiki/Personal_robot"
+  },
+  {
+   "title": "Wikimedia Commons: Personal_Robot_Pictogram.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Personal_Robot_Pictogram.svg"
+  },
+  {
+   "title": "An Intelligent Personal Robot Assistant",
+   "url": "https://arxiv.org/abs/1411.1170"
+  },
+  {
+   "title": "TidyBot: Personalized Robot Assistance with Large Language Models",
+   "url": "https://arxiv.org/abs/2305.05658"
+  },
+  {
+   "title": "LIBERO-PeRM: Benchmarking Personalized Robotic Manipulation",
+   "url": "https://arxiv.org/abs/2610.22372"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Personal robot\" (revision 1380699907), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Personal_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

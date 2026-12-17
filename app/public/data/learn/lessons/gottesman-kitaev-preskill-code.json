@@ -1,0 +1,94 @@
+{
+ "id": "gottesman-kitaev-preskill-code",
+ "title": "Gottesman–Kitaev–Preskill code",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T09:23:05+00:00",
+ "tldr": "The Gottesman–Kitaev–Preskill (GKP) code is a quantum error correcting code that encodes logical qubits into the continuous degrees of freedom of a quantum system. It is named after Daniel Gottesman, Alexei Kitaev and John Preskill who published it together in 2001.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The code is used in continuous variable (CV) photonic quantum computing, in which logical qubits are encoded into the field quadratures of an optical mode. These modes can be thought of as the quantum harmonic oscillator with conjugate position and momentum operators. By encoding logical qubits into a single optical mode, the GKP code demonstrates greater hardware efficiency than traditional qubit codes. Instead of needing many qubits to act as redundancy for a single qubit, the GKP code instead requires a precisely constructed optical state. GKP codes are able to protect against both small shifts in the quadratures, but also loss channels such as photon loss in a photonic system.\n\n### Overview\n\nGKP codes protects against random shifts in the quadratures, which can be modeled as a Gaussian random displacement channel. <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒩</mi></mrow><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">∫</mo><mi>d</mi><mrow><mi>𝐱</mi></mrow><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">|</mo><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><msup><mover><mi>σ</mi><mo>~</mo></mover><mrow><mn>2</mn></mrow></msup></mrow></mrow></msup><mi>D</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><mi>ρ</mi><msup><mi>D</mi><mrow><mo stretchy=\"false\">†</mo></mrow></msup><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> This describes a displacement on a state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi></mstyle></mrow></math> by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> with probability <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">|</mo><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><msup><mover><mi>σ</mi><mo>~</mo></mover><mrow><mn>2</mn></mrow></msup></mrow></mrow></msup></mstyle></mrow></math> determined by variance <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mover><mi>σ</mi><mo>~</mo></mover><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>D</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> denotes the displacement operator defined as <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>D</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≡</mo><mrow><mtext>exp</mtext></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><msup><mover><mi>a</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mo stretchy=\"false\">†</mo></mrow></msup><mo stretchy=\"false\">−</mo><msup><mi>x</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup><mover><mi>a</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">)</mo></mstyle></mrow></math> This unitary operator generates displaced vacuum states in phase space, resulting in coherent states.\n\nThe stabilizer group of the GKP code is the set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><msubsup><mover><mi>S</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>X</mi></mrow><mrow><mi>k</mi></mrow></msubsup><mo>,</mo><msubsup><mi>S</mi><mrow><mi>Z</mi></mrow><mrow><mi>l</mi></mrow></msubsup><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo>,</mo><mi>l</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℤ</mi></mrow></mstyle></mrow></math>. Where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>S</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>X</mi></mrow></msub><mo stretchy=\"false\">=</mo><msup><mover><mi>X</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mover><mi>D</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">(</mo><mn>2</mn><mi>α</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>S</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>Z</mi></mrow></msub><mo stretchy=\"false\">=</mo><msup><mover><mi>Z</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mover><mi>D</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">(</mo><mn>2</mn><mi>β</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The logical Pauli operators <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>X</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>Z</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math> are defined by displacements over complex <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>β</mi></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>X</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>Z</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math> anticommute.\n\n### Experimental realization\n\nPhysically, GKP states are realized in the following way. First, cat states are generated via Gaussian boson sampling (GBS) techniques, then, the cat states are squeezed and interfered at a beam splitter. Homodyne detection is performed at one output of the beam splitter, and depending on the outcome, an approximate GKP state is created. The output can be further interfered to produce better approximations\n\nCat states are superpositions of out of phase coherent states. They can be written as <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝒩</mi></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>α</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>ϕ</mi></mrow></mrow></msup><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">−</mo><mi>α</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> Where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒩</mi></mrow></mstyle></mrow></math> is a normalization factor defined as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒩</mi></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><mn>2</mn><mo stretchy=\"false\">+</mo><mn>2</mn><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>2</mn><msup><mi>α</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mi>cos</mi><mo>⁡</mo><mi>ϕ</mi><msup><mo stretchy=\"false\">]</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msup></mstyle></mrow></math>. These states can be generated in a variety of ways with varying efficiencies. Photon subtraction is one approach, which uses squeezed vacuum states, beam splitters, and photon number resolving (PNR) detectors.\n\n### Loss channels\n\nGKP codes are primarily designed to protect against small shifts in phase space, but they can also be used to protect against photon loss. Photon loss can be modeled as mixing the GKP state with a vacuum state on a beam splitter with transmittance <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>η</mi></mstyle></mrow></math>. The effect of this loss is the shrinking of the state by a factor of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mi>η</mi></msqrt></mrow></mstyle></mrow></math> in phase space, and shifting the peaks of the state towards the origin. This can result in a shift of magnitude greater than <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mi>π</mi></msqrt></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mstyle></mrow></math>—an error outside the correctable distance. It has been shown, however, that loss can be corrected without additional overhead if the GKP state is not squeezed to an unrealistic degree. In fact, techniques to correct explicitly for photon losses introduce more errors than they correct, meaning the GKP code is resistant to both small shifts and loss channels.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Five-qubit error correcting code",
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Qubit",
+  "Boson sampling"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Gottesman–Kitaev–Preskill code?",
+   "back": "The Gottesman–Kitaev–Preskill (GKP) code is a quantum error correcting code that encodes logical qubits into the continuous degrees of freedom of a quantum system. It is named after Daniel Gottesman, Alexei Kitaev and John Preskill who published it together in 2001."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Gottesman-Kitaev-Preskill codes: A lattice perspective",
+   "url": "https://arxiv.org/abs/2109.14645",
+   "summary": "We examine general Gottesman-Kitaev-Preskill (GKP) codes for continuous-variable quantum error correction, including concatenated GKP codes, through the lens of lattice theory, in order to better understand the structure of this class of stabilizer codes. We derive formal bounds on code parameters, show how different decoding strategies are precisely related, propose new ways to obtain GKP codes by means of glued lattices and the tensor product of lattices and point to natural resource savings that have remained hidden in recent approaches. We present general results that we illustrate through examples taken from different classes of codes, including scaled self-dual GKP codes and the…",
+   "published": "2021-09-29",
+   "authors": [
+    "Jonathan Conrad",
+    "Jens Eisert",
+    "Francesco Arzani"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Chasing shadows with Gottesman-Kitaev-Preskill codes",
+   "url": "https://arxiv.org/abs/2411.00235",
+   "summary": "We consider the task of performing shadow tomography of a logical subsystem defined via the Gottesman-Kitaev-Preskill (GKP) error correcting code. Our protocol does not require the input state to be a code state but is implemented by appropriate twirling of the measurement channel, such that the encoded logical tomographic information becomes encoded in the classical shadow. We showcase this protocol for measurements natural in continuous variable (CV) quantum computing. For heterodyne measurement, the protocol yields a probabilistic decomposition of any input state into Gaussian states that simulate the encoded logical information of the input relative to a fixed GKP code where we prove…",
+   "published": "2024-10-31",
+   "authors": [
+    "Jonathan Conrad",
+    "Jens Eisert",
+    "Steven T. Flammia"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Equivalence of approximate Gottesman-Kitaev-Preskill codes",
+   "url": "https://arxiv.org/abs/1910.08301",
+   "summary": "The Gottesman-Kitaev-Preskill (GKP) quantum error correcting code attracts much attention in continuous variable (CV) quantum computation and CV quantum communication due to the simplicity of error correcting routines and the high tolerance against Gaussian errors. Since the GKP code state should be regarded as a limit of physically meaningful approximate ones, various approximations have been developed until today, but explicit relations among them are still unclear. In this paper, we rigorously prove the equivalence of these approximate GKP codes with an explicit correspondence of the parameters. We also propose a standard form of the approximate code states in the position…",
+   "published": "2019-10-18",
+   "authors": [
+    "Takaya Matsuura",
+    "Hayata Yamasaki",
+    "Masato Koashi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Gottesman–Kitaev–Preskill code",
+   "url": "https://en.wikipedia.org/wiki/Gottesman%E2%80%93Kitaev%E2%80%93Preskill_code"
+  },
+  {
+   "title": "Gottesman-Kitaev-Preskill codes: A lattice perspective",
+   "url": "https://arxiv.org/abs/2109.14645"
+  },
+  {
+   "title": "Chasing shadows with Gottesman-Kitaev-Preskill codes",
+   "url": "https://arxiv.org/abs/2411.00235"
+  },
+  {
+   "title": "Equivalence of approximate Gottesman-Kitaev-Preskill codes",
+   "url": "https://arxiv.org/abs/1910.08301"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Gottesman–Kitaev–Preskill code\" (revision 1333192249), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Gottesman%E2%80%93Kitaev%E2%80%93Preskill_code",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

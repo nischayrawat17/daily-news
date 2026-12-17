@@ -1,0 +1,61 @@
+{
+ "id": "document-mosaicing",
+ "title": "Document mosaicing",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T09:22:24+00:00",
+ "tldr": "Document mosaicing is a process that stitches multiple, overlapping snapshot images of a document together to produce one large, high resolution composite. The document is slid under a stationary, over-the-desk camera by hand until all parts of the document are snapshotted by the camera's field of view.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "As the document slid under the camera, all motion of the document is coarsely tracked by the vision system. The document is periodically snapshotted such that the successive snapshots are overlap by about 50%. The system then finds the overlapped pairs and stitches them together repeatedly until all pairs are stitched together as one piece of document. The document mosaicing can be divided into four main processes.\n\n- Tracking\n- Feature detecting\n- Correspondences establishing\n- Images mosaicing.\n\n### Tracking (simple correlation process)\n\nIn this process, the motion of the document slid under the camera is coarsely tracked by the system. Tracking is performed by a process called simple correlation process. In the first frame of snapshots, a small patch is extracted from the center of the image as a correlation template. The correlation process is performed in the four times size of the patch area of the next frame. The motion of the paper is indicated by the peak in the correlation function. The peak in the correlation function indicates the motion of the paper. The template is resampled from this frame and the tracking continues until the template reaches the edge of the document. After the template reaches the edge of the document, another snapshot is taken and the tracking process performs repeatedly until the whole document is imaged.\n\n### Feature detecting for efficient matching\n\nFeature detection is the process of finding the transformation that aligns one image with another. There are two main approaches for feature detection.\n\n- Feature-based approach : Motion parameters are estimated from point correspondences. This approach is suitable for the case that there is plenty supply of stable and detectable features.\n- Featureless approach : When the motion between the two images is small, the motion parameters are estimated using optical flow. On the other hand, when the motion between the two images is large, the motion parameters are estimated using generalised cross-correlation. However, this approach requires a computationally expensive resources.\n\nEach image is segmented into a hierarchy of columns, lines, and words to match the organised sets of features across images.\n\n### Correspondences establishing\n\nThe two images are now organized in hierarchy of linked lists in following structure :\n\n- image=list of columns\n- row=list of words\n- column=list of row\n- word=length (in pixels)\n\nAt the bottom of the structure, the length of each word is recorded for establishing correspondence between two images to reduce to search only the corresponding structures for the groups of words with the matching lengths.\n\nSeed match finding. A seed match finding is done by comparing each row in image1 with each row in image2. The two rows are then compared to each other by every word. If the length (in pixel) of the two words (one from image1 and one from image2) and their immediate neighbours agree with each other within a predefined tolerance threshold (5 pixels, for example), then they are assumed to match.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Cross-correlation",
+  "Image registration",
+  "Image stitching"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Document mosaicing?",
+   "back": "Document mosaicing is a process that stitches multiple, overlapping snapshot images of a document together to produce one large, high resolution composite. The document is slid under a stationary, over-the-desk camera by hand until all parts of the document are snapshotted by the camera's field of view."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "VecTree-RAG: An Agentic Retrieval-Augmented Generation Framework Combining Vector and Tree Retrieval for Efficiency and Accuracy",
+   "url": "https://arxiv.org/abs/2607.23006",
+   "summary": "Scientific question answering requires a retrieval system to solve two distinct problems: identifying which papers are relevant and locating the supporting evidence within those papers. Conventional retrieval-augmented generation typically addresses both through similarity search over fixed-length passages, flattening document structure and separating scientific claims from their methodological and argumentative context. We present VecTree-RAG, an agentic framework that assigns these tasks to complementary retrieval mechanisms. Vector search ranks compact document and section representations across the corpus, whereas reasoning-guided traversal of source-verified section trees localizes…",
+   "published": "2026-07-25",
+   "authors": [
+    "Xinyan Zhong",
+    "Yuwei Shi",
+    "Yuqi Wei",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Document mosaicing",
+   "url": "https://en.wikipedia.org/wiki/Document_mosaicing"
+  },
+  {
+   "title": "VecTree-RAG: An Agentic Retrieval-Augmented Generation Framework Combining Vector and Tree Retrieval for Efficiency and Accuracy",
+   "url": "https://arxiv.org/abs/2607.23006"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Document mosaicing\" (revision 1390194396), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Document_mosaicing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

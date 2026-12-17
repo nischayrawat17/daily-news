@@ -1,0 +1,96 @@
+{
+ "id": "ubiquitous-robot",
+ "title": "Ubiquitous robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T09:22:15+00:00",
+ "tldr": "Ubiquitous robot is a term used in an analogous way to ubiquitous computing. Software useful for \"integrating robotic technologies with technologies from the fields of ubiquitous and pervasive computing, sensor networks, and ambient intelligence\".",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The emergence of mobile phone, wearable computers and ubiquitous computing makes it likely that human beings will live in a ubiquitous world in which all devices are fully networked. The existence of ubiquitous space resulting from developments in computer and network technology will provide motivations to offer desired services by any IT device at any place and time through user interactions and seamless applications. This shift has hastened the ubiquitous revolution, which has further manifested itself in the new multidisciplinary research area, ubiquitous robotics. It initiates the third generation of robotics following the first generation of the industrial robot and the second generation of the personal robot. Ubiquitous robot (Ubibot) is a robot incorporating three components including virtual software robot or avatar, real-world mobile robot and embedded sensor system in surroundings.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Ambient intelligence",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Ubiquitous robot?",
+   "back": "Ubiquitous robot is a term used in an analogous way to ubiquitous computing. Software useful for \"integrating robotic technologies with technologies from the fields of ubiquitous and pervasive computing, sensor networks, and ambient intelligence\"."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Probabilistic Differentiable Filters Enable Ubiquitous Robot Control with Smartwatches",
+   "url": "https://arxiv.org/abs/2309.06606",
+   "summary": "Ubiquitous robot control and human-robot collaboration using smart devices poses a challenging problem primarily due to strict accuracy requirements and sparse information. This paper presents a novel approach that incorporates a probabilistic differentiable filter, specifically the Differentiable Ensemble Kalman Filter (DEnKF), to facilitate robot control solely using Inertial Measurement Units (IMUs) from a smartwatch and a smartphone. The implemented system is cost-effective and achieves accurate estimation of the human pose state. Experiment results from human-robot handover tasks underscore that smart devices allow versatile and ubiquitous robot control. The code for this paper is…",
+   "published": "2023-09-12",
+   "authors": [
+    "Fabian C Weigend",
+    "Xiao Liu",
+    "Heni Ben Amor"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Ubiquitous Robot Control Through Multimodal Motion Capture Using Smartwatch and Smartphone Data",
+   "url": "https://arxiv.org/abs/2406.01117",
+   "summary": "We present an open-source library for seamless robot control through motion capture using smartphones and smartwatches. Our library features three modes: Watch Only Mode, enabling control with a single smartwatch; Upper Arm Mode, offering heightened accuracy by incorporating the smartphone attached to the upper arm; and Pocket Mode, determining body orientation via the smartphone placed in any pocket. These modes are applied in two real-robot tasks, showcasing placement accuracy within 2 cm compared to a gold-standard motion capture system. WearMoCap stands as a suitable alternative to conventional motion capture systems, particularly in environments where ubiquity is essential. The library…",
+   "published": "2024-06-03",
+   "authors": [
+    "Fabian C Weigend",
+    "Neelesh Kumar",
+    "Oya Aran",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Anytime, Anywhere: Human Arm Pose from Smartwatch Data for Ubiquitous Robot Control and Teleoperation",
+   "url": "https://arxiv.org/abs/2306.13192",
+   "summary": "This work devises an optimized machine learning approach for human arm pose estimation from a single smartwatch. Our approach results in a distribution of possible wrist and elbow positions, which allows for a measure of uncertainty and the detection of multiple possible arm posture solutions, i.e., multimodal pose distributions. Combining estimated arm postures with speech recognition, we turn the smartwatch into a ubiquitous, low-cost and versatile robot control interface. We demonstrate in two use-cases that this intuitive control interface enables users to swiftly intervene in robot behavior, to temporarily adjust their goal, or to train completely new control policies by imitation.…",
+   "published": "2023-06-22",
+   "authors": [
+    "Fabian C Weigend",
+    "Shubham Sonawani",
+    "Michael Drolet",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ubiquitous robot",
+   "url": "https://en.wikipedia.org/wiki/Ubiquitous_robot"
+  },
+  {
+   "title": "Probabilistic Differentiable Filters Enable Ubiquitous Robot Control with Smartwatches",
+   "url": "https://arxiv.org/abs/2309.06606"
+  },
+  {
+   "title": "Ubiquitous Robot Control Through Multimodal Motion Capture Using Smartwatch and Smartphone Data",
+   "url": "https://arxiv.org/abs/2406.01117"
+  },
+  {
+   "title": "Anytime, Anywhere: Human Arm Pose from Smartwatch Data for Ubiquitous Robot Control and Teleoperation",
+   "url": "https://arxiv.org/abs/2306.13192"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Ubiquitous robot\" (revision 1318915625), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Ubiquitous_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -2428,7 +2428,7 @@
    "title": "Personal robot",
    "field": "robotics",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "wiki",
    "tags": [],
    "added": "2026-11-28T19:59:42+00:00"
@@ -2438,7 +2438,7 @@
    "title": "Ubiquitous robot",
    "field": "robotics",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "wiki",
    "tags": [],
    "added": "2026-11-28T19:59:42+00:00"
@@ -2448,7 +2448,7 @@
    "title": "Amazon Scout",
    "field": "robotics",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "wiki",
    "tags": [],
    "added": "2026-11-28T19:59:42+00:00"
@@ -4368,7 +4368,7 @@
    "title": "Digital image processing",
    "field": "ai-ml",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "wiki",
    "tags": [],
    "added": "2026-11-28T19:59:42+00:00"
@@ -4378,7 +4378,7 @@
    "title": "Document mosaicing",
    "field": "ai-ml",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "wiki",
    "tags": [],
    "added": "2026-11-28T19:59:42+00:00"
@@ -7398,7 +7398,7 @@
    "title": "Five-qubit error correcting code",
    "field": "quantum",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "wiki",
    "tags": [],
    "added": "2026-11-28T19:59:42+00:00"
@@ -7408,7 +7408,7 @@
    "title": "Gottesman–Kitaev–Preskill code",
    "field": "quantum",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "wiki",
    "tags": [],
    "added": "2026-11-28T19:59:42+00:00"
@@ -17697,19 +17697,20 @@
    "title": "Antimycobacterial",
    "field": "ai-ml",
    "level": "intermediate",
-   "status": "queued",
+   "status": "skipped",
    "origin": "news",
    "tags": [
     "trending"
    ],
-   "added": "2026-12-17T01:45:08+00:00"
+   "added": "2026-12-17T01:45:08+00:00",
+   "skip_reason": "no valid lesson"
   },
   {
    "id": "computer-security-incident-management",
    "title": "Computer security incident management",
    "field": "general-tech",
    "level": "intermediate",
-   "status": "queued",
+   "status": "written",
    "origin": "news",
    "tags": [
     "trending"
@@ -17751,8 +17752,32 @@
     "trending"
    ],
    "added": "2026-12-17T01:45:08+00:00"
+  },
+  {
+   "id": "advanced-driver-assistance-system",
+   "title": "Advanced driver-assistance system",
+   "field": "general-tech",
+   "level": "intermediate",
+   "status": "queued",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-17T09:21:06+00:00"
+  },
+  {
+   "id": "earth-observation",
+   "title": "Earth observation",
+   "field": "general-tech",
+   "level": "intermediate",
+   "status": "queued",
+   "origin": "news",
+   "tags": [
+    "trending"
+   ],
+   "added": "2026-12-17T09:21:06+00:00"
   }
  ],
  "wiki_crawled_at": "2026-12-15T15:29:20+00:00",
- "updated": "2026-12-17T01:47:06+00:00"
+ "updated": "2026-12-17T09:23:05+00:00"
 }

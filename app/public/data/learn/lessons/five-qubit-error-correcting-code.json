@@ -1,0 +1,90 @@
+{
+ "id": "five-qubit-error-correcting-code",
+ "title": "Five-qubit error correcting code",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T09:22:00+00:00",
+ "tldr": "The five-qubit error correcting code, [[5,1,3]] code, or Laflamme–Miquel–Paz–Zurek code is the smallest quantum error correcting code that can protect a logical qubit from any arbitrary single qubit error. In this code, 5 physical qubits are used to encode the logical qubit.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "With <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi></mstyle></mrow></math> being Pauli matrices and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>I</mi></mstyle></mrow></math> the Identity matrix, this code's generators are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mi>X</mi><mi>Z</mi><mi>Z</mi><mi>X</mi><mi>I</mi><mo>,</mo><mi>I</mi><mi>X</mi><mi>Z</mi><mi>Z</mi><mi>X</mi><mo>,</mo><mi>X</mi><mi>I</mi><mi>X</mi><mi>Z</mi><mi>Z</mi><mo>,</mo><mi>Z</mi><mi>X</mi><mi>I</mi><mi>X</mi><mi>Z</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. Its logical operators are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>X</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">=</mo><mi>X</mi><mi>X</mi><mi>X</mi><mi>X</mi><mi>X</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>Z</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">=</mo><mi>Z</mi><mi>Z</mi><mi>Z</mi><mi>Z</mi><mi>Z</mi></mstyle></mrow></math>. Once the logical qubit is encoded, errors on the physical qubits can be detected via stabilizer measurements. A lookup table that maps the results of the stabilizer measurements to the types and locations of the errors gives the control system of the quantum computer enough information to correct errors.\n\n### Measurements\n\nStabilizer measurements are parity measurements that measure the stabilizers of physical qubits. For example, to measure the first stabilizer (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mi>Z</mi><mi>Z</mi><mi>X</mi><mi>I</mi></mstyle></mrow></math>), a parity measurement of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> of the first qubit, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi></mstyle></mrow></math> on the second, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi></mstyle></mrow></math> on the third, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> on the fourth, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>I</mi></mstyle></mrow></math> on the fifth is performed. Since there are four stabilizers, 4 ancillas will be used to measure them. The first 4 qubits in the image above are the ancillas. The resulting bits from the ancillas is the syndrome; which encodes the type of error that occurred and its location.\n\nA logical qubit can be measured in the computational basis by performing a parity measurement on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>Z</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math>. If the measured ancilla is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn></mstyle></mrow></math>, the logical qubit is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mn>0</mn><mrow><mrow><mi mathvariant=\"normal\">L</mi></mrow></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. If the measured ancilla is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn></mstyle></mrow></math>, the logical qubit is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mn>1</mn><mrow><mrow><mi mathvariant=\"normal\">L</mi></mrow></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>.\n\n### Error correction\n\nIt is possible to compute all the single qubit errors that can occur and how to correct them. This is done by calculating what errors commute with the stabilizers. For example, if there is an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> error on the first qubit and no errors on the others (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">=</mo><mi>X</mi><mi>I</mi><mi>I</mi><mi>I</mi><mi>I</mi></mstyle></mrow></math>), it commutes with the first stabilizer <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>X</mi><mi>I</mi><mi>I</mi><mi>I</mi><mi>I</mi><mo>,</mo><mi>X</mi><mi>Z</mi><mi>Z</mi><mi>X</mi><mi>I</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>. This means that if an X error occurs on the first qubit, the first ancilla qubit will be 0. The second ancilla qubit: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>X</mi><mi>I</mi><mi>I</mi><mi>I</mi><mi>I</mi><mo>,</mo><mi>I</mi><mi>X</mi><mi>Z</mi><mi>Z</mi><mi>X</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, the third: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>X</mi><mi>I</mi><mi>I</mi><mi>I</mi><mi>I</mi><mo>,</mo><mi>X</mi><mi>I</mi><mi>X</mi><mi>Z</mi><mi>Z</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math> and the fourth <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>X</mi><mi>I</mi><mi>I</mi><mi>I</mi><mi>I</mi><mo>,</mo><mi>Z</mi><mi>X</mi><mi>I</mi><mi>X</mi><mi>Z</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">≠</mo><mn>0</mn></mstyle></mrow></math>. So if an X error occurs on the first qubit, the syndrome will be <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0001</mn></mstyle></mrow></math>; which is shown in the table below, to the right of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>. Similar calculations are realized for all other possible errors to fill out the table.\n\nTo correct an error, the same operation is performed on the physical qubit based on its syndrome.\n\n### Encoding\n\nThe first step in executing error corrected quantum computation is to encode the computer's initial state by transforming the physical qubits into logical codewords. The logical codewords for the five qubit code are\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mo stretchy=\"false\">|</mo><msub><mn>0</mn><mrow><mrow><mi mathvariant=\"normal\">L</mi></mrow></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mrow><mo stretchy=\"false\">[</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">|</mo><mn>00000</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>10010</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>01001</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>10100</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>01010</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>11011</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>00110</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>11000</mn><mo stretchy=\"false\">⟩</mo></mtd></mtr><mtr><mtd><mo stretchy=\"false\">−</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">|</mo><mn>11101</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>00011</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>11110</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>01111</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>10001</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>01100</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>10111</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>00101</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">]</mo><mo>,</mo></mtd></mtr></mtable></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mo stretchy=\"false\">|</mo><msub><mn>1</mn><mrow><mrow><mi mathvariant=\"normal\">L</mi></mrow></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></mrow><mo stretchy=\"false\">[</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">|</mo><mn>11111</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>01101</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>10110</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>01011</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>10101</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>00100</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>11001</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>00111</mn><mo stretchy=\"false\">⟩</mo></mtd></mtr><mtr><mtd><mo stretchy=\"false\">−</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">|</mo><mn>00010</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>11100</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>00001</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>10000</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>01110</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>10011</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>01000</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>11010</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">.</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nStabilizer measurements followed by a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>Z</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math> measurement can be used to encode a logical qubit into 5 physical qubits. To prepare <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mn>0</mn><mrow><mrow><mi mathvariant=\"normal\">L</mi></mrow></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, perform stabilizer measurements and apply error correction. After error correction, the logical state is guaranteed to be a logical codeword. If the result of measuring <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>Z</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math> is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn></mstyle></mrow></math>, the logical state is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mn>0</mn><mrow><mrow><mi mathvariant=\"normal\">L</mi></mrow></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>.",
+ "history": "Peter Shor's original quantum error correcting code of 1995 used nine qubits. The five-qubit error correcting code was published independently by two groups in 1996: by Raymond Laflamme, Cesar Miquel, Juan Pablo Paz, and Wojciech H. Zurek and by Charles H. Bennett, David DiVincenzo, John A. Smolin and William Wootters.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Qubit",
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer",
+  "Trapped-ion quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Five-qubit error correcting code?",
+   "back": "The five-qubit error correcting code, [[5,1,3]] code, or Laflamme–Miquel–Paz–Zurek code is the smallest quantum error correcting code that can protect a logical qubit from any arbitrary single qubit error. In this code, 5 physical qubits are used to encode the logical qubit."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Entanglement Evolution in a Five Qubit Error Correction Code",
+   "url": "https://arxiv.org/abs/1011.4900",
+   "summary": "In this paper I explore the entanglement evolution of qubits that are part of a five qubit quantum error correction code subject to various decohering environments. Specifically, I look for possible parallels between the entanglement degradation and the fidelity of the logical qubit of quantum information stored in the physical qubits. In addition, I note the possible exhibition of entanglement sudden death (ESD) due to decoherence and question whether ESD is actually a roadblock to successful quantum computation.",
+   "published": "2010-11-22",
+   "authors": [
+    "Yaakov S. Weinstein"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Error-correcting one-way quantum computation with global entangling gates",
+   "url": "https://arxiv.org/abs/0908.0768",
+   "summary": "We present an approach to one-way quantum computation (1WQC) that can compensate for single-qubit errors, by encoding the logical information residing on physical qubits into five-qubit error-correcting code states. A logical two-qubit cluster state that is the fundamental resource for encoded quantum teleportation is then described by a graph state containing ten vertices with constant degree seven. Universal 1WQC that incorporates error correction requires only multiple copies of this logical two-qubit state and a logical four-qubit linear cluster state, which are prepared only just in advance of their use in order to minimize the accumulation of errors. We suggest how to implement this…",
+   "published": "2009-08-05",
+   "authors": [
+    "Jaewoo Joo",
+    "David L. Feder"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Interference in discrete Wigner functions",
+   "url": "https://arxiv.org/abs/quant-ph/0608200v1",
+   "summary": "We analyse some features of the class of discrete Wigner functions that was recently introduced by Gibbons et al. to represent quantum states of systems with power-of-prime dimensional Hilbert spaces [Phys. Rev. A 70, 062101 (2004)]. We consider \"cat\" states obtained as coherent superpositions of states with positive Wigner function; for such states we show that the oscillations of the discrete Wigner function typically spread over the entire discrete phase-space (including the regions where the two interfering states are localized). This is a generic property which is in sharp contrast with the usual attributes of Wigner functions that make them useful candidates to display the existence…",
+   "published": "2006-08-25",
+   "authors": [
+    "Cecilia Cormick",
+    "Juan Pablo Paz"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Five-qubit error correcting code",
+   "url": "https://en.wikipedia.org/wiki/Five-qubit_error_correcting_code"
+  },
+  {
+   "title": "Entanglement Evolution in a Five Qubit Error Correction Code",
+   "url": "https://arxiv.org/abs/1011.4900"
+  },
+  {
+   "title": "Error-correcting one-way quantum computation with global entangling gates",
+   "url": "https://arxiv.org/abs/0908.0768"
+  },
+  {
+   "title": "Interference in discrete Wigner functions",
+   "url": "https://arxiv.org/abs/quant-ph/0608200v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Five-qubit error correcting code\" (revision 1387264169), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Five-qubit_error_correcting_code",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

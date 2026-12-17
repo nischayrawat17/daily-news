@@ -1,0 +1,93 @@
+{
+ "id": "digital-image-processing",
+ "title": "Digital image processing",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T09:21:17+00:00",
+ "tldr": "Digital image processing is the use of a digital computer to process digital images through an algorithm. As a subcategory or field of digital signal processing, digital image processing has many advantages over analog image processing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It allows a much wider range of algorithms to be applied to the input data and can avoid problems such as the build-up of noise and distortion during processing. Since images are defined over two dimensions (perhaps more), digital image processing may be modeled in the form of multidimensional systems. The generation and development of digital image processing are mainly affected by three factors: first, the development of computers; second, the development of mathematics (especially the creation and improvement of discrete mathematics theory); and third, the demand for a wide range of applications in environment, agriculture, military, industry and medical science has increased.\n\n### Tasks\n\nDigital image processing allows the use of much more complex algorithms, and hence, can offer both more sophisticated performance at simple tasks, and the implementation of methods which would be impossible by analogue means.\n\nIn particular, digital image processing is a concrete application of, and a practical technology based on:\n\n- Classification\n- Feature extraction\n- Multi-scale signal analysis\n- Pattern recognition\n- Projection\n\nSome techniques that are used in digital image processing include:\n\n- Anisotropic diffusion\n- Hidden Markov models\n- Image editing\n- Image restoration\n- Independent component analysis\n- Linear filtering\n- Neural networks\n- Partial differential equations\n- Pixelation\n- Point feature matching\n- Principal components analysis\n- Self-organizing maps\n- Wavelets\n\n### Digital image transformations\n\nFiltering. Digital filters are used to blur and sharpen digital images. Filtering can be performed by:\n\n- convolution with specifically designed kernels (filter array) in the spatial domain\n- masking specific frequency regions in the frequency (Fourier) domain\n\nThe following examples show both methods:\n\nImage padding in Fourier domain filtering. Images are typically padded before being transformed to the Fourier space. The highpass filtered images below illustrate the consequences of different padding techniques:\n\nNotice that the highpass filter shows extra edges when zero-padded compared to the repeated edge padding.\n\nFiltering code examples. MATLAB example for spatial domain highpass filtering.\n\nAffine transformations.\n\n### Challenges\n\n- Noise and distortions: Imperfections in images due to poor lighting, limited sensors, and file compression can result in unclear images that impact accurate image conversion.\n- Variability in image quality: Variations in image quality and resolution, including blurry images and incomplete details, can hinder uniform processing across a database.\n- Object detection and Recognition: Identifying and recognising objects within images, especially in complex scenarios with multiple objects and occlusions, poses a significant challenge.\n- Data annotation and labelling: Labelling diverse and multiple images for machine recognition is crucial for further processing accuracy, as incorrect identification can lead to unrealistic results.",
+ "history": "Many of the techniques of digital image processing, or *digital picture processing* as it was often called, were developed in the 1960s, at Bell Laboratories, the Jet Propulsion Laboratory (JPL), Massachusetts Institute of Technology, University of Maryland, and a few other research facilities, with applications in satellite imagery, wire-photo standards conversion, medical imaging, videophone, character recognition, and photograph enhancement. The purpose of early image processing was to improve the quality of the image. In image processing, the input is a low-quality image, and the output is an image with improved quality. Common image processing includes image enhancement, restoration, encoding, and compression. The first successful application was at JPL where they used image processing techniques such as geometric correction, gradation transformation, noise removal, etc.",
+ "researcher_talk": null,
+ "real_world": "Digital camera images. Digital cameras generally include specialized digital image processing hardware – either dedicated chips or added circuitry on other chips – to convert the raw data from their image sensor into a color-corrected image in a standard image file format. Additional post-processing techniques increase edge sharpness or color saturation to create more naturally looking images.\n\nFilm. *Westworld* (1973) was the first feature film to use digital image processing to pixellate photography to simulate an android's point of view. Image processing is also vastly used to produce the chroma key effect that replaces the background of actors with natural or artistic scenery.\n\nFace detection. Face detection can be implemented with mathematical morphology, the discrete cosine transform (DCT), and horizontal projection.",
+ "connections": [
+  "Signal processing",
+  "Speech processing",
+  "Audio signal processing",
+  "Signal",
+  "Noise (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Digital image processing?",
+   "back": "Digital image processing is the use of a digital computer to process digital images through an algorithm. As a subcategory or field of digital signal processing, digital image processing has many advantages over analog image processing."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review Paper: Noise Models in Digital Image Processing",
+   "url": "https://arxiv.org/abs/1505.03489",
+   "summary": "Noise is always presents in digital images during image acquisition, coding, transmission, and processing steps. Noise is very difficult to remove it from the digital images without the prior knowledge of noise model. That is why, review of noise models are essential in the study of image denoising techniques. In this paper, we express a brief overview of various noise models. These noise models can be selected by analysis of their origin. In this way, we present a complete and quantitative analysis of noise models available in digital images.",
+   "published": "2015-05-13",
+   "authors": [
+    "Ajay Kumar Boyat",
+    "Brijendra Kumar Joshi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Review of Machine Learning Techniques for Applied Eye Fundus and Tongue Digital Image Processing with Diabetes Management System",
+   "url": "https://arxiv.org/abs/2012.15025",
+   "summary": "Diabetes is a global epidemic and it is increasing at an alarming rate. The International Diabetes Federation (IDF) projected that the total number of people with diabetes globally may increase by 48%, from 425 million (year 2017) to 629 million (year 2045). Moreover, diabetes had caused millions of deaths and the number is increasing drastically. Therefore, this paper addresses the background of diabetes and its complications. In addition, this paper investigates innovative applications and past researches in the areas of diabetes management system with applied eye fundus and tongue digital images. Different types of existing applied eye fundus and tongue digital image processing with…",
+   "published": "2020-12-30",
+   "authors": [
+    "Wei Xiang Lim",
+    "Zhiyuan Chen",
+    "Amr Ahmed",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Mammographic Image Enhancement using Digital Image Processing Technique",
+   "url": "https://arxiv.org/abs/1806.11496",
+   "summary": "Abstract PURPOSES this study aims to perform microcalsification detection by performing image enhancement in mammography image by using transformation of negative image and histogram equalization. image mammography with .pgm format changed to. jpg format then processed into negative image result then processed again using histogram equalization. the results of the image enhancement process using negative image techniques and equalization histograms are compared and validated with MSE and PSNR on each mammographic image. CONCLUSION: Image enhancement process on mammography image can be done, however there are only some image that have improved quality, this affected by threshold usage, which…",
+   "published": "2018-06-29",
+   "authors": [
+    "Ardymulya Iswardani",
+    "Wahyu Hidayat"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Digital image processing",
+   "url": "https://en.wikipedia.org/wiki/Digital_image_processing"
+  },
+  {
+   "title": "A Review Paper: Noise Models in Digital Image Processing",
+   "url": "https://arxiv.org/abs/1505.03489"
+  },
+  {
+   "title": "A Review of Machine Learning Techniques for Applied Eye Fundus and Tongue Digital Image Processing with Diabetes Management System",
+   "url": "https://arxiv.org/abs/2012.15025"
+  },
+  {
+   "title": "Mammographic Image Enhancement using Digital Image Processing Technique",
+   "url": "https://arxiv.org/abs/1806.11496"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Digital image processing\" (revision 1389433252), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Digital_image_processing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
