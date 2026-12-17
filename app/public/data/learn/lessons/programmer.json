@@ -1,0 +1,103 @@
+{
+ "id": "programmer",
+ "title": "Programmer",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-17T17:45:03+00:00",
+ "tldr": "A programmer, computer programmer or coder is an author of computer source code, or someone with skill in computer programming. The professional titles software developer and software engineer may be used for jobs that require a programmer.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Job title\n\nA software developer primarily implements software based on specifications and fixes bugs. Other duties may include reviewing code changes and testing. To achieve the required skills for the job, they might obtain a computer science or associate degree, attend a programming boot camp or be self-taught.\n\nA software engineer usually is responsible for the same tasks as a developer plus broader responsibilities of software engineering including architecting and designing new features and applications, targeting new platforms, managing the software development lifecycle (design, implementation, testing, and deployment), leading a team of programmers, communicating with customers, managers and other engineers, considering system stability and quality, and exploring software development methodologies.\n\n### The software industry\n\nThe first company founded specifically to provide software products and services was the Computer Usage Company in 1955. Before that time, computers were programmed either by customers or the few commercial computer manufacturers of the time, such as Sperry Rand and IBM.\n\nThe software industry expanded in the early 1960s, almost immediately after computers were first sold in mass-produced quantities. Universities, governments, and businesses created a demand for software. Many of these programs were written in-house by full-time staff programmers; some were distributed between users of a particular machine for no charge, while others were sold on a commercial basis. Other firms, such as Computer Sciences Corporation (founded in 1959), also started to grow.\n\n### Nature of the work\n\nComputer programmers write, test, debug, and maintain the detailed instructions, called computer programs, that computers must follow to perform their functions. Programmers also conceive, design, and test logical structures for solving problems by computer. Many technical innovations in programming — advanced computing technologies and sophisticated new languages and programming tools — have redefined the role of a programmer and elevated much of the programming work done today. Job titles and descriptions may vary, depending on the organization.\n\nProgrammers work in many settings, including corporate information technology (IT) departments, big software companies, small service firms and government entities of all sizes. Many professional programmers also work for consulting companies at client sites as contractors.",
+ "history": "British countess and mathematician Ada Lovelace is often considered to be the first computer programmer. She authored an algorithm for calculating Bernoulli numbers on the Charles Babbage analytical engine, which was published in October 1942. As the machine was not completed in her lifetime, she never experienced the algorithm in action.\n\nIn 1941, German civil engineer Konrad Zuse was the first person to execute a program on a working, program-controlled, electronic computer. From 1943 to 1945, per computer scientist Wolfgang K. Giloi and AI professor Raúl Rojas et al., Zuse created the first, high-level programming language, Plankalkül.\n\nMembers of the 1945 ENIAC programming team of Kay McNulty, Betty Jennings, Betty Snyder, Marlyn Wescoff, Fran Bilas and Ruth Lichterman have since been credited as the first professional computer programmers.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer programming",
+  "Computer science",
+  "Software engineering"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Programmer?",
+   "back": "A programmer, computer programmer or coder is an author of computer source code, or someone with skill in computer programming. The professional titles software developer and software engineer may be used for jobs that require a programmer."
+  }
+ ],
+ "figure": {
+  "file": "Two_women_operating_ENIAC_(full_resolution).jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Two_women_operating_ENIAC_%28full_resolution%29.jpg/960px-Two_women_operating_ENIAC_%28full_resolution%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg",
+  "description": "Two of the ENIAC programmers, are preparing the computer for Demonstration Day in February 1946. \"U.S. Army Photo\" from the archives of the ARL Technical Library. Left: Betty Jennings (Mrs. Bartik), right: Frances Bilas (Mrs. Spence).",
+  "author": "Unidentified U.S. Army photographer",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "An Unofficial FastLAS Tutorial: A Programmer's Guide",
+   "url": "https://arxiv.org/abs/2607.23557",
+   "summary": "FastLAS is a scalable system for Inductive Logic Programming (ILP): you give it some background knowledge, a language bias, and a set of examples, and it searches for a set of logic program rules (a hypothesis) that explains the examples. These notes are a hands-on introduction to writing FastLAS programs. They are organised as a programmer's guide: syntax first, then a ladder of worked, numbered examples of increasing difficulty. Every self-contained example here has been run against FastLAS 2.2.0 and shows the tool's actual output. We keep theory to the minimum needed to write correct programs; throughout, set-off notes flag where FastLAS differs from its sibling system ILASP, and where…",
+   "published": "2026-07-26",
+   "authors": [
+    "Fabio Aurelio D'Asaro"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Cartan's KAK Decomposition for QC Programmers",
+   "url": "https://arxiv.org/abs/quant-ph/0507171v1",
+   "summary": "This paper presents no new results; its goals are purely pedagogical. A special case of the Cartan Decomposition has found much utility in the field of quantum computing, especially in its sub-field of quantum compiling. This special case allows one to factor a general 2-qubit operation (i.e., an element of U(4)) into local operations applied before and after a three parameter, non-local operation. In this paper, we give a complete and rigorous proof of this special case of Cartan's Decomposition. From the point of view of QC programmers who might not be familiar with the subtleties of Lie Group Theory, the proof given here has the virtues, that it is constructive in nature, and that it…",
+   "published": "2005-07-18",
+   "authors": [
+    "Robert R. Tucci"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Bridging Behavioral Biometrics and Source Code Stylometry: A Survey of Programmer Attribution",
+   "url": "https://arxiv.org/abs/2603.11150",
+   "summary": "Programmer attribution seeks to identify or verify the author of a source code artifact using stylistic, structural, or behavioural characteristics. This problem has been studied across software engineering, security, and digital forensics, resulting in a growing and methodologically diverse set of publications. This paper presents a systematic mapping study of programmer attribution research focused on source code analysis. From an initial set of 135 candidate publications, 47 studies published between 2012 and 2025 were selected through a structured screening process. The included works are analysed along several dimensions, including authorship tasks, feature categories, learning and…",
+   "published": "2026-03-11",
+   "authors": [
+    "Marek Horvath",
+    "Emilia Pietrikova",
+    "Diomidis Spinellis"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Programmer",
+   "url": "https://en.wikipedia.org/wiki/Programmer"
+  },
+  {
+   "title": "Wikimedia Commons: Two_women_operating_ENIAC_(full_resolution).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg"
+  },
+  {
+   "title": "An Unofficial FastLAS Tutorial: A Programmer's Guide",
+   "url": "https://arxiv.org/abs/2607.23557"
+  },
+  {
+   "title": "An Introduction to Cartan's KAK Decomposition for QC Programmers",
+   "url": "https://arxiv.org/abs/quant-ph/0507171v1"
+  },
+  {
+   "title": "Bridging Behavioral Biometrics and Source Code Stylometry: A Survey of Programmer Attribution",
+   "url": "https://arxiv.org/abs/2603.11150"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Programmer\" (revision 1390050715), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Programmer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

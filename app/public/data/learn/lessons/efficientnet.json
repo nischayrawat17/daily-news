@@ -1,0 +1,93 @@
+{
+ "id": "efficientnet",
+ "title": "EfficientNet",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T17:44:18+00:00",
+ "tldr": "EfficientNet is a family of convolutional neural networks (CNNs) for computer vision published by researchers at Google AI in 2019. Its key innovation is compound scaling, which uniformly scales all dimensions of depth, width, and resolution using a single parameter.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "EfficientNet models have been adopted in various computer vision tasks, including image classification, object detection, and segmentation.\n\n### Compound scaling\n\nEfficientNet introduces compound scaling, which, instead of scaling one dimension of the network at a time, such as depth (number of layers), width (number of channels), or resolution (input image size), uses a compound coefficient <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> to scale all three dimensions simultaneously. Specifically, given a baseline network, the depth, width, and resolution are scaled according to the following equations:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mrow><mtext>depth multiplier: </mtext></mrow><mi>d</mi></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msup><mi>α</mi><mrow><mi>ϕ</mi></mrow></msup></mtd></mtr><mtr><mtd><mrow><mtext>width multiplier: </mtext></mrow><mi>w</mi></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msup><mi>β</mi><mrow><mi>ϕ</mi></mrow></msup></mtd></mtr><mtr><mtd><mrow><mtext>resolution multiplier: </mtext></mrow><mi>r</mi></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msup><mi>γ</mi><mrow><mi>ϕ</mi></mrow></msup></mtd></mtr></mtable></mstyle></mrow></math>subject to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo stretchy=\"false\">⋅</mo><msup><mi>β</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">⋅</mo><msup><mi>γ</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">≈</mo><mn>2</mn></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo stretchy=\"false\">≥</mo><mn>1</mn><mo>,</mo><mi>β</mi><mo stretchy=\"false\">≥</mo><mn>1</mn><mo>,</mo><mi>γ</mi><mo stretchy=\"false\">≥</mo><mn>1</mn></mstyle></mrow></math>. The <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo stretchy=\"false\">⋅</mo><msup><mi>β</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">⋅</mo><msup><mi>γ</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">≈</mo><mn>2</mn></mstyle></mrow></math> condition is such that increasing <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> by a factor of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϕ</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> would increase the total FLOPs of running the network on an image approximately <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><msub><mi>ϕ</mi><mrow><mn>0</mn></mrow></msub></mrow></msup></mstyle></mrow></math> times. The hyperparameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>β</mi></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi></mstyle></mrow></math> are determined by a small grid search. The original paper suggested 1.2, 1.1, and 1.15, respectively.\n\n### Variants\n\nEfficientNet has been adapted for fast inference on edge TPUs and centralized TPU or GPU clusters by NAS.\n\nEfficientNet V2 was published in June 2021. The architecture was improved by further NAS search with more types of convolutional layers. It also introduced a training method, which progressively increases image size during training, and uses regularization techniques like dropout, RandAugment, and Mixup. The authors claim this approach mitigates accuracy drops often associated with progressive resizing.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "AlphaEvolve",
+  "AlphaGo"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is EfficientNet?",
+   "back": "EfficientNet is a family of convolutional neural networks (CNNs) for computer vision published by researchers at Google AI in 2019. Its key innovation is compound scaling, which uniformly scales all dimensions of depth, width, and resolution using a single parameter."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "EfficientNet for Brain-Lesion classification",
+   "url": "https://arxiv.org/abs/2208.04616",
+   "summary": "In the development of technology, there are increasing cases of brain disease, there are more treatments proposed and achieved a positive result. However, with Brain-Lesion, the early diagnoses can improve the possibility for successful treatment and can help patients recuperate better. From this reason, Brain-Lesion is one of the controversial topics in medical images analysis nowadays. With the improvement of the architecture, there is a variety of methods that are proposed and achieve competitive scores. In this paper, we proposed a technique that uses efficient-net for 3D images, especially the Efficient-net B0 for Brain-Lesion classification task solution, and achieve the competitive…",
+   "published": "2022-08-09",
+   "authors": [
+    "Quoc-Huy Trinh",
+    "Trong-Hieu Nguyen Mau",
+    "Radmir Zosimov",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Classifying Histopathologic Glioblastoma Sub-regions with EfficientNet",
+   "url": "https://arxiv.org/abs/2511.08896",
+   "summary": "Glioblastoma (GBM) is the most common aggressive, fast-growing brain tumor, with a grim prognosis. Despite clinical diagnostic advancements, there have not been any substantial improvements to patient prognosis. Histopathological assessment of excised tumors is the first line of clinical diagnostic routine. We hypothesize that automated, robust, and accurate identification of distinct histological sub-regions within GBM could contribute to morphologically understanding this disease at scale. In this study, we designed a four-step deep learning approach to classify six (6) histopathological regions and quantitatively evaluated it on the BraTS-Path 2024 challenge dataset, which includes…",
+   "published": "2025-11-12",
+   "authors": [
+    "Sanyukta Adap",
+    "Ujjwal Baid",
+    "Spyridon Bakas"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Galaxy Morphology Classification using EfficientNet Architectures",
+   "url": "https://arxiv.org/abs/2008.13611",
+   "summary": "We study the usage of EfficientNets and their applications to Galaxy Morphology Classification. We explore the usage of EfficientNets into predicting the vote fractions of the 79,975 testing images from the Galaxy Zoo 2 challenge on Kaggle. We evaluate this model using the standard competition metric i.e. rmse score and rank among the top 3 on the public leaderboard with a public score of 0.07765. We propose a fine-tuned architecture using EfficientNetB5 to classify galaxies into seven classes - completely round smooth, in-between smooth, cigarshaped smooth, lenticular, barred spiral, unbarred spiral and irregular. The network along with other popular convolutional networks are used to…",
+   "published": "2020-08-31",
+   "authors": [
+    "Shreyas Kalvankar",
+    "Hrushikesh Pandit",
+    "Pranav Parwate"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: EfficientNet",
+   "url": "https://en.wikipedia.org/wiki/EfficientNet"
+  },
+  {
+   "title": "EfficientNet for Brain-Lesion classification",
+   "url": "https://arxiv.org/abs/2208.04616"
+  },
+  {
+   "title": "Classifying Histopathologic Glioblastoma Sub-regions with EfficientNet",
+   "url": "https://arxiv.org/abs/2511.08896"
+  },
+  {
+   "title": "Galaxy Morphology Classification using EfficientNet Architectures",
+   "url": "https://arxiv.org/abs/2008.13611"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"EfficientNet\" (revision 1388602353), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/EfficientNet",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

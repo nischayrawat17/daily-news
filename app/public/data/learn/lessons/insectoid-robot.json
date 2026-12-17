@@ -1,0 +1,76 @@
+{
+ "id": "insectoid-robot",
+ "title": "Insectoid robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T17:45:21+00:00",
+ "tldr": "An insectoid robot is a, usually small, robot featuring some insect-like features. These can include the methods of locomotion (including flying), methods of navigation, and artificial intelligence based on insect models.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Many of the problems faced by miniature robot designers have been solved by insect evolution. Researchers therefore look to insects for inspiration and solutions.\n\n### Locomotion\n\nWalking. Robot locomotion has frequently been inspired by insect physiology. These robots typically take the form of a hexapod. Research has become multidisciplinary, involving not only robotics engineers, but also biologists, especially neurobiologists. Engineers gain from thisrelationship by acquiring a better understanding of the functioning of the insects they have used to model their robots. Biologists in turn, gain a platform on which they can test their theories of insect motor control.\n\nBuilding a robot that can walk on a flat surface in the laboratory is a fairly straightforward task. A hexapod robot with mechanically linked simple pegs for legs will achieve this task.\n\n### Artificial intelligence\n\nInsects have very little resource to devote to intelligence in the human sense of brain processing power. The number of neurons in an insect varies by species from one million to as few as ten thousand. By comparison, humans have 86 billion neurons. Further, large brains are extremely energy hungry. Insects must therefore find other methods of developing intelligence such as embodying intelligence in hardware, local sensor-motor connections, and swarm intelligence. At one time it was hoped that robots would avoid the need for such solutions because of the rapidly increasing processing power and decreasing size of computers according to Moore's law. However, this process seems to be reaching its limit and insect solutions look increasingly attractive.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot locomotion",
+  "Artificial intelligence",
+  "Hexapod (robotics)",
+  "BEAM robotics",
+  "Moore's law"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Insectoid robot?",
+   "back": "An insectoid robot is a, usually small, robot featuring some insect-like features. These can include the methods of locomotion (including flying), methods of navigation, and artificial intelligence based on insect models."
+  }
+ ],
+ "figure": {
+  "file": "Robot_Bug.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Robot_Bug.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Robot_Bug.jpg",
+  "description": "NASA studied the Ghengis prototype in 1992. Many planetary explorers are modeled on insects and birds.",
+  "author": "NASA",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "DeepCPG Policies for Robot Locomotion",
+   "url": "https://arxiv.org/abs/2302.13191",
+   "summary": "Central Pattern Generators (CPGs) form the neural basis of the observed rhythmic behaviors for locomotion in legged animals. The CPG dynamics organized into networks allow the emergence of complex locomotor behaviors. In this work, we take this inspiration for developing walking behaviors in multi-legged robots. We present novel DeepCPG policies that embed CPGs as a layer in a larger neural network and facilitate end-to-end learning of locomotion behaviors in deep reinforcement learning (DRL) setup. We demonstrate the effectiveness of this approach on physics engine-based insectoid robots. We show that, compared to traditional approaches, DeepCPG policies allow sample-efficient end-to-end…",
+   "published": "2023-02-25",
+   "authors": [
+    "Aditya M. Deshpande",
+    "Eric Hurd",
+    "Ali A. Minai",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Insectoid robot",
+   "url": "https://en.wikipedia.org/wiki/Insectoid_robot"
+  },
+  {
+   "title": "Wikimedia Commons: Robot_Bug.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Robot_Bug.jpg"
+  },
+  {
+   "title": "DeepCPG Policies for Robot Locomotion",
+   "url": "https://arxiv.org/abs/2302.13191"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Insectoid robot\" (revision 1382200410), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Insectoid_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

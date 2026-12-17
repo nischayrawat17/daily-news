@@ -1,0 +1,93 @@
+{
+ "id": "egocentric-vision",
+ "title": "Egocentric vision",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T17:45:10+00:00",
+ "tldr": "Egocentric vision or first-person vision is a sub-field of computer vision that entails analyzing images and videos captured by a wearable camera, which is typically worn on the head or on the chest and naturally approximates the visual field of the camera wearer. Consequently, visual data capture the part of the scene on which the user focuses to carry out the task at hand and offer a valuable perspective to understand the user's activities and their context in a naturalistic setting.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The wearable camera looking forwards is often supplemented with a camera looking inward at the user's eye and able to measure a user's eye gaze, which is useful to reveal attention and to better understand the user's activity and intentions.\n\n### Technical challenges\n\nWearable cameras are small and lightweight digital recording devices that capture images and video from a first-person perspective. Depending on the device, recording may be automatic, and resolution and frame rate may vary.\n\nDepending on the frame rate, it is common to distinguish between photo-cameras (also called lifelogging cameras) and video-cameras.\n\n- The former (e.g., Narrative Clip and Microsoft SenseCam), are commonly worn on the chest, and are characterized by a very low frame rate (up to 2fpm) that allows to capture images over a long period of time without the need of recharging the battery. Consequently, they offer considerable potential for inferring knowledge about e.g. behaviour patterns, habits or lifestyle of the user.",
+ "history": "The idea of using a wearable camera to gather visual data from a first-person perspective dates back to the 70s, when Steve Mann invented \"Digital Eye Glass\", a device that, when worn, causes the human eye itself to effectively become both an electronic camera and a television display.\n\nSubsequently, wearable cameras were used for health-related applications in the context of Humanistic Intelligence and Wearable AI. Egocentric vision is best done from the point-of-eye, but may also be done by way of a neck-worn camera when eyeglasses would be in-the-way. This neck-worn variant was popularized by way of the Microsoft SenseCam in 2006 for experimental health research works.",
+ "researcher_talk": null,
+ "real_world": "A collection of studies published in a special theme issue of the American Journal of Preventive Medicine has demonstrated the potential of lifelogs captured through wearable cameras from a number of viewpoints. In particular, it has been shown that used as a tool for understanding and tracking lifestyle behaviour, lifelogs would enable the prevention of noncommunicable diseases associated to unhealthy trends and risky profiles (such as obesity and depression). In addition, used as a tool of re-memory cognitive training, lifelogs would enable the prevention of cognitive and functional decline in elderly people.\n\nMore recently, egocentric cameras have been used to study human and animal cognition, human-human social interaction, human-robot interaction, human expertise in complex tasks.",
+ "connections": [
+  "Computer vision",
+  "Activity recognition",
+  "Augmented reality"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Egocentric vision?",
+   "back": "Egocentric vision or first-person vision is a sub-field of computer vision that entails analyzing images and videos captured by a wearable camera, which is typically worn on the head or on the chest and naturally approximates the visual field of the camera wearer. Consequently, visual data capture the part of the scene on which the user focuses to carry out the task at hand and offer a valuable perspective to understand the user's activities and their context in a naturalistic setting."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Challenges and Trends in Egocentric Vision: A Survey",
+   "url": "https://arxiv.org/abs/2503.15275",
+   "summary": "With the rapid development of artificial intelligence technologies and wearable devices, egocentric vision understanding has emerged as a new and challenging research direction, gradually attracting widespread attention from both academia and industry. Egocentric vision captures visual and multimodal data through cameras or sensors worn on the human body, offering a unique perspective that simulates human visual experiences. This paper provides a comprehensive survey of the research on egocentric vision understanding, systematically analyzing the components of egocentric scenes and categorizing the tasks into four main areas: subject understanding, object understanding, environment…",
+   "published": "2025-03-19",
+   "authors": [
+    "Xiang Li",
+    "Heqian Qiu",
+    "Lanxiao Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Analysis of the hands in egocentric vision: A survey",
+   "url": "https://arxiv.org/abs/1912.10867",
+   "summary": "Egocentric vision (a.k.a. first-person vision - FPV) applications have thrived over the past few years, thanks to the availability of affordable wearable cameras and large annotated datasets. The position of the wearable camera (usually mounted on the head) allows recording exactly what the camera wearers have in front of them, in particular hands and manipulated objects. This intrinsic advantage enables the study of the hands from multiple perspectives: localizing hands and their parts within the images; understanding what actions and activities the hands are involved in; and developing human-computer interfaces that rely on hand gestures. In this survey, we review the literature that…",
+   "published": "2019-12-23",
+   "authors": [
+    "Andrea Bandini",
+    "José Zariffa"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Predicting the Future from First Person (Egocentric) Vision: A Survey",
+   "url": "https://arxiv.org/abs/2107.13411",
+   "summary": "Egocentric videos can bring a lot of information about how humans perceive the world and interact with the environment, which can be beneficial for the analysis of human behaviour. The research in egocentric video analysis is developing rapidly thanks to the increasing availability of wearable devices and the opportunities offered by new large-scale egocentric datasets. As computer vision techniques continue to develop at an increasing pace, the tasks related to the prediction of future are starting to evolve from the need of understanding the present. Predicting future human activities, trajectories and interactions with objects is crucial in applications such as human-robot interaction,…",
+   "published": "2021-07-28",
+   "authors": [
+    "Ivan Rodin",
+    "Antonino Furnari",
+    "Dimitrios Mavroedis",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Egocentric vision",
+   "url": "https://en.wikipedia.org/wiki/Egocentric_vision"
+  },
+  {
+   "title": "Challenges and Trends in Egocentric Vision: A Survey",
+   "url": "https://arxiv.org/abs/2503.15275"
+  },
+  {
+   "title": "Analysis of the hands in egocentric vision: A survey",
+   "url": "https://arxiv.org/abs/1912.10867"
+  },
+  {
+   "title": "Predicting the Future from First Person (Egocentric) Vision: A Survey",
+   "url": "https://arxiv.org/abs/2107.13411"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Egocentric vision\" (revision 1379323027), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Egocentric_vision",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

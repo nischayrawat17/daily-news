@@ -1,0 +1,108 @@
+{
+ "id": "antibiotic",
+ "title": "Antibiotic",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-17T17:46:07+00:00",
+ "tldr": "An antibiotic is a type of antimicrobial substance which is active against bacteria. It is the most important type of antibacterial agent for fighting bacterial infections, and antibiotic medications are widely used in the treatment and prevention of such infections.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "They may either kill or inhibit the growth of bacteria. A limited number of antibiotics also possess antiprotozoal activity, but antibiotics are not effective against viruses or fungi. Sometimes, the term *antibiotic*—literally \"opposing life\", from the Greek roots ἀντι *anti*, \"against\" and βίος *bios*, \"life\"—is broadly used to refer to any substance used against microbes, but in normal medical usage antibiotics (such as penicillin) are those produced naturally (by one microorganism fighting another), whereas non-antibiotic antibacterials (such as sulfonamides and antiseptics) are fully synthetic. However, both classes have the same effect of killing or preventing the growth of microorganisms, and both are included in antimicrobial chemotherapy.\n\n### Early history\n\nThe earliest use of antibiotics was found in northern Sudan, where ancient Sudanese societies as early as 350–550 CE were systematically consuming antibiotics as part of their diet. Chemical analyses of Nubian skeletons show consistent, high levels of tetracycline, a powerful antibiotic. Researchers believe they were brewing beverages from grain fermented with *Streptomyces*, a bacterium that naturally produces tetracycline. This intentional routine use of antibiotics marks a foundational moment in medical history.\n\nGiven the amount of tetracycline there, they had to know what they were doing.\n\nIn other ancient civilizations, including Egypt, China, Serbia, Greece, and Rome, later evidence shows topical application of moldy bread to treat infections.\n\n### Etymology\n\nThe term 'antibiosis', meaning \"against life\", was introduced by the French bacteriologist Jean Paul Vuillemin as a descriptive name of the phenomenon exhibited by these early antibacterial drugs. Antibiosis was first described in 1877 in bacteria when Louis Pasteur and Robert Koch observed that an airborne bacillus could inhibit the growth of *Bacillus anthracis*. These drugs were later renamed antibiotics by Selman Waksman, an American microbiologist, in 1947.\n\nThe term *antibiotic* was first used in 1942 by Selman Waksman and his collaborators in journal articles to describe any substance produced by a microorganism that is antagonistic to the growth of other microorganisms in high dilution.\n\n### Side effects\n\nAntibiotics are screened for any negative effects before their approval for clinical use, and are usually considered safe and well tolerated. However, some antibiotics have been associated with a wide extent of adverse side effects ranging from mild to very severe depending on the type of antibiotic used, the microbes targeted, and the individual patient. Side effects may reflect the pharmacological or toxicological properties of the antibiotic or may involve hypersensitivity or allergic reactions. Adverse effects range from fever and nausea to major allergic reactions, including photodermatitis and anaphylaxis.",
+ "history": "Before the early 20th century, treatments for infections were based primarily on medicinal folklore. Mixtures with antimicrobial properties used in the treatment of infections were described over 2,000 years ago. Many ancient cultures, including the ancient Egyptians and ancient Greeks, used specially selected mold and plant materials to treat infections. Nubian mummies studied in the 1990s were found to contain significant levels of tetracycline. The beer brewed at that time was conjectured to have been the source. The use of antibiotics in modern medicine began with the discovery of synthetic antibiotics derived from dyes. Various essential oils have been shown to have anti-microbial properties. Along with this, the plants from which these oils have been derived can be used as niche anti-microbial agents.\n\nSynthetic antibiotics derived from dyes.",
+ "researcher_talk": null,
+ "real_world": "Medical uses. Antibiotics are used to treat or prevent bacterial infections and sometimes protozoan infections (metronidazole is effective against a number of parasitic diseases). When an infection is suspected of being responsible for an illness but the responsible pathogen has not been identified, an empiric therapy is adopted. This involves the administration of a broad-spectrum antibiotic based on the signs and symptoms presented and is initiated pending laboratory results that can take several days.\n\nWhen the responsible pathogenic microorganism is already known or has been identified, definitive therapy can be started. This will usually involve the use of a narrow-spectrum antibiotic. The choice of antibiotic given will also be based on its cost.",
+ "connections": [
+  "Disease outbreak"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Antibiotic?",
+   "back": "An antibiotic is a type of antimicrobial substance which is active against bacteria. It is the most important type of antibacterial agent for fighting bacterial infections, and antibiotic medications are widely used in the treatment and prevention of such infections."
+  }
+ ],
+ "figure": {
+  "file": "Staphylococcus_aureus_(AB_Test).jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Staphylococcus_aureus_%28AB_Test%29.jpg/960px-Staphylococcus_aureus_%28AB_Test%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus_(AB_Test).jpg",
+  "description": "Staphylococcus aureus - Antibiotics Test plate",
+  "author": "CDC / Provider: Don Stalons",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A deep reinforcement learning platform for antibiotic discovery",
+   "url": "https://arxiv.org/abs/2509.18153",
+   "summary": "Antimicrobial resistance (AMR) is projected to cause up to 10 million deaths annually by 2050, underscoring the urgent need for new antibiotics. Here we present ApexAmphion, a deep-learning framework for de novo design of antibiotics that couples a 6.4-billion-parameter protein language model with reinforcement learning. The model is first fine-tuned on curated peptide data to capture antimicrobial sequence regularities, then optimised with proximal policy optimization against a composite reward that combines predictions from a learned minimum inhibitory concentration (MIC) classifier with differentiable physicochemical objectives. In vitro evaluation of 100 designed peptides showed low MIC…",
+   "published": "2025-09-16",
+   "authors": [
+    "Hanqun Cao",
+    "Marcelo D. T. Torres",
+    "Jingjie Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimizing Gene-Based Testing for Antibiotic Resistance Prediction",
+   "url": "https://arxiv.org/abs/2502.14919",
+   "summary": "Antibiotic Resistance (AR) is a critical global health challenge that necessitates the development of cost-effective, efficient, and accurate diagnostic tools. Given the genetic basis of AR, techniques such as Polymerase Chain Reaction (PCR) that target specific resistance genes offer a promising approach for predictive diagnostics using a limited set of key genes. This study introduces GenoARM, a novel framework that integrates reinforcement learning (RL) with transformer-based models to optimize the selection of PCR gene tests and improve AR predictions, leveraging observed metadata for improved accuracy. In our evaluation, we developed several high-performing baselines and compared them…",
+   "published": "2025-02-19",
+   "authors": [
+    "David Hagerman",
+    "Anna Johnning",
+    "Roman Naeem",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimising antibiotic switching via forecasting of patient physiology",
+   "url": "https://arxiv.org/abs/2603.08242",
+   "summary": "Timely transition from intravenous (IV) to oral antibiotic therapy shortens hospital stays, reduces catheter-related infections, and lowers healthcare costs, yet one in five patients in England remain on IV antibiotics despite meeting switching criteria. Clinical decision support systems can improve switching rates, but approaches that learn from historical decisions reproduce the delays and inconsistencies of routine practice. We propose using neural processes to model vital sign trajectories probabilistically, predicting switch-readiness by comparing forecasts against clinical guidelines rather than learning from past actions, and ranking patients to prioritise clinical review. The design…",
+   "published": "2026-03-09",
+   "authors": [
+    "Magnus Ross",
+    "Nel Swanepoel",
+    "Akish Luintel",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Antibiotic",
+   "url": "https://en.wikipedia.org/wiki/Antibiotic"
+  },
+  {
+   "title": "Wikimedia Commons: Staphylococcus_aureus_(AB_Test).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus_(AB_Test).jpg"
+  },
+  {
+   "title": "A deep reinforcement learning platform for antibiotic discovery",
+   "url": "https://arxiv.org/abs/2509.18153"
+  },
+  {
+   "title": "Optimizing Gene-Based Testing for Antibiotic Resistance Prediction",
+   "url": "https://arxiv.org/abs/2502.14919"
+  },
+  {
+   "title": "Optimising antibiotic switching via forecasting of patient physiology",
+   "url": "https://arxiv.org/abs/2603.08242"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Antibiotic\" (revision 1391193207), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Antibiotic",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "hamiltonian-quantum-computation",
+ "title": "Hamiltonian quantum computation",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T17:44:24+00:00",
+ "tldr": "Hamiltonian quantum computation is a form of quantum computing. Unlike methods of quantum computation such as the adiabatic, measurement-based and circuit model where external control is used to apply operations on a register of qubits, Hamiltonian quantum computers operate without external control.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Definition\n\nGiven a list of quantum gates described as unitaries <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>U</mi><mrow><mn>2</mn></mrow></msub><mi>...</mi><msub><mi>U</mi><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math>, define a hamiltonian\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mrow><mi>k</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mo stretchy=\"false\">|</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mi>i</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⊗</mo><msub><mi>U</mi><mrow><mrow><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mi>i</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⊗</mo><msubsup><mi>U</mi><mrow><mrow><mi>i</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow><mrow><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">†</mo></mrow></msubsup></mstyle></mrow></math>\n\nEvolving this Hamiltonian on a state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ϕ</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mi>100..00</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> composed of a clock register ( <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>100..00</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>) that constaines <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mstyle></mrow></math> qubits and a data register (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>) will output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ϕ</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>i</mi><mi>H</mi><mi>t</mi></mrow></mrow></msup><mo stretchy=\"false\">|</mo><msub><mi>ϕ</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. At a time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, the state of the clock register can be <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>000..01</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. When that happens, the state of the data register will be <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>U</mi><mrow><mn>2</mn></mrow></msub><mi>...</mi><msub><mi>U</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. The computation is complete and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ϕ</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mi>000..01</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⊗</mo><msub><mi>U</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>U</mi><mrow><mn>2</mn></mrow></msub><mi>...</mi><msub><mi>U</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>.",
+ "history": "Hamiltonian quantum computation was the pioneering model of quantum computation, first proposed by Paul Benioff in 1980. Benioff's motivation for building a quantum mechanical model of a computer was to have a quantum mechanical description of artificial intelligence and to create a computer that would dissipate the least amount of energy allowable by the laws of physics. However, his model was not time-independent and local. Richard Feynman, independent of Benioff, also wanted to provide a description of a computer based on the laws of quantum physics. He solved the problem of a time-independent and local Hamiltonian by proposing a continuous-time quantum walk that could perform universal quantum computation. Superconducting qubits, Ultracold atoms and non-linear photonics have been proposed as potential experimental implementations of Hamiltonian quantum computers.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adiabatic quantum computation",
+  "Quantum computing",
+  "Superconducting quantum computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hamiltonian quantum computation?",
+   "back": "Hamiltonian quantum computation is a form of quantum computing. Unlike methods of quantum computation such as the adiabatic, measurement-based and circuit model where external control is used to apply operations on a register of qubits, Hamiltonian quantum computers operate without external control."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Hamiltonian quantum computing with superconducting qubits",
+   "url": "https://arxiv.org/abs/1812.00454",
+   "summary": "We consider how the Hamiltonian Quantum Computing scheme introduced in [arXiv:1509.01278] can be implemented using a 2D array of superconducting transmon qubits. We show how the scheme requires the engineering of strong attractive cross-Kerr and weak flip-flop or hopping interactions and we detail how this can be achieved. Our proposal uses a new electric circuit for obtaining the attractive cross-Kerr coupling between transmons via a dipole-like element. We discuss and numerically analyze the forward motion and execution of the computation and its dependence on coupling strengths and their variability. We extend [arXiv:1509.01278] by explicitly showing how to construct a direct Toffoli…",
+   "published": "2018-12-02",
+   "authors": [
+    "Alessandro Ciani",
+    "Barbara M. Terhal",
+    "David P. DiVincenzo"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hamiltonian quantum computer in one dimension",
+   "url": "https://arxiv.org/abs/1512.06775",
+   "summary": "Quantum computation can be achieved by preparing an appropriate initial product state of qudits and then letting it evolve under a fixed Hamiltonian. The readout is made by measurement on individual qudits at some later time. This approach is called the Hamiltonian quantum computation and it includes, for example, the continuous-time quantum cellular automata and the universal quantum walk. We consider one spatial dimension and study the compromise between the locality $k$ and the local Hilbert space dimension $d$. For geometrically 2-local (i.e., $k=2$), it is known that $d=8$ is already sufficient for universal quantum computation but the Hamiltonian is not translationally invariant. As…",
+   "published": "2015-12-21",
+   "authors": [
+    "Tzu-Chieh Wei",
+    "John C. Liang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Universal 2-local Hamiltonian Quantum Computing",
+   "url": "https://arxiv.org/abs/1002.0420",
+   "summary": "We present a Hamiltonian quantum computation scheme universal for quantum computation (BQP). Our Hamiltonian is a sum of a polynomial number (in the number of gates L in the quantum circuit) of time-independent, constant-norm, 2-local qubit-qubit interaction terms. Furthermore, each qubit in the system interacts only with a constant number of other qubits. The computer runs in three steps - starts in a simple initial product-state, evolves it for time of order L^2 (up to logarithmic factors) and wraps up with a two-qubit measurement. Our model differs from the previous universal 2-local Hamiltonian constructions in that it does not use perturbation gadgets, does not need large energy…",
+   "published": "2010-02-02",
+   "authors": [
+    "Daniel Nagaj"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hamiltonian quantum computation",
+   "url": "https://en.wikipedia.org/wiki/Hamiltonian_quantum_computation"
+  },
+  {
+   "title": "Hamiltonian quantum computing with superconducting qubits",
+   "url": "https://arxiv.org/abs/1812.00454"
+  },
+  {
+   "title": "Hamiltonian quantum computer in one dimension",
+   "url": "https://arxiv.org/abs/1512.06775"
+  },
+  {
+   "title": "Universal 2-local Hamiltonian Quantum Computing",
+   "url": "https://arxiv.org/abs/1002.0420"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hamiltonian quantum computation\" (revision 1370484366), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hamiltonian_quantum_computation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

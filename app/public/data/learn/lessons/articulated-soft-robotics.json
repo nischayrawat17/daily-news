@@ -1,0 +1,95 @@
+{
+ "id": "articulated-soft-robotics",
+ "title": "Articulated soft robotics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T17:45:07+00:00",
+ "tldr": "The term “soft robots” designs a broad class of robotic systems whose architecture includes soft elements, with much higher elasticity than traditional rigid robots. Articulated Soft Robots are robots with both soft and rigid parts, inspired to the muscloloskeletal system of vertebrate animals – from reptiles to birds to mammalians to humans.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Compliance is typically concentrated in actuators, transmission and joints (corresponding to muscles, tendons and articulations) while structural stability is provided by rigid or semi-rigid links (corresponding to bones in vertebrates). The other subgroup in the broad family of soft robots includes continuum soft robots, i.e. robots whose body is a deformable continuum, including its structural, actuating and sensing elements, and take inspiration from invertebrate animals such as octopuses or slugs, or parts of animals, such as an elephant trunk. Soft robots are often designed to exhibit natural behaviours, robustness and adaptivity, and sometimes mimick the mechanical characteristics of biological systems.\n\n### Characteristics and Design\n\nArticulated Soft Robots are built taking inspiration from the intrinsic properties of muscle-skeletal system of vertebrates, whose compliant nature enables humans and animals to effectively and safely perform a large variety of tasks, ranging from walking on uneven terrains, running, and climbing, to grasping and manipulating. It also makes them resilient to dynamic, unexpected events such as environmental impacts. The interplay of vertebrates' physical properties with neural sensory-motor control makes motion energy–efficient, safe and effective.\n\n### Safety in physical human-robot interaction\n\nOne of the most revolutionary and challenging features of the class of articulated soft robots is Physical Human-Robot Interaction. Soft robots designed to physically interact with people are designed to coexist and cooperate with humans in applications such as assisted industrial manipulation, collaborative assembly, domestic work, entertainment, rehabilitation or medical applications. Clearly, such robots must fulfill different requirements from those typically met in conventional industrial applications: while it might be possible to relax requirements on velocity of execution and absolute accuracy, concerns such as safety and dependability become of great importance when robots have to interact with humans.\n\nSafety can be increased in different ways. The classical methods include control and sensorization, e.g.\n\n### Resilience\n\nPhysical interaction of a robot with its environment can also be dangerous to the robot itself. Indeed, the number of times a robot is damaged because of impacts or force overexertion is rather large.\n\nResilience to shocks is not only instrumental to achieve viable applications of robots in everyday life, but would also be very useful in industrial environments, substantially enlarging the scope of applicability of robot technology.\n\nSoft robotics technologies can provide solutions that are effective in absorbing shocks and reducing accelerations: soft materials can be used as coverings or even as structural elements in robot limbs, but the main technological challenge remains with soft actuators and transmissions.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Human–robot interaction",
+  "Soft robotics",
+  "Actuator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Articulated soft robotics?",
+   "back": "The term “soft robots” designs a broad class of robotic systems whose architecture includes soft elements, with much higher elasticity than traditional rigid robots. Articulated Soft Robots are robots with both soft and rigid parts, inspired to the muscloloskeletal system of vertebrate animals – from reptiles to birds to mammalians to humans."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Optimal Control for Articulated Soft Robots",
+   "url": "https://arxiv.org/abs/2306.01934",
+   "summary": "Soft robots can execute tasks with safer interactions. However, control techniques that can effectively exploit the systems' capabilities are still missing. Differential dynamic programming (DDP) has emerged as a promising tool for achieving highly dynamic tasks. But most of the literature deals with applying DDP to articulated soft robots by using numerical differentiation, in addition to using pure feed-forward control to perform explosive tasks. Further, underactuated compliant robots are known to be difficult to control and the use of DDP-based algorithms to control them is not yet addressed. We propose an efficient DDP-based algorithm for trajectory optimization of articulated soft…",
+   "published": "2023-06-02",
+   "authors": [
+    "Saroj Prasad Chhatoi",
+    "Michele Pierallini",
+    "Franco Angelini",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Modeling the locomotion of articulated soft robots in granular medium",
+   "url": "https://arxiv.org/abs/2103.03993",
+   "summary": "Soft robots, in contrast to their rigid counter parts, have infinite degrees of freedom that are coupled with their interaction with the environment. We consider the locomotion of an untethered robot, in the granular medium, comprised of multiple flexible flagella that rotate about an axis by a motor. Drag from the grains causes the flagella to deform and the deformed shape generates a net forward propulsion. This external drag force depends on the shape of the flagella, while the change in flagellar shape is the result of the competition between the external loading and elastic forces. We introduce a numerical tool that couples discrete differential geometry based simulation of elastic…",
+   "published": "2021-03-06",
+   "authors": [
+    "Yayun Du",
+    "Jacqueline Lam",
+    "Karunesh Sachanandani",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SPONGE: Open-Source Designs of Modular Articulated Soft Robots",
+   "url": "https://arxiv.org/abs/2404.10734",
+   "summary": "Soft-robot designs are manifold, but only a few are publicly available. Often, these are only briefly described in their publications. This complicates reproduction, and hinders the reproducibility and comparability of research results. If the designs were uniform and open source, validating researched methods on real benchmark systems would be possible. To address this, we present two variants of a soft pneumatic robot with antagonistic bellows as open source. Starting from a semi-modular design with multiple cables and tubes routed through the robot body, the transition to a fully modular robot with integrated microvalves and serial communication is highlighted. Modularity in terms of…",
+   "published": "2024-04-16",
+   "authors": [
+    "Tim-Lukas Habich",
+    "Jonas Haack",
+    "Mehdi Belhadj",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Articulated soft robotics",
+   "url": "https://en.wikipedia.org/wiki/Articulated_soft_robotics"
+  },
+  {
+   "title": "Optimal Control for Articulated Soft Robots",
+   "url": "https://arxiv.org/abs/2306.01934"
+  },
+  {
+   "title": "Modeling the locomotion of articulated soft robots in granular medium",
+   "url": "https://arxiv.org/abs/2103.03993"
+  },
+  {
+   "title": "SPONGE: Open-Source Designs of Modular Articulated Soft Robots",
+   "url": "https://arxiv.org/abs/2404.10734"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Articulated soft robotics\" (revision 1386501127), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Articulated_soft_robotics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

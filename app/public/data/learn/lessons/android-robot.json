@@ -1,0 +1,108 @@
+{
+ "id": "android-robot",
+ "title": "Android (robot)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T17:44:09+00:00",
+ "tldr": "An android is a humanoid robot or other artificial being, often made from a flesh-like material. Historically, androids existed only in the domain of science fiction and were frequently seen in film and television, but advances in robot technology have allowed the creation of similar robots in real life.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Terminology\n\nThe *Oxford English Dictionary* traces the earliest use (as \"Androides\") to Ephraim Chambers' 1728 *Cyclopaedia,* in reference to an automaton that St. Albertus Magnus allegedly created. By the late 1700s, \"androides\", elaborate mechanical devices resembling humans performing human activities, were displayed in exhibit halls. The term \"android\" appears in US patents as early as 1863 in reference to miniature human-like toy automatons. The term *android* was used in a more modern sense by the French author Auguste Villiers de l'Isle-Adam in his work *Tomorrow's Eve* (1886), featuring an artificial humanoid robot named Hadaly.\n\n### Projects\n\nSeveral projects aiming to create androids that look, and, to a certain degree, speak or act like a human being have been launched or are underway.\n\nJapan. Japanese robotics has been leading the field since the 1970s. Waseda University initiated the WABOT project in 1967, and in 1972 completed the WABOT-1, the first android, a full-scale humanoid intelligent robot. Its limb control system allowed it to walk with the lower limbs, and to grip and transport objects with hands, using tactile sensors. Its vision system allowed it to measure distances and directions to objects using external receptors, artificial eyes, and ears. And its conversation system allowed it to communicate with a person in Japanese, with an artificial mouth.\n\nIn 1984, WABOT-2 was revealed and made a number of improvements.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Androids are a staple of science fiction. Isaac Asimov pioneered the fictionalization of the science of robotics and artificial intelligence, notably in his 1950s series *I, Robot*. One thing common to most fictional androids is that the real-life technological challenges associated with creating thoroughly human-like robots — such as the creation of strong artificial intelligence—are assumed to have been solved. Fictional androids are often depicted as mentally and physically equal or superior to humans—moving, thinking, and speaking as fluidly as humans.\n\nThe tension between the nonhuman substance and the human appearance—or even human ambitions—of androids is the dramatic impetus behind most of their fictional depictions. Some android heroes seek, like Pinocchio, to become human, as in the film *Bicentennial Man*, or Data in *Star Trek: The Next Generation*.",
+ "connections": [
+  "Humanoid robot",
+  "Robot",
+  "Automaton",
+  "Adaptable robotics",
+  "BEAM robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Android?",
+   "back": "An android is a humanoid robot or other artificial being, often made from a flesh-like material. Historically, androids existed only in the domain of science fiction and were frequently seen in film and television, but advances in robot technology have allowed the creation of similar robots in real life."
+  }
+ ],
+ "figure": {
+  "file": "Repliee_Q2.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Repliee_Q2.jpg/960px-Repliee_Q2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg",
+  "description": "Repliee Q2. Taken at Index Osaka Note: The model of Repliee Q2 is probably same as Repliee Q1expo, Ayako Fujii, announcer of NHK.",
+  "author": "BradBeattie at English Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Review on The Use of Deep Learning in Android Malware Detection",
+   "url": "https://arxiv.org/abs/1812.10360",
+   "summary": "Android is the predominant mobile operating system for the past few years. The prevalence of devices that can be powered by Android magnetized not merely application developers but also malware developers with criminal intention to design and spread malicious applications that can affect the normal work of Android phones and tablets, steal personal information and credential data, or even worse lock the phone and ask for ransom. Researchers persistently devise countermeasures strategies to fight back malware. One of these strategies applied in the past five years is the use of deep learning methods in Android malware detection. This necessitates a review to inspect the accomplished work in…",
+   "published": "2018-12-26",
+   "authors": [
+    "Abdelmonim Naway",
+    "Yuancheng LI"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Fault in your stars: An Analysis of Android App Reviews",
+   "url": "https://arxiv.org/abs/1708.04968",
+   "summary": "Mobile app distribution platforms such as Google Play Store allow users to share their feedback about downloaded apps in the form of a review comment and a corresponding star rating. Typically, the star rating ranges from one to five stars, with one star denoting a high sense of dissatisfaction with the app and five stars denoting a high sense of satisfaction. Unfortunately, due to a variety of reasons, often the star rating provided by a user is inconsistent with the opinion expressed in the review. For example, consider the following review for the Facebook App on Android; \"Awesome App\". One would reasonably expect the rating for this review to be five stars, but the actual rating is one…",
+   "published": "2017-08-16",
+   "authors": [
+    "Rahul Aralikatte",
+    "Giriprasad Sridhara",
+    "Neelamadhav Gantayat",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Deep Learning for Android Malware Defenses: a Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2103.05292",
+   "summary": "Malicious applications (particularly those targeting the Android platform) pose a serious threat to developers and end-users. Numerous research efforts have been devoted to developing effective approaches to defend against Android malware. However, given the explosive growth of Android malware and the continuous advancement of malicious evasion technologies like obfuscation and reflection, Android malware defense approaches based on manual rules or traditional machine learning may not be effective. In recent years, a dominant research field called deep learning (DL), which provides a powerful feature abstraction ability, has demonstrated a compelling and promising performance in a variety…",
+   "published": "2021-03-09",
+   "authors": [
+    "Yue Liu",
+    "Chakkrit Tantithamthavorn",
+    "Li Li",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Android (robot)",
+   "url": "https://en.wikipedia.org/wiki/Android_(robot)"
+  },
+  {
+   "title": "Wikimedia Commons: Repliee_Q2.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Repliee_Q2.jpg"
+  },
+  {
+   "title": "A Review on The Use of Deep Learning in Android Malware Detection",
+   "url": "https://arxiv.org/abs/1812.10360"
+  },
+  {
+   "title": "Fault in your stars: An Analysis of Android App Reviews",
+   "url": "https://arxiv.org/abs/1708.04968"
+  },
+  {
+   "title": "Deep Learning for Android Malware Defenses: a Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2103.05292"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Android (robot)\" (revision 1390058198), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Android_(robot)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
