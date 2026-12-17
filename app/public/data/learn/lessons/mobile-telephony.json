@@ -1,0 +1,106 @@
+{
+ "id": "mobile-telephony",
+ "title": "Mobile telephony",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-17T01:46:02+00:00",
+ "tldr": "Mobile telephony is the provision of Wireless telephone services to mobile phones, distinguishing it from fixed-location telephony provided via landline phones. Traditionally, telephony specifically refers to voice communication, though the distinction has become less clear with the integration of additional features such as text messaging and data services.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Modern mobile phones connect to a terrestrial cellular network of base stations (commonly referred to as cell sites), using radio waves to facilitate communication. Satellite phones use wireless links to orbiting satellites, providing an alternative in areas lacking local terrestrial communication infrastructure, such as landline and cellular networks. Cellular networks, satellite networks, and landline systems are all linked to the public switched telephone network (PSTN), enabling calls to be made to and from nearly any telephone worldwide. As of 2010, global estimates indicated approximately five billion mobile cellular subscriptions, highlighting the significant role of mobile telephony in global communication systems.\n\n### Cellular systems\n\nMobile phones receive and send radio signals with any number of cell site base stations fitted with microwave antennas. These sites are usually mounted on a tower, pole or building, located throughout populated areas, then connected to a cabled communication network and switching system. The phones have a low-power transceiver that transmits voice and data to the nearest cell sites, normally not more than 8 to 13 km (approximately 5 to 8 miles) away. In areas of low coverage, a cellular repeater may be used, which uses a long-distance high-gain dish antenna or yagi antenna to communicate with a cell tower far outside of normal range, and a repeater to rebroadcast on a small short-range local antenna that allows any cellphone within a few meters to function properly.\n\n### Impact on society\n\nHuman health. Since the introduction of mobile phones, concerns (both scientific and public) have been raised about the potential health impacts from regular use. However, by 2008, American mobile phones transmitted and received more text messages than phone calls. Numerous studies have reported no significant relationship between mobile phone use and health, but the effect of mobile phone usage on health continues to be an area of public concern.\n\nFor example, at the request of some of their customers, Verizon created usage controls that meter service and can switch phones off, so that children could get some sleep. There have also been attempts to limit use by persons operating moving trains or automobiles, coaches when writing to potential players on their teams, and movie theater audiences.\n\n### Tariff models\n\nPayment methods. There are two principal ways to pay for mobile telephony: the 'pay-as-you-go' model where conversation time is purchased and added to a phone unit via an Internet account or in shops or ATMs, or the contract model where bills are paid by regular intervals after the service has been consumed. It is increasingly common for a consumer to purchase a basic package and then bolt-on services and functionality to create a subscription customised to the users needs.\n\nPay as you go (also known as \"pre-pay\" or \"prepaid\") accounts were invented simultaneously in Portugal and Italy and today form more than half of all mobile phone subscriptions. USA, Canada, Costa Rica, Japan, Israel and Finland are among the rare countries left where most phones are still contract-based.\n\nIncoming call charges.",
+ "history": "According to internal memos, American Telephone &amp; Telegraph discussed developing a wireless phone in 1915, but were afraid that deployment of the technology could undermine its monopoly on wired service in the U.S.\n\nPublic mobile phone systems were first introduced in the years after the Second World War and made use of technology developed before and during the conflict. The first system opened in St. Louis, Missouri, United States in 1946 whilst other countries followed in the succeeding decades. The UK introduced its 'System 1' manual radiotelephone service as the South Lancashire Radiophone Service in 1958. Calls were made via an operator using handsets identical to ordinary phone handsets. The phone itself was a large box located in the boot (trunk) of the vehicle containing valves and other early electronic components.",
+ "researcher_talk": null,
+ "real_world": "By civilians. An increasing number of countries, particularly in Europe, now have more mobile phones than people. According to the figures from Eurostat, the European Union's in-house statistical office, Luxembourg had the highest mobile phone penetration rate at 158 mobile subscriptions per 100 people, closely followed by Lithuania and Italy. In Hong Kong the penetration rate reached 139.8% of the population in July 2007. Over 50 countries have mobile phone subscription penetration rates higher than that of the population and the Western European average penetration rate was 110% in 2007 (source Informa 2007).\n\nThere are over five hundred million active mobile phone accounts in China, as of 2007, but the total penetration rate there still stands below 50%. The total number of mobile phone subscribers in the world was estimated at 2.14 billion in 2005.",
+ "connections": [
+  "Communications satellite",
+  "Internet",
+  "Android (robot)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mobile telephony?",
+   "back": "Mobile telephony is the provision of Wireless telephone services to mobile phones, distinguishing it from fixed-location telephony provided via landline phones. Traditionally, telephony specifically refers to voice communication, though the distinction has become less clear with the integration of additional features such as text messaging and data services."
+  }
+ ],
+ "figure": {
+  "file": "Cellular_network_standards_and_generation_timeline.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Cellular_network_standards_and_generation_timeline.svg/960px-Cellular_network_standards_and_generation_timeline.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cellular_network_standards_and_generation_timeline.svg",
+  "description": "Cellular network standards and generation timeline",
+  "author": "Michel Bakni",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Improving Air Interface User Privacy in Mobile Telephony",
+   "url": "https://arxiv.org/abs/1504.03287",
+   "summary": "Although the security properties of 3G and 4G mobile networks have significantly improved by comparison with 2G (GSM), significant shortcomings remain with respect to user privacy. A number of possible modifications to 2G, 3G and 4G protocols have been proposed designed to provide greater user privacy; however, they all require significant modifications to existing deployed infrastructures, which are almost certainly impractical to achieve in practice. In this article we propose an approach which does not require any changes to the existing deployed network infrastructures or mobile devices, but offers improved user identity protection over the air interface. The proposed scheme makes use…",
+   "published": "2015-04-13",
+   "authors": [
+    "Mohammed Shafiul Alam Khan",
+    "Chris J Mitchell"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "E-MIIM: An Ensemble Learning based Context-Aware Mobile Telephony Model for Intelligent Interruption Management",
+   "url": "https://arxiv.org/abs/1909.11029",
+   "summary": "Nowadays, mobile telephony interruptions in our daily life activities are common because of the inappropriate ringing notifications of incoming phone calls in different contexts. Such interruptions may impact on the work attention not only for the mobile phone owners but also the surrounding people. Decision tree is the most popular machine learning classification technique that is used in existing context-aware mobile intelligent interruption management (MIIM) model to overcome such issues. However, a single decision tree based context-aware model may cause overfitting problem and thus decrease the prediction accuracy of the inferred model. Therefore, in this paper, we propose an ensemble…",
+   "published": "2019-08-25",
+   "authors": [
+    "Iqbal H. Sarker",
+    "A. S. M. Kayes",
+    "Md Hasan Furhad",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Practical cognitive speech compression",
+   "url": "https://arxiv.org/abs/2203.04415",
+   "summary": "This paper presents a new neural speech compression method that is practical in the sense that it operates at low bitrate, introduces a low latency, is compatible in computational complexity with current mobile devices, and provides a subjective quality that is comparable to that of standard mobile-telephony codecs. Other recently proposed neural vocoders also have the ability to operate at low bitrate. However, they do not produce the same level of subjective quality as standard codecs. On the other hand, standard codecs rely on objective and short-term metrics such as the segmental signal-to-noise ratio that correlate only weakly with perception. Furthermore, standard codecs are less…",
+   "published": "2022-03-08",
+   "authors": [
+    "Reza Lotfidereshgi",
+    "Philippe Gournay"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mobile telephony",
+   "url": "https://en.wikipedia.org/wiki/Mobile_telephony"
+  },
+  {
+   "title": "Wikimedia Commons: Cellular_network_standards_and_generation_timeline.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cellular_network_standards_and_generation_timeline.svg"
+  },
+  {
+   "title": "Improving Air Interface User Privacy in Mobile Telephony",
+   "url": "https://arxiv.org/abs/1504.03287"
+  },
+  {
+   "title": "E-MIIM: An Ensemble Learning based Context-Aware Mobile Telephony Model for Intelligent Interruption Management",
+   "url": "https://arxiv.org/abs/1909.11029"
+  },
+  {
+   "title": "Practical cognitive speech compression",
+   "url": "https://arxiv.org/abs/2203.04415"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mobile telephony\" (revision 1388598404), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Mobile_telephony",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

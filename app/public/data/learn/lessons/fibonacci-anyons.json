@@ -1,0 +1,90 @@
+{
+ "id": "fibonacci-anyons",
+ "title": "Fibonacci anyons",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T01:45:25+00:00",
+ "tldr": "In condensed matter physics, a Fibonaccianyon is a type of anyon which lives in two-dimensional topologically ordered systems. The Fibonacci anyon <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi></mstyle></mrow></math> is distinguished uniquely by the fact that it satisfies the fusion rule <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi><mo stretchy=\"false\">⊗</mo><mi>τ</mi><mo stretchy=\"false\">=</mo><mrow><mn>𝟏</mn></mrow><mo stretchy=\"false\">⊕</mo><mi>τ</mi></mstyle></mrow></math>.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Alternatively, the Fibonacci anyon can be defined by fact that it is algebraically described by the unique non-trivial simple object in the Fibonacci category. Experimentally, it has been proposed that Fibonacci anyons could be hosted in the fractional quantum Hall system. In particular, it is possible that Fibonacci anyons are present in the system with filling factor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ν</mi><mo stretchy=\"false\">=</mo><mn>12</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mn>5</mn></mstyle></mrow></math>. Fibonacci anyons have primary been developed in the context of topological quantum computing. This is because these anyons allow for universal quantum computing based entirely on braiding and performing topological charge measurements, and hence form a natural setting for topological quantum computing. This is in contrast to anyons based on discrete gauge theory, which require a more subtle use of ancillas to perform universal quantum computation.\n\n### Fibonacci category\n\nMathematically, the Fibonacci anyons are identified by the fact that they are described by the Fibonacci category, a certain modular tensor category. Due to its connections with quantum field theory and its particularly simple structure, the Fibonacci category was among the first modular tensor categories to be considered. It was developed in the early 2000s by Michael Freedman, Zhenghan Wang, and Michael Larsen in the context of topological quantum computation via Fibonacci anyons. The term 'Fibonacci category' was coined by Greg Kuperberg, in reference to the fact that its fusion rules are described by Fibonacci numbers.\n\nThe Fibonacci category <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐅</mi><mi>𝐢</mi><mi>𝐛</mi></mrow></mstyle></mrow></math> is defined as follows. The set of simple objects of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐅</mi><mi>𝐢</mi><mi>𝐛</mi></mrow></mstyle></mrow></math> has size two, and is denoted <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℒ</mi></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><mn>1</mn><mo>,</mo><mi>τ</mi><mo stretchy=\"false\">}</mo></mstyle></mrow></math>. Its non-trivial fusion rule is given by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi><mo stretchy=\"false\">⊗</mo><mi>τ</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">⊕</mo><mi>τ</mi></mstyle></mrow></math>.\n\n### Algebraic properties\n\nThe Fibonacci category has several notable algebraic properties.\n\n- Taking the trace of the identity <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi><mo stretchy=\"false\">⊗</mo><mi>τ</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">⊕</mo><mi>τ</mi></mstyle></mrow></math>, one arrives at the formula <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>d</mi><mrow><mi>τ</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">+</mo><msub><mi>d</mi><mrow><mi>τ</mi></mrow></msub></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>d</mi><mrow><mi>τ</mi></mrow></msub></mstyle></mrow></math> is the quantum dimension of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi></mstyle></mrow></math>. Seeing as the Fibonacci category is unitary all of its quantum dimensions are positive, and so <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>d</mi><mrow><mi>τ</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>φ</mi></mstyle></mrow></math> is the Golden ratio, the unique positive solution to the equation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">+</mo><mi>x</mi></mstyle></mrow></math>. It is a theorem that any simple object in unitary modular tensor category whose quantum dimension <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math> satisfies <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo stretchy=\"false\">≤</mo><mi>d</mi><mo>&lt;</mo><mn>2</mn></mstyle></mrow></math> must be of the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi><mo stretchy=\"false\">=</mo><mn>2</mn><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for some <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">≥</mo><mn>3</mn></mstyle></mrow></math>. This theorem is consistent with the Fibonacci category, since <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>φ</mi><mo stretchy=\"false\">=</mo><mn>2</mn><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>5</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n- The Fibonacci category is the unique unitary modular tensor category with exactly one non-trivial simple object, such that this non-trivial object is non-abelian (in the sense that is quantum dimension is greater than one).\n\n### Relationship to topological quantum field theory\n\nIn the context of topological quantum field theory, the Fibonacci category corresponds to the quantum Chern–Simons theory with gauge group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><mi>S</mi><mi>O</mi><mo stretchy=\"false\">(</mo><mn>3</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> at level <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">=</mo><mn>5</mn></mstyle></mrow></math>. Seeing as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>SO</mtext></mrow><mo stretchy=\"false\">(</mo><mn>3</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a double cover of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>SU</mtext></mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the Fibonacci category can alternatively be described as the even sectors in the Chern–Simons theory with gauge group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><mrow><mtext>SU</mtext></mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> at level <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">=</mo><mn>3</mn></mstyle></mrow></math>.\n\nFrom this perspective, one can see a connection between Fibonacci anyons and the Jones polynomial using the classical techniques of Edward Witten. In his seminal 1989 paper, Witten demonstrated that the link and manifold invariants of quantum Chern–Simons theory with gauge group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><mi>S</mi><mi>U</mi><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> are related intimately to the Jones polynomial evaluated at roots of unity.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum field theory",
+  "Aharonov–Jones–Landau algorithm",
+  "Ancilla bit"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Fibonacci anyons?",
+   "back": "In condensed matter physics, a Fibonaccianyon is a type of anyon which lives in two-dimensional topologically ordered systems. The Fibonacci anyon <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi></mstyle></mrow></math> is distinguished uniquely by the fact that it satisfies the fusion rule <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi><mo stretchy=\"false\">⊗</mo><mi>τ</mi><mo stretchy=\"false\">=</mo><mrow><mn>𝟏</mn></mrow><mo stretchy=\"false\">⊕</mo><mi>τ</mi></mstyle></mrow></math>."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Braiding Fibonacci anyons",
+   "url": "https://arxiv.org/abs/2404.01778",
+   "summary": "Fibonacci anyons provide the simplest possible model of non-Abelian fusion rules: [1] x [1] = [0] + [1]. We propose a conformal field theory construction of topological quantum registers based on Fibonacci anyons realized as quasiparticle excitations in the Z_3 parafermion fractional quantum Hall state. To this end, the results of Ardonne and Schoutens for the correlation function of n = 4 Fibonacci fields are extended to the case of arbitrary n (and 3 r electrons). Special attention is paid to the braiding properties of the obtained correlators. We explain in details the construction of a monodromy representation of the Artin braid group acting on n-point conformal blocks of Fibonacci…",
+   "published": "2024-04-02",
+   "authors": [
+    "Ludmil Hadjiivanov",
+    "Lachezar S. Georgiev"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Fibonacci anyons versus Majorana fermions",
+   "url": "https://arxiv.org/abs/2008.10790",
+   "summary": "We have studied ${\\rm SU}(2)_k$ anyon models, assessing their prospects for topological quantum computation. In particular, we have compared the Ising ($k=2$) anyon and Fibonacci ($k=3$) anyon models, motivated by their potential for future realizations based on Majorana fermion quasiparticles or exotic fractional quantum-Hall states, respectively. The quantum computational performance of the different anyon models is quantified at single qubit level by the difference between a target unitary operator and its approximation realised by anyon braiding. To facilitate efficient comparisons, we have developed a Monte Carlo enhanced Solovay-Kitaev quantum compiler algorithm that finds optimal…",
+   "published": "2020-08-25",
+   "authors": [
+    "Emil Génetay Johansen",
+    "Tapio Simula"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Do Rydberg chains yield Fibonacci anyons?",
+   "url": "https://arxiv.org/abs/1909.09652",
+   "summary": "Recent experiments have focused attention on the properties of chains of atoms in which the atoms are either in their ground states or in highly excited Rydberg states which block similar excitations in their immediate neighbors. As the low energy Hilbert space of such chains is isomorphic to that of a chain of Fibonacci anyons, they have been proposed as a platform for topological quantum computation and for simulating anyon dynamics. We show that generic local operators in the Rydberg chain correspond to non-local anyonic operators that do not preserve a topological symmetry of the physical anyons. Consequently, we argue that Rydberg chains do not yield Fibonacci anyons and quantum…",
+   "published": "2019-09-20",
+   "authors": [
+    "Anushya Chandran",
+    "Fiona J. Burnell",
+    "Shivaji L. Sondhi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Fibonacci anyons",
+   "url": "https://en.wikipedia.org/wiki/Fibonacci_anyons"
+  },
+  {
+   "title": "Braiding Fibonacci anyons",
+   "url": "https://arxiv.org/abs/2404.01778"
+  },
+  {
+   "title": "Fibonacci anyons versus Majorana fermions",
+   "url": "https://arxiv.org/abs/2008.10790"
+  },
+  {
+   "title": "Do Rydberg chains yield Fibonacci anyons?",
+   "url": "https://arxiv.org/abs/1909.09652"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Fibonacci anyons\" (revision 1391513740), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Fibonacci_anyons",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

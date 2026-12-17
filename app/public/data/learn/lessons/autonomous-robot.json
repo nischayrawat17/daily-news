@@ -1,0 +1,90 @@
+{
+ "id": "autonomous-robot",
+ "title": "Autonomous robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T01:45:10+00:00",
+ "tldr": "An autonomous robot is a robot that acts without recourse to human control. Historic examples include space probes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Modern examples include self-driving vacuums and cars. Industrial robot arms that work on assembly lines inside factories may also be considered autonomous robots, though their autonomy is restricted due to a highly structured environment and their inability to locomote.\n\n### Components and criteria of robotic autonomy\n\nSelf-maintenance. One requirement for physical autonomy is the ability of a robot to maintain its own operation. Many battery-powered robots can locate and connect to charging stations, and some robotic devices, such as Sony's *Aibo* can dock autonomously to recharge their batteries.\n\nSelf-maintenance is based on \"proprioception\", or sensing one's own internal status. In the battery charging example, the robot can tell proprioceptively that its batteries are low, and it then seeks the charger. Another common proprioceptive sensor is for heat monitoring. Increased proprioception will be required for robots to work autonomously near people and in harsh environments. Common proprioceptive sensors include thermal, optical, and haptic sensing, as well as the Hall effect (electric).\n\nSensing the environment.\n\n### Societal impact and issues\n\nAs autonomous robots have grown in ability and technical levels, there has been increasing societal awareness and news coverage of the latest advances, and also some of the philosophical issues, economic effects, and societal impacts that arise from the roles and activities of autonomous robots.\n\nElon Musk has warned of the possible hazards and pitfalls of autonomous robots; however, his own company is one of the most prominent companies that is trying to devise new advanced technologies in this area.\n\n### Technical development\n\nEarly robots. The first autonomous robots were known as Elmer and Elsie, constructed in the late 1940s by W. Grey Walter. They were the first robots programmed to \"think\" the way biological brains do and were meant to have free will. Elmer and Elsie were often labeled as tortoises because of how they were shaped and the manner in which they moved. They were capable of phototaxis, the movement that occurs in response to light stimulus.\n\nSpace probes.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Industrial robot",
+  "Shakey the robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Autonomous robot?",
+   "back": "An autonomous robot is a robot that acts without recourse to human control. Historic examples include space probes."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Embarrassingly Pragmatic Introduction to Vision-based Autonomous Robots",
+   "url": "https://arxiv.org/abs/2112.05534",
+   "summary": "Autonomous robots are currently one of the most popular Artificial Intelligence problems, having experienced significant advances in the last decade, from Self-driving cars and humanoids to delivery robots and drones. Part of the problem is to get a robot to emulate the perception of human beings, our sense of sight, replacing the eyes with cameras and the brain with mathematical models such as Neural Networks. Developing an AI able to drive a car without human intervention and a small robot to deliver packages in the city may seem like different problems, nevertheless from the point of view of perception and vision, both problems have several similarities. The main solutions we currently…",
+   "published": "2021-11-15",
+   "authors": [
+    "Marcos V. Conde"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Autonomous Robotic Pruning in Orchards and Vineyards: a Review",
+   "url": "https://arxiv.org/abs/2505.07318",
+   "summary": "Manual pruning is labor intensive and represents up to 25% of annual labor costs in fruit production, notably in apple orchards and vineyards where operational challenges and cost constraints limit the adoption of large-scale machinery. In response, a growing body of research is investigating compact, flexible robotic platforms capable of precise pruning in varied terrains, particularly where traditional mechanization falls short. This paper reviews recent advances in autonomous robotic pruning for orchards and vineyards, addressing a critical need in precision agriculture. Our review examines literature published between 2014 and 2024, focusing on innovative contributions across key system…",
+   "published": "2025-05-12",
+   "authors": [
+    "Alessandro Navone",
+    "Mauro Martini",
+    "Marcello Chiaberge"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Generating Explanations for Autonomous Robots: a Systematic Review",
+   "url": "https://arxiv.org/abs/2412.18516",
+   "summary": "Building trust between humans and robots has long interested the robotics community. Various studies have aimed to clarify the factors that influence the development of user trust. In Human-Robot Interaction (HRI) environments, a critical aspect of trust development is the robot's ability to make its behavior understandable. The concept of an eXplainable Autonomous Robot (XAR) addresses this requirement. However, giving a robot self-explanatory abilities is a complex task. Robot behavior includes multiple skills and diverse subsystems. This complexity led to research into a wide range of methods for generating explanations about robot behavior. This paper presents a systematic literature…",
+   "published": "2024-12-24",
+   "authors": [
+    "David Sobrín-Hidalgo",
+    "Ángel Manuel Guerrero-Higueras",
+    "Vicente Matellán-Olivera"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Autonomous robot",
+   "url": "https://en.wikipedia.org/wiki/Autonomous_robot"
+  },
+  {
+   "title": "An Embarrassingly Pragmatic Introduction to Vision-based Autonomous Robots",
+   "url": "https://arxiv.org/abs/2112.05534"
+  },
+  {
+   "title": "Autonomous Robotic Pruning in Orchards and Vineyards: a Review",
+   "url": "https://arxiv.org/abs/2505.07318"
+  },
+  {
+   "title": "Generating Explanations for Autonomous Robots: a Systematic Review",
+   "url": "https://arxiv.org/abs/2412.18516"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Autonomous robot\" (revision 1391450366), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Autonomous_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

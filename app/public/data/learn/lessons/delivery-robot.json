@@ -1,0 +1,106 @@
+{
+ "id": "delivery-robot",
+ "title": "Delivery robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T01:46:08+00:00",
+ "tldr": "A delivery robot is an autonomous robot that provides \"last mile\" delivery services. Delivery robots have been used in food delivery, package delivery, hospital delivery, and room service.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "An operator may monitor and take control of the robot remotely in certain situations that the robot cannot resolve by itself, such as when it is stuck in an obstacle.\n\n### Companies\n\nSidewalk robots. A number of companies are actively using small robots to do the last-mile delivery of small packages such as food and groceries just using the pedestrian areas of the road and traveling at speed comparable with a fast walking pace. Companies actively delivering include:\n\n- Starship Technologies: by June 2023 had completed over 5 million commercial autonomous deliveries with their fleet of 2,000 autonomous robots.\n- Amazon Scout: Amazon has terminated its sidewalk robot pilot.\n- Serve Robotics: On May 5, 2026, the company had over 500 robots in six metropolitan areas in the United States.\n- Avride: On November 11, 2026, it was active in 30 U.S. markets.\n\nDrones. - Zipline: fixed-wing UAVs delivering medicine and blood supplies via parachute drops; by June 2022 they had made 325,000 deliveries.\n\n### Human interaction\n\nBeing autonomous, the delivery robots primarily interact with the general public without the assistance of a human operator, in both positive and negative encounters. The delivery robot manufacturer Starship Technologies has reported that people kick their robots. However, the vast majority of human interactions are positive, and many people have anthropomorphized the robots due to their appearance. This has led to encounters where people feel a sense of caring towards the robots, assisting the robots when they are stuck, worrying for the robots on their journeys, or praising or thanking robots for their delivery service.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Food delivery. Deployments of food delivery robots were in a small scale prior to the COVID-19 pandemic. By January 2019, there were some deployments on United States college campuses. George Mason University became the first university campus that incorporated on-demand food deliveries by robots as part of its meal plan with 25 robots from Starship Technologies. As the pandemic continued on, demands for food deliveries had increased significantly. This caused the demands for food delivery robots in college campuses to surge as well. Starship and other companies such as Kiwibot deployed hundreds of food delivery robots to several college campuses and some city streets in the United States and United Kingdom. Food delivery service companies also added delivery robots to their platform.",
+ "connections": [
+  "Robot",
+  "Autonomous robot",
+  "Amazon Scout",
+  "Adaptable robotics",
+  "BEAM robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Delivery robot?",
+   "back": "A delivery robot is an autonomous robot that provides \"last mile\" delivery services. Delivery robots have been used in food delivery, package delivery, hospital delivery, and room service."
+  }
+ ],
+ "figure": {
+  "file": "MGL0050.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/MGL0050.jpg/960px-MGL0050.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:MGL0050.jpg",
+  "description": "Starship Technologies has brought food delivery robots to the Oregon State University campus. Photos by Blake Brown, UHDS marketing manager. Date: Oct. 18, 2020.",
+  "author": "Oregon State University",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Design and Development of Autonomous Delivery Robot",
+   "url": "https://arxiv.org/abs/2103.09229",
+   "summary": "The field of autonomous robotics is growing at a rapid rate. The trend to use increasingly more sensors in vehicles is driven both by legislation and consumer demands for higher safety and reliable service. Nowadays, robots are found everywhere, ranging from homes, hospitals to industries, and military operations. Autonomous robots are developed to be robust enough to work beside humans and to carry out jobs efficiently. Humans have a natural sense of understanding of the physical forces acting around them like gravity, sense of motion, etc. which are not taught explicitly but are developed naturally. However, this is not the case with robots. To make the robot fully autonomous and…",
+   "published": "2021-03-16",
+   "authors": [
+    "Aniket Gujarathi",
+    "Akshay Kulkarni",
+    "Unmesh Patil",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Vision-based Perception System for Automated Delivery Robot-Pedestrians Interactions",
+   "url": "https://arxiv.org/abs/2508.03541",
+   "summary": "The integration of Automated Delivery Robots (ADRs) into pedestrian-heavy urban spaces introduces unique challenges in terms of safe, efficient, and socially acceptable navigation. We develop the complete pipeline for a single vision sensor based multi-pedestrian detection and tracking, pose estimation, and monocular depth perception. Leveraging the real-world MOT17 dataset sequences, this study demonstrates how integrating human-pose estimation and depth cues enhances pedestrian trajectory prediction and identity maintenance, even under occlusions and dense crowds. Results show measurable improvements, including up to a 10% increase in identity preservation (IDF1), a 7% improvement in…",
+   "published": "2025-08-05",
+   "authors": [
+    "Ergi Tushe",
+    "Bilal Farooq"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Robust Route Planning for Sidewalk Delivery Robots",
+   "url": "https://arxiv.org/abs/2507.12067",
+   "summary": "Sidewalk delivery robots are a promising solution for last-mile freight distribution. Yet, they operate in dynamic environments characterized by pedestrian flows and potential obstacles, which make travel times highly uncertain and can significantly affect their efficiency. This study addresses the robust route planning problem for sidewalk robots by explicitly accounting for travel time uncertainty generated through simulated interactions between robots, pedestrians, and obstacles. Robust optimization is integrated with simulation to reproduce the effect of obstacles and pedestrian flows and generate realistic travel times. Three different approaches to derive uncertainty sets are…",
+   "published": "2025-07-16",
+   "authors": [
+    "Xing Tong",
+    "Michele D. Simoni"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Delivery robot",
+   "url": "https://en.wikipedia.org/wiki/Delivery_robot"
+  },
+  {
+   "title": "Wikimedia Commons: MGL0050.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:MGL0050.jpg"
+  },
+  {
+   "title": "Design and Development of Autonomous Delivery Robot",
+   "url": "https://arxiv.org/abs/2103.09229"
+  },
+  {
+   "title": "Vision-based Perception System for Automated Delivery Robot-Pedestrians Interactions",
+   "url": "https://arxiv.org/abs/2508.03541"
+  },
+  {
+   "title": "Robust Route Planning for Sidewalk Delivery Robots",
+   "url": "https://arxiv.org/abs/2507.12067"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Delivery robot\" (revision 1389667155), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Delivery_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

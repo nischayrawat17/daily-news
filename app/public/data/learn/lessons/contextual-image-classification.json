@@ -1,0 +1,43 @@
+{
+ "id": "contextual-image-classification",
+ "title": "Contextual image classification",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-17T01:46:17+00:00",
+ "tldr": "Contextual image classification, a topic of pattern recognition in computer vision, is an approach of classification based on contextual information in images. \"Contextual\" means this approach is focusing on the relationship of the nearby pixels, which is also called neighbourhood.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The goal of this approach is to classify the images by using the contextual information.\n\n### Introduction\n\nSimilar as processing language, a single word may have multiple meanings unless the context is provided, and the patterns within the sentences are the only informative segments we care about. For images, the principle is same. Find out the patterns and associate proper meanings to them.\n\nAs the image illustrated below, if only a small portion of the image is shown, it is very difficult to tell what the image is about.\n\nEven try another portion of the image, it is still difficult to classify the image.\n\nHowever, if we increase the contextual of the image, then it makes more sense to recognize.\n\nAs the full images shows below, almost everyone can classify it easily.\n\n### Algorithms\n\nTemplate matching. The template matching is a \"brute force\" implementation of this approach. The concept is first create a set of templates, and then look for small parts in the image match with a template.\n\nThis method is computationally high and inefficient. It keeps an entire templates list during the whole process and the number of combinations is extremely high. For a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math> pixel image, there could be a maximum of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mrow><mi>m</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math> combinations, which leads to high computation. This method is a top down method and often called table look-up or dictionary look-up.\n\nLower-order Markov chain. The Markov chain also can be applied in pattern recognition. The pixels in an image can be recognised as a set of random variables, then use the lower order Markov chain to find the relationship among the pixels.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Functioning as a post-processing filter to a labelled image. This approach is very effective against small regions caused by noise. And these small regions are usually formed by few pixels or one pixel. The most probable label is assigned to these regions. However, there is a drawback of this method. The small regions also can be formed by correct regions rather than noise, and in this case the method is actually making the classification worse. This approach is widely used in remote sensing applications.\n\nImproving the post-processing classification. This is a two-stage classification process:\n\n- For each pixel, label the pixel and form a new feature vector for it.\n- Use the new feature vector and combine the contextual information to assign the final label to the\n\nMerging the pixels in earlier stages.",
+ "connections": [
+  "Pattern recognition",
+  "Computer vision",
+  "Markov chain"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Contextual image classification?",
+   "back": "Contextual image classification, a topic of pattern recognition in computer vision, is an approach of classification based on contextual information in images. \"Contextual\" means this approach is focusing on the relationship of the nearby pixels, which is also called neighbourhood."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Contextual image classification",
+   "url": "https://en.wikipedia.org/wiki/Contextual_image_classification"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Contextual image classification\" (revision 1391608130), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Contextual_image_classification",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
