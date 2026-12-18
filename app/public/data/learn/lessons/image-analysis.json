@@ -1,0 +1,94 @@
+{
+ "id": "image-analysis",
+ "title": "Image analysis",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T12:06:22+00:00",
+ "tldr": "Image analysis or imagery analysis is the extraction of meaningful information from images; mainly from digital images by means of digital image processing techniques. Image analysis tasks can be as simple as reading bar coded tags or as sophisticated as identifying a person from their face.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Computers are indispensable for the analysis of large amounts of data, for tasks that require complex computation, or for the extraction of quantitative information. On the other hand, the human visual cortex is an excellent image analysis apparatus, especially for extracting higher-level information, and for many applications — including medicine, security, and remote sensing — human analysts still cannot be replaced by computers. For this reason, many important image analysis tools such as edge detectors and neural networks are inspired by human visual perception models.\n\n### Digital\n\nDigital Image Analysis or Computer Image Analysis is when a computer or electrical device automatically studies an image to obtain useful information from it. Note that the device is often a computer but may also be an electrical circuit, a digital camera or a mobile phone. It involves the fields of computer or machine vision, and medical imaging, and makes heavy use of pattern recognition, digital geometry, and signal processing. This field of computer science developed in the 1950s at academic institutions such as the MIT A.I. Lab, originally as a branch of artificial intelligence and robotics.\n\nIt is the quantitative or qualitative characterization of two-dimensional (2D) or three-dimensional (3D) digital images. 2D images are, for example, to be analyzed in computer vision, and 3D images in medical imaging.\n\n### Techniques\n\nThere are many different techniques used in automatically analysing images. Each technique may be useful for a small range of tasks, however there still aren't any known methods of image analysis that are generic enough for wide ranges of tasks, compared to the abilities of a human's image analysing capabilities. Examples of image analysis techniques in different fields include:\n\n- 2D and 3D object recognition,\n- image segmentation,\n- motion detection e.g. Single particle tracking,\n- video tracking,\n- optical flow,\n- medical scan analysis,\n- 3D Pose Estimation.\n\n### Deep learning\n\nSince the early 2010s, deep learning methods have substantially advanced the field of image analysis. In 2012, a deep convolutional neural network (CNN) known as AlexNet achieved a significant reduction in error rates on the ImageNet large-scale image classification benchmark, demonstrating the effectiveness of deep learning for visual recognition tasks. Subsequent architectures such as ResNet introduced residual connections that enabled training of much deeper networks, further improving accuracy across image analysis tasks.\n\nReal-time object detection became practical with frameworks such as YOLO (You Only Look Once), which unified detection and classification into a single network pass.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The applications of digital image analysis are continuously expanding through all areas of science and industry, including:\n\n- anatomy, allows for precise measurements, visualization, and statistical analysis of anatomical structures.\n- assay micro plate reading, such as detecting where a chemical was manufactured.\n- astronomy, such as calculating the size of a planet.\n- automated species identification (e.g. plant and animal species)\n- defense\n- error level analysis\n- filtering\n- machine vision, such as to automatically count items in a factory conveyor belt.\n- materials science, such as determining if a metal weld has cracks.\n- medicine, such as detecting cancer in a mammography scan.\n- metallography, such as determining the mineral content of a rock sample.\n- microscopy, such as counting the germs in a swab.",
+ "connections": [
+  "Digital image processing",
+  "Signal processing",
+  "Machine vision",
+  "Pattern recognition",
+  "Activity recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Image analysis?",
+   "back": "Image analysis or imagery analysis is the extraction of meaningful information from images; mainly from digital images by means of digital image processing techniques. Image analysis tasks can be as simple as reading bar coded tags or as sophisticated as identifying a person from their face."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Domain Generalization for Medical Image Analysis: A Review",
+   "url": "https://arxiv.org/abs/2310.08598",
+   "summary": "Medical image analysis (MedIA) has become an essential tool in medicine and healthcare, aiding in disease diagnosis, prognosis, and treatment planning, and recent successes in deep learning (DL) have made significant contributions to its advances. However, deploying DL models for MedIA in real-world situations remains challenging due to their failure to generalize across the distributional gap between training and testing samples - a problem known as domain shift. Researchers have dedicated their efforts to developing various DL methods to adapt and perform robustly on unknown and out-of-distribution (OOD) data distributions. This article comprehensively reviews domain generalization (DG)…",
+   "published": "2023-10-05",
+   "authors": [
+    "Jee Seok Yoon",
+    "Kwanseok Oh",
+    "Yooseung Shin",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Tutorial on the development of AI models for medical image analysis",
+   "url": "https://arxiv.org/abs/2208.00766",
+   "summary": "The idea of using computers to read medical scans was introduced as early as 1966. However, limits to machine learning technology meant progress was slow initially. The Alexnet breakthrough in 2012 sparked new interest in the topic, which resulted in the release of 100s of medical AI solutions on the market. In spite of success for some diseases and modalities, many challenges remain. Research typically focuses on the development of specific applications or techniques, clinical evaluation, or meta analysis of clinical studies or techniques through surveys or challenges. However, limited attention has been given to the development process of improving real world performance. In this…",
+   "published": "2022-07-14",
+   "authors": [
+    "Thijs Kooi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Transformers in Medical Image Analysis: A Review",
+   "url": "https://arxiv.org/abs/2202.12165",
+   "summary": "Transformers have dominated the field of natural language processing, and recently impacted the computer vision area. In the field of medical image analysis, Transformers have also been successfully applied to full-stack clinical applications, including image synthesis/reconstruction, registration, segmentation, detection, and diagnosis. Our paper aims to promote awareness and application of Transformers in the field of medical image analysis. Specifically, we first overview the core concepts of the attention mechanism built into Transformers and other basic components. Second, we review various Transformer architectures tailored for medical image applications and discuss their limitations.…",
+   "published": "2022-02-24",
+   "authors": [
+    "Kelei He",
+    "Chen Gan",
+    "Zhuoyuan Li",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Image analysis",
+   "url": "https://en.wikipedia.org/wiki/Image_analysis"
+  },
+  {
+   "title": "Domain Generalization for Medical Image Analysis: A Review",
+   "url": "https://arxiv.org/abs/2310.08598"
+  },
+  {
+   "title": "Tutorial on the development of AI models for medical image analysis",
+   "url": "https://arxiv.org/abs/2208.00766"
+  },
+  {
+   "title": "Transformers in Medical Image Analysis: A Review",
+   "url": "https://arxiv.org/abs/2202.12165"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Image analysis\" (revision 1389858882), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Image_analysis",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

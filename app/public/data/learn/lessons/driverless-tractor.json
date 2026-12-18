@@ -1,0 +1,56 @@
+{
+ "id": "driverless-tractor",
+ "title": "Driverless tractor",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T12:06:20+00:00",
+ "tldr": "A driverless tractor is an autonomous farm vehicle that delivers a high tractive effort (or torque) at slow speeds for the purposes of tillage and other agricultural tasks. It is considered driverless because it operates without the presence of a human inside the tractor itself.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Like other unmanned ground vehicles, they are programmed to independently observe their position, decide speed, and avoid obstacles such as people, animals, or objects in the field while performing their task. The various driverless tractors are split into full autonomous technology and supervised autonomy. The idea of the driverless tractor appears as early as 1940, but the concept has significantly evolved in the last few years. The tractors use GPS and other wireless technologies to farm land without requiring a driver. Instead, they operate with the aid of a supervisor monitoring the progress at a control station or with a manned tractor in lead.\n\n### Technology\n\nThe driverless tractor is part of a move to increase automation in farming. Other such autonomous technologies currently utilized in farming include automatic milking and automatic strawberry pickers. Developing such a technology is difficult. In order for it to be successful, the tractor must be able to follow deterministic tasks (a task that is defined before it starts, such as a path to follow on a field), have reactive behavior (the ability to react to an unknown situation such as an obstacle in the way), and have reflexive responses (making a decision without hesitation or time-consuming calculations such as changing the steering angle if necessary). Ultimately, the tractor should imitate a human in its ability to observe spatial position and make decisions such as speed.\n\nHow the technology works.\n\n### Safety\n\nThe driverless tractor is considered controversial in terms of safety and public acceptance. A tractor operating without a driver makes some people nervous. Creating technology that stays safe in all scenarios where failure could possibly occur takes a lot of programming and time. In terms of motion detection, the tractors have sensors to stop them if they detect objects in their path such as people, animals, vehicles or other large objects.\n\n### Manufacturers\n\nThere are several primary manufacturers that have been actively seeking to produce a marketable driverless tractor and have made strides toward substantial prototypes and mass production of their products. Current leading manufacturers are John Deere, Autonomous Tractor Corporation, Fendt and Case IH.\n\nJohn Deere. John Deere has had a strong influence on the development of automated farming technology. In early 2008, Deere and Company launched its ITEC Pro guidance product, an automated system based on global positioning technology which automates vehicle functions including end turns. John Deere currently has a prototype in development. Rather than the use of lasers, the tractor uses two 6-inch dome antennas that receive signals from a global positioning satellite.",
+ "history": "The idea of a driverless tractor has been around since as early as 1940, when Frank W. Andrew invented his own. To guide his driverless tractor, a barrel or fixed wheel would be put in the center of the field and around it would wind a cable attached to a steering arm on the front of the tractor. In the 1950s, Ford developed a driverless tractor that they called \"The Sniffer\", but it was never produced because it could not be operated without running wire underground through the field. There were no major advances in driverless tractor technologies until 1994, when engineers at the Silsoe Research Institute developed the picture analysis system, which was used to guide a small driverless tractor designed for vegetable and root crops. This new tractor could also handle slight headland turns.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automatic milking",
+  "Advanced driver-assistance system",
+  "Agricultural robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Driverless tractor?",
+   "back": "A driverless tractor is an autonomous farm vehicle that delivers a high tractive effort (or torque) at slow speeds for the purposes of tillage and other agricultural tasks. It is considered driverless because it operates without the presence of a human inside the tractor itself."
+  }
+ ],
+ "figure": {
+  "file": "Case_IH_745_XL,_Claas-Mähdrescher.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Case_IH_745_XL%2C_Claas-M%C3%A4hdrescher.jpg/960px-Case_IH_745_XL%2C_Claas-M%C3%A4hdrescher.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Case_IH_745_XL,_Claas-M%C3%A4hdrescher.jpg",
+  "description": "Traktor Case IH 745 XL Plus mit Kipper, Claas-Mähdrescher beim Abtanken, Deutschland",
+  "author": "Lifetec18",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Driverless tractor",
+   "url": "https://en.wikipedia.org/wiki/Driverless_tractor"
+  },
+  {
+   "title": "Wikimedia Commons: Case_IH_745_XL,_Claas-Mähdrescher.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Case_IH_745_XL,_Claas-M%C3%A4hdrescher.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Driverless tractor\" (revision 1383304258), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Driverless_tractor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

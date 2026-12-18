@@ -1,0 +1,104 @@
+{
+ "id": "fruit-picking-robot",
+ "title": "Fruit picking",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T12:07:11+00:00",
+ "tldr": "Fruit picking or fruit harvesting is a seasonal activity (paid, recreational or mechanical) that occurs during harvest time in areas with fruit growing wild or being farmed in orchards. Some farms market \"You-Pick\" for orchards, such as the tradition of apple and orange picking in North America, as a form of value-added agritourism.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Types of fruit\n\nApple picking. Apple picking is an activity found at apple farms. Apple orchards may be opened to the public, allowing consumers to pick their own apples or purchase pre-picked apples.\n\nAlthough it is ultimately a method of purchasing apples, apple picking is often a social activity as well. Apple picking is often a very popular dating ritual in the American Midwest. Apple orchards catering to a family outing will provide additional activities beyond the picking of apples. Many have petting zoos, restaurants, corn mazes and country shops that sell related products such as home-made jams and jellies. This aspect of the activity is especially popular in parts of North America where orchards are common, such as the Northeastern United States, Southern Ontario, Southern Québec and Nova Scotia in Canada.\n\n### Workers\n\nMost fruit picking is done by migrant workers, who can be paid relatively low wages. In California, Mexican migrants most frequently do the work. There has been much controversy about replacing workers with automation. It puts many out of work.\n\nIn Australia and New Zealand, people engaging in backpacker tourism do a lot of the fruit-picking work while on a working holiday visa. The Australian government encourages people on this visa to do this sort of work for a minimum of three months so they can add another year to their visa. This benefit does not apply to all parts of Australia - one must undertake work in selected post-code areas to become eligible for the extra year.\n\nMonoculture orchards can face particular labor-timetable issues.\n\n### Automation\n\nAs labor costs add significantly to the overall cost of fruit production, robots are being designed to replace humans for this kind of work. By 2007 the research was in full progress, with engineers focusing on careful design so that the robots do not bruise the fruit while picking. One solution is the use of suction grippers. Citrus fruit robot pickers have thus far been the focus of research and development, but cherry pickers are also being researched.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automation",
+  "Robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Fruit picking?",
+   "back": "Fruit picking or fruit harvesting is a seasonal activity (paid, recreational or mechanical) that occurs during harvest time in areas with fruit growing wild or being farmed in orchards. Some farms market \"You-Pick\" for orchards, such as the tradition of apple and orange picking in North America, as a form of value-added agritourism."
+  }
+ ],
+ "figure": {
+  "file": "Orchard.ladders.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Orchard.ladders.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Orchard.ladders.jpg",
+  "description": "Orchard ladders and a Red-and-white pickup truck at an old homestead orchard, British Colombia, Canada",
+  "author": "Red58bill",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Enhanced 6D Pose Estimation for Robotic Fruit Picking",
+   "url": "https://arxiv.org/abs/2305.15856",
+   "summary": "This paper proposes a novel method to refine the 6D pose estimation inferred by an instance-level deep neural network which processes a single RGB image and that has been trained on synthetic images only. The proposed optimization algorithm usefully exploits the depth measurement of a standard RGB-D camera to estimate the dimensions of the considered object, even though the network is trained on a single CAD model of the same object with given dimensions. The improved accuracy in the pose estimation allows a robot to grasp apples of various types and significantly different dimensions successfully; this was not possible using the standard pose estimation algorithm, except for the fruits…",
+   "published": "2023-05-25",
+   "authors": [
+    "Marco Costanzo",
+    "Marco De Simone",
+    "Sara Federico",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "An analysis of sensor selection for fruit picking with suction-based grippers",
+   "url": "https://arxiv.org/abs/2604.24906",
+   "summary": "Robotic fruit harvesting often fails to reliably detect whether a fruit has been successfully picked, limiting efficiency and increasing crop damage. This problem is difficult due to compliant fruit and grippers, variable stem attachment, and occlusions in orchard environments. Prior work has explored vision-based perception and multi-sensor learning approaches for pick state estimation. However, minimal sensor sets and phase-dependent sensing strategies for accurate pick and slip detection remain largely unexplored. In this work, we design and evaluate a multimodal sensing suite integrated into a compliant suction-based apple gripper. Our approach is unique because it identifies which…",
+   "published": "2026-04-27",
+   "authors": [
+    "Eva Krueger",
+    "Marcus Rosette",
+    "Joseph R. Davidson"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Key Point-based Orientation Estimation of Strawberries for Robotic Fruit Picking",
+   "url": "https://arxiv.org/abs/2310.11333",
+   "summary": "Selective robotic harvesting is a promising technological solution to address labour shortages which are affecting modern agriculture in many parts of the world. For an accurate and efficient picking process, a robotic harvester requires the precise location and orientation of the fruit to effectively plan the trajectory of the end effector. The current methods for estimating fruit orientation employ either complete 3D information which typically requires registration from multiple views or rely on fully-supervised learning techniques, which require difficult-to-obtain manual annotation of the reference orientation. In this paper, we introduce a novel key-point-based fruit orientation…",
+   "published": "2023-10-17",
+   "authors": [
+    "Justin Le Louëdec",
+    "Grzegorz Cielniak"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Fruit picking",
+   "url": "https://en.wikipedia.org/wiki/Fruit_picking"
+  },
+  {
+   "title": "Wikimedia Commons: Orchard.ladders.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Orchard.ladders.jpg"
+  },
+  {
+   "title": "Enhanced 6D Pose Estimation for Robotic Fruit Picking",
+   "url": "https://arxiv.org/abs/2305.15856"
+  },
+  {
+   "title": "An analysis of sensor selection for fruit picking with suction-based grippers",
+   "url": "https://arxiv.org/abs/2604.24906"
+  },
+  {
+   "title": "Key Point-based Orientation Estimation of Strawberries for Robotic Fruit Picking",
+   "url": "https://arxiv.org/abs/2310.11333"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Fruit picking\" (revision 1388591533), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Fruit_picking",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

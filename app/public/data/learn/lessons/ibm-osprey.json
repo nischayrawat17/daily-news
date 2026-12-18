@@ -1,0 +1,61 @@
+{
+ "id": "ibm-osprey",
+ "title": "IBM Osprey",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T12:06:31+00:00",
+ "tldr": "IBM Osprey is a 433-qubit quantum processor created by IBM, revealed during the IBM Quantum Summit 2022, which occurred on November 9, 2022, in New York, United States. It is 3 times larger than its predecessor, the IBM Eagle.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It needs to be cooled down to a temperature of ~0.02 K (-273.13 °C).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Qubit",
+  "Deep Blue (chess computer)",
+  "IBM Heron"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is IBM Osprey?",
+   "back": "IBM Osprey is a 433-qubit quantum processor created by IBM, revealed during the IBM Quantum Summit 2022, which occurred on November 9, 2022, in New York, United States. It is 3 times larger than its predecessor, the IBM Eagle."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Characterization of entanglement on superconducting quantum computers of up to 414 qubits",
+   "url": "https://arxiv.org/abs/2312.15170",
+   "summary": "As quantum technology advances and the size of quantum computers grow, it becomes increasingly important to understand the extent of quality in the devices. As large-scale entanglement is a quantum resource crucial for achieving quantum advantage, the challenge in its generation makes it a valuable benchmark for measuring the performance of universal quantum devices. In this work, we study entanglement in Greenberger-Horne-Zeilinger (GHZ) and graph states prepared on the range of IBM Quantum devices. We generate GHZ states and investigate their coherence times with respect to state size and dynamical decoupling techniques. A GHZ fidelity of $0.519 \\pm 0.014$ is measured on a 32-qubit GHZ…",
+   "published": "2023-12-23",
+   "authors": [
+    "John F Kam",
+    "Haiyue Kang",
+    "Charles D Hill",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: IBM Osprey",
+   "url": "https://en.wikipedia.org/wiki/IBM_Osprey"
+  },
+  {
+   "title": "Characterization of entanglement on superconducting quantum computers of up to 414 qubits",
+   "url": "https://arxiv.org/abs/2312.15170"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"IBM Osprey\" (revision 1357593391), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/IBM_Osprey",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

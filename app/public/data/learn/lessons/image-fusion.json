@@ -1,0 +1,106 @@
+{
+ "id": "image-fusion",
+ "title": "Image fusion",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T12:07:14+00:00",
+ "tldr": "The image fusion process is defined as gathering all the important information from multiple images, and their inclusion into fewer images, usually a single one. This single image is more informative and accurate than any single source image, and it consists of all the necessary information.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The purpose of image fusion is not only to reduce the amount of data but also to construct images that are more appropriate and understandable for the human and machine perception. In computer vision, multisensor image fusion is the process of combining relevant information from two or more images into a single image. The resulting image will be more informative than any of the input images. In remote sensing applications, the increasing availability of space borne sensors gives a motivation for different image fusion algorithms. Several situations in image processing require high spatial and high spectral resolution in a single image. Most of the available equipment is not capable of providing such data convincingly. Image fusion techniques allow the integration of different information sources. The fused image can have complementary spatial and spectral resolution characteristics.\n\n### Motivation\n\nMulti sensor data fusion has become a discipline which demands more general formal solutions to a number of application cases. Several situations in image processing require both high spatial and high spectral information in a single image. This is important in remote sensing. However, the instruments are not capable of providing such information either by design or because of observational constraints. One possible solution for this is data fusion.\n\n### Methods\n\nImage fusion methods can be broadly classified into two groups – spatial domain fusion and transform domain fusion.\n\nThe fusion methods such as averaging, Brovey method, principal component analysis (PCA) and IHS based methods fall under spatial domain approaches. Another important spatial domain fusion method is the high-pass filtering based technique. Here the high frequency details are injected into upsampled version of MS images. The disadvantage of spatial domain approaches is that they produce spatial distortion in the fused image. Spectral distortion becomes a negative factor while we go for further processing, such as classification problem. Spatial distortion can be very well handled by frequency-domain approaches on image fusion.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In remote sensing. Image fusion in remote sensing has several application domains. An important domain is the multi-resolution image fusion (commonly referred to pan-sharpening). In satellite imagery we can have two types of images:\n\n- Panchromatic images – An image collected in the broad visual wavelength range but rendered in black and white.\n- Multispectral images – Images optically acquired in more than one spectral or wavelength interval. Each individual image is usually of the same physical area and scale but of a different spectral band.\n\nThe SPOT PAN satellite provides high resolution (10m pixel) panchromatic data. While the LANDSAT TM satellite provides low resolution (30m pixel) multispectral images. Image fusion attempts to merge these images and produce a single high resolution multispectral image.",
+ "connections": [
+  "Computer vision",
+  "Principal component analysis",
+  "3D object recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Image fusion?",
+   "back": "The image fusion process is defined as gathering all the important information from multiple images, and their inclusion into fewer images, usually a single one. This single image is more informative and accurate than any single source image, and it consists of all the necessary information."
+  }
+ ],
+ "figure": {
+  "file": "Fuseervoorbeeld.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/12/Fuseervoorbeeld.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Fuseervoorbeeld.png",
+  "description": "Fusie van twee afbeeldingen waarbij bij de bronafbeeldingen telkens een ander object is geblurd.",
+  "author": "Mechanicus Jeroen",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Medical Image Fusion: A survey of the state of the art",
+   "url": "https://arxiv.org/abs/1401.0166",
+   "summary": "Medical image fusion is the process of registering and combining multiple images from single or multiple imaging modalities to improve the imaging quality and reduce randomness and redundancy in order to increase the clinical applicability of medical images for diagnosis and assessment of medical problems. Multi-modal medical image fusion algorithms and devices have shown notable achievements in improving clinical accuracy of decisions based on medical images. This review article provides a factual listing of methods and summarizes the broad scientific challenges faced in the field of medical image fusion. We characterize the medical image fusion research based on (1) the widely used image…",
+   "published": "2013-12-31",
+   "authors": [
+    "A. P. James",
+    "B. V. Dasarathy"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Sparse Representation based Multi-sensor Image Fusion: A Review",
+   "url": "https://arxiv.org/abs/1702.03515",
+   "summary": "As a result of several successful applications in computer vision and image processing, sparse representation (SR) has attracted significant attention in multi-sensor image fusion. Unlike the traditional multiscale transforms (MSTs) that presume the basis functions, SR learns an over-complete dictionary from a set of training images for image fusion, and it achieves more stable and meaningful representations of the source images. By doing so, the SR-based fusion methods generally outperform the traditional MST-based image fusion methods in both subjective and objective tests. In addition, they are less susceptible to mis-registration among the source images, thus facilitating the practical…",
+   "published": "2017-02-12",
+   "authors": [
+    "Qiang Zhang",
+    "Yi Liu",
+    "Rick S. Blum",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Comprehensive Review of Techniques, Algorithms, Advancements, Challenges, and Clinical Applications of Multi-modal Medical Image Fusion for Improved Diagnosis",
+   "url": "https://arxiv.org/abs/2505.14715",
+   "summary": "Multi-modal medical image fusion (MMIF) is increasingly recognized as an essential technique for enhancing diagnostic precision and facilitating effective clinical decision-making within computer-aided diagnosis systems. MMIF combines data from X-ray, MRI, CT, PET, SPECT, and ultrasound to create detailed, clinically useful images of patient anatomy and pathology. These integrated representations significantly advance diagnostic accuracy, lesion detection, and segmentation. This comprehensive review meticulously surveys the evolution, methodologies, algorithms, current advancements, and clinical applications of MMIF. We present a critical comparative analysis of traditional fusion…",
+   "published": "2025-05-18",
+   "authors": [
+    "Muhammad Zubair",
+    "Muzammil Hussai",
+    "Mousa Ahmad Al-Bashrawi",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Image fusion",
+   "url": "https://en.wikipedia.org/wiki/Image_fusion"
+  },
+  {
+   "title": "Wikimedia Commons: Fuseervoorbeeld.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Fuseervoorbeeld.png"
+  },
+  {
+   "title": "Medical Image Fusion: A survey of the state of the art",
+   "url": "https://arxiv.org/abs/1401.0166"
+  },
+  {
+   "title": "Sparse Representation based Multi-sensor Image Fusion: A Review",
+   "url": "https://arxiv.org/abs/1702.03515"
+  },
+  {
+   "title": "A Comprehensive Review of Techniques, Algorithms, Advancements, Challenges, and Clinical Applications of Multi-modal Medical Image Fusion for Improved Diagnosis",
+   "url": "https://arxiv.org/abs/2505.14715"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Image fusion\" (revision 1375043224), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Image_fusion",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

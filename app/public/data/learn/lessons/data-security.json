@@ -1,0 +1,93 @@
+{
+ "id": "data-security",
+ "title": "Data security",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-18T12:07:04+00:00",
+ "tldr": "Data security or data protection is the process of securing digital information to protect it from online threats. Data security or protection means protecting digital data, such as those in a database, from destructive forces and from the unwanted actions of unauthorized users, such as a cyberattack or a data breach.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Data security protects computer hardware, software, storage devices, and the data of user devices. Data security also protects the data of organizations, companies and administrative controls. Proper data security practices reduce the risk of data breaches, including unauthorized access, theft and loss of individual data such as identity documents and bank data. Data security is part of information security.\n\n### Technologies\n\nDisk encryption. Disk encryption refers to encryption technology that encrypts data on a hard disk drive. It takes data from a storage device and coverts it into an unreadable format. Disk encryption typically takes form in either software (see disk encryption software) or hardware (see disk encryption hardware) which can be used together. Disk encryption is often referred to as on-the-fly encryption (OTFE) or transparent encryption. Full disk encryption encrypts each individual sector of a disk volume. Files and user data are encrypted to hinder unauthorized users from accessing without a decryption key.\n\n### Threats\n\nMalware. Malware (or malicious software) is designed to destroy, corrupt or gain unauthorized access to a computer for the purpose of stealing, or destroying data. Hackers who use malware typically utilize many types of malware, which includes computer virus, computer worms, ransomware, spyware and Trojan horse to create a vast system of disruption and cause easy data theft. One of the victims of the vast system of disruption includes healthcare workers, who are targeted by compromised systems by infections and then having their data attacked.\n\nPhishing.\n\n### International laws and standards\n\nInternational laws. In the UK, the Data Protection Act is used to ensure that personal data is accessible to those whom it concerns, and provides redress to individuals if there are inaccuracies. This is particularly important to ensure individuals are treated fairly, for example for credit checking purposes. The Data Protection Act states that only individuals and companies with legitimate and lawful reasons can process personal information and cannot be shared. Data Privacy Day is an international holiday started by the Council of Europe that occurs every January 28.\n\nSince the General Data Protection Regulation (GDPR) of the European Union (EU) became law on May 25, 2018, organizations may face significant penalties of up to €20 million or 4% of their annual revenue if they do not comply with the regulation.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Database",
+  "Anomaly detection",
+  "Code"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Data security?",
+   "back": "Data security or data protection is the process of securing digital information to protect it from online threats. Data security or protection means protecting digital data, such as those in a database, from destructive forces and from the unwanted actions of unauthorized users, such as a cyberattack or a data breach."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey of Data Security: Practices from Cybersecurity and Challenges of Machine Learning",
+   "url": "https://arxiv.org/abs/2310.04513",
+   "summary": "Machine learning (ML) is increasingly being deployed in critical systems. The data dependence of ML makes securing data used to train and test ML-enabled systems of utmost importance. While the field of cybersecurity has well-established practices for securing information, ML-enabled systems create new attack vectors. Furthermore, data science and cybersecurity domains adhere to their own set of skills and terminologies. This survey aims to present background information for experts in both domains in topics such as cryptography, access control, zero trust architectures, homomorphic encryption, differential privacy for machine learning, and federated learning to establish shared foundations…",
+   "published": "2023-10-06",
+   "authors": [
+    "Padmaksha Roy",
+    "Jaganmohan Chandrasekaran",
+    "Erin Lanus",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Data Security and Privacy Protection Data Security and Privacy Protection in Public Cloud",
+   "url": "https://arxiv.org/abs/1812.05745",
+   "summary": "This paper discusses about the challenges, advantages and shortcomings of existing solutions in data security and privacy in public cloud computing. As in cloud computing, oceans of data will be stored. Data stored in public cloud would face both outside attacks and inside attacks since public cloud provider themselves are untrusted. Conventional encryption could be used for storage, however most data in cloud needs further computation. Decryption before computation will cause large overheads for data operation and lots of inconvenience. Thus, efficient methods to protect data security as well as privacy for large amount of data in cloud are necessary. In the paper, different mechanisms to…",
+   "published": "2018-12-14",
+   "authors": [
+    "Yue Shi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Distributed Storage for Data Security",
+   "url": "https://arxiv.org/abs/1405.4981",
+   "summary": "We study the secrecy of a distributed storage system for passwords. The encoder, Alice, observes a length-n password and describes it using two hints, which she then stores in different locations. The legitimate receiver, Bob, observes both hints. The eavesdropper, Eve, sees only one of the hints; Alice cannot control which. We characterize the largest normalized (by n) exponent that we can guarantee for the number of guesses it takes Eve to guess the password subject to the constraint that either the number of guesses it takes Bob to guess the password or the size of the list that Bob must form to guarantee that it contain the password approach 1 as n tends to infinity.",
+   "published": "2014-05-20",
+   "authors": [
+    "Annina Bracher",
+    "Eran Hof",
+    "Amos Lapidoth"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Data security",
+   "url": "https://en.wikipedia.org/wiki/Data_security"
+  },
+  {
+   "title": "A Survey of Data Security: Practices from Cybersecurity and Challenges of Machine Learning",
+   "url": "https://arxiv.org/abs/2310.04513"
+  },
+  {
+   "title": "Data Security and Privacy Protection Data Security and Privacy Protection in Public Cloud",
+   "url": "https://arxiv.org/abs/1812.05745"
+  },
+  {
+   "title": "Distributed Storage for Data Security",
+   "url": "https://arxiv.org/abs/1405.4981"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Data security\" (revision 1383097809), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Data_security",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

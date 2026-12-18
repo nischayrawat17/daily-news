@@ -1,0 +1,89 @@
+{
+ "id": "image-moment",
+ "title": "Image moment",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T12:08:04+00:00",
+ "tldr": "In image processing, computer vision and related fields, an image moment is a certain particular weighted average (moment) of the image pixels' intensities, or a function of such moments, usually chosen to have some attractive property or interpretation. Image moments are useful to describe objects after segmentation.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Simple properties of the image which are found *via* image moments include area (or total intensity), its centroid, and information about its orientation.\n\n### Raw moments\n\nFor a 2D continuous function *f*(*x*,*y*) the moment (sometimes called \"raw moment\") of order (*p* + *q*) is defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mrow><mi>p</mi><mi>q</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo stretchy=\"false\">∫</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><munderover><mo stretchy=\"false\">∫</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><msup><mi>x</mi><mrow><mi>p</mi></mrow></msup><msup><mi>y</mi><mrow><mi>q</mi></mrow></msup><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>x</mi><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>y</mi></mstyle></mrow></math>\n\nfor *p*,*q* = 0,1,2,... Adapting this to scalar (grayscale) image with pixel intensities *I*(*x*,*y*), raw image moments *Mij* are calculated by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>x</mi></mrow></munder><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>y</mi></mrow></munder><msup><mi>x</mi><mrow><mi>i</mi></mrow></msup><msup><mi>y</mi><mrow><mi>j</mi></mrow></msup><mi>I</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mspace width=\"-0.167em\"></mspace></mstyle></mrow></math>\n\nIn some cases, this may be calculated by considering the image as a probability density function, *i.e.*, by dividing the above by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>x</mi></mrow></munder><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>y</mi></mrow></munder><mi>I</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mspace width=\"-0.167em\"></mspace></mstyle></mrow></math>\n\nA uniqueness theorem states that if *f*(*x*,*y*) is piecewise continuous and has nonzero values only in a finite part of the *xy* plane, moments of all orders exist, and the moment sequence (*Mpq*) is uniquely determined by *f*(*x*,*y*). Conversely, (*Mpq*) uniquely determines *f*(*x*,*y*). In practice, the image is summarized with functions of a few lower order moments.\n\n### Central moments\n\nCentral moments are defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mrow><mi>p</mi><mi>q</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo stretchy=\"false\">∫</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><munderover><mo stretchy=\"false\">∫</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">−</mo><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msup><mo stretchy=\"false\">)</mo><mrow><mi>p</mi></mrow></msup><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">−</mo><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msup><mo stretchy=\"false\">)</mo><mrow><mi>q</mi></mrow></msup><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>x</mi><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>y</mi></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><msub><mi>M</mi><mrow><mn>10</mn></mrow></msub></mrow><mrow><msub><mi>M</mi><mrow><mn>00</mn></mrow></msub></mrow></mfrac></mrow></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><msub><mi>M</mi><mrow><mn>01</mn></mrow></msub></mrow><mrow><msub><mi>M</mi><mrow><mn>00</mn></mrow></msub></mrow></mfrac></mrow></mstyle></mrow></math> are the components of the centroid.\n\nIf *ƒ*(*x*, *y*) is a digital image, then the previous equation becomes\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mrow><mi>p</mi><mi>q</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>x</mi></mrow></munder><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>y</mi></mrow></munder><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">−</mo><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msup><mo stretchy=\"false\">)</mo><mrow><mi>p</mi></mrow></msup><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">−</mo><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msup><mo stretchy=\"false\">)</mo><mrow><mi>q</mi></mrow></msup><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nThe central moments of order up to 3 are:\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>μ</mi><mrow><mn>00</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>00</mn></mrow></msub><mo>,</mo></mtd><mtd><msub><mi>μ</mi><mrow><mn>01</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mn>0</mn><mo>,</mo></mtd></mtr><mtr><mtd><msub><mi>μ</mi><mrow><mn>10</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mn>0</mn><mo>,</mo></mtd><mtd><msub><mi>μ</mi><mrow><mn>11</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>11</mn></mrow></msub><mo stretchy=\"false\">−</mo><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>01</mn></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>11</mn></mrow></msub><mo stretchy=\"false\">−</mo><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>10</mn></mrow></msub><mo>,</mo></mtd></mtr><mtr><mtd><msub><mi>μ</mi><mrow><mn>20</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>20</mn></mrow></msub><mo stretchy=\"false\">−</mo><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>10</mn></mrow></msub><mo>,</mo></mtd><mtd><msub><mi>μ</mi><mrow><mn>02</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>02</mn></mrow></msub><mo stretchy=\"false\">−</mo><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>01</mn></mrow></msub><mo>,</mo></mtd></mtr><mtr><mtd><msub><mi>μ</mi><mrow><mn>21</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>21</mn></mrow></msub><mo stretchy=\"false\">−</mo><mn>2</mn><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>11</mn></mrow></msub><mo stretchy=\"false\">−</mo><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>20</mn></mrow></msub><mo stretchy=\"false\">+</mo><mn>2</mn><msup><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mn>2</mn></mrow></msup><msub><mi>M</mi><mrow><mn>01</mn></mrow></msub><mo>,</mo></mtd><mtd><msub><mi>μ</mi><mrow><mn>12</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>12</mn></mrow></msub><mo stretchy=\"false\">−</mo><mn>2</mn><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>11</mn></mrow></msub><mo stretchy=\"false\">−</mo><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>02</mn></mrow></msub><mo stretchy=\"false\">+</mo><mn>2</mn><msup><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mn>2</mn></mrow></msup><msub><mi>M</mi><mrow><mn>10</mn></mrow></msub><mo>,</mo></mtd></mtr><mtr><mtd><msub><mi>μ</mi><mrow><mn>30</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>30</mn></mrow></msub><mo stretchy=\"false\">−</mo><mn>3</mn><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>20</mn></mrow></msub><mo stretchy=\"false\">+</mo><mn>2</mn><msup><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mn>2</mn></mrow></msup><msub><mi>M</mi><mrow><mn>10</mn></mrow></msub><mo>,</mo></mtd><mtd><msub><mi>μ</mi><mrow><mn>03</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>M</mi><mrow><mn>03</mn></mrow></msub><mo stretchy=\"false\">−</mo><mn>3</mn><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msub><mi>M</mi><mrow><mn>02</mn></mrow></msub><mo stretchy=\"false\">+</mo><mn>2</mn><msup><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><mrow><mn>2</mn></mrow></msup><msub><mi>M</mi><mrow><mn>01</mn></mrow></msub><mo stretchy=\"false\">.</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nIt can be shown that:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mrow><mi>p</mi><mi>q</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>m</mi></mrow><mrow><mi>p</mi></mrow></munderover><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>n</mi></mrow><mrow><mi>q</mi></mrow></munderover><mrow><mrow><mo>(</mo></mrow><mfrac linethickness=\"0\"><mrow><mi>p</mi></mrow><mrow><mi>m</mi></mrow></mfrac><mrow><mo>)</mo></mrow></mrow><mrow><mrow><mo>(</mo></mrow><mfrac linethickness=\"0\"><mrow><mi>q</mi></mrow><mrow><mi>n</mi></mrow></mfrac><mrow><mo>)</mo></mrow></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mover><mi>x</mi><mo stretchy=\"false\">¯</mo></mover><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">(</mo><mi>p</mi><mo stretchy=\"false\">−</mo><mi>m</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mover><mi>y</mi><mo stretchy=\"false\">¯</mo></mover><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">(</mo><mi>q</mi><mo stretchy=\"false\">−</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><msub><mi>M</mi><mrow><mrow><mi>m</mi><mi>n</mi></mrow></mrow></msub></mstyle></mrow></math>\n\nCentral moments are translational invariant.\n\nExamples. Information about image orientation can be derived by first using the second order central moments to construct a covariance matrix.\n\n### Moment invariants\n\nMoments are well-known for their application in image analysis, since they can be used to derive invariants with respect to specific transformation classes.\n\nThe term *invariant moments* is often abused in this context. However, while *moment invariants* are invariants that are formed from moments, the only moments that are invariants themselves are the central moments.\n\nNote that the invariants detailed below are exactly invariant only in the continuous domain. In a discrete domain, neither scaling nor rotation are well defined: a discrete image transformed in such a way is generally an approximation, and the transformation is not reversible. These invariants therefore are only approximately invariant when describing a shape in a discrete image.\n\nTranslation invariants.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Zhang et al. applied Hu moment invariants to solve the pathological brain detection (PBD) problem. Doerr and Florence used information of the object orientation related to the second order central moments to effectively extract translation- and rotation-invariant object cross-sections from micro-X-ray tomography image data.\n\nD. A. Hoeltzel and Wei-Hua Chieng used Hu moment invariant to perform on a dimensionally-parameterized four bar mechanism which yielded 15 distinct coupler curve groups (patterns) from a total of 356 generated coupler curves.",
+ "connections": [
+  "Computer vision",
+  "Probability density function"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Image moment?",
+   "back": "In image processing, computer vision and related fields, an image moment is a certain particular weighted average (moment) of the image pixels' intensities, or a function of such moments, usually chosen to have some attractive property or interpretation. Image moments are useful to describe objects after segmentation."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Image Moment Invariants to Rotational Motion Blur",
+   "url": "https://arxiv.org/abs/2303.14566",
+   "summary": "Rotational motion blur caused by the circular motion of the camera or/and object is common in life. Identifying objects from images affected by rotational motion blur is challenging because this image degradation severely impacts image quality. Therefore, it is meaningful to develop image invariant features under rotational motion blur and then use them in practical tasks, such as object classification and template matching. This paper proposes a novel method to generate image moment invariants under general rotational motion blur and provides some instances. Further, we achieve their invariance to similarity transform. To the best of our knowledge, this is the first time that moment…",
+   "published": "2023-03-25",
+   "authors": [
+    "Hanlin Mo",
+    "Hongxiang Hao",
+    "Guoying Zhao"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Fast 3D Image Moments",
+   "url": "https://arxiv.org/abs/2012.08099",
+   "summary": "An algorithm to efficiently compute the moments of volumetric images is disclosed. The approach demonstrates a reduction in processing time by reducing the computational complexity significantly. Specifically, the algorithm reduces multiplicative complexity from O(n^3) to O(n). Several 2D projection images of the 3D volume are generated. The algorithm computes a set of 2D moments from those 2D images. Those 2D moments are then used to derive the 3D volumetric moments. Examples of use in MRI or CT and related analysis demonstrates the benefit of the Discrete Projection Moment Algorithm. The approach is also useful in computing the moments of a 3D object using a small set of 2D tomographic…",
+   "published": "2020-12-15",
+   "authors": [
+    "William Diggin",
+    "Michael Diggin"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Using the discrete radon transformation for grayscale image moments",
+   "url": "https://arxiv.org/abs/2008.11083",
+   "summary": "Image moments are weighted sums over pixel values in a given image and are used in object detection and localization. Raw image moments are derived directly from the image and are fundamental in deriving moment invariants quantities. The current general algorithm for raw image moments is computationally expensive and the number of multiplications needed scales with the number of pixels in the image. For an image of size (N,M), it has O(NM) multiplications. In this paper we outline an algorithm using the Discrete Radon Transformation for computing the raw image moments of a grayscale image. It reduces two dimensional moment calculations to linear combinations of one dimensional moment…",
+   "published": "2020-08-25",
+   "authors": [
+    "William Diggin",
+    "Michael Diggin"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Image moment",
+   "url": "https://en.wikipedia.org/wiki/Image_moment"
+  },
+  {
+   "title": "Image Moment Invariants to Rotational Motion Blur",
+   "url": "https://arxiv.org/abs/2303.14566"
+  },
+  {
+   "title": "Fast 3D Image Moments",
+   "url": "https://arxiv.org/abs/2012.08099"
+  },
+  {
+   "title": "Using the discrete radon transformation for grayscale image moments",
+   "url": "https://arxiv.org/abs/2008.11083"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Image moment\" (revision 1372447027), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Image_moment",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
