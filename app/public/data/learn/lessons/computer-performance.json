@@ -1,0 +1,94 @@
+{
+ "id": "computer-performance",
+ "title": "Computer performance",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-18T19:34:05+00:00",
+ "tldr": "In computing, computer performance is the amount of useful work accomplished by a computer system. Outside specific contexts, computer performance is estimated in terms of accuracy, efficiency and speed of executing computer program instructions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "When it comes to high computer performance, one or more of the following factors might be involved:\n\n- Short response time for a given piece of work.\n- High throughput (rate of processing work tasks).\n- Low utilization of computing resources.\n\n- Fast (or highly compact) data compression and decompression.\n- High availability of the computing system or application.\n- High bandwidth.\n- Short data transmission time.\n\n### Technical and non-technical definitions\n\nThe performance of any computer system can be evaluated in measurable, technical terms, using one or more of the metrics listed above. This way the performance can be\n\n- Compared relative to other systems or the same system before/after changes\n- In absolute terms, e.g. for fulfilling a contractual obligation\n\nWhilst the above definition relates to a scientific, technical approach, the following definition given by Arnold Allen would be useful for a non-technical audience:\n\n*The word *performance* in computer performance means the same thing that performance means in other contexts, that is, it means \"How well is the computer doing the work it is supposed to do?\"*\n\nAs an aspect of software quality.\n\n### Performance engineering\n\nPerformance engineering within systems engineering encompasses the set of roles, skills, activities, practices, tools, and deliverables applied at every phase of the systems development life cycle that ensures that a solution will be designed, implemented, and operationally supported to meet the performance requirements defined for the solution.\n\nPerformance engineering continuously deals with trade-offs between types of performance. Occasionally a CPU designer can find a way to make a CPU with better overall performance by improving one of the aspects of performance, presented below, without sacrificing the CPU's performance in other areas. For example, building the CPU out of better, faster transistors.\n\n### Aspects of performance\n\nComputer performance metrics (things to measure) include availability, response time, channel capacity, latency, completion time, service time, bandwidth, throughput, relative efficiency, scalability, performance per watt, compression ratio, instruction path length and speed up. CPU benchmarks are available.\n\nAvailability. Availability of a system is typically measured as a factor of its reliability. As reliability increases, so does availability (that is, less downtime). Availability of a system may also be increased by the strategy of focusing on increasing testability and maintainability and not on reliability. Improving maintainability is generally easier than improving reliability. Maintainability estimates (repair rates) are also generally more accurate.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer program",
+  "Bandwidth (signal processing)",
+  "Software engineering"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Computer performance?",
+   "back": "In computing, computer performance is the amount of useful work accomplished by a computer system. Outside specific contexts, computer performance is estimated in terms of accuracy, efficiency and speed of executing computer program instructions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Chaos in computer performance",
+   "url": "https://arxiv.org/abs/nlin/0506030v2",
+   "summary": "Modern computer microprocessors are composed of hundreds of millions of transistors that interact through intricate protocols. Their performance during program execution may be highly variable and present aperiodic oscillations. In this paper, we apply current nonlinear time series analysis techniques to the performances of modern microprocessors during the execution of prototypical programs. Our results present pieces of evidence strongly supporting that the high variability of the performance dynamics during the execution of several programs display low-dimensional deterministic chaos, with sensitivity to initial conditions comparable to textbook models. Taken together, these results show…",
+   "published": "2005-06-13",
+   "authors": [
+    "Hugues Berry",
+    "Daniel Gracia Pérez",
+    "Olivier Temam"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Symmetry boosts quantum computer performance",
+   "url": "https://arxiv.org/abs/1601.07497",
+   "summary": "Frequently, subroutines in quantum computers have the structure $\\mathcal{F}\\mathcal{U}\\mathcal{F}^{-1}$, where $\\mathcal{F}$ is some unitary transform and $\\mathcal{U}$ is performing a quantum computation. In this paper we suggest that if, in analogy to spin echoes, $\\mathcal{F}$ and $\\mathcal{F}^{-1}$ can be implemented symmetrically such that $\\mathcal{F}$ and $\\mathcal{F}^{-1}$ have the same hardware errors, a symmetry boost in the fidelity of the combined $\\mathcal{F}\\mathcal{U}\\mathcal{F}^{-1}$ quantum operation results. Running the complete gate--by--gate implemented Shor algorithm, we show that the fidelity boost can be as large as a factor 10. Corroborating and extending our…",
+   "published": "2016-01-27",
+   "authors": [
+    "Y. S. Nam",
+    "R. Blümel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Enhancing quantum computer performance via symmetrization",
+   "url": "https://arxiv.org/abs/2301.07233",
+   "summary": "Large quantum computers promise to solve some critical problems not solvable otherwise. However, modern quantum technologies suffer various imperfections such as control errors and qubit decoherence, inhibiting their potential utility. The overheads of quantum error correction are too great for near-term quantum computers, whereas error-mitigation strategies that address specific device imperfections may lose relevance as devices improve. To enhance the performance of quantum computers with high-quality qubits, we introduce a strategy based on symmetrization and nonlinear aggregation. On a commercial trapped-ion quantum computer, it improves performance of multiple practical algorithms by…",
+   "published": "2023-01-18",
+   "authors": [
+    "Andrii Maksymov",
+    "Jason Nguyen",
+    "Yunseong Nam",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Computer performance",
+   "url": "https://en.wikipedia.org/wiki/Computer_performance"
+  },
+  {
+   "title": "Chaos in computer performance",
+   "url": "https://arxiv.org/abs/nlin/0506030v2"
+  },
+  {
+   "title": "Symmetry boosts quantum computer performance",
+   "url": "https://arxiv.org/abs/1601.07497"
+  },
+  {
+   "title": "Enhancing quantum computer performance via symmetrization",
+   "url": "https://arxiv.org/abs/2301.07233"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Computer performance\" (revision 1389253975), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Computer_performance",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

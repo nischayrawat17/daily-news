@@ -1,0 +1,106 @@
+{
+ "id": "chatbot",
+ "title": "Chatbot",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-18T19:35:03+00:00",
+ "tldr": "A chatbot (originally chatterbot) is a software application, or associated user interface, designed to converse through text or speech, functioning as a conversation partner. Chatbots have existed for decades, but chatbots based on deep learning have gained popularity during the AI boom of the 2020s, with the releases of generative AI (GenAI) chatbots such as ChatGPT, Gemini, Claude, DeepSeek and Grok.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These chatbots typically use fine-tuned large language models (LLMs) to generate text. A major area where chatbots have long been used is customer service and support, with various sorts of virtual assistants.\n\n### Limitations\n\nTraditional chatbots particularly lacked understanding of user requests, leading to clunky, repetitive conversations. Their pre-programmed responses would often fail to satisfy unexpected user queries, causing frustration. These chatbots were particularly unhelpful for users who lacked a clear understanding of their problem or the service they needed. The earliest type of this style of chatbot was ELIZA who would respond in a specific way based on keywords that were given.\n\nChatbots that are based on large language models are much more versatile, but require a large amount of conversational data to train. These models generate new responses word by word based on user input, and are usually trained on a large dataset of natural-language phrases.\n\n### Impact on jobs\n\nChatbots and technology in general are used to automate repetitive tasks. But advanced chatbots like ChatGPT are also targeting high-paying, creative, and knowledge-based jobs, raising concerns about workforce disruption and quality trade-offs in favor of cost-cutting.\n\nChatbots are increasingly used by small and medium enterprises, to handle customer interactions efficiently, reducing reliance on large call centers and lowering operational costs.\n\nPrompt engineering, the task of designing and refining prompts (inputs) leading to desired AI-generated responses has quickly gained significant demand with the advent of large language models, although the viability of this job is questioned due to new techniques for automating prompt engineering.\n\n### Impact on the environment\n\nGenerative AI uses a high amount of electric power. Due to reliance on fossil fuels in its generation, this increases air pollution, water pollution, and greenhouse gas emissions. In 2023, a question to ChatGPT consumed on average 10 times as much energy as a Google search. Data centres in general, and those used for AI tasks specifically, use significant amounts of water for cooling.",
+ "history": "Turing test. In 1950, Alan Turing published an article entitled \"Computing Machinery and Intelligence\" in which he proposed what is now called the Turing test as a criterion of intelligence. This criterion depends on the ability of a computer program to impersonate a human in a real-time written conversation with a human judge, to the extent that the judge is incapable of reliably distinguishing, on the basis of the conversational content alone, between the program and a real human.\n\nEarly chatbots. Joseph Weizenbaum's program ELIZA was first published in 1966. Weizenbaum did not claim that ELIZA was genuinely intelligent, and the introduction to his paper presented it more as a debunking exercise:\n\nIn artificial intelligence, machines are made to behave in wondrous ways, often sufficient to dazzle even the most experienced observer.",
+ "researcher_talk": null,
+ "real_world": "Messaging apps. Many companies' chatbots run on messaging apps or simply via SMS. They are used for B2C customer service, sales and marketing.\n\nIn 2016, Facebook Messenger allowed developers to place chatbots on their platform. There were 30,000 bots created for Messenger in the first six months, rising to 100,000 by September 2017. As of 2025, over 300,000 chatbots were active on Messenger.\n\nSince September 2017, this has also been as part of a pilot program on WhatsApp. Airlines KLM and Aeroméxico both announced their participation in the testing; both airlines had previously launched customer services on the Facebook Messenger platform.\n\nThe bots usually appear as one of the user's contacts, but can sometimes act as participants in a group chat.",
+ "connections": [
+  "Deep learning",
+  "Topological deep learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Few-shot learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Chatbot?",
+   "back": "A chatbot (originally chatterbot) is a software application, or associated user interface, designed to converse through text or speech, functioning as a conversation partner. Chatbots have existed for decades, but chatbots based on deep learning have gained popularity during the AI boom of the 2020s, with the releases of generative AI (GenAI) chatbots such as ChatGPT, Gemini, Claude, DeepSeek and Grok."
+  }
+ ],
+ "figure": {
+  "file": "ELIZA_conversation.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/ELIZA_conversation.png",
+  "page": "https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png",
+  "description": "A conversation with the ELIZA chatbot.",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Emotionally-Aware Chatbots: A Survey",
+   "url": "https://arxiv.org/abs/1906.09774",
+   "summary": "Textual conversational agent or chatbots' development gather tremendous traction from both academia and industries in recent years. Nowadays, chatbots are widely used as an agent to communicate with a human in some services such as booking assistant, customer service, and also a personal partner. The biggest challenge in building chatbot is to build a humanizing machine to improve user engagement. Some studies show that emotion is an important aspect to humanize machine, including chatbot. In this paper, we will provide a systematic review of approaches in building an emotionally-aware chatbot (EAC). As far as our knowledge, there is still no work focusing on this area. We propose three…",
+   "published": "2019-06-24",
+   "authors": [
+    "Endang Wahyu Pamungkas"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Assistive Chatbots for healthcare: a succinct review",
+   "url": "https://arxiv.org/abs/2308.04178",
+   "summary": "Artificial Intelligence (AI) for supporting healthcare services has never been more necessitated than by the recent global pandemic. Here, we review the state-of-the-art in AI-enabled Chatbots in healthcare proposed during the last 10 years (2013-2023). The focus on AI-enabled technology is because of its potential for enhancing the quality of human-machine interaction via Chatbots, reducing dependence on human-human interaction and saving man-hours. Our review indicates that there are a handful of (commercial) Chatbots that are being used for patient support, while there are others (non-commercial) that are in the clinical trial phases. However, there is a lack of trust on this technology…",
+   "published": "2023-08-08",
+   "authors": [
+    "Basabdatta Sen Bhattacharya",
+    "Vibhav Sinai Pissurlenkar"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Literature Survey of Recent Advances in Chatbots",
+   "url": "https://arxiv.org/abs/2201.06657",
+   "summary": "Chatbots are intelligent conversational computer systems designed to mimic human conversation to enable automated online guidance and support. The increased benefits of chatbots led to their wide adoption by many industries in order to provide virtual assistance to customers. Chatbots utilise methods and algorithms from two Artificial Intelligence domains: Natural Language Processing and Machine Learning. However, there are many challenges and limitations in their application. In this survey we review recent advances on chatbots, where Artificial Intelligence and Natural Language processing are used. We highlight the main challenges and limitations of current work and make recommendations…",
+   "published": "2022-01-17",
+   "authors": [
+    "Guendalina Caldarini",
+    "Sardar Jaf",
+    "Kenneth McGarry"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Chatbot",
+   "url": "https://en.wikipedia.org/wiki/Chatbot"
+  },
+  {
+   "title": "Wikimedia Commons: ELIZA_conversation.png",
+   "url": "https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png"
+  },
+  {
+   "title": "Emotionally-Aware Chatbots: A Survey",
+   "url": "https://arxiv.org/abs/1906.09774"
+  },
+  {
+   "title": "Assistive Chatbots for healthcare: a succinct review",
+   "url": "https://arxiv.org/abs/2308.04178"
+  },
+  {
+   "title": "A Literature Survey of Recent Advances in Chatbots",
+   "url": "https://arxiv.org/abs/2201.06657"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Chatbot\" (revision 1391975386), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Chatbot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "integrated-quantum-photonics",
+ "title": "Integrated quantum photonics",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T19:34:01+00:00",
+ "tldr": "Integrated quantum photonics, uses photonic integrated circuits to control photonic quantum states for applications in quantum technologies. As such, integrated quantum photonics provides a promising approach to the miniaturisation and scaling up of optical quantum circuits.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The major application of integrated quantum photonics is Quantum technology:, for example quantum computing, quantum communication, quantum simulation, quantum walks and quantum metrology.\n\n### Introduction\n\nQuantum photonics is the science of generating, manipulating and detecting light in regimes where it's possible to coherently control individual quanta of the light field (photons). Historically, quantum photonics has been fundamental to exploring quantum phenomena, for example with the EPR paradox and Bell test experiments,. Quantum photonics is also expected to play a central role in advancing future technologies, such as Quantum computing, Quantum key distribution and Quantum metrology. Photons are particularly attractive carriers of quantum information due to their low decoherence properties, light-speed transmission and ease of manipulation.\n\n### Materials\n\nControl over photons can be achieved with integrated devices that can be realised in diverse material substrates such as silica, silicon, gallium arsenide, lithium niobate and indium phosphide and silicon nitride.\n\nSilica. Three methods for using silica:\n\n- Flame hydrolysis.\n- Photolithography.\n- Direct write - uses a single material and laser (a computer controlled laser \"damages\" the glass by manipulating the laser focus and path to create circuit lines by altering the refractive index of the material along that path, thereby producing waveguides). This method has the benefit of not needing a clean room and is the most common method now for making silica waveguides. It's also excellent for rapid prototyping and has been used to advantage in several demonstrations of topological photonics.\n\n### Fabrication\n\nConventional fabrication technologies are based on photolithographic processes, which enable strong miniaturisation and mass production. In quantum optics applications a relevant role has also been played by the direct inscription of the circuits by femtosecond lasers or UV lasers; these are low-volume fabrication technologies, which are particularly convenient for research purposes where novel designs have to be tested with rapid fabrication turnaround.\n\nHowever, laser-written waveguides are not suitable for mass production and miniaturisation due to the serial nature of the inscription technique, and due to the very low refractive index contrast allowed by these materials, as opposed to silicon photonic circuits.",
+ "history": "Linear optics was not seen as a potential technology platform for quantum computation until the seminal work of Knill, Laflamme, and Milburn, which demonstrated the feasibility of linear optical quantum computers using detection and feed-forward to produce deterministic two-qubit gates. Following this there were several experimental proof-of-principle demonstrations of two-qubit gates performed in bulk optics. It soon became clear that integrated optics could provide a powerful enabling technology for this emerging field. Early experiments in integrated optics demonstrated the feasibility of the field via demonstrations of high-visibility non-classical and classical interference.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Quantum metrology",
+  "Quantum key distribution"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Integrated quantum photonics?",
+   "back": "Integrated quantum photonics, uses photonic integrated circuits to control photonic quantum states for applications in quantum technologies. As such, integrated quantum photonics provides a promising approach to the miniaturisation and scaling up of optical quantum circuits."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Diamond Integrated Quantum Photonics: A Review",
+   "url": "https://arxiv.org/abs/2207.08844",
+   "summary": "Integrated quantum photonics devices in diamond have tremendous potential for many quantum applications, including long-distance quantum communication, quantum information processing, and quantum sensing. These devices benefit from diamond's combination of exceptional thermal, optical, and mechanical properties. Its wide electronic bandgap makes diamond an ideal host for a variety of optical active spin qubits that are key building blocks for quantum technologies. In landmark experiments, diamond spin qubits have enabled demonstrations of remote entanglement, memory-enhanced quantum communication, and multi-qubit spin registers with fault-tolerant quantum error correction, leading to the…",
+   "published": "2022-07-18",
+   "authors": [
+    "Prasoon K. Shandilya",
+    "Sigurd Flågan",
+    "Natalia C. Carvalho",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Roadmap on Integrated Quantum Photonics",
+   "url": "https://arxiv.org/abs/2102.03323",
+   "summary": "Integrated photonics is at the heart of many classical technologies, from optical communications to biosensors, LIDAR, and data center fiber interconnects. There is strong evidence that these integrated technologies will play a key role in quantum systems as they grow from few-qubit prototypes to tens of thousands of qubits. The underlying laser and optical quantum technologies, with the required functionality and performance, can only be realized through the integration of these components onto quantum photonic integrated circuits (QPICs) with accompanying electronics. In the last decade, remarkable advances in quantum photonic integration and a dramatic reduction in optical losses have…",
+   "published": "2021-02-05",
+   "authors": [
+    "Galan Moody",
+    "Volker J. Sorger",
+    "Daniel J. Blumenthal",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Nonlinear integrated quantum photonics with AlGaAs",
+   "url": "https://arxiv.org/abs/2602.11421",
+   "summary": "Integrated photonics provides a powerful approach for developing compact, stable and scalable architectures for the generation, manipulation and detection of quantum states of light. To this end, several material platforms are being developed in parallel, each providing its specific assets, and hybridization techniques to combine their strengths are now possible. This review focuses on AlGaAs, a III-V semiconductor platform combining a mature fabrication technology, direct band-gap compliant with electrical injection, low-loss operation, large electro-optic effect, and compatibility with superconducting detectors for on-chip detection. We detail recent implementations of room-temperature…",
+   "published": "2026-02-11",
+   "authors": [
+    "F. Baboux",
+    "G. Moody",
+    "S. Ducci"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Integrated quantum photonics",
+   "url": "https://en.wikipedia.org/wiki/Integrated_quantum_photonics"
+  },
+  {
+   "title": "Diamond Integrated Quantum Photonics: A Review",
+   "url": "https://arxiv.org/abs/2207.08844"
+  },
+  {
+   "title": "Roadmap on Integrated Quantum Photonics",
+   "url": "https://arxiv.org/abs/2102.03323"
+  },
+  {
+   "title": "Nonlinear integrated quantum photonics with AlGaAs",
+   "url": "https://arxiv.org/abs/2602.11421"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Integrated quantum photonics\" (revision 1387197404), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Integrated_quantum_photonics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

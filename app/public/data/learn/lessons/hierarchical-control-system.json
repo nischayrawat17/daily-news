@@ -1,0 +1,94 @@
+{
+ "id": "hierarchical-control-system",
+ "title": "Hierarchical control system",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T19:34:28+00:00",
+ "tldr": "A hierarchical control system (HCS) is a form of control system in which a set of devices and governing software is arranged in a hierarchical tree. When the links in the tree are implemented by a computer network, then that hierarchical control system is also a form of networked control system.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Overview\n\nA human-built system with complex behavior is often organized as a hierarchy. For example, a command hierarchy has among its notable features the organizational chart of superiors, subordinates, and lines of organizational communication. Hierarchical control systems are organized similarly to divide the decision making responsibility.\n\nEach element of the hierarchy is a linked node in the tree. Commands, tasks and goals to be achieved flow down the tree from superior nodes to subordinate nodes, whereas sensations and command results flow up the tree from subordinate to superior nodes. Nodes may also exchange messages with their siblings. The two distinguishing features of a hierarchical control system are related to its layers.\n\n### Control system structure\n\nThe accompanying diagram is a general hierarchical model which shows functional manufacturing levels using computerised control of an industrial control system.\n\nReferring to the diagram;\n\n- Level 0 contains the field devices such as flow and temperature sensors, and final control elements, such as control valves\n- Level 1 contains the industrialised Input/Output (I/O) modules, and their associated distributed electronic processors.\n- Level 2 contains the supervisory computers, which collate information from processor nodes on the system, and provide the operator control screens.\n- Level 3 is the production control level, which does not directly control the process, but is concerned with monitoring production and monitoring targets\n- Level 4 is the production scheduling level.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Manufacturing, robotics and vehicles. Among the robotic paradigms is the hierarchical paradigm in which a robot operates in a top-down fashion, heavy on planning, especially motion planning. Computer-aided production engineering has been a research focus at NIST since the 1980s. Its Automated Manufacturing Research Facility was used to develop a five layer production control model. In the early 1990s DARPA sponsored research to develop distributed (i.e. networked) intelligent control systems for applications such as military command and control systems. NIST built on earlier research to develop its Real-Time Control System (RCS) and Real-time Control System Software which is a generic hierarchical control system that has been used to operate a manufacturing cell, a robot crane, and an automated vehicle.\n\nIn November 2007, DARPA held the Urban Challenge.",
+ "connections": [
+  "Control system",
+  "Artificial intelligence",
+  "Behavior-based robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hierarchical control system?",
+   "back": "A hierarchical control system (HCS) is a form of control system in which a set of devices and governing software is arranged in a hierarchical tree. When the links in the tree are implemented by a computer network, then that hierarchical control system is also a form of networked control system."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Learning Hierarchical Control Systems for Autonomous Systems with Energy Constraints",
+   "url": "https://arxiv.org/abs/2403.14536",
+   "summary": "This paper focuses on the design of hierarchical control architectures for autonomous systems with energy constraints. We focus on systems where energy storage limitations and slow recharge rates drastically affect the way the autonomous systems are operated. Using examples from space robotics and public transportation, we motivate the need for formally designed learning hierarchical control systems. We propose a learning control architecture which incorporates learning mechanisms at various levels of the control hierarchy to improve performance and resource utilization. The proposed hierarchical control scheme relies on high-level energy-aware task planning and assignment, complemented by…",
+   "published": "2024-03-21",
+   "authors": [
+    "Charlott Vallon",
+    "Mark Pustilnik",
+    "Alessandro Pinto",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hierarchical Control of Utility-Scale Solar PV Plants for Mitigation of Generation Variability and Ancillary Service Provision",
+   "url": "https://arxiv.org/abs/2107.00160",
+   "summary": "Renewable energy technologies including solar and wind inevitably play a leading role in meeting the growing demand for a decarbonized and clean power grid. However, these technologies are highly dependent of meteorological conditions of power plant site and the challenge remains on how to cope with their short-term and momentarily variability. This paper presents a hierarchical control system to provide ancillary services from a solar PV power plant to the grid without the need for additional non-solar resources. With coordinated management of each inverter in the system, the control system commands the power plant to proactively curtail a fraction of its instantaneous maximum power…",
+   "published": "2021-07-01",
+   "authors": [
+    "Simon Julien",
+    "Amirhossein Sajadi",
+    "Bri-Mathias Hodge"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Design of a Supervisory Control System for Autonomous Operation of Advanced Reactors",
+   "url": "https://arxiv.org/abs/2209.04334",
+   "summary": "Advanced reactors to be deployed in the coming decades will face deregulated energy markets, and may adopt flexible operation to boost profitability. To aid in the transition from baseload to flexible operation paradigm, autonomous operation is sought. This work focuses on the control aspect of autonomous operation. Specifically, a hierarchical control system is designed to support constraint enforcement during routine operational transients. Within the system, data-driven modeling, physics-based state observation, and classical control algorithms are integrated to provide an adaptable and robust solution. A 320 MW Fluoride-cooled High-temperature Pebble-bed Reactor is the design basis for…",
+   "published": "2022-09-09",
+   "authors": [
+    "Akshay J. Dave",
+    "Taeseung Lee",
+    "Roberto Ponciroli",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hierarchical control system",
+   "url": "https://en.wikipedia.org/wiki/Hierarchical_control_system"
+  },
+  {
+   "title": "Learning Hierarchical Control Systems for Autonomous Systems with Energy Constraints",
+   "url": "https://arxiv.org/abs/2403.14536"
+  },
+  {
+   "title": "Hierarchical Control of Utility-Scale Solar PV Plants for Mitigation of Generation Variability and Ancillary Service Provision",
+   "url": "https://arxiv.org/abs/2107.00160"
+  },
+  {
+   "title": "Design of a Supervisory Control System for Autonomous Operation of Advanced Reactors",
+   "url": "https://arxiv.org/abs/2209.04334"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hierarchical control system\" (revision 1390973005), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hierarchical_control_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

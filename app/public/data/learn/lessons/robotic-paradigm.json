@@ -1,0 +1,93 @@
+{
+ "id": "robotic-paradigm",
+ "title": "Robotic paradigm",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T19:33:18+00:00",
+ "tldr": "In robotics, a robotic paradigm is a mental model of how a robot operates. A robotic paradigm can be described by the relationship between the three basic elements of robotics: Sensing, Planning, and Acting.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It can also be described by how sensory data is processed and distributed through the system, and where decisions are made.\n\n### Hierarchical/deliberative paradigm\n\nThe hierarchical or deliberative paradigm describes a top-down control structure in which the robot's actions are driven by explicit planning. The robot follows a sense-plan-act sequence. At each step, it collects sensory information, updates an internal model of the world and determines the next action based on the model.\n\n- The robot operates in a top-down fashion, heavy on planning.\n- The robot senses the world, plans the next action, acts; at each step the robot explicitly plans the next move.\n- All the sensing data tends to be gathered into one global world model.\n\n### The reactive paradigm\n\nThe reactive paradigm describes a bottom-up control structure in which the robot's actions emerge from direct interactions between the robots sensors and behaviours, without relying on a central plan or world model.\n\n- Sense-act type of coupling.\n- The robot can have multiple instances of Sense-Act couplings.\n- These couplings are concurrent processes, called behaviours, which take the local sensing data and compute the best action to take independently of what the other processes are doing.\n- The robot will do a combination of behaviours.\n\n### Hybrid deliberate/reactive paradigm\n\nThe hybrid paradigm combines elements of both the behaviours and reactive approaches. The robot first plans (deliberates) how to decompose a task into smaller subtasks and selects suitable behaviours to accomplish each one. Once planning is complete, these behaviours execute concurrently following the reactive paradigm.\n\n- The robot first plans (deliberates) how to best decompose a task into subtasks (also called “mission planning”) and then what are the suitable behaviours to accomplish each subtask.\n- Then the behaviours starts executing as per the Reactive Paradigm.\n- Sensing organization is also a mixture of Hierarchical and Reactive styles; sensor data gets routed to each behaviour that needs that sensor, but is also available to the planner for construction of a task-oriented global world model.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Behavior-based robotics",
+  "Cloud robotics",
+  "Developmental robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotic paradigm?",
+   "back": "In robotics, a robotic paradigm is a mental model of how a robot operates. A robotic paradigm can be described by the relationship between the three basic elements of robotics: Sensing, Planning, and Acting."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Architectural HRI: Towards a Robotic Paradigm Shift in Human-Building Interaction",
+   "url": "https://arxiv.org/abs/2603.03052",
+   "summary": "Recent advances in sensing, communication, interfaces, control, and robotics are expanding Human-Building Interaction (HBI) beyond adaptive building services and facades toward the physical actuation of architectural space. In parallel, research in robotic furniture, swarm robotics, and shape-changing spaces shows that architectural elements can now be robotically augmented to move, reconfigure, and adapt space. We propose that these advances promise a paradigm shift in HBI, in which multiple building layers physically adapt in synchrony to support occupant needs and sustainability goals more holistically. Conversely, we argue that this emerging paradigm also provides an ideal case for…",
+   "published": "2026-03-03",
+   "authors": [
+    "Alex Binh Vinh Duc Nguyen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Martian Exploration of Lava Tubes (MELT) with ReachBot: Scientific Investigation and Concept of Operations",
+   "url": "https://arxiv.org/abs/2406.13857",
+   "summary": "As natural access points to the subsurface, lava tubes and other caves have become premier targets of planetary missions for astrobiological analyses. Few existing robotic paradigms, however, are able to explore such challenging environments. ReachBot is a robot that enables navigation in planetary caves by using extendable and retractable limbs to locomote. This paper outlines the potential science return and mission operations for a notional mission that deploys ReachBot to a martian lava tube. In this work, the motivating science goals and science traceability matrix are provided to guide payload selection. A Concept of Operations (ConOps) is also developed for ReachBot, providing a…",
+   "published": "2024-06-19",
+   "authors": [
+    "Julia Di",
+    "Sara Cuevas-Quinones",
+    "Stephanie Newdick",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Unsupervised Sim-to-Real Adaptation of Soft Robot Proprioception using a Dual Cross-modal Autoencoder",
+   "url": "https://arxiv.org/abs/2310.14075",
+   "summary": "Soft robotics is a modern robotic paradigm for performing dexterous interactions with the surroundings via morphological flexibility. The desire for autonomous operation requires soft robots to be capable of proprioception and makes it necessary to devise a calibration process. These requirements can be greatly benefited by adopting numerical simulation for computational efficiency. However, the gap between the simulated and real domains limits the accurate, generalized application of the approach. Herein, we propose an unsupervised domain adaptation framework as a data-efficient, generalized alignment of these heterogeneous sensor domains. A dual cross-modal autoencoder was designed to…",
+   "published": "2023-10-21",
+   "authors": [
+    "Chaeree Park",
+    "Hyunkyu Park",
+    "Jung Kim"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotic paradigm",
+   "url": "https://en.wikipedia.org/wiki/Robotic_paradigm"
+  },
+  {
+   "title": "Architectural HRI: Towards a Robotic Paradigm Shift in Human-Building Interaction",
+   "url": "https://arxiv.org/abs/2603.03052"
+  },
+  {
+   "title": "Martian Exploration of Lava Tubes (MELT) with ReachBot: Scientific Investigation and Concept of Operations",
+   "url": "https://arxiv.org/abs/2406.13857"
+  },
+  {
+   "title": "Unsupervised Sim-to-Real Adaptation of Soft Robot Proprioception using a Dual Cross-modal Autoencoder",
+   "url": "https://arxiv.org/abs/2310.14075"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotic paradigm\" (revision 1353569267), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotic_paradigm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

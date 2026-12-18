@@ -1,0 +1,96 @@
+{
+ "id": "agent-architecture",
+ "title": "Agent architecture",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T19:34:12+00:00",
+ "tldr": "Agent architecture is the internal design of an intelligent agent. It describes the agent's components, their functions, and how they work together to produce its behavior.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In computer science the term often means a blueprint for software agents and intelligent control systems that shows how their components fit together. Designs are usually divided into reactive, deliberative and hybrid kinds, and the architectures found in intelligent agents are also studied as cognitive architectures. More recently, large language models have started to act as the reasoning core of another kind of agent design.\n\n### Types\n\nAgent architectures include reactive, deliberative, and layered or hybrid designs. Cognitive architectures describe the organization of abilities such as perception, memory, learning, and reasoning. These approaches differ in how they organize information and choose actions.\n\nReactive architectures. A reactive architecture ties behavior directly to what the agent senses at the moment and does not depend on a rich internal model of the world. An example is the subsumption architecture, a layered control design that Rodney Brooks developed for mobile robots. Each layer adds a more capable level of behavior on top of the layers below it, and each layer is built from small modules that run independently and pass only brief messages to one another.\n\n### LLM-based agent architectures\n\nLarge language model (LLM)-based agent architectures use language models to interpret information, support decision-making, and select actions. Such agents may combine a language model with a memory system and tools for interacting with an external environment. Wang and colleagues describe a general framework consisting of four modules: profiling, memory, planning, and action. The framework is intended to compare different designs, rather than prescribe a fixed implementation for every LLM-based agent.\n\nThe profiling module defines an agent's role, characteristics, and behavioral constraints, often through instructions supplied to the language model. Profiles can also distinguish the responsibilities of agents working together in a multi-agent system.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Intelligent agent",
+  "Computer science",
+  "Large language model",
+  "Multi-agent system"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Agent architecture?",
+   "back": "Agent architecture is the internal design of an intelligent agent. It describes the agent's components, their functions, and how they work together to produce its behavior."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Automating the Design of Embodied Agent Architectures",
+   "url": "https://arxiv.org/abs/2606.30111",
+   "summary": "Embodied agents are typically built as hand-designed compositions of perception, memory, planning, and action modules. This modularity exposes a large architectural design space, but current systems still rely on researcher intuition to choose where information is stored, how observations are processed, and how model calls are connected. Agent Architecture Search (AAS) automates such design for text-domain agents, but has not been systematically evaluated on perceptual embodied agents. We study this transfer. To make embodied architectures searchable, we introduce AgentCanvas on the executor side, representing embodied agents as editable typed graphs with simulator execution and…",
+   "published": "2026-06-29",
+   "authors": [
+    "Jian Zhou",
+    "Sihao Lin",
+    "Jin Li",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Multi-agent Architecture Search via Agentic Supernet",
+   "url": "https://arxiv.org/abs/2502.04180",
+   "summary": "Large Language Model (LLM)-empowered multi-agent systems extend the cognitive boundaries of individual agents through disciplined collaboration and interaction, while constructing these systems often requires labor-intensive manual designs. Despite the availability of methods to automate the design of agentic workflows, they typically seek to identify a static, complex, one-size-fits-all system, which, however, fails to dynamically allocate inference resources based on the difficulty and domain of each query. To address this challenge, we shift away from the pursuit of a monolithic agentic system, instead optimizing the \\textbf{agentic supernet}, a probabilistic and continuous distribution…",
+   "published": "2025-02-06",
+   "authors": [
+    "Guibin Zhang",
+    "Luyang Niu",
+    "Junfeng Fang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Adaptive Agent Architecture for Real-time Human-Agent Teaming",
+   "url": "https://arxiv.org/abs/2103.04439",
+   "summary": "Teamwork is a set of interrelated reasoning, actions and behaviors of team members that facilitate common objectives. Teamwork theory and experiments have resulted in a set of states and processes for team effectiveness in both human-human and agent-agent teams. However, human-agent teaming is less well studied because it is so new and involves asymmetry in policy and intent not present in human teams. To optimize team performance in human-agent teaming, it is critical that agents infer human intent and adapt their polices for smooth coordination. Most literature in human-agent teaming builds agents referencing a learned human model. Though these agents are guaranteed to perform well with…",
+   "published": "2021-03-07",
+   "authors": [
+    "Tianwei Ni",
+    "Huao Li",
+    "Siddharth Agrawal",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Agent architecture",
+   "url": "https://en.wikipedia.org/wiki/Agent_architecture"
+  },
+  {
+   "title": "Automating the Design of Embodied Agent Architectures",
+   "url": "https://arxiv.org/abs/2606.30111"
+  },
+  {
+   "title": "Multi-agent Architecture Search via Agentic Supernet",
+   "url": "https://arxiv.org/abs/2502.04180"
+  },
+  {
+   "title": "Adaptive Agent Architecture for Real-time Human-Agent Teaming",
+   "url": "https://arxiv.org/abs/2103.04439"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Agent architecture\" (revision 1391916873), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Agent_architecture",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

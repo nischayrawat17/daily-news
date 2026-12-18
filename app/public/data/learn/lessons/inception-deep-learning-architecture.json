@@ -1,0 +1,95 @@
+{
+ "id": "inception-deep-learning-architecture",
+ "title": "Inception (deep learning architecture)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T19:34:18+00:00",
+ "tldr": "Inception is a family of convolutional neural network (CNN) for computer vision, introduced by researchers at Google in 2014 as GoogLeNet (later renamed Inception v1). The series was historically important as an early CNN that separates the stem (data ingest), body (data processing), and head (prediction), an architectural design that persists in all modern CNN.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Version history\n\nInception v1. In 2014, a team at Google developed the GoogLeNet architecture, an instance of which won the ImageNet Large-Scale Visual Recognition Challenge 2014 (ILSVRC14).\n\nThe name came from the LeNet of 1998, since both LeNet and GoogLeNet are CNNs. They also called it \"Inception\" after a \"we need to go deeper\" internet meme, a phrase from *Inception* (2010) the film. Because later, more versions were released, the original Inception architecture was renamed again as \"Inception v1\".\n\nThe models and the code were released under Apache 2.0 license on GitHub.\n\nThe Inception v1 architecture is a deep CNN composed of 22 layers. Most of these layers were \"Inception modules\". The original paper stated that Inception modules are a \"logical culmination\" of *Network in Network* and (Arora et al, 2014).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Convolutional neural network",
+  "Residual neural network",
+  "Computer vision",
+  "Pattern recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Inception?",
+   "back": "Inception is a family of convolutional neural network (CNN) for computer vision, introduced by researchers at Google in 2014 as GoogLeNet (later renamed Inception v1). The series was historically important as an early CNN that separates the stem (data ingest), body (data processing), and head (prediction), an architectural design that persists in all modern CNN."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Inception Transformer",
+   "url": "https://arxiv.org/abs/2205.12956",
+   "summary": "Recent studies show that Transformer has strong capability of building long-range dependencies, yet is incompetent in capturing high frequencies that predominantly convey local information. To tackle this issue, we present a novel and general-purpose Inception Transformer, or iFormer for short, that effectively learns comprehensive features with both high- and low-frequency information in visual data. Specifically, we design an Inception mixer to explicitly graft the advantages of convolution and max-pooling for capturing the high-frequency information to Transformers. Different from recent hybrid frameworks, the Inception mixer brings greater efficiency through a channel splitting…",
+   "published": "2022-05-25",
+   "authors": [
+    "Chenyang Si",
+    "Weihao Yu",
+    "Pan Zhou",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Role of ImageNet Classes in Fréchet Inception Distance",
+   "url": "https://arxiv.org/abs/2203.06026",
+   "summary": "Fréchet Inception Distance (FID) is the primary metric for ranking models in data-driven generative modeling. While remarkably successful, the metric is known to sometimes disagree with human judgement. We investigate a root cause of these discrepancies, and visualize what FID \"looks at\" in generated images. We show that the feature space that FID is (typically) computed in is so close to the ImageNet classifications that aligning the histograms of Top-$N$ classifications between sets of generated and real images can reduce FID substantially -- without actually improving the quality of results. Thus, we conclude that FID is prone to intentional or accidental distortions. As a practical…",
+   "published": "2022-03-11",
+   "authors": [
+    "Tuomas Kynkäänniemi",
+    "Tero Karras",
+    "Miika Aittala",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Inception Score",
+   "url": "https://arxiv.org/abs/2311.12163",
+   "summary": "Motivated by the great success of classical generative models in machine learning, enthusiastic exploration of their quantum version has recently started. To depart on this journey, it is important to develop a relevant metric to evaluate the quality of quantum generative models; in the classical case, one such example is the (classical) inception score (cIS). In this paper, as a natural extension of cIS, we propose the quantum inception score (qIS) for quantum generators. Importantly, qIS relates the quality to the Holevo information of the quantum channel that classifies a given dataset. In this context, we show several properties of qIS. First, qIS is greater than or equal to the…",
+   "published": "2023-11-20",
+   "authors": [
+    "Akira Sone",
+    "Akira Tanji",
+    "Naoki Yamamoto"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Inception (deep learning architecture)",
+   "url": "https://en.wikipedia.org/wiki/Inception_(deep_learning_architecture)"
+  },
+  {
+   "title": "Inception Transformer",
+   "url": "https://arxiv.org/abs/2205.12956"
+  },
+  {
+   "title": "The Role of ImageNet Classes in Fréchet Inception Distance",
+   "url": "https://arxiv.org/abs/2203.06026"
+  },
+  {
+   "title": "Quantum Inception Score",
+   "url": "https://arxiv.org/abs/2311.12163"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Inception (deep learning architecture)\" (revision 1388590136), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Inception_(deep_learning_architecture)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

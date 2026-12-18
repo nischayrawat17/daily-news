@@ -1,0 +1,105 @@
+{
+ "id": "image-registration",
+ "title": "Image registration",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T19:33:22+00:00",
+ "tldr": "Image registration is the process of transforming different sets of data into one coordinate system. Data may be multiple photographs, data from different sensors, times, depths, or viewpoints.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is used in computer vision, medical imaging, military automatic target recognition, and compiling and analyzing images and data from satellites. Registration is necessary in order to be able to compare or integrate the data obtained from these different measurements.\n\n### Algorithm classification\n\nIntensity-based vs feature-based. Image registration or image alignment algorithms can be classified into intensity-based and feature-based. One of the images is referred to as the *target*, *fixed* or *sensed* image and the others are referred to as the *moving* or *source* images. Image registration involves spatially transforming the source/moving image(s) to align with the target image. The reference frame in the target image is stationary, while the other datasets are transformed to match to the target. Intensity-based methods compare intensity patterns in images via correlation metrics, while feature-based methods find correspondence between image features such as points, lines, and contours. Intensity-based methods register entire images or sub-images.\n\n### Uncertainty\n\nThere is a level of uncertainty associated with registering images that have any spatio-temporal differences. A confident registration with a measure of uncertainty is critical for many change detection applications such as medical diagnostics.\n\nIn remote sensing applications where a digital image pixel may represent several kilometers of spatial distance (such as NASA's LANDSAT imagery), an uncertain image registration can mean that a solution could be several kilometers from ground truth. Several notable papers have attempted to quantify uncertainty in image registration in order to compare results. However, many approaches to quantifying uncertainty or estimating deformations are computationally intensive or are only applicable to limited sets of spatial transformations.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Image registration has applications in remote sensing (cartography updating), and computer vision. Due to the vast range of applications to which image registration can be applied, it is impossible to develop a general method that is optimized for all uses.\n\nMedical image registration (eg. for data of the same patient taken at different points in time such as change detection or tumor monitoring (longitudinal studies) often additionally involves *elastic* (also known as *nonrigid*) registration to cope with deformation of the subject (due to breathing, anatomical changes, and so forth) and large anatomical differences between different subjects. Nonrigid registration of medical images can also be used to register a patient's data to an anatomical atlas, such as the Talairach atlas for neuroimaging.",
+ "connections": [
+  "Point-set registration",
+  "Computer vision",
+  "Automatic target recognition",
+  "Feature (machine learning)",
+  "Phase correlation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Image registration?",
+   "back": "Image registration is the process of transforming different sets of data into one coordinate system. Data may be multiple photographs, data from different sensors, times, depths, or viewpoints."
+  }
+ ],
+ "figure": {
+  "file": "Registrator_Demo2.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Registrator_Demo2.png/960px-Registrator_Demo2.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Registrator_Demo2.png",
+  "description": "Demonstration of capabilities of Twibright Registrator. On a hazy day in Zurich, horizon was photographed 1004 times and registered with Twbright Registrator, a free software for image registration and related tasks. The output was then processed with a special algorithm shipped with Twibright…",
+  "author": "Clock",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Deep learning in medical image registration: introduction and survey",
+   "url": "https://arxiv.org/abs/2309.00727",
+   "summary": "Image registration (IR) is a process that deforms images to align them with respect to a reference space, making it easier for medical practitioners to examine various medical images in a standardized reference frame, such as having the same rotation and scale. This document introduces image registration using a simple numeric example. It provides a definition of image registration along with a space-oriented symbolic representation. This review covers various aspects of image transformations, including affine, deformable, invertible, and bidirectional transformations, as well as medical image registration algorithms such as Voxelmorph, Demons, SyN, Iterative Closest Point, and SynthMorph.…",
+   "published": "2023-09-01",
+   "authors": [
+    "Ahmad Hammoudeh",
+    "Stéphane Dupont"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Deep Learning in Medical Image Registration: A Review",
+   "url": "https://arxiv.org/abs/1912.12318",
+   "summary": "This paper presents a review of deep learning (DL) based medical image registration methods. We summarized the latest developments and applications of DL-based registration methods in the medical field. These methods were classified into seven categories according to their methods, functions and popularity. A detailed review of each category was presented, highlighting important contributions and identifying specific challenges. A short assessment was presented following the detailed review of each category to summarize its achievements and future potentials. We provided a comprehensive comparison among DL-based methods for lung and brain deformable registration using benchmark datasets.…",
+   "published": "2019-12-27",
+   "authors": [
+    "Yabo Fu",
+    "Yang Lei",
+    "Tonghe Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Image Registration Techniques: A Survey",
+   "url": "https://arxiv.org/abs/1712.07540",
+   "summary": "Image Registration is the process of aligning two or more images of the same scene with reference to a particular image. The images are captured from various sensors at different times and at multiple view-points. Thus to get a better picture of any change of a scene or object over a considerable period of time image registration is important. Image registration finds application in medical sciences, remote sensing and in computer vision. This paper presents a detailed review of several approaches which are classified accordingly along with their contributions and drawbacks. The main steps of an image registration procedure are also discussed. Different performance measures are presented…",
+   "published": "2017-11-28",
+   "authors": [
+    "Sayan Nag"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Image registration",
+   "url": "https://en.wikipedia.org/wiki/Image_registration"
+  },
+  {
+   "title": "Wikimedia Commons: Registrator_Demo2.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Registrator_Demo2.png"
+  },
+  {
+   "title": "Deep learning in medical image registration: introduction and survey",
+   "url": "https://arxiv.org/abs/2309.00727"
+  },
+  {
+   "title": "Deep Learning in Medical Image Registration: A Review",
+   "url": "https://arxiv.org/abs/1912.12318"
+  },
+  {
+   "title": "Image Registration Techniques: A Survey",
+   "url": "https://arxiv.org/abs/1712.07540"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Image registration\" (revision 1385471258), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Image_registration",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
