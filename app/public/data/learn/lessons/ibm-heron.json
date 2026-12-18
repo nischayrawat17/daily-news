@@ -1,0 +1,91 @@
+{
+ "id": "ibm-heron",
+ "title": "IBM Heron",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T04:14:36+00:00",
+ "tldr": "IBM Heron is a 156-qubit tunable-coupler quantum processor created by IBM, originally unveiled during the IBM Quantum Summit 2023, which occurred on December 4, 2023, and is the highest performance quantum processor IBM has ever built. It is currently in use on the IBM Quantum System Two, unveiled during the same event.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "IBM claims that this processor eliminates cross-talk errors that emerged in their previous quantum processors, and that this processor is being made available for users via the cloud. The first version is reportedly 5 times faster than their previous best record set by the IBM Eagle.\n\n### IBM Heron r2\n\nDuring the IBM Quantum Developer Conference, a second revision (called r2) was released, which increased the qubit count from 133 to 156, and introduced a two-level system mitigation to reduce the impact of an important source of noise.\n\n### IBM Heron r3\n\nThe instruction set of Heron r3 consist of seven instructions: Controlled-Z, ZZ interaction, Id (a NOP), the rotation operators Rx, Rz, and square root of NOT, as well as NOT. It can perform about 300 to 350 thousand of these instructions per second (CLOPSh), and with bitflip (T1) and phaseflip (T2) decoherence time about 200 microseconds. That clockspeed and decoherence time means the Heron r3 computers can execute about 50 instructions until decoherence occurs on average.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Qubit",
+  "Quantum decoherence",
+  "Cloud computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is IBM Heron?",
+   "back": "IBM Heron is a 156-qubit tunable-coupler quantum processor created by IBM, originally unveiled during the IBM Quantum Summit 2023, which occurred on December 4, 2023, and is the highest performance quantum processor IBM has ever built. It is currently in use on the IBM Quantum System Two, unveiled during the same event."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "QANTIS: Hardware-Calibrated Sequential POMDP Belief Updates on IBM Heron",
+   "url": "https://arxiv.org/abs/2607.06760",
+   "summary": "Autonomous systems under partial observability act on beliefs, not raw sensor events. QANTIS treats the quantum processor as a calibrated belief-update service in that loop: it receives a prior and an observation model, estimates the rare-event evidence term, and returns an ordinary posterior to a classical planner. This paper asks whether that service can be reused across a sequential Tiger POMDP horizon on present IBM Heron hardware without corrupting the planner-facing posterior. We answer with a controlled hardware case study rather than an end-to-end autonomy or wall-clock speedup claim. The study compares no amplification, guarded Grover amplification, and all-step fixed-point…",
+   "published": "2026-07-07",
+   "authors": [
+    "Bayram Yuksel Eker",
+    "Suayb S. Arslan",
+    "Ozgur Nazli",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Landscape Compression in Constrained QAOA Tracks Feasibility Loss on IBM Heron Hardware",
+   "url": "https://arxiv.org/abs/2604.19426",
+   "summary": "We study how hardware noise changes the p=1 Quantum Approximate Optimization Algorithm (QAOA) landscape for cardinality-constrained portfolio problems on ibm_fez (IBM Heron r2): seven instances from n=6 to 16 qubits, each on a 7x7 parameter grid at 4,096 and 8,192 shots per point. The first version of this paper proposed Landscape Span Compression (LSC), the fractional loss of energy range across the grid, as a device benchmark, based on stable values of 0.24-0.30 at n =0.9993) are uninformative and the only effect noise can remove is a raised feasible fraction. We withdraw the benchmark and noise-model-gap claims of the first version, correct its solution-quality figures, and describe a…",
+   "published": "2026-04-21",
+   "authors": [
+    "Dikran S Meliksetian"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Benchmarking Quantum Computers via Protocols, Comparing IBM's Heron vs IBM's Eagle",
+   "url": "https://arxiv.org/abs/2603.04377",
+   "summary": "As quantum computing hardware rapidly advances, objectively evaluating the capabilities and error rates of new processors remains a critical challenge for the field. A clear and realistic understanding of current quantum performance is essential for guiding research priorities and driving meaningful progress. In this work, we apply and extend a protocol-based benchmarking methodology (Meirom, Mor, Weinstein Arxiv 2505.12441) that utilizes well-defined \\underline{quantumness} thresholds. By evaluating performance at protocol level rather than the gate level, this approach provides a transparent and intuitive assessment of whether specific quantum processors, or isolated sub-chips within…",
+   "published": "2026-03-04",
+   "authors": [
+    "Nitay Mayo",
+    "Tal Mor",
+    "Yossi Weinstein"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: IBM Heron",
+   "url": "https://en.wikipedia.org/wiki/IBM_Heron"
+  },
+  {
+   "title": "QANTIS: Hardware-Calibrated Sequential POMDP Belief Updates on IBM Heron",
+   "url": "https://arxiv.org/abs/2607.06760"
+  },
+  {
+   "title": "Landscape Compression in Constrained QAOA Tracks Feasibility Loss on IBM Heron Hardware",
+   "url": "https://arxiv.org/abs/2604.19426"
+  },
+  {
+   "title": "Benchmarking Quantum Computers via Protocols, Comparing IBM's Heron vs IBM's Eagle",
+   "url": "https://arxiv.org/abs/2603.04377"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"IBM Heron\" (revision 1355702680), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/IBM_Heron",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

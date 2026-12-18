@@ -1,0 +1,94 @@
+{
+ "id": "earth-observation",
+ "title": "Earth observation",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-18T04:16:03+00:00",
+ "tldr": "Earth observation (EO) is the gathering of information about the physical, chemical, and biological systems of the planet Earth. It can be performed via remote-sensing technologies (Earth observation satellites) or through direct-contact sensors in ground-based or airborne platforms (such as weather stations and weather balloons, for example).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "According to the Group on Earth Observations (GEO), the concept encompasses both \"space-based or remotely-sensed data, as well as ground-based or in situ data\". Earth observation is used to monitor and assess the status of and changes in natural and built environments.\n\n### Terminology\n\nIn Europe, *Earth observation* has often been used to refer to satellite-based remote sensing, but the term is also used to refer to any form of observations of the Earth system, including in situ and airborne observations, for example. The GEO, which has over 100 member countries and over 100 participating organizations, uses EO in this broader sense.\n\nIn the US, the term *remote sensing* has been used since the 1960s to refer to satellite-based remote sensing. Remote sensing has also been used more broadly for observations utilizing any form of remote sensing technology, including airborne sensors and even ground-based sensors such as cameras. Perhaps the least ambiguous term to use for satellite-based sensors is *satellite remote sensing* (SRS), an acronym which is gradually starting to appear in the literature.\n\n### Types\n\nEarth observations may include:\n\n- numerical measurements taken by a thermometer, wind gauge, ocean buoy, altimeter or seismometer\n- photos and radar or sonar images taken from ground or ocean-based instruments\n- photos and radar images taken from remote-sensing satellites\n- decision-support tools based on processed information, such as maps and models\n\n### Trends\n\nThe ongoing launch of new remote-sensing satellites, in situ instruments located on the ground, as well as those on balloons and airplanes, and in rivers, lakes and oceans, have increased the availability and frequency of comprehensive and nearly real-time observations.\n\nStarting from 2017, Earth observation have become increasingly technologically sophisticated. It has also become more important due to the dramatic impact that modern human civilization is having on the world and the need to minimize negative effects (e.g. geohazards), along with the opportunities such observation provides to improve social and economic well-being.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Just as Earth observations consist of a wide variety of possible elements, they can be applied to a wide variety of uses. Some of the specific applications of Earth observations are:\n\n- forecasting weather\n- tracking biodiversity and wildlife trends\n- measuring land-use change (such as deforestation)\n- monitoring and responding to natural disasters, including fires, floods, earthquakes, landslides, land subsidence and tsunamis\n- managing natural resources, such as energy, freshwater and agriculture\n- addressing emerging diseases and other health risks\n- predicting, adapting to and mitigating climate change",
+ "connections": [
+  "Energy (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Earth observation?",
+   "back": "Earth observation (EO) is the gathering of information about the physical, chemical, and biological systems of the planet Earth. It can be performed via remote-sensing technologies (Earth observation satellites) or through direct-contact sensors in ground-based or airborne platforms (such as weather stations and weather balloons, for example)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Advancing Earth Observation Through Machine Learning: A TorchGeo Tutorial",
+   "url": "https://arxiv.org/abs/2603.02386",
+   "summary": "Earth observation machine learning pipelines differ fundamentally from standard computer vision workflows. Imagery is typically delivered as large, georeferenced scenes, labels may be raster masks or vector geometries in distinct coordinate reference systems, and both training and evaluation often require spatially aware sampling and splitting strategies. TorchGeo is a PyTorch-based domain library that provides datasets, samplers, transforms and pre-trained models with the goal of making it easy to use geospatial data in machine learning pipelines. In this paper, we introduce a tutorial that demonstrates 1.) the core TorchGeo abstractions through code examples, and 2.) an end-to-end case…",
+   "published": "2026-03-02",
+   "authors": [
+    "Caleb Robinson",
+    "Nils Lehmann",
+    "Adam J. Stewart",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "FPGA-Enabled Machine Learning Applications in Earth Observation: A Systematic Review",
+   "url": "https://arxiv.org/abs/2506.03938",
+   "summary": "New UAV technologies and the NewSpace era are transforming Earth Observation missions and data acquisition. Numerous small platforms generate large data volume, straining bandwidth and requiring onboard decision-making to transmit high-quality information in time. While Machine Learning allows real-time autonomous processing, FPGAs balance performance with adaptability to mission-specific requirements, enabling onboard deployment. This review systematically analyzes 68 experiments deploying ML models on FPGAs for Remote Sensing applications. We introduce two distinct taxonomies to capture both efficient model architectures and FPGA implementation strategies. For transparency and…",
+   "published": "2025-06-04",
+   "authors": [
+    "Cédric Léonard",
+    "Dirk Stober",
+    "Martin Schulz"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Foundation Models for Remote Sensing and Earth Observation: A Survey",
+   "url": "https://arxiv.org/abs/2410.16602",
+   "summary": "Remote Sensing (RS) is a crucial technology for observing, monitoring, and interpreting our planet, with broad applications across geoscience, economics, humanitarian fields, etc. While artificial intelligence (AI), particularly deep learning, has achieved significant advances in RS, unique challenges persist in developing more intelligent RS systems, including the complexity of Earth's environments, diverse sensor modalities, distinctive feature patterns, varying spatial and spectral resolutions, and temporal dynamics. Meanwhile, recent breakthroughs in large Foundation Models (FMs) have expanded AI's potential across many domains due to their exceptional generalizability and zero-shot…",
+   "published": "2024-10-22",
+   "authors": [
+    "Aoran Xiao",
+    "Weihao Xuan",
+    "Junjue Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Earth observation",
+   "url": "https://en.wikipedia.org/wiki/Earth_observation"
+  },
+  {
+   "title": "Advancing Earth Observation Through Machine Learning: A TorchGeo Tutorial",
+   "url": "https://arxiv.org/abs/2603.02386"
+  },
+  {
+   "title": "FPGA-Enabled Machine Learning Applications in Earth Observation: A Systematic Review",
+   "url": "https://arxiv.org/abs/2506.03938"
+  },
+  {
+   "title": "Foundation Models for Remote Sensing and Earth Observation: A Survey",
+   "url": "https://arxiv.org/abs/2410.16602"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Earth observation\" (revision 1359037099), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Earth_observation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

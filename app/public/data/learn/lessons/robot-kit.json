@@ -1,0 +1,110 @@
+{
+ "id": "robot-kit",
+ "title": "Robot kit",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T04:13:35+00:00",
+ "tldr": "A robot kit is a special construction kit for building robots, especially autonomous mobile robots. Toy robot kits are also supplied by several companies.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "They are mostly made of plastics elements such as Lego Mindstorms and the Robotis Bioloid, or of aluminium elements such as the Qfix kit. The kits can consist of: structural elements, mechanical elements, motors (or other actuators), sensors and a controller board to control the inputs and outputs of the robot. In some cases, the kits can be available without electronics as well, to provide the user the opportunity to use their own.\n\n### Robot kits\n\n- Arduino controlling Tamiya (or another) kit\n- Cubelets\n- Lego Mindstorms\n- Lynxmotion\n- Qfix robot kit\n- Robotis Bioloid\n- Stiquito\n- Tetrix Robotics Kit\n- WonderBorg",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Adaptable robotics",
+  "BEAM robotics",
+  "Cloud robotics",
+  "Developmental robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robot kit?",
+   "back": "A robot kit is a special construction kit for building robots, especially autonomous mobile robots. Toy robot kits are also supplied by several companies."
+  }
+ ],
+ "figure": {
+  "file": "Lego_Mindstorms_Nxt-FLL.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lego_Mindstorms_Nxt-FLL.jpg/960px-Lego_Mindstorms_Nxt-FLL.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lego_Mindstorms_Nxt-FLL.jpg",
+  "description": "This poor, little robot fella panicked and ran the other way as soon as its sound sensor registered sound that was just a little bit too loud. Taken during the Scandinavian FLL Project Leader Meeting in Aarhus, February 2006.",
+  "author": "Eirik Refsdal from Trondheim, NORWAY",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "SPARK: Safe Protective and Assistive Robot Kit",
+   "url": "https://arxiv.org/abs/2502.03132",
+   "summary": "This paper introduces the Safe Protective and Assistive Robot Kit (SPARK), a comprehensive benchmark designed to ensure safety in humanoid autonomy and teleoperation. Humanoid robots pose significant safety risks due to their physical capabilities of interacting with complex environments. The physical structures of humanoid robots further add complexity to the design of general safety solutions. To facilitate safe deployment of complex robot systems, SPARK can be used as a toolbox that comes with state-of-the-art safe control algorithms in a modular and composable robot control framework. Users can easily configure safety criteria and sensitivity levels to optimize the balance between…",
+   "published": "2025-02-05",
+   "authors": [
+    "Yifan Sun",
+    "Rui Chen",
+    "Kai S. Yun",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Discretizing SO(2)-Equivariant Features for Robotic Kitting",
+   "url": "https://arxiv.org/abs/2403.13336",
+   "summary": "Robotic kitting has attracted considerable attention in logistics and industrial settings. However, existing kitting methods encounter challenges such as low precision and poor efficiency, limiting their widespread applications. To address these issues, we present a novel kitting framework that improves both the precision and computational efficiency of complex kitting tasks. Firstly, our approach introduces a fine-grained orientation estimation technique in the picking module, significantly enhancing orientation precision while effectively decoupling computational load from orientation granularity. This approach combines an SO(2)-equivariant network with a group discretization operation to…",
+   "published": "2024-03-20",
+   "authors": [
+    "Jiadong Zhou",
+    "Yadan Zeng",
+    "Huixu Dong",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories",
+   "url": "https://arxiv.org/abs/2609.18435",
+   "summary": "Automating biological research requires general-purpose, reproducible robot systems that allow individual wet-lab researchers to delegate robot tasks without performing teleoperation or neural-network training. Vision-language-action policies have been proposed for general-purpose arms, but can lose performance when their operating environment changes. We therefore built WetRobo, a robot kit that can readily transfer between laboratories. It consists of one robot arm, laboratory equipment (an incubator, a reagent bottle with a cap, and a Petri dish), the existing code that moves the arm, teleoperation demonstrations of each task that we recorded, and a general AGENTS.md skill file. A…",
+   "published": "2026-09-16",
+   "authors": [
+    "Yuna Oikawa",
+    "Kei Endo",
+    "Takanori Uzawa",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robot kit",
+   "url": "https://en.wikipedia.org/wiki/Robot_kit"
+  },
+  {
+   "title": "Wikimedia Commons: Lego_Mindstorms_Nxt-FLL.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Lego_Mindstorms_Nxt-FLL.jpg"
+  },
+  {
+   "title": "SPARK: Safe Protective and Assistive Robot Kit",
+   "url": "https://arxiv.org/abs/2502.03132"
+  },
+  {
+   "title": "Discretizing SO(2)-Equivariant Features for Robotic Kitting",
+   "url": "https://arxiv.org/abs/2403.13336"
+  },
+  {
+   "title": "WetRobo: A Reproducible Robot Kit for Coding Agents in Biological Laboratories",
+   "url": "https://arxiv.org/abs/2609.18435"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robot kit\" (revision 1351476360), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robot_kit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

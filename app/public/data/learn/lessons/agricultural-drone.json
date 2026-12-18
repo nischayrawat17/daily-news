@@ -1,0 +1,86 @@
+{
+ "id": "agricultural-drone",
+ "title": "Agricultural drone",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T04:17:37+00:00",
+ "tldr": "An agricultural drone is an unmanned aerial vehicle (UAV) used in agriculture operations, mostly in yield optimization by monitoring crop growth, aerial seeding and crop protection. Agricultural drones provide information on crop growth stages, crop health, and soil variations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Multispectral sensors are used on agricultural drones to image electromagnetic radiation beyond the visible spectrum, including near-infrared and short-wave infrared. Agricultural UAVs are often fitted with spray equipment for pesticide application.\n\n### Regulation\n\nUnited States. As drones entered use in agriculture, the Federal Aviation Administration (FAA) encouraged farmers to use them to monitor their fields. However, with the unexpected boom of agricultural drones, the FAA quickly backpedaled, pending additional regulation. With incidents such as drones crashing into other agricultural aircraft, the FAA and the American Farm Bureau Federation (AFBF) began discussions to agree on regulations that would allow the beneficial use of such drones in a safe and efficient manner.\n\nIn 2016, the FAA published rules for commercial drone operation that require commercial drone operators to pass a knowledge exam, register their aircraft, and fly in accordance with published restrictions, later adjusted working with AFBF.\n\nOther countries.\n\n### Security and ethics\n\nThe use of agricultural drones has ethical and social implications. One benefit is that they are able to monitor and control inputs as part of precision agriculture systems, that include minimizing the environmental impact of pesticides. However, in the USA, drones do not require permission to fly over another person's property at altitudes of under 400 feet (120 m). They may have microphones and cameras attached, and the resulting concern for potential privacy violation has caused some opposition towards drones..One other improvement with using drones is the precision that they operate with.\n\nOther companies might start flying their drones in unregulated areas to survey their competition and the condition of their crops and agricultural yield.\n\n### Future use\n\nThere is a large capacity for growth in the area of agricultural drones. With technology constantly improving, imaging of the crops will need to improve as well. With the data that drones record from the crops the farmers are able to analyze their crops and make educated decisions on how to proceed given the accurate crop information. Software programs for analyzing and correcting crop production have the potential to grow in this market. Farmers will fly a drone over their crops, accurately identify an issue in a specific area, and take the necessary actions to correct the problem. This gives the farmer time to focus on the overall task of production instead of spending time surveying their crops. Additional uses include keeping track of livestock, surveying fences, and monitoring for plant pathogens.",
+ "history": "China entered 2026 with about 309,000 agricultural drones (23% YOY growth) that completed ~203 million hectare-treatments (separately counting repeated treatments of the same land) during 2025. By contrast, US farmers completed ~6.6 million hectare-treatments that year, 3% of China's, despite the fact that the two countries have similar amounts of agricultural land.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Unmanned aerial vehicle",
+  "Agricultural robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Agricultural drone?",
+   "back": "An agricultural drone is an unmanned aerial vehicle (UAV) used in agriculture operations, mostly in yield optimization by monitoring crop growth, aerial seeding and crop protection. Agricultural drones provide information on crop growth stages, crop health, and soil variations."
+  }
+ ],
+ "figure": {
+  "file": "Drone_crop_fertilizer.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Drone_crop_fertilizer.jpg/960px-Drone_crop_fertilizer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Drone_crop_fertilizer.jpg",
+  "description": "Drone crop fertilizer trailer setup",
+  "author": "Wikideas1",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Review on Application of Drone in Spraying Pesticides and Fertilizers",
+   "url": "https://arxiv.org/abs/2402.00020",
+   "summary": "In today's agriculture, there are far too many innovations involved. One of the emerging technologies is pesticide spraying using drones. Manual pesticide spraying has a number of negative consequences for the people who are involved in the spraying operation. The result of exposure symptoms can include minor skin inflammation and birth abnormalities, tumors, genetic modifications, nerve and blood diseases, endocrinal interference, coma or death. However, Drone can be used to automate fertilizer application, pesticide spraying, and field tracking. This paper provides a concise overview of the use of drones for field inspection and pesticide spraying. displays different methodologies and…",
+   "published": "2024-01-03",
+   "authors": [
+    "Sane Souvanhnakhoomman"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Regions of Interest Segmentation from LiDAR Point Cloud for Multirotor Aerial Vehicles",
+   "url": "https://arxiv.org/abs/1911.06994",
+   "summary": "We propose a novel filter for segmenting the regions of interest from LiDAR 3D point cloud for multirotor aerial vehicles. It is specially targeted for real-time applications and works on sparse LiDAR point clouds without preliminary mapping. We use this filter as a crucial component of fast obstacle avoidance system for agriculture drone operating at low altitude. As the first step, each point cloud is transformed into a depth image and then identify places near to the vehicle (local maxima) by locating areas with high pixel densities. Afterwards, we merge the original depth image with identified locations after maximizing intensities of pixels in which local maxima were obtained. Next…",
+   "published": "2019-11-16",
+   "authors": [
+    "Geesara Prathap",
+    "Roman Fedorenko",
+    "Alexandr Klimchik"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Agricultural drone",
+   "url": "https://en.wikipedia.org/wiki/Agricultural_drone"
+  },
+  {
+   "title": "Wikimedia Commons: Drone_crop_fertilizer.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Drone_crop_fertilizer.jpg"
+  },
+  {
+   "title": "Review on Application of Drone in Spraying Pesticides and Fertilizers",
+   "url": "https://arxiv.org/abs/2402.00020"
+  },
+  {
+   "title": "Regions of Interest Segmentation from LiDAR Point Cloud for Multirotor Aerial Vehicles",
+   "url": "https://arxiv.org/abs/1911.06994"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Agricultural drone\" (revision 1384693301), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Agricultural_drone",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

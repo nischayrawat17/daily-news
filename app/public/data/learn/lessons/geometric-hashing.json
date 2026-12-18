@@ -1,0 +1,90 @@
+{
+ "id": "geometric-hashing",
+ "title": "Geometric hashing",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T04:19:41+00:00",
+ "tldr": "In computer science, geometric hashing is a method for efficiently finding two-dimensional objects represented by discrete points that have undergone an affine transformation, though extensions exist to other object representations and transformations. In an off-line step, the objects are encoded by treating each pair of points as a geometric basis.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The remaining points can be represented in an invariant fashion with respect to this basis using two parameters. For each point, its quantized transformed coordinates are stored in the hash table as a key, and indices of the basis points as a value. Then a new pair of basis points is selected, and the process is repeated. In the on-line (recognition) step, randomly selected pairs of data points are considered as candidate bases. For each candidate basis, the remaining data points are encoded according to the basis and possible correspondences from the object are found in the previously constructed table. The candidate basis is accepted if a sufficiently large number of the data points index a consistent object basis.\n\n### Geometric hashing in computer vision\n\nGeometric hashing is a method used for object recognition. Let’s say that we want to check if a model image can be seen in an input image. This can be accomplished with geometric hashing. The method could be used to recognize one of the multiple objects in a base, in this case the hash table should store not only the pose information but also the index of object model in the base.\n\nExample. For simplicity, this example will not use too many point features and assume that their descriptors are given by their coordinates only (in practice local descriptors such as SIFT could be used for indexing).\n\nTraining Phase. - Find the model's feature points. Assume that 5 feature points are found in the model image with the coordinates <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mn>12</mn><mo>,</mo><mn>17</mn><mo stretchy=\"false\">)</mo><mo>;</mo></mstyle></mrow></math><math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mn>45</mn><mo>,</mo><mn>13</mn><mo stretchy=\"false\">)</mo><mo>;</mo></mstyle></mrow></math><math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mn>40</mn><mo>,</mo><mn>46</mn><mo stretchy=\"false\">)</mo><mo>;</mo></mstyle></mrow></math><math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mn>20</mn><mo>,</mo><mn>35</mn><mo stretchy=\"false\">)</mo><mo>;</mo></mstyle></mrow></math><math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mn>35</mn><mo>,</mo><mn>25</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, see the picture.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer science",
+  "Computer vision",
+  "Quantization (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Geometric hashing?",
+   "back": "In computer science, geometric hashing is a method for efficiently finding two-dimensional objects represented by discrete points that have undergone an affine transformation, though extensions exist to other object representations and transformations. In an off-line step, the objects are encoded by treating each pair of points as a geometric basis."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "svcR: An R Package for Support Vector Clustering improved with Geometric Hashing applied to Lexical Pattern Discovery",
+   "url": "https://arxiv.org/abs/1504.06080",
+   "summary": "We present a new R package which takes a numerical matrix format as data input, and computes clusters using a support vector clustering method (SVC). We have implemented an original 2D-grid labeling approach to speed up cluster extraction. In this sense, SVC can be seen as an efficient cluster extraction if clusters are separable in a 2-D map. Secondly we showed that this SVC approach using a Jaccard-Radial base kernel can help to classify well enough a set of terms into ontological classes and help to define regular expression rules for information extraction in documents; our case study concerns a set of terms and documents about developmental and molecular biology.",
+   "published": "2015-04-23",
+   "authors": [
+    "Nicolas Turenne"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Probabilistic Search for Object Segmentation and Recognition",
+   "url": "https://arxiv.org/abs/cs/0208005v1",
+   "summary": "The problem of searching for a model-based scene interpretation is analyzed within a probabilistic framework. Object models are formulated as generative models for range data of the scene. A new statistical criterion, the truncated object probability, is introduced to infer an optimal sequence of object hypotheses to be evaluated for their match to the data. The truncated probability is partly determined by prior knowledge of the objects and partly learned from data. Some experiments on sequence quality and object segmentation and recognition from stereo data are presented. The article recovers classic concepts from object recognition (grouping, geometric hashing, alignment) from the…",
+   "published": "2002-08-05",
+   "authors": [
+    "Ulrich Hillenbrand",
+    "Gerd Hirzinger"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SpinDOE: A ball spin estimation method for table tennis robot",
+   "url": "https://arxiv.org/abs/2303.03879",
+   "summary": "Spin plays a considerable role in table tennis, making a shot's trajectory harder to read and predict. However, the spin is challenging to measure because of the ball's high velocity and the magnitude of the spin values. Existing methods either require extremely high framerate cameras or are unreliable because they use the ball's logo, which may not always be visible. Because of this, many table tennis-playing robots ignore the spin, which severely limits their capabilities. This paper proposes an easily implementable and reliable spin estimation method. We developed a dotted-ball orientation estimation (DOE) method, that can then be used to estimate the spin. The dots are first localized…",
+   "published": "2023-03-07",
+   "authors": [
+    "Thomas Gossard",
+    "Jonas Tebbe",
+    "Andreas Ziegler",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Geometric hashing",
+   "url": "https://en.wikipedia.org/wiki/Geometric_hashing"
+  },
+  {
+   "title": "svcR: An R Package for Support Vector Clustering improved with Geometric Hashing applied to Lexical Pattern Discovery",
+   "url": "https://arxiv.org/abs/1504.06080"
+  },
+  {
+   "title": "Probabilistic Search for Object Segmentation and Recognition",
+   "url": "https://arxiv.org/abs/cs/0208005v1"
+  },
+  {
+   "title": "SpinDOE: A ball spin estimation method for table tennis robot",
+   "url": "https://arxiv.org/abs/2303.03879"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Geometric hashing\" (revision 1354406568), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Geometric_hashing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

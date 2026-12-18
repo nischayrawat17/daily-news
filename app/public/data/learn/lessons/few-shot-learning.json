@@ -1,0 +1,94 @@
+{
+ "id": "few-shot-learning",
+ "title": "Few-shot learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-18T04:13:48+00:00",
+ "tldr": "Few-shot learning (FSL) is a problem setup in machine learning in which a model learns to perform a task, typically classification, from only a small number of labeled examples per class, rather than the large datasets required by conventional supervised learning. One-shot learning is the special case of the *N*-way *K*-shot framing in which *K* equals one, such that the model must generalize from exactly one example per class.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The limiting case of few-shot learning is zero-shot learning that requires no training on examples of the class to be classified; instead, the classification task must be generalized from examples of other classes.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Few-shot learning is useful in many real-life applications of artificial intelligence. It allows computers to learn new things even when only a few examples are available. For example, in image recognition, a computer can learn to identify a new object by studying a small number of pictures. In language processing, it helps AI systems understand and respond to tasks with only a few examples. It can also be helpful in healthcare, where AI models can study medical images and support the identification of diseases. This approach is useful when collecting large amounts of data is difficult or takes a lot of time.",
+ "connections": [
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "In-context learning (natural language processing)",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Few-shot learning?",
+   "back": "Few-shot learning (FSL) is a problem setup in machine learning in which a model learns to perform a task, typically classification, from only a small number of labeled examples per class, rather than the large datasets required by conventional supervised learning. One-shot learning is the special case of the *N*-way *K*-shot framing in which *K* equals one, such that the model must generalize from exactly one example per class."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Few-shot learning for medical text: A systematic review",
+   "url": "https://arxiv.org/abs/2204.14081",
+   "summary": "Objective: Few-shot learning (FSL) methods require small numbers of labeled instances for training. As many medical topics have limited annotated textual data in practical settings, FSL-based natural language processing (NLP) methods hold substantial promise. We aimed to conduct a systematic review to explore the state of FSL methods for medical NLP. Materials and Methods: We searched for articles published between January 2016 and August 2021 using PubMed/Medline, Embase, ACL Anthology, and IEEE Xplore Digital Library. To identify the latest relevant methods, we also searched other sources such as preprint servers (eg., medRxiv) via Google Scholar. We included all articles that involved…",
+   "published": "2022-04-21",
+   "authors": [
+    "Yao Ge",
+    "Yuting Guo",
+    "Yuan-Chi Yang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Systematic Review of Few-Shot Learning in Medical Imaging",
+   "url": "https://arxiv.org/abs/2309.11433",
+   "summary": "The lack of annotated medical images limits the performance of deep learning models, which usually need large-scale labelled datasets. Few-shot learning techniques can reduce data scarcity issues and enhance medical image analysis, especially with meta-learning. This systematic review gives a comprehensive overview of few-shot learning in medical imaging. We searched the literature systematically and selected 80 relevant articles published from 2018 to 2023. We clustered the articles based on medical outcomes, such as tumour segmentation, disease classification, and image registration; anatomical structure investigated (i.e. heart, lung, etc.); and the meta-learning method used. For each…",
+   "published": "2023-09-20",
+   "authors": [
+    "Eva Pachetti",
+    "Sara Colantonio"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Few-Shot Learning for Biomedical Time Series",
+   "url": "https://arxiv.org/abs/2405.02485",
+   "summary": "Advancements in wearable sensor technologies and the digitization of medical records have contributed to the unprecedented ubiquity of biomedical time series data. Data-driven models have tremendous potential to assist clinical diagnosis and improve patient care by improving long-term monitoring capabilities, facilitating early disease detection and intervention, as well as promoting personalized healthcare delivery. However, accessing extensively labeled datasets to train data-hungry deep learning models encounters many barriers, such as long-tail distribution of rare diseases, cost of annotation, privacy and security concerns, data-sharing regulations, and ethical considerations. An…",
+   "published": "2024-05-03",
+   "authors": [
+    "Chenqi Li",
+    "Timothy Denison",
+    "Tingting Zhu"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Few-shot learning",
+   "url": "https://en.wikipedia.org/wiki/Few-shot_learning"
+  },
+  {
+   "title": "Few-shot learning for medical text: A systematic review",
+   "url": "https://arxiv.org/abs/2204.14081"
+  },
+  {
+   "title": "A Systematic Review of Few-Shot Learning in Medical Imaging",
+   "url": "https://arxiv.org/abs/2309.11433"
+  },
+  {
+   "title": "A Survey of Few-Shot Learning for Biomedical Time Series",
+   "url": "https://arxiv.org/abs/2405.02485"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Few-shot learning\" (revision 1388336536), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Few-shot_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
