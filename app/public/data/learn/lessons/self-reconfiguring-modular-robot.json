@@ -1,0 +1,95 @@
+{
+ "id": "self-reconfiguring-modular-robot",
+ "title": "Self-reconfiguring modular robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T00:11:08+00:00",
+ "tldr": "Modular self-reconfiguring robotic systems or self-reconfigurable modular robots are autonomous kinematic machines with variable morphology. Beyond conventional actuation, sensing and control typically found in fixed-morphology robots, self-reconfiguring robots are also able to deliberately change their own shape by rearranging the connectivity of their parts, in order to adapt to new circumstances, perform new tasks, or recover from damage.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, a robot made of such components could assume a worm-like shape to move through a narrow pipe, reassemble into something with spider-like legs to cross uneven terrain, then form a third arbitrary object (like a ball or wheel that can spin itself) to move quickly over a fairly flat terrain; it can also be used for making \"fixed\" objects, such as walls, shelters, or buildings. In some cases this involves each module having 2 or more connectors for connecting several together. They can contain electronics, sensors, computer processors, memory and power supplies; they can also contain actuators that are used for manipulating their location in the environment and in relation with each other.\n\n### Structure and control\n\nModular robots are usually composed of multiple building blocks of a relatively small repertoire, with uniform docking interfaces that allow transfer of mechanical forces and moments, electrical power and communication throughout the robot.\n\nThe modular building blocks usually consist of some primary structural actuated unit, and potentially additional specialized units such as grippers, feet, wheels, cameras, payload and energy storage and generation.\n\nA taxonomy of architectures. Modular self-reconfiguring robotic systems can be generally classified into several architectural groups by the geometric arrangement of their unit (lattice vs. chain).\n\n### Motivation and inspiration\n\nThere are two key motivations for designing modular self-reconfiguring robotic systems.\n\n- Functional advantage: Self reconfiguring robotic systems are potentially more robust and more adaptive than conventional systems. The reconfiguration ability allows a robot or a group of robots to disassemble and reassemble machines to form new morphologies that are better suitable for new tasks, such as changing from a legged robot to a snake robot (snakebot) and then to a rolling robot. Since robot parts are interchangeable (within a robot and between different robots), machines can also replace faulty parts autonomously, leading to self-repair.\n\n### Challenges, solutions, and opportunities\n\nSince the early demonstrations of early modular self-reconfiguring systems, the size, robustness and performance has been continuously improving. In parallel, planning and control algorithms have been progressing to handle thousands of units. There are, however, several key steps that are necessary for these systems to realize their promise of *adaptability, robustness and low cost*. These steps can be broken down into challenges in the hardware design, in planning and control algorithms and in application. These challenges are often intertwined.\n\nHardware design challenges. The extent to which the promise of self-reconfiguring robotic systems can be realized depends critically on the numbers of modules in the system.",
+ "history": "The roots of the concept of modular self-reconfigurable robots can be traced back to the \"quick change\" end effector and automatic tool changers in computer numerical controlled machining centers in the 1970s. Here, special modules each with a common connection mechanism could be automatically swapped out on the end of a robotic arm. However, taking the basic concept of the common connection mechanism and applying it to the whole robot was introduced by Toshio Fukuda with the CEBOT (short for cellular robot) in the late 1980s.\n\nThe early 1990s saw further development from Gregory S. Chirikjian, Mark Yim, Joseph Michael, and Satoshi Murata. Chirikjian, Michael, and Murata developed lattice reconfiguration systems and Yim developed a chain based system.",
+ "researcher_talk": null,
+ "real_world": "While the system has the promise of being capable of doing a wide variety of things, finding the \"killer application\" has been somewhat elusive. Here are several examples:\n\nSpace exploration. One application that highlights the advantages of self-reconfigurable systems is long-term space missions. These require long-term self-sustaining robotic ecology that can handle unforeseen situations and may require self repair. Self-reconfigurable systems have the ability to handle tasks that are not known a priori, especially compared to fixed configuration systems. In addition, space missions are highly volume- and mass-constrained. Sending a robot system that can reconfigure to achieve many tasks may be more effective than sending many robots that each can do one task.\n\nTelepario. Another example of an application has been coined \"telepario\" by CMU professors Todd Mowry and Seth Goldstein.",
+ "connections": [
+  "Robot",
+  "Legged robot",
+  "Motion planning",
+  "Killer application"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Self-reconfiguring modular robot?",
+   "back": "Modular self-reconfiguring robotic systems or self-reconfigurable modular robots are autonomous kinematic machines with variable morphology. Beyond conventional actuation, sensing and control typically found in fixed-morphology robots, self-reconfiguring robots are also able to deliberately change their own shape by rearranging the connectivity of their parts, in order to adapt to new circumstances, perform new tasks, or recover from damage."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Towards Python-based Domain-specific Languages for Self-reconfigurable Modular Robotics Research",
+   "url": "https://arxiv.org/abs/1302.5521",
+   "summary": "This paper explores the role of operating system and high-level languages in the development of software and domain-specific languages (DSLs) for self-reconfigurable robotics. We review some of the current trends in self-reconfigurable robotics and describe the development of a software system for ATRON II which utilizes Linux and Python to significantly improve software abstraction and portability while providing some basic features which could prove useful when using Python, either stand-alone or via a DSL, on a self-reconfigurable robot system. These features include transparent socket communication, module identification, easy software transfer and reliable module-to-module…",
+   "published": "2013-02-22",
+   "authors": [
+    "Mikael Moghadam",
+    "David Johan Christensen",
+    "David Brandt",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Modelling, Simulation, and Planning for the MoleMOD System",
+   "url": "https://arxiv.org/abs/2007.10036",
+   "summary": "MoleMOD is a heterogeneous self-reconfigurable modular robotic system to be employed in architecture and civil engineering. In this paper we present two components of the MoleMOD infrastructure - a test environment and a planning algorithm. The test environment for simulation and visualization of active parts as well as passive blocks of MoleMOD is based on Gazebo - a powerful general-purpose robotic simulator. The key effort has been put into preparation of realistic models of passive and active components taking into account their physical characteristics. Moreover, given a starting configuration of the MoleMOD system and a final configuration an approach to plan collision-free…",
+   "published": "2020-07-20",
+   "authors": [
+    "Michaela Brejchová",
+    "Miroslav Kulich",
+    "Jan Petrš",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Motion Planning for Variable Topology Trusses: Reconfiguration and Locomotion",
+   "url": "https://arxiv.org/abs/2108.00309",
+   "summary": "Truss robots are highly redundant parallel robotic systems that can be applied in a variety of scenarios. The variable topology truss (VTT) is a class of modular truss robots. As self-reconfigurable modular robots, a VTT is composed of many edge modules that can be rearranged into various structures depending on the task. These robots change their shape by not only controlling joint positions as with fixed morphology robots, but also reconfiguring the connectivity between truss members in order to change their topology. The motion planning problem for VTT robots is difficult due to their varying morphology, high dimensionality, the high likelihood for self-collision, and complex motion…",
+   "published": "2021-07-31",
+   "authors": [
+    "Chao Liu",
+    "Sencheng Yu",
+    "Mark Yim"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Self-reconfiguring modular robot",
+   "url": "https://en.wikipedia.org/wiki/Self-reconfiguring_modular_robot"
+  },
+  {
+   "title": "Towards Python-based Domain-specific Languages for Self-reconfigurable Modular Robotics Research",
+   "url": "https://arxiv.org/abs/1302.5521"
+  },
+  {
+   "title": "Modelling, Simulation, and Planning for the MoleMOD System",
+   "url": "https://arxiv.org/abs/2007.10036"
+  },
+  {
+   "title": "Motion Planning for Variable Topology Trusses: Reconfiguration and Locomotion",
+   "url": "https://arxiv.org/abs/2108.00309"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Self-reconfiguring modular robot\" (revision 1383251740), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Self-reconfiguring_modular_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "landmark-point",
+ "title": "Landmark point",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T00:12:00+00:00",
+ "tldr": "In morphometrics, landmark point or shortly landmark is a point in a shape object in which correspondences between and within the populations of the object are preserved. In other disciplines, landmarks may be known as vertices, anchor points, control points, sites, profile points, 'sampling' points, nodes, markers, fiducial markers, etc. Landmarks can be defined either manually by experts or automatically by a computer program.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "There are three basic types of landmarks: anatomical landmarks, mathematical landmarks or pseudo-landmarks. An anatomical landmark is a biologically-meaningful point in an organism. Usually experts define anatomical points to ensure their correspondences within the same species. Examples of anatomical landmark in shape of a skull are the eye corner, tip of the nose, jaw, etc. Anatomical landmarks determine homologous parts of an organism, which share a common ancestry. Mathematical landmarks are points in a shape that are located according to some mathematical or geometrical property, for instance, a high curvature point or an extreme point. A computer program usually determines mathematical landmarks used for an automatic pattern recognition.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer program",
+  "Pattern recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Landmark point?",
+   "back": "In morphometrics, landmark point or shortly landmark is a point in a shape object in which correspondences between and within the populations of the object are preserved. In other disciplines, landmarks may be known as vertices, anchor points, control points, sites, profile points, 'sampling' points, nodes, markers, fiducial markers, etc. Landmarks can be defined either manually by experts or automatically by a computer program."
+  }
+ ],
+ "figure": {
+  "file": "Nucella_lapillus_shell_landmark_points.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Nucella_lapillus_shell_landmark_points.png/960px-Nucella_lapillus_shell_landmark_points.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nucella_lapillus_shell_landmark_points.png",
+  "description": "Position of landmarks (landmark points, 1-12) used for morphometric analysis of Nucella lapillus. Left shell is collected from the site relatively sheltered from wave action; right shell is collected from the site exposed to strong wave action. Shell length was represented by distance between…",
+  "author": "Sonia Pascoal, Gary Carvalho, Simon Creer, Jenny Rock, Kei Kawaii, Sonia Mendo & Roger Hughes",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Fast Localization of Facial Landmark Points",
+   "url": "https://arxiv.org/abs/1403.6888",
+   "summary": "Localization of salient facial landmark points, such as eye corners or the tip of the nose, is still considered a challenging computer vision problem despite recent efforts. This is especially evident in unconstrained environments, i.e., in the presence of background clutter and large head pose variations. Most methods that achieve state-of-the-art accuracy are slow, and, thus, have limited applications. We describe a method that can accurately estimate the positions of relevant facial landmarks in real-time even on hardware with limited processing power, such as mobile devices. This is achieved with a sequence of estimators based on ensembles of regression trees. The trees use simple pixel…",
+   "published": "2014-03-26",
+   "authors": [
+    "Nenad Markuš",
+    "Miroslav Frljak",
+    "Igor S. Pandžić",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Taylor3DNet: Fast 3D Shape Inference With Landmark Points Based Taylor Series",
+   "url": "https://arxiv.org/abs/2201.06845",
+   "summary": "Benefiting from the continuous representation ability, deep implicit functions can represent a shape at infinite resolution. However, extracting high-resolution iso-surface from an implicit function requires forward-propagating a network with a large number of parameters for numerous query points, thus preventing the generation speed. Inspired by the Taylor series, we propose Taylo3DNet to accelerate the inference of implicit shape representations. Taylor3DNet exploits a set of discrete landmark points and their corresponding Taylor series coefficients to represent the implicit field of a 3D shape, and the number of landmark points is independent of the resolution of the iso-surface…",
+   "published": "2022-01-18",
+   "authors": [
+    "Yuting Xiao",
+    "Jiale Xu",
+    "Shenghua Gao"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Facial Landmark Points Detection Using Knowledge Distillation-Based Neural Networks",
+   "url": "https://arxiv.org/abs/2111.07047",
+   "summary": "Facial landmark detection is a vital step for numerous facial image analysis applications. Although some deep learning-based methods have achieved good performances in this task, they are often not suitable for running on mobile devices. Such methods rely on networks with many parameters, which makes the training and inference time-consuming. Training lightweight neural networks such as MobileNets are often challenging, and the models might have low accuracy. Inspired by knowledge distillation (KD), this paper presents a novel loss function to train a lightweight Student network (e.g., MobileNetV2) for facial landmark detection. We use two Teacher networks, a Tolerant-Teacher and a…",
+   "published": "2021-11-13",
+   "authors": [
+    "Ali Pourramezan Fard",
+    "Mohammad H. Mahoor"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Landmark point",
+   "url": "https://en.wikipedia.org/wiki/Landmark_point"
+  },
+  {
+   "title": "Wikimedia Commons: Nucella_lapillus_shell_landmark_points.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Nucella_lapillus_shell_landmark_points.png"
+  },
+  {
+   "title": "Fast Localization of Facial Landmark Points",
+   "url": "https://arxiv.org/abs/1403.6888"
+  },
+  {
+   "title": "Taylor3DNet: Fast 3D Shape Inference With Landmark Points Based Taylor Series",
+   "url": "https://arxiv.org/abs/2201.06845"
+  },
+  {
+   "title": "Facial Landmark Points Detection Using Knowledge Distillation-Based Neural Networks",
+   "url": "https://arxiv.org/abs/2111.07047"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Landmark point\" (revision 1363978057), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Landmark_point",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

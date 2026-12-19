@@ -1,0 +1,92 @@
+{
+ "id": "kane-quantum-computer",
+ "title": "Kane quantum computer",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T00:10:39+00:00",
+ "tldr": "The Kane quantum computer is a proposal for a scalable quantum computer proposed by Bruce Kane in 1998, who was then at the University of New South Wales. Often thought of as a hybrid between quantum dot and nuclear magnetic resonance (NMR) quantum computers, the Kane computer is based on an array of individual phosphorus donor atoms embedded in a pure silicon lattice.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Both the nuclear spins of the donors and the spins of the donor electrons participate in the computation. Unlike many quantum computation schemes, the Kane quantum computer is in principle scalable to an arbitrary number of qubits. This is possible because qubits may be individually addressed by electrical means.\n\n### Description\n\nThe original proposal calls for phosphorus donors to be placed in an array with a spacing of 20 nm, approximately 20 nm below the surface. An insulating oxide layer is grown on top of the silicon. Metal A gates are deposited on the oxide above each donor, and J gates between adjacent donors.\n\nThe phosphorus donors are isotopically pure 31P, which have a nuclear spin of 1/2. The silicon substrate is isotopically pure 28Si which has nuclear spin 0. Using the nuclear spin of the P donors as a method to encode qubits has two major advantages. Firstly, the state has an extremely long decoherence time, perhaps on the order of 1018 seconds at millikelvin temperatures. Secondly, the qubits may be manipulated by applying an oscillating magnetic field, as in typical NMR proposals.",
+ "history": "Since Kane's proposal, under the guidance of Robert Clark and now Michelle Simmons, pursuing realization of the Kane quantum computer has become the primary quantum computing effort in Australia. Theorists have put forward a number of proposals for improved readout. Experimentally, atomic-precision deposition of phosphorus atoms has been achieved using a scanning tunneling microscope (STM) technique in 2003. Detection of the movement of single electrons between small, dense clusters of phosphorus donors has also been achieved. While this group remains optimistic that a practical, large-scale Kane quantum computer can be built, others believe that the idea needs to be modified.\n\nIn 2020, Andrea Morello and others demonstrated that an antimony nucleus (with eight spin states) embedded in silicon could be controlled using an electric field, rather than a magnetic field.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "One-way quantum computer",
+  "Topological quantum computer",
+  "Trapped-ion quantum computer",
+  "Adiabatic quantum computation",
+  "Hamiltonian quantum computation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Kane quantum computer?",
+   "back": "The Kane quantum computer is a proposal for a scalable quantum computer proposed by Bruce Kane in 1998, who was then at the University of New South Wales. Often thought of as a hybrid between quantum dot and nuclear magnetic resonance (NMR) quantum computers, the Kane computer is based on an array of individual phosphorus donor atoms embedded in a pure silicon lattice."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Gates for the Kane Quantum Computer in the Presence of Dephasing",
+   "url": "https://arxiv.org/abs/quant-ph/0405042v1",
+   "summary": "In this paper we investigate the effect of dephasing on proposed quantum gates for the solid-state Kane quantum computing architecture. Using a simple model of the decoherence, we find that the typical error in a CNOT gate is $8.3 \\times 10^{-5}$. We also compute the fidelities of Z, X, Swap, and Controlled Z operations under a variety of dephasing rates. We show that these numerical results are comparable with the error threshold required for fault tolerant quantum computation.",
+   "published": "2004-05-10",
+   "authors": [
+    "Charles D. Hill",
+    "Hsi-Sheng Goan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Fast Non-Adiabatic Two Qubit Gates for the Kane Quantum Computer",
+   "url": "https://arxiv.org/abs/quant-ph/0305040v1",
+   "summary": "In this paper we apply the canonical decomposition of two qubit unitaries to find pulse schemes to control the proposed Kane quantum computer. We explicitly find pulse sequences for the CNOT, swap, square root of swap and controlled Z rotations. We analyze the speed and fidelity of these gates, both of which compare favorably to existing schemes. The pulse sequences presented in this paper are theoretically faster, higher fidelity, and simpler than existing schemes. Any two qubit gate may be easily found and implemented using similar pulse sequences. Numerical simulation is used to verify the accuracy of each pulse scheme.",
+   "published": "2003-05-08",
+   "authors": [
+    "Charles D. Hill",
+    "Hsi-Sheng Goan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Error Rate of the Kane Quantum Computer CNOT Gate in the Presence of Dephasing",
+   "url": "https://arxiv.org/abs/quant-ph/0207103v2",
+   "summary": "We study the error rate of CNOT operations in the Kane solid state quantum computer architecture. A spin Hamiltonian is used to describe the system. Dephasing is included as exponential decay of the off diagonal elements of the system's density matrix. Using available spin echo decay data, the CNOT error rate is estimated at approsimately 10^{-3}.",
+   "published": "2002-07-18",
+   "authors": [
+    "Austin G. Fowler",
+    "Cameron J. Wellard",
+    "Lloyd C. L. Hollenberg"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Kane quantum computer",
+   "url": "https://en.wikipedia.org/wiki/Kane_quantum_computer"
+  },
+  {
+   "title": "Gates for the Kane Quantum Computer in the Presence of Dephasing",
+   "url": "https://arxiv.org/abs/quant-ph/0405042v1"
+  },
+  {
+   "title": "Fast Non-Adiabatic Two Qubit Gates for the Kane Quantum Computer",
+   "url": "https://arxiv.org/abs/quant-ph/0305040v1"
+  },
+  {
+   "title": "Error Rate of the Kane Quantum Computer CNOT Gate in the Presence of Dephasing",
+   "url": "https://arxiv.org/abs/quant-ph/0207103v2"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Kane quantum computer\" (revision 1316614859), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Kane_quantum_computer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
