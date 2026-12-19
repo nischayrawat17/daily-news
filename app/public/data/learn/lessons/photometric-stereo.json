@@ -1,0 +1,106 @@
+{
+ "id": "photometric-stereo",
+ "title": "Photometric stereo",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T23:48:05+00:00",
+ "tldr": "Photometric stereo is a technique in computer vision for estimating the surface normals of objects by observing that object under different lighting conditions (photometry). It is based on the fact that the amount of light reflected by a surface is dependent on the orientation of the surface in relation to the light source and the observer.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "By measuring the amount of light reflected into a camera, the space of possible surface orientations is limited. Given enough light sources from different angles, the surface orientation may be constrained to a single orientation or even overconstrained. The technique was originally introduced by Woodham in 1980. The special case where the data is a single image is known as shape from shading, and was analyzed by B. K. P. Horn in 1989. Photometric stereo has since been generalized to many other situations, including extended light sources and non-Lambertian surface finishes. Current research aims to make the method work in the presence of projected shadows, highlights, and non-uniform lighting. Photometric stereo is widely used in various fields, including archaeology, cultural heritage conservation, and quality control.\n\n### Basic method\n\nUnder Woodham's original assumptions — Lambertian reflectance, known point-like distant light sources, and uniform albedo — the problem can be solved by inverting the linear equation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>I</mi><mo stretchy=\"false\">=</mo><mi>L</mi><mo stretchy=\"false\">⋅</mo><mi>n</mi></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>I</mi></mstyle></mrow></math> is a (known) vector of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> observed intensities, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> is the (unknown) surface normal, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> is a (known) <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>3</mn><mo stretchy=\"false\">×</mo><mi>m</mi></mstyle></mrow></math> matrix of normalized light directions.\n\nThis model can easily be extended to surfaces with non-uniform albedo, while keeping the problem linear. Taking an albedo reflectivity of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math>, the formula for the reflected light intensity becomes <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>I</mi><mo stretchy=\"false\">=</mo><mi>k</mi><mo stretchy=\"false\">(</mo><mi>L</mi><mo stretchy=\"false\">⋅</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math> If <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> is square (there are exactly 3 lights) and non-singular, it can be inverted, giving <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>L</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mi>I</mi><mo stretchy=\"false\">=</mo><mi>k</mi><mi>n</mi><mo stretchy=\"false\">.</mo></mstyle></mrow></math> Since the normal vector is known to have length 1, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> must be the length of the vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mi>n</mi></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> is the normalised direction of that vector.\n\n### Non-Lambertian surfaces\n\nThe classical photometric stereo problem concerns itself only with Lambertian surfaces, with perfectly diffuse reflection. This is unrealistic for many types of materials, especially metals, glass and smooth plastics, and will lead to aberrations in the resulting normal vectors.\n\nMany methods have been developed to lift this assumption. In this section, a few of these are listed.\n\nSpecular reflections. Historically, in computer graphics, the commonly used model to render surfaces started with Lambertian surfaces and progressed first to include simple specular reflections. Computer vision followed a similar course with photometric stereo. Specular reflections were among the first deviations from the Lambertian model. These are a few adaptations that have been developed.\n\n### Uncalibrated photometric stereo\n\nUncalibrated Photometric Stereo is an approach in photometric stereo that aims to reconstruct the 3D shape of an object from images captured under unknown lighting conditions. Unlike classical methods, which often assume controlled or known lighting setups, this approach removes these constraints, making it adaptable to diverse and real-world environments.\n\nThe advent of deep learning has revolutionized universal PS by replacing handcrafted assumptions with data-driven models. Recent approaches leverage Transformer-based architectures and multi-scale encoder–decoder networks to directly estimate surface normals from input images.\n\nUncalibrated Photometric Stereo is inherently an ill-posed problem, as it attempts to recover 3D shape and lighting conditions simultaneously from images alone.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Deep learning",
+  "Transformer (deep learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Photometric stereo?",
+   "back": "Photometric stereo is a technique in computer vision for estimating the surface normals of objects by observing that object under different lighting conditions (photometry). It is based on the fact that the amount of light reflected by a surface is dependent on the orientation of the surface in relation to the light source and the observer."
+  }
+ ],
+ "figure": {
+  "file": "Photometric_stereo.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Photometric_stereo.png/960px-Photometric_stereo.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Photometric_stereo.png",
+  "description": "Explanatory diagram of photometric stereo. Multiple images of an object under different lighting are analyzed to produce an estimated normal direction at each pixel.",
+  "author": "Meekohi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Differentiable Mobile Display Photometric Stereo",
+   "url": "https://arxiv.org/abs/2502.05055",
+   "summary": "Display photometric stereo uses a display as a programmable light source to illuminate a scene with diverse illumination conditions. Recently, differentiable display photometric stereo (DDPS) demonstrated improved normal reconstruction accuracy by using learned display patterns. However, DDPS faced limitations in practicality, requiring a fixed desktop imaging setup using a polarization camera and a desktop-scale monitor. In this paper, we propose a more practical physics-based photometric stereo, differentiable mobile display photometric stereo (DMDPS), that leverages a mobile phone consisting of a display and a camera. We overcome the limitations of using a mobile device by developing a…",
+   "published": "2025-02-07",
+   "authors": [
+    "Gawoon Ban",
+    "Hyeongjun Kim",
+    "Seokjun Choi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues",
+   "url": "https://arxiv.org/abs/2507.23162",
+   "summary": "We propose a neural inverse rendering approach that jointly reconstructs geometry, spatially varying reflectance, and lighting conditions from multi-view images captured under varying directional lighting. Unlike prior multi-view photometric stereo methods that require light calibration or intermediate cues such as per-view normal maps, our method jointly optimizes all scene parameters from raw images in a single stage. We represent both geometry and reflectance as neural implicit fields and apply shadow-aware volume rendering. A spatial network first predicts the signed distance and a reflectance latent code for each scene point. A reflectance network then estimates reflectance values…",
+   "published": "2025-07-30",
+   "authors": [
+    "Xu Cao",
+    "Takafumi Taketomi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Differentiable Display Photometric Stereo",
+   "url": "https://arxiv.org/abs/2306.13325",
+   "summary": "Photometric stereo leverages variations in illumination conditions to reconstruct surface normals. Display photometric stereo, which employs a conventional monitor as an illumination source, has the potential to overcome limitations often encountered in bulky and difficult-to-use conventional setups. In this paper, we present differentiable display photometric stereo (DDPS), addressing an often overlooked challenge in display photometric stereo: the design of display patterns. Departing from using heuristic display patterns, DDPS learns the display patterns that yield accurate normal reconstruction for a target system in an end-to-end manner. To this end, we propose a differentiable…",
+   "published": "2023-06-23",
+   "authors": [
+    "Seokjun Choi",
+    "Seungwoo Yoon",
+    "Giljoo Nam",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Photometric stereo",
+   "url": "https://en.wikipedia.org/wiki/Photometric_stereo"
+  },
+  {
+   "title": "Wikimedia Commons: Photometric_stereo.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Photometric_stereo.png"
+  },
+  {
+   "title": "Differentiable Mobile Display Photometric Stereo",
+   "url": "https://arxiv.org/abs/2502.05055"
+  },
+  {
+   "title": "Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues",
+   "url": "https://arxiv.org/abs/2507.23162"
+  },
+  {
+   "title": "Differentiable Display Photometric Stereo",
+   "url": "https://arxiv.org/abs/2306.13325"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Photometric stereo\" (revision 1382034665), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Photometric_stereo",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

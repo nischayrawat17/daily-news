@@ -1,0 +1,107 @@
+{
+ "id": "hexapod-robotics",
+ "title": "Hexapod (robotics)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T23:47:07+00:00",
+ "tldr": "A hexapod robot is a mechanical vehicle that walks on six legs. Since a robot can be statically stable on three or more legs, a hexapod robot has a great deal of flexibility in how it can move.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "If legs become disabled, the robot may still be able to walk. Furthermore, not all of the robot's legs are needed for stability; other legs are free to reach new foot placements or manipulate a payload. Many hexapod robots are biologically inspired by Hexapoda locomotion – the insectoid robots. Hexapods may be used to test biological theories about insect locomotion, motor control, and neurobiology.\n\n### Designs\n\nHexapod designs vary in leg arrangement. Insect-inspired robots are typically laterally symmetric, such as the RiSE robot at Carnegie Mellon. A radially symmetric hexapod is ATHLETE (All-Terrain Hex-Legged Extra-Terrestrial Explorer) robot at JPL.\n\nTypically, individual legs range from two to six degrees of freedom. Hexapod feet are typically pointed, but can also be tipped with adhesive material to help climb walls or wheels so the robot can drive quickly when the ground is flat.\n\n### Locomotion\n\nMost often, hexapods are controlled by gaits, which allow the robot to move forward, turn, and perhaps side-step. Some of the most common gaits are as follows:\n\n- Alternating tripod: 3 legs on the ground at a time.\n- Quadruped.\n- Crawl: move just one leg at a time.\n\nGaits for hexapods are often stable, even in slightly rocky and uneven terrain.\n\nMotion may also be nongaited, which means the sequence of leg motions is not fixed, but rather chosen by the computer in response to the sensed environment. This may be most helpful in very rocky terrain, but existing techniques for motion planning are computationally expensive.\n\n### Biologically inspired\n\nInsects are chosen as models because their nervous system are simpler than other animal species. Also, complex behaviours can be attributed to just a few neurons and the pathway between sensory input and motor output is relatively shorter. Insects' walking behaviour and neural architecture are used to improve robot locomotion. Conversely, biologists can use hexapod robots for testing different hypotheses.\n\nBiologically inspired hexapod robots largely depend on the insect species used as a model. The cockroach and the stick insect are the two most commonly used insect species; both have been ethologically and neurophysiologically extensively studied. At present no complete nervous system is known, therefore, models usually combine different insect models, including those of other insects.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Robot locomotion",
+  "Degrees of freedom (mechanics)",
+  "Motion planning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hexapod?",
+   "back": "A hexapod robot is a mechanical vehicle that walks on six legs. Since a robot can be statically stable on three or more legs, a hexapod robot has a great deal of flexibility in how it can move."
+  }
+ ],
+ "figure": {
+  "file": "Beetle_robot.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Beetle_robot.jpg/960px-Beetle_robot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beetle_robot.jpg",
+  "description": "3 servo hexapod robot inspired by the original locomotion of beetle",
+  "author": "Pranit Modak",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Bond theory for pentapods and hexapods",
+   "url": "https://arxiv.org/abs/1404.2149",
+   "summary": "This paper deals with the old and classical problem of determining necessary conditions for the overconstrained mobility of some mechanical device. In particular, we show that the mobility of pentapods/hexapods implies either a collinearity condition on the anchor points, or a geometric condition on the normal projections of base and platform points. The method is based on a specific compactification of the group of direct isometries of $\\mathbb{R}^3$.",
+   "published": "2014-04-08",
+   "authors": [
+    "Matteo Gallet",
+    "Georg Nawratil",
+    "Josef Schicho"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SCOPE for Hexapod Gait Generation",
+   "url": "https://arxiv.org/abs/2507.13539",
+   "summary": "Evolutionary methods have previously been shown to be an effective learning method for walking gaits on hexapod robots. However, the ability of these algorithms to evolve an effective policy rapidly degrades as the input space becomes more complex. This degradation is due to the exponential growth of the solution space, resulting from an increasing parameter count to handle a more complex input. In order to address this challenge, we introduce Sparse Cosine Optimized Policy Evolution (SCOPE). SCOPE utilizes the Discrete Cosine Transform (DCT) to learn directly from the feature coefficients of an input matrix. By truncating the coefficient matrix returned by the DCT, we can reduce the…",
+   "published": "2025-07-17",
+   "authors": [
+    "Jim O'Connor",
+    "Jay B. Nash",
+    "Derin Gezgin",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hexapods with a small linear span",
+   "url": "https://arxiv.org/abs/2012.05120",
+   "summary": "The understanding of mobile hexapods, i.e., parallel manipulators with six legs, is one of the driving questions in theoretical kinematics. We aim at contributing to this understanding by employing techniques from algebraic geometry. The set of configurations of a mobile hexapod with one degree of freedom has the structure of a projective curve, which hence has a degree and an embedding dimension. Our main result is a classification of configuration curves of hexapods that satisfy some restrictions on their embedding dimension.",
+   "published": "2020-12-09",
+   "authors": [
+    "Hans-Christian Graf von Bothmer",
+    "Matteo Gallet",
+    "Josef Schicho"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hexapod (robotics)",
+   "url": "https://en.wikipedia.org/wiki/Hexapod_(robotics)"
+  },
+  {
+   "title": "Wikimedia Commons: Beetle_robot.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Beetle_robot.jpg"
+  },
+  {
+   "title": "Bond theory for pentapods and hexapods",
+   "url": "https://arxiv.org/abs/1404.2149"
+  },
+  {
+   "title": "SCOPE for Hexapod Gait Generation",
+   "url": "https://arxiv.org/abs/2507.13539"
+  },
+  {
+   "title": "Hexapods with a small linear span",
+   "url": "https://arxiv.org/abs/2012.05120"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hexapod (robotics)\" (revision 1380001393), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hexapod_(robotics)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

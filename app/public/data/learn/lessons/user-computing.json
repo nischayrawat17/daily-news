@@ -1,0 +1,105 @@
+{
+ "id": "user-computing",
+ "title": "User (computing)",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-19T23:47:01+00:00",
+ "tldr": "A user is a person who uses a computer or network service. A user typically has a user account and is recognized by the system through a username.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some software products provide services to other systems and have no direct end users.\n\n### End user\n\nEnd users are the ultimate human users (also referred to as operators) of a software product. The end user stands in contrast to users who support or maintain the product such as sysops, database administrators and computer technicians. The term is used to abstract and distinguish those who only use the software from the developers of the system, who enhance the software for end users. In user-centered design, it also distinguishes the software operator from the client who pays for its development and other stakeholders who may not directly use the software, but help establish its requirements. This abstraction is primarily useful in designing the user interface, and refers to a relevant subset of characteristics that most expected users would have in common.\n\n### User account\n\nA user's account allows a user to authenticate to a system and potentially to receive authorization to access resources provided by or connected to that system; however, authentication does not imply authorization. To log into an account, a user is typically required to authenticate oneself with a password or other credentials for the purposes of accounting, security, logging, and resource management.\n\nOnce the user has logged on, the operating system will often use an identifier such as an integer to refer to them, rather than their username, through a process known as identity correlation. In Unix systems, the username is correlated with a user identifier or *user ID*.\n\n### Terminology\n\nSome usability professionals have expressed their dislike of the term \"user\" and have proposed changing it. Don Norman stated that \"One of the horrible words we use is 'users'. I am on a crusade to get rid of the word 'users'. I would prefer to call them 'people'.\"\n\nThe term \"user\" may imply lack of the technical expertise required to fully understand how computer systems and software products work. Power users use advanced features of programs, though they are not necessarily capable of computer programming and system administration.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Database",
+  "Computer programming",
+  "Computer program"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is User?",
+   "back": "A user is a person who uses a computer or network service. A user typically has a user account and is recognized by the system through a username."
+  }
+ ],
+ "figure": {
+  "file": "System-users-3.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:System-users-3.svg",
+  "description": "An people icon derived from the Tango! set.",
+  "author": "The people from the Tango! project, modifications by User: Perhelion.",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Intelligent User Interfaces - A Tutorial",
+   "url": "https://arxiv.org/abs/1702.05250",
+   "summary": "IUIs aim to incorporate intelligent automated capabilities in human computer interaction, where the net impact is a human-computer interaction that improves performance or usability in critical ways. It also involves designing and implementing an artificial intelligence (AI) component that effectively leverages human skills and capabilities, so that human performance with an application excels. IUIs embody capabilities that have traditionally been associated more strongly with humans than with computers: how to perceive, interpret, learn, use language, reason, plan, and decide.",
+   "published": "2017-02-17",
+   "authors": [
+    "Daniel Sonntag"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of User Expectations and Tool Limitations in Collaborative Scientific Authoring and Reviewing",
+   "url": "https://arxiv.org/abs/1804.07708",
+   "summary": "Collaborative scientific authoring is increasingly being supported by software tools. Traditionally, desktop-based authoring tools had the most advanced editing features, allowed for more formatting options, and included more import/export filters. Web-based tools have excelled in their collaboration support. Recently, developers on both sides have been trying to close this gap by extending desktop-based tools to better support collaboration and by making web-based tools richer in functionality. To verify to what extent these developments actually meet the needs of researchers, we gathered precise requirements towards better tool support for scientific authoring and reviewing workflows by…",
+   "published": "2018-04-20",
+   "authors": [
+    "Afshin Sadeghi",
+    "Mahdi Jaberzadeh Ansari",
+    "Johannes Wilm",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "On the Emotion of Users in App Reviews",
+   "url": "https://arxiv.org/abs/1703.02256",
+   "summary": "App store analysis has become an important discipline in recent software engineering research. It empirically studies apps using information mined from their distribution platforms. Information provided by users, such as app reviews, are of high interest to developers. Commercial providers such as App Annie analyzing this information became an important source for companies developing and marketing mobile apps. In this paper, we perform an exploratory study, which analyzes over seven million reviews from the Apple AppStore regarding their emotional sentiment. Since recent research in this field used sentiments to detail and refine their results, we aim to gain deeper insights into the…",
+   "published": "2017-03-07",
+   "authors": [
+    "Daniel Martens",
+    "Timo Johann"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: User (computing)",
+   "url": "https://en.wikipedia.org/wiki/User_(computing)"
+  },
+  {
+   "title": "Wikimedia Commons: System-users-3.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:System-users-3.svg"
+  },
+  {
+   "title": "Intelligent User Interfaces - A Tutorial",
+   "url": "https://arxiv.org/abs/1702.05250"
+  },
+  {
+   "title": "A Survey of User Expectations and Tool Limitations in Collaborative Scientific Authoring and Reviewing",
+   "url": "https://arxiv.org/abs/1804.07708"
+  },
+  {
+   "title": "On the Emotion of Users in App Reviews",
+   "url": "https://arxiv.org/abs/1703.02256"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"User (computing)\" (revision 1391767446), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/User_(computing)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

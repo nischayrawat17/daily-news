@@ -1,0 +1,92 @@
+{
+ "id": "one-shot-learning-computer-vision",
+ "title": "One-shot learning (computer vision)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T23:46:16+00:00",
+ "tldr": "One-shot learning is a problem setup in machine learning which leverages a singular example to assist with classification, originating in the field of computer vision to assist with object categorization. Whereas most machine learning classification methods require training on hundreds or thousands of examples, one-shot learning aims to classify objects from one example.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Few-shot learning is used for similar methods which utilize more than one example to assist with classification.\n\n### Motivation\n\nThe ability to learn object categories from few examples, and at a rapid pace, has been demonstrated in humans. It is estimated that a child learns almost all of the 10 ~ 30 thousand object categories in the world by age six. This is due not only to the human mind's computational power, but also to its ability to synthesize and learn new object categories from existing information about different, previously learned categories. Given two examples from two object categories: one, an unknown object composed of familiar shapes, the second, an unknown, amorphous shape; it is much easier for humans to recognize the former than the latter, suggesting that humans make use of previously learned categories when learning new ones.\n\n### Theory\n\nThe Bayesian one-shot learning algorithm represents the foreground and background of images as parametrized by a mixture of constellation models. During the learning phase, the parameters of these models are learned using a conjugate density parameter posterior and variational Bayesian expectation–maximization (VBEM). In this stage the previously learned object categories inform the choice of model parameters via transfer by contextual information. For object recognition on new images, the posterior obtained during the learning phase is used in a Bayesian decision framework to estimate the ratio of *p(object | test, train)* to *p(background clutter | test, train)* where *p* is the probability of the outcome.\n\nBayesian framework.\n\n### Implementation\n\nFeature detection and representation. To detect features in an image so that it can be represented by a constellation model, the Kadir–Brady saliency detector is used on grey-scale images, finding salient regions of the image. These regions are then clustered, yielding a number of features (the clusters) and the shape parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>, composed of the cluster centers. The Kadir–Brady detector was chosen because it produces fewer, more salient regions, as opposed to feature detectors like multiscale Harris, which produces numerous, less significant regions.\n\nThe regions are then taken from the image and rescaled to a small patch of 11 × 11 pixels, allowing each patch to be represented in 121-dimensional space.",
+ "history": "As with most classification schemes, one-shot learning involves three main challenges:\n\n- Representation: How should objects and categories be described?\n- Learning: How can such descriptions be created?\n- Recognition: How can a known object be filtered from enveloping clutter, irrespective of occlusion, viewpoint, and lighting?\n\nOne-shot learning differs from single object recognition and standard category recognition algorithms in its emphasis on knowledge transfer, which makes use of previously learned categories.\n\n- Model parameters: Reuses model parameters, based on the similarity between old and new categories. Categories are first learned on numerous training examples, then new categories are learned using transformations of model parameters from those initial categories or selecting relevant parameters for a classifier.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Few-shot learning",
+  "Machine learning",
+  "Zero-shot learning",
+  "Computer vision",
+  "Expectation–maximization algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is One-shot learning?",
+   "back": "One-shot learning is a problem setup in machine learning which leverages a singular example to assist with classification, originating in the field of computer vision to assist with object categorization. Whereas most machine learning classification methods require training on hundreds or thousands of examples, one-shot learning aims to classify objects from one example."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Generative One-Shot Learning (GOL): A Semi-Parametric Approach to One-Shot Learning in Autonomous Vision",
+   "url": "https://arxiv.org/abs/1812.07567",
+   "summary": "Highly Autonomous Driving (HAD) systems rely on deep neural networks for the visual perception of the driving environment. Such networks are trained on large manually annotated databases. In this work, a semi-parametric approach to one-shot learning is proposed, with the aim of bypassing the manual annotation step required for training perceptions systems used in autonomous driving. The proposed generative framework, coined Generative One-Shot Learning (GOL), takes as input single one-shot objects, or generic patterns, and a small set of so-called regularization samples used to drive the generative process. New synthetic data is generated as Pareto optimal solutions from one-shot objects…",
+   "published": "2018-12-19",
+   "authors": [
+    "Sorin Grigorescu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Active One-shot Learning",
+   "url": "https://arxiv.org/abs/1702.06559",
+   "summary": "Recent advances in one-shot learning have produced models that can learn from a handful of labeled examples, for passive classification and regression tasks. This paper combines reinforcement learning with one-shot learning, allowing the model to decide, during classification, which examples are worth labeling. We introduce a classification task in which a stream of images are presented and, on each time step, a decision must be made to either predict a label or pay to receive the correct label. We present a recurrent neural network based action-value function, and demonstrate its ability to learn how and when to request labels. Through the choice of reward function, the model can achieve a…",
+   "published": "2017-02-21",
+   "authors": [
+    "Mark Woodward",
+    "Chelsea Finn"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "One-Shot Learning on Attributed Sequences",
+   "url": "https://arxiv.org/abs/2201.09202",
+   "summary": "One-shot learning has become an important research topic in the last decade with many real-world applications. The goal of one-shot learning is to classify unlabeled instances when there is only one labeled example per class. Conventional problem setting of one-shot learning mainly focuses on the data that is already in feature space (such as images). However, the data instances in real-world applications are often more complex and feature vectors may not be available. In this paper, we study the problem of one-shot learning on attributed sequences, where each instance is composed of a set of attributes (e.g., user profile) and a sequence of categorical items (e.g., clickstream). This…",
+   "published": "2022-01-23",
+   "authors": [
+    "Zhongfang Zhuang",
+    "Xiangnan Kong",
+    "Elke Rundensteiner",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: One-shot learning (computer vision)",
+   "url": "https://en.wikipedia.org/wiki/One-shot_learning_(computer_vision)"
+  },
+  {
+   "title": "Generative One-Shot Learning (GOL): A Semi-Parametric Approach to One-Shot Learning in Autonomous Vision",
+   "url": "https://arxiv.org/abs/1812.07567"
+  },
+  {
+   "title": "Active One-shot Learning",
+   "url": "https://arxiv.org/abs/1702.06559"
+  },
+  {
+   "title": "One-Shot Learning on Attributed Sequences",
+   "url": "https://arxiv.org/abs/2201.09202"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"One-shot learning (computer vision)\" (revision 1389257468), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/One-shot_learning_(computer_vision)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

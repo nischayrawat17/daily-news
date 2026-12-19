@@ -1,0 +1,92 @@
+{
+ "id": "quantum-algorithm",
+ "title": "Quantum algorithm",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T23:46:20+00:00",
+ "tldr": "In quantum computing, a quantum algorithm is an algorithm that runs on a realistic model of quantum computation; the most commonly used one is the quantum circuit model of computation. A classical (or non-quantum) algorithm is a finite sequence of instructions, or a step-by-step procedure for solving a problem, where each step or instruction can be performed on a classical computer.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Similarly, a quantum algorithm is a step-by-step procedure, where each of the steps can be performed on a quantum computer. Although all classical algorithms can also be performed on a quantum computer, the term *quantum algorithm* is generally reserved for algorithms that seem inherently quantum, or use some essential feature of quantum computation such as quantum superposition or quantum entanglement. Problems that are undecidable using classical computers remain undecidable using quantum computers. What makes quantum algorithms interesting is that they might be able to solve some problems faster than classical algorithms because the quantum superposition and quantum entanglement that quantum algorithms exploit generally cannot be efficiently simulated on classical computers (see quantum supremacy).\n\n### Overview\n\nQuantum algorithms are usually described, in the commonly used circuit model of quantum computation, by a quantum circuit that acts on some input qubits and terminates with a measurement. A quantum circuit consists of simple quantum gates, each of which acts on some finite number of qubits. Quantum algorithms may also be stated in other models of quantum computation, such as the Hamiltonian oracle model.\n\nQuantum algorithms can be categorized by the main techniques involved in the algorithm. Some commonly used techniques/ideas in quantum algorithms include phase kick-back, phase estimation, the quantum Fourier transform, quantum walks, amplitude amplification and topological quantum field theory.\n\n### Algorithms based on the quantum Fourier transform\n\nThe quantum Fourier transform is the quantum analogue of the discrete Fourier transform, and is used in several quantum algorithms. The Hadamard transform is also an example of a quantum Fourier transform over an n-dimensional vector space over the field F2. The quantum Fourier transform can be efficiently implemented on a quantum computer using only a polynomial number of quantum gates.\n\nDeutsch–Jozsa algorithm. The Deutsch–Jozsa algorithm solves a black-box problem that requires exponentially many queries to the black box for any deterministic classical computer, but can be done with a single query by a quantum computer.\n\n### Algorithms based on amplitude amplification\n\nAmplitude amplification is a technique that allows the amplification of a chosen subspace of a quantum state. Applications of amplitude amplification usually lead to quadratic speedups over the corresponding classical algorithms. It can be considered as a generalization of Grover's algorithm.\n\nGrover's algorithm. Grover's algorithm searches an unstructured database (or an unordered list) with N entries for a marked entry, using only <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mrow><msqrt><mi>N</mi></msqrt></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> queries instead of the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>N</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> queries required classically. Classically, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>N</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> queries are required even allowing bounded-error probabilistic algorithms.\n\nTheorists have considered a hypothetical generalization of a standard quantum computer that could access the histories of the hidden variables in Bohmian mechanics.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "BHT algorithm",
+  "Bernstein–Vazirani algorithm",
+  "Deutsch–Jozsa algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum algorithm?",
+   "back": "In quantum computing, a quantum algorithm is an algorithm that runs on a realistic model of quantum computation; the most commonly used one is the quantum circuit model of computation. A classical (or non-quantum) algorithm is a finite sequence of instructions, or a step-by-step procedure for solving a problem, where each step or instruction can be performed on a classical computer."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to Coding Quantum Algorithms: A Tutorial Series Using Pyquil",
+   "url": "https://arxiv.org/abs/1903.05195",
+   "summary": "As the field of Quantum Computing continues to grow, so too has the general public's interest in testing some of the publicly available quantum computers. However, many might find learning all of the supplementary information that goes into quantum algorithms to be a daunting task, and become discouraged. This tutorial is a series of lessons, aimed to teach the basics of quantum algorithms to those who may have little to no background in quantum physics and/or minimal knowledge of coding in python. Each lesson covers select physics/coding topics needed for writing quantum algorithms, eventually building up a toolset for tackling more and more challenging quantum algorithms. This tutorial…",
+   "published": "2019-03-07",
+   "authors": [
+    "Daniel Koch",
+    "Laura Wessing",
+    "Paul M. Alsing"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Coding Quantum Algorithms: A Tutorial Series Using Qiskit",
+   "url": "https://arxiv.org/abs/1903.04359",
+   "summary": "As the field of Quantum Computing continues to grow, so too has the general public's interest in testing some of the publicly available quantum computers. However, many might find learning all of the supplementary information that goes into quantum algorithms to be a daunting task, and become discouraged. This tutorial is a series of lessons, aimed to teach the basics of quantum algorithms to those who may have little to no background in quantum physics and/or minimal knowledge of coding in python. Each lesson covers select physics/coding topics needed for writing quantum algorithms, eventually building up a toolset for tackling more and more challenging quantum algorithms. This tutorial…",
+   "published": "2019-03-07",
+   "authors": [
+    "Daniel Koch",
+    "Laura Wessing",
+    "Paul M. Alsing"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Quantum Algorithms",
+   "url": "https://arxiv.org/abs/quant-ph/0005003v2",
+   "summary": "These notes discuss the quantum algorithms we know of that can solve problems significantly faster than the corresponding classical algorithms. So far, we have only discovered a few techniques which can produce speed up versus classical algorithms. It is not clear yet whether the reason for this is that we do not have enough intuition to discover more techniques, or that there are only a few problems for which quantum computers can significantly speed up the solution.",
+   "published": "2000-04-29",
+   "authors": [
+    "Peter W. Shor"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum algorithm",
+   "url": "https://en.wikipedia.org/wiki/Quantum_algorithm"
+  },
+  {
+   "title": "Introduction to Coding Quantum Algorithms: A Tutorial Series Using Pyquil",
+   "url": "https://arxiv.org/abs/1903.05195"
+  },
+  {
+   "title": "Introduction to Coding Quantum Algorithms: A Tutorial Series Using Qiskit",
+   "url": "https://arxiv.org/abs/1903.04359"
+  },
+  {
+   "title": "Introduction to Quantum Algorithms",
+   "url": "https://arxiv.org/abs/quant-ph/0005003v2"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum algorithm\" (revision 1389700641), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

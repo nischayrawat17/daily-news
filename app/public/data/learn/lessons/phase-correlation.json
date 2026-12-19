@@ -1,0 +1,91 @@
+{
+ "id": "phase-correlation",
+ "title": "Phase correlation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T23:47:12+00:00",
+ "tldr": "Phase correlation is an approach to estimate the relative translative offset between two similar images (digital image correlation) or other data sets. It is commonly used in image registration and relies on a frequency-domain representation of the data, usually calculated by fast Fourier transforms.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term is applied particularly to a subset of cross-correlation techniques that isolate the phase information from the Fourier-space representation of the cross-correlogram.\n\n### Method\n\nGiven two input images <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mi>g</mi><mrow><mi>a</mi></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mi>g</mi><mrow><mi>b</mi></mrow></msub></mstyle></mrow></math>:\n\nApply a window function (e.g., a Hamming window) on both images to reduce edge effects (this may be optional depending on the image characteristics). Then, calculate the discrete 2D Fourier transform of both images.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mi>ℱ</mi></mrow><mo stretchy=\"false\">{</mo><msub><mi>g</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">}</mo><mo>,</mo><mspace width=\"0.278em\"></mspace><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>b</mi></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mi>ℱ</mi></mrow><mo stretchy=\"false\">{</mo><msub><mi>g</mi><mrow><mi>b</mi></mrow></msub><mo stretchy=\"false\">}</mo></mstyle></mrow></math>\n\nCalculate the cross-power spectrum by taking the complex conjugate of the second result, multiplying the Fourier transforms together elementwise, and normalizing this product elementwise.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mi>R</mi><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">∘</mo><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>b</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup></mrow></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">∘</mo><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>b</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nWhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">∘</mo></mstyle></mrow></math> is the Hadamard product (entry-wise product) and the absolute values are taken entry-wise as well. Written out entry-wise for element index <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>j</mi><mo>,</mo><mi>k</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mi>R</mi><mrow><mrow><mi>j</mi><mi>k</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mi>G</mi><mrow><mrow><mi>a</mi><mo>,</mo><mi>j</mi><mi>k</mi></mrow></mrow></msub><mo stretchy=\"false\">⋅</mo><msubsup><mi>G</mi><mrow><mrow><mi>b</mi><mo>,</mo><mi>j</mi><mi>k</mi></mrow></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup></mrow></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><msub><mi>G</mi><mrow><mrow><mi>a</mi><mo>,</mo><mi>j</mi><mi>k</mi></mrow></mrow></msub><mo stretchy=\"false\">⋅</mo><msubsup><mi>G</mi><mrow><mrow><mi>b</mi><mo>,</mo><mi>j</mi><mi>k</mi></mrow></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nObtain the normalized cross-correlation by applying the inverse Fourier transform.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mi>r</mi><mo stretchy=\"false\">=</mo><msup><mrow><mi>ℱ</mi></mrow><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">{</mo><mi>R</mi><mo stretchy=\"false\">}</mo></mstyle></mrow></math>\n\nDetermine the location of the peak in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mi>r</mi></mstyle></mrow></math>.\n\n### Rationale\n\nThe method is based on the Fourier shift theorem.\n\nLet the two images <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mi>g</mi><mrow><mi>a</mi></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mi>g</mi><mrow><mi>b</mi></mrow></msub></mstyle></mrow></math> be circularly-shifted versions of each other:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mi>g</mi><mrow><mi>b</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><mrow><mrow><mover><mrow><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">=</mo></mrow><mrow><mrow><mrow><mi mathvariant=\"normal\">d</mi><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">f</mi></mrow></mrow></mrow></mover></mrow></mrow><mtext> </mtext><msub><mi>g</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">Δ</mi><mi>x</mi><mo stretchy=\"false\">)</mo><mrow><mo lspace=\"0.278em\" rspace=\"0.278em\">mod</mo><mrow><mi>M</mi></mrow><mrow><mspace width=\"0.167em\"></mspace></mrow></mrow><mo>,</mo><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">Δ</mi><mi>y</mi><mo stretchy=\"false\">)</mo><mrow><mo lspace=\"0.278em\" rspace=\"0.278em\">mod</mo><mrow><mi>N</mi></mrow><mrow><mspace width=\"0.167em\"></mspace></mrow></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\n(where the images are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mi>M</mi><mo stretchy=\"false\">×</mo><mi>N</mi></mstyle></mrow></math> in size).\n\nThen, the discrete Fourier transforms of the images will be shifted relatively in phase:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>b</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy=\"false\">)</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>2</mn><mi>π</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mrow><mfrac><mrow><mrow><mi>u</mi><mi mathvariant=\"normal\">Δ</mi><mi>x</mi></mrow></mrow><mrow><mi>M</mi></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mrow><mi>v</mi><mi mathvariant=\"normal\">Δ</mi><mi>y</mi></mrow></mrow><mrow><mi>N</mi></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mstyle></mrow></math>\n\nOne can then calculate the normalized cross-power spectrum to factor out the phase difference:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mi>R</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo>,</mo><mi>v</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>b</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup></mrow></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>b</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mn>2</mn><mi>π</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mrow><mfrac><mrow><mrow><mi>u</mi><mi mathvariant=\"normal\">Δ</mi><mi>x</mi></mrow></mrow><mrow><mi>M</mi></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mrow><mi>v</mi><mi mathvariant=\"normal\">Δ</mi><mi>y</mi></mrow></mrow><mrow><mi>N</mi></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mrow></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mn>2</mn><mi>π</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mrow><mfrac><mrow><mrow><mi>u</mi><mi mathvariant=\"normal\">Δ</mi><mi>x</mi></mrow></mrow><mrow><mi>M</mi></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mrow><mi>v</mi><mi mathvariant=\"normal\">Δ</mi><mi>y</mi></mrow></mrow><mrow><mi>N</mi></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mn>2</mn><mi>π</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mrow><mfrac><mrow><mrow><mi>u</mi><mi mathvariant=\"normal\">Δ</mi><mi>x</mi></mrow></mrow><mrow><mi>M</mi></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mrow><mi>v</mi><mi mathvariant=\"normal\">Δ</mi><mi>y</mi></mrow></mrow><mrow><mi>N</mi></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mrow></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mn>2</mn><mi>π</mi><mi>i</mi><mo stretchy=\"false\">(</mo><mrow><mfrac><mrow><mrow><mi>u</mi><mi mathvariant=\"normal\">Δ</mi><mi>x</mi></mrow></mrow><mrow><mi>M</mi></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mrow><mi>v</mi><mi mathvariant=\"normal\">Δ</mi><mi>y</mi></mrow></mrow><mrow><mi>N</mi></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mtd></mtr></mtable></mstyle></mrow></math>\n\nsince the magnitude of an imaginary exponential always is one, and the phase of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><msub><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow></msub><msubsup><mrow><mi>𝐆</mi></mrow><mrow><mi>a</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup></mstyle></mrow></math> always is zero.\n\nThe inverse Fourier transform of a complex exponential is a Dirac delta function, i.e.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The following image demonstrates the usage of phase correlation to determine relative translative movement between two images corrupted by independent Gaussian noise. The image was translated by (20,23) pixels. Accordingly, one can clearly see a peak in the phase-correlation representation at approximately (20,23).",
+ "connections": [
+  "Image registration",
+  "Cross-correlation",
+  "Periodic function",
+  "Fast Fourier transform"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Phase correlation?",
+   "back": "Phase correlation is an approach to estimate the relative translative offset between two similar images (digital image correlation) or other data sets. It is commonly used in image registration and relies on a frequency-domain representation of the data, usually calculated by fast Fourier transforms."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Neural Phase Correlation",
+   "url": "https://arxiv.org/abs/2606.18496",
+   "summary": "Correspondence is fundamentally relational: it seeks the unknown transformation between two observations of a common scene, not the content of either. Yet the dominant learning-based methods do not represent the transformation as a first-class object in the architecture. They encode each image independently and let a learned similarity function or a deep decoder discover the mapping implicitly. Phase correlation is the canonical exception, measuring the inter-image relationship directly in the Fourier domain, but the rigidity of its fixed basis confines it to global translation. We introduce a learned generalization of phase correlation that lifts this restriction by learning the basis on…",
+   "published": "2026-06-16",
+   "authors": [
+    "Cole Reynolds"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Unsupervised Image Decomposition with Phase-Correlation Networks",
+   "url": "https://arxiv.org/abs/2110.03473",
+   "summary": "The ability to decompose scenes into their object components is a desired property for autonomous agents, allowing them to reason and act in their surroundings. Recently, different methods have been proposed to learn object-centric representations from data in an unsupervised manner. These methods often rely on latent representations learned by deep neural networks, hence requiring high computational costs and large amounts of curated data. Such models are also difficult to interpret. To address these challenges, we propose the Phase-Correlation Decomposition Network (PCDNet), a novel model that decomposes a scene into its object components, which are represented as transformed versions of…",
+   "published": "2021-10-07",
+   "authors": [
+    "Angel Villar-Corrales",
+    "Sven Behnke"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "VideoPCDNet: Video Parsing and Prediction with Phase Correlation Networks",
+   "url": "https://arxiv.org/abs/2506.19621",
+   "summary": "Understanding and predicting video content is essential for planning and reasoning in dynamic environments. Despite advancements, unsupervised learning of object representations and dynamics remains challenging. We present VideoPCDNet, an unsupervised framework for object-centric video decomposition and prediction. Our model uses frequency-domain phase correlation techniques to recursively parse videos into object components, which are represented as transformed versions of learned object prototypes, enabling accurate and interpretable tracking. By explicitly modeling object motion through a combination of frequency domain operations and lightweight learned modules, VideoPCDNet enables…",
+   "published": "2025-06-24",
+   "authors": [
+    "Noel José Rodrigues Vicente",
+    "Enrique Lehner",
+    "Angel Villar-Corrales",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Phase correlation",
+   "url": "https://en.wikipedia.org/wiki/Phase_correlation"
+  },
+  {
+   "title": "Neural Phase Correlation",
+   "url": "https://arxiv.org/abs/2606.18496"
+  },
+  {
+   "title": "Unsupervised Image Decomposition with Phase-Correlation Networks",
+   "url": "https://arxiv.org/abs/2110.03473"
+  },
+  {
+   "title": "VideoPCDNet: Video Parsing and Prediction with Phase Correlation Networks",
+   "url": "https://arxiv.org/abs/2506.19621"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Phase correlation\" (revision 1375068676), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Phase_correlation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

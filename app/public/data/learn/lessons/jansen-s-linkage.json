@@ -1,0 +1,84 @@
+{
+ "id": "jansen-s-linkage",
+ "title": "Jansen's linkage",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T23:47:23+00:00",
+ "tldr": "Jansen's linkage is a planar leg mechanism designed by the kinetic sculptor Theo Jansen to generate a smooth walking motion. Jansen has used his mechanism in a variety of kinetic sculptures which are known as *Strandbeesten* (Dutch for \"beach beasts\").",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Jansen's linkage bears artistic as well as mechanical merit for its simulation of organic walking motion using a simple rotary input. These leg mechanisms have applications in mobile robotics and in gait analysis. The central 'crank' link moves in circles as it is actuated by a rotary actuator such as an electric motor. All other links and pin joints are unactuated and move because of the motion imparted by the crank. Their positions and orientations are uniquely defined by specifying the crank angle; hence the mechanism has only one degree of freedom (1-DoF). The kinematics and dynamics of the Jansen mechanism have been exhaustively modeled using circle intersection method and bond graphs (Newton–Euler mechanics). These models can be used to rate the actuator torque and in design of the hardware and controller for such a system.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Degrees of freedom (mechanics)",
+  "Klann linkage"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Jansen's linkage?",
+   "back": "Jansen's linkage is a planar leg mechanism designed by the kinetic sculptor Theo Jansen to generate a smooth walking motion. Jansen has used his mechanism in a variety of kinetic sculptures which are known as *Strandbeesten* (Dutch for \"beach beasts\")."
+  }
+ ],
+ "figure": {
+  "file": "Jansen's_Linkage.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Jansen%27s_Linkage.svg/960px-Jansen%27s_Linkage.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Jansen%27s_Linkage.svg",
+  "description": "Jansen's linkage, showing two positions and relative (dimensionless) proportions. There are two nodal points, denoted by black circles. The input crank is denoted by the blue circle of radius = 15.0.",
+  "author": "Mliu92",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Durability-Aware Multi-Objective Optimization of the Jansen Linkage: Trading Gait Quality Against Joint Wear",
+   "url": "https://arxiv.org/abs/2606.22129",
+   "summary": "The Jansen linkage is a single-degree-of-freedom planar leg mechanism whose eleven \"holy numbers\" were evolved by Theo Jansen to optimize the foot-path gait alone, with no regard for the wear of its revolute joints. This paper introduces a durability objective into the design of the Jansen leg. A parametric forward-kinematic model (two-circle-intersection solver), an inverse-dynamic model (constraint-Jacobian / Lagrange-multiplier formulation of a seven-body, ten-joint system, independently cross-verified by a reduced-DOF energy method), and an Archard wear model are coupled to evaluate, for any set of link lengths, both gait quality and the per-cycle sliding wear at every pin. Because the…",
+   "published": "2026-06-20",
+   "authors": [
+    "Jichao Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Wear-Clearance-Impact Coupling in the Jansen Linkage: A Gait-Durability-Optimized Design Slows Joint Loosening",
+   "url": "https://arxiv.org/abs/2606.25208",
+   "summary": "A companion study introduced joint durability into the dimensional design of the Theo Jansen walking linkage and found its classical \"holy numbers\" Pareto-dominated, but it modelled the revolute joints as ideal, clearance-free pins, so its wear figures were relative rankings, not a prediction of in-service degradation. Here we relax that idealization. We build a forward-dynamic model of the Jansen leg in which a revolute joint becomes a clearance joint with a continuous normal contact law (Lankarani-Flores, hysteresis-damped) and Ambrosio friction, integrated as a constraint-stabilized differential-algebraic system, and couple it to the Archard law in a wear->clearance->impact feedback…",
+   "published": "2026-06-23",
+   "authors": [
+    "Jichao Wang"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Jansen's linkage",
+   "url": "https://en.wikipedia.org/wiki/Jansen%27s_linkage"
+  },
+  {
+   "title": "Wikimedia Commons: Jansen's_Linkage.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jansen%27s_Linkage.svg"
+  },
+  {
+   "title": "Durability-Aware Multi-Objective Optimization of the Jansen Linkage: Trading Gait Quality Against Joint Wear",
+   "url": "https://arxiv.org/abs/2606.22129"
+  },
+  {
+   "title": "Wear-Clearance-Impact Coupling in the Jansen Linkage: A Gait-Durability-Optimized Design Slows Joint Loosening",
+   "url": "https://arxiv.org/abs/2606.25208"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Jansen's linkage\" (revision 1391015061), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Jansen%27s_linkage",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
