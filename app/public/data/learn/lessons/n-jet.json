@@ -1,0 +1,78 @@
+{
+ "id": "n-jet",
+ "title": "N-jet",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T19:11:53+00:00",
+ "tldr": "An ***N*-jet is the set of (partial) derivatives of a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> up to order *N*. Specifically, in the area of computer vision, the *N*-jet is usually computed from a scale space representation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> of the input image <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, and the partial derivatives of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> are used as a basis for expressing various types of visual modules.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, algorithms for tasks such as feature detection, feature classification, stereo matching, tracking and object recognition can be expressed in terms of *N*-jets computed at one or several scales in scale space.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Scale space",
+  "Computer science"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is N-jet?",
+   "back": "An ***N*-jet is the set of (partial) derivatives of a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> up to order *N*. Specifically, in the area of computer vision, the *N*-jet is usually computed from a scale space representation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> of the input image <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, and the partial derivatives of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> are used as a basis for expressing various types of visual modules."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Resolution learning in deep convolutional networks using scale-space theory",
+   "url": "https://arxiv.org/abs/2106.03412",
+   "summary": "Resolution in deep convolutional neural networks (CNNs) is typically bounded by the receptive field size through filter sizes, and subsampling layers or strided convolutions on feature maps. The optimal resolution may vary significantly depending on the dataset. Modern CNNs hard-code their resolution hyper-parameters in the network architecture which makes tuning such hyper-parameters cumbersome. We propose to do away with hard-coded resolution hyper-parameters and aim to learn the appropriate resolution from data. We use scale-space theory to obtain a self-similar parametrization of filters and make use of the N-Jet: a truncated Taylor series to approximate a filter by a learned…",
+   "published": "2021-06-07",
+   "authors": [
+    "Silvia L. Pintea",
+    "Nergis Tomen",
+    "Stanley F. Goes",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Two-Stage Combined Classifier in Scale Space Texture Classification",
+   "url": "https://arxiv.org/abs/1207.4089",
+   "summary": "Textures often show multiscale properties and hence multiscale techniques are considered useful for texture analysis. Scale-space theory as a biologically motivated approach may be used to construct multiscale textures. In this paper various ways are studied to combine features on different scales for texture classification of small image patches. We use the N-jet of derivatives up to the second order at different scales to generate distinct pattern representations (DPR) of feature subsets. Each feature subset in the DPR is given to a base classifier (BC) of a two-stage combined classifier. The decisions made by these BCs are combined in two stages over scales and derivatives. Various…",
+   "published": "2012-07-17",
+   "authors": [
+    "Mehrdad J. Gangeh",
+    "Robert P. W. Duin",
+    "Bart M. ter Haar Romeny",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: N-jet",
+   "url": "https://en.wikipedia.org/wiki/N-jet"
+  },
+  {
+   "title": "Resolution learning in deep convolutional networks using scale-space theory",
+   "url": "https://arxiv.org/abs/2106.03412"
+  },
+  {
+   "title": "A Two-Stage Combined Classifier in Scale Space Texture Classification",
+   "url": "https://arxiv.org/abs/1207.4089"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"N-jet\" (revision 1300854889), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/N-jet",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

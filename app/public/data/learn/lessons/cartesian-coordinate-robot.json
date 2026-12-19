@@ -1,0 +1,56 @@
+{
+ "id": "cartesian-coordinate-robot",
+ "title": "Cartesian coordinate robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T19:11:45+00:00",
+ "tldr": "A Cartesian coordinate robot (also called linear robot) is an industrial robot whose three principal axes of control are linear (i.e. they move in a straight line rather than rotate) and are at right angles to each other. The three sliding joints correspond to moving the wrist up-down, in-out, back-forth.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Among other advantages, this mechanical arrangement simplifies the robot control arm solution. It has high reliability and precision when operating in three-dimensional space. As a robot coordinate system, it is also effective for horizontal travel and for stacking bins.\n\n### Configurations\n\nRobots have mechanisms consisting of rigid links connected together by joints with either linear (prismatic *P*) or rotary (revolute *R*) motion, or combinations of the two.  Active prismatic *P* and active revolute *R* joints are driven by motors under programmable control to manipulate objects to perform complex automated tasks. The linear motion of active prismatic *P* joints may be driven by rotary motors through gears or pulleys. Cartesian coordinate robots are controlled by mutually perpendicular active prismatic *P* joints that are aligned with the *X, Y, Z* axes of a Cartesian coordinate system.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Popular applications for Cartesian coordinate robots are computer numerical control machines (CNC machine) and 3D printing. The simplest application is used in milling machines and plotters where a tool such as a router or pen translates across an *X-Y* plane and is raised and lowered onto a surface to create a precise design.\n\nPick and place machines are another application for Cartesian coordinate robots.  For example, overhead gantry Cartesian robots are applied for continuous parts loading and unloading on CNC lathes production lines, performing 3-axis *(X, Y, Z)* pick and place operations of heavy loads with high speed performance and high positioning accuracy.  In general, overhead gantry Cartesian robots are suitable for many automation systems.",
+ "connections": [
+  "Robot",
+  "Industrial robot",
+  "Robot control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cartesian coordinate robot?",
+   "back": "A Cartesian coordinate robot (also called linear robot) is an industrial robot whose three principal axes of control are linear (i.e. they move in a straight line rather than rotate) and are at right angles to each other. The three sliding joints correspond to moving the wrist up-down, in-out, back-forth."
+  }
+ ],
+ "figure": {
+  "file": "Descartes_configuration.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Descartes_configuration.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Descartes_configuration.png",
+  "description": "Kinematic diagram of Descartes robot",
+  "author": "Nikola Smolenski",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Cartesian coordinate robot",
+   "url": "https://en.wikipedia.org/wiki/Cartesian_coordinate_robot"
+  },
+  {
+   "title": "Wikimedia Commons: Descartes_configuration.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Descartes_configuration.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cartesian coordinate robot\" (revision 1360626037), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cartesian_coordinate_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

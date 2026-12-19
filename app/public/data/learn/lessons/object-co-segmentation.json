@@ -1,0 +1,105 @@
+{
+ "id": "object-co-segmentation",
+ "title": "Object co-segmentation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T19:12:11+00:00",
+ "tldr": "In computer vision, object co-segmentation is a special case of image segmentation, which is defined as jointly segmenting semantically similar objects in multiple images or video frames.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Challenges\n\nIt is often challenging to extract segmentation masks of a target/object from a noisy collection of images or video frames, which involves object discovery coupled with segmentation. A noisy collection implies that the object/target is present sporadically in a set of images or the object/target disappears intermittently throughout the video of interest. Early methods typically involve mid-level representations such as object proposals.\n\n### Dynamic Markov networks-based methods\n\nA joint object discover and co-segmentation method based on coupled dynamic Markov networks has been proposed recently, which claims significant improvements in robustness against irrelevant/noisy video frames.\n\nUnlike previous efforts which conveniently assumes the consistent presence of the target objects throughout the input video, this coupled dual dynamic Markov network based algorithm simultaneously carries out both the detection and segmentation tasks with two respective Markov networks jointly updated via belief propagation.\n\nSpecifically, the Markov network responsible for segmentation is initialized with superpixels and provides information for its Markov counterpart responsible for the object detection task.\n\n### Graph cut-based methods\n\nGraph cut optimization is a popular tool in computer vision, especially in earlier image segmentation applications. As an extension of regular graph cuts, multi-level hypergraph cut is proposed to account for more complex high order correspondences among video groups beyond typical pairwise correlations.\n\nWith such hypergraph extension, multiple modalities of correspondences, including low-level appearance, saliency, coherent motion and high level features such as object regions, could be seamlessly incorporated in the hyperedge computation. In addition, as a core advantage over co-occurrence based approach, hypergraph implicitly retains more complex correspondences among its vertices, with the hyperedge weights conveniently computed by eigenvalue decomposition of Laplacian matrices.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Activity recognition",
+  "Convolutional neural network"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Object co-segmentation?",
+   "back": "In computer vision, object co-segmentation is a special case of image segmentation, which is defined as jointly segmenting semantically similar objects in multiple images or video frames."
+  }
+ ],
+ "figure": {
+  "file": "Samples_of_object_co-segmentation.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Samples_of_object_co-segmentation.jpg/960px-Samples_of_object_co-segmentation.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Samples_of_object_co-segmentation.jpg",
+  "description": "Some example frames and their annotations of the Noisy-ViDiSeg dataset. Ground truth segmentation masks are depicted by the red edge.",
+  "author": "Bikingdog",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Deep Object Co-Segmentation",
+   "url": "https://arxiv.org/abs/1804.06423",
+   "summary": "This work presents a deep object co-segmentation (DOCS) approach for segmenting common objects of the same class within a pair of images. This means that the method learns to ignore common, or uncommon, background stuff and focuses on objects. If multiple object classes are presented in the image pair, they are jointly extracted as foreground. To address this task, we propose a CNN-based Siamese encoder-decoder architecture. The encoder extracts high-level semantic features of the foreground objects, a mutual correlation layer detects the common objects, and finally, the decoder generates the output foreground masks for each image. To train our model, we compile a large object…",
+   "published": "2018-04-17",
+   "authors": [
+    "Weihao Li",
+    "Omid Hosseini Jafari",
+    "Carsten Rother"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Human Centred Object Co-Segmentation",
+   "url": "https://arxiv.org/abs/1606.03774",
+   "summary": "Co-segmentation is the automatic extraction of the common semantic regions given a set of images. Different from previous approaches mainly based on object visuals, in this paper, we propose a human centred object co-segmentation approach, which uses the human as another strong evidence. In order to discover the rich internal structure of the objects reflecting their human-object interactions and visual similarities, we propose an unsupervised fully connected CRF auto-encoder incorporating the rich object features and a novel human-object interaction representation. We propose an efficient learning and inference algorithm to allow the full connectivity of the CRF with the auto-encoder, that…",
+   "published": "2016-06-12",
+   "authors": [
+    "Chenxia Wu",
+    "Jiemi Zhang",
+    "Ashutosh Saxena",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Comprehensive Saliency Fusion for Object Co-segmentation",
+   "url": "https://arxiv.org/abs/2201.12828",
+   "summary": "Object co-segmentation has drawn significant attention in recent years, thanks to its clarity on the expected foreground, the shared object in a group of images. Saliency fusion has been one of the promising ways to carry it out. However, prior works either fuse saliency maps of the same image or saliency maps of different images to extract the expected foregrounds. Also, they rely on hand-crafted saliency extraction and correspondence processes in most cases. This paper revisits the problem and proposes fusing saliency maps of both the same image and different images. It also leverages advances in deep learning for the saliency extraction and correspondence processes. Hence, we call it…",
+   "published": "2022-01-30",
+   "authors": [
+    "Harshit Singh Chhabra",
+    "Koteswar Rao Jerripothula"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Object co-segmentation",
+   "url": "https://en.wikipedia.org/wiki/Object_co-segmentation"
+  },
+  {
+   "title": "Wikimedia Commons: Samples_of_object_co-segmentation.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Samples_of_object_co-segmentation.jpg"
+  },
+  {
+   "title": "Deep Object Co-Segmentation",
+   "url": "https://arxiv.org/abs/1804.06423"
+  },
+  {
+   "title": "Human Centred Object Co-Segmentation",
+   "url": "https://arxiv.org/abs/1606.03774"
+  },
+  {
+   "title": "Comprehensive Saliency Fusion for Object Co-segmentation",
+   "url": "https://arxiv.org/abs/2201.12828"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Object co-segmentation\" (revision 1388507175), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Object_co-segmentation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

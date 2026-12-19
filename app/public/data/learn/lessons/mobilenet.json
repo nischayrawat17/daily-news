@@ -1,0 +1,45 @@
+{
+ "id": "mobilenet",
+ "title": "MobileNet",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T19:07:32+00:00",
+ "tldr": "MobileNet is a family of convolutional neural network (CNN) architectures designed for image classification, object detection, and other computer vision tasks. They are designed for small size, low latency, and low power consumption, making them suitable for on-device inference and edge computing on resource-constrained devices like mobile phones and embedded systems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "They were originally designed to be run efficiently on mobile devices with TensorFlow Lite. The need for efficient deep learning models on mobile devices led researchers at Google to develop MobileNet. As of June 2025, the family has five versions, each improving upon the previous one in terms of performance and efficiency.\n\n### Features\n\nV1. MobileNetV1 was published in April 2017. Its main architectural innovation was incorporation of depthwise separable convolutions. It was first developed by Laurent Sifre during an internship at Google Brain in 2013 as an architectural variation on AlexNet to improve convergence speed and model size.\n\nThe depthwise separable convolution decomposes a single standard convolution into two convolutions: a depthwise convolution that filters each input channel independently and a pointwise convolution (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo stretchy=\"false\">×</mo><mn>1</mn></mstyle></mrow></math> convolution) that combines the outputs of the depthwise convolution. This factorization significantly reduces computational cost.\n\nThe MobileNetV1 has two hyperparameters: a width multiplier <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math> that controls the number of channels in each layer.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Convolutional neural network",
+  "Edge computing",
+  "Neuromorphic computing",
+  "Deep learning",
+  "AlexNet"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is MobileNet?",
+   "back": "MobileNet is a family of convolutional neural network (CNN) architectures designed for image classification, object detection, and other computer vision tasks. They are designed for small size, low latency, and low power consumption, making them suitable for on-device inference and edge computing on resource-constrained devices like mobile phones and embedded systems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: MobileNet",
+   "url": "https://en.wikipedia.org/wiki/MobileNet"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"MobileNet\" (revision 1350591938), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/MobileNet",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

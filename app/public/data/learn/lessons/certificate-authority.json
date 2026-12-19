@@ -1,0 +1,93 @@
+{
+ "id": "certificate-authority",
+ "title": "Certificate authority",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-19T19:11:33+00:00",
+ "tldr": "In cryptography, a certificate authority or certification authority (CA) is an entity that stores, signs, and issues digital certificates. A digital certificate certifies the ownership of a public key by the named subject of the certificate.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This allows others (relying parties) to rely upon signatures or on assertions made about the private key that corresponds to the certified public key. A CA acts as a trusted third party—trusted both by the subject (owner) of the certificate and by the party relying upon the certificate. The format of these certificates is specified by the X.509 or EMV standard. One particularly common use for certificate authorities is to sign certificates used in HTTPS, the secure browsing protocol for the World Wide Web. Another common use is in issuing identity cards by national governments for use in electronically signing documents.\n\n### Overview\n\nTrusted certificates can be used to create secure connections to a server via the Internet. A certificate is essential in order to circumvent a malicious party which happens to be on the route to a target server which acts as if it were the target. Such a scenario is commonly referred to as a man-in-the-middle attack. The client uses the CA certificate to authenticate the CA signature on the server certificate, as part of the authorizations before launching a secure connection. Usually, client software—for example, browsers—include a set of trusted CA certificates. This makes sense, as many users need to trust their client software. A malicious or compromised client can skip any security check and still fool its users into believing otherwise.\n\n### Providers\n\nWorldwide, the certificate authority business is fragmented, with national or regional providers dominating their home market. This is because many uses of digital certificates, such as for legally binding digital signatures, are linked to local law, regulations, and accreditation schemes for certificate authorities.\n\nHowever, the market for globally trusted TLS/SSL server certificates is largely held by a small number of multinational companies. This market has significant barriers to entry due to the technical requirements. While not legally required, new providers may choose to undergo annual security audits (such as WebTrust for certificate authorities in North America and ETSI in Europe) to be included as a trusted root by a web browser or operating system.\n\n### Validation standards\n\nThe commercial CAs that issue the bulk of certificates for HTTPS servers typically use a technique called \"domain validation\" to authenticate the recipient of the certificate. The techniques used for domain validation vary between CAs, but in general domain validation techniques are meant to prove that the certificate applicant controls a given domain name, not any information about the applicant's identity.\n\nMany Certificate Authorities also offer Extended Validation (EV) certificates as a more rigorous alternative to domain validated certificates. Extended validation is intended to verify not only control of a domain name, but additional identity information to be included in the certificate. Some browsers display this additional identity information in a green box in the URL bar.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Cryptography",
+  "Public-key cryptography",
+  "Cloud computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Certificate authority?",
+   "back": "In cryptography, a certificate authority or certification authority (CA) is an entity that stores, signs, and issues digital certificates. A digital certificate certifies the ownership of a public key by the named subject of the certificate."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey of Distributed Certificate Authorities in MANETs",
+   "url": "https://arxiv.org/abs/1807.03246",
+   "summary": "A Certificate Authority (CA) provides the critical authentication and security services for Public Key Infrastructure (PKI) which are used for the Internet and wired networks. In MANETs (wireless and ad hoc) there is an inability to offer a centralized CA to provide these security services. Recent research has looked to facilitate the use of CAs within MANETs through the use of a Distributed Certificate Authority (DCA) for wireless and ad hoc networks. This paper presents a number of different types of DCA protocols and categorizes them into groups based on their factors and specifications. The paper concludes by proposing the best DCA security services in terms of performance and level of…",
+   "published": "2018-07-01",
+   "authors": [
+    "Junaid Chaudhry",
+    "Kashif Saleem",
+    "Paul Haskell-Dowland",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Empirical Survey on the Early Adoption of DNS Certification Authority Authorization",
+   "url": "https://arxiv.org/abs/1804.07604",
+   "summary": "A new certification authority authorization (CAA) resource record for the domain name system (DNS) was standardized in 2013. Motivated by the later 2017 decision to enforce mandatory CAA checking for most certificate authorities, this paper surveys the early adoption of CAA by using an empirical sample collected from the Alexa's top-million domains. According to the results, (i) the adoption of CAA is still at a modest level; only a little below two percent of the popular domains sampled have adopted CAA. Among the domains that have adopted CAA, (ii) authorizations dealing with wildcard certificates are rare compared to conventional certificates. Interestingly, (iii) the results only…",
+   "published": "2018-04-20",
+   "authors": [
+    "Jukka Ruohonen"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Decentralized Certificate Authorities",
+   "url": "https://arxiv.org/abs/1706.03370",
+   "summary": "The security of TLS depends on trust in certificate authorities, and that trust stems from their ability to protect and control the use of a private signing key. The signing key is the key asset of a certificate authority (CA), and its value is based on trust in the corresponding public key which is primarily distributed by browser vendors. Compromise of a CA private key represents a single point-of-failure that could have disastrous consequences, so CAs go to great lengths to attempt to protect and control the use of their private keys. Nevertheless, keys are sometimes compromised and may be misused accidentally or intentionally by insiders. We propose splitting a CA's private key among…",
+   "published": "2017-06-11",
+   "authors": [
+    "Bargav Jayaraman",
+    "Hannah Li",
+    "David Evans"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Certificate authority",
+   "url": "https://en.wikipedia.org/wiki/Certificate_authority"
+  },
+  {
+   "title": "A Survey of Distributed Certificate Authorities in MANETs",
+   "url": "https://arxiv.org/abs/1807.03246"
+  },
+  {
+   "title": "An Empirical Survey on the Early Adoption of DNS Certification Authority Authorization",
+   "url": "https://arxiv.org/abs/1804.07604"
+  },
+  {
+   "title": "Decentralized Certificate Authorities",
+   "url": "https://arxiv.org/abs/1706.03370"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Certificate authority\" (revision 1391947858), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Certificate_authority",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

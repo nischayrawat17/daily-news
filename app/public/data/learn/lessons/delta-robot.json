@@ -1,0 +1,107 @@
+{
+ "id": "delta-robot",
+ "title": "Delta robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T19:12:03+00:00",
+ "tldr": "A delta robot is a type of parallel robot that consists of three arms connected to universal joints at the base. The key design feature is the use of parallelograms in the arms, which maintains the orientation of the end effector.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In contrast, a Stewart platform can change the orientation of its end effector. Delta robots have popular usage in picking and packaging in factories because they can be quite fast, some executing up to 300 picks per minute.\n\n### Design\n\nThe delta robot is a parallel robot, i.e., it consists of multiple kinematic chains connecting the base with the end-effector. The robot can also be seen as a spatial generalisation of a four-bar linkage.\n\nThe key concept of the delta robot is the use of parallelograms which restrict the movement of the end platform to pure translation, i.e., only movement in the X, Y or Z direction with no rotation.\n\nThe robot's base is mounted above the workspace and all the actuators are located on it. From the base, three middle jointed arms extend. The ends of these arms are connected to a small triangular platform. Actuation of the input links will move the triangular platform along the X, Y or Z direction. Actuation can be done with linear or rotational actuators, with or without reductions (direct drive).",
+ "history": "The delta robot (a parallel arm robot) was invented in the early 1980s by a research team led by professor Reymond Clavel at the École Polytechnique Fédérale de Lausanne (EPFL, Switzerland). After a visit to a chocolate maker, a team member wanted to develop a robot to place pralines in their packages. The purpose of this new type of robot was to manipulate light and small objects at a very high speed, an industrial need at that time.\n\nIn 1987, the Swiss company Demaurex purchased a license for the delta robot and started the production of delta robots for the packaging industry.\n\nIn 1991, Reymond Clavel presented his doctoral thesis, 'Conception d'un robot parallèle rapide à 4 degrés de liberté', and received the golden robot award in 1999 for his work and development of the delta robot.\n\nAlso in 1999, ABB Flexible Automation started selling its delta robot, the FlexPicker.",
+ "researcher_talk": null,
+ "real_world": "Delta robots are widely used in industrial automation due to their high speed, precision, and stiffness-to-weight ratio. The most common use case is in high-speed pick-and-place tasks, where objects must be transferred from one location to another with minimal delay. In packaging industries, delta robots can sort, pack, and manipulate small consumer goods such as confectionery, electronics, cosmetics, or pharmaceutical products, achieving throughput rates of up to 300 cycles per minute.\n\nThese robots are often integrated with computer vision systems, enabling them to detect and track moving items on conveyor belts, orient them correctly, and pick them at high speeds even in unstructured environments. Machine vision combined with delta robots is now a standard configuration in food packaging, postal sorting, and small parts assembly.",
+ "connections": [
+  "Parallel robot",
+  "Stewart platform",
+  "Actuator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Delta robot?",
+   "back": "A delta robot is a type of parallel robot that consists of three arms connected to universal joints at the base. The key design feature is the use of parallelograms in the arms, which maintains the orientation of the end effector."
+  }
+ ],
+ "figure": {
+  "file": "Sketchy,_portrait-drawing_delta_robot.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sketchy%2C_portrait-drawing_delta_robot.jpg/960px-Sketchy%2C_portrait-drawing_delta_robot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sketchy,_portrait-drawing_delta_robot.jpg",
+  "description": "Sketchy, a portrait-drawing delta robot.[1] Photographed at the Bristol Hackspace open day,[2] the Mad Hacker's Tea Party.[3]",
+  "author": "Andy Dingley",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "DeltaZ: An Accessible Compliant Delta Robot Manipulator for Research and Education",
+   "url": "https://arxiv.org/abs/2207.00721",
+   "summary": "This paper presents the DeltaZ robot, a centimeter-scale, low-cost, delta-style robot that allows for a broad range of capabilities and robust functionalities. Current technologies allow DeltaZ to be 3D-printed from soft and rigid materials so that it is easy to assemble and maintain, and lowers the barriers to utilize. Functionality of the robot stems from its three translational degrees of freedom and a closed form kinematic solution which makes manipulation problems more intuitive compared to other manipulators. Moreover, the low cost of the robot presents an opportunity to democratize manipulators for a research setting. We also describe how the robot can be used as a reinforcement…",
+   "published": "2022-07-02",
+   "authors": [
+    "Sarvesh Patil",
+    "Samuel C. Alvares",
+    "Pragna Mannam",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimization and design of a laser-cutting machine using delta robot",
+   "url": "https://arxiv.org/abs/1404.6029",
+   "summary": "Industrial high speed laser operations the use of delta parallel robots potentially offers many benefits due to their structural stiffness and limited moving masses. This paper deals with a particular Delta, developed for high speed laser cutting. Parallel delta robot has numerous advantages in comparison with serial robots Higher stiffness and connected with that a lower mass of links the possibility of transporting heavier loads, and higher accuracy. The main drawback is however a smaller workspace. Hence there exists an interest for the research concerning the workspace of robots.In industrial cutting tool maximum do not have more prescribe measurement to cut so that in This paper is…",
+   "published": "2014-04-24",
+   "authors": [
+    "B. Moharana",
+    "Rakesh Gupta",
+    "Bashishth Kumar Kushwaha"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Reinforcement Learning to improve delta robot throws for sorting scrap metal",
+   "url": "https://arxiv.org/abs/2406.13453",
+   "summary": "This study proposes a novel approach based on reinforcement learning (RL) to enhance the sorting efficiency of scrap metal using delta robots and a Pick-and-Place (PaP) process, widely used in the industry. We use three classical model-free RL algorithms (TD3, SAC and PPO) to reduce the time to sort metal scraps. We learn the release position and speed needed to throw an object in a bin instead of moving to the exact bin location, as with the classical PaP technique. Our contribution is threefold. First, we provide a new simulation environment for learning RL-based Pick-and-Throw (PaT) strategies for parallel grippers. Second, we use RL algorithms for learning this task in this environment…",
+   "published": "2024-06-19",
+   "authors": [
+    "Arthur Louette",
+    "Gaspard Lambrechts",
+    "Damien Ernst",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Delta robot",
+   "url": "https://en.wikipedia.org/wiki/Delta_robot"
+  },
+  {
+   "title": "Wikimedia Commons: Sketchy,_portrait-drawing_delta_robot.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Sketchy,_portrait-drawing_delta_robot.jpg"
+  },
+  {
+   "title": "DeltaZ: An Accessible Compliant Delta Robot Manipulator for Research and Education",
+   "url": "https://arxiv.org/abs/2207.00721"
+  },
+  {
+   "title": "Optimization and design of a laser-cutting machine using delta robot",
+   "url": "https://arxiv.org/abs/1404.6029"
+  },
+  {
+   "title": "Reinforcement Learning to improve delta robot throws for sorting scrap metal",
+   "url": "https://arxiv.org/abs/2406.13453"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Delta robot\" (revision 1345494064), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Delta_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

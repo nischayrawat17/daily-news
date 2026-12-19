@@ -1,0 +1,94 @@
+{
+ "id": "physical-and-logical-qubits",
+ "title": "Physical and logical qubits",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T19:09:37+00:00",
+ "tldr": "In quantum computing, a *qubit* is a unit of information analogous to a bit (binary digit) in classical computing, but it is affected by quantum mechanical properties such as superposition and entanglement which allow qubits to be in some ways more powerful than classical bits for some tasks. Qubits are used in quantum circuits and quantum algorithms composed of quantum logic gates to solve computational problems, where they are used for input/output and intermediate computations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A physical qubit is a physical device that behaves as a two-state quantum system, used as a component of a computer system. A logical qubit is a physical or abstract qubit that performs as specified in a quantum algorithm or quantum circuit subject to unitary transformations, has a long enough coherence time to be usable by quantum logic gates (cf. propagation delay for classical logic gates). Since the development of the first quantum computer in 1998, most technologies used to implement qubits face issues of stability, decoherence, fault tolerance and scalability.\n\n### Overview\n\n1-bit and 2-bit quantum gate operations have been shown to be universal. A quantum algorithm can be instantiated as a quantum circuit.\n\nA logical qubit specifies how a single qubit should behave in a quantum algorithm, subject to quantum logic operations which can be built out of quantum logic gates. However, issues in current technologies preclude single two-state quantum systems, which can be used as physical qubits, from reliably encoding and retaining this information for long enough to be useful. Therefore, current attempts to produce scalable quantum computers require quantum error correction, and multiple (currently many) physical qubits must be used to create a single, error-tolerant logical qubit.\n\n### Topological quantum computing\n\nThe approach of topological qubits, which takes advantage of topological effects in quantum mechanics, has been proposed as needing many fewer or even a single physical qubit per logical qubit. Topological qubits rely on a class of particles called anyons which have spin that is neither half-integral (fermions) nor integral (bosons), and therefore obey neither the Fermi–Dirac statistics nor the Bose–Einstein statistics of particle behavior. Anyons exhibit braid symmetry in their world lines, which has desirable properties for the stability of qubits. Notably, anyons must exist in systems constrained to two spatial dimensions or fewer, according to the spin–statistics theorem, which states that in 3 or more spatial dimensions, only fermions and bosons are possible.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Qubit",
+  "Quantum entanglement",
+  "Quantum algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Physical and logical qubits?",
+   "back": "In quantum computing, a *qubit* is a unit of information analogous to a bit (binary digit) in classical computing, but it is affected by quantum mechanical properties such as superposition and entanglement which allow qubits to be in some ways more powerful than classical bits for some tasks. Qubits are used in quantum circuits and quantum algorithms composed of quantum logic gates to solve computational problems, where they are used for input/output and intermediate computations."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Simulated non-Markovian Noise Resilience of Silicon-Based Spin Qubits with Surface Code Error Correction",
+   "url": "https://arxiv.org/abs/2507.08713",
+   "summary": "We investigate the resilience of silicon-based spin qubits against non-Markovian noise within the framework of quantum error correction. We consider a realistic non-Markovian noise model that affects both the Larmor frequency and exchange energy of qubits, allowing accurate simulations of noisy quantum circuits. We employ numerical emulation to assess the performance of the distance-3 rotated surface code and its XZZX variant, using a logical qubit coherence time metric based on Ramsey-like experiments. Our numerical results suggest that quantum error correction converts non-Markovian physical noise into Markovian logical noise, resulting in a quartic dependence of coherence time between…",
+   "published": "2025-07-11",
+   "authors": [
+    "Oscar Gravier",
+    "Thomas Ayral",
+    "Benoît Vermersch",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Experimental implementation of leakage elimination operators",
+   "url": "https://arxiv.org/abs/2007.04694",
+   "summary": "Decoherence-induced leakage errors can potentially damage physical or logical qubits by coupling them to other system levels. Here we report the first experimental implementation of Leakage Elimination Operators (LEOs) that aims to reduce this undermining, and that can be applied alongside universal quantum computing. Using IBM's cloud quantum computer, we have studied three potentially applicable examples of subspaces in two- and three-qubit Hilbert spaces and found that the LEOs significantly suppress leakage.",
+   "published": "2020-07-09",
+   "authors": [
+    "Beatriz Garcia Markaida",
+    "Lian-Ao Wu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Accessible Quantum Gates on Classical Stabilizer Codes",
+   "url": "https://arxiv.org/abs/2507.05408",
+   "summary": "With the advent of physical qubits exhibiting strong noise bias, it becomes increasingly relevant to identify which quantum gates can be efficiently implemented on error-correcting codes designed to address a single dominant error type. Here, we consider $[n,k,d]$-classical stabilizer codes addressing bit-flip errors where $n$, $k$ and $d$ are the numbers of physical and logical qubits, and the code distance respectively. We prove that operations essential for achieving a universal logical gate set necessarily require complex unitary circuits to be implemented. Specifically, these implementation circuits either consists of $h$ layers of $r$-transversal operations on $c$ codeblocks such that…",
+   "published": "2025-07-07",
+   "authors": [
+    "Victor Barizien",
+    "Hugo Jacinto",
+    "Nicolas Sangouard"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Physical and logical qubits",
+   "url": "https://en.wikipedia.org/wiki/Physical_and_logical_qubits"
+  },
+  {
+   "title": "Simulated non-Markovian Noise Resilience of Silicon-Based Spin Qubits with Surface Code Error Correction",
+   "url": "https://arxiv.org/abs/2507.08713"
+  },
+  {
+   "title": "Experimental implementation of leakage elimination operators",
+   "url": "https://arxiv.org/abs/2007.04694"
+  },
+  {
+   "title": "Accessible Quantum Gates on Classical Stabilizer Codes",
+   "url": "https://arxiv.org/abs/2507.05408"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Physical and logical qubits\" (revision 1373943122), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Physical_and_logical_qubits",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

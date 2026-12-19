@@ -1,0 +1,90 @@
+{
+ "id": "bug-algorithm",
+ "title": "Bug algorithm",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T19:03:34+00:00",
+ "tldr": "Bug algorithm is a class of algorithm that helps robots deal with motion planning.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Types\n\n- Bug 1 algorithm\n- Bug 2 algorithm\n- Tangent bug algorithm\n\n### Basic assumptions\n\n- The robot is treated as a point inside a 2D world.\n- The obstacles (if any) are unknown and nonconvex.\n- There is a clearly defined starting point and goal.\n- The robot is able to detect an obstacle boundary from a distance of known length.\n- The robot always knows the direction and how far (in terms of Euclidean distance) it is from the goal.\n\n### Algorithm\n\nThe most basic form of Bug algorithm (Bug 1) is as follows:\n\n- The robot moves towards the goal until an obstacle is encountered.\n- Follow a canonical direction (clockwise) until the robot reaches the location of initial encounter with the obstacle (in short, walking around the obstacle).\n- The robot then follows the obstacle's boundary to reach the point on the boundary that is closest to the goal.\n- Go back to step 1. Repeat this until the goal is reached.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Motion planning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bug algorithm?",
+   "back": "Bug algorithm is a class of algorithm that helps robots deal with motion planning."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Swarm Bug Algorithms for Path Generation in Unknown Environments",
+   "url": "https://arxiv.org/abs/2308.07736",
+   "summary": "In this paper, we consider the problem of a swarm traveling between two points as fast as possible in an unknown environment cluttered with obstacles. Potential applications include search-and-rescue operations where damaged environments are typical. We present swarm generalizations, called SwarmCom, SwarmBug1, and SwarmBug2, of the classical path generation algorithms Com, Bug1, and Bug2. These algorithms were developed for unknown environments and require low computational power and memory storage, thereby freeing up resources for other tasks. We show the upper bound of the worst-case travel time for the first agent in the swarm to reach the target point for SwarmBug1. For SwarmBug2, we…",
+   "published": "2023-08-15",
+   "authors": [
+    "Alexander Johansson",
+    "Johan Markdahl"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Comparative Study of Bug Algorithms for Robot Navigation",
+   "url": "https://arxiv.org/abs/1808.05050",
+   "summary": "This paper presents a literature survey and a comparative study of Bug Algorithms, with the goal of investigating their potential for robotic navigation. At first sight, these methods seem to provide an efficient navigation paradigm, ideal for implementations on tiny robots with limited resources. Closer inspection, however, shows that many of these Bug Algorithms assume perfect global position estimate of the robot which in GPS-denied environments implies considerable expenses of computation and memory -- relying on accurate Simultaneous Localization And Mapping (SLAM) or Visual Odometry (VO) methods. We compare a selection of Bug Algorithms in a simulated robot and environment where they…",
+   "published": "2018-08-15",
+   "authors": [
+    "Kimberly McGuire",
+    "Guido de Croon",
+    "Karl Tuyls"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Intelligent Bug Algorithm (IBA): A Novel Strategy to Navigate Mobile Robots Autonomously",
+   "url": "https://arxiv.org/abs/1312.4552",
+   "summary": "This research proposed an intelligent obstacle avoidance algorithm to navigate an autonomous mobile robot. The presented Intelligent Bug Algorithm (IBA) over performs and reaches the goal in relatively less time as compared to existing Bug algorithms. The improved algorithm offers a goal oriented strategy by following smooth and short trajectory. This has been achieved by continuously considering the goal position during obstacle avoidance. The proposed algorithm is computationally inexpensive and easy to tune. The paper also presents the performance comparison of IBA and reported Bug algorithms. Simulation results of robot navigation in an environment with obstacles demonstrate the…",
+   "published": "2013-11-25",
+   "authors": [
+    "Muhammad Zohaib",
+    "Syed Mustafa Pasha",
+    "Nadeem Javaid",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bug algorithm",
+   "url": "https://en.wikipedia.org/wiki/Bug_algorithm"
+  },
+  {
+   "title": "Swarm Bug Algorithms for Path Generation in Unknown Environments",
+   "url": "https://arxiv.org/abs/2308.07736"
+  },
+  {
+   "title": "A Comparative Study of Bug Algorithms for Robot Navigation",
+   "url": "https://arxiv.org/abs/1808.05050"
+  },
+  {
+   "title": "Intelligent Bug Algorithm (IBA): A Novel Strategy to Navigate Mobile Robots Autonomously",
+   "url": "https://arxiv.org/abs/1312.4552"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bug algorithm\" (revision 1382036531), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bug_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
