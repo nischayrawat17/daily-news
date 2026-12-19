@@ -1,0 +1,109 @@
+{
+ "id": "machine-vision",
+ "title": "Machine vision",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T14:55:29+00:00",
+ "tldr": "Machine vision is the technology and methods used to provide imaging-based automatic inspection and analysis for such applications as automatic inspection, process control, and robot guidance, usually in industry. Machine vision refers to many technologies, software and hardware products, integrated systems, actions, methods and expertise.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Machine vision as a systems engineering discipline can be considered distinct from computer vision, a form of computer science. It attempts to integrate existing technologies in new ways and apply them to solve real world problems. The term is the prevalent one for these functions in industrial automation environments but is also used for these functions in other environment vehicle guidance. The overall machine vision process includes planning the details of the requirements and project, and then creating a solution. During run-time, the process starts with imaging, followed by automated analysis of the image and extraction of the required information.\n\n### Definition\n\nDefinitions of the term \"Machine vision\" vary, but all include the technology and methods used to extract information from an image on an automated basis, as opposed to image processing, where the output is another image. The information extracted can be a simple good-part/bad-part signal, or more a complex set of data such as the identity, position and orientation of each object in an image. The information can be used for such applications as automatic inspection and robot and process guidance in industry, for security monitoring and vehicle guidance. This field encompasses a large number of technologies, software and hardware products, integrated systems, actions, methods and expertise.\n\n### Imaging based automatic inspection and sorting\n\nThe primary uses for machine vision are imaging-based automatic inspection and sorting and robot guidance.; in this section the former is abbreviated as \"automatic inspection\". The overall process includes planning the details of the requirements and project, and then creating a solution. This section describes the technical process that occurs during the operation of the solution.\n\nMethods and sequence of operation. The first step in the automatic inspection sequence of operation is acquisition of an image, typically using cameras, lenses, and lighting that has been designed to provide the differentiation required by subsequent processing.\n\n### Deep learning\n\nThe term deep learning has variable meanings, most of which can be applied to techniques used in machine vision for over 20 years. However the usage of the term in \"machine vision\" began in the later 2010s with the advent of the capability to successfully apply such techniques to entire images in the industrial machine vision space. Conventional machine vision usually requires the \"physics\" phase of a machine vision automatic inspection solution to create reliable *simple* differentiation of defects. An example of \"simple\" differentiation is that the defects are dark and the good parts of the product are light.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Image analysis",
+  "Computer vision",
+  "Computer science",
+  "Automation",
+  "Digital image processing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Machine vision?",
+   "back": "Machine vision is the technology and methods used to provide imaging-based automatic inspection and analysis for such applications as automatic inspection, process control, and robot guidance, usually in industry. Machine vision refers to many technologies, software and hardware products, integrated systems, actions, methods and expertise."
+  }
+ ],
+ "figure": {
+  "file": "AutovisionIIatRDT.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/AutovisionIIatRDT.jpg/960px-AutovisionIIatRDT.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:AutovisionIIatRDT.jpg",
+  "description": "Early Automatix (now part of Microscan) machine vision system \"Autovision II\" at \"Technology 83\" trade show in Israel demonstrating blob analysis using backlighting. The analyzed image is shown on the display. Note Commodore PET in the background, which was associated with an unrelated product.…",
+  "author": "ArnoldReinhold",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Machine Vision in the Context of Robotics: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/1905.03708",
+   "summary": "Machine vision is critical to robotics due to a wide range of applications which rely on input from visual sensors such as autonomous mobile robots and smart production systems. To create the smart homes and systems of tomorrow, an overview about current challenges in the research field would be of use to identify further possible directions, created in a systematic and reproducible manner. In this work a systematic literature review was conducted covering research from the last 10 years. We screened 172 papers from four databases and selected 52 relevant papers. While robustness and computation time were improved greatly, occlusion and lighting variance are still the biggest problems…",
+   "published": "2019-05-03",
+   "authors": [
+    "Javad Ghofrani",
+    "Robert Kirschne",
+    "Daniel Rossburg",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Generative AI in Industrial Machine Vision -- A Review",
+   "url": "https://arxiv.org/abs/2408.10775",
+   "summary": "Machine vision enhances automation, quality control, and operational efficiency in industrial applications by enabling machines to interpret and act on visual data. While traditional computer vision algorithms and approaches remain widely utilized, machine learning has become pivotal in current research activities. In particular, generative AI demonstrates promising potential by improving pattern recognition capabilities, through data augmentation, increasing image resolution, and identifying anomalies for quality control. However, the application of generative AI in machine vision is still in its early stages due to challenges in data diversity, computational requirements, and the…",
+   "published": "2024-08-20",
+   "authors": [
+    "Hans Aoyang Zhou",
+    "Dominik Wolfschläger",
+    "Constantinos Florides",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Skeleton-based Approaches based on Machine Vision: A Survey",
+   "url": "https://arxiv.org/abs/2012.12447",
+   "summary": "Recently, skeleton-based approaches have achieved rapid progress on the basis of great success in skeleton representation. Plenty of researches focus on solving specific problems according to skeleton features. Some skeleton-based approaches have been mentioned in several overviews on object detection as a non-essential part. Nevertheless, there has not been any thorough analysis of skeleton-based approaches attentively. Instead of describing these techniques in terms of theoretical constructs, we devote to summarizing skeleton-based approaches with regard to application fields and given tasks as comprehensively as possible. This paper is conducive to further understanding of skeleton-based…",
+   "published": "2020-12-23",
+   "authors": [
+    "Jie Li",
+    "Binglin Li",
+    "Min Gao"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Machine vision",
+   "url": "https://en.wikipedia.org/wiki/Machine_vision"
+  },
+  {
+   "title": "Wikimedia Commons: AutovisionIIatRDT.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:AutovisionIIatRDT.jpg"
+  },
+  {
+   "title": "Machine Vision in the Context of Robotics: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/1905.03708"
+  },
+  {
+   "title": "Generative AI in Industrial Machine Vision -- A Review",
+   "url": "https://arxiv.org/abs/2408.10775"
+  },
+  {
+   "title": "Skeleton-based Approaches based on Machine Vision: A Survey",
+   "url": "https://arxiv.org/abs/2012.12447"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Machine vision\" (revision 1382211240), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Machine_vision",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

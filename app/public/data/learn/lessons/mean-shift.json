@@ -1,0 +1,89 @@
+{
+ "id": "mean-shift",
+ "title": "Mean shift",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T14:56:22+00:00",
+ "tldr": "Mean shift is a non-parametric feature-space mathematical analysis technique for locating the maxima of a density function, a so-called mode-seeking algorithm. Application domains include cluster analysis in computer vision and image processing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Overview\n\nMean shift is a procedure for locating the maxima—the modes—of a density function given discrete data sampled from that function. This is an iterative method, and we start with an initial estimate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>. Let a kernel function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> be given. This function determines the weight of nearby points for re-estimation of the mean. Typically a Gaussian kernel on the distance to the current estimate is used, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>c</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>x</mi><mo stretchy=\"false\">|</mo><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup></mrow></mrow></msup></mstyle></mrow></math>. The weighted mean of the density in the window determined by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi></mstyle></mrow></math> is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mi>K</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow><mrow><mrow><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mi>K</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the neighborhood of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>, a set of points for which <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≠</mo><mn>0</mn></mstyle></mrow></math>.\n\nThe difference <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><mi>x</mi></mstyle></mrow></math> is called *mean shift* in Fukunaga and Hostetler. The *mean-shift algorithm* now sets <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">←</mo><mi>m</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, and repeats the estimation until <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> converges.\n\n### Details\n\nLet data be a finite set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> embedded in the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-dimensional Euclidean space, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi></mstyle></mrow></math> be a flat kernel that is the characteristic function of the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math>-ball in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>,\n\nIn each iteration of the algorithm, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">←</mo><mi>m</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is performed for all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">∈</mo><mi>S</mi></mstyle></mrow></math> simultaneously. The first question, then, is how to estimate the density function given a sparse set of samples. One of the simplest approaches is to just smooth the data, e.g., by convolving it with a fixed kernel of width <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math>,\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> are the input samples and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">(</mo><mi>r</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the kernel function (or *Parzen window*). <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math> is the only parameter in the algorithm and is called the bandwidth. This approach is known as *kernel density estimation* or the Parzen window technique.\n\n### Types of kernels\n\nKernel definition: Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> be the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-dimensional Euclidean space, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℝ</mi></mrow><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>. The norm of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> is a non-negative number, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>x</mi><msup><mo stretchy=\"false\">‖</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><msup><mi>x</mi><mrow><mi mathvariant=\"normal\">⊤</mi></mrow></msup><mi>x</mi><mo stretchy=\"false\">≥</mo><mn>0</mn></mstyle></mrow></math>. A function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo stretchy=\"false\">:</mo><mi>X</mi><mo stretchy=\"false\">→</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math> is said to be a kernel if there exists a *profile*, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">→</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math> , such that\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>k</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">‖</mo><mi>x</mi><msup><mo stretchy=\"false\">‖</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and\n\n- k is non-negative.\n- k is non-increasing: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≥</mo><mi>k</mi><mo stretchy=\"false\">(</mo><mi>b</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo>&lt;</mo><mi>b</mi></mstyle></mrow></math>.\n- k is piecewise continuous and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mo stretchy=\"false\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msubsup><mi>k</mi><mo stretchy=\"false\">(</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>r</mi><mo>&lt;</mo><mi mathvariant=\"normal\">∞</mi><mtext> </mtext></mstyle></mrow></math>\n\nThe two most frequently used kernel profiles for mean shift are:\n\nFlat kernel\n\nGaussian kernel\n\nwhere the standard deviation parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>σ</mi></mstyle></mrow></math> works as the bandwidth parameter, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math>.",
+ "history": "The mean shift procedure is usually credited to work by Fukunaga and Hostetler in 1975. It is, however, reminiscent of earlier work by Schnell in 1964. The theoretical connection between mean shift and diffusion models was established around 2023. Mean shift later inspired one-step generative models in 2026.",
+ "researcher_talk": null,
+ "real_world": "Clustering. Consider a set of points in two-dimensional space. Assume a circular window centered at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math> and having radius <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi></mstyle></mrow></math> as the kernel. Mean-shift is a hill climbing algorithm which involves shifting this kernel iteratively to a higher density region until convergence. Every shift is defined by a mean shift vector. The mean shift vector always points toward the direction of the maximum increase in the density. At every iteration the kernel is shifted to the centroid or the mean of the points within it. The method of calculating this mean depends on the choice of the kernel. In this case if a Gaussian kernel is chosen instead of a flat kernel, then every point will first be assigned a weight which will decay exponentially as the distance from the kernel's center increases. At convergence, there will be no direction at which a shift can accommodate more points inside the kernel.",
+ "connections": [
+  "Expectation–maximization algorithm",
+  "Computer vision",
+  "Kernel density estimation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mean shift?",
+   "back": "Mean shift is a non-parametric feature-space mathematical analysis technique for locating the maxima of a density function, a so-called mode-seeking algorithm. Application domains include cluster analysis in computer vision and image processing."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A review of mean-shift algorithms for clustering",
+   "url": "https://arxiv.org/abs/1503.00687",
+   "summary": "A natural way to characterize the cluster structure of a dataset is by finding regions containing a high density of data. This can be done in a nonparametric way with a kernel density estimate, whose modes and hence clusters can be found using mean-shift algorithms. We describe the theory and practice behind clustering based on kernel density estimates and mean-shift algorithms. We discuss the blurring and non-blurring versions of mean-shift; theoretical results about mean-shift algorithms and Gaussian mixtures; relations with scale-space theory, spectral clustering and other algorithms; extensions to tracking, to manifold and graph data, and to manifold denoising; K-modes and Laplacian…",
+   "published": "2015-03-02",
+   "authors": [
+    "Miguel Á. Carreira-Perpiñán"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Anisotropic Agglomerative Adaptive Mean-Shift",
+   "url": "https://arxiv.org/abs/1411.4102",
+   "summary": "Mean Shift today, is widely used for mode detection and clustering. The technique though, is challenged in practice due to assumptions of isotropicity and homoscedasticity. We present an adaptive Mean Shift methodology that allows for full anisotropic clustering, through unsupervised local bandwidth selection. The bandwidth matrices evolve naturally, adapting locally through agglomeration, and in turn guiding further agglomeration. The online methodology is practical and effecive for low-dimensional feature spaces, preserving better detail and clustering salience. Additionally, conventional Mean Shift either critically depends on a per instance choice of bandwidth, or relies on offline…",
+   "published": "2014-11-15",
+   "authors": [
+    "Rahul Sawhney",
+    "Henrik I. Christensen",
+    "Gary R. Bradski"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Convergence Analysis of Mean Shift",
+   "url": "https://arxiv.org/abs/2305.08463",
+   "summary": "The mean shift (MS) algorithm seeks a mode of the kernel density estimate (KDE). This study presents a convergence guarantee of the mode estimate sequence generated by the MS algorithm and an evaluation of the convergence rate, under fairly mild conditions, with the help of the argument concerning the Łojasiewicz inequality. Our findings extend existing ones covering analytic kernels and the Epanechnikov kernel. Those are significant in that they cover the biweight kernel, which is optimal among non-negative kernels in terms of the asymptotic statistical efficiency for the KDE-based mode estimation.",
+   "published": "2023-05-15",
+   "authors": [
+    "Ryoya Yamasaki",
+    "Toshiyuki Tanaka"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mean shift",
+   "url": "https://en.wikipedia.org/wiki/Mean_shift"
+  },
+  {
+   "title": "A review of mean-shift algorithms for clustering",
+   "url": "https://arxiv.org/abs/1503.00687"
+  },
+  {
+   "title": "Anisotropic Agglomerative Adaptive Mean-Shift",
+   "url": "https://arxiv.org/abs/1411.4102"
+  },
+  {
+   "title": "Convergence Analysis of Mean Shift",
+   "url": "https://arxiv.org/abs/2305.08463"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mean shift\" (revision 1384633151), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Mean_shift",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

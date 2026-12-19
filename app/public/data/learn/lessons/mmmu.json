@@ -1,0 +1,94 @@
+{
+ "id": "mmmu",
+ "title": "MMMU",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T14:57:06+00:00",
+ "tldr": "MMMU (Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark) is a benchmark for evaluating multimodal large language models on tasks that require college-level subject knowledge and deliberate reasoning. It was released in November 2023 by a team of 22 researchers led by Xiang Yue at Ohio State University and Wenhu Chen at the University of Waterloo, and was presented as an oral paper at CVPR 2024.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The benchmark comprises 11.5 thousand multimodal questions manually collected from college exams, quizzes, and textbooks, spanning six disciplines — Art &amp; Design, Business, Science, Health &amp; Medicine, Humanities &amp; Social Science, and Tech &amp; Engineering — covering 30 subjects and 183 subfields. The questions incorporate highly heterogeneous image types, including charts, diagrams, maps, tables, music sheets, and chemical structures, and are designed to test expert-level perception, knowledge, and reasoning beyond commonsense visual understanding. At the time of release, the best-performing models achieved only around 56% accuracy, well below the human expert range of 76–89%.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "GPT-4o",
+  "Gemini (language model)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is MMMU?",
+   "back": "MMMU (Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark) is a benchmark for evaluating multimodal large language models on tasks that require college-level subject knowledge and deliberate reasoning. It was released in November 2023 by a team of 22 researchers led by Xiang Yue at Ohio State University and Wenhu Chen at the University of Waterloo, and was presented as an oral paper at CVPR 2024."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark",
+   "url": "https://arxiv.org/abs/2409.02813",
+   "summary": "This paper introduces MMMU-Pro, a robust version of the Massive Multi-discipline Multimodal Understanding and Reasoning (MMMU) benchmark. MMMU-Pro rigorously assesses multimodal models' true understanding and reasoning capabilities through a three-step process based on MMMU: (1) filtering out questions answerable by text-only models, (2) augmenting candidate options, and (3) introducing a vision-only input setting where questions are embedded within images. This setting challenges AI to truly \"see\" and \"read\" simultaneously, testing a fundamental human cognitive skill of seamlessly integrating visual and textual information. Results show that model performance is substantially lower on…",
+   "published": "2024-09-04",
+   "authors": [
+    "Xiang Yue",
+    "Tianyu Zheng",
+    "Yuansheng Ni",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Video-MMMU: Evaluating Knowledge Acquisition from Multi-Discipline Professional Videos",
+   "url": "https://arxiv.org/abs/2501.13826",
+   "summary": "Humans acquire knowledge through three cognitive stages: perceiving information, comprehending knowledge, and adapting knowledge to solve novel problems. Videos serve as an effective medium for this learning process, facilitating a progression through these cognitive stages. However, existing video benchmarks fail to systematically evaluate the knowledge acquisition capabilities in Large Multimodal Models (LMMs). To address this gap, we introduce Video-MMMU, a multi-modal, multi-disciplinary benchmark designed to assess LMMs' ability to acquire and utilize knowledge from videos. Video-MMMU features a curated collection of 300 expert-level videos and 900 human-annotated questions across six…",
+   "published": "2025-01-23",
+   "authors": [
+    "Kairui Hu",
+    "Penghao Wu",
+    "Fanyi Pu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI",
+   "url": "https://arxiv.org/abs/2311.16502",
+   "summary": "We introduce MMMU: a new benchmark designed to evaluate multimodal models on massive multi-discipline tasks demanding college-level subject knowledge and deliberate reasoning. MMMU includes 11.5K meticulously collected multimodal questions from college exams, quizzes, and textbooks, covering six core disciplines: Art & Design, Business, Science, Health & Medicine, Humanities & Social Science, and Tech & Engineering. These questions span 30 subjects and 183 subfields, comprising 30 highly heterogeneous image types, such as charts, diagrams, maps, tables, music sheets, and chemical structures. Unlike existing benchmarks, MMMU focuses on advanced perception and reasoning with domain-specific…",
+   "published": "2023-11-27",
+   "authors": [
+    "Xiang Yue",
+    "Yuansheng Ni",
+    "Kai Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: MMMU",
+   "url": "https://en.wikipedia.org/wiki/MMMU"
+  },
+  {
+   "title": "MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark",
+   "url": "https://arxiv.org/abs/2409.02813"
+  },
+  {
+   "title": "Video-MMMU: Evaluating Knowledge Acquisition from Multi-Discipline Professional Videos",
+   "url": "https://arxiv.org/abs/2501.13826"
+  },
+  {
+   "title": "MMMU: A Massive Multi-discipline Multimodal Understanding and Reasoning Benchmark for Expert AGI",
+   "url": "https://arxiv.org/abs/2311.16502"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"MMMU\" (revision 1391555843), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/MMMU",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

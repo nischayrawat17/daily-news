@@ -1,0 +1,104 @@
+{
+ "id": "nitrogen-vacancy-center",
+ "title": "Nitrogen-vacancy center",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T14:57:10+00:00",
+ "tldr": "The nitrogen-vacancy center (N-V center or NV center) is one of numerous photoluminescent point defects in diamond. It consists of a nearest-neighbor pair of a nitrogen atom, which substitutes for a carbon atom, and a lattice vacancy.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The most explored and useful properties of an NV center include its spin-dependent photoluminescence (which enables measurement of the electronic spin state using optically detected magnetic resonance), and its relatively long spin coherence at room temperature, lasting up to milliseconds. The NV center energy levels are modified by magnetic fields, electric fields, temperature, and strain, which allow it to serve as a sensor of a variety of physical phenomena. Its atomic size and spin properties can form the basis for useful quantum sensors. NV centers enable nanoscale measurements of magnetic and electric fields, temperature, and mechanical strain with improved precision. Beyond sensing, NV centers have been investigated as room-temperature polarization sources for nuclear spins in diamond.\n\n### Production\n\nNatural NV centers are randomly oriented within a diamond crystal. Ion implantation techniques can enable their artificial creation in predetermined positions, as follows.\n\nNitrogen-vacancy centers are typically produced from single substitutional nitrogen centers (called C or P1 centers in diamond literature) by irradiation followed by annealing at temperatures above 700 °C. A wide range of high-energy particles is suitable for such irradiation, including electrons, protons, neutrons, ions, and gamma photons. Irradiation produces lattice vacancies, which are a part of NV centers. Those vacancies are immobile at room temperature, and annealing is required to move them. Single substitutional nitrogen produces strain in the diamond lattice; it therefore efficiently captures moving vacancies, producing the NV centers.\n\n### Structure\n\nThe nitrogen-vacancy center is a point defect in the diamond lattice. It consists of a nearest-neighbor pair of a nitrogen atom, which substitutes for a carbon atom, and a lattice vacancy.\n\nTwo charge states of this defect, neutral NV0 and negative NV−, exist. The NV0 centers can be converted into NV− by changing the Fermi level position with an external voltage (see § Net charge).\n\nOn the one hand, the neutral state is not generally used for quantum technology. The NV− state is commonly, and somewhat incorrectly, called \"the nitrogen-vacancy center\". On the other hand, the modern, detailed structural understanding of the system originates from theoretical considerations and recent electron resonance (EPR) and optically detected magnetic resonance (ODMR) studies on the paramagnetic NV0 state.\n\n### Electromagnetic coupling\n\nThe Hamiltonian dynamics of a NV center are approximated extremely well by the following sum of interactions with the electromagnetic field:\n\nEach term in the Hamiltonian can be measured under the right conditions.\n\nOptical properties. NV centers emit bright red light (3E→3A transitions), if excited off-resonantly by visible green light (3A →3E transitions). This can be done with convenient light sources such as argon or krypton lasers, frequency doubled Nd:YAG lasers, dye lasers, or He-Ne lasers. Excitation can also be achieved at energies below that of zero phonon emission.\n\nThe radiative lifetime of the 3E excited state is around 10 ns in NV- and approximately 20 ns in NV0. At room temperature the NV center's optical spectrum exhibits no sharp peaks due to thermal broadening.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The NV energy structure is by no means exceptional for a defect in diamond or other semiconductor. It was not this structure alone, but a combination of several favorable factors (previous knowledge, easy production, biocompatibility, simple initialisation, use at room temperature etc.) which suggested the use of the NV center as a qubit and quantum sensor.\n\nThe NV center can have a very long spin coherence time approaching the second regime. This is advantageous for applications in quantum sensing and quantum communication. Disadvantageous for these applications is the long radiative lifetime (~12 ns ) of the NV center and the strong phonon sideband in its emission spectrum. Both issues can be addressed by putting the NV center in an optical cavity.",
+ "connections": [
+  "Quantum annealing",
+  "Adiabatic quantum computation",
+  "Algorithmic cooling"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Nitrogen-vacancy center?",
+   "back": "The nitrogen-vacancy center (N-V center or NV center) is one of numerous photoluminescent point defects in diamond. It consists of a nearest-neighbor pair of a nitrogen atom, which substitutes for a carbon atom, and a lattice vacancy."
+  }
+ ],
+ "figure": {
+  "file": "Nitrogen-vacancy_center.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nitrogen-vacancy_center.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nitrogen-vacancy_center.png",
+  "description": "It represents the atomic structure of a diamond lattice. Included is a Nitrogen (N) Vacancy (V) center.",
+  "author": "NIST",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Introduction to Quantum Optimal Control for Quantum Sensing with Nitrogen-Vacancy Centers in Diamond",
+   "url": "https://arxiv.org/abs/2004.12119",
+   "summary": "Diamond based quantum technology is a fast emerging field with both scientific and technological importance. With the growing knowledge and experience concerning diamond based quantum systems, comes an increased demand for performance. Quantum optimal control (QOC) provides a direct solution to a number of existing challenges as well as a basis for proposed future applications. Together with a swift review of QOC strategies, quantum sensing and other relevant quantum technology applications of nitrogen-vacancy (NV) centers in diamond, we give the necessary background to summarize recent advancements in the field of QOC assisted quantum applications with NV centers in diamond.",
+   "published": "2020-04-25",
+   "authors": [
+    "Phila Rembold",
+    "Nimba Oshnik",
+    "Matthias M. Müller",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Control for Nanoscale Spectroscopy With Diamond Nitrogen-Vacancy Centers: A Short Review",
+   "url": "https://arxiv.org/abs/2102.06373",
+   "summary": "Diamond quantum technologies based on color centers have rapidly emerged in the most recent years. The nitrogen-vacancy (NV) color center has attracted a particular interest, thanks to its outstanding spin properties and optical addressability. The NV center has been used to realize innovative multimode quantum-enhanced sensors that offer an unprecedented combination of high sensitivity and spatial resolution at room temperature. The technological progress and the widening of potential sensing applications have induced an increasing demand for performance advances of NV quantum sensors. Quantum control plays a key role in responding to this demand. This short review affords an overview on…",
+   "published": "2021-02-12",
+   "authors": [
+    "Santiago Hernández-Gómez",
+    "Nicole Fabbri"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Tutorial: Magnetic resonance with nitrogen-vacancy centers in diamond---microwave engineering, materials science, and magnetometry",
+   "url": "https://arxiv.org/abs/1802.07857",
+   "summary": "This tutorial article provides a concise and pedagogical overview on negatively-charged nitrogen-vacancy (NV) centers in diamond. The research on the NV centers has attracted enormous attention for its application to quantum sensing, encompassing the areas of not only physics and applied physics but also chemistry, biology and life sciences. Nonetheless, its key technical aspects can be understood from the viewpoint of magnetic resonance. We focus on three facets of this ever-expanding research field, to which our viewpoint is especially relevant: microwave engineering, materials science, and magnetometry. In explaining these aspects, we provide a technical basis and up-to-date technologies…",
+   "published": "2018-02-22",
+   "authors": [
+    "Eisuke Abe",
+    "Kento Sasaki"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Nitrogen-vacancy center",
+   "url": "https://en.wikipedia.org/wiki/Nitrogen-vacancy_center"
+  },
+  {
+   "title": "Wikimedia Commons: Nitrogen-vacancy_center.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Nitrogen-vacancy_center.png"
+  },
+  {
+   "title": "Introduction to Quantum Optimal Control for Quantum Sensing with Nitrogen-Vacancy Centers in Diamond",
+   "url": "https://arxiv.org/abs/2004.12119"
+  },
+  {
+   "title": "Quantum Control for Nanoscale Spectroscopy With Diamond Nitrogen-Vacancy Centers: A Short Review",
+   "url": "https://arxiv.org/abs/2102.06373"
+  },
+  {
+   "title": "Tutorial: Magnetic resonance with nitrogen-vacancy centers in diamond---microwave engineering, materials science, and magnetometry",
+   "url": "https://arxiv.org/abs/1802.07857"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Nitrogen-vacancy center\" (revision 1388503355), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Nitrogen-vacancy_center",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

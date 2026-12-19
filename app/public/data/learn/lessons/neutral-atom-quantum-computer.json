@@ -1,0 +1,94 @@
+{
+ "id": "neutral-atom-quantum-computer",
+ "title": "Neutral atom quantum computer",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T14:55:34+00:00",
+ "tldr": "A neutral atom quantum computer is a type of quantum computer built using Rydberg atoms; this type has many commonalities with trapped-ion quantum computers. As of December 2023, the concept has been used to demonstrate a 48 logical qubit processor.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "To perform computation, the atoms are first trapped in a magneto-optical trap. Qubits are then encoded in the energy levels of the atoms. Initialization and operation of the computer is performed via the application of lasers on the qubits. For example, the laser can accomplish arbitrary single qubit gates and a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mi>Z</mi></mstyle></mrow></math> gate for universal quantum computation. The <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mi>Z</mi></mstyle></mrow></math> gate is carried out by leveraging the Rydberg blockade which leads to strong interactions when the qubits are physically close to each other. To perform a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mi>Z</mi></mstyle></mrow></math> gate, a Rydberg <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi></mstyle></mrow></math> pulse is applied to the control qubit, a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>2</mn><mi>π</mi></mstyle></mrow></math> on the target qubit and then a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>π</mi></mstyle></mrow></math> on the control. Measurement is enforced at the end of the computation with a camera that generates an image of the outcome by measuring the fluorescence of the atoms.\n\n### Architecture\n\nNeutral atom quantum computing makes use of several technological advancements in the field of laser cooling, magneto-optical trapping and optical tweezers. In one example of the architecture, an array of atoms is loaded into a laser cooled at micro-kelvin temperatures. In each of these atoms, two levels of hyperfine ground subspace are isolated. The qubits are prepared in some initial state using optical pumping. Logic gates are performed using optical or microwave frequency fields and the measurements are taken using resonance fluorescence. Most of these architecture are based on rubidium, caesium, ytterbium, and strontium atoms.\n\n### Single qubit gates\n\nGlobal single qubit gates on all the atoms can be done either by applying a microwave field for qubits encoded in the Hyperfine manifold such as Rb and Cs or by applying an RF magnetic field for qubits encoded in the nuclear spin such as Yb and Sr. Focused laser beams can be used to do single-site one qubit rotation using a lambda-type three level Raman scheme (see figure). In this scheme, the rotation between the qubit states is mediated by an intermediate excited state. Single qubit gate fidelities have been shown to be as high as 0.999 in state-of-the-art experiments.\n\n### Entangling gates\n\nTo do universal quantum computation, at least one two-qubit entangling gate is needed. Early proposals for gates included gates that depended on inter-atomic forces. These forces are weak and the gates were predicted to be slow. The first fast gate based on Rydberg states was proposed for charged atoms making use of the principle of Rydberg blockade. The principle was later transferred and developed further for neutral atoms. Since then, most gates that have been proposed use this principle.\n\nRydberg mediated gates. Atoms that have been excited to very large principal quantum number <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> are known as Rydberg atoms. These highly excited atoms have several desirable properties including high decay life-time and amplified couplings with electromagnetic fields.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer",
+  "Trapped-ion quantum computer",
+  "Qubit"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Neutral atom quantum computer?",
+   "back": "A neutral atom quantum computer is a type of quantum computer built using Rydberg atoms; this type has many commonalities with trapped-ion quantum computers. As of December 2023, the concept has been used to demonstrate a 48 logical qubit processor."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Benchmarking a Neutral-Atom Quantum Computer",
+   "url": "https://arxiv.org/abs/2311.04141",
+   "summary": "In this study, we simulated the algorithmic performance of a small neutral atom quantum computer and compared its performance when operating with all-to-all versus nearest-neighbor connectivity. This comparison was made using a suite of algorithmic benchmarks developed by the Quantum Economic Development Consortium. Circuits were simulated with a noise model consistent with experimental data from Nature 604, 457 (2022). We find that all-to-all connectivity improves simulated circuit fidelity by $10\\%-15\\%$, compared to nearest-neighbor connectivity.",
+   "published": "2023-11-07",
+   "authors": [
+    "N. Wagner",
+    "C. Poole",
+    "T. M. Graham",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Aquila: QuEra's 256-qubit neutral-atom quantum computer",
+   "url": "https://arxiv.org/abs/2306.11727",
+   "summary": "The neutral-atom quantum computer \"Aquila\" is QuEra's latest device available through the Braket cloud service on Amazon Web Services (AWS). Aquila is a \"field-programmable qubit array\" (FPQA) operated as an analog Hamiltonian simulator on a user-configurable architecture, executing programmable coherent quantum dynamics on up to 256 neutral-atom qubits. This whitepaper serves as an overview of Aquila and its capabilities: how it works under the hood, key performance benchmarks, and examples that demonstrate some quintessential applications. This includes an overview of neutral-atom quantum computing, as well as five examples of increasing complexity from single-qubit dynamics to…",
+   "published": "2023-06-20",
+   "authors": [
+    "Jonathan Wurtz",
+    "Alexei Bylinskii",
+    "Boris Braverman",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Neutral atom quantum computing",
+   "url": "https://arxiv.org/abs/2608.30783",
+   "summary": "Neutral atom qubits are one of the leading approaches for implementation of a large scale quantum computer. The original proposals for neutral atom qubits were formulated more than 25 years ago, with first demonstrations of a universal gate set following 10 years later. In the last few years the performance and scale of neutral atom qubit arrays has developed at a rapid pace leading to demonstrations of quantum algorithms, and logical qubits for fault tolerant error correction. This contribution reviews the physics of the neutral atom approach, surveys current capabilities, and provides an outlook for future progress.",
+   "published": "2026-08-31",
+   "authors": [
+    "M. Saffman"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Neutral atom quantum computer",
+   "url": "https://en.wikipedia.org/wiki/Neutral_atom_quantum_computer"
+  },
+  {
+   "title": "Benchmarking a Neutral-Atom Quantum Computer",
+   "url": "https://arxiv.org/abs/2311.04141"
+  },
+  {
+   "title": "Aquila: QuEra's 256-qubit neutral-atom quantum computer",
+   "url": "https://arxiv.org/abs/2306.11727"
+  },
+  {
+   "title": "Neutral atom quantum computing",
+   "url": "https://arxiv.org/abs/2608.30783"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Neutral atom quantum computer\" (revision 1357144530), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Neutral_atom_quantum_computer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
