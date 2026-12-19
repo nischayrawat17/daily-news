@@ -1,0 +1,92 @@
+{
+ "id": "legendre-moment",
+ "title": "Legendre moment",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T08:57:25+00:00",
+ "tldr": "In mathematics, Legendre moments are a type of image moment and are achieved by using the Legendre polynomial. Legendre moments are used in areas of image processing including: pattern and object recognition, image indexing, line fitting, feature extraction, edge detection, and texture analysis.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Legendre moments have been studied as a means to reduce image moment calculation complexity by limiting the amount of information redundancy through approximation.\n\n### Legendre moments\n\nSource:\n\nWith order of *m* + *n*, and object intensity function *f*(*x*,*y*):\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mrow><mi>m</mi><mi>n</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mi>m</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mn>4</mn></mrow></mfrac></mrow><munderover><mo stretchy=\"false\">∫</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow><mrow><mn>1</mn></mrow></munderover><munderover><mo stretchy=\"false\">∫</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow><mrow><mn>1</mn></mrow></munderover><msub><mi>P</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><msub><mi>P</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>x</mi><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>y</mi></mstyle></mrow></math>\n\nwhere *m*,*n* = 1, 2, 3, ...∞ with the *n*th-order Legendre polynomials being:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>a</mi><mrow><mrow><mi>k</mi><mo>,</mo><mi>n</mi></mrow></mrow></msub><msup><mi>x</mi><mrow><mi>k</mi></mrow></msup><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mi>n</mi><mo stretchy=\"false\">!</mo></mrow></mrow></mfrac></mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mi>d</mi></mrow><mrow><mrow><mi>d</mi><mi>x</mi></mrow></mrow></mfrac></mrow><mo>)</mo></mrow><mo stretchy=\"false\">[</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">]</mo></mstyle></mrow></math>\n\nwhich can also be written:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>P</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>D</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mrow></mrow></munderover><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow><mi>k</mi></mrow></msup><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mi>n</mi><mo stretchy=\"false\">−</mo><mn>2</mn><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mi>k</mi><mo stretchy=\"false\">!</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>2</mn><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo></mrow></mrow></mfrac></mrow><msup><mi>x</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>2</mn><mi>k</mi></mrow></mrow></msup></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">!</mo><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mrow></mrow></mfrac></mrow><msup><mi>x</mi><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">−</mo><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mi>n</mi><mo stretchy=\"false\">−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mn>1</mn><mo stretchy=\"false\">!</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>2</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">!</mo></mrow></mrow></mfrac></mrow><msup><mi>x</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>2</mn></mrow></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nwhere *D*(*n*) = floor(*n*/2). The set of Legendre polynomials {*Pn*(*x*)} form an orthogonal set on the interval [−1,1]:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mo stretchy=\"false\">∫</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow><mrow><mn>1</mn></mrow></msubsup><msub><mi>P</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><msub><mi>P</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>d</mi><mi>x</mi><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><mrow><mn>2</mn><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></mfrac></mrow><msub><mi>δ</mi><mrow><mrow><mi>n</mi><mi>m</mi></mrow></mrow></msub></mstyle></mrow></math>\n\nA recurrence relation can be used to compute the Legendre polynomial:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><msub><mi>P</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mi>n</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mi>x</mi><msub><mi>P</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>n</mi><msub><mi>P</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>\n\n*f*(*x*,*y*) can be written as an infinite series expansion in terms of Legendre polynomials [−1 ≤ *x*,*y* ≤ 1.]:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>m</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><msub><mi>λ</mi><mrow><mrow><mi>m</mi><mi>n</mi></mrow></mrow></msub><msub><mi>P</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><msub><mi>P</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Image moment"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Legendre moment?",
+   "back": "In mathematics, Legendre moments are a type of image moment and are achieved by using the Legendre polynomial. Legendre moments are used in areas of image processing including: pattern and object recognition, image indexing, line fitting, feature extraction, edge detection, and texture analysis."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Efficient Legendre moment computation for grey level images",
+   "url": "https://arxiv.org/abs/1403.3022",
+   "summary": "Legendre orthogonal moments have been widely used in the field of image analysis. Because their computation by a direct method is very time expensive, recent efforts have been devoted to the reduction of computational complexity. Nevertheless, the existing algorithms are mainly focused on binary images. We propose here a new fast method for computing the Legendre moments, which is not only suitable for binary images but also for grey levels. We first set up the recurrence formula of one-dimensional (1D) Legendre moments by using the recursive property of Legendre polynomials. As a result, the 1D Legendre moments of order p, Lp = Lp(0), can be expressed as a linear combination of Lp-1(1) and…",
+   "published": "2014-03-12",
+   "authors": [
+    "Guanyu Yang",
+    "Huazhong Shu",
+    "Christine Toumoulin",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Content Based Image Retrieval Using Exact Legendre Moments and Support Vector Machine",
+   "url": "https://arxiv.org/abs/1005.5437",
+   "summary": "Content Based Image Retrieval (CBIR) systems based on shape using invariant image moments, viz., Moment Invariants (MI) and Zernike Moments (ZM) are available in the literature. MI and ZM are good at representing the shape features of an image. However, non-orthogonality of MI and poor reconstruction of ZM restrict their application in CBIR. Therefore, an efficient and orthogonal moment based CBIR system is needed. Legendre Moments (LM) are orthogonal, computationally faster, and can represent image shape features compactly. CBIR system using Exact Legendre Moments (ELM) for gray scale images is proposed in this work. Superiority of the proposed CBIR system is observed over other moment…",
+   "published": "2010-05-29",
+   "authors": [
+    "Ch. Srinivasa Rao",
+    "S. Srinivas Kumar",
+    "B. Chandra Mohan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Region-based active contour with noise and shape priors",
+   "url": "https://arxiv.org/abs/0805.3218",
+   "summary": "In this paper, we propose to combine formally noise and shape priors in region-based active contours. On the one hand, we use the general framework of exponential family as a prior model for noise. On the other hand, translation and scale invariant Legendre moments are considered to incorporate the shape prior (e.g. fidelity to a reference shape). The combination of the two prior terms in the active contour functional yields the final evolution equation whose evolution speed is rigorously derived using shape derivative tools. Experimental results on both synthetic images and real life cardiac echography data clearly demonstrate the robustness to initialization and noise, flexibility and…",
+   "published": "2008-05-21",
+   "authors": [
+    "François Lecellier",
+    "Stéphanie Jehan-Besson",
+    "Jalal Fadili",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Legendre moment",
+   "url": "https://en.wikipedia.org/wiki/Legendre_moment"
+  },
+  {
+   "title": "Efficient Legendre moment computation for grey level images",
+   "url": "https://arxiv.org/abs/1403.3022"
+  },
+  {
+   "title": "Content Based Image Retrieval Using Exact Legendre Moments and Support Vector Machine",
+   "url": "https://arxiv.org/abs/1005.5437"
+  },
+  {
+   "title": "Region-based active contour with noise and shape priors",
+   "url": "https://arxiv.org/abs/0805.3218"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Legendre moment\" (revision 1265219197), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Legendre_moment",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "physics-engine",
+ "title": "Physics engine",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-19T08:58:05+00:00",
+ "tldr": "A physics engine is computer software that provides an approximate simulation of certain physical systems, typically classical dynamics, including rigid body dynamics (including collision detection), soft body dynamics, and fluid dynamics. It is of use in the domains of computer graphics, video games and film (CGI).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Their main uses are in video games (typically as middleware), in which case the simulations are in real-time. The term is sometimes used more generally to describe any software system for simulating physical phenomena, such as high-performance scientific simulation.\n\n### Description\n\nThere are generally two classes of physics engines: real-time and high-precision. High-precision physics engines require more processing power to calculate very precise physics and are usually used by scientists and prerendered computer animation, such as movies. Real-time physics engines—as used in video games and other forms of interactive computing—use simplified calculations and decreased accuracy to compute in time for the game to respond at an appropriate rate for game play. A physics engine is essentially a big calculator that does mathematics needed to simulate physics.\n\nScientific engines. One of the first general purpose computers, ENIAC, was used as a very simple type of physics engine.\n\n### Limitations\n\nA primary limit of physics engine realism is the approximated result of the constraint resolutions and collision result due to the slow convergence of algorithms. Collision detection computed at a too low frequency can result in objects passing through each other and then being repelled with an abnormal correction force. On the other hand, approximated results of reaction force is due to the slow convergence of typical Projected Gauss Seidel solver resulting in abnormal bouncing. Any type of free-moving compound physics object can demonstrate this problem, but it is especially prone to affecting chain links under high tension, and wheeled objects with actively physical bearing surfaces. Higher precision reduces the positional/force errors, but at the cost of needing greater CPU power for the calculations.\n\n### Physics processing unit (PPU)\n\nA physics processing unit (PPU) is a dedicated microprocessor designed to handle the calculations of physics, especially in the physics engine of video games. Examples of calculations involving a PPU might include rigid body dynamics, soft body dynamics, collision detection, fluid dynamics, hair and clothing simulation, finite element analysis, and fracturing of objects. The idea is that specialized processors offload time-consuming tasks from a computer's CPU, much like how a GPU performs graphics operations in the main CPU's place. The term was coined by Ageia's marketing to describe their PhysX chip to consumers.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Constraint (mathematics)",
+  "Linear complementarity problem",
+  "Motion control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Physics engine?",
+   "back": "A physics engine is computer software that provides an approximate simulation of certain physical systems, typically classical dynamics, including rigid body dynamics (including collision detection), soft body dynamics, and fluid dynamics. It is of use in the domains of computer graphics, video games and film (CGI)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review of Nine Physics Engines for Reinforcement Learning Research",
+   "url": "https://arxiv.org/abs/2407.08590",
+   "summary": "We present a review of popular simulation engines and frameworks used in reinforcement learning (RL) research, aiming to guide researchers in selecting tools for creating simulated physical environments for RL and training setups. It evaluates nine frameworks (Brax, Chrono, Gazebo, MuJoCo, ODE, PhysX, PyBullet, Webots, and Unity) based on their popularity, feature range, quality, usability, and RL capabilities. We highlight the challenges in selecting and utilizing physics engines for RL research, including the need for detailed comparisons and an understanding of each framework's capabilities. Key findings indicate MuJoCo as the leading framework due to its performance and flexibility,…",
+   "published": "2024-07-11",
+   "authors": [
+    "Michael Kaup",
+    "Cornelius Wolff",
+    "Hyerim Hwang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "IPE: Inverse Physics Engine for Video",
+   "url": "https://arxiv.org/abs/2612.06280",
+   "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a plausible interval, pinpointing its exact value requires analyzing how that attribute shapes object dynamics across frames. Accordingly, IPE formulates estimation via Bayesian fusion in a shared latent space, computing the per-cell product of an appearance prior and a kinematic likelihood to yield a dense posterior. To ensure the kinematic likelihood extracts physical properties exclusively from motion, we introduce…",
+   "published": "2026-12-03",
+   "authors": [
+    "Nuo Chen",
+    "Bangya Liu",
+    "Jian Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Dojo: A Differentiable Physics Engine for Robotics",
+   "url": "https://arxiv.org/abs/2203.00806",
+   "summary": "We present Dojo, a differentiable physics engine for robotics that prioritizes stable simulation, accurate contact physics, and differentiability with respect to states, actions, and system parameters. Dojo models hard contact and friction with a nonlinear complementarity problem with second-order cone constraints. We introduce a custom primal-dual interior-point method to solve the second order cone program for stable forward simulation over a broad range of sample rates. We obtain smooth gradient approximations with this solver through the implicit function theorem, giving gradients that are useful for downstream trajectory optimization, policy optimization, and system identification…",
+   "published": "2022-03-02",
+   "authors": [
+    "Taylor A. Howell",
+    "Simon Le Cleac'h",
+    "Jan Brüdigam",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Physics engine",
+   "url": "https://en.wikipedia.org/wiki/Physics_engine"
+  },
+  {
+   "title": "A Review of Nine Physics Engines for Reinforcement Learning Research",
+   "url": "https://arxiv.org/abs/2407.08590"
+  },
+  {
+   "title": "IPE: Inverse Physics Engine for Video",
+   "url": "https://arxiv.org/abs/2612.06280"
+  },
+  {
+   "title": "Dojo: A Differentiable Physics Engine for Robotics",
+   "url": "https://arxiv.org/abs/2203.00806"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Physics engine\" (revision 1388538903), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Physics_engine",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

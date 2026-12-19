@@ -1,0 +1,95 @@
+{
+ "id": "mlmer-srensen-gate",
+ "title": "Mølmer–Sørensen gate",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T08:57:31+00:00",
+ "tldr": "In quantum computing, Mølmer–Sørensen gate scheme (or MS gate) refers to an implementation procedure for various multi-qubit quantum logic gates used mostly in trapped ion quantum computing. This procedure is based on the original proposition by Klaus Mølmer and Anders Sørensen in 1999–2000.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This proposal was an alternative to the 1995 Cirac–Zoller controlled-NOT gate implementation for trapped ions, which requires that the system be restricted to the joint motional ground state of the ions. In an MS gate, entangled states are prepared by illuminating ions with a bichromatic light field. Mølmer and Sørensen identified two regimes in which this is possible:\n\n- A weak-field regime, where single-photon absorption is suppressed and two-photon processes interfere in a way that makes internal state dynamics insensitive to the vibrational state\n- A strong-field regime where the individual ions are coherently excited, and the motional state is highly entangled with the internal state until all undesirable excitations are deterministically removed toward the end of the interaction.\n\n### Description\n\nTo implement the scheme, two ions are irradiated with a bichromatic laser field with frequencies <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ω</mi><mrow><mrow><mi>e</mi><mi>g</mi></mrow></mrow></msub><mo stretchy=\"false\">±</mo><mi>δ</mi></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ℏ</mi><msub><mi>ω</mi><mrow><mrow><mi>e</mi><mi>g</mi></mrow></mrow></msub></mstyle></mrow></math> is the energy splitting of the qubit states and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>δ</mi><mo stretchy=\"false\">=</mo><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">+</mo><msup><mi>δ</mi><mo>′</mo></msup></mstyle></mrow></math> is a detuning close to the motional frequency <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math> of the ions. Depending on the interaction time, this produces the states\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mo stretchy=\"false\">∣</mo><mi>e</mi><mi>e</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>e</mi><mi>e</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>i</mi><mo stretchy=\"false\">|</mo><mi>g</mi><mi>g</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mrow><msqrt><mn>2</mn></msqrt></mrow></mtd></mtr><mtr><mtd><mo stretchy=\"false\">∣</mo><mi>e</mi><mi>g</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>e</mi><mi>g</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mi>i</mi><mo stretchy=\"false\">|</mo><mi>g</mi><mi>e</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mrow><msqrt><mn>2</mn></msqrt></mrow></mtd></mtr><mtr><mtd><mo stretchy=\"false\">∣</mo><mi>g</mi><mi>e</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>g</mi><mi>e</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mi>i</mi><mo stretchy=\"false\">|</mo><mi>e</mi><mi>g</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mrow><msqrt><mn>2</mn></msqrt></mrow></mtd></mtr><mtr><mtd><mo stretchy=\"false\">∣</mo><mi>g</mi><mi>g</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>g</mi><mi>g</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>i</mi><mo stretchy=\"false\">|</mo><mi>e</mi><mi>e</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mrow><msqrt><mn>2</mn></msqrt></mrow></mtd></mtr></mtable></mstyle></mrow></math>\n\nThe above is equivalent to the Ising coupling gate *Ryy(π/2)*; It can then be shown that this gate (along with arbitrary single-qubit rotation) produces a universal set of gates.\n\nAn alternative definition of MS gate equates it to *Rxx(π/2)*, and is adopted as IonQ's native gate for two-qubit entanglement.\n\n### Interaction Hamiltonian derivation\n\nLaser-atom Hamiltonian. The relevant Hamiltonian for a single trapped ion consists of the interaction between a spin-1/2 system, a harmonic oscillator trapping potential, and an external laser radiation field:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mi>H</mi></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>H</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>H</mi><mrow><mi>I</mi></mrow></msub></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>H</mi><mrow><mrow><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">p</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>H</mi><mrow><mrow><mi mathvariant=\"normal\">H</mi><mi mathvariant=\"normal\">O</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>H</mi><mrow><mrow><mi mathvariant=\"normal\">f</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">l</mi><mi mathvariant=\"normal\">d</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi>ℏ</mi><mrow><mfrac><mrow><msub><mi>ω</mi><mrow><mrow><mi>g</mi><mi>e</mi></mrow></mrow></msub></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><msub><mi>σ</mi><mrow><mi>z</mi></mrow></msub><mo stretchy=\"false\">+</mo><mi>ℏ</mi><msub><mi>ω</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><msup><mi>a</mi><mrow><mo stretchy=\"false\">†</mo></mrow></msup><mi>a</mi><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><mover><msub><mi>μ</mi><mrow><mi>e</mi></mrow></msub><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">⋅</mo><mover><mi>E</mi><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">.</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nHere, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ω</mi><mrow><mrow><mi>g</mi><mi>e</mi></mrow></mrow></msub></mstyle></mrow></math> is the energy splitting between qubit states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>a</mi><mrow><mo stretchy=\"false\">†</mo></mrow></msup></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> are the creation and annihilation operators of phonons in the ions' collective motional mode, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ℏ</mi><msub><mi>ω</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> is the energy of those phonons, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>σ</mi><mrow><mi>z</mi></mrow></msub></mstyle></mrow></math> is the Pauli Z matrix.\n\nThe third term, the interaction Hamiltonian, can be written\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>H</mi><mrow><mi>I</mi></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mover><msub><mi>μ</mi><mrow><mi>E</mi></mrow></msub><mo stretchy=\"false\">→</mo></mover><mo stretchy=\"false\">⋅</mo><mover><mi>E</mi><mo stretchy=\"false\">→</mo></mover></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">Ω</mi><msub><mi>σ</mi><mrow><mi>x</mi></mrow></msub><mi>cos</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>k</mi><mi>z</mi><mo stretchy=\"false\">−</mo><msub><mi>ω</mi><mrow><mi>L</mi></mrow></msub><mi>t</mi><mo stretchy=\"false\">+</mo><mi>ϕ</mi><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mi mathvariant=\"normal\">Ω</mi></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><msub><mi>σ</mi><mrow><mo stretchy=\"false\">+</mo></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>σ</mi><mrow><mo stretchy=\"false\">−</mo></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mo stretchy=\"false\">(</mo><mi>η</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">+</mo><msup><mi>a</mi><mrow><mo stretchy=\"false\">†</mo></mrow></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><msub><mi>ω</mi><mrow><mi>L</mi></mrow></msub><mi>t</mi><mo stretchy=\"false\">+</mo><mi>ϕ</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">+</mo><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>i</mi><mo stretchy=\"false\">(</mo><mi>η</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">+</mo><msup><mi>a</mi><mrow><mo stretchy=\"false\">†</mo></mrow></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><msub><mi>ω</mi><mrow><mi>L</mi></mrow></msub><mi>t</mi><mo stretchy=\"false\">+</mo><mi>ϕ</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nfor an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">−</mo></mstyle></mrow></math>polarized laser propagating along <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math>.\n\n### Gate properties\n\nStrong-field (fast gate) regime. In the strong field regime, ions are coherently excited and the motional state is highly entangled with the internal state until all undesirable excitations are deterministically removed toward the end of the interaction. Care must be taken to end the gate at a time when all motional modes have returned to the origin in phase space, and so the gate time is defined by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo stretchy=\"false\">⟶</mo><msub><mi>μ</mi><mrow><mi>k</mi></mrow></msub><msub><mi>t</mi><mrow><mrow><mi mathvariant=\"normal\">g</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">e</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mn>2</mn><mi>π</mi></mstyle></mrow></math> for each mode <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math>.\n\nFor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>k</mi></mrow></msub><mi>t</mi><mo stretchy=\"false\">=</mo><mn>2</mn><mi>π</mi></mstyle></mrow></math>, the second term of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> also vanishes, and so the time evolution operator becomes\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mrow><mi mathvariant=\"normal\">f</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">t</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>t</mi><mrow><mrow><mi mathvariant=\"normal\">g</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">e</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>exp</mi><mo>⁡</mo><mo stretchy=\"false\">[</mo><mi>i</mi><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo>&lt;</mo><mi>j</mi><mo stretchy=\"false\">.</mo><mi>k</mi></mrow></mrow></munder><mrow><mfrac><mrow><mrow><msub><mi>η</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>k</mi></mrow></mrow></msub><msub><mi>η</mi><mrow><mrow><mi>j</mi><mo>,</mo><mi>k</mi></mrow></mrow></msub><msub><mi mathvariant=\"normal\">Ω</mi><mrow><mi>i</mi></mrow></msub><msub><mi mathvariant=\"normal\">Ω</mi><mrow><mi>j</mi></mrow></msub></mrow></mrow><mrow><msubsup><mi>μ</mi><mrow><mi>k</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mrow></mfrac></mrow><msub><mover><mi>σ</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>i</mi></mrow></msub><msub><mover><mi>σ</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nWeak-field (slow gate) regime. Mølmer and Sørensen's original proposition considers operations in the limit <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>η</mi><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">≪</mo><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">−</mo><mi>δ</mi></mstyle></mrow></math>.",
+ "history": "Trapped ions were identified by Ignacio Cirac and Peter Zoller at the University of Innsbruck, Austria in 1995, as the first realistic system with which to implement a quantum computer, in a proposal which included a procedure for implementing a CNOT gate by coupling ions through their collective motion. A major drawback of Cirac and Zoller's scheme was that it required the trapped ion system to be restricted to its joint motional ground state, which is difficult to achieve experimentally. The Cirac-Zoller CNOT gate was not experimentally demonstrated with two ions until 8 years later, in 2003, with a fidelity of 70-80%. Around 1998, there was a collective effort to develop two-qubit gates independent of the motional state of individual ions, one of which was the scheme proposed by Klaus Mølmer and Anders Sørensen in Aarhus University, Denmark.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Qubit",
+  "Cirac–Zoller controlled-NOT gate",
+  "Controlled NOT gate"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mølmer–Sørensen gate?",
+   "back": "In quantum computing, Mølmer–Sørensen gate scheme (or MS gate) refers to an implementation procedure for various multi-qubit quantum logic gates used mostly in trapped ion quantum computing. This procedure is based on the original proposition by Klaus Mølmer and Anders Sørensen in 1999–2000."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Composite Mølmer-Sørensen gate",
+   "url": "https://arxiv.org/abs/2501.18436",
+   "summary": "The Mølmer-Sørensen (MS) gate is a two-qubit controlled-phase gate in ion traps that is highly valued due to its ability to preserve the motional state of the ions. However, its fidelity is obstructed by errors affecting the motion of the ions as well as the rotation of the qubits. In this work, we propose an amplitude-modulated composite MS gate which features high fidelity robust to gate timing, detuning and coupling errors and is also tolerant of a.c. Stark shifts and drifting detuning errors.",
+   "published": "2025-01-30",
+   "authors": [
+    "K. N. Zlatanov",
+    "S. S. Ivanov",
+    "N. V. Vitanov"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Mølmer-Sørensen Gate with Rydberg-Dressed Atoms",
+   "url": "https://arxiv.org/abs/2111.14677",
+   "summary": "Neutral atoms are building blocks of ground-up quantum many-body systems. Well-controlled and high-fidelity entangling gates are an essential component for realizing complex neutral atom architectures for quantum computing, quantum simulation, and measurement with precision better than the standard quantum limit. In this Letter we report the realization of a Mølmer-Sørensen unitary between two neutral atoms, based on adiabatic single-photon dressing to Rydberg levels. We show that this technique is highly robust to noise sources and experimental imperfections that have limited the fidelity of other approaches to neutral atom gates.",
+   "published": "2021-11-29",
+   "authors": [
+    "Michael J. Martin",
+    "Yuan-Yu Jau",
+    "Jongmin Lee",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Toward a Mølmer Sørensen Gate With .9999 Fidelity",
+   "url": "https://arxiv.org/abs/2311.15958",
+   "summary": "Realistic fault-tolerant quantum computing at reasonable overhead requires two-qubit gates with the highest possible fidelity. Typically, an infidelity of $\\lesssim 10^{-4}$ is recommended in the literature. Focusing on the phase-sensitive architecture used in laboratories and by commercial companies to implement quantum computers, we show that even under noise-free, ideal conditions, neglecting the carrier term and linearizing the Lamb-Dicke term in the Hamiltonian used for control-pulse construction for generating Mølmer-Sørensen XX gates based on the Raman scheme are not justified if the goal is an infidelity target of $10^{-4}$. We obtain these results with a gate simulator code that,…",
+   "published": "2023-11-27",
+   "authors": [
+    "Reinhold Blümel",
+    "Andrii Maksymov",
+    "Ming Li"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mølmer–Sørensen gate",
+   "url": "https://en.wikipedia.org/wiki/M%C3%B8lmer%E2%80%93S%C3%B8rensen_gate"
+  },
+  {
+   "title": "Composite Mølmer-Sørensen gate",
+   "url": "https://arxiv.org/abs/2501.18436"
+  },
+  {
+   "title": "A Mølmer-Sørensen Gate with Rydberg-Dressed Atoms",
+   "url": "https://arxiv.org/abs/2111.14677"
+  },
+  {
+   "title": "Toward a Mølmer Sørensen Gate With .9999 Fidelity",
+   "url": "https://arxiv.org/abs/2311.15958"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mølmer–Sørensen gate\" (revision 1312412070), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/M%C3%B8lmer%E2%80%93S%C3%B8rensen_gate",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "local-ternary-patterns",
+ "title": "Local ternary patterns",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T08:58:22+00:00",
+ "tldr": "Local ternary patterns (LTP) are an extension of local binary patterns (LBP). Unlike LBP, it does not threshold the pixels into 0 and 1, rather it uses a threshold constant to threshold pixels into three values.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Considering k as the threshold constant, c as the value of the center pixel, a neighboring pixel p, the result of threshold is:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>{</mo><mtable><mtr><mtd><mn>1</mn><mo>,</mo></mtd><mtd><mrow><mtext>if </mtext></mrow><mi>p</mi><mo>&gt;</mo><mi>c</mi><mo stretchy=\"false\">+</mo><mi>k</mi></mtd></mtr><mtr><mtd><mn>0</mn><mo>,</mo></mtd><mtd><mrow><mtext>if </mtext></mrow><mi>p</mi><mo>&gt;</mo><mi>c</mi><mo stretchy=\"false\">−</mo><mi>k</mi><mrow><mtext> and </mtext></mrow><mi>p</mi><mo>&lt;</mo><mi>c</mi><mo stretchy=\"false\">+</mo><mi>k</mi></mtd></mtr><mtr><mtd><mo stretchy=\"false\">−</mo><mn>1</mn></mtd><mtd><mrow><mtext>if </mtext></mrow><mi>p</mi><mo>&lt;</mo><mi>c</mi><mo stretchy=\"false\">−</mo><mi>k</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow></mstyle></mrow></math>\n\nIn this way, each thresholded pixel has one of the three values. Neighboring pixels are combined after thresholding into a ternary pattern. Computing a histogram of these ternary values will result in a large range, so the ternary pattern is split into two binary patterns. Histograms are concatenated to generate a descriptor double the size of LBP.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer science"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Local ternary patterns?",
+   "back": "Local ternary patterns (LTP) are an extension of local binary patterns (LBP). Unlike LBP, it does not threshold the pixels into 0 and 1, rather it uses a threshold constant to threshold pixels into three values."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Texture image analysis based on joint of multi directions GLCM and local ternary patterns",
+   "url": "https://arxiv.org/abs/2209.01866",
+   "summary": "Human visual brain use three main component such as color, texture and shape to detect or identify environment and objects. Hence, texture analysis has been paid much attention by scientific researchers in last two decades. Texture features can be used in many different applications in commuter vision or machine learning problems. Since now, many different approaches have been proposed to classify textures. Most of them consider the classification accuracy as the main challenge that should be improved. In this article, a new approach is proposed based on combination of two efficient texture descriptor, co-occurrence matrix and local ternary patterns (LTP). First of all, basic local binary…",
+   "published": "2022-09-05",
+   "authors": [
+    "Akshakhi Kumar Pritoonka",
+    "Faeze Kiani"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Background Modeling Using Adaptive Pixelwise Kernel Variances in a Hybrid Feature Space",
+   "url": "https://arxiv.org/abs/1511.01631",
+   "summary": "Recent work on background subtraction has shown developments on two major fronts. In one, there has been increasing sophistication of probabilistic models, from mixtures of Gaussians at each pixel [7], to kernel density estimates at each pixel [1], and more recently to joint domainrange density estimates that incorporate spatial information [6]. Another line of work has shown the benefits of increasingly complex feature representations, including the use of texture information, local binary patterns, and recently scale-invariant local ternary patterns [4]. In this work, we use joint domain-range based estimates for background and foreground scores and show that dynamically choosing kernel…",
+   "published": "2015-11-05",
+   "authors": [
+    "Manjunath Narayana",
+    "Allen Hanson",
+    "Erik Learned-Miller"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Salient Object Detection by LTP Texture Characterization on Opposing Color Pairs under SLICO Superpixel Constraint",
+   "url": "https://arxiv.org/abs/2201.00439",
+   "summary": "The effortless detection of salient objects by humans has been the subject of research in several fields, including computer vision as it has many applications. However, salient object detection remains a challenge for many computer models dealing with color and textured images. Herein, we propose a novel and efficient strategy, through a simple model, almost without internal parameters, which generates a robust saliency map for a natural image. This strategy consists of integrating color information into local textural patterns to characterize a color micro-texture. Most models in the literature that use the color and texture features treat them separately. In our case, it is the simple,…",
+   "published": "2022-01-03",
+   "authors": [
+    "Didier Ndayikengurukiye",
+    "Max Mignotte"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Local ternary patterns",
+   "url": "https://en.wikipedia.org/wiki/Local_ternary_patterns"
+  },
+  {
+   "title": "Texture image analysis based on joint of multi directions GLCM and local ternary patterns",
+   "url": "https://arxiv.org/abs/2209.01866"
+  },
+  {
+   "title": "Background Modeling Using Adaptive Pixelwise Kernel Variances in a Hybrid Feature Space",
+   "url": "https://arxiv.org/abs/1511.01631"
+  },
+  {
+   "title": "Salient Object Detection by LTP Texture Characterization on Opposing Color Pairs under SLICO Superpixel Constraint",
+   "url": "https://arxiv.org/abs/2201.00439"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Local ternary patterns\" (revision 1378946575), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Local_ternary_patterns",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "m-theory-learning-framework",
+ "title": "M-theory (learning framework)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-19T08:59:07+00:00",
+ "tldr": "In machine learning and computer vision, M-theory is a learning framework inspired by feed-forward processing in the ventral stream of visual cortex and originally developed for recognition and classification of objects in visual scenes. M-theory was later applied to other areas, such as speech recognition.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "On certain image recognition tasks, algorithms based on a specific instantiation of M-theory, HMAX, achieved human-level performance. The core principle of M-theory is extracting representations invariant under various transformations of images (translation, scale, 2D and 3D rotation and others). In contrast with other approaches using invariant representations, in M-theory they are not hardcoded into the algorithms, but learned. M-theory also shares some principles with compressed sensing. The theory proposes multilayered hierarchical learning architecture, similar to that of visual cortex.\n\n### Intuition\n\nInvariant representations. A great challenge in visual recognition tasks is that the same object can be seen in a variety of conditions. It can be seen from different distances, different viewpoints, under different lighting, partially occluded, etc. In addition, for particular classes objects, such as faces, highly complex specific transformations may be relevant, such as changing facial expressions. For learning to recognize images, it is greatly beneficial to factor out these variations. It results in much simpler classification problem and, consequently, in great reduction of sample complexity of the model.\n\nA simple computational experiment illustrates this idea. Two instances of a classifier were trained to distinguish images of planes from those of cars.\n\n### Theoretical aspects\n\nFrom orbits to distribution measures. To implement the ideas described in previous sections, one need to know how to derive a computationally efficient invariant representation of an image. Such unique representation for each image can be characterized as it appears by a set of one-dimensional probability distributions (empirical distributions of the dot-products between image and a set of templates stored during unsupervised learning). These probability distributions in their turn can be described by either histograms or a set of statistical moments of it, as it will be shown below.\n\nOrbit <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>O</mi><mrow><mi>I</mi></mrow></msub></mstyle></mrow></math> is a set of images <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mi>I</mi></mstyle></mrow></math> generated from a single image <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>I</mi></mstyle></mrow></math> under the action of the group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo>,</mo><mi mathvariant=\"normal\">∀</mi><mi>g</mi><mo stretchy=\"false\">∈</mo><mi>G</mi></mstyle></mrow></math>.\n\nIn other words, images of an object and of its transformations correspond to an orbit <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>O</mi><mrow><mi>I</mi></mrow></msub></mstyle></mrow></math>.\n\n### Relation to biology\n\nM-theory is based on a quantitative theory of the ventral stream of visual cortex. Understanding how visual cortex works in object recognition is still a challenging task for neuroscience. Humans and primates are able to memorize and recognize objects after seeing just couple of examples unlike any state-of-the art machine vision systems that usually require a lot of data in order to recognize objects. Prior to the use of visual neuroscience in computer vision has been limited to early vision for deriving stereo algorithms (e.g.,) and to justify the use of DoG (derivative-of-Gaussian) filters and more recently of Gabor filters. No real attention has been given to biologically plausible features of higher complexity.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Applications to computer vision. In authors applied M-theory to unconstrained face recognition in natural photographs. Unlike the DAR (detection, alignment, and recognition) method, which handles clutter by detecting objects and cropping closely around them so that very little background remains, this approach accomplishes detection and alignment implicitly by storing transformations of training images (templates) rather than explicitly detecting and aligning or cropping faces at test time. This system is built according to the principles of a recent theory of invariance in hierarchical networks and can evade the clutter problem generally problematic for feedforward systems.",
+ "connections": [
+  "Machine learning",
+  "Computer vision",
+  "Compressed sensing",
+  "Sample complexity"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is M-theory?",
+   "back": "In machine learning and computer vision, M-theory is a learning framework inspired by feed-forward processing in the ventral stream of visual cortex and originally developed for recognition and classification of objects in visual scenes. M-theory was later applied to other areas, such as speech recognition."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Computational role of eccentricity dependent cortical magnification",
+   "url": "https://arxiv.org/abs/1406.1770",
+   "summary": "We develop a sampling extension of M-theory focused on invariance to scale and translation. Quite surprisingly, the theory predicts an architecture of early vision with increasing receptive field sizes and a high resolution fovea -- in agreement with data about the cortical magnification factor, V1 and the retina. From the slope of the inverse of the magnification factor, M-theory predicts a cortical \"fovea\" in V1 in the order of $40$ by $40$ basic units at each receptive field size -- corresponding to a foveola of size around $26$ minutes of arc at the highest resolution, $\\approx 6$ degrees at the lowest resolution. It also predicts uniform scale invariance over a fixed range of scales…",
+   "published": "2014-06-06",
+   "authors": [
+    "Tomaso Poggio",
+    "Jim Mutch",
+    "Leyla Isik"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hyperspectral Pigment Analysis of Cultural Heritage Artifacts Using the Opaque Form of Kubelka-Munk Theory",
+   "url": "https://arxiv.org/abs/2104.04884",
+   "summary": "Kubelka-Munk (K-M) theory has been successfully used to estimate pigment concentrations in the pigment mixtures of modern paintings in spectral imagery. In this study the single-constant K-M theory has been utilized for the classification of green pigments in the Selden Map of China, a navigational map of the South China Sea likely created in the early seventeenth century. Hyperspectral data of the map was collected at the Bodleian Library, University of Oxford, and can be used to estimate the pigment diversity, and spatial distribution, within the map. This work seeks to assess the utility of analyzing the data in the K/S space from Kubelka-Munk theory, as opposed to the traditional…",
+   "published": "2021-04-11",
+   "authors": [
+    "Abu Md Niamul Taufique",
+    "David W. Messinger"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Machine Learning Gravity Compactifications on Negatively Curved Manifolds",
+   "url": "https://arxiv.org/abs/2501.00093",
+   "summary": "Constructing the landscape of vacua of higher-dimensional theories of gravity by directly solving the low-energy (semi-)classical equations of motion is notoriously difficult. In this work, we investigate the feasibility of Machine Learning techniques as tools for solving the equations of motion for general warped gravity compactifications. As a proof-of-concept we use Neural Networks to solve the Einstein PDEs on non-trivial three manifolds obtained by filling one or more cusps of hyperbolic manifolds. While in three dimensions an Einstein metric is also locally hyperbolic, the generality and scalability of Machine Learning methods, the availability of explicit families of hyperbolic…",
+   "published": "2024-12-30",
+   "authors": [
+    "G. Bruno De Luca"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: M-theory (learning framework)",
+   "url": "https://en.wikipedia.org/wiki/M-theory_(learning_framework)"
+  },
+  {
+   "title": "Computational role of eccentricity dependent cortical magnification",
+   "url": "https://arxiv.org/abs/1406.1770"
+  },
+  {
+   "title": "Hyperspectral Pigment Analysis of Cultural Heritage Artifacts Using the Opaque Form of Kubelka-Munk Theory",
+   "url": "https://arxiv.org/abs/2104.04884"
+  },
+  {
+   "title": "Machine Learning Gravity Compactifications on Negatively Curved Manifolds",
+   "url": "https://arxiv.org/abs/2501.00093"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"M-theory (learning framework)\" (revision 1387414533), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/M-theory_(learning_framework)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
