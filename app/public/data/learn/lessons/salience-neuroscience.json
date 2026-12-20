@@ -1,0 +1,93 @@
+{
+ "id": "salience-neuroscience",
+ "title": "Salience (neuroscience)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:47:11+00:00",
+ "tldr": "Salience (also called saliency, from Latin *saliō* meaning \"leap, spring\") is the property by which something stands out. Salient events are an attentional mechanism by which organisms learn and survive; those organisms can focus their limited perceptual and cognitive resources on the pertinent (that is, salient) subset of the sensory data available to them.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Saliency typically arises from contrasts between items and their neighborhood. They might be represented, for example, by a red dot surrounded by white dots, or by a flickering message indicator of an answering machine, or a loud noise in an otherwise quiet environment. Saliency detection is often studied in the context of the visual system, but similar mechanisms operate in other sensory systems. Just what is salient can be influenced by training: for example, for human subjects particular letters can become salient by training.\n\n### Neuroanatomy\n\nThe brain component named the hippocampus helps with the assessment of salience and context by using past memories to filter new incoming stimuli, and placing those that are most important into long term memory. The entorhinal cortex is the pathway into and out of the hippocampus, and is an important part of the brain's memory network; research shows that it is a brain region that suffers damage early on in Alzheimer's disease, one of the effects of which is altered (diminished) salience.\n\nThe pulvinar nuclei (in the thalamus) modulate physical/perceptual salience in attentional selection.\n\nOne group of neurons (i.e., D1-type medium spiny neurons) within the nucleus accumbens shell (NAcc shell) assigns appetitive motivational salience (\"want\" and \"desire\", which includes a motivational component), a.k.a.\n\n### In psychology\n\nThe term is widely used in the study of perception and cognition to refer to any aspect of a stimulus that, for any of many reasons, stands out from the rest. Salience may be the result of emotional, motivational or cognitive factors and is not necessarily associated with physical factors such as intensity, clarity or size. Although salience is thought to determine attentional selection, salience associated with physical factors does not necessarily influence selection of a stimulus.\n\nSalience bias. Salience bias (also referred to as perceptual salience) is a cognitive bias that predisposes individuals to focus on or attend to items, information, or stimuli that are more prominent, visible, or emotionally striking.\n\n### In interaction design\n\nSalience in design draws from the cognitive aspects of attention, and applies it to the making of 2D and 3D objects. When designing computer and screen interfaces, salience helps draw attention to certain objects like buttons and signify affordance, so designers can utilize this aspect of perception to guide users.\n\nThere are several variables used to direct attention:\n\n- Color. Hue, saturation, and value can all be used to call attention to areas or objects within an interface, and de-emphasize others.\n- Size. Object size and proportion to surrounding elements creates visual hierarchy, both in interactive elements like buttons, but also within informative elements like text.\n- Position. An object's orientation or spatial arrangement in relation to the surrounding objects creates differentiation to invite action.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Attention (machine learning)",
+  "Computer vision",
+  "Gradient descent"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Salience?",
+   "back": "Salience (also called saliency, from Latin *saliō* meaning \"leap, spring\") is the property by which something stands out. Salient events are an attentional mechanism by which organisms learn and survive; those organisms can focus their limited perceptual and cognitive resources on the pertinent (that is, salient) subset of the sensory data available to them."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Review of Visual Saliency Detection with Comprehensive Information",
+   "url": "https://arxiv.org/abs/1803.03391",
+   "summary": "Visual saliency detection model simulates the human visual system to perceive the scene, and has been widely used in many vision tasks. With the acquisition technology development, more comprehensive information, such as depth cue, inter-image correspondence, or temporal relationship, is available to extend image saliency detection to RGBD saliency detection, co-saliency detection, or video saliency detection. RGBD saliency detection model focuses on extracting the salient regions from RGBD images by combining the depth information. Co-saliency detection model introduces the inter-image correspondence constraint to discover the common salient object in an image group. The goal of video…",
+   "published": "2018-03-09",
+   "authors": [
+    "Runmin Cong",
+    "Jianjun Lei",
+    "Huazhu Fu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Review of Co-saliency Detection Technique: Fundamentals, Applications, and Challenges",
+   "url": "https://arxiv.org/abs/1604.07090",
+   "summary": "Co-saliency detection is a newly emerging and rapidly growing research area in computer vision community. As a novel branch of visual saliency, co-saliency detection refers to the discovery of common and salient foregrounds from two or more relevant images, and can be widely used in many computer vision tasks. The existing co-saliency detection algorithms mainly consist of three components: extracting effective features to represent the image regions, exploring the informative cues or factors to characterize co-saliency, and designing effective computational frameworks to formulate co-saliency. Although numerous methods have been developed, the literature is still lacking a deep review and…",
+   "published": "2016-04-24",
+   "authors": [
+    "Dingwen Zhang",
+    "Huazhu Fu",
+    "Junwei Han",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Testing the effectiveness of saliency-based explainability in NLP using randomized survey-based experiments",
+   "url": "https://arxiv.org/abs/2211.15351",
+   "summary": "As the applications of Natural Language Processing (NLP) in sensitive areas like Political Profiling, Review of Essays in Education, etc. proliferate, there is a great need for increasing transparency in NLP models to build trust with stakeholders and identify biases. A lot of work in Explainable AI has aimed to devise explanation methods that give humans insights into the workings and predictions of NLP models. While these methods distill predictions from complex models like Neural Networks into consumable explanations, how humans understand these explanations is still widely unexplored. Innate human tendencies and biases can handicap the understanding of these explanations in humans, and…",
+   "published": "2022-11-25",
+   "authors": [
+    "Adel Rahimi",
+    "Shaurya Jain"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Salience (neuroscience)",
+   "url": "https://en.wikipedia.org/wiki/Salience_(neuroscience)"
+  },
+  {
+   "title": "Review of Visual Saliency Detection with Comprehensive Information",
+   "url": "https://arxiv.org/abs/1803.03391"
+  },
+  {
+   "title": "A Review of Co-saliency Detection Technique: Fundamentals, Applications, and Challenges",
+   "url": "https://arxiv.org/abs/1604.07090"
+  },
+  {
+   "title": "Testing the effectiveness of saliency-based explainability in NLP using randomized survey-based experiments",
+   "url": "https://arxiv.org/abs/2211.15351"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Salience (neuroscience)\" (revision 1375896164), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Salience_(neuroscience)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

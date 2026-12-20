@@ -1,0 +1,107 @@
+{
+ "id": "pyramid-image-processing",
+ "title": "Pyramid (image processing)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:45:17+00:00",
+ "tldr": "Pyramid, or pyramid representation, is a type of multi-scale signal representation developed by the computer vision, image processing and signal processing communities, in which a signal or an image is subject to repeated smoothing and subsampling. Pyramid representation is a predecessor to scale-space representation and multiresolution analysis.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Pyramid generation\n\nThere are two main types of pyramids: lowpass and bandpass.\n\nA lowpass pyramid is made by smoothing the image with an appropriate smoothing filter and then subsampling the smoothed image, usually by a factor of 2 along each coordinate direction. The resulting image is then subjected to the same procedure, and the cycle is repeated multiple times. Each cycle of this process results in a smaller image with increased smoothing, but with decreased spatial sampling density (that is, decreased image resolution). If illustrated graphically, the entire multi-scale representation will look like a pyramid, with the original image on the bottom and each cycle's resulting smaller image stacked one atop the other.\n\n### Pyramid generation kernels\n\nA variety of different smoothing kernels have been proposed for generating pyramids. Among the suggestions that have been given, the *binomial kernels* arising from the binomial coefficients stand out as a particularly useful and theoretically well-founded class. Thus, given a two-dimensional image, we may apply the (normalized) binomial filter (1/4, 1/2, 1/4) typically twice or more along each spatial dimension and then subsample the image by a factor of two. This operation may then proceed as many times as desired, leading to a compact and efficient multi-scale representation. If motivated by specific requirements, intermediate scale levels may also be generated where the subsampling stage is sometimes left out, leading to an *oversampled* or *hybrid pyramid*.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Alternative representation. In the early days of computer vision, pyramids were used as the main type of multi-scale representation for computing multi-scale image features from real-world image data. More recent techniques include scale-space representation, which has been popular among some researchers due to its theoretical foundation, the ability to decouple the subsampling stage from the multi-scale representation, the more powerful tools for theoretical analysis as well as the ability to compute a representation at *any* desired scale, thus avoiding the algorithmic problems of relating image representations at different resolution. Nevertheless, pyramids are still frequently used for expressing computationally efficient approximations to scale-space representation.\n\nDetail manipulation.",
+ "connections": [
+  "Signal",
+  "Computer vision",
+  "Signal processing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Pyramid?",
+   "back": "Pyramid, or pyramid representation, is a type of multi-scale signal representation developed by the computer vision, image processing and signal processing communities, in which a signal or an image is subject to repeated smoothing and subsampling. Pyramid representation is a predecessor to scale-space representation and multiresolution analysis."
+  }
+ ],
+ "figure": {
+  "file": "Image_pyramid.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Image_pyramid.svg/960px-Image_pyramid.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Image_pyramid.svg",
+  "description": "Illustration of an image pyramid with 5 levels.",
+  "author": "Cmglee",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Data Pyramid for Embodied Manipulation: A Survey",
+   "url": "https://arxiv.org/abs/2607.24744",
+   "summary": "Multimodal foundation models learned to see and to speak by consuming the whole internet. Embodied agents admit no such shortcut, since they require data that couple observations with physical states and actions. These signals can be provided, to varying degrees, by multiple data sources. In this work, we organize the embodied data ecosystem as a \"pyramid'' spanning five complementary sources: real-robot data, UMI-style data, egocentric and exocentric data, simulation data, and general vision-language data. We organize the pyramid around the tension between scalability and robot alignment, and further characterize each source in terms of data quality, diversity, reusability, and physical…",
+   "published": "2026-07-27",
+   "authors": [
+    "Yifan Ye",
+    "Yankai Fu",
+    "Yaoxu Lv",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Fractal Pyramid Networks",
+   "url": "https://arxiv.org/abs/2106.14694",
+   "summary": "We propose a new network architecture, the Fractal Pyramid Networks (PFNs) for pixel-wise prediction tasks as an alternative to the widely used encoder-decoder structure. In the encoder-decoder structure, the input is processed by an encoding-decoding pipeline that tries to get a semantic large-channel feature. Different from that, our proposed PFNs hold multiple information processing pathways and encode the information to multiple separate small-channel features. On the task of self-supervised monocular depth estimation, even without ImageNet pretrained, our models can compete or outperform the state-of-the-art methods on the KITTI dataset with much fewer parameters. Moreover, the visual…",
+   "published": "2021-06-28",
+   "authors": [
+    "Zhiqiang Deng",
+    "Huimin Yu",
+    "Yangqi Long"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Spatiotemporal Pyramid Flow Matching for Climate Emulation",
+   "url": "https://arxiv.org/abs/2512.02268",
+   "summary": "Generative models have the potential to transform the way we emulate Earth's changing climate. Previous generative approaches rely on weather-scale autoregression for climate emulation, but this is inherently slow for long climate horizons and has yet to demonstrate stable rollouts under nonstationary forcings. Here, we introduce Spatiotemporal Pyramid Flows (SPF), a new class of flow matching approaches that model data hierarchically across spatial and temporal scales. Inspired by cascaded video models, SPF partitions the generative trajectory into a spatiotemporal pyramid, progressively increasing spatial resolution to reduce computation and coupling each stage with an associated…",
+   "published": "2025-12-01",
+   "authors": [
+    "Jeremy Andrew Irvin",
+    "Jiaqi Han",
+    "Zikui Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Pyramid (image processing)",
+   "url": "https://en.wikipedia.org/wiki/Pyramid_(image_processing)"
+  },
+  {
+   "title": "Wikimedia Commons: Image_pyramid.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Image_pyramid.svg"
+  },
+  {
+   "title": "Data Pyramid for Embodied Manipulation: A Survey",
+   "url": "https://arxiv.org/abs/2607.24744"
+  },
+  {
+   "title": "Fractal Pyramid Networks",
+   "url": "https://arxiv.org/abs/2106.14694"
+  },
+  {
+   "title": "Spatiotemporal Pyramid Flow Matching for Climate Emulation",
+   "url": "https://arxiv.org/abs/2512.02268"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Pyramid (image processing)\" (revision 1387400781), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Pyramid_(image_processing)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

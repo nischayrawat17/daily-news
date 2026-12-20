@@ -1,0 +1,106 @@
+{
+ "id": "integrated-circuit",
+ "title": "Integrated circuit",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:46:07+00:00",
+ "tldr": "An integrated circuit (IC), also known as a microchip or simply chip, is a compact assembly of electronic circuits formed from various electronic components, such as transistors, resistors, and capacitors, and their interconnections. These components are fabricated onto a thin, flat piece (\"chip\") of semiconductor material, most commonly silicon.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Integrated circuits are integral to a wide variety of electronic devices, including computers, smartphones, and televisions, and perform functions such as data processing, control, memory, mass storage and power management. They have transformed the field of electronics by enabling device miniaturization, improving performance and reducing cost. Compared to assemblies built from discrete components, integrated circuits are orders of magnitude smaller, faster, more energy-efficient, and less expensive, allowing for a very high transistor count. Its capability for mass production, its high reliability, and the standardized, modular approach of integrated circuit design facilitated rapid replacement of designs using discrete transistors. Today, ICs are present in virtually all electronic devices and have revolutionized modern technology.\n\n### Terminology\n\nAn \"integrated circuit\" is formally defined as:\n\nA circuit in which all or some of the circuit elements are inseparably associated and electrically interconnected so that it is considered to be indivisible for the purposes of construction and commerce.\n\nIn its strict sense, the term refers to a single-piece circuit construction – originally called a \"monolithic integrated circuit\" – consisting of an entire circuit built on a single piece of silicon. In general usage, \"integrated circuit\" can also apply to circuits constructed using technologies such as 3D IC, 2.5D IC, MCM, thin-film transistors, thick-film technology, or hybrid integrated circuits. The distinction between the strict and the broader definitions is often relevant in debates on whether Moore's law remains applicable.\n\n### Design\n\nThe cost of designing and developing a complex integrated circuit is quite high, normally in the multiple tens of millions of dollars. Therefore, it only makes economic sense to produce integrated circuit products with high production volume, so the non-recurring engineering (NRE) costs are spread across typically millions of production units.\n\nModern semiconductor chips have billions of components, and are far too complex to be designed by hand. Software tools to help the designer are essential. Electronic design automation (EDA), also referred to as electronic computer-aided design (ECAD), is a category of software tools for designing electronic systems, including integrated circuits. The tools work together in a design flow that engineers use to design, verify, and analyze entire semiconductor chips.\n\n### Types\n\nIntegrated circuits can be broadly classified into analog, digital and mixed-signal, consisting of analog and digital signaling on the same IC.\n\nDigital integrated circuits can contain billions of logic gates, flip-flops, multiplexers, and other circuits in a few square millimeters. The small size of these circuits allows high speed, low power dissipation, and reduced manufacturing cost compared with board-level integration. These digital ICs, typically microprocessors, DSPs, and microcontrollers, use boolean algebra to process \"one\" and \"zero\" signals.\n\nAmong the most advanced integrated circuits are the microprocessors or \"cores\", used in personal computers, cell-phones, etc. Several cores may be integrated together in a single IC or chip.",
+ "history": "The first integrated circuits. A precursor to the integrated circuit was small ceramic substrates known as *micromodules*, each containing a single miniaturized electronic component. These modules could be assembled and interconnected into a two- or three-dimensional compact grid. The idea, considered highly promising in 1957, was proposed to the U.S. Army by Jack Kilby, leading to the short-lived Micromodule Program (similar in spirit to 1951's Project Tinkertoy). However, as the project gained traction, Kilby devised a fundamentally new approach: the integrated circuit itself.\n\nNewly employed by Texas Instruments, Kilby recorded his initial ideas concerning the integrated circuit in July 1958, successfully demonstrating the first working example of an integrated circuit on 12 September 1958.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer performance",
+  "Moore's law",
+  "Software engineering"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Integrated circuit?",
+   "back": "An integrated circuit (IC), also known as a microchip or simply chip, is a compact assembly of electronic circuits formed from various electronic components, such as transistors, resistors, and capacitors, and their interconnections. These components are fabricated onto a thin, flat piece (\"chip\") of semiconductor material, most commonly silicon."
+  }
+ ],
+ "figure": {
+  "file": "EPROM_Microchip_SuperMacro.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/EPROM_Microchip_SuperMacro.jpg/960px-EPROM_Microchip_SuperMacro.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:EPROM_Microchip_SuperMacro.jpg",
+  "description": "An EPROM microchip die showing the detail of the integrated circuit itself and the silver wires which connect the die to legs of the chip. The image covers an area of approximately 5 by 4 mm. This is a high-magnification view of the die in the chip in the foreground of this image:…",
+  "author": "Zephyris",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Spiking Neural Network Integrated Circuits: A Review of Trends and Future Directions",
+   "url": "https://arxiv.org/abs/2203.07006",
+   "summary": "In this paper, we reviewed Spiking neural network (SNN) integrated circuit designs and analyzed the trends among mixed-signal cores, fully digital cores and large-scale, multi-core designs. Recently reported SNN integrated circuits are compared under three broad categories: (a) Large-scale multi-core designs that have dedicated NOC for spike routing, (b) digital single-core designs and (c) mixed-signal single-core designs. Finally, we finish the paper with some directions for future progress.",
+   "published": "2022-03-14",
+   "authors": [
+    "Arindam Basu",
+    "Charlotte Frenkel",
+    "Lei Deng",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Extending Silicon Lifetime: A Review of Design Techniques for Reliable Integrated Circuits",
+   "url": "https://arxiv.org/abs/2503.21165",
+   "summary": "Reliability has become an increasing concern in modern computing. Integrated circuits (ICs) are the backbone of modern computing devices across industries, including artificial intelligence (AI), consumer electronics, healthcare, automotive, industrial, and aerospace. Moore Law has driven the semiconductor IC industry toward smaller dimensions, improved performance, and greater energy efficiency. However, as transistors shrink to atomic scales, aging-related degradation mechanisms such as Bias Temperature Instability (BTI), Hot Carrier Injection (HCI), Time-Dependent Dielectric Breakdown (TDDB), Electromigration (EM), and stochastic aging-induced variations have become major reliability…",
+   "published": "2025-03-27",
+   "authors": [
+    "Shaik Jani Babu",
+    "Fan Hu",
+    "Linyu Zhu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Detection Methods for Die Attachment and Wire Bonding Defects in Integrated Circuit Manufacturing",
+   "url": "https://arxiv.org/abs/2206.07481",
+   "summary": "Defect detection plays a vital role in the manufacturing process of integrated circuits (ICs). Die attachment and wire bonding are two steps of the manufacturing process that determine the power and signal transmission quality and dependability in an IC. This paper presents a survey or literature review of the methods used for detecting these defects based on different sensing modalities used including optical, radiological, acoustical, and infrared thermography. A discussion of the detection methods used is provided in this survey. Both conventional and deep learning approaches for detecting die attachment and wire bonding defects are considered along with challenges and future research…",
+   "published": "2022-06-02",
+   "authors": [
+    "Lamia Alam",
+    "Nasser Kehtarnavaz"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Integrated circuit",
+   "url": "https://en.wikipedia.org/wiki/Integrated_circuit"
+  },
+  {
+   "title": "Wikimedia Commons: EPROM_Microchip_SuperMacro.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:EPROM_Microchip_SuperMacro.jpg"
+  },
+  {
+   "title": "Spiking Neural Network Integrated Circuits: A Review of Trends and Future Directions",
+   "url": "https://arxiv.org/abs/2203.07006"
+  },
+  {
+   "title": "Extending Silicon Lifetime: A Review of Design Techniques for Reliable Integrated Circuits",
+   "url": "https://arxiv.org/abs/2503.21165"
+  },
+  {
+   "title": "A Survey of Detection Methods for Die Attachment and Wire Bonding Defects in Integrated Circuit Manufacturing",
+   "url": "https://arxiv.org/abs/2206.07481"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Integrated circuit\" (revision 1389558096), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Integrated_circuit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

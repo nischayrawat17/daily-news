@@ -1,0 +1,95 @@
+{
+ "id": "quantum-programming",
+ "title": "Quantum programming",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:47:14+00:00",
+ "tldr": "Quantum programming refers to the process of designing and implementing algorithms that operate on quantum systems, typically using quantum circuits composed of quantum gates, measurements, and classical control logic. These circuits are developed to manipulate quantum states for specific computational tasks or experimental outcomes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Quantum programs may be executed on quantum processors, simulated on classical hardware, or implemented through laboratory instrumentation for research purposes. When working with quantum processor-based systems, quantum programming languages provide high-level abstractions to express quantum algorithms efficiently. These languages often integrate with classical programming environments and support hybrid quantum-classical workflows. The development of quantum software has been strongly influenced by the open-source community, with many toolkits and frameworks—such as Qrisp, Qiskit, Cirq, PennyLane, and qBraid SDK—available under open licenses. Quantum programming can also be used to model or control experimental systems through quantum instrumentation and sensor-based platforms.\n\n### Quantum instruction sets\n\nQuantum instruction sets are used to turn higher level algorithms into physical instructions that can be executed on quantum processors. Sometimes these instructions are specific to a given hardware platform, e.g. ion traps or superconducting qubits.\n\nBlackbird. Blackbird is a quantum instruction set and intermediate representation used by Xanadu Quantum Technologies and Strawberry Fields. It is designed to represent continuous-variable quantum programs that can run on photonic quantum hardware.\n\ncQASM. cQASM, also known as common QASM, is a hardware-agnostic quantum assembly language which guarantees the interoperability between all the quantum compilation and simulation tools. It was introduced by the QCA Lab at TUDelft.\n\nOpenQASM.\n\n### Quantum software development kits\n\nQuantum software development kits provide collections of tools to create and manipulate quantum programs. They also provide the means to simulate the quantum programs or prepare them to be run using cloud-based quantum devices and self-hosted quantum devices.\n\nSDKs with access to quantum processors. The following software development kits can be used to run quantum circuits on prototype quantum devices, as well as on simulators.\n\nCirq. An open source project developed by Google, which uses the Python programming language to create and manipulate quantum circuits. Programs written in Cirq can be run on IonQ, Pasqal, Rigetti, and Alpine Quantum Technologies.\n\nClassiq.\n\n### Quantum programming languages\n\nThere are two main groups of quantum programming languages: imperative quantum programming languages and functional quantum programming languages.\n\nImperative languages. The most prominent representatives of the imperative languages are QCL, LanQ and Q|SI&gt;.\n\nGuppy. Guppy is an open-source quantum programming language that was developed at Quantinuum. It is embedded in Python, and designed to express programs containing complex control flow in Pythonic syntax, as illustrated in the example below:\n\nIn Guppy, qubits are linear types, and the compiler tries to enforce linearity (preventing qubits from being leaked or copied, for example).\n\nThe Guppy compiler is packaged with an emulator. Programs are compiled to an intermediate representation called HUGR, suitable for submission to Quantinuum's quantum devices.\n\nKet.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Inductive programming",
+  "Open-source software",
+  "Adiabatic quantum computation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum programming?",
+   "back": "Quantum programming refers to the process of designing and implementing algorithms that operate on quantum systems, typically using quantum circuits composed of quantum gates, measurements, and classical control logic. These circuits are developed to manipulate quantum states for specific computational tasks or experimental outcomes."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Introduction to Quantum Programming in Quipper",
+   "url": "https://arxiv.org/abs/1304.5485",
+   "summary": "Quipper is a recently developed programming language for expressing quantum computations. This paper gives a brief tutorial introduction to the language, through a demonstration of how to make use of some of its key features. We illustrate many of Quipper's language features by developing a few well known examples of Quantum computation, including quantum teleportation, the quantum Fourier transform, and a quantum circuit for addition.",
+   "published": "2013-04-19",
+   "authors": [
+    "Alexander S. Green",
+    "Peter LeFanu Lumsdaine",
+    "Neil J. Ross",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Quantum Programming Languages",
+   "url": "https://arxiv.org/abs/2606.26254",
+   "summary": "Quantum computing has seen multiple recent breakthroughs and is getting closer to demonstrations of an exponential advantage over classical computing for certain problems. Programmers will require high-level, general-purpose, executable programming languages to express quantum solutions clearly and effectively, and the field has already produced a wide variety of such languages. This paper presents a language classification framework and uses it to survey ten popular quantum programming languages. The findings include conceptual and experimental comparisons that result in a list of challenges for future language design.",
+   "published": "2026-06-24",
+   "authors": [
+    "Quan Do",
+    "Hersh Gupta",
+    "Xiyuan Cao",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Integration of Quantum Accelerators with High Performance Computing -- A Review of Quantum Programming Tools",
+   "url": "https://arxiv.org/abs/2309.06167",
+   "summary": "Quantum computing (QC) introduces a novel mode of computation with the possibility of greater computational power that remains to be exploited - presenting exciting opportunities for high performance computing (HPC) applications. However, recent advancements in the field have made clear that QC does not supplant conventional HPC, but can rather be incorporated into current heterogeneous HPC infrastructures as an additional accelerator, thereby enabling the optimal utilization of both paradigms. The desire for such integration significantly affects the development of software for quantum computers, which in turn influences the necessary software infrastructure. To date, previous review…",
+   "published": "2023-09-12",
+   "authors": [
+    "Amr Elsharkawy",
+    "Xiao-Ting Michelle To",
+    "Philipp Seitz",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum programming",
+   "url": "https://en.wikipedia.org/wiki/Quantum_programming"
+  },
+  {
+   "title": "An Introduction to Quantum Programming in Quipper",
+   "url": "https://arxiv.org/abs/1304.5485"
+  },
+  {
+   "title": "A Survey of Quantum Programming Languages",
+   "url": "https://arxiv.org/abs/2606.26254"
+  },
+  {
+   "title": "Integration of Quantum Accelerators with High Performance Computing -- A Review of Quantum Programming Tools",
+   "url": "https://arxiv.org/abs/2309.06167"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum programming\" (revision 1390585898), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_programming",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

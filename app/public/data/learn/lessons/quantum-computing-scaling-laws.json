@@ -1,0 +1,58 @@
+{
+ "id": "quantum-computing-scaling-laws",
+ "title": "Quantum computing scaling laws",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:46:01+00:00",
+ "tldr": "Quantum computing scaling laws (sometimes abbreviated as QC scaling laws) are a set of observations describing the exponential growth of various aspects of quantum computer development. The most important scaling laws in quantum computing are Rose's law, Neven's law, and Schoelkopf's law.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These laws are named after prominent quantum computing researchers and predict continued improvement in quantum computer performance in the coming years. However, these laws are more empirical rules of thumb and predictions based on observations rather than immutable truths, and technological development may bring unexpected challenges and breakthroughs.\n\n### Rose's law\n\nRose's law observes that the number of qubits on chips doubles roughly every 18 months. The law is often described as the quantum-computing equivalent of Moore's law. The term was coined by Steve Jurvetson after meeting D-Wave founder Geordie Rose. This law attempts to measure rapid processor scaling, though different quantum computing technologies may follow different trajectories depending on their design constraints.\n\n### Neven's law\n\nNeven's law states that the computational power of quantum computers appears to be growing at a doubly exponential rate. In other words, not only is computational power increasing exponentially—that exponential growth is itself accelerating exponentially.\n\nThe law is named for Hartmut Neven, Google's Quantum AI team lead, named one of Fast Company's Most Creative People of 2020. He has remarked: \"It's not one company versus another, but rather, humankind versus nature—or humankind with nature.\" Neven's law suggests that quantum advantage may emerge much sooner than linear or simple exponential models predict, thanks to compounding improvements.\n\nSome authors have noted that the conceptual basis of Neven's law—compounding exponential trends due to qubit growth and Hilbert space scaling—was discussed earlier.\n\n### Schoelkopf's law\n\nSchoelkopf's law observes that decoherence times in quantum computing roughly improve tenfold every three years. Decoherence time indicates how long a quantum state remains stable enough for computation. After that, interference from the environment causes the state to decay, losing quantum information. Extending coherence is critical for running complex quantum algorithms reliably. Named after Robert J. Schoelkopf, this scaling law addresses one of quantum computing's most fundamental challenges.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum computing scaling laws?",
+   "back": "Quantum computing scaling laws (sometimes abbreviated as QC scaling laws) are a set of observations describing the exponential growth of various aspects of quantum computer development. The most important scaling laws in quantum computing are Rose's law, Neven's law, and Schoelkopf's law."
+  }
+ ],
+ "figure": {
+  "file": "A_quantum_simulator_based_on_11_superconducting_qubits.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/A_quantum_simulator_based_on_11_superconducting_qubits.png/960px-A_quantum_simulator_based_on_11_superconducting_qubits.png",
+  "page": "https://commons.wikimedia.org/wiki/File:A_quantum_simulator_based_on_11_superconducting_qubits.png",
+  "description": "SEM image of 11 superconducting qubits chip. The qubits are connected in a chain to form a new type of quantum simulator. Here, you can consider the key architectural elements of superconducting devices as transmon qubits based on sub-100nm Josephson Junctions, microwave coplanar resonators, and…",
+  "author": "FMNLab",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum computing scaling laws",
+   "url": "https://en.wikipedia.org/wiki/Quantum_computing_scaling_laws"
+  },
+  {
+   "title": "Wikimedia Commons: A_quantum_simulator_based_on_11_superconducting_qubits.png",
+   "url": "https://commons.wikimedia.org/wiki/File:A_quantum_simulator_based_on_11_superconducting_qubits.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum computing scaling laws\" (revision 1371224103), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_computing_scaling_laws",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

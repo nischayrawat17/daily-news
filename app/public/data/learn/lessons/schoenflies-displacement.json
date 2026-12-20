@@ -1,0 +1,43 @@
+{
+ "id": "schoenflies-displacement",
+ "title": "Schoenflies displacement",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:47:08+00:00",
+ "tldr": "Schoenflies (or Schönflies) displacement (or motion) named after Arthur Moritz Schoenflies is a rigid body motion consisting of linear motion in three dimensional space plus one orientation around an axis with fixed direction. In robotic manipulation this is a common motion as many pick and place operations require moving an object from one plane and placing it with a different orientation onto another parallel plane (*e.g.*, placement of components on a circuit board).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These robots are commonly called Schoenflies-motion generators. Because the SCARA manipulator was one of the first manipulators providing similar motion, this is often referred to as SCARA-type motion. Today, many robotic manipulators, including some with parallel kinematic architecture, are used in industry for applications ranging from the manufacture of electronics to food processing and packaging industry.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Parallel manipulator",
+  "Articulated robot",
+  "Delta robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Schoenflies displacement?",
+   "back": "Schoenflies (or Schönflies) displacement (or motion) named after Arthur Moritz Schoenflies is a rigid body motion consisting of linear motion in three dimensional space plus one orientation around an axis with fixed direction. In robotic manipulation this is a common motion as many pick and place operations require moving an object from one plane and placing it with a different orientation onto another parallel plane (*e.g.*, placement of components on a circuit board)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Schoenflies displacement",
+   "url": "https://en.wikipedia.org/wiki/Schoenflies_displacement"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Schoenflies displacement\" (revision 1375208654), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Schoenflies_displacement",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

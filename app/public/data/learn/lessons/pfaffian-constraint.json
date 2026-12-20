@@ -1,0 +1,77 @@
+{
+ "id": "pfaffian-constraint",
+ "title": "Pfaffian constraint",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:46:15+00:00",
+ "tldr": "In dynamics, a Pfaffian constraint is a way to describe a dynamical system in the form:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>s</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>s</mi></mrow></mrow></msub><mi>d</mi><msub><mi>u</mi><mrow><mi>s</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>A</mi><mrow><mi>r</mi></mrow></msub><mi>d</mi><mi>t</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo>;</mo><mspace width=\"0.278em\"></mspace><mi>r</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mi>L</mi></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> is the number of equations in a system of constraints, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>s</mi></mrow></mrow></msub><mo>,</mo><msub><mi>A</mi><mrow><mi>r</mi></mrow></msub></mstyle></mrow></math> are functions of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo>,</mo><msub><mi>u</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>u</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> only. In other words, it is a 1-form on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math>.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Types\n\nA Pfaffian constraint is integrable iff it is holonomic. Otherwise, it is non-integrable or nonholonomic.\n\nA Pfaffian constraint is scleronomous, or scleronomic, iff the coefficients <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>s</mi></mrow></mrow></msub><mo>,</mo><msub><mi>A</mi><mrow><mi>r</mi></mrow></msub></mstyle></mrow></math> do not depend on time. Otherwise, it is rheonomous, or rheonomic.\n\nA Pffafian constraint is catastatic iff <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>A</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>. Otherwise, it is acatastatic.\n\nThese together produce 8 types of Pffafian constraints, all of which are possible: {non-integrable, integrable} × {scleronomous, rheonomous} × {catastatic, acatastatic}.\n\nA Pffafian constraint *system* is scleronomous/catastic iff all its constraints are scleronomous/catastic.\n\nPfaffian constraints are named after Johann Friedrich Pfaff, who studied the problem of Pfaff: Find the necessary and sufficient conditions for a Pfaffian constraint system to be integrable.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Pendulum. Consider a pendulum. Because of how the motion of the weight is constrained by the arm, the velocity vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mover><mi>V</mi><mo>→</mo></mover></mrow></mstyle></mrow></math> of the weight must be perpendicular at all times to the position vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mover><mi>L</mi><mo>→</mo></mover></mrow></mstyle></mrow></math>. Because these vectors are always orthogonal, their dot product must be zero. Both position and velocity of the mass can be defined in terms of an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>-<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math> coordinate system:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mover><mi>L</mi><mo>→</mo></mover></mrow><mo stretchy=\"false\">⋅</mo><mrow><mover><mi>V</mi><mo>→</mo></mover></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mi>x</mi></mtd></mtr><mtr><mtd><mi>y</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">⋅</mo><mrow><mo>[</mo><mtable><mtr><mtd><mover><mi>x</mi><mo>˙</mo></mover></mtd></mtr><mtr><mtd><mover><mi>y</mi><mo>˙</mo></mover></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>\n\nSimplifying the dot product yields:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mover><mi>x</mi><mo>˙</mo></mover><mo stretchy=\"false\">+</mo><mi>y</mi><mover><mi>y</mi><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mi>x</mi><mrow><mfrac><mrow><mrow><mrow><mtext>d</mtext></mrow><mi>x</mi></mrow></mrow><mrow><mrow><mrow><mtext>d</mtext></mrow><mi>t</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mi>y</mi><mrow><mfrac><mrow><mrow><mrow><mtext>d</mtext></mrow><mi>y</mi></mrow></mrow><mrow><mrow><mrow><mtext>d</mtext></mrow><mi>t</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>\n\nWe multiply both sides by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mtext>d</mtext></mrow><mi>t</mi></mstyle></mrow></math>. This results in the Pfaffian form of the constraint equation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mrow><mtext>d</mtext></mrow><mi>x</mi><mo stretchy=\"false\">+</mo><mi>y</mi><mrow><mtext>d</mtext></mrow><mi>y</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>\n\nThis Pfaffian form is useful, as we may integrate it to solve for the holonomic constraint equation of the system, if one exists. In this case, the integration is rather trivial:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">∫</mo><mi>x</mi><mrow><mtext>d</mtext></mrow><mi>x</mi><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">∫</mo><mi>y</mi><mrow><mtext>d</mtext></mrow><mi>y</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo stretchy=\"false\">=</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mi>C</mi></mstyle></mrow></math>\n\nWhere C is the constant of integration.",
+ "connections": [
+  "Constraint (mathematics)",
+  "Chain rule (probability)",
+  "Motion planning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Pfaffian constraint?",
+   "back": "In dynamics, a Pfaffian constraint is a way to describe a dynamical system in the form:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>s</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>s</mi></mrow></mrow></msub><mi>d</mi><msub><mi>u</mi><mrow><mi>s</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>A</mi><mrow><mi>r</mi></mrow></msub><mi>d</mi><mi>t</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo>;</mo><mspace width=\"0.278em\"></mspace><mi>r</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mi>L</mi></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> is the number of equations in a system of constraints, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>s</mi></mrow></mrow></msub><mo>,</mo><msub><mi>A</mi><mrow><mi>r</mi></mrow></msub></mstyle></mrow></math> are functions of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo>,</mo><msub><mi>u</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>u</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> only. In other words, it is a 1-form on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math>."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Unified Framework for Kinematic Simulation of Rigid Foldable Structures",
+   "url": "https://arxiv.org/abs/2601.10225",
+   "summary": "Origami-inspired structures with rigid panels now span thick, kirigami, and multi-sheet realizations, making unified kinematic analysis essential. Yet a general method that consolidates their loop constraints has been lacking. We present an automated approach that generates the Pfaffian constraint matrix for arbitrary rigid foldable structures (RFS). From a minimally extended data schema, the tool constructs the facet-hinge graph, extracts a minimum cycle basis that captures all constraints, and assembles a velocity-level constraint matrix via screw theory that encodes coupled rotation and translation loop closure. The framework computes and visualizes deploy and fold motions across diverse…",
+   "published": "2026-01-15",
+   "authors": [
+    "Dongwook Kwak",
+    "Geonhee Cho",
+    "Jiook Chung",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Floating-base manipulation on zero-perturbation manifolds",
+   "url": "https://arxiv.org/abs/2307.02383",
+   "summary": "To achieve high-dexterity motion planning on floating-base systems, the base dynamics induced by arm motions must be treated carefully. In general, it is a significant challenge to establish a fixed-base frame during tasking due to forces and torques on the base that arise directly from arm motions (e.g. arm drag in low Reynolds environments and arm momentum in high Reynolds environments). While thrusters can in theory be used to regulate the vehicle pose, it is often insufficient to establish a stable pose for precise tasking, whether the cause be due to underactuation, modeling inaccuracy, suboptimal control parameters, or insufficient power. We propose a solution that asks the thrusters…",
+   "published": "2023-07-05",
+   "authors": [
+    "Brian A. Bittner",
+    "Jason Reid",
+    "Kevin C. Wolfe"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Pfaffian constraint",
+   "url": "https://en.wikipedia.org/wiki/Pfaffian_constraint"
+  },
+  {
+   "title": "A Unified Framework for Kinematic Simulation of Rigid Foldable Structures",
+   "url": "https://arxiv.org/abs/2601.10225"
+  },
+  {
+   "title": "Floating-base manipulation on zero-perturbation manifolds",
+   "url": "https://arxiv.org/abs/2307.02383"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Pfaffian constraint\" (revision 1365854907), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Pfaffian_constraint",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

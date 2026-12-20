@@ -1,0 +1,107 @@
+{
+ "id": "parallel-robot",
+ "title": "Parallel manipulator",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T11:45:11+00:00",
+ "tldr": "A parallel manipulator is a mechanical system that uses several computer-controlled serial chains to support a single platform, or end-effector. Perhaps, the best known parallel manipulator is formed from six linear actuators that support a movable base for devices such as flight simulators.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This device is called a Stewart platform or the Gough-Stewart platform in recognition of the engineers who first designed and used them. Also known as parallel robots, or generalized Stewart platforms (in the Stewart platform, the actuators are paired together on both the basis and the platform), these systems are articulated robots that use similar mechanisms for the movement of either the robot on its base, or one or more manipulator arms. Their 'parallel' distinction, as opposed to a serial manipulator, is that the end effector (or 'hand') of this linkage (or 'arm') is directly connected to its base by a number of (usually three or six) separate and independent linkages working simultaneously. No geometrical parallelism is implied.\n\n### Design features\n\nA parallel manipulator is designed so that each chain is usually short, simple and can thus be rigid against unwanted movement, compared to a serial manipulator. Errors in one chain's positioning are averaged in conjunction with the others, rather than being cumulative. Each actuator must still move within its own degree of freedom, as for a serial robot; however in the parallel robot the off-axis flexibility of a joint is also constrained by the effect of the other chains. It is this closed-loop stiffness that makes the overall parallel manipulator stiff relative to its components, unlike the serial chain that becomes progressively less rigid with more components.\n\n### Lower mobility\n\nA manipulator can move an object with up to 6 degrees of freedom (DoF), determined by 3 translation *3T* and 3 rotation *3R* coordinates for full *3T3R m*obility. However, when a manipulation task requires less than 6 DoF, the use of lower mobility manipulators, with fewer than 6 DoF, may bring advantages in terms of simpler architecture, easier control, faster motion and lower cost.  For example, the 3 DoF Delta robot has lower *3T* mobility and has proven to be very successful for rapid pick-and-place translational positioning applications. The workspace of lower mobility manipulators may be decomposed into `motion' and `constraint' subspaces. For example, 3 position coordinates constitute the motion subspace of the 3 DoF Delta robot and the 3 orientation coordinates are in the constraint subspace.\n\n### Comparison to serial manipulators\n\nMost robot applications require rigidity. Serial robots may achieve this by using high-quality rotary joints that permit movement in one axis but are rigid against movement outside this. Any joint permitting movement *must* also have this movement under deliberate control by an actuator. A movement requiring several axes thus requires a number of such joints. Unwanted flexibility or sloppiness in one joint causes a similar sloppiness in the arm, which may be amplified by the distance between the joint and the end-effectuor: there is no opportunity to brace one joint's movement against another.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Major industrial applications of these devices are:\n\n- flight simulators\n- Driving simulator\n- in work processes\n- photonics / optical fiber alignment\n- handwriting machines,\n\nThey have also become more popular:\n\n- in high speed, high-accuracy positioning with limited workspace, such as in assembly of PCBs\n- as micro manipulators mounted on the end effector of larger but slower serial manipulators\n- as high speed/high-precision milling machines\n\nParallel robots are usually more limited in the workspace; for instance, they generally cannot reach around obstacles. The calculations involved in performing a desired manipulation (forward kinematics) are also usually more difficult and can lead to multiple solutions.\n\nTwo examples of popular parallel robots are the Stewart platform and the Delta robot.",
+ "connections": [
+  "Serial manipulator",
+  "Stewart platform",
+  "Robot",
+  "Robot end effector",
+  "Actuator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Parallel manipulator?",
+   "back": "A parallel manipulator is a mechanical system that uses several computer-controlled serial chains to support a single platform, or end-effector. Perhaps, the best known parallel manipulator is formed from six linear actuators that support a movable base for devices such as flight simulators."
+  }
+ ],
+ "figure": {
+  "file": "Hexapod0a.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hexapod0a.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Hexapod0a.png",
+  "description": "Hexapod structure schema personal picture: made with Hamapatch and Povray software",
+  "author": "Pantoine",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "A review of cuspidal serial and parallel manipulators",
+   "url": "https://arxiv.org/abs/2210.05204",
+   "summary": "Cuspidal robots can move from one inverse or direct kinematic solution to another without ever passing through a singularity. These robots have remained unknown because almost all industrial robots do not have this feature. However, in fact, industrial robots are the exceptions. Some robots appeared recently in the industrial market can be shown to be cuspidal but, surprisingly, almost nobody knows it and robot users meet difficulties in planning trajectories with these robots. This paper proposes a review on the fundamental and application aspects of cuspidal robots. It addresses the important issues raised by these robots for the design and planning of trajectories. The identification of…",
+   "published": "2022-10-11",
+   "authors": [
+    "Philippe Wenger",
+    "Damien Chablat"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Analysis of a 3-RUU Parallel Manipulator",
+   "url": "https://arxiv.org/abs/2103.09037",
+   "summary": "The aim of this paper is to give a detailed examination of the input and output singularities of a 3-RUU parallel manipulator in the translational operation mode. This task is achieved by using algebraic constraint equations. For this type of manipulator a complete workspace representation in Study coordinates is presented after elimination of the input parameters. Both, input and output singularities are mapped into a Study subspace as well as into the joint space. Therewith a detailed singularity investigation of the translational operation mode of a 3-RUU parallel manipulator is provided. This paper is an extended version of a previous publication. The addendum comprises the discovery of…",
+   "published": "2021-03-16",
+   "authors": [
+    "Thomas Stigger",
+    "Johannes Siegele",
+    "Daniel F. Scharler",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "On Forward Kinematics of a 3SPR Parallel Manipulator",
+   "url": "https://arxiv.org/abs/2205.15518",
+   "summary": "In this paper, a new numerical method to solve the forward kinematics (FK) of a parallel manipulator with three-limb spherical-prismatic-revolute (3SPR) structure is presented. Unlike the existing numerical approaches that rely on computation of the manipulator's Jacobian matrix and its inverse at each iteration, the proposed algorithm requires much less computations to estimate the FK parameters. A cost function is introduced that measures the difference of the estimates from the actual FK values. At each iteration, the problem is decomposed into two steps. First, the estimates of the platform orientation from the heave estimates are obtained. Then, heave estimates are updated by moving in…",
+   "published": "2022-05-31",
+   "authors": [
+    "Masoud Roudneshin",
+    "Kamran Ghaffari",
+    "Amir G. Aghdam"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Parallel manipulator",
+   "url": "https://en.wikipedia.org/wiki/Parallel_manipulator"
+  },
+  {
+   "title": "Wikimedia Commons: Hexapod0a.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Hexapod0a.png"
+  },
+  {
+   "title": "A review of cuspidal serial and parallel manipulators",
+   "url": "https://arxiv.org/abs/2210.05204"
+  },
+  {
+   "title": "Analysis of a 3-RUU Parallel Manipulator",
+   "url": "https://arxiv.org/abs/2103.09037"
+  },
+  {
+   "title": "On Forward Kinematics of a 3SPR Parallel Manipulator",
+   "url": "https://arxiv.org/abs/2205.15518"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Parallel manipulator\" (revision 1387117661), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Parallel_manipulator",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
