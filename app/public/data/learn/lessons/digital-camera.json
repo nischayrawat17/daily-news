@@ -1,0 +1,94 @@
+{
+ "id": "digital-camera",
+ "title": "Digital camera",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-20T16:57:02+00:00",
+ "tldr": "A digital camera, also called a digicam, is a camera that uses digital storage to capture images. Most cameras produced since the start of the 21st century are digital, largely replacing cameras that captured images on photographic film or film stock.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Many digital cameras are now integrated into mobile devices such as smartphones. However, high-end dedicated digital cameras are still commonly used by professionals. Digital cameras typically use a lens with an alterable diaphragm to focus light. The diaphragm and shutter work to admit a controlled amount of light to the image. This process is the same as previously used film cameras. However, digital cameras use an image pickup device that is electronic, compared to chemical. Additionally, digital cameras can display images on a screen immediately after being recorded, and store and delete images from stored memory. Many digital cameras can also record moving videos with sound. Some digital cameras have the ability to crop and stitch pictures and perform other kinds of image editing.\n\n### Image sensors\n\nThe two major types of digital image sensors are CCD and CMOS. A CCD sensor has one amplifier for all the pixels, while each pixel in a CMOS active-pixel sensor has its own amplifier. Compared to CCDs, CMOS sensors use less power. Cameras with a small sensor use a back-side-illuminated CMOS (BSI-CMOS) sensor. The image processing capabilities of the camera determine the outcome of the final image quality much more than the sensor type.\n\nSensor resolution. The resolution of a digital camera is often limited by the image sensor that turns light into discrete signals. The brighter the image at a given point on the sensor, the larger the value that is read for that pixel. Depending on the physical structure of the sensor, a color filter array may be used, which requires demosaicing to recreate a full-color image.\n\n### Types of digital cameras\n\nDigital cameras come in a wide range of sizes, prices, and capabilities. In addition to general-purpose digital cameras, specialized cameras including multispectral imaging equipment and astrographs are used for scientific, military, medical, and other special purposes.\n\nCompacts. Compact cameras are intended to be portable (pocketable) and are particularly suitable for casual \"snapshots\". Point-and-shoot cameras usually fall under this category.\n\nMany incorporate a retractable lens assembly that provides optical zoom. In most models, an auto-actuating lens cover protects the lens from elements. Most ruggedized or water-resistant models do not retract, and most with superzoom capability do not retract fully.\n\nCompact cameras are usually designed to be easy to use.\n\n### Integration into other devices\n\nMany devices have a built-in digital camera, including, for example, smartphones, mobile phones, PDAs and laptop computers. Built-in cameras generally store the images in the JPEG file format, although cameras in Apple's iPhone line have used the HEIC format since 2017.\n\nMobile phones incorporating digital cameras were introduced in Japan in 2001 by J-Phone. In 2003 camera phones outsold stand-alone digital cameras, and in 2006 they outsold film and digital stand-alone cameras. Five billion camera phones were sold in five years, and by 2007 more than half of the installed base of all mobile phones were camera phones. Sales of separate cameras peaked in 2008.",
+ "history": "20th-Century and Early Development. The first semiconductor image sensor was the charge-coupled device (CCD), invented by Willard S. Boyle and George E. Smith at Bell Labs in 1969, based on MOS capacitor technology. The NMOS active-pixel sensor was later invented by Tsutomu Nakamura's team at Olympus in 1985, which led to the development of the CMOS active-pixel sensor (CMOS sensor) at the NASA Jet Propulsion Laboratory in 1993.\n\nIn the 1960s, Eugene F. Lally of the Jet Propulsion Laboratory was thinking about how to use a mosaic photo sensor to capture digital images. His idea was to take pictures of the planets and stars while travelling through space to give information about the astronauts' position. As with Texas Instruments employee Willis Adcock's filmless camera (US patent 4,057,830) in 1972, the technology had yet to catch up with the concept.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Digital image processing",
+  "Android (robot)",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Digital camera?",
+   "back": "A digital camera, also called a digicam, is a camera that uses digital storage to capture images. Most cameras produced since the start of the 21st century are digital, largely replacing cameras that captured images on photographic film or film stock."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Colorimetric Calibration of a Digital Camera",
+   "url": "https://arxiv.org/abs/1708.04685",
+   "summary": "In this paper, we introduce a novel - physico-chemical - approach for calibration of a digital camera chip. This approach utilizes results of measurement of incident light spectra of calibration films of different levels of gray for construction of calibration curve (number of incident photons vs. image pixel intensity) for each camera pixel. We show spectral characteristics of such corrected digital raw image files (a primary camera signal) and demonstrate their suitability for next image processing and analysis.",
+   "published": "2017-08-14",
+   "authors": [
+    "Renata Rychtarikova",
+    "Pavel Soucek",
+    "Dalibor Stys"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Novel Digital Camera with the PCIe Interface",
+   "url": "https://arxiv.org/abs/2010.15433",
+   "summary": "Digital cameras are commonly used for diagnostic purposes in large-scale physics experiments. A typical image diagnostic system consists of an optical setup, digital camera, frame grabber, image processing CPU, and data analysis tool. The standard architecture of the imaging system has a number of disadvantages. Data transmitted from a camera are buffered multiple times and must be converted between various protocols before they are finally transmitted to the host memory. Such an architecture makes the system quite complicated, limits its performance and, in consequence, increases its price. The limitations are even more critical for control or protection systems operating in real-time.…",
+   "published": "2020-10-29",
+   "authors": [
+    "D. Makowski",
+    "A. Mielczarek"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Generative Model for Digital Camera Noise Synthesis",
+   "url": "https://arxiv.org/abs/2303.09199",
+   "summary": "Noise synthesis is a challenging low-level vision task aiming to generate realistic noise given a clean image along with the camera settings. To this end, we propose an effective generative model which utilizes clean features as guidance followed by noise injections into the network. Specifically, our generator follows a UNet-like structure with skip connections but without downsampling and upsampling layers. Firstly, we extract deep features from a clean image as the guidance and concatenate a Gaussian noise map to the transition point between the encoder and decoder as the noise source. Secondly, we propose noise synthesis blocks in the decoder in each of which we inject Gaussian noise to…",
+   "published": "2023-03-16",
+   "authors": [
+    "Mingyang Song",
+    "Yang Zhang",
+    "Tunç O. Aydın",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Digital camera",
+   "url": "https://en.wikipedia.org/wiki/Digital_camera"
+  },
+  {
+   "title": "Colorimetric Calibration of a Digital Camera",
+   "url": "https://arxiv.org/abs/1708.04685"
+  },
+  {
+   "title": "Novel Digital Camera with the PCIe Interface",
+   "url": "https://arxiv.org/abs/2010.15433"
+  },
+  {
+   "title": "A Generative Model for Digital Camera Noise Synthesis",
+   "url": "https://arxiv.org/abs/2303.09199"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Digital camera\" (revision 1391947617), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Digital_camera",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

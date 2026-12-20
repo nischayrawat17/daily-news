@@ -1,0 +1,95 @@
+{
+ "id": "quantum-threat",
+ "title": "Quantum threat",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T16:56:25+00:00",
+ "tldr": "Q-Day (also Q Day and sometimes as Y2Q) or simply the quantum threat refers to the theoretical date when quantum computers have reached the point where they can break the asymmetric encryption that secures the vast majority of the digital world today. Although the exact date remains uncertain, governments, standards bodies, and major technology companies increasingly argue that the more immediate challenge is not predicting Q-Day but completing post-quantum cryptography (PQC) migration before vulnerable cryptography reaches end-of-life.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This concept, similar to the year 2000 problem (Y2K) concept in that it was both a pre-planned future date and the actual date of the Y2K event, differs in that the Q-Day cannot be circled on a calendar currently because no one knows when it will occur. Virtually during every discussion of this topic, people will mention it as an extension of the post-quantum cryptography (PQC).\n\n### Timeline assessments\n\nThere is no consensus on when it will happen. The Global Risk Institute's *Quantum Threat Timeline Report 2024* found that most specialists expect a cryptographically relevant quantum computer to emerge sometime in the 2030s or later. By its seventh edition, in March 2026, the same report called such a machine \"quite possible\" within ten years.\n\nRegardless of when a cryptographically relevant quantum computer arrives, organizations face concrete migration timelines. The National Institute of Standards and Technology (NIST) finalized its first NIST Post-Quantum Cryptography Standardization in 2024, governments including the United States, United Kingdom, Australia, and the European Union have published migration roadmaps, and several major technology companies have announced internal migration targets around 2029.\n\n### Risks\n\nBlockchains get singled out, and proof-of-work ones like Bitcoin and Ethereum especially. A wallet address comes from a public key, and where that key has been reused or simply left exposed on the ledger, someone with a real code-breaker could in theory work back to the private key and start forging transactions. That March 2026 Google paper raised awareness of this issue.\n\nAnother problem is harvest now, decrypt later (HNDL): a surveillance strategy that consists of scooping up encrypted traffic and storing it for several years until a quantum computer can open it. So anything already sent that needs to stay secret for five or ten years and more is, in a real sense, already exposed.\n\nThe US National Security Memorandum 10 orders every federal agency to finish its post-quantum move by 2035.\n\n### Post-quantum cryptography\n\nFrom 2016, the National Institute of Standards and Technology (NIST) conducted a multi-year public evaluation of candidate post-quantum algorithms, receiving 82 submissions. In August 2024 the first three standards were finalized: FIPS 203 (ML-KEM, out of CRYSTALS-Kyber), meant as the everyday general-purpose encryption; FIPS 204 (ML-DSA, from CRYSTALS-Dilithium) for signatures; and FIPS 205 (SLH-DSA, from SPHINCS+), kept as a backup signature scheme that leans on entirely different maths, just in case. A fourth, FIPS 206, built on FALCON (FN-DSA), was still being written as 2024 closed. In March 2025 NIST added a fifth algorithm, HQC, as a code-based backup. It also set a timeline: RSA and ECC are to be deprecated after 2030 and disallowed by 2035.",
+ "history": "Modern secure communications rely on public-key infrastructure (PKI), in which mathematically related key pairs, one public, one private, are used to encrypt and authenticate data. The security of the most widely deployed systems rests on the computational hardness of two problems. One is integer factorization, the thing RSA sits on, used all over the web, in email, in digital certificates. The other is the discrete logarithm, which is what elliptic-curve cryptography (ECC) rests on, the workhorse behind TLS/SSL, phones, and most everyday web security.\n\nUntil recently the experts assumed that classical computers, even the biggest supercomputers, cannot crack these at any size that matters, not in a human lifetime, not in many of them. Shor's algorithm, on a large enough fault-tolerant quantum computer, would do both in polynomial time and leave those systems wide open.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Post-quantum cryptography",
+  "Quantum cryptography",
+  "Cryptography",
+  "Elliptic-curve cryptography",
+  "Public-key cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum threat?",
+   "back": "Q-Day (also Q Day and sometimes as Y2Q) or simply the quantum threat refers to the theoretical date when quantum computers have reached the point where they can break the asymmetric encryption that secures the vast majority of the digital world today. Although the exact date remains uncertain, governments, standards bodies, and major technology companies increasingly argue that the more immediate challenge is not predicting Q-Day but completing post-quantum cryptography (PQC) migration before vulnerable cryptography reaches end-of-life."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Strategic Roadmap for Quantum- Resistant Security: A Framework for Preparing Industries for the Quantum Threat",
+   "url": "https://arxiv.org/abs/2411.09995",
+   "summary": "As quantum computing continues to advance, its ability to compromise widely used cryptographic systems projects a significant challenge to modern cybersecurity. This paper outlines a strategic roadmap for industries to anticipate and mitigate the risks posed by quantum attacks. Our study explores the development of a quantum-resistant cryptographic solutioning framework for the industry, offering a practical and strategic approach to mitigating quantum attacks. We, here, propose a novel strategic framework, coined name STL-QCRYPTO, outlines tailored, industry-specific methodologies to implement quantum-safe security systems, ensuring long-term protection against the disruptive potential of…",
+   "published": "2024-11-15",
+   "authors": [
+    "Arit Kumar Bishwas",
+    "Mousumi Sen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Computing and Cybersecurity Education: A Novel Curriculum for Enhancing Graduate STEM Learning",
+   "url": "https://arxiv.org/abs/2503.09375",
+   "summary": "Quantum computing is an emerging paradigm with the potential to transform numerous application areas by addressing problems considered intractable in the classical domain. However, its integration into cyberspace introduces significant security and privacy challenges. The exponential rise in cyber attacks, further complicated by quantum capabilities, poses serious risks to financial systems and national security. The scope of quantum threats extends beyond traditional software, operating system, and network vulnerabilities, necessitating a shift in cybersecurity education. Traditional cybersecurity education, often reliant on didactic methods, lacks hands on, student centered learning…",
+   "published": "2025-03-12",
+   "authors": [
+    "Suryansh Upadhyay",
+    "Koustubh Phalak",
+    "Jungeun Lee",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards security recommendations for public-key infrastructures for production environments in the post-quantum era",
+   "url": "https://arxiv.org/abs/2105.01324",
+   "summary": "Quantum computing technologies pose a significant threat to the currently employed public-key cryptography protocols. In this paper, we discuss the impact of the quantum threat on public key infrastructures (PKIs), which are used as a part of security systems for protecting production environments. We analyze security issues of existing models with a focus on requirements for a fast transition to post-quantum solutions. Although our primary focus is on the attacks with quantum computing, we also discuss some security issues that are not directly related to the used cryptographic algorithms but are essential for the overall security of the PKI. We attempt to provide a set of security…",
+   "published": "2021-05-04",
+   "authors": [
+    "S. E. Yunakovsky",
+    "M. Kot",
+    "N. O. Pozhar",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum threat",
+   "url": "https://en.wikipedia.org/wiki/Quantum_threat"
+  },
+  {
+   "title": "Strategic Roadmap for Quantum- Resistant Security: A Framework for Preparing Industries for the Quantum Threat",
+   "url": "https://arxiv.org/abs/2411.09995"
+  },
+  {
+   "title": "Quantum Computing and Cybersecurity Education: A Novel Curriculum for Enhancing Graduate STEM Learning",
+   "url": "https://arxiv.org/abs/2503.09375"
+  },
+  {
+   "title": "Towards security recommendations for public-key infrastructures for production environments in the post-quantum era",
+   "url": "https://arxiv.org/abs/2105.01324"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum threat\" (revision 1389960480), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_threat",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

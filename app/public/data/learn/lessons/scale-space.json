@@ -1,0 +1,95 @@
+{
+ "id": "scale-space",
+ "title": "Scale space",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T16:56:16+00:00",
+ "tldr": "Scale-space theory is a framework for multi-scale signal representation developed by the computer vision, image processing and signal processing communities with complementary motivations from physics and biological vision. It is a formal theory for handling image structures at different scales, by representing an image as a one-parameter family of smoothed images, the scale-space representation, parametrized by the size of the smoothing kernel used for suppressing fine-scale structures.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> in this family is referred to as the *scale parameter*, with the interpretation that image structures of spatial size smaller than about <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mi>t</mi></msqrt></mrow></mstyle></mrow></math> have largely been smoothed away in the scale-space level at scale <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>. The main type of scale space is the *linear (Gaussian) scale space*, which has wide applicability as well as the attractive property of being possible to derive from a small set of *scale-space axioms*. The corresponding scale-space framework encompasses a theory for Gaussian derivative operators, which can be used as a basis for expressing a large class of visual operations for computerized systems that process visual information.\n\n### Definition\n\nThe notion of scale space applies to signals of arbitrary numbers of variables. The most common case in the literature applies to two-dimensional images, which is what is presented here. Consider a given image <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the greyscale value of the pixel at position <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The linear (Gaussian) *scale-space representation* of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is a family of derived signals <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>;</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> defined by the convolution of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> with the two-dimensional Gaussian kernel\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>;</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mn>2</mn><mi>π</mi><mi>t</mi></mrow></mrow></mfrac></mrow><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">(</mo><msup><mi>x</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><msup><mi>y</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mi>t</mi></mrow></mrow></msup><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nsuch that\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo>;</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><mo stretchy=\"false\">=</mo><mi>g</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo>;</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∗</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere the semicolon in the argument of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> implies that the convolution is performed only over the variables <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo>,</mo><mi>y</mi></mstyle></mrow></math>, while the scale parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> after the semicolon just indicates which scale level is being defined.\n\n### Motivations\n\nThe motivation for generating a scale-space representation of a given data set originates from the basic observation that real-world objects are composed of different structures at different scales. This implies that real-world objects, in contrast to idealized mathematical entities such as points or lines, may appear in different ways depending on the scale of observation. For example, the concept of a \"tree\" is appropriate at the scale of meters, while concepts such as leaves and molecules are more appropriate at finer scales. For a computer vision system analysing an unknown scene, there is no way to know a priori what scales are appropriate for describing the interesting structures in the image data.\n\n### Gaussian derivatives\n\nAt any scale in scale space, we can apply local derivative operators to the scale-space representation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mrow><msup><mi>x</mi><mrow><mi>m</mi></mrow></msup><msup><mi>y</mi><mrow><mi>n</mi></mrow></msup></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>;</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><msub><mi>∂</mi><mrow><mrow><msup><mi>x</mi><mrow><mi>m</mi></mrow></msup><msup><mi>y</mi><mrow><mi>n</mi></mrow></msup></mrow></mrow></msub><mi>L</mi><mo>)</mo></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>;</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nDue to the commutative property between the derivative operator and the Gaussian smoothing operator, such *scale-space derivatives* can equivalently be computed by convolving the original image with Gaussian derivative operators. For this reason they are often also referred to as *Gaussian derivatives*:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mrow><msup><mi>x</mi><mrow><mi>m</mi></mrow></msup><msup><mi>y</mi><mrow><mi>n</mi></mrow></msup></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo>;</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>∂</mi><mrow><mrow><msup><mi>x</mi><mrow><mi>m</mi></mrow></msup><msup><mi>y</mi><mrow><mi>n</mi></mrow></msup></mrow></mrow></msub><mi>g</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo>;</mo><mspace width=\"0.167em\"></mspace><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∗</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe uniqueness of the Gaussian derivative operators as local operations derived from a scale-space representation can be obtained by similar axiomatic derivations as are used for deriving the uniqueness of the Gaussian kernel for scale-space smoothing.\n\nVisual front end.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Signal",
+  "Computer vision",
+  "Signal processing",
+  "Scale-space axioms"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Scale space?",
+   "back": "Scale-space theory is a framework for multi-scale signal representation developed by the computer vision, image processing and signal processing communities with complementary motivations from physics and biological vision. It is a formal theory for handling image structures at different scales, by representing an image as a one-parameter family of smoothed images, the scale-space representation, parametrized by the size of the smoothing kernel used for suppressing fine-scale structures."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Scale Space Diffusion",
+   "url": "https://arxiv.org/abs/2603.08709",
+   "summary": "Diffusion models degrade images through noise, and reversing this process reveals an information hierarchy across timesteps. Scale-space theory exhibits a similar hierarchy via low-pass filtering. We formalize this connection and show that highly noisy diffusion states contain no more information than small, downsampled images - raising the question of why they must be processed at full resolution. To address this, we fuse scale spaces into the diffusion process by formulating a family of diffusion models with generalized linear degradations and practical implementations. Using downsampling as the degradation yields our proposed Scale Space Diffusion. To support Scale Space Diffusion, we…",
+   "published": "2026-03-09",
+   "authors": [
+    "Soumik Mukhopadhyay",
+    "Prateksha Udhayanan",
+    "Abhinav Shrivastava"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Neural Gaussian Scale-Space Fields",
+   "url": "https://arxiv.org/abs/2405.20980",
+   "summary": "Gaussian scale spaces are a cornerstone of signal representation and processing, with applications in filtering, multiscale analysis, anti-aliasing, and many more. However, obtaining such a scale space is costly and cumbersome, in particular for continuous representations such as neural fields. We present an efficient and lightweight method to learn the fully continuous, anisotropic Gaussian scale space of an arbitrary signal. Based on Fourier feature modulation and Lipschitz bounding, our approach is trained self-supervised, i.e., training does not require any manual filtering. Our neural Gaussian scale-space fields faithfully capture multiscale representations across a broad range of…",
+   "published": "2024-05-31",
+   "authors": [
+    "Felix Mujkanovic",
+    "Ntumba Elie Nsampi",
+    "Christian Theobalt",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Discriminative Scale Space Tracking",
+   "url": "https://arxiv.org/abs/1609.06141",
+   "summary": "Accurate scale estimation of a target is a challenging research problem in visual object tracking. Most state-of-the-art methods employ an exhaustive scale search to estimate the target size. The exhaustive search strategy is computationally expensive and struggles when encountered with large scale variations. This paper investigates the problem of accurate and robust scale estimation in a tracking-by-detection framework. We propose a novel scale adaptive tracking approach by learning separate discriminative correlation filters for translation and scale estimation. The explicit scale filter is learned online using the target appearance sampled at a set of different scales. Contrary to…",
+   "published": "2016-09-20",
+   "authors": [
+    "Martin Danelljan",
+    "Gustav Häger",
+    "Fahad Shahbaz Khan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Scale space",
+   "url": "https://en.wikipedia.org/wiki/Scale_space"
+  },
+  {
+   "title": "Scale Space Diffusion",
+   "url": "https://arxiv.org/abs/2603.08709"
+  },
+  {
+   "title": "Neural Gaussian Scale-Space Fields",
+   "url": "https://arxiv.org/abs/2405.20980"
+  },
+  {
+   "title": "Discriminative Scale Space Tracking",
+   "url": "https://arxiv.org/abs/1609.06141"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Scale space\" (revision 1376246642), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Scale_space",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "scene-text",
+ "title": "Scene text",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T16:58:05+00:00",
+ "tldr": "Scene text is text that appears in an image captured by a camera in an outdoor environment. The detection and recognition of scene text from camera captured images are computer vision tasks which became important after smart phones with good cameras became ubiquitous.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The text in scene images varies in shape, font, colour and position. The recognition of scene text is further complicated sometimes by non-uniform illumination and focus. To improve scene text recognition, the International Conference on Document Analysis and Recognition (ICDAR) conducts a robust reading competition once in two years. The competition was held in 2003, 2005 and during every ICDAR conference. International Association for Pattern Recognition (IAPR) has created a list of datasets as Reading systems.\n\n### Text detection\n\nText detection is the process of detecting the text present in the image, followed by surrounding it with a rectangular bounding box. Text detection can be carried out using image based techniques or frequency based techniques.\n\nIn image based techniques, an image is segmented into multiple segments. Each segment is a connected component of pixels with similar characteristics. The statistical features of connected components are utilised to group them and form the text. Machine learning approaches such as support vector machine and convolutional neural networks are used to classify the components into text and non-text.\n\nIn frequency based techniques, discrete Fourier transform (DFT) or discrete wavelet transform (DWT) are used to extract the high frequency coefficients.\n\n### Word recognition\n\nIn word recognition, the text is assumed to be already detected and located and the rectangular bounding box containing the text is available. The word present in the bounding box needs to be recognized. The methods available to perform word recognition can be broadly classified into top-down and bottom-up approaches.\n\nIn the top-down approaches, a set of words from a dictionary is used to identify which word suits the given image. Images are not segmented in most of these methods. Hence, the top-down approach is sometimes referred as segmentation free recognition.\n\nIn the bottom-up approaches, the image is segmented into multiple components and the segmented image is passed through a recognition engine.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Machine learning",
+  "Support vector machine"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Scene text?",
+   "back": "Scene text is text that appears in an image captured by a camera in an outdoor environment. The detection and recognition of scene text from camera captured images are computer vision tasks which became important after smart phones with good cameras became ubiquitous."
+  }
+ ],
+ "figure": {
+  "file": "Text_on_a_coach.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Text_on_a_coach.jpg/960px-Text_on_a_coach.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Text_on_a_coach.jpg",
+  "description": "The image displays the coach category in text format. We can observe that the coach belongs to \"Sleeper\" category.",
+  "author": "Dipkmr",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Scene Text Magnifier",
+   "url": "https://arxiv.org/abs/1907.00693",
+   "summary": "Scene text magnifier aims to magnify text in natural scene images without recognition. It could help the special groups, who have myopia or dyslexia to better understand the scene. In this paper, we design the scene text magnifier through interacted four CNN-based networks: character erasing, character extraction, character magnify, and image synthesis. The architecture of the networks are extended based on the hourglass encoder-decoders. It inputs the original scene text image and outputs the text magnified image while keeps the background unchange. Intermediately, we can get the side-output results of text erasing and text extraction. The four sub-networks are first trained independently…",
+   "published": "2019-06-17",
+   "authors": [
+    "Toshiki Nakamura",
+    "Anna Zhu",
+    "Seiichi Uchida"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "JSTR: Judgment Improves Scene Text Recognition",
+   "url": "https://arxiv.org/abs/2404.05967",
+   "summary": "In this paper, we present a method for enhancing the accuracy of scene text recognition tasks by judging whether the image and text match each other. While previous studies focused on generating the recognition results from input images, our approach also considers the model's misrecognition results to understand its error tendencies, thus improving the text recognition pipeline. This method boosts text recognition accuracy by providing explicit feedback on the data that the model is likely to misrecognize by predicting correct or incorrect between the image and text. The experimental results on publicly available datasets demonstrate that our proposed method outperforms the baseline and…",
+   "published": "2024-04-09",
+   "authors": [
+    "Masato Fujitake"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Scene Text Eraser",
+   "url": "https://arxiv.org/abs/1705.02772",
+   "summary": "The character information in natural scene images contains various personal information, such as telephone numbers, home addresses, etc. It is a high risk of leakage the information if they are published. In this paper, we proposed a scene text erasing method to properly hide the information via an inpainting convolutional neural network (CNN) model. The input is a scene text image, and the output is expected to be text erased image with all the character regions filled up the colors of the surrounding background pixels. This work is accomplished by a CNN model through convolution to deconvolution with interconnection process. The training samples and the corresponding inpainting images are…",
+   "published": "2017-05-08",
+   "authors": [
+    "Toshiki Nakamura",
+    "Anna Zhu",
+    "Keiji Yanai",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Scene text",
+   "url": "https://en.wikipedia.org/wiki/Scene_text"
+  },
+  {
+   "title": "Wikimedia Commons: Text_on_a_coach.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Text_on_a_coach.jpg"
+  },
+  {
+   "title": "Scene Text Magnifier",
+   "url": "https://arxiv.org/abs/1907.00693"
+  },
+  {
+   "title": "JSTR: Judgment Improves Scene Text Recognition",
+   "url": "https://arxiv.org/abs/2404.05967"
+  },
+  {
+   "title": "Scene Text Eraser",
+   "url": "https://arxiv.org/abs/1705.02772"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Scene text\" (revision 1387450348), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Scene_text",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

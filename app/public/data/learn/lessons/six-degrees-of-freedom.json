@@ -1,0 +1,107 @@
+{
+ "id": "six-degrees-of-freedom",
+ "title": "Six degrees of freedom",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T16:57:08+00:00",
+ "tldr": "Six degrees of freedom (6DOF), or sometimes six degrees of movement, refers to the six mechanical degrees of freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to change position as forward/backward (surge), up/down (heave), and left/right (sway) translation in three perpendicular axes, combined with changes in orientation through rotation about three perpendicular axes, often termed yaw (normal axis), pitch (transverse axis), and roll (longitudinal axis).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Three degrees of freedom (3DOF), a term often used in the context of virtual reality, typically refers to tracking of rotational motion only: pitch, yaw, and roll.\n\n### Robotics\n\nSerial and parallel manipulator systems are generally designed to position an end-effector with six degrees of freedom, consisting of three in translation and three in orientation. This provides a direct relationship between actuator positions and the configuration of the manipulator defined by its forward and inverse kinematics.\n\nRobot arms are described by their degrees of freedom. This is a practical metric, in contrast to the abstract definition of degrees of freedom which measures the aggregate positioning capability of a system.\n\nIn 2007, Dean Kamen, inventor of the Segway, unveiled a prototype robotic arm with 14 degrees of freedom for DARPA. Humanoid robots typically have 30 or more degrees of freedom, with six degrees of freedom per arm, five or six in each leg, and several more in torso and neck.\n\n### Engineering\n\nThe term is important in mechanical systems, especially biomechanical systems, for analyzing and measuring properties of these types of systems that need to account for all six degrees of freedom. Measurement of the six degrees of freedom is accomplished today through both AC and DC magnetic or electromagnetic fields in sensors that transmit positional and angular data to a processing unit. The data is made relevant through software that integrates the data based on the needs and programming of the users.\n\nThe six degrees of freedom of a mobile unit are divided in two motional classes as described below.\n\nTranslational envelopes:\n\n- Moving forward and backward on the X-axis. (Surge)\n- Moving left and right on the Y-axis. (Sway)\n- Moving up and down on the Z-axis.\n\n### Operational envelope types\n\nThere are three types of operational envelope in the Six degrees of freedom. These types are *Direct*, *Semi-direct* (conditional) and *Non-direct,* all regardless of the time remaining for the execution of the maneuver, the energy remaining to execute the maneuver and finally, if the motion is commanded via a biological entity (e.g. human), a robotical entity (e.g. computer) or both.\n\n- *Direct type*: Involved a degree can be commanded directly without particularly conditions and described as a normal operation. (An aileron on a basic airplane)\n- *Semi-direct type*: Involved a degree can be commanded when some specific conditions are met. (Reverse thrust on an aircraft)\n- *Non-direct type*: Involved a degree when is achieved via the interaction with its environment and cannot be commanded.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Degrees of freedom (mechanics)",
+  "Eye tracking",
+  "Finger tracking",
+  "Parallel manipulator",
+  "Serial manipulator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Six degrees of freedom?",
+   "back": "Six degrees of freedom (6DOF), or sometimes six degrees of movement, refers to the six mechanical degrees of freedom of movement of a rigid body in three-dimensional space. Specifically, the body is free to change position as forward/backward (surge), up/down (heave), and left/right (sway) translation in three perpendicular axes, combined with changes in orientation through rotation about three perpendicular axes, often termed yaw (normal axis), pitch (transverse axis), and roll (longitudinal axis)."
+  }
+ ],
+ "figure": {
+  "file": "6DOF.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/6DOF.svg/960px-6DOF.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:6DOF.svg",
+  "description": "The six degrees of freedom three dimensions and three rotations. The texts are located on the positive direction according to the right hand rule.",
+  "author": "GregorDS",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Six Degree of Freedom Robotic Arm with Mimicking Mechanism",
+   "url": "https://arxiv.org/abs/2012.14286",
+   "summary": "Multi-degree of freedom robots are playing very important role in different applications of automation. They are providing much more accuracy in carrying out a typical procedure as compared to the manual work done by human. In recent years the design, fabrication and development of robotic arms have been active research areas in robotics all around the world. This project describe a mechanical system, design concept and prototype implementation of a 6 DOF robotic arm, which should perform industrial task such as pick and place of fragile objects operation. This robot arm being controlled by micro-controller has base, shoulder, elbow, wrist rotation and a functional gripper. Gripper has been…",
+   "published": "2020-11-06",
+   "authors": [
+    "Param Kothari"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Automatic Calibration of a Six-Degrees-of-Freedom Pose Estimation System",
+   "url": "https://arxiv.org/abs/2208.10837",
+   "summary": "Systems for estimating the six-degrees-of-freedom human body pose have been improving for over two decades. Technologies such as motion capture cameras, advanced gaming peripherals and more recently both deep learning techniques and virtual reality systems have shown impressive results. However, most systems that provide high accuracy and high precision are expensive and not easy to operate. Recently, research has been carried out to estimate the human body pose using the HTC Vive virtual reality system. This system shows accurate results while keeping the cost under a 1000 USD. This system uses an optical approach. Two transmitter devices emit infrared pulses and laser planes are tracked…",
+   "published": "2022-08-23",
+   "authors": [
+    "Wouter Jansen",
+    "Dennis Laurijssen",
+    "Walter Daems",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A flatness-based predictive controller for six-degrees of freedom spacecraft rendezvous",
+   "url": "https://arxiv.org/abs/2501.10436",
+   "summary": "This work presents a closed-loop guidance algorithm for six-degrees of freedom spacecraft rendezvous with a passive target flying in an eccentric orbit. The main assumption is that the chaser vehicle has an attitude control system, based on reaction wheels, providing the necessary torque to change its orientation whereas the number of thrusters is arbitrary. The goal is to design fuel optimal maneuvers while satisfying operational constraints and rejecting disturbances. The proposed method is as follows; first, the coupled translational and angular dynamics are transformed to equivalent algebraic relations using the relative translational states transition matrix and the attitude flatness…",
+   "published": "2025-01-13",
+   "authors": [
+    "Julio C. Sanchez",
+    "Francisco Gavilan",
+    "Rafael Vazquez",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Six degrees of freedom",
+   "url": "https://en.wikipedia.org/wiki/Six_degrees_of_freedom"
+  },
+  {
+   "title": "Wikimedia Commons: 6DOF.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:6DOF.svg"
+  },
+  {
+   "title": "Six Degree of Freedom Robotic Arm with Mimicking Mechanism",
+   "url": "https://arxiv.org/abs/2012.14286"
+  },
+  {
+   "title": "Automatic Calibration of a Six-Degrees-of-Freedom Pose Estimation System",
+   "url": "https://arxiv.org/abs/2208.10837"
+  },
+  {
+   "title": "A flatness-based predictive controller for six-degrees of freedom spacecraft rendezvous",
+   "url": "https://arxiv.org/abs/2501.10436"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Six degrees of freedom\" (revision 1375794713), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Six_degrees_of_freedom",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "id": "scale-space-axioms",
+ "title": "Scale-space axioms",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T16:57:16+00:00",
+ "tldr": "In image processing and computer vision, a scale space framework can be used to represent an image as a family of gradually smoothed images. This framework is very general and a variety of scale space representations exist.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A typical approach for choosing a particular type of scale space representation is to establish a set of scale-space axioms, describing basic properties of the desired scale-space representation and often chosen so as to make the representation useful in practical applications. Once established, the axioms narrow the possible scale-space representations to a smaller class, typically with only a few free parameters. A set of standard scale space axioms, discussed below, leads to the linear Gaussian scale-space, which is the most common type of scale space used in image processing and computer vision.\n\n### Scale space axioms for the linear scale-space representation\n\nThe linear scale space representation L(x,y,t)=(Ttf)(x,y)=g(x,y,t)∗f(x,y) of signal f(x,y) obtained by smoothing with the Gaussian kernel g(x,y,t) satisfies a number of properties 'scale-space axioms' that make it a special form of multi-scale representation: linearity Tt(af+bh)=aTtf+bTth where f and h are signals while a and b are constants, shift invariance TtS(Δx,Δy)f=S(Δx,Δy)Ttf where S(Δx,Δy) denotes the shift (translation) operator (S(Δx,Δy)f)(x,y)=f(x−Δx,y−Δy) semi-group structure g(x,y,t1)∗g(x,y,t2)=g(x,y,t1+t2) with the associated *cascade smoothing property* L(x,y,t2)=g(x,y,t2−t1)∗L(x,y,t1) existence of an *infinitesimal generator* A ∂tL(x,y,t)=(AL)(x,y,t) *non-creation of local extrema* (zero-crossings) in one dimension, *non-enhancement of local extrema* in any number of dimensions ∂tL(x,y,t)≤0 at spatial…",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Signal processing",
+  "Computer vision",
+  "Scale space"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Scale-space axioms?",
+   "back": "In image processing and computer vision, a scale space framework can be used to represent an image as a family of gradually smoothed images. This framework is very general and a variety of scale space representations exist."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Attribution in Scale and Space",
+   "url": "https://arxiv.org/abs/2004.03383",
+   "summary": "We study the attribution problem [28] for deep networks applied to perception tasks. For vision tasks, attribution techniques attribute the prediction of a network to the pixels of the input image. We propose a new technique called \\emph{Blur Integrated Gradients}. This technique has several advantages over other methods. First, it can tell at what scale a network recognizes an object. It produces scores in the scale/frequency dimension, that we find captures interesting phenomena. Second, it satisfies the scale-space axioms [14], which imply that it employs perturbations that are free of artifact. We therefore produce explanations that are cleaner and consistent with the operation of deep…",
+   "published": "2020-04-03",
+   "authors": [
+    "Shawn Xu",
+    "Subhashini Venugopalan",
+    "Mukund Sundararajan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Discrete approximations of the affine Gaussian derivative model for visual receptive fields",
+   "url": "https://arxiv.org/abs/1701.02127",
+   "summary": "The affine Gaussian derivative model can in several respects be regarded as a canonical model for receptive fields over a spatial image domain: (i) it can be derived by necessity from scale-space axioms that reflect structural properties of the world, (ii) it constitutes an excellent model for the receptive fields of simple cells in the primary visual cortex and (iii) it is covariant under affine image deformations, which enables more accurate modelling of image measurements under the local image deformations caused by the perspective mapping, compared to the more commonly used Gaussian derivative model based on derivatives of the rotationally symmetric Gaussian kernel. This paper presents…",
+   "published": "2017-01-09",
+   "authors": [
+    "Tony Lindeberg"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Scale-space axioms",
+   "url": "https://en.wikipedia.org/wiki/Scale-space_axioms"
+  },
+  {
+   "title": "Attribution in Scale and Space",
+   "url": "https://arxiv.org/abs/2004.03383"
+  },
+  {
+   "title": "Discrete approximations of the affine Gaussian derivative model for visual receptive fields",
+   "url": "https://arxiv.org/abs/1701.02127"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Scale-space axioms\" (revision 1391592513), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Scale-space_axioms",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "edavid-robot",
+ "title": "EDavid (robot)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T16:57:26+00:00",
+ "tldr": "e-David is a painting robot developed at the Universität Konstanz (University of Konstanz) that calculates brushstrokes from an input image and paints the image on a canvas. The project began in 2009 as a one-armed welding robot modified to be able to paint.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The robot's arm can interchange between different brushes and pens, and is equipped with a distance sensor to measure exactly how far the arm is from the canvas. e-David features two main painting methods: predefined stroke candidates and dynamically generated strokes.\n\n### Painting process\n\ne-David takes in an input photograph and generates a set of brushstrokes which vary in length and width. The algorithm implements a visual feedback loop. The loop follows these steps:\n\n- paints a set of computer generated strokes\n- checks to see if the painted strokes accurately represent the input image\n- generates the next set of strokes to more accurately match the input image\n\nThis process mimics the human painting process, just as a painter would lighten and darken a painting to satisfaction rather than paint a perfect painting in one attempt. This also allows the robot to autonomously correct mistakes caused by dripping paint, deformed brushes etc., as such a defect is spotted when comparing the input image with the current canvas state.\n\n### Stroke generation methods\n\ne-David utilizes two different stroke generation methods: predefined strokes, and dynamically generated strokes.\n\nPredefined strokes. This method chooses the new strokes from a set of 3 different lengths, 3 different widths, and 60 different directions, resulting in 540 different possible strokes. At each location in the image all of the 540 possible stroke candidates are “tried-out”, and e-David chooses the stroke that matches the image at that point with the highest quality. During each iteration of the feedback loop, e-David paints 300 predefined strokes. The resulting brushstrokes are short in comparison to dynamically generated strokes.\n\nDynamically generated strokes.\n\n### Public appearances\n\nThe artist Liat Grayver uses e-David to create contemporary art, which has been displayed at several venues in Germany and Israel. A mobile demonstrator of the e-David system has been exhibited in Leipzig and Zurich.",
+ "history": "e-David was developed by Prof. Dr. Oliver Deussen, Thomas Lindemeier, Mark Tautzenberger, and Dr. Sören Pirk of the Department of Computer and Information Science. The goal for the project was to build a robot that mimics the manual painting process: painting in iterations until the desired image is achieved. This differs from earlier painting robots because instead of computing the perfect set of strokes and painting once, the robot paints in iterative steps, moving the optimization process from the computer to the canvas. e-David implements features from earlier works, including AARON, a robot developed by Harold Cohens to paint abstract art. However unlike AARON, e-David focuses on representing an input image accurately rather than generating abstract art.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Feedback",
+  "Actuator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is EDavid?",
+   "back": "e-David is a painting robot developed at the Universität Konstanz (University of Konstanz) that calculates brushstrokes from an input image and paints the image on a canvas. The project began in 2009 as a one-armed welding robot modified to be able to paint."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: EDavid (robot)",
+   "url": "https://en.wikipedia.org/wiki/EDavid_(robot)"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"EDavid (robot)\" (revision 1383229767), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/EDavid_(robot)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
