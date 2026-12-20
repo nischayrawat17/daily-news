@@ -1,0 +1,94 @@
+{
+ "id": "quantum-volume",
+ "title": "Quantum volume",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T03:57:42+00:00",
+ "tldr": "Quantum volume is a metric that measures the capabilities and error rates of a quantum computer. It expresses the maximum size of square quantum circuits that can be implemented successfully by the computer.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The form of the circuits is independent from the quantum computer architecture, but compilers can transform and optimize it to take advantage of the computer's features. Thus, quantum volumes for different architectures can be compared.\n\n### Introduction\n\nQuantum computers are difficult to compare. Quantum volume is a single number designed to show all around performance. It is a measurement and not a calculation, and takes into account several features of a quantum computer, starting with its number of qubits—other measures used are gate and measurement errors, crosstalk and connectivity.\n\nIBM defined its Quantum Volume metric because a classical computer's transistor count and a quantum computer's quantum bit count are not the same. Qubits decohere with a resulting loss of performance so a few fault tolerant bits are more valuable as a performance measure than a larger number of noisy, error-prone qubits.\n\nGenerally, the larger the quantum volume, the more complex the problems a quantum computer can solve.\n\n### Definition\n\nOriginal definition. The quantum volume of a quantum computer was originally defined in 2018 by Nikolaj Moll *et al.* However, since around 2021 that definition has been supplanted by IBM's 2019 redefinition. The original definition depends on the number of qubits N as well as the number of steps that can be executed, the circuit depth d\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>V</mi><mo>~</mo></mover><mrow><mi>Q</mi></mrow></msub><mo stretchy=\"false\">=</mo><mo>min</mo><mo>⁡</mo><mo stretchy=\"false\">[</mo><mi>N</mi><mo>,</mo><mi>d</mi><mo stretchy=\"false\">(</mo><mi>N</mi><mo stretchy=\"false\">)</mo><msup><mo stretchy=\"false\">]</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe circuit depth depends on the effective error rate εeff as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi><mo stretchy=\"false\">≃</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mi>N</mi><msub><mi>ε</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">f</mi><mi mathvariant=\"normal\">f</mi></mrow></mrow></mrow></msub></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe effective error rate εeff is defined as the average error rate of a two-qubit gate. If the physical two-qubit gates do not have all-to-all connectivity, additional SWAP gates may be needed to implement an arbitrary two-qubit gate and εeff &gt; ε, where ε is the error rate of the physical two-qubit gates.\n\n### Achievement history\n\nThe world record, as of September 2025, for the highest quantum volume is 225. Here is an overview of historically achieved quantum volumes:",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer",
+  "Trapped-ion quantum computer",
+  "Qubit"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum volume?",
+   "back": "Quantum volume is a metric that measures the capabilities and error rates of a quantum computer. It expresses the maximum size of square quantum circuits that can be implemented successfully by the computer."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A quantum volume hologram",
+   "url": "https://arxiv.org/abs/0906.1528",
+   "summary": "We propose a new scheme for parallel spatially multimode quantum memory for light. The scheme is based on counter-propagating quantum signal wave and strong classical reference wave, like in a classical volume hologram, and therefore can be called a quantum volume hologram. The medium for the hologram consists of a spatially extended ensemble of atoms placed in a magnetic field. The write-in and read-out of this quantum hologram is as simple as that of its classical counterpart and consists of a single pass illumination. In addition we show that the present scheme for a quantum hologram is less sensitive to diffraction and therefore is capable of achieving higher density of storage of…",
+   "published": "2009-06-08",
+   "authors": [
+    "Denis V. Vasilyev",
+    "Ivan V. Sokolov",
+    "Eugene S. Polzik"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Categorical Quantum Volume Operator",
+   "url": "https://arxiv.org/abs/2406.02111",
+   "summary": "We present a generalization of the quantum volume operator quantifying the volume in curved three-dimensional discrete geometries. In its standard form, the quantum volume operator is constructed from tetrahedra whose faces are endowed with irreducible representations of $\\mathrm{SU}(2)$. Here, we show two equivalent constructions that allow general objects in fusion categories as degrees of freedom. First, we compute the volume operator for ribbon fusion categories. This includes the important class of modular tensor categories (such as quantum doubles), which are the building blocks of anyon models. Second, we further generalize the volume operator to spherical fusion categories by…",
+   "published": "2024-06-04",
+   "authors": [
+    "Alexander Hahn",
+    "Sebastian Murk",
+    "Sukhbinder Singh",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Double pass quantum volume hologram",
+   "url": "https://arxiv.org/abs/1012.5738",
+   "summary": "We propose a new scheme for parallel spatially multimode quantum memory for light. The scheme is based on the propagating in different directions quantum signal wave and strong classical reference wave, like in a classical volume hologram and the previously proposed quantum volume hologram [Phys. Rev. A 81, 020302(R)(2010)]. The medium for the hologram consists of a spatially extended ensemble of cold spin-polarized atoms. In absence of the collective spin rotation during the interaction, two passes of light for both storage and retrieval are required, and therefore the present scheme can be called a double pass quantum volume hologram. The scheme is less sensitive to diffraction and…",
+   "published": "2010-12-28",
+   "authors": [
+    "Denis V. Vasilyev",
+    "Ivan V. Sokolov"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum volume",
+   "url": "https://en.wikipedia.org/wiki/Quantum_volume"
+  },
+  {
+   "title": "A quantum volume hologram",
+   "url": "https://arxiv.org/abs/0906.1528"
+  },
+  {
+   "title": "Categorical Quantum Volume Operator",
+   "url": "https://arxiv.org/abs/2406.02111"
+  },
+  {
+   "title": "Double pass quantum volume hologram",
+   "url": "https://arxiv.org/abs/1012.5738"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum volume\" (revision 1391472929), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_volume",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

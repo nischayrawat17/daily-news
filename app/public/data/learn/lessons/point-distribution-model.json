@@ -1,0 +1,92 @@
+{
+ "id": "point-distribution-model",
+ "title": "Point distribution model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T03:57:14+00:00",
+ "tldr": "The point distribution model is a model for representing the mean geometry of a shape and some statistical modes of geometric variation inferred from a training set of shapes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Details\n\nFirst, a set of training images are manually landmarked with enough corresponding landmarks to sufficiently approximate the geometry of the original shapes. These landmarks are aligned using the generalized procrustes analysis, which minimizes the least squared error between the points.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> aligned landmarks in two dimensions are given as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>x</mi><mrow><mi>k</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nIt's important to note that each landmark <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>1</mn><mo>,</mo><mo stretchy=\"false\">…</mo><mi>k</mi><mo stretchy=\"false\">}</mo></mstyle></mrow></math> should represent the same anatomical location. For example, landmark #3, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>3</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>3</mn></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> might represent the tip of the ring finger across all training images.\n\nNow the shape outlines are reduced to sequences of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> landmarks, so that a given training shape is defined as the vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mrow><mn>2</mn><mi>k</mi></mrow></mrow></msup></mstyle></mrow></math>.\n\n### Discussion\n\nAn eigenvector, interpreted in euclidean space, can be seen as a sequence of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi></mstyle></mrow></math> euclidean vectors associated to corresponding landmark and designating a compound move for the whole shape. Global nonlinear variation is usually well handled provided nonlinear variation is kept to a reasonable level. Typically, a twisting nematode worm is used as an example in the teaching of kernel PCA-based methods.\n\nDue to the PCA properties: eigenvectors are mutually orthogonal, form a basis of the training set cloud in the shape space, and cross at the 0 in this space, which represents the mean shape. Also, PCA is a traditional way of fitting a closed ellipsoid to a Gaussian cloud of points (whatever their dimension): this suggests the concept of bounded variation.",
+ "history": "The point distribution model concept has been developed by Cootes, Taylor *et al.* and became a standard in computer vision for the statistical study of shape and for segmentation of medical images where shape priors really help interpretation of noisy and low-contrasted pixels/voxels. The latter point leads to active shape models (ASM) and active appearance models (AAM).\n\nPoint distribution models rely on landmark points. A landmark is an annotating point posed by an anatomist onto a given locus for every shape instance across the training set population. For instance, the same landmark will designate the tip of the index finger in a training set of 2D hands outlines. Principal component analysis (PCA), for instance, is a relevant tool for studying correlations of movement between groups of landmarks among the training set population.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Active appearance model",
+  "Active shape model",
+  "Computer vision"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Point distribution model?",
+   "back": "The point distribution model is a model for representing the mean geometry of a shape and some statistical modes of geometric variation inferred from a training set of shapes."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "On the Localization of Ultrasound Image Slices within Point Distribution Models",
+   "url": "https://arxiv.org/abs/2309.00372",
+   "summary": "Thyroid disorders are most commonly diagnosed using high-resolution Ultrasound (US). Longitudinal nodule tracking is a pivotal diagnostic protocol for monitoring changes in pathological thyroid morphology. This task, however, imposes a substantial cognitive load on clinicians due to the inherent challenge of maintaining a mental 3D reconstruction of the organ. We thus present a framework for automated US image slice localization within a 3D shape representation to ease how such sonographic diagnoses are carried out. Our proposed method learns a common latent embedding space between US image patches and the 3D surface of an individual's thyroid shape, or a statistical aggregation in the form…",
+   "published": "2023-09-01",
+   "authors": [
+    "Lennart Bastian",
+    "Vincent Bürgin",
+    "Ha Young Kim",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Model-order selection in statistical shape models",
+   "url": "https://arxiv.org/abs/1808.00309",
+   "summary": "Statistical shape models enhance machine learning algorithms providing prior information about deformation. A Point Distribution Model (PDM) is a popular landmark-based statistical shape model for segmentation. It requires choosing a model order, which determines how much of the variation seen in the training data is accounted for by the PDM. A good choice of the model order depends on the number of training samples and the noise level in the training data set. Yet the most common approach for choosing the model order simply keeps a predetermined percentage of the total shape variation. In this paper, we present a technique for choosing the model order based on information-theoretic…",
+   "published": "2018-08-01",
+   "authors": [
+    "Alma Eguizabal",
+    "Peter J. Schreier",
+    "David Ramírez"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Active spline model: A shape based model-interactive segmentation",
+   "url": "https://arxiv.org/abs/1402.6387",
+   "summary": "Rarely in literature a method of segmentation cares for the edit after the algorithm delivers. They provide no solution when segmentation goes wrong. We propose to formulate point distribution model in terms of centripetal-parameterized Catmull-Rom spline. Such fusion brings interactivity to model-based segmentation, so that edit is better handled. When the delivered segment is unsatisfactory, user simply shifts points to vary the curve. We ran the method on three disparate imaging modalities and achieved an average overlap of 0.879 for automated lung segmentation on chest radiographs. The edit afterward improved the average overlap to 0.945, with a minimum of 0.925. The source code and the…",
+   "published": "2014-02-26",
+   "authors": [
+    "Jen Hong Tan",
+    "U. Rajendra Acharya"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Point distribution model",
+   "url": "https://en.wikipedia.org/wiki/Point_distribution_model"
+  },
+  {
+   "title": "On the Localization of Ultrasound Image Slices within Point Distribution Models",
+   "url": "https://arxiv.org/abs/2309.00372"
+  },
+  {
+   "title": "Model-order selection in statistical shape models",
+   "url": "https://arxiv.org/abs/1808.00309"
+  },
+  {
+   "title": "Active spline model: A shape based model-interactive segmentation",
+   "url": "https://arxiv.org/abs/1402.6387"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Point distribution model\" (revision 1366714611), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Point_distribution_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

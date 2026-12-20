@@ -1,0 +1,92 @@
+{
+ "id": "kinematics-equations",
+ "title": "Kinematics equations",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T03:58:38+00:00",
+ "tldr": "Kinematics equations are the constraint equations of a mechanical system such as a robot manipulator that define how input movement at one or more joints specifies the configuration of the device, in order to achieve a task position or end-effector location. Kinematics equations are used to analyze and design articulated systems ranging from four-bar linkages to serial and parallel robots.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Kinematics equations are constraint equations that characterize the geometric configuration of an articulated mechanical system. Therefore, these equations assume the links are rigid and the joints provide pure rotation or translation. Constraint equations of this type are known as holonomic constraints in the study of the dynamics of multi-body systems.\n\n### Loop equations\n\nThe kinematics equations for a mechanical system are formed as a sequence of rigid transformations along links and around joints in a mechanical system. The principle that the sequence of transformations around a loop must return to the identity provides what are known as the *loop equations.* An independent set of kinematics equations is assembled from the various sets of loop equations that are available in a mechanical system.\n\nTransformations. In 1955, Jacques Denavit and Richard Hartenberg introduced a convention for the definition of the joint matrices [Z] and link matrices [X] to standardize the coordinate frames for spatial linkages.\n\n### Serial chains\n\nThe kinematics equations for a serial chain robot are obtained by formulating the loop equations in terms of a transformation [T] from the base to the end-effector, which is equated to the series of transformations along the robot. The result is,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>T</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">…</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">]</mo><mo>,</mo><mspace width=\"-0.167em\"></mspace></mstyle></mrow></math>\n\nThese equations are called the kinematics equations of the serial chain.\n\n### Parallel chains\n\nThe kinematics equations for a parallel chain, or parallel robot, formed by an end-effector supported by multiple serial chains are obtained from the kinematics equations of each of the supporting serial chains. Suppose that *m* serial chains support the end-effector, then the transformation from the base to the end-effector is defined by *m* equations,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>T</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mrow><mn>1</mn><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mrow><mn>1</mn><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mrow><mn>2</mn><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mrow><mn>2</mn><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">…</mo><mo stretchy=\"false\">[</mo><msub><mi>X</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">[</mo><msub><mi>Z</mi><mrow><mrow><mi>n</mi><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo>,</mo><mspace width=\"1em\"></mspace><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mi>m</mi><mo stretchy=\"false\">.</mo><mspace width=\"-0.167em\"></mspace></mstyle></mrow></math>\n\nThese equations are the kinematics equations of the parallel chain.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Forward kinematics",
+  "Robot",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Kinematics equations?",
+   "back": "Kinematics equations are the constraint equations of a mechanical system such as a robot manipulator that define how input movement at one or more joints specifies the configuration of the device, in order to achieve a task position or end-effector location. Kinematics equations are used to analyze and design articulated systems ranging from four-bar linkages to serial and parallel robots."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Kinematics of Spherical Robots Rolling Over 3D Terrains",
+   "url": "https://arxiv.org/abs/1906.05228",
+   "summary": "Although the kinematics and dynamics of spherical robots (SRs) on flat horizontal and inclined 2D surfaces are thoroughly investigated, their rolling behavior on generic 3D terrains has remained unexplored. This paper derives the kinematics equations of the most common SRs configurations rolling over 3D surfaces. First, the kinematics equations for a geometrical sphere rolling over a 3D surface are derived along with the characterization of the modeling method. Next, a brief review of current SR mechanical configurations is presented as well as a novel classification for spherical robots based on their kinematics. Then, considering the mechanical constraints of each category, the kinematics…",
+   "published": "2019-06-12",
+   "authors": [
+    "Saeed Moazami",
+    "Hassan Zargarzadeh",
+    "Srinivas Palanki"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Kinematic Synthesis of Parallel Manipulator via Neural Network Approach",
+   "url": "https://arxiv.org/abs/1904.04668",
+   "summary": "In this research, Artificial Neural Networks (ANNs) have been used as a powerful tool to solve the inverse kinematic equations of a parallel robot. For this purpose, we have developed the kinematic equations of a Tricept parallel kinematic mechanism with two rotational and one translational degrees of freedom (DoF). Using the analytical method, the inverse kinematic equations are solved for specific trajectory, and used as inputs for the applied ANNs. The results of both applied networks (Multi-Layer Perceptron and Redial Basis Function) satisfied the required performance in solving complex inverse kinematics with proper accuracy and speed.",
+   "published": "2019-04-08",
+   "authors": [
+    "J. Ghasemi",
+    "R. Moradinezhad",
+    "M. A. Hosseini"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Combining Moving Mass Actuators and Manoeuvring Models for Underwater Vehicles: A Lagrangian Approach",
+   "url": "https://arxiv.org/abs/2510.25479",
+   "summary": "In this paper, we present a Newton-Euler formulation of the equations of motion for underwater vehicles with an interntal moving mass actuator. Furthermore, the moving mass dynamics are expressed as an extension to the manoeuvring model for underwater vehicles, originally introduced by Fossen (1991). The influence of the moving mass is described in body-frame and included as states in both an additional kinematic equation and as part of the coupled rigid-body kinetics of the underwater vehicle. The Coriolis-centripetal effects are derived from Kirchhoff's equations and the hydrostatics are derived using first principals. The proposed Newton-Euler model is validated through simulation and…",
+   "published": "2025-10-29",
+   "authors": [
+    "Alexander B. Rambech",
+    "Ivar B. Saksvik",
+    "Vahid Hassani"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Kinematics equations",
+   "url": "https://en.wikipedia.org/wiki/Kinematics_equations"
+  },
+  {
+   "title": "Kinematics of Spherical Robots Rolling Over 3D Terrains",
+   "url": "https://arxiv.org/abs/1906.05228"
+  },
+  {
+   "title": "Kinematic Synthesis of Parallel Manipulator via Neural Network Approach",
+   "url": "https://arxiv.org/abs/1904.04668"
+  },
+  {
+   "title": "Combining Moving Mass Actuators and Manoeuvring Models for Underwater Vehicles: A Lagrangian Approach",
+   "url": "https://arxiv.org/abs/2510.25479"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Kinematics equations\" (revision 1386208919), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Kinematics_equations",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

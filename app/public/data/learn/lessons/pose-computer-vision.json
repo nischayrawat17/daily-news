@@ -1,0 +1,89 @@
+{
+ "id": "pose-computer-vision",
+ "title": "Pose (computer vision)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T04:03:53+00:00",
+ "tldr": "In the fields of computing and computer vision, pose (or spatial pose) represents the position and the orientation of an object, each usually in three dimensions. Poses are often stored internally as transformation matrices.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term “pose” is largely synonymous with the term “transform”, but a transform may often include scale, whereas pose does not. In computer vision, the pose of an object is often estimated from camera input by the process of *pose estimation*. This information can then be used, for example, to allow a robot to manipulate an object or to avoid moving into the object based on its perceived position and orientation in the environment. Other applications include skeletal action recognition.\n\n### Pose estimation\n\nThe specific task of determining the pose of an object in an image (or stereo images, image sequence) is referred to as *pose estimation*. Pose estimation problems can be solved in different ways depending on the image sensor configuration, and choice of methodology. Three classes of methodologies can be distinguished:\n\n- Analytic or geometric methods: Given that the image sensor (camera) is calibrated and the mapping from 3D points in the scene and 2D points in the image is known. If also the geometry of the object is known, it means that the projected image of the object on the camera image is a well-known function of the object's pose.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "3D pose estimation",
+  "Gesture recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Pose?",
+   "back": "In the fields of computing and computer vision, pose (or spatial pose) represents the position and the orientation of an object, each usually in three dimensions. Poses are often stored internally as transformation matrices."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review on Human Pose Estimation",
+   "url": "https://arxiv.org/abs/2110.06877",
+   "summary": "The phenomenon of Human Pose Estimation (HPE) is a problem that has been explored over the years, particularly in computer vision. But what exactly is it? To answer this, the concept of a pose must first be understood. Pose can be defined as the arrangement of human joints in a specific manner. Therefore, we can define the problem of Human Pose Estimation as the localization of human joints or predefined landmarks in images and videos. There are several types of pose estimation, including body, face, and hand, as well as many aspects to it. This paper will cover them, starting with the classical approaches to HPE to the Deep Learning based models.",
+   "published": "2021-10-13",
+   "authors": [
+    "Rohit Josyula",
+    "Sarah Ostadabbas"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Articulated Hand Pose Estimation Review",
+   "url": "https://arxiv.org/abs/1604.06195",
+   "summary": "With the increase number of companies focusing on commercializing Augmented Reality (AR), Virtual Reality (VR) and wearable devices, the need for a hand based input mechanism is becoming essential in order to make the experience natural, seamless and immersive. Hand pose estimation has progressed drastically in recent years due to the introduction of commodity depth cameras. Hand pose estimation based on vision is still a challenging problem due to its complexity from self-occlusion (between fingers), close similarity between fingers, dexterity of the hands, speed of the pose and the high dimension of the hand kinematic parameters. Articulated hand pose estimation is still an open problem…",
+   "published": "2016-04-21",
+   "authors": [
+    "Emad Barsoum"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "In-Bed Pose Estimation: A Review",
+   "url": "https://arxiv.org/abs/2402.00700",
+   "summary": "Human pose estimation, the process of identifying joint positions in a person's body from images or videos, represents a widely utilized technology across diverse fields, including healthcare. One such healthcare application involves in-bed pose estimation, where the body pose of an individual lying under a blanket is analyzed. This task, for instance, can be used to monitor a person's sleep behavior and detect symptoms early for potential disease diagnosis in homes and hospitals. Several studies have utilized unimodal and multimodal methods to estimate in-bed human poses. The unimodal studies generally employ RGB images, whereas the multimodal studies use modalities including RGB,…",
+   "published": "2024-02-01",
+   "authors": [
+    "Ziya Ata Yazıcı",
+    "Sara Colantonio",
+    "Hazım Kemal Ekenel"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Pose (computer vision)",
+   "url": "https://en.wikipedia.org/wiki/Pose_(computer_vision)"
+  },
+  {
+   "title": "A Review on Human Pose Estimation",
+   "url": "https://arxiv.org/abs/2110.06877"
+  },
+  {
+   "title": "Articulated Hand Pose Estimation Review",
+   "url": "https://arxiv.org/abs/1604.06195"
+  },
+  {
+   "title": "In-Bed Pose Estimation: A Review",
+   "url": "https://arxiv.org/abs/2402.00700"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Pose (computer vision)\" (revision 1359658706), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Pose_(computer_vision)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

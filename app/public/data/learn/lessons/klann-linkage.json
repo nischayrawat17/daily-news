@@ -1,0 +1,56 @@
+{
+ "id": "klann-linkage",
+ "title": "Klann linkage",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T04:02:28+00:00",
+ "tldr": "The Klannlinkage is a planar mechanism designed to simulate the gait of legged animal and function as a wheel replacement, a leg mechanism. The linkage consists of the frame, a crank, two grounded rockers, and two couplers all connected by pivot joints.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It was developed by Joe Klann in 1994 as an expansion of Burmester curves which are used to develop four-bar double-rocker linkages such as harbor crane booms. It is categorized as a modified Stephenson type III kinematic chain. The proportions of each of the links in the mechanism are defined to optimize the linearity of the foot for one-half of the rotation of the crank. The remaining rotation of the crank allows the foot to be raised to a predetermined height before returning to the starting position and repeating the cycle. Two of these linkages coupled together at the crank and one-half cycle out of phase with each other will allow the frame of a vehicle to travel parallel to the ground. The Klann linkage is supposed to provide many of the benefits of more advanced walking vehicles without some of their limitations.\n\n### Mechanism\n\nKlann linkage work on the basis of kinematics where all links gives relative motion with each other. It converts the rotatory motion to linear motion, and looks like an animal walking.\n\nThis animation shows the working of a klann mechanism.\n\n### Comparison with Jansen's linkage\n\nThe Klann mechanism uses six links per leg, whereas the Jansen's linkage developed by Theo Jansen uses eight links per leg, with one degree of freedom.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In U.S. patent 6,260,862 there is a set of coordinates for an example leg:",
+ "connections": [
+  "Kinematic chain",
+  "Jansen's linkage",
+  "Agricultural robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Klann linkage?",
+   "back": "The Klannlinkage is a planar mechanism designed to simulate the gait of legged animal and function as a wheel replacement, a leg mechanism. The linkage consists of the frame, a crank, two grounded rockers, and two couplers all connected by pivot joints."
+  }
+ ],
+ "figure": {
+  "file": "Klann_linkage,_lobsterbot.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Klann_linkage%2C_lobsterbot.jpg/960px-Klann_linkage%2C_lobsterbot.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Klann_linkage,_lobsterbot.jpg",
+  "description": "MechaLobster, an underwater walking robot using Klann linkage legs and a moving bristle sensor. Artificial active whiskers for guiding underwater autonomous walking robots (CLAWAR 2011)[1], Paris, France, 2011, archived from the original on 2014-03-09",
+  "author": "Andy Dingley",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Klann linkage",
+   "url": "https://en.wikipedia.org/wiki/Klann_linkage"
+  },
+  {
+   "title": "Wikimedia Commons: Klann_linkage,_lobsterbot.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Klann_linkage,_lobsterbot.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Klann linkage\" (revision 1391087112), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Klann_linkage",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "social-media",
+ "title": "Social media",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-20T03:58:00+00:00",
+ "tldr": "Social media are new media technologies that facilitate the creation and sharing of content (such as ideas, interests, and other forms of expression) for virtual communities. They also provide the infrastructure including networks and news aggregators.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Common features include:\n\n- Online platforms enable users to create and share content and participate in social networking.\n- User-generated content such as text posts or comments, digital photos or videos, and data generated through online interactions.\n- Service specific profiles that are designed and maintained by the social media organization.\n- Social media helps the development of online social networks by connecting a user's profile with those of other individuals or groups. The term *social* in regard to media suggests platforms enable communal activity. Social media helps people connect and build networks. Users access social media through web-based or mobile applications. These interactive platforms allow individuals, communities, businesses, and organizations to share, co-create, discuss, participate in, and modify user-generated or self-curated content.\n\n### Definition\n\nA 2015 review identified four features unique to social media services:\n\n- Web 2.0 Internet-based applications.\n- User-generated content\n- User-created self profiles\n- Social networks formed by connections between profiles, such as followers, groups, and lists.\n\nIn 2019, Merriam-Webster defined social media as \"forms of electronic communication (such as websites for social networking and microblogging) through which users create online communities to share information, ideas, personal messages, and other content (such as videos).\"\n\nThe American National Institute of Standards and Technology defines it as \"Forms of electronic communications, including websites and applications, that enable users to create and share content or to participate in social networking.\"\n\n### Services\n\nSocial media encompasses an expanding suite of services:\n\n- Blogs (ex. HuffPost, Boing Boing)\n- Business networks (ex. LinkedIn, XING)\n- Collaborative projects (Mozilla, GitHub)\n- Enterprise social networks (Yammer, Socialcast, Slack)\n- Forums (Gaia Online, IGN)\n- Microblogs (Twitter, Tumblr, Weibo)\n- Photo sharing (Pinterest, Flickr, Photobucket)\n- Products/services review (Amazon, Upwork)\n- Social bookmarking (Delicious, Pinterest)\n- Social gaming including MMORPGs (Fortnite, World of Warcraft)\n- Social network (Facebook, Instagram, Baidu Tieba, VK, QZone, ShareChat, WeChat, LINE)\n- Video sharing (YouTube, DailyMotion, Vimeo)\n- Virtual worlds (Second Life, Twinity)\n\nSome services offer more than one type of service.\n\n### Mobile social media\n\nMobile social media refers to the use of social media on mobile devices such as smartphones and tablets. It is distinguished by its ubiquity, since users no longer have to be at a desk in order to participate on a computer. Mobile services can use the user's location to offer information, connections, or services relevant to that location.\n\nAccording to Andreas Kaplan, mobile social media activities fall among four types:\n\n- Space-timers (location and time-sensitive): Exchange of messages with relevance for a specific location at a specific point in time (posting about a traffic jam)\n- Space-locators (only location sensitive): Posts/messages with relevance for a specific location, read later by others (e.g.",
+ "history": "Early computing. The PLATO system was launched in 1960 at the University of Illinois and subsequently commercially marketed by Control Data Corporation. It offered early forms of social media features with innovations such as Notes, PLATO's message-forum application; TERM-talk, its instant-messaging feature; Talkomatic, perhaps the first online chat room; News Report, a crowdsourced online newspaper, and blog and Access Lists, enabling the owner of a note file or other application to limit access to a certain set of users, for example, only friends, classmates, or co-workers.\n\nARPANET, which came online in 1969, had expanded by the late 1970s to allow users to exchange and communicate ideas outside of government/business, as evidenced by the network etiquette (or \"netiquette\") described in a 1982 handbook on computing at MIT's Artificial Intelligence Laboratory.",
+ "researcher_talk": null,
+ "real_world": "According to Statista, it is estimated that, in 2022, around 3.96 billion people were using social media globally. According to the Digital 2026 Global Overview Report, there were approximately 5.66 billion active social media user identities worldwide in October 2025, equivalent to 68.7% of the global population. This estimate does not necessarily represent unique individuals.\n\nThe following is a list of the most popular social networking services based on the number of active users as of January 2024 per Statista.\n\nUsage: before the pandemic. A 2009 study suggested that individual differences may help explain who uses social media: extraversion and openness have a positive relationship with social media, while emotional stability has a negative sloping relationship with social media.",
+ "connections": [
+  "Internet",
+  "Algorithmic bias",
+  "Bandwidth (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Social media?",
+   "back": "Social media are new media technologies that facilitate the creation and sharing of content (such as ideas, interests, and other forms of expression) for virtual communities. They also provide the infrastructure including networks and news aggregators."
+  }
+ ],
+ "figure": {
+  "file": "Social_media_platter.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Social_media_platter.svg/960px-Social_media_platter.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Social_media_platter.svg",
+  "description": "Various social media platforms",
+  "author": "Gemdation",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A Tutorial on Hawkes Processes for Events in Social Media",
+   "url": "https://arxiv.org/abs/1708.06401",
+   "summary": "This chapter provides an accessible introduction for point processes, and especially Hawkes processes, for modeling discrete, inter-dependent events over continuous time. We start by reviewing the definitions and the key concepts in point processes. We then introduce the Hawkes process, its event intensity function, as well as schemes for event simulation and parameter estimation. We also describe a practical example drawn from social media data - we show how to model retweet cascades using a Hawkes self-exciting process. We presents a design of the memory kernel, and results on estimating parameters and predicting popularity. The code and sample event data are available as an online…",
+   "published": "2017-08-21",
+   "authors": [
+    "Marian-Andrei Rizoiu",
+    "Young Lee",
+    "Swapnil Mishra",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Mining Social Media for Newsgathering: A Review",
+   "url": "https://arxiv.org/abs/1804.03540",
+   "summary": "Social media is becoming an increasingly important data source for learning about breaking news and for following the latest developments of ongoing news. This is in part possible thanks to the existence of mobile devices, which allows anyone with access to the Internet to post updates from anywhere, leading in turn to a growing presence of citizen journalism. Consequently, social media has become a go-to resource for journalists during the process of newsgathering. Use of social media for newsgathering is however challenging, and suitable tools are needed in order to facilitate access to useful information for reporting. In this paper, we provide an overview of research in data mining and…",
+   "published": "2018-04-10",
+   "authors": [
+    "Arkaitz Zubiaga"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Prediction Using Social Media",
+   "url": "https://arxiv.org/abs/1203.1647",
+   "summary": "Social media comprises interactive applications and platforms for creating, sharing and exchange of user-generated contents. The past ten years have brought huge growth in social media, especially online social networking services, and it is changing our ways to organize and communicate. It aggregates opinions and feelings of diverse groups of people at low cost. Mining the attributes and contents of social media gives us an opportunity to discover social structure characteristics, analyze action patterns qualitatively and quantitatively, and sometimes the ability to predict future human related events. In this paper, we firstly discuss the realms which can be predicted with current social…",
+   "published": "2012-03-07",
+   "authors": [
+    "Sheng Yu",
+    "Subhash Kak"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Social media",
+   "url": "https://en.wikipedia.org/wiki/Social_media"
+  },
+  {
+   "title": "Wikimedia Commons: Social_media_platter.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Social_media_platter.svg"
+  },
+  {
+   "title": "A Tutorial on Hawkes Processes for Events in Social Media",
+   "url": "https://arxiv.org/abs/1708.06401"
+  },
+  {
+   "title": "Mining Social Media for Newsgathering: A Review",
+   "url": "https://arxiv.org/abs/1804.03540"
+  },
+  {
+   "title": "A Survey of Prediction Using Social Media",
+   "url": "https://arxiv.org/abs/1203.1647"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Social media\" (revision 1391451171), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Social_media",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
