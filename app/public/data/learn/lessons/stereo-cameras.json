@@ -1,0 +1,95 @@
+{
+ "id": "stereo-cameras",
+ "title": "Stereo cameras (videography)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T21:13:04+00:00",
+ "tldr": "The stereo cameras approach is a method of distilling a noisy video signal into a coherent data set that a computer can begin to process into actionable symbolic objects, or abstractions. Stereo cameras is one of many approaches used in the broader fields of computer vision and machine vision.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Calculation\n\nIn this approach, two cameras with a known physical relationship (i.e. a common field of view the cameras can see, and how far apart their focal points sit in physical space) are correlated via software. By finding mappings of common pixel values, and calculating how far apart these common areas reside in pixel space, a rough depth map can be created. This is very similar to how the human brain uses stereoscopic information from the eyes to gain depth cue information, i.e. how far apart any given object in the scene is from the viewer.\n\nThe camera attributes must be known, focal length and distance apart etc., and a calibration done. Once this is completed, the systems can be used to sense the distances of objects by triangulation.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "This type of stereoscopic image processing technique is used in applications such as 3D reconstruction, robotic control and sensing, crowd dynamics monitoring and off-planet terrestrial rovers; for example, in mobile robot navigation, tracking, gesture recognition, targeting, 3D surface visualization, immersive and interactive gaming. Although the Xbox Kinect sensor is also able to create a depth map of an image, it uses an infrared camera for this purpose, and does not use the dual-camera technique.\n\nOther approaches to stereoscopic sensing include time of flight sensors and ultrasound.",
+ "connections": [
+  "Computer vision",
+  "Machine vision",
+  "3D reconstruction"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Stereo cameras?",
+   "back": "The stereo cameras approach is a method of distilling a noisy video signal into a coherent data set that a computer can begin to process into actionable symbolic objects, or abstractions. Stereo cameras is one of many approaches used in the broader fields of computer vision and machine vision."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "DualSpec: Spectral Reconstruction with Optimized Stereo Cameras",
+   "url": "https://arxiv.org/abs/2611.32896",
+   "summary": "Spectral imaging captures information that ordinary RGB sensors cannot, but dedicated spectral cameras can be expensive and bulky. Recovering dense spectra from RGB images offers an accessible alternative, but distinct spectra can produce the same camera response, generating an ambiguity that even more advanced recovery algorithms cannot always resolve. Therefore, increasing the spectral information captured at acquisition is essential. We propose DualSpec, a stereo acquisition framework that jointly optimizes two external optical filters and a reconstruction network. Each filter is placed in front of a standard RGB camera, and the two are designed to produce six responses that provide…",
+   "published": "2026-11-24",
+   "authors": [
+    "Luca Cogo",
+    "Marco Buzzelli",
+    "Simone Bianco",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Joint Forward-Backward Visual Odometry for Stereo Cameras",
+   "url": "https://arxiv.org/abs/1912.10293",
+   "summary": "Visual odometry is a widely used technique in the field of robotics and automation to keep a track on the location of a robot using visual cues alone. In this paper, we propose a joint forward backward visual odometry framework by combining both, the forward motion and backward motion estimated from stereo cameras. The basic framework of LIBVIOS2 is used here for pose estimation as it can run in real-time on standard CPUs. The complementary nature of errors in the forward and backward mode of visual odometry helps in providing a refined motion estimation upon combining these individual estimates. In addition, two reliability measures, that is, forward-backward relative pose error and…",
+   "published": "2019-12-21",
+   "authors": [
+    "Raghav Sardana",
+    "Rahul Kottath",
+    "Vinod Karar",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "StereoEngine: Scaling Stereo Bimanual Robot Data without Stereo Cameras",
+   "url": "https://arxiv.org/abs/2610.12734",
+   "summary": "Stereo vision is increasingly used for robotic manipulation, with a growing body of work incorporating it into Vision-Language-Action (VLA) models. However, the scarcity of large-scale, real-world stereo datasets remains a fundamental bottleneck for scaling such policies. Recent generative monocular-to-stereo methods target settings such as VR content and autonomous driving. No prior work produces realistic synthetic stereo data for robotic manipulation, where stereo supervision has come predominantly from simulation. We propose StereoEngine, which introduces two complementary methods to synthesize stereo data for robotic manipulation. In the first, we warp a monocular (left) video into the…",
+   "published": "2026-10-08",
+   "authors": [
+    "Jason Chen",
+    "I-Chun Arthur Liu",
+    "Gaurav Sukhatme",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Stereo cameras (videography)",
+   "url": "https://en.wikipedia.org/wiki/Stereo_cameras_(videography)"
+  },
+  {
+   "title": "DualSpec: Spectral Reconstruction with Optimized Stereo Cameras",
+   "url": "https://arxiv.org/abs/2611.32896"
+  },
+  {
+   "title": "Joint Forward-Backward Visual Odometry for Stereo Cameras",
+   "url": "https://arxiv.org/abs/1912.10293"
+  },
+  {
+   "title": "StereoEngine: Scaling Stereo Bimanual Robot Data without Stereo Cameras",
+   "url": "https://arxiv.org/abs/2610.12734"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Stereo cameras (videography)\" (revision 1390685943), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Stereo_cameras_(videography)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

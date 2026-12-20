@@ -1,0 +1,101 @@
+{
+ "id": "graphics-processing-unit",
+ "title": "Graphics processing unit",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T21:12:02+00:00",
+ "tldr": "A graphics processing unit (GPU) is a specialized electronic circuit designed for digital image processing and to accelerate computer graphics, being present either as a component on a discrete graphics card or embedded on motherboards, mobile phones, personal computers, workstations, and game consoles. GPUs are also increasingly being used for non-graphical tasks, and they have been used extensively for artificial intelligence (AI) processing and model training due to linear algebra acceleration, which is also used extensively in graphics processing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Although there is no single definition of the term, and it may be used to describe any video display system, in modern use a GPU includes the ability to internally perform the calculations needed for various graphics tasks, like rotating and scaling 3D images, and often the additional ability to run custom programs known as shaders. This contrasts with earlier graphics controllers known as video display controllers which had no internal calculation capabilities, or blitters, which performed only basic memory movement operations.\n\n### GPU companies\n\nMany companies have produced GPUs under a number of brand names. Since 2009, Intel, Nvidia, and AMD/ATI have been the market share leaders, with 49.4%, 27.8%, and 20.6% market share respectively. In addition, Matrox while originally producing custom solutions, now customizes GPUs from Intel and AMD for workstation usage. Chinese companies such as Jingjia Micro have also produced GPUs for the domestic market although in terms of worldwide sales, they lag behind market leaders.\n\n### Computational functions\n\nSeveral factors of GPU construction affect the performance of the card for real-time rendering, such as the size of the connector pathways in the semiconductor device fabrication, the clock signal frequency, and the number and size of various on-chip memory caches. Performance is also affected by the number of streaming multiprocessors (SM) for Nvidia GPUs, or compute units (CU) for AMD GPUs, or Xe cores for Intel Xe-based GPUs, which describe the number of on-silicon processor core units within the GPU chip that perform the core calculations, typically working in parallel with other SM/CUs on the GPU. GPU performance is typically measured in floating point operations per second (FLOPS); Modern GPUs typically deliver performance measured in teraflops (TFLOPS).\n\n### GPU forms\n\nIn personal computers, there are two main forms of GPUs: dedicated graphics (also called discrete graphics, discrete graphics processor, discrete graphics processing unit [dGPU]) and integrated graphics (also called shared graphics solution, integrated graphics processor [IGP], integrated graphics processing unit [iGPU], or unified memory architecture [UMA]).\n\nDedicated graphics processing unit. *Dedicated graphics processing* typically uses on-board VRAM that is dedicated to the GPU rather than relying entirely on the computer's main system RAM. This memory is usually specially designed for the expected serial workload of the graphics card, such as GDDR SDRAM. This has massive performance benefits, but the caveat of \"choking\" when running out of dedicated memory which causes it to use system RAM, worsening performance.",
+ "history": "1960s. Dedicated 3D graphics hardware dates back to graphic terminals such as the Adage AGT-30 from 1967 with analog matrix processors. In 1969 Evans &amp; Sutherland (E&amp;S) introduced the Line Drawing System-1 (LDS-1), which was the first all-digital system to provide matrix multiplication. Also in 1969, the low-cost graphics terminal IMLAC PDS-1 was introduced. It later saw use as an early 3D gaming machine with the likes of Maze War.\n\n1970s. In the 1970s, the term \"GPU\" originally stood for graphics processor unit and described a programmable processing unit working independently from the CPU that was responsible for graphics manipulation and output.\n\nIn professional hardware, in 1972 PLATO IV system becomes operational at the University of Illinois Urbana-Champaign.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Geometry processing",
+  "Neural processing unit",
+  "Tensor Processing Unit",
+  "Digital image processing",
+  "3D computer graphics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Graphics processing unit?",
+   "back": "A graphics processing unit (GPU) is a specialized electronic circuit designed for digital image processing and to accelerate computer graphics, being present either as a component on a discrete graphics card or embedded on motherboards, mobile phones, personal computers, workstations, and game consoles. GPUs are also increasingly being used for non-graphical tasks, and they have been used extensively for artificial intelligence (AI) processing and model training due to linear algebra acceleration, which is also used extensively in graphics processing."
+  }
+ ],
+ "figure": {
+  "file": "Generic_block_diagram_of_a_GPU.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Generic_block_diagram_of_a_GPU.svg/960px-Generic_block_diagram_of_a_GPU.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg",
+  "description": "Generic block diagram of a GPU as found on modern graphics cards. The Wikipedia contains separate articles to many of the depicted components and used communication protocols. BIF: ISA (Industry Standard Architecture), VLB (VESA Local Bus), PCI (Peripheral Component Interconnec), AGP (Accelerated…",
+  "author": "ScotXW",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Literature Review and Implementation Overview: High Performance Computing with Graphics Processing Units for Classroom and Research Use",
+   "url": "https://arxiv.org/abs/2005.07598",
+   "summary": "In this report, I discuss the history and current state of GPU HPC systems. Although high-power GPUs have only existed a short time, they have found rapid adoption in deep learning applications. I also discuss an implementation of a commodity-hardware NVIDIA GPU HPC cluster for deep learning research and academic teaching use.",
+   "published": "2020-05-13",
+   "authors": [
+    "Nathan George"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Mixed precision in Graphics Processing Unit",
+   "url": "https://arxiv.org/abs/2110.12794",
+   "summary": "Modern graphics computing units (GPUs) are designed and optimized to perform highly parallel numerical calculations. This parallelism has enabled (and promises) significant advantages, both in terms of energy performance and calculation. In this document, we take stock of the different applications of mixed precision. We recall the standards currently used in the overwhelming majority of systems in terms of numerical computation. We show that the mixed precision which decreases the precision at the input of an operation does not necessarily decrease the precision of its output. We show that this previous principle allows its transposition into one of the branches that most needs computing…",
+   "published": "2021-10-25",
+   "authors": [
+    "Quentin Gallouédec"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Efficient channelization on a Graphics Processing Unit",
+   "url": "https://arxiv.org/abs/2303.09886",
+   "summary": "We present an implementation of a channelizer (F-engine) running on a Graphics Processing Unit (GPU). While not the first GPU implementation of a channelizer, we have put significant effort into optimizing the implementation. We are able to process four antennas each with 2 Gsample/s, 10-bit dual-polarized input and 8-bit output, on a single commodity GPU. This fully utilizes the available PCIe bandwidth of the GPU. The system is not as optimized for a single high-bandwidth antenna, but handles 6.2 Gsample/s, limited by single-core CPU performance.",
+   "published": "2023-03-17",
+   "authors": [
+    "Bruce Merry"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Graphics processing unit",
+   "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit"
+  },
+  {
+   "title": "Wikimedia Commons: Generic_block_diagram_of_a_GPU.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg"
+  },
+  {
+   "title": "Literature Review and Implementation Overview: High Performance Computing with Graphics Processing Units for Classroom and Research Use",
+   "url": "https://arxiv.org/abs/2005.07598"
+  },
+  {
+   "title": "Mixed precision in Graphics Processing Unit",
+   "url": "https://arxiv.org/abs/2110.12794"
+  },
+  {
+   "title": "Efficient channelization on a Graphics Processing Unit",
+   "url": "https://arxiv.org/abs/2303.09886"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Graphics processing unit\" (revision 1392068834), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

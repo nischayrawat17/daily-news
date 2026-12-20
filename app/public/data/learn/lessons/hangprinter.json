@@ -1,0 +1,52 @@
+{
+ "id": "hangprinter",
+ "title": "Hangprinter",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T21:12:11+00:00",
+ "tldr": "Hangprinter is an open-source fused deposition modeling delta 3D printer notable for its unique frameless design. It was created by Torbjørn Ludvigsen residing in Sweden.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The Hangprinter uses relatively low cost parts and can be constructed for around US$250. The printer is part of the RepRap project, meaning many of the parts of the printer are able to be produced on the printer itself (partially self replicating). The design files for the printer are available on GitHub for download, modification and redistribution.\n\n### Versions\n\nVersion 0. The Hangprinter v0, also called the Slideprinter, is a 2D plotter. It was designed solely to test if a 3D version could realistically be created.\n\nVersion 1. The Hangprinter v1 uses counter weights to stay elevated.\n\nVersion 2. All parts of the Hangprinter Version 2 are contained within a single unit which uses cables to suspend the printer within a room, allowing it to create extremely large objects over 4 meters tall.\n\nVersion 3. Version 3 of the Hangprinter has the motors and gears attached to the ceiling, making the carriage lighter.\n\nVersion 4. Version 4 includes upgrades from version 3 including flex compensation, better calibration and automatic homing.\n\nFused Particle Fabrication/Fused Granular Fabrication Hangprinters.\n\n### Patent dispute\n\nIn 2022, a patent describing the \"Sky Big Area Additive Manufacturing\" (SkyBAAM) system was granted to UT-Battelle, LLC, a nonprofit corporation that operates the Oak Ridge National Laboratory (ORNL). The patent describes the core features already featured in HangPrinter, causing controversy in the open source community. The RepRap project established a GoFundMe campaign to cover the legal costs in their upcoming action to challenge the patent.\n\nIn May 2023 it was announced that the US Patent Office rejected the wide claims of the SkyBAAM patent and would be settling on a much narrower patent instead. Per a post on Torbjørn Ludvigsen's blog \"They largely agreed with our analysis. They rejected all the patent's original claims.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hangprinter?",
+   "back": "Hangprinter is an open-source fused deposition modeling delta 3D printer notable for its unique frameless design. It was created by Torbjørn Ludvigsen residing in Sweden."
+  }
+ ],
+ "figure": {
+  "file": "Hangprinter_v3_printing_02.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Hangprinter_v3_printing_02.jpg/960px-Hangprinter_v3_printing_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hangprinter_v3_printing_02.jpg",
+  "description": "Hangprinter v3 printing",
+  "author": "Torbjørn Ludvigsen",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Hangprinter",
+   "url": "https://en.wikipedia.org/wiki/Hangprinter"
+  },
+  {
+   "title": "Wikimedia Commons: Hangprinter_v3_printing_02.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hangprinter_v3_printing_02.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hangprinter\" (revision 1360926656), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hangprinter",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

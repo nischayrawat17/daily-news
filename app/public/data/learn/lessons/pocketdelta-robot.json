@@ -1,0 +1,56 @@
+{
+ "id": "pocketdelta-robot",
+ "title": "Pocketdelta robot",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T21:12:27+00:00",
+ "tldr": "The PocketDelta Robot is a microrobot based on a parallel structure called \"Delta robot\". It has been designed to perform micro-assembly tasks where high-speed and high-precision are needed in a reduced working space.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The robot's size is 120×120×200 mm offering a workspace diameter up to 150mm × 30mm.\n\n### Design\n\nPrerequisites to high-speed and high-precision are a light, but stiff mechanical structure. Thus stiff and lightweight materials build up the moving part of the robot, whereas the heavy motors are attached to the supporting frame. The motors are attached directly to the robot arm (direct drive), eliminating backlash, friction and elasticity.\n\nA high-level of integration reduces the size of the whole system. The mechanics, motion drives, control electronics and computing are all integrated into one compact unit. This innovative configuration simplifies its use and increases the flexibility of the robot.\n\nThe controller is based on PC architecture with interface boards for communication with the robot hardware.",
+ "history": "- 2004: The first prototype is developed at the microRobotics Lab of the Bern University of Applied Sciences in Biel (CH) Archived 2005-08-31 at the Wayback Machine as a part of a new project on \"Microfactory\"'s topic launched by the CSEM SA (CH) in collaboration with the EPFL (CH)\n- 2005: CSEM SA develops a new version of the robot and introduces it as the \"world's smallest Delta robot\"\n- March 2007: CSEM's «Smallest Format Factory» and PocketDelta robot win the Swiss Technology Award and are nominated for the Hermes Award\n- 2007: The company Asyril SA was founded as a spin-off company from CSEM. The company developed the current version of the PocketDelta robot together with its sister company CPAutomation SA and has been commercializing the robot as a tool for highly precise micro-mechanical manipulation as well as flexible part feeding systems.",
+ "researcher_talk": null,
+ "real_world": "Typical application's domains for the PocketDelta robot are the following:\n\n- Watch and precision mechanics\n- Assembly of medical devices\n- Surface mount technology, semiconductor and electronic parts assembly\n- MEMS and MOEMS\n- System in package (SIP)\n- Biochips",
+ "connections": [
+  "Delta robot",
+  "Inverse kinematics",
+  "Parallel robot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Pocketdelta robot?",
+   "back": "The PocketDelta Robot is a microrobot based on a parallel structure called \"Delta robot\". It has been designed to perform micro-assembly tasks where high-speed and high-precision are needed in a reduced working space."
+  }
+ ],
+ "figure": {
+  "file": "PocketDeltaStandalone.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/PocketDeltaStandalone.jpg/960px-PocketDeltaStandalone.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PocketDeltaStandalone.jpg",
+  "description": "",
+  "author": "User:S.perroud",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Pocketdelta robot",
+   "url": "https://en.wikipedia.org/wiki/Pocketdelta_robot"
+  },
+  {
+   "title": "Wikimedia Commons: PocketDeltaStandalone.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:PocketDeltaStandalone.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Pocketdelta robot\" (revision 1218729485), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Pocketdelta_robot",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

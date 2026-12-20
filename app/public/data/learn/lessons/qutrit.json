@@ -1,0 +1,92 @@
+{
+ "id": "qutrit",
+ "title": "Qutrit",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T21:11:22+00:00",
+ "tldr": "A qutrit (or quantum trit) is a unit of quantum information that is realized by a 3-level quantum system (qudit with radix 3), that may be in a superposition of three mutually orthogonal quantum states. The qutrit is analogous to the classical radix-3 trit, just as the qubit, a quantum system described by a superposition of two orthogonal states, is analogous to the classical radix-2 bit.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "There is ongoing work to develop quantum computers using qutrits and qudits in general.\n\n### Representation\n\nA qutrit has three orthonormal basis states or vectors, often denoted <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> in Dirac or bra–ket notation. These are used to describe the qutrit as a superposition state vector in the form of a linear combination of the three orthonormal basis states:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mi>α</mi><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>β</mi><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mi>γ</mi><mo stretchy=\"false\">|</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>,\n\nwhere the coefficients are complex probability amplitudes, such that the sum of their squares is unity (normalization):\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>α</mi><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mi>β</mi><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mi>γ</mi><msup><mo stretchy=\"false\">|</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mn>1</mn><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nThe qubit's orthonormal basis states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math> span the two-dimensional complex Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, corresponding to spin-up and spin-down of a spin-1/2 particle. Qutrits require a Hilbert space of higher dimension, namely the three-dimensional <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mn>3</mn></mrow></msub></mstyle></mrow></math> spanned by the qutrit's basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mo stretchy=\"false\">|</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, which can be realized by a three-level quantum system, eg. using spin-1.\n\n### Qutrit quantum gates\n\nThe quantum logic gates operating on single qutrits are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>3</mn><mo stretchy=\"false\">×</mo><mn>3</mn></mstyle></mrow></math> unitary matrices and gates that act on registers of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> qutrits are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>3</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">×</mo><msup><mn>3</mn><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> unitary matrices (the elements of the unitary groups U(3) and U(3n) respectively).\n\nThe rotation operator gates for SU(3) are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Rot</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi mathvariant=\"normal\">Θ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi mathvariant=\"normal\">Θ</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi mathvariant=\"normal\">Θ</mi><mrow><mn>8</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>exp</mi><mo>⁡</mo><mrow><mo>(</mo><mo stretchy=\"false\">−</mo><mi>i</mi><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>a</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mn>8</mn></mrow></munderover><msub><mi mathvariant=\"normal\">Θ</mi><mrow><mi>a</mi></mrow></msub><mrow><mfrac><mrow><msub><mi>λ</mi><mrow><mi>a</mi></mrow></msub></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo>)</mo></mrow></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>λ</mi><mrow><mi>a</mi></mrow></msub></mstyle></mrow></math> is the *a*'th Gell-Mann matrix, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi mathvariant=\"normal\">Θ</mi><mrow><mi>a</mi></mrow></msub></mstyle></mrow></math> is a real value. The Lie algebra of the matrix exponential is provided here. The same rotation operators are used for gluon interactions, where the three basis states are the three colors (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mtext>red</mtext></mrow><mo>,</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mtext>green</mtext></mrow><mo>,</mo><mo stretchy=\"false\">|</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mtext>blue</mtext></mrow></mstyle></mrow></math>) of the strong interaction.\n\nThe global phase shift gate for the qutrit is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ph</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>δ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>δ</mi></mrow></mrow></msup></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>δ</mi></mrow></mrow></msup></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>δ</mi></mrow></mrow></msup></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">=</mo><mi>exp</mi><mo>⁡</mo><mrow><mo>(</mo><mi>i</mi><mi>δ</mi><mi>I</mi><mo>)</mo></mrow><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>δ</mi></mrow></mrow></msup><mi>I</mi></mstyle></mrow></math> where the phase factor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>δ</mi></mrow></mrow></msup></mstyle></mrow></math> is called the *global phase*.\n\n### Error corrected ternary quantum computing\n\nFault-tolerant implementation of a specific qutrit gate can be more or less challenging, depending on its place in the so-called Clifford hierarchy.\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ω</mi><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mn>2</mn><mi>π</mi><mi>i</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>3</mn></mrow></mrow></msup></mstyle></mrow></math> be the third root of unity. Consider the subgroup <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mn>3</mn></mrow></msub></mstyle></mrow></math> of ternary Pauli gates with two generators <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mn>0</mn><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mn>1</mn><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mn>2</mn><mo stretchy=\"false\">|</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mn>0</mn><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mi>ω</mi><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mn>1</mn><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><msup><mi>ω</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">|</mo><mn>2</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><mn>2</mn><mo stretchy=\"false\">|</mo></mstyle></mrow></math>. Operators in the Pauli subgroup are in general the least expensive to implement. The multi-qutrit Pauli subgroup consists of arbitrary tensor products of single-qutrit Pauli operators.\n\nA significantly larger group of Clifford gates consists of all the gates that stabilize the Pauli subgroup.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Continuous-variable quantum information",
+  "Quantum superposition",
+  "Qubit",
+  "Bra–ket notation",
+  "Quantum computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Qutrit?",
+   "back": "A qutrit (or quantum trit) is a unit of quantum information that is realized by a 3-level quantum system (qudit with radix 3), that may be in a superposition of three mutually orthogonal quantum states. The qutrit is analogous to the classical radix-3 trit, just as the qubit, a quantum system described by a superposition of two orthogonal states, is analogous to the classical radix-2 bit."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Qutrit Entanglement",
+   "url": "https://arxiv.org/abs/quant-ph/9910001v2",
+   "summary": "We consider the separability of various joint states for N qutrits. We derive two results: (i) the separability condition for a two-qutrit state that is a mixture of the maximally mixed state and a maximally entangled state (such a state is a generalization of the Werner state for two qubits); (ii) upper and lower bounds on the size of the neighborhood of separable states surrounding the maximally mixed state for N qutrits.",
+   "published": "1999-09-30",
+   "authors": [
+    "Carlton M. Caves",
+    "Gerard J. Milburn"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Sudden death of distillability in qutrit-qutrit systems",
+   "url": "https://arxiv.org/abs/0904.4847",
+   "summary": "We introduce the concept of distillability sudden death, i.e., free entangled states can evolve into non-distillable (bound entangled or separable) states in finite time under local noise. We describe the phenomenon through a specific model of local dephasing noise and compare the behavior of states in terms of the Bures fidelity. Then we propose a few methods to avoid distillability sudden death of states under (general) local dephasing noise, so that free entangled states can be robust against decoherence. Moreover, we find that bound entangled states are unstable in the limit of infinite time.",
+   "published": "2009-04-30",
+   "authors": [
+    "Wei Song",
+    "Lin Chen",
+    "Shi-Liang Zhu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The $2T$-qutrit, a two-mode bosonic qutrit",
+   "url": "https://arxiv.org/abs/2210.16188",
+   "summary": "Quantum computers often manipulate physical qubits encoded on two-level quantum systems. Bosonic qubit codes depart from this idea by encoding information in a well-chosen subspace of an infinite-dimensional Fock space. This larger physical space provides a natural protection against experimental imperfections and allows bosonic codes to circumvent no-go results that apply to states constrained by a 2-dimensional Hilbert space. A bosonic qubit is usually defined in a single bosonic mode but it makes sense to look for multimode versions that could exhibit better performance. In this work, building on the observation that the cat code lives in the span of coherent states indexed by a finite…",
+   "published": "2022-10-28",
+   "authors": [
+    "Aurélie Denys",
+    "Anthony Leverrier"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Qutrit",
+   "url": "https://en.wikipedia.org/wiki/Qutrit"
+  },
+  {
+   "title": "Qutrit Entanglement",
+   "url": "https://arxiv.org/abs/quant-ph/9910001v2"
+  },
+  {
+   "title": "Sudden death of distillability in qutrit-qutrit systems",
+   "url": "https://arxiv.org/abs/0904.4847"
+  },
+  {
+   "title": "The $2T$-qutrit, a two-mode bosonic qutrit",
+   "url": "https://arxiv.org/abs/2210.16188"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Qutrit\" (revision 1392528541), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Qutrit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

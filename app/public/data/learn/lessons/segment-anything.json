@@ -1,0 +1,93 @@
+{
+ "id": "segment-anything",
+ "title": "Segment Anything",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T21:11:15+00:00",
+ "tldr": "Segment Anything is a series of open-source computer vision foundation models developed by Meta AI (formerly Facebook AI Research, and later Meta Superintelligence Labs) for image and video segmentation. The project was introduced in April 2023 with the Segment Anything Model (SAM), a promptable segmentation model trained on the SA-1B dataset of over 1.1 billion masks, and has since been extended by SAM 2 (2024), which unified image and video segmentation, and SAM 3 (2025), which added segmentation from natural-language concept prompts.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The models are released under the Apache 2.0 license and have been widely adopted in research and industry, including medical imaging, earth observation, robotics, and content editing tools.\n\n### SAM (2023)\n\nMeta AI released the Segment Anything Model (SAM) on April 5, 2023, together with the SA-1B dataset. SAM is promptable: given an image and a prompt—a foreground point, a bounding box, or a rough mask—it outputs a valid segmentation mask for the indicated object, even for objects and image distributions not seen during training (zero-shot transfer). Its architecture pairs a heavyweight Vision Transformer image encoder with a lightweight prompt encoder and mask decoder, so that the expensive image encoding is computed once and the model can then respond to many prompts cheaply.\n\n### SAM 2 (2024)\n\nOn July 29, 2024, Meta released SAM 2, which extended promptable segmentation to video. SAM 2 treats an image as a single-frame video, unifying image and video segmentation in one architecture. It replaced SAM's Vision Transformer encoder with a hierarchical Hiera backbone and added a streaming memory module—comprising a memory encoder, memory bank, and memory attention—that stores embeddings of past video frames so that objects can be tracked through occlusions. Frames are processed sequentially, enabling real-time operation: Meta reported approximately 44 frames per second on image segmentation.\n\n### SAM 3 (2025)\n\nOn November 19, 2025, Meta released SAM 3, which introduced Promptable Concept Segmentation (PCS): the model can detect, segment, and track all instances of a concept specified by a short noun phrase (such as \"yellow school bus\"), an example image, or a combination of both, in addition to the geometric prompts (points, boxes, masks) supported by earlier versions.",
+ "history": "Image segmentation—determining which pixels of an image belong to an object—had traditionally required models trained on task-specific datasets such as COCO, Cityscapes, or Pascal VOC, each with a fixed set of object categories. A model trained on one dataset generally failed to transfer to another. The Segment Anything project proposed to treat segmentation as a prompting problem, analogous to prompting in large language models: instead of classifying pixels into a closed vocabulary, the model produces a segmentation mask for whatever object the user indicates.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Large language model"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Segment Anything?",
+   "back": "Segment Anything is a series of open-source computer vision foundation models developed by Meta AI (formerly Facebook AI Research, and later Meta Superintelligence Labs) for image and video segmentation. The project was introduced in April 2023 with the Segment Anything Model (SAM), a promptable segmentation model trained on the SA-1B dataset of over 1.1 billion masks, and has since been extended by SAM 2 (2024), which unified image and video segmentation, and SAM 3 (2025), which added segmentation from natural-language concept prompts."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Segment Anything for Videos: A Systematic Survey",
+   "url": "https://arxiv.org/abs/2408.08315",
+   "summary": "The recent wave of foundation models has witnessed tremendous success in computer vision (CV) and beyond, with the segment anything model (SAM) having sparked a passion for exploring task-agnostic visual foundation models. Empowered by its remarkable zero-shot generalization, SAM is currently challenging numerous traditional paradigms in CV, delivering extraordinary performance not only in various image segmentation and multi-modal segmentation (\\eg, text-to-mask) tasks, but also in the video domain. Additionally, the latest released SAM 2 is once again sparking research enthusiasm in the realm of promptable visual segmentation for both images and videos. However, existing surveys mainly…",
+   "published": "2024-07-31",
+   "authors": [
+    "Chunhui Zhang",
+    "Yawen Cui",
+    "Weilin Lin",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "On Efficient Variants of Segment Anything Model: A Survey",
+   "url": "https://arxiv.org/abs/2410.04960",
+   "summary": "The Segment Anything Model (SAM) is a foundational model for image segmentation tasks, known for its strong generalization across diverse applications. However, its impressive performance comes with significant computational and resource demands, making it challenging to deploy in resource-limited environments such as edge devices. To address this, a variety of SAM variants have been proposed to enhance efficiency while keeping accuracy. This survey provides the first comprehensive review of these efficient SAM variants. We begin by exploring the motivations driving this research. We then present core techniques used in SAM and model acceleration. This is followed by a detailed exploration…",
+   "published": "2024-10-07",
+   "authors": [
+    "Xiaorui Sun",
+    "Jun Liu",
+    "Heng Tao Shen",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Comprehensive Survey on Segment Anything Model for Vision and Beyond",
+   "url": "https://arxiv.org/abs/2305.08196",
+   "summary": "Artificial intelligence (AI) is evolving towards artificial general intelligence, which refers to the ability of an AI system to perform a wide range of tasks and exhibit a level of intelligence similar to that of a human being. This is in contrast to narrow or specialized AI, which is designed to perform specific tasks with a high degree of efficiency. Therefore, it is urgent to design a general class of models, which we term foundation models, trained on broad data that can be adapted to various downstream tasks. The recently proposed segment anything model (SAM) has made significant progress in breaking the boundaries of segmentation, greatly promoting the development of foundation…",
+   "published": "2023-05-14",
+   "authors": [
+    "Chunhui Zhang",
+    "Li Liu",
+    "Yawen Cui",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Segment Anything",
+   "url": "https://en.wikipedia.org/wiki/Segment_Anything"
+  },
+  {
+   "title": "Segment Anything for Videos: A Systematic Survey",
+   "url": "https://arxiv.org/abs/2408.08315"
+  },
+  {
+   "title": "On Efficient Variants of Segment Anything Model: A Survey",
+   "url": "https://arxiv.org/abs/2410.04960"
+  },
+  {
+   "title": "A Comprehensive Survey on Segment Anything Model for Vision and Beyond",
+   "url": "https://arxiv.org/abs/2305.08196"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Segment Anything\" (revision 1387410300), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Segment_Anything",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

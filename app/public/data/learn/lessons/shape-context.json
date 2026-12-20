@@ -1,0 +1,90 @@
+{
+ "id": "shape-context",
+ "title": "Shape context",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-20T21:12:16+00:00",
+ "tldr": "Shape context is a feature descriptor used in object recognition. Serge Belongie and Jitendra Malik proposed the term in their paper \"Matching with Shape Contexts\" in 2000.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Theory\n\nThe shape context is intended to be a way of describing shapes that allows for measuring shape similarity and the recovering of point correspondences. The basic idea is to pick *n* points on the contours of a shape. For each point *pi* on the shape, consider the *n* − 1 vectors obtained by connecting *pi* to all other points. The set of all these vectors is a rich description of the shape localized at that point but is far too detailed. The key idea is that the distribution over relative positions is a robust, compact, and highly discriminative descriptor. So, for the point *pi*, the coarse histogram of the relative coordinates of the remaining *n* − 1 points,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">#</mi><mo stretchy=\"false\">{</mo><mi>q</mi><mo stretchy=\"false\">≠</mo><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">(</mo><mi>q</mi><mo stretchy=\"false\">−</mo><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><mrow><mtext>bin</mtext></mrow><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>\n\nis defined to be the shape context of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>. The bins are normally taken to be uniform in log-polar space.\n\n### Details of implementation\n\nStep 1: Finding a list of points on shape edges. The approach assumes that the shape of an object is essentially captured by a finite subset of the points on the internal or external contours on the object. These can be simply obtained using the Canny edge detector and picking a random set of points from the edges. Note that these points need not and in general do not correspond to key-points such as maxima of curvature or inflection points. It is preferable to sample the shape with roughly uniform spacing, though it is not critical.\n\nStep 2: Computing the shape context. This step is described in detail in the Theory section.\n\nStep 3: Computing the cost matrix. Consider two points *p* and *q* that have normalized *K*-bin histograms (i.e. shape contexts) *g*(*k*) and *h*(*k*).\n\n### Results\n\nDigit recognition. The authors Serge Belongie and Jitendra Malik tested their approach on the MNIST database. Currently, more than 50 algorithms have been tested on the database. The database has a training set of 60,000 examples, and a test set of 10,000 examples. The error rate for this approach was 0.63% using 20,000 training examples and 3-NN. At the time of publication, this error rate was the lowest. Currently, the lowest error rate is 0.18%.\n\nSilhouette similarity-based retrieval. The authors experimented with the MPEG-7 shape silhouette database, performing Core Experiment CE-Shape-1 part B, which measures performance of similarity-based retrieval. The database has 70 shape categories and 20 images per shape category.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "A complete system that uses shape contexts for shape matching consists of the following steps (which will be covered in more detail in the Details of Implementation section):\n\n- Randomly select a set of points that lie on the edges of a known shape and another set of points on an unknown shape.\n- Compute the shape context of each point found in step 1.\n- Match each point from the known shape to a point on an unknown shape. To minimize the cost of matching, first choose a transformation (e.g. affine, thin plate spline, etc.) that warps the edges of the known shape to the unknown (essentially aligning the two shapes). Then select the point on the unknown shape that most closely corresponds to each warped point on the known shape.\n- Calculate the \"shape distance\" between each pair of points on the two shapes.",
+ "connections": [
+  "Nearest neighbor search"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Shape context?",
+   "back": "Shape context is a feature descriptor used in object recognition. Serge Belongie and Jitendra Malik proposed the term in their paper \"Matching with Shape Contexts\" in 2000."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+   "url": "https://arxiv.org/abs/2612.12193",
+   "summary": "How do discourse boundaries influence which information language models retrieve from context? We study punctuation and chat-template delimiters using controlled random-token sequences and natural-language prompts. Across tasks, boundary placement strengthens induction and changes the relative influence of competing context associations. Rather surprisingly, a similar boost occurs whether a discourse boundary is before the cue or before the earlier target, amplifying backward retrieval as well as forward salience. We observe these effects across Pythia 2.8B, Qwen 2.5 (1.5B, 3B, 7B base and instruct), Gemma 4 (E2B, E2B-it, E4B, E4B-it), SmolLM2, Falcon 3, and OLMo 2. Mechanistic analysis in…",
+   "published": "2026-12-07",
+   "authors": [
+    "Matthew DosSantos DiSorbo",
+    "Kieran Murphy",
+    "Harang Ju"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Perceptually Motivated Shape Context Which Uses Shape Interiors",
+   "url": "https://arxiv.org/abs/1212.4608",
+   "summary": "In this paper, we identify some of the limitations of current-day shape matching techniques. We provide examples of how contour-based shape matching techniques cannot provide a good match for certain visually similar shapes. To overcome this limitation, we propose a perceptually motivated variant of the well-known shape context descriptor. We identify that the interior properties of the shape play an important role in object recognition and develop a descriptor that captures these interior properties. We show that our method can easily be augmented with any other shape matching algorithm. We also show from our experiments that the use of our descriptor can significantly improve the…",
+   "published": "2012-12-19",
+   "authors": [
+    "Vittal Premachandran",
+    "Ramakrishna Kakarala"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Analyzing the Impact of Shape & Context on the Face Recognition Performance of Deep Networks",
+   "url": "https://arxiv.org/abs/2208.02991",
+   "summary": "In this article, we analyze how changing the underlying 3D shape of the base identity in face images can distort their overall appearance, especially from the perspective of deep face recognition. As done in popular training data augmentation schemes, we graphically render real and synthetic face images with randomly chosen or best-fitting 3D face models to generate novel views of the base identity. We compare deep features generated from these images to assess the perturbation these renderings introduce into the original identity. We perform this analysis at various degrees of facial yaw with the base identities varying in gender and ethnicity. Additionally, we investigate if adding some…",
+   "published": "2022-08-05",
+   "authors": [
+    "Sandipan Banerjee",
+    "Walter Scheirer",
+    "Kevin Bowyer",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Shape context",
+   "url": "https://en.wikipedia.org/wiki/Shape_context"
+  },
+  {
+   "title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+   "url": "https://arxiv.org/abs/2612.12193"
+  },
+  {
+   "title": "Perceptually Motivated Shape Context Which Uses Shape Interiors",
+   "url": "https://arxiv.org/abs/1212.4608"
+  },
+  {
+   "title": "Analyzing the Impact of Shape & Context on the Face Recognition Performance of Deep Networks",
+   "url": "https://arxiv.org/abs/2208.02991"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Shape context\" (revision 1378816261), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Shape_context",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
