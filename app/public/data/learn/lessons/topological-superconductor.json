@@ -1,0 +1,94 @@
+{
+ "id": "topological-superconductor",
+ "title": "Topological superconductor",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T22:27:21+00:00",
+ "tldr": "In condensed matter physics and materials chemistry, a topological superconductor is a material that conducts electricity with zero electrical resistivity, and has non-trivial topology which gives it certain unique properties. These materials behave as superconductors that feature exotic edge states, known as Majorana zero modes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Classification and examples\n\nTopological superconductors are characterized by the topological order related to their electronic band structure. These materials can be classified using the periodic table of topological superconductors, which categorizes topological phases based on time-reversal symmetry, particle-hole symmetry, and chiral symmetry.\n\nAn example of a simple topological superconductor in one-dimension is the Kitaev chain.\n\n### Experimental evidence\n\nIn 2015, uranium ditelluride (UTe2) was found to be a candidate topological superconductor.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "A notable application of topological superconductors is in the realm of topological quantum computing, where Majorana zero modes can be used to implement fault-tolerant quantum gates via braiding operations. This approach leverages the non-Abelian statistics of Majorana modes to perform computations that are protected from local sources of decoherence.",
+ "connections": [
+  "Superconducting quantum computing",
+  "Topological quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Topological superconductor?",
+   "back": "In condensed matter physics and materials chemistry, a topological superconductor is a material that conducts electricity with zero electrical resistivity, and has non-trivial topology which gives it certain unique properties. These materials behave as superconductors that feature exotic edge states, known as Majorana zero modes."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Parity-time-symmetric topological superconductor",
+   "url": "https://arxiv.org/abs/1801.00499",
+   "summary": "We investigate a topological superconducting wire with balanced gain and loss that is effectively described by the non-Hermitian Kitaev/Majorana chain with parity-time symmetry. This system is shown to possess two distinct types of unconventional edge modes, those with complex energies and nonorthogonal Majorana zero modes. The latter edge modes cause nonlocal particle transport with currents that are localized at the edges and absent in the bulk. This anomalous particle transport results from the interplay between parity-time symmetry (non-Hermiticity) and topological superconductivity.",
+   "published": "2018-01-01",
+   "authors": [
+    "Kohei Kawabata",
+    "Yuto Ashida",
+    "Hosho Katsura",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Fractional Little-Parks effect observed in a topological superconductor",
+   "url": "https://arxiv.org/abs/2003.00603",
+   "summary": "In superconductors, the condensation of Cooper pairs gives rise to fluxoid quantization in discrete units of $Φ_0 = hc / 2e$. The denominator of $2e$ is the signature of electron pairing, which is evidenced by a number of macroscopic quantum phenomena, such as the Little-Parks effect and the Josephson effect, where the critical temperature or the critical current oscillates in the period of $Φ_0$. Here we report the observation of fractional Little-Parks effect in mesoscopic rings of epitaxial $β$-Bi$_2$Pd, a topological superconductor. Besides $Φ_0$, novel Little-Parks oscillation periodicities of $2Φ_0$, $3Φ_0$ and $4Φ_0$ are also observed, implying quasiparticles with effective charges…",
+   "published": "2020-03-01",
+   "authors": [
+    "Yufan Li",
+    "Xiaoying Xu",
+    "Shu-Ping Lee",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Conformal energy currents on the edge of a topological superconductor",
+   "url": "https://arxiv.org/abs/1607.06100",
+   "summary": "The boundary of a 2D topological superconductor can be modeled by a conformal field theory. Here we demonstrate the behaviors of this high level description emerging from a microscopic model at finite temperatures. To achieve that, we analyze the low energy sector of Kitaev's honeycomb lattice model and probe its energy current. We observe that the scaling of the energy current with temperature reveals the central charge of the conformal field theory, which is in agreement with the Chern number of the bulk. Importantly, these currents can discriminate between distinct topological phases at finite temperatures. We assess the resilience of this measurement of the central charge under coupling…",
+   "published": "2016-07-20",
+   "authors": [
+    "Chris N. Self",
+    "Jiannis K. Pachos",
+    "James R. Wootton",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Topological superconductor",
+   "url": "https://en.wikipedia.org/wiki/Topological_superconductor"
+  },
+  {
+   "title": "Parity-time-symmetric topological superconductor",
+   "url": "https://arxiv.org/abs/1801.00499"
+  },
+  {
+   "title": "Fractional Little-Parks effect observed in a topological superconductor",
+   "url": "https://arxiv.org/abs/2003.00603"
+  },
+  {
+   "title": "Conformal energy currents on the edge of a topological superconductor",
+   "url": "https://arxiv.org/abs/1607.06100"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Topological superconductor\" (revision 1340742220), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Topological_superconductor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

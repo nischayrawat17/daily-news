@@ -1,0 +1,56 @@
+{
+ "id": "4d-rcs-reference-model-architecture",
+ "title": "4D-RCS Reference Model Architecture",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T22:28:12+00:00",
+ "tldr": "The 4D/RCS Reference Model Architecture is a reference model for military unmanned vehicles on how their software components should be identified and organized. The 4D/RCS has been developed by the Intelligent Systems Division (ISD) of the National Institute of Standards and Technology (NIST) since the 1980s.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This reference model is based on the general Real-time Control System (RCS) Reference Model Architecture, and has been applied to many kinds of robot control, including autonomous vehicle control.\n\n### Overview\n\n4D/RCS is a reference model architecture that provides a theoretical foundation for designing, engineering, integrating intelligent systems software for unmanned ground vehicles.\n\nAccording to Balakirsky (2003) 4D/RCS is an example of deliberative agent architecture. These architectures \"include all systems that plan to meet future goal or deadline. In general, these systems plan on a model of the world rather than planning directly on processed sensor output. This may be accomplished by real-time sensors, a priori information, or a combination of the two in order to create a picture or snapshot of the world that is used to update a world model\". The course of action of a deliberative agent architecture is based on the world model and the commanded mission goal, see image.\n\n### 4D/RCS Building blocks\n\nThe 4D/RCS architecture is characterized by a generic control node at all the hierarchical control levels. The 4D/RCS hierarchical levels are scalable to facilitate systems of any degree of complexity. Each node within the hierarchy functions as a goal-driven, model-based, closed-loop controller. Each node is capable of accepting and decomposing task commands with goals into actions that accomplish task goals despite unexpected conditions and dynamic perturbations in the world.\n\n4D/RCS Hierarchy. 4D/RCS prescribes a hierarchical control principle that decomposed high level commands into actions that employ physical actuators and sensors. The figure for example shows a high level block diagram of a 4D/RCS reference model architecture for a notional Future Combat System (FCS) battalion.\n\n### Criticisms\n\nThere have been major criticisms of this architectural form, according to Balakirsky (2003) due to the fact that \"the planning is performed on a model of the world rather than on the actual world, and the complexity of the computing large plans... Since the world is not static, and may change during this time delay that occurs between sensing, plan conception, and final execution, the validation of the computed plans have been called into question\".",
+ "history": "The National Institute of Standards and Technology's (NIST) Intelligent Systems Division (ISD) has been developing the RCS reference model architecture for over 30 years. 4D/RCS is the most recent version of RCS developed for the Army Research Lab Experimental Unmanned Ground Vehicle program. The 4D in 4D/RCS signifies adding time as another dimension to each level of the three-dimensional (sensor processing, world modeling, behavior generation), hierarchical control structure. ISD has studied the use of 4D/RCS in defense mobility, transportation, robot cranes, manufacturing, and several other applications.\n\n4D/RCS integrates the NIST Real-time Control System (RCS) architecture with the German (University of the Bundeswehr Munich) VaMoRs 4-D approach to dynamic machine vision. It incorporates many concepts developed under the U.S.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Agent architecture",
+  "Hierarchical control system",
+  "Closed-loop controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 4D-RCS Reference Model Architecture?",
+   "back": "The 4D/RCS Reference Model Architecture is a reference model for military unmanned vehicles on how their software components should be identified and organized. The 4D/RCS has been developed by the Intelligent Systems Division (ISD) of the National Institute of Standards and Technology (NIST) since the 1980s."
+  }
+ ],
+ "figure": {
+  "file": "4D-RCS_reference_model_architecture_for_an_individual_vehicle.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/4D-RCS_reference_model_architecture_for_an_individual_vehicle.jpg/960px-4D-RCS_reference_model_architecture_for_an_individual_vehicle.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:4D-RCS_reference_model_architecture_for_an_individual_vehicle.jpg",
+  "description": "4D/RCS reference model architecture for an individual vehicle. Processing nodes are organized such that the BG modules form a command tree. Information in the KD is shared between WM modules in nodes above, below, and at the same level within the same subtree. KD modules are not shown in this…",
+  "author": "Albus et al. National Institute of Standards and Technology, Gaithersburg, Maryland 20899",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: 4D-RCS Reference Model Architecture",
+   "url": "https://en.wikipedia.org/wiki/4D-RCS_Reference_Model_Architecture"
+  },
+  {
+   "title": "Wikimedia Commons: 4D-RCS_reference_model_architecture_for_an_individual_vehicle.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:4D-RCS_reference_model_architecture_for_an_individual_vehicle.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"4D-RCS Reference Model Architecture\" (revision 1354283010), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/4D-RCS_Reference_Model_Architecture",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

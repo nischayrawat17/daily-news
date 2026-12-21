@@ -1,0 +1,97 @@
+{
+ "id": "vision-language-model",
+ "title": "Vision-language model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T22:27:15+00:00",
+ "tldr": "A vision–language model (VLM) is a type of artificial intelligence system that can jointly interpret and generate information from both images and text, extending the capabilities of large language models (LLMs), which are limited to text. It is an example of multimodal learning.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Many widely used commercial applications now rely on this ability. OpenAI introduced computer vision capabilities to its GPT-4V variant of the GPT-4 model, enabling users to incorporate uploaded photographs or diagrams into their discussions with ChatGPT. It has since become an integral part of ChatGPT's standard offering. Similar capabilities were added to Google’s Gemini, Anthropic’s Claude 3 Opus, and Microsoft’s Copilot with Vision. Alongside these models, several open-source vision–language models—such as LLaVA, InstructBLIP, and MiniGPT-4—have been released by the research community, offering smaller-scale alternatives for experimentation and academic study.\n\n### Architecture\n\nThe input to VLMs consists of vision elements (images and videos) and text. The output is typically corresponding text. Generative models, which also generate vision elements (e.g., DALL-E), are beyond the scope of this article.\n\nBelow is a description of a few representative models, for whom the architecture is known. Commercial VLMs like GPT-4V, whose designs were not publicly disclosed, are likely based on similar concepts.\n\nLLaVA 1.0. LLaVA (Large Language and Vision Assistant) 1.0 is a simple model which captures some of the main concepts of open-source VLMs. The input to the model is an image and an accompanying textual language instruction.\n\nLanguage model backbone.",
+ "history": "Vision language models evolved from *image captioning* systems. Such systems were designed to take images alone (without accompanying instructions), and produce descriptions.\n\nMost image captioning systems used an encoder-decoder architecture, where an *encoder* summarized images into feature vectors, which were fed to a *decoder* to generate the associated description. Early methods (early 2010s), combined handcrafted visual features to encode images, and n-gram or rule-based text templates to generate descriptions.\n\nWith the rise of deep learning, neural networks became dominant in image captioning. In 2015, methods emerged that used variations of convolutional neural networks (CNN) to encode images, and recurrent neural networks (RNN) to generate the captions. By 2018, transformer networks replaced RNNs in the role of language decoders.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Language model",
+  "Large language model",
+  "Open-source artificial intelligence",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Vision-language model?",
+   "back": "A vision–language model (VLM) is a type of artificial intelligence system that can jointly interpret and generate information from both images and text, extending the capabilities of large language models (LLMs), which are limited to text. It is an example of multimodal learning."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Introduction to Vision-Language Modeling",
+   "url": "https://arxiv.org/abs/2405.17247",
+   "summary": "Following the recent popularity of Large Language Models (LLMs), several attempts have been made to extend them to the visual domain. From having a visual assistant that could guide us through unfamiliar environments to generative models that produce images using only a high-level text description, the vision-language model (VLM) applications will significantly impact our relationship with technology. However, there are many challenges that need to be addressed to improve the reliability of those models. While language is discrete, vision evolves in a much higher dimensional space in which concepts cannot always be easily discretized. To better understand the mechanics behind mapping vision…",
+   "published": "2024-05-27",
+   "authors": [
+    "Florian Bordes",
+    "Richard Yuanzhe Pang",
+    "Anurag Ajay",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Hallucination in Large Vision-Language Models",
+   "url": "https://arxiv.org/abs/2402.00253",
+   "summary": "Recent development of Large Vision-Language Models (LVLMs) has attracted growing attention within the AI landscape for its practical implementation potential. However, ``hallucination'', or more specifically, the misalignment between factual visual content and corresponding textual generation, poses a significant challenge of utilizing LVLMs. In this comprehensive survey, we dissect LVLM-related hallucinations in an attempt to establish an overview and facilitate future mitigation. Our scrutiny starts with a clarification of the concept of hallucinations in LVLMs, presenting a variety of hallucination symptoms and highlighting the unique challenges inherent in LVLM hallucinations.…",
+   "published": "2024-02-01",
+   "authors": [
+    "Hanchao Liu",
+    "Wenyuan Xue",
+    "Yifei Chen",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Augmented Vision-Language Models: A Systematic Review",
+   "url": "https://arxiv.org/abs/2507.22933",
+   "summary": "Recent advances in visual-language machine learning models have demonstrated exceptional ability to use natural language and understand visual scenes by training on large, unstructured datasets. However, this training paradigm cannot produce interpretable explanations for its outputs, requires retraining to integrate new information, is highly resource-intensive, and struggles with certain forms of logical reasoning. One promising solution involves integrating neural networks with external symbolic information systems, forming neural symbolic systems that can enhance reasoning and memory abilities. These neural symbolic systems provide more interpretable explanations to their outputs and…",
+   "published": "2025-07-24",
+   "authors": [
+    "Anthony C Davis",
+    "Burhan Sadiq",
+    "Tianmin Shu",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Vision-language model",
+   "url": "https://en.wikipedia.org/wiki/Vision-language_model"
+  },
+  {
+   "title": "An Introduction to Vision-Language Modeling",
+   "url": "https://arxiv.org/abs/2405.17247"
+  },
+  {
+   "title": "A Survey on Hallucination in Large Vision-Language Models",
+   "url": "https://arxiv.org/abs/2402.00253"
+  },
+  {
+   "title": "Augmented Vision-Language Models: A Systematic Review",
+   "url": "https://arxiv.org/abs/2507.22933"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Vision-language model\" (revision 1382505402), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Vision-language_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

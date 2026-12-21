@@ -1,0 +1,92 @@
+{
+ "id": "active-disturbance-rejection-control",
+ "title": "Active disturbance rejection control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T22:29:01+00:00",
+ "tldr": "Active disturbance rejection control (or ADRC, also known as automatic disturbance rejection control) is a model-free control technique used for designing controllers for systems with unknown dynamics and external disturbances. This approach only necessitates an estimated representation of the system's behavior to design controllers that effectively counteract disturbances without causing any overshooting.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "ADRC has been successfully used as an alternative to PID control in many applications, such as the control of permanent magnet synchronous motors, thermal power plants and robotics. In particular, the precise control of brushless motors for joint motion is vital in high-speed industrial robot applications. However, flexible robot structures can introduce unwanted vibrations, challenging PID controllers. ADRC offers a solution by real-time disturbance estimation and compensation, without needing a detailed model.\n\n### Disturbance rejection\n\nTo achieve robustness, ADRC is based on extension of the system model with an additional and fictitious state variable representing everything that the user does not include in the mathematical description of the base system to be controlled. This virtual state (sum of unknown part of model dynamics and external disturbances, usually denoted as a \"total disturbance\" or \"generalized disturbance\") is estimated online with an extended state observer and used in the control signal in order to decouple the system from the actual perturbation acting on the plant. This disturbance rejection feature allows users to treat the considered system with a simpler model insofar as the negative effects of modeling uncertainty are compensated in real time.\n\n### Control architecture\n\nThe ADRC consists of three main components: a tracking differentiator, a non-linear state error feedback and an extended state observer. The global convergence of ADRC has been proved for a class of general multiple-input multiple-output systems.\n\nThe following architecture is known as the output-form structure of ADRC:\n\nThere also exists a special form of ADRC, known as error-form structure, which is used for comparing the ADRC with classical controllers such as PID.\n\nTracking differentiator. The primary objective of the tracking differentiator is to follow the transient profile of the reference signal, addressing the issue of sudden changes in the set point that occur in the conventional PID controller.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Industrial robot",
+  "PID controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Active disturbance rejection control?",
+   "back": "Active disturbance rejection control (or ADRC, also known as automatic disturbance rejection control) is a model-free control technique used for designing controllers for systems with unknown dynamics and external disturbances. This approach only necessitates an estimated representation of the system's behavior to design controllers that effectively counteract disturbances without causing any overshooting."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Internal Model Based Active Disturbance Rejection Control",
+   "url": "https://arxiv.org/abs/1603.03734",
+   "summary": "The basic active disturbance rejection control (BADRC) algorithm with only one order higher extended state observer (ESO) proves to be robust to both internal and external disturbances. An advantage of BADRC is that in many applications it can achieve high disturbance attenuation level without requiring a detailed model of the plant or disturbance. However, this can be regarded as a disadvantage when the disturbance characteristic is known since the BADRC algorithm cannot exploit such information. This paper proposes an internal model based ADRC (IADRC) method, which can take advantage of knowing disturbance characteristic to achieve perfect estimation of the disturbance under some mild…",
+   "published": "2016-03-11",
+   "authors": [
+    "Jinwen Pan",
+    "Yong Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Half-Gain Tuning for Active Disturbance Rejection Control",
+   "url": "https://arxiv.org/abs/2003.03986",
+   "summary": "A new tuning rule is introduced for linear active disturbance rejection control (ADRC), which results in similar closed-loop dynamics as the commonly employed bandwidth parameterization design, but with lower feedback gains. In this manner the noise sensitivity of the controller is reduced, paving the way for using ADRC in more noise-affected applications. It is proved that the proposed tuning gains, while rooted in the analytical solution of an algebraic Riccati equation, can always be obtained from a bandwidth parameterization design by simply halving the gains. This establishes a link between optimal control and pole placement design.",
+   "published": "2020-03-09",
+   "authors": [
+    "Gernot Herbst",
+    "Arne-Jens Hempel",
+    "Thomas Göhrt",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Input-Constrained Active Disturbance Rejection Control for AUVs",
+   "url": "https://arxiv.org/abs/2610.17498",
+   "summary": "This paper addresses the control of autonomous underwater vehicles (AUVs) operating in dynamic environments, where wave-induced forces, modelling errors, and actuator limitations make reliable control challenging. Active disturbance rejection control (ADRC), together with an extended state observer (ESO), estimates lumped uncertainties online, simplifying control design using nominal models. However, existing stability analyses typically assume bounded control inputs and derivatives, which are difficult to guarantee under unknown disturbances and measurement noise. To bridge this theory--practice gap, this paper introduces an ADRC framework with active input saturation and post-saturation…",
+   "published": "2026-10-12",
+   "authors": [
+    "Minh-Quan Le",
+    "Ying Tan",
+    "Jinghe Yang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Active disturbance rejection control",
+   "url": "https://en.wikipedia.org/wiki/Active_disturbance_rejection_control"
+  },
+  {
+   "title": "Internal Model Based Active Disturbance Rejection Control",
+   "url": "https://arxiv.org/abs/1603.03734"
+  },
+  {
+   "title": "Half-Gain Tuning for Active Disturbance Rejection Control",
+   "url": "https://arxiv.org/abs/2003.03986"
+  },
+  {
+   "title": "Input-Constrained Active Disturbance Rejection Control for AUVs",
+   "url": "https://arxiv.org/abs/2610.17498"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Active disturbance rejection control\" (revision 1336057354), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Active_disturbance_rejection_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

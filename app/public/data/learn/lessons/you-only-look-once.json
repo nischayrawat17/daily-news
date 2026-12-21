@@ -1,0 +1,104 @@
+{
+ "id": "you-only-look-once",
+ "title": "You Only Look Once",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T22:28:15+00:00",
+ "tldr": "You Only Look Once (YOLO) is a series of real-time object detection systems based on convolutional neural networks. First introduced by Joseph Redmon et al. in 2015, YOLO has undergone several iterations and improvements, becoming one of the most popular object detection frameworks.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The name \"You Only Look Once\" refers to the fact that the algorithm requires only one forward propagation pass through the neural network to make predictions, unlike previous region proposal-based techniques like R-CNN that require thousands for a single image.\n\n### Overview\n\nCompared to previous methods like R-CNN and OverFeat, instead of applying the model to an image at multiple locations and scales, YOLO applies a single neural network to the full image. This network divides the image into regions and predicts bounding boxes and probabilities for each region. These bounding boxes are weighted by the predicted probabilities.\n\nOverFeat. OverFeat was an early influential model for simultaneous object classification and localization. Its architecture is as follows:\n\n- Train a neural network for image classification only (\"classification-trained network\"). This could be one like the AlexNet.\n- The last layer of the trained network is removed, and for every possible object class, initialize a network module at the last layer (\"regression network\"). The base network has its parameters frozen.\n\n### Versions\n\nThere are two parts to the YOLO series. The original part contained YOLOv1, v2, and v3, all released on a website maintained by Joseph Redmon.\n\nYOLOv1. The original YOLO algorithm, introduced in 2015, divides the image into an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">×</mo><mi>S</mi></mstyle></mrow></math> grid of cells. If the center of an object's bounding box falls into a grid cell, that cell is said to \"contain\" that object. Each grid cell predicts B bounding boxes and confidence scores for those boxes. These confidence scores reflect how confident the model is that the box contains an object and how accurate it thinks the box is that it predicts.\n\nIn more detail, the network performs the same convolutional operation over each of the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>S</mi><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>patches.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Convolutional neural network",
+  "AlexNet",
+  "3D object recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is You Only Look Once?",
+   "back": "You Only Look Once (YOLO) is a series of real-time object detection systems based on convolutional neural networks. First introduced by Joseph Redmon et al. in 2015, YOLO has undergone several iterations and improvements, becoming one of the most popular object detection frameworks."
+  }
+ ],
+ "figure": {
+  "file": "Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg/960px-Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg",
+  "description": "Objects detected with OpenCV's Deep Neural Network module (dnn). Reading a network model stored in Darknet model files.It uses a YOLOv3 model trained on COCO dataset capable of detecting 80 common objects in context. Original image: Schreibtisch-mit-Objekten.jpg",
+  "author": "(MTheiler)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Decade of You Only Look Once (YOLO) for Object Detection: A Review",
+   "url": "https://arxiv.org/abs/2504.18586",
+   "summary": "This review marks the tenth anniversary of You Only Look Once (YOLO), one of the most influential frameworks in real-time object detection. Over the past decade, YOLO has evolved from a streamlined detector into a diverse family of architectures characterized by efficient design, modular scalability, and cross-domain adaptability. The paper presents a technical overview of the main versions (from YOLOv1 to YOLOv13), highlights key architectural trends, and surveys the principal application areas in which YOLO has been adopted. It also addresses evaluation practices, ethical considerations, and potential future directions for the framework's continued development. The analysis aims to…",
+   "published": "2025-04-24",
+   "authors": [
+    "Leo Thomas Ramos",
+    "Angel D. Sappa"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Surveying You Only Look Once (YOLO) Multispectral Object Detection Advancements, Applications And Challenges",
+   "url": "https://arxiv.org/abs/2409.12977",
+   "summary": "Multispectral imaging and deep learning have emerged as powerful tools supporting diverse use cases from autonomous vehicles, to agriculture, infrastructure monitoring and environmental assessment. The combination of these technologies has led to significant advancements in object detection, classification, and segmentation tasks in the non-visible light spectrum. This paper considers 400 total papers, reviewing 200 in detail to provide an authoritative meta-review of multispectral imaging technologies, deep learning models, and their applications, considering the evolution and adaptation of You Only Look Once (YOLO) methods. Ground-based collection is the most prevalent approach, totaling…",
+   "published": "2024-09-03",
+   "authors": [
+    "James E. Gallagher",
+    "Edward J. Oughton"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "YOLO advances to its genesis: a decadal and comprehensive review of the You Only Look Once (YOLO) series",
+   "url": "https://arxiv.org/abs/2406.19407",
+   "summary": "This review systematically examines the progression of the You Only Look Once (YOLO) object detection algorithms from YOLOv1 to the recently unveiled YOLOv12. Employing a reverse chronological analysis, this study examines the advancements introduced by YOLO algorithms, beginning with YOLOv12 and progressing through YOLO11 (or YOLOv11), YOLOv10, YOLOv9, YOLOv8, and subsequent versions to explore each version's contributions to enhancing speed, detection accuracy, and computational efficiency in real-time object detection. Additionally, this study reviews the alternative versions derived from YOLO architectural advancements of YOLO-NAS, YOLO-X, YOLO-R, DAMO-YOLO, and Gold-YOLO. Moreover, the…",
+   "published": "2024-06-12",
+   "authors": [
+    "Ranjan Sapkota",
+    "Marco Flores Calero",
+    "Rizwan Qureshi",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: You Only Look Once",
+   "url": "https://en.wikipedia.org/wiki/You_Only_Look_Once"
+  },
+  {
+   "title": "Wikimedia Commons: Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Detected-with-YOLO--Schreibtisch-mit-Objekten.jpg"
+  },
+  {
+   "title": "A Decade of You Only Look Once (YOLO) for Object Detection: A Review",
+   "url": "https://arxiv.org/abs/2504.18586"
+  },
+  {
+   "title": "Surveying You Only Look Once (YOLO) Multispectral Object Detection Advancements, Applications And Challenges",
+   "url": "https://arxiv.org/abs/2409.12977"
+  },
+  {
+   "title": "YOLO advances to its genesis: a decadal and comprehensive review of the You Only Look Once (YOLO) series",
+   "url": "https://arxiv.org/abs/2406.19407"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"You Only Look Once\" (revision 1388602079), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/You_Only_Look_Once",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

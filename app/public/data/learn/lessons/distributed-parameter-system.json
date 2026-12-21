@@ -1,0 +1,90 @@
+{
+ "id": "distributed-parameter-system",
+ "title": "Distributed parameter system",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T22:27:11+00:00",
+ "tldr": "In control theory, a distributed-parameter system (as opposed to a lumped-parameter system) is a system whose state space is infinite-dimensional. Such systems are therefore also known as infinite-dimensional systems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Typical examples are systems described by partial differential equations or by delay differential equations.\n\n### Linear time-invariant distributed-parameter systems\n\nDiscrete-time. With *U*, *X* and *Y* Hilbert spaces and *<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>* ∈ *L*(*X*), *<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>* ∈ *L*(*U*, *X*), *<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>* ∈ *L*(*X*, *Y*) and *<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>D</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>* ∈ *L*(*U*, *Y*) the following difference equations determine a discrete-time linear time-invariant system:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>D</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nwith *<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>* (the state) a sequence with values in *X*, *<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>* (the input or control) a sequence with values in *U* and *<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>* (the output) a sequence with values in *Y*.\n\nContinuous-time. The continuous-time case is similar to the discrete-time case but now one considers differential equations instead of difference equations:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>x</mi><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>,\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>D</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Linear time-invariant system",
+  "Delay differential equation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Distributed parameter system?",
+   "back": "In control theory, a distributed-parameter system (as opposed to a lumped-parameter system) is a system whose state space is infinite-dimensional. Such systems are therefore also known as infinite-dimensional systems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Control of distributed-parameter systems using normal forms: An introduction",
+   "url": "https://arxiv.org/abs/2305.09354",
+   "summary": "This paper gives an overview of the control of distributed-parameter systems using normal forms. Considering linear controllable PDE-ODE systems of hyperbolic type, two methods derive tracking controllers by mapping the system into a form that is advantageous for the control design, analogous to the finite-dimensional case. A flatness-based controller makes use of the hyperbolic controller canonical form that follows from a parametrization of the system's solutions. A backstepping design exploits the strict-feedback form of the system to recursively stabilize and transform the subsystems.",
+   "published": "2023-05-16",
+   "authors": [
+    "Nicole Gehring",
+    "Abdurrahman Irscheid",
+    "Joachim Deutscher",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "On the strict-feedback form of hyperbolic distributed-parameter systems",
+   "url": "https://arxiv.org/abs/2603.12779",
+   "summary": "The paper is concerned with the strict-feedback form of hyperbolic distributed-parameter systems. Such a system structure is well known to be the basis for the recursive backstepping control design for nonlinear ODEs and is also reflected in the Volterra integral transformation used in the backstepping-based stabilization of parabolic PDEs. Although such integral transformations also proved very helpful in deriving state feedback controllers for hyperbolic PDEs, they are not necessarily related to a strict-feedback form. Therefore, the paper looks at structural properties of hyperbolic systems in the context of controllability. By combining and extending existing backstepping results,…",
+   "published": "2026-03-13",
+   "authors": [
+    "Nicole Gehring"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Abnormal source identification for parabolic distributed parameter systems",
+   "url": "https://arxiv.org/abs/1911.12534",
+   "summary": "Identification of abnormal source hidden in distributed parameter systems (DPSs) belongs to the category of inverse source problems. It is important in industrial applications but seldom studied. In this paper, we make the first attempt to investigate the abnormal spatio-temporal (S-T) source identification for a class of DPSs. An inverse S-T model for abnormal source identification is developed for the first time. It consists of an adaptive state observer for source identification and an adaptive source estimation algorithm. One major advantage of the proposed inverse S-T model is that only the system output is utilized, without any state measurement. Theoretic analysis is conducted to…",
+   "published": "2019-11-28",
+   "authors": [
+    "Yun Feng",
+    "Han-Xiong Li"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Distributed parameter system",
+   "url": "https://en.wikipedia.org/wiki/Distributed_parameter_system"
+  },
+  {
+   "title": "Control of distributed-parameter systems using normal forms: An introduction",
+   "url": "https://arxiv.org/abs/2305.09354"
+  },
+  {
+   "title": "On the strict-feedback form of hyperbolic distributed-parameter systems",
+   "url": "https://arxiv.org/abs/2603.12779"
+  },
+  {
+   "title": "Abnormal source identification for parabolic distributed parameter systems",
+   "url": "https://arxiv.org/abs/1911.12534"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Distributed parameter system\" (revision 1306387731), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Distributed_parameter_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
