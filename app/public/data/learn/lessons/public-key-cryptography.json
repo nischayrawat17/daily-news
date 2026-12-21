@@ -1,0 +1,102 @@
+{
+ "id": "public-key-cryptography",
+ "title": "Public-key cryptography",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:28:06+00:00",
+ "tldr": "Public-key cryptography, or asymmetric cryptography, is the field of cryptographic systems that use pairs of related keys. Each key pair consists of a public key and a corresponding private key.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Key pairs are generated with algorithms based on mathematical problems termed one-way functions. Security of public-key cryptography depends on keeping the private key secret; the public key can be openly distributed without compromising security. There are many kinds of public-key cryptosystems, with different security goals, including digital signature, Diffie–Hellman key exchange, public-key key encapsulation, and public-key encryption. Public key algorithms are fundamental security primitives in modern cryptosystems, including applications and protocols that offer assurance of the confidentiality and authenticity of electronic communications and data storage. They underpin numerous Internet standards, such as Transport Layer Security (TLS), SSH, S/MIME, and PGP. Compared to symmetric cryptography, public-key cryptography can be too slow for many purposes, so these protocols often combine symmetric cryptography with public-key cryptography in hybrid cryptosystems.\n\n### Description\n\nBefore the mid-1970s, all cipher systems used symmetric key algorithms, in which the same cryptographic key is used with the underlying algorithm by both the sender and the recipient, who must both keep the key secret. Of necessity, the key in every such system had to be exchanged between the communicating parties in some secure way prior to any use of the system – for instance, via a secure channel. This requirement is never trivial and very rapidly becomes unmanageable as the number of participants increases, when secure channels are not available, or when (as is sensible cryptographic practice) keys are frequently changed. In particular, if messages are meant to be secure from other users, a separate key is required for each possible pair of users.\n\n### Hybrid cryptosystems\n\nBecause asymmetric key algorithms are nearly always much more computationally intensive than symmetric ones, it is common to use a public/private *asymmetric* key-exchange algorithm to encrypt and exchange a *symmetric key*, which is then used by symmetric-key cryptography to transmit data using the now-shared *symmetric key*. PGP, SSH, and the SSL/TLS family of schemes use this procedure; they are thus called hybrid cryptosystems.\n\n### Weaknesses\n\nAs with all security-related systems, there are various potential weaknesses in public-key cryptography. Aside from poor choice of an asymmetric key algorithm (there are few that are widely regarded as satisfactory) or too short a key length, the chief security risk is that the private key of a pair becomes known. All security of messages, authentication, etc., encrypted with this private key will then be lost. This is commonly mitigated (such as in recent TLS schemes) by using forward secrecy capable schemes that generate an ephemeral set of keys during the communication, which must also be known for the communication to be compromised.\n\nWith the advent of quantum computing, many asymmetric key algorithms are considered vulnerable to attacks, and new quantum-resistant schemes are being developed to overcome the problem.",
+ "history": "During the early history of cryptography, two parties would rely upon a key that they would exchange by means of a secure, but non-cryptographic, method such as a face-to-face meeting, or a trusted courier. This key, which both parties must then keep absolutely secret, could then be used to exchange encrypted messages. A number of significant practical difficulties arise with this approach to distributing keys.\n\nAnticipation. In his 1874 book *The Principles of Science*, William Stanley Jevons wrote:\n\nCan the reader say what two numbers multiplied together will produce the number 8,616,460,799? I think it unlikely that anyone but myself will ever know.\n\nHere he described the relationship of one-way functions to cryptography, and went on to discuss specifically the factorization problem used to create a trapdoor function. In July 1996, mathematician Solomon W.",
+ "researcher_talk": null,
+ "real_world": "Examples of well-regarded asymmetric key techniques for varied purposes include: - Diffie–Hellman key exchange protocol - DSS (Digital Signature Standard), which incorporates the Digital Signature Algorithm - ElGamal - Elliptic-curve cryptography - Elliptic Curve Digital Signature Algorithm (ECDSA) - Elliptic-curve Diffie–Hellman (ECDH) - Ed25519 and Ed448 (EdDSA) - X25519 and X448 (ECDH/EdDH) - Various password-authenticated key agreement techniques - Paillier cryptosystem - RSA encryption algorithm (PKCS#1) - Cramer–Shoup cryptosystem - YAK authenticated key agreement protocol Examples of asymmetric key algorithms not yet widely adopted include: - NTRUEncrypt cryptosystem - Kyber - McEliece cryptosystem Examples of notable – yet insecure – asymmetric key algorithms include: - Merkle–Hellman knapsack cryptosystem Examples of protocols using asymmetric key algorithms include: - S/MIME -…",
+ "connections": [
+  "Cryptography",
+  "Elliptic-curve cryptography",
+  "Post-quantum cryptography",
+  "Quantum cryptography",
+  "Internet"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Public-key cryptography?",
+   "back": "Public-key cryptography, or asymmetric cryptography, is the field of cryptographic systems that use pairs of related keys. Each key pair consists of a public key and a corresponding private key."
+  }
+ ],
+ "figure": {
+  "file": "Public-key-crypto-1.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Public-key-crypto-1.svg/960px-Public-key-crypto-1.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Public-key-crypto-1.svg",
+  "description": "A flowchart describing the process of generating a public and private key.",
+  "author": "KohanX (talk)",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Review of Lattice-based Public key Cryptography(Russian)",
+   "url": "https://arxiv.org/abs/1003.5304",
+   "summary": "This article presets a review of the achievements rapidly developing field of cryptography - public-key cryptography based on the lattice theory. Paper contains the necessary basic concepts and the major problems of the lattice theory, as well as together with the description on the benefits of this cryptography class - the properties of the reliability to quantum computers and full homomorphism, the shortcomings of specific implementations.",
+   "published": "2010-03-27",
+   "authors": [
+    "V. S. Usatyuk"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review of MANETS Using Distributed Public-key Cryptography",
+   "url": "https://arxiv.org/abs/1405.0100",
+   "summary": "Ensuring security is something that is not easily done as many of the demands of network security conflict with the demands of mobile networks, majorly because of the nature of the mobile devices (e.g. low power consumption, low processing load). The study of secure distributed key agreement has great theoretical and practical significance. Securing Mobile Ad-hoc Networks using Distributed Public-key Cryptography in pairing with Mobile Ad hoc Networks and various protocols are essential for secure communications in open and distributed environment.",
+   "published": "2014-05-01",
+   "authors": [
+    "Ms. Rajni",
+    "Ms. Reena"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Breaking the Hidden Irreducible Polynomials Scheme",
+   "url": "https://arxiv.org/abs/1911.01830",
+   "summary": "In 2019 Gómez described a new public key cryptography scheme based on ideas from multivariate public key cryptography using hidden irreducible polynomials. We show that the scheme's design has a flaw which lets an attacker recover the private key directly from the public key.",
+   "published": "2019-11-05",
+   "authors": [
+    "Christian Eder"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Public-key cryptography",
+   "url": "https://en.wikipedia.org/wiki/Public-key_cryptography"
+  },
+  {
+   "title": "Wikimedia Commons: Public-key-crypto-1.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Public-key-crypto-1.svg"
+  },
+  {
+   "title": "Review of Lattice-based Public key Cryptography(Russian)",
+   "url": "https://arxiv.org/abs/1003.5304"
+  },
+  {
+   "title": "Review of MANETS Using Distributed Public-key Cryptography",
+   "url": "https://arxiv.org/abs/1405.0100"
+  },
+  {
+   "title": "Breaking the Hidden Irreducible Polynomials Scheme",
+   "url": "https://arxiv.org/abs/1911.01830"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Public-key cryptography\" (revision 1392103462), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Public-key_cryptography",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

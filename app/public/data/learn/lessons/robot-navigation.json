@@ -1,0 +1,95 @@
+{
+ "id": "robot-navigation",
+ "title": "Robot navigation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:28:57+00:00",
+ "tldr": "Robot localization denotes the robot's ability to establish its own position and orientation within the frame of reference. Path planning is effectively an extension of localization, in that it requires the determination of the robot's current position and a position of a goal location, both within the same frame of reference or coordinates.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Map building can be in the shape of a metric map or any notation describing locations in the robot frame of reference. For any mobile device, the ability to navigate in its environment is important. Avoiding dangerous situations such as collisions and unsafe conditions (temperature, radiation, exposure to weather, etc.) comes first, but if the robot has a purpose that relates to specific places in the robot environment, it must find those places. This article will present an overview of the skill of navigation and try to identify the basic blocks of a robot navigation system, types of navigation systems, and closer look at its related building components. Robot navigation means the robot's ability to determine its own position in its frame of reference and then to plan a path towards some goal location.\n\n### Vision-based navigation\n\nVision-based navigation or optical navigation uses computer vision algorithms and optical sensors, including laser-based range finder and photometric cameras using CCD arrays, to extract the visual features required to the localization in the surrounding environment. However, there are a range of techniques for navigation and localization using vision information, the main components of each technique are:\n\n- representations of the environment.\n- sensing models.\n- localization algorithms.\n\nIn order to give an overview of vision-based navigation and its techniques, we classify these techniques under indoor navigation and outdoor navigation.\n\nIndoor navigation. The easiest way of making a robot go to a goal location is simply to *guide* it to this location.\n\n### Inertial navigation\n\nSome navigation systems for airborne robots are based on inertial sensors.\n\n### Acoustic navigation\n\nAutonomous underwater vehicles can be guided by underwater acoustic positioning systems. Navigation systems using sonar have also been developed.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Motion planning",
+  "Computer vision"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robot navigation?",
+   "back": "Robot localization denotes the robot's ability to establish its own position and orientation within the frame of reference. Path planning is effectively an extension of localization, in that it requires the determination of the robot's current position and a position of a goal location, both within the same frame of reference or coordinates."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey on Human-aware Robot Navigation",
+   "url": "https://arxiv.org/abs/2106.11650",
+   "summary": "Intelligent systems are increasingly part of our everyday lives and have been integrated seamlessly to the point where it is difficult to imagine a world without them. Physical manifestations of those systems on the other hand, in the form of embodied agents or robots, have so far been used only for specific applications and are often limited to functional roles (e.g. in the industry, entertainment and military fields). Given the current growth and innovation in the research communities concerned with the topics of robot navigation, human-robot-interaction and human activity recognition, it seems like this might soon change. Robots are increasingly easy to obtain and use and the acceptance…",
+   "published": "2021-06-22",
+   "authors": [
+    "Ronja Möller",
+    "Antonino Furnari",
+    "Sebastiano Battiato",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A short methodological review on social robot navigation benchmarking",
+   "url": "https://arxiv.org/abs/2510.22448",
+   "summary": "Social Robot Navigation is the skill that allows robots to move efficiently in human-populated environments while ensuring safety, comfort, and trust. Unlike other areas of research, the scientific community has not yet achieved an agreement on how Social Robot Navigation should be benchmarked. This is notably important, as the lack of a de facto standard to benchmark Social Robot Navigation can hinder the progress of the field and may lead to contradicting conclusions. Motivated by this gap, we contribute with a short review focused exclusively on benchmarking trends in the period from January 2020 to July 2025. Of the 130 papers identified by our search using IEEE Xplore, we analysed the…",
+   "published": "2025-10-25",
+   "authors": [
+    "Pranup Chhetri",
+    "Alejandro Torrejon",
+    "Sergio Eslava",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Core Challenges of Social Robot Navigation: A Survey",
+   "url": "https://arxiv.org/abs/2103.05668",
+   "summary": "Robot navigation in crowded public spaces is a complex task that requires addressing a variety of engineering and human factors challenges. These challenges have motivated a great amount of research resulting in important developments for the fields of robotics and human-robot interaction over the past three decades. Despite the significant progress and the massive recent interest, we observe a number of significant remaining challenges that prohibit the seamless deployment of autonomous robots in public pedestrian environments. In this survey article, we organize existing challenges into a set of categories related to broader open problems in motion planning, behavior design, and…",
+   "published": "2021-03-09",
+   "authors": [
+    "Christoforos Mavrogiannis",
+    "Francesca Baldini",
+    "Allan Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robot navigation",
+   "url": "https://en.wikipedia.org/wiki/Robot_navigation"
+  },
+  {
+   "title": "A Survey on Human-aware Robot Navigation",
+   "url": "https://arxiv.org/abs/2106.11650"
+  },
+  {
+   "title": "A short methodological review on social robot navigation benchmarking",
+   "url": "https://arxiv.org/abs/2510.22448"
+  },
+  {
+   "title": "Core Challenges of Social Robot Navigation: A Survey",
+   "url": "https://arxiv.org/abs/2103.05668"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robot navigation\" (revision 1267450465), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robot_navigation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

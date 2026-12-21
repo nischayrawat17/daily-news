@@ -1,0 +1,106 @@
+{
+ "id": "superquadrics",
+ "title": "Superquadrics",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:32:46+00:00",
+ "tldr": "In mathematics, the superquadrics or super-quadrics (also superquadratics) are a family of geometric shapes defined by formulas that resemble those of ellipsoids and other quadrics, except that the squaring operations are replaced by arbitrary powers. They can be seen as the three-dimensional relatives of the superellipses.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term may refer to the solid object or to its surface, depending on the context. The equations below specify the surface; the solid is specified by replacing the equality signs by less-than-or-equal signs. The superquadrics include many shapes that resemble cubes, octahedra, cylinders, lozenges and spindles, with rounded or sharp corners. Because of their flexibility and relative simplicity, they are popular geometric modeling tools, especially in computer graphics. It becomes an important geometric primitive widely used in computer vision, robotics, and physical simulation. Some authors, such as Alan Barr, define \"superquadrics\" as including both the superellipsoids and the supertoroids.\n\n### Formulas\n\nImplicit equation. The surface of the basic superquadric is given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mo>|</mo><mi>x</mi><mo>|</mo></mrow><mrow><mi>r</mi></mrow></msup><mo stretchy=\"false\">+</mo><msup><mrow><mo>|</mo><mi>y</mi><mo>|</mo></mrow><mrow><mi>s</mi></mrow></msup><mo stretchy=\"false\">+</mo><msup><mrow><mo>|</mo><mi>z</mi><mo>|</mo></mrow><mrow><mi>t</mi></mrow></msup><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>\n\nwhere *r*, *s*, and *t* are positive real numbers that determine the main features of the superquadric. Namely:\n\n- less than 1: a pointy octahedron modified to have concave faces and sharp edges.\n- exactly 1: a regular octahedron.\n- between 1 and 2: an octahedron modified to have convex faces, blunt edges and blunt corners.\n- exactly 2: a sphere\n- greater than 2: a cube modified to have rounded edges and corners.\n- infinite (in the limit): a cube\n\nEach exponent can be varied independently to obtain combined shapes. For example, if *r*=*s*=2, and *t*=4, one obtains a solid of revolution which resembles an ellipsoid with round cross-section but flattened ends.\n\n### Plotting code\n\nThe following GNU Octave code generates a mesh approximation of a superquadric:",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Superellipsoid"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Superquadrics?",
+   "back": "In mathematics, the superquadrics or super-quadrics (also superquadratics) are a family of geometric shapes defined by formulas that resemble those of ellipsoids and other quadrics, except that the squaring operations are replaced by arbitrary powers. They can be seen as the three-dimensional relatives of the superellipses."
+  }
+ ],
+ "figure": {
+  "file": "Ex_sq.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Ex_sq.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Ex_sq.png",
+  "description": "Examples of some superquadrics.",
+  "author": "Bonamis",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "SuperFlex: Deformable Superquadrics for Point Cloud Decomposition",
+   "url": "https://arxiv.org/abs/2607.01015",
+   "summary": "Superquadrics have proven to provide a compact, geometrically meaningful representation for 3D objects. However, existing methods suffer from limited reconstruction accuracy, are restricted to rigid primitives, and lack robustness to partial point clouds. In this work, we present SuperFlex, an enhanced framework that expands the expressive power and applicability of superquadric decompositions. First, we introduce a novel loss formulation which significantly improves reconstruction accuracy. Second, we include bending and tapering deformations, enabling high-fidelity representation of curved and asymmetric geometries. Finally, we leverage these high-quality decompositions as supervision to…",
+   "published": "2026-07-01",
+   "authors": [
+    "Gabriel Tavernini",
+    "Elisabetta Fedele",
+    "Tiago Novello",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+   "url": "https://arxiv.org/abs/2612.10413",
+   "summary": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry and groups superquadrics that move together.…",
+   "published": "2026-12-07",
+   "authors": [
+    "Daeun Lee",
+    "Minkyun Seo",
+    "Tiago Novello",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Iterative Superquadric Recomposition of 3D Objects from Multiple Views",
+   "url": "https://arxiv.org/abs/2309.02102",
+   "summary": "Humans are good at recomposing novel objects, i.e. they can identify commonalities between unknown objects from general structure to finer detail, an ability difficult to replicate by machines. We propose a framework, ISCO, to recompose an object using 3D superquadrics as semantic parts directly from 2D views without training a model that uses 3D supervision. To achieve this, we optimize the superquadric parameters that compose a specific instance of the object, comparing its rendered 3D view and 2D image silhouette. Our ISCO framework iteratively adds new superquadrics wherever the reconstruction error is high, abstracting first coarse regions and then finer details of the target object.…",
+   "published": "2023-09-05",
+   "authors": [
+    "Stephan Alaniz",
+    "Massimiliano Mancini",
+    "Zeynep Akata"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Superquadrics",
+   "url": "https://en.wikipedia.org/wiki/Superquadrics"
+  },
+  {
+   "title": "Wikimedia Commons: Ex_sq.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Ex_sq.png"
+  },
+  {
+   "title": "SuperFlex: Deformable Superquadrics for Point Cloud Decomposition",
+   "url": "https://arxiv.org/abs/2607.01015"
+  },
+  {
+   "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+   "url": "https://arxiv.org/abs/2612.10413"
+  },
+  {
+   "title": "Iterative Superquadric Recomposition of 3D Objects from Multiple Views",
+   "url": "https://arxiv.org/abs/2309.02102"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Superquadrics\" (revision 1372613940), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Superquadrics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "structured-light-3d-scanner",
+ "title": "Structured-light 3D scanner",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:21:53+00:00",
+ "tldr": "A structured-light 3D scanner is a device used to capture the three-dimensional shape of an object by projecting light patterns, such as grids or stripes, onto its surface. The deformation of these patterns is recorded by cameras and processed using specialized algorithms to generate a detailed 3D model.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Structured-light 3D scanning is widely employed in fields such as industrial design, quality control, cultural heritage preservation, augmented reality gaming, and medical imaging. Compared to laser-based 3D scanning, structured-light scanners use non-coherent light sources, such as LEDs or projectors, which enable faster data acquisition and eliminate potential safety concerns associated with lasers. However, the accuracy of structured-light scanning can be influenced by external factors, including ambient lighting conditions and the reflective properties of the scanned object.\n\n### Principle\n\nProjecting a narrow band of light onto a three-dimensional surface creates a line of illumination that appears distorted when viewed from perspectives other than that of the projector. This distortion can be analyzed to reconstruct the geometry of the surface, a technique known as light sectioning. Projecting patterns composed of multiple stripes or arbitrary fringes simultaneously enables the acquisition of numerous data points at once, improving scanning speed.\n\nWhile various structured light projection techniques exist, parallel stripe patterns are among the most commonly used. By analyzing the displacement of these stripes, the three-dimensional coordinates of surface details can be accurately determined.\n\nGeneration of light patterns.\n\n### Software\n\n- 3DUNDERWORLD SLS – OPEN SOURCE\n- DIY 3D scanner based on structured light and stereo vision in Python language\n- SLStudio—Open Source Real Time Structured Light",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Structured light scanning is a versatile and precise 3D scanning technology widely used across various industries and fields. Its applications include:\n- Small plastic parts: Captures intricate details and ensures high accuracy for quality control and reverse engineering.\n- Additive manufacturing: Enhances prototyping and production workflows by ensuring precise measurements and quality control.\n- Tooling, mould, and die: Reduces production cycle times, such as in glass bottle mould machining, and improves efficiency in multi-blade inspections.\n- Casting: Provides full surface coverage with the highest precision, crucial for defect detection and mould validation.\n- Electronic parts: Ensures high accuracy and adaptability for inspecting complex geometries in small components.",
+ "connections": [
+  "Augmented reality",
+  "Data acquisition",
+  "Automated optical inspection"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Structured-light 3D scanner?",
+   "back": "A structured-light 3D scanner is a device used to capture the three-dimensional shape of an object by projecting light patterns, such as grids or stripes, onto its surface. The deformation of these patterns is recorded by cameras and processed using specialized algorithms to generate a detailed 3D model."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Development and accuracy evaluation of Coded Phase-shift 3D scanner",
+   "url": "https://arxiv.org/abs/2110.10520",
+   "summary": "In this paper, we provide an overview of development of a structured light 3D-scanner based on combination of binary-coded patterns and sinusoidal phase-shifted fringe patterns called Coded Phase-shift technique. Further, we describe the experiments performed to evaluate measurement accuracy and precision of the developed system. A study of this kind is expected to be helpful in understanding the basic working of current structured-light 3D scanners and the approaches followed for their performance assessment.",
+   "published": "2021-10-20",
+   "authors": [
+    "Pranav Kant Gaur",
+    "D. M. Sarode",
+    "S. K. Bose"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Blazer: Laser Scanning Simulation using Physically Based Rendering",
+   "url": "https://arxiv.org/abs/2104.05430",
+   "summary": "Line laser scanners are a sub-type of structured light 3D scanners that are relatively common devices to find within the industrial setting, typically in the context of assembly, process control, and welding. Despite its extensive use, scanning of some materials remain a difficult or even impossible task without additional pre-processing. For instance, materials which are shiny, or transparent. In this paper, we present a Blazer, a virtual line laser scanner that, combined with physically based rendering, produces synthetic data with a realistic light-matter interaction, and hence realistic appearance. This makes it eligible for the use as a tool in the development of novel algorithms, and…",
+   "published": "2021-04-12",
+   "authors": [
+    "Sebastian Grans",
+    "Lars Tingelstad"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Physical-World Optical Adversarial Attacks on 3D Face Recognition",
+   "url": "https://arxiv.org/abs/2205.13412",
+   "summary": "2D face recognition has been proven insecure for physical adversarial attacks. However, few studies have investigated the possibility of attacking real-world 3D face recognition systems. 3D-printed attacks recently proposed cannot generate adversarial points in the air. In this paper, we attack 3D face recognition systems through elaborate optical noises. We took structured light 3D scanners as our attack target. End-to-end attack algorithms are designed to generate adversarial illumination for 3D faces through the inherent or an additional projector to produce adversarial points at arbitrary positions. Nevertheless, face reflectance is a complex procedure because the skin is translucent.…",
+   "published": "2022-05-26",
+   "authors": [
+    "Yanjie Li",
+    "Yiquan Li",
+    "Xuelong Dai",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Structured-light 3D scanner",
+   "url": "https://en.wikipedia.org/wiki/Structured-light_3D_scanner"
+  },
+  {
+   "title": "Development and accuracy evaluation of Coded Phase-shift 3D scanner",
+   "url": "https://arxiv.org/abs/2110.10520"
+  },
+  {
+   "title": "Blazer: Laser Scanning Simulation using Physically Based Rendering",
+   "url": "https://arxiv.org/abs/2104.05430"
+  },
+  {
+   "title": "Physical-World Optical Adversarial Attacks on 3D Face Recognition",
+   "url": "https://arxiv.org/abs/2205.13412"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Structured-light 3D scanner\" (revision 1388628355), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Structured-light_3D_scanner",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

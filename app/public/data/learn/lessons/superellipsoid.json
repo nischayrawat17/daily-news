@@ -1,0 +1,56 @@
+{
+ "id": "superellipsoid",
+ "title": "Superellipsoid",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:30:08+00:00",
+ "tldr": "In mathematics, a superellipsoid (or super-ellipsoid) is a solid whose horizontal sections are superellipses (Lamé curves) with the same squareness parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, and whose vertical sections through the center are superellipses with the squareness parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>. It is a generalization of an ellipsoid, which is a special case when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Superellipsoids as computer graphics primitives were popularized by Alan H. Barr (who used the name \"superquadrics\" to refer to both superellipsoids and supertoroids). In modern computer vision and robotics literatures, superquadrics and superellipsoids are used interchangeably, since superellipsoids are the most representative and widely utilized shape among all the superquadrics. Superellipsoids have a rich shape vocabulary, including cuboids, cylinders, ellipsoids, octahedra and their intermediates. It becomes an important geometric primitive widely used in computer vision, robotics, and physical simulation. The main advantage of describing objects and environment with superellipsoids is its conciseness and expressiveness in shape. Furthermore, a closed-form expression of the Minkowski sum between two superellipsoids is available.\n\n### Special cases\n\nA handful of notable mathematical figures can arise as special cases of superellipsoids given the correct set of values, which are depicted in the above graphic:\n\n- Cylinder\n- Sphere\n- Steinmetz solid\n- Bicone\n- Regular octahedron\n- Cube, as a limiting case where the exponents tend to infinity\n\nPiet Hein's supereggs are also special cases of superellipsoids.\n\n### Formulas\n\nBasic (normalized) superellipsoid. The basic superellipsoid is defined by the implicit function\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mrow><mo>(</mo><msup><mi>x</mi><mrow><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mrow></mfrac></mrow></mrow></msup><mo stretchy=\"false\">+</mo><msup><mi>y</mi><mrow><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mrow></mfrac></mrow></mrow></msup><mo>)</mo></mrow><mrow><mrow><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub><mo lspace=\"0\" rspace=\"0\">/</mo><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mrow></mrow></msup><mo stretchy=\"false\">+</mo><msup><mi>z</mi><mrow><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mrow></mfrac></mrow></mrow></msup></mstyle></mrow></math>\n\nThe parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> are positive real numbers that control the squareness of the shape.\n\nThe surface of the superellipsoid is defined by the equation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>\n\nFor any given point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mn>3</mn></mrow></msup></mstyle></mrow></math>, the point lies inside the superellipsoid if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mn>1</mn></mstyle></mrow></math>, and outside if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>,</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo>&gt;</mo><mn>1</mn></mstyle></mrow></math>.\n\nAny \"parallel of latitude\" of the superellipsoid (a horizontal section at any constant *z* between -1 and +1) is a Lamé curve with exponent <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>2</mn><mo lspace=\"0\" rspace=\"0\">/</mo><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, scaled by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><msup><mi>z</mi><mrow><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mrow></mfrac></mrow></mrow></msup><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mfrac><mrow><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mrow></msup></mstyle></mrow></math>, which is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mo>(</mo><mrow><mfrac><mrow><mi>x</mi></mrow><mrow><mi>a</mi></mrow></mfrac></mrow><mo>)</mo></mrow><mrow><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mrow></mfrac></mrow></mrow></msup><mo stretchy=\"false\">+</mo><msup><mrow><mo>(</mo><mrow><mfrac><mrow><mi>y</mi></mrow><mrow><mi>a</mi></mrow></mfrac></mrow><mo>)</mo></mrow><mrow><mrow><mfrac><mrow><mn>2</mn></mrow><mrow><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mrow></mfrac></mrow></mrow></msup><mo stretchy=\"false\">=</mo><mn>1.</mn></mstyle></mrow></math>\n\nAny \"meridian of longitude\" (a section by any vertical plane through the origin) is a Lamé curve with exponent <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>2</mn><mo lspace=\"0\" rspace=\"0\">/</mo><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>, stretched horizontally by a factor *w* that depends on the sectioning plane.\n\n### Recovery from data\n\nRecoverying the superellipsoid (or superquadrics) representation from raw data (e.g., point cloud, mesh, images, and voxels) is an important task in computer vision, robotics, and physical simulation.\n\nTraditional computational methods model the problem as a least-square problem. The goal is to find out the optimal set of superellipsoid parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi><mo stretchy=\"false\">≐</mo><mo stretchy=\"false\">[</mo><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mi>x</mi></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mi>y</mi></mrow></msub><mo>,</mo><msub><mi>a</mi><mrow><mi>z</mi></mrow></msub><mo>,</mo><mi>g</mi><mo stretchy=\"false\">]</mo></mstyle></mrow></math> that minimize an objective function. Other than the shape parameters, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">∈</mo></mstyle></mrow></math> SE(3) is the pose of the superellipsoid frame with respect to the world coordinate.\n\nThere are two commonly used objective functions.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Superquadrics",
+  "Computer vision",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Superellipsoid?",
+   "back": "In mathematics, a superellipsoid (or super-ellipsoid) is a solid whose horizontal sections are superellipses (Lamé curves) with the same squareness parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, and whose vertical sections through the center are superellipses with the squareness parameter <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>. It is a generalization of an ellipsoid, which is a special case when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϵ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>ϵ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>."
+  }
+ ],
+ "figure": {
+  "file": "Superellipsoid_collection.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Superellipsoid_collection.png/960px-Superellipsoid_collection.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Superellipsoid_collection.png",
+  "description": "several superellipsoids with different exponent parameters.",
+  "author": "RokerHRO",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Superellipsoid",
+   "url": "https://en.wikipedia.org/wiki/Superellipsoid"
+  },
+  {
+   "title": "Wikimedia Commons: Superellipsoid_collection.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Superellipsoid_collection.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Superellipsoid\" (revision 1376697899), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Superellipsoid",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

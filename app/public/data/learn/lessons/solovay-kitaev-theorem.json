@@ -1,0 +1,90 @@
+{
+ "id": "solovay-kitaev-theorem",
+ "title": "Solovay–Kitaev theorem",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:23:50+00:00",
+ "tldr": "In quantum information and computation, the Solovay–Kitaev theorem says that if a set of single-qubit quantum gates generates a dense subgroup of SU(2), then that set can be used to approximate any desired quantum gate with a short sequence of gates that can also be found efficiently. This theorem is considered one of the most significant results in the field of quantum computation and was first announced by Robert M. Solovay in 1995 and independently proven by Alexei Kitaev in 1997.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Michael Nielsen and Christopher M. Dawson have noted its importance in the field. A consequence of this theorem is that a quantum circuit of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> constant-qubit gates can be approximated to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ε</mi></mstyle></mrow></math> error (in operator norm) by a quantum circuit of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>m</mi><msup><mi>log</mi><mrow><mi>c</mi></mrow></msup><mo stretchy=\"false\">(</mo><mi>m</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mi>ε</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> gates from a desired finite universal gate set (where c is a constant). By comparison, just knowing that a gate set is universal only implies that constant-qubit gates can be approximated by a finite circuit from the gate set, with no bound on its length.\n\n### Statement\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒢</mi></mrow></mstyle></mrow></math> be a finite set of elements in SU(2) containing its own inverses (so <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒢</mi></mrow></mstyle></mrow></math> implies <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>g</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">∈</mo><mrow><mi>𝒢</mi></mrow></mstyle></mrow></math>) and such that the group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mrow><mi>𝒢</mi></mrow><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> they generate is dense in SU(2). Consider some <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math>. Then there is a constant <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi></mstyle></mrow></math> such that for any <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi><mo stretchy=\"false\">∈</mo><mrow><mrow><mi mathvariant=\"normal\">S</mi><mi mathvariant=\"normal\">U</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, there is a sequence <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> of gates from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒢</mi></mrow></mstyle></mrow></math> of length <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>log</mi><mrow><mi>c</mi></mrow></msup><mo stretchy=\"false\">(</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mi>ε</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>S</mi><mo stretchy=\"false\">−</mo><mi>U</mi><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><mi>ε</mi></mstyle></mrow></math>. That is, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> approximates <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi></mstyle></mrow></math> to operator norm error. Furthermore, there is an efficient algorithm to find such a sequence. More generally, the theorem also holds in SU(d) for any fixed d.\n\nThis theorem also holds without the assumption that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒢</mi></mrow></mstyle></mrow></math> contains its own inverses, although presently with a larger value of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi></mstyle></mrow></math> that also increases with the dimension <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math>.\n\n### Quantitative bounds\n\nThe constant <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi></mstyle></mrow></math> can be made to be <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>log</mi><mrow><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">+</mo><mrow><msqrt><mn>5</mn></msqrt></mrow><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msub><mn>2</mn><mo stretchy=\"false\">+</mo><mi>δ</mi><mo stretchy=\"false\">=</mo><mn>1.44042</mn><mo stretchy=\"false\">…</mo><mo stretchy=\"false\">+</mo><mi>δ</mi></mstyle></mrow></math> for any fixed <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math>. However, there exist particular gate sets for which we can take <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>, which makes the length of the gate sequence optimal up to a constant factor. The spectral gap conjecture, if true, would imply that it is possible to take <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math> for a generically chosen gate set.\n\n### Proof idea\n\nEvery known proof of the fully general Solovay–Kitaev theorem proceeds by recursively constructing a gate sequence giving increasingly good approximations to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi><mo stretchy=\"false\">∈</mo><mi mathvariant=\"normal\">SU</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Suppose we have an approximation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">∈</mo><mi mathvariant=\"normal\">SU</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>U</mi><mo stretchy=\"false\">−</mo><msub><mi>U</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><msub><mi>ε</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math>. Our goal is to find a sequence of gates approximating <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi><msubsup><mi>U</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow><mrow><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">†</mo></mrow></msubsup></mstyle></mrow></math> to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ε</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> error, for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ε</mi><mrow><mi>n</mi></mrow></msub><mo>&lt;</mo><msub><mi>ε</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math>. By concatenating this sequence of gates with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math>, we get a sequence of gates <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>U</mi><mo stretchy=\"false\">−</mo><msub><mi>U</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><msub><mi>ε</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>.\n\nThe main idea in the original argument of Solovay and Kitaev is that commutators of elements close to the identity can be approximated \"better-than-expected\". Specifically, for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi><mo>,</mo><mi>W</mi><mo stretchy=\"false\">∈</mo><mi mathvariant=\"normal\">SU</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> satisfying <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>V</mi><mo stretchy=\"false\">−</mo><mi>I</mi><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><msub><mi>δ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>W</mi><mo stretchy=\"false\">−</mo><mi>I</mi><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><msub><mi>δ</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and approximations <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>V</mi><mo>~</mo></mover><mo>,</mo><mover><mi>W</mi><mo>~</mo></mover><mo stretchy=\"false\">∈</mo><mi mathvariant=\"normal\">SU</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> satisfying <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>V</mi><mo stretchy=\"false\">−</mo><mover><mi>V</mi><mo>~</mo></mover><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><msub><mi>δ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>W</mi><mo stretchy=\"false\">−</mo><mover><mi>W</mi><mo>~</mo></mover><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><msub><mi>δ</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, then\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mi>V</mi><mi>W</mi><msup><mi>V</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><msup><mi>W</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">−</mo><mover><mi>V</mi><mo>~</mo></mover><mover><mi>W</mi><mo>~</mo></mover><msup><mover><mi>V</mi><mo>~</mo></mover><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><msup><mover><mi>W</mi><mo>~</mo></mover><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\">≤</mo><mi>O</mi><mo stretchy=\"false\">(</mo><msub><mi>δ</mi><mrow><mn>1</mn></mrow></msub><msub><mi>δ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere the big O notation hides higher-order terms.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Continuous-variable quantum information",
+  "Qubit",
+  "Adiabatic quantum computation",
+  "Hamiltonian quantum computation",
+  "Quantum circuit"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Solovay–Kitaev theorem?",
+   "back": "In quantum information and computation, the Solovay–Kitaev theorem says that if a set of single-qubit quantum gates generates a dense subgroup of SU(2), then that set can be used to approximate any desired quantum gate with a short sequence of gates that can also be found efficiently. This theorem is considered one of the most significant results in the field of quantum computation and was first announced by Robert M. Solovay in 1995 and independently proven by Alexei Kitaev in 1997."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Solovay-Kitaev theorem for quantum signal processing",
+   "url": "https://arxiv.org/abs/2505.05468",
+   "summary": "Quantum signal processing (QSP) studies quantum circuits interleaving known unitaries (the phases) and unknown unitaries encoding a hidden scalar (the signal). For a wide class of functions one can quickly compute the phases applying a desired function to the signal; surprisingly, this ability can be shown to unify many quantum algorithms. A separate, basic subfield in quantum computing is gate approximation: among its results, the Solovay-Kitaev theorem (SKT) establishes an equivalence between the universality of a gate set and its ability to efficiently approximate other gates. In this work we prove an 'SKT for QSP,' showing that the density of parameterized circuit ansätze in classes of…",
+   "published": "2025-05-08",
+   "authors": [
+    "Zane M. Rossi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Trading inverses for an irrep in the Solovay-Kitaev theorem",
+   "url": "https://arxiv.org/abs/1712.09798",
+   "summary": "The Solovay-Kitaev theorem states that universal quantum gate sets can be exchanged with low overhead. More specifically, any gate on a fixed number of qudits can be simulated with error $ε$ using merely $\\mathrm{polylog}(1/ε)$ gates from any finite universal quantum gate set $\\mathcal{G}$. One drawback to the theorem is that it requires the gate set $\\mathcal{G}$ to be closed under inversion. Here we show that this restriction can be traded for the assumption that $\\mathcal{G}$ contains an irreducible representation of any finite group $G$. This extends recent work of Sardharwalla et al. [arXiv:1602.07963], and applies also to gates from the special linear group. Our work can be seen as…",
+   "published": "2017-12-28",
+   "authors": [
+    "Adam Bouland",
+    "Maris Ozols"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Note on a Quantitative Form of the Solovay-Kitaev Theorem",
+   "url": "https://arxiv.org/abs/1709.03007",
+   "summary": "The problem of finding good approximations of arbitrary 1-qubit gates is identical to that of finding a dense group generated by a universal subset of $SU(2)$ to approximate an arbitrary element of $SU(2)$. The Solovay-Kitaev Theorem is a well-known theorem that guarantees the existence of a finite sequence of 1-qubit quantum gates approximating an arbitrary unitary matrix in $SU(2)$ within specified accuracy $\\varepsilon > 0$. In this note we study a quantitative description of this theorem in the following sense. We will work with a universal gate set $T$, a subset of $SU(2)$ such that the group generated by the elements of $T$ is dense in $SU(2)$. For $\\varepsilon > 0$ small enough, we…",
+   "published": "2017-09-09",
+   "authors": [
+    "S. B. Damelin",
+    "B. A. W. Mode"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Solovay–Kitaev theorem",
+   "url": "https://en.wikipedia.org/wiki/Solovay%E2%80%93Kitaev_theorem"
+  },
+  {
+   "title": "A Solovay-Kitaev theorem for quantum signal processing",
+   "url": "https://arxiv.org/abs/2505.05468"
+  },
+  {
+   "title": "Trading inverses for an irrep in the Solovay-Kitaev theorem",
+   "url": "https://arxiv.org/abs/1712.09798"
+  },
+  {
+   "title": "A Note on a Quantitative Form of the Solovay-Kitaev Theorem",
+   "url": "https://arxiv.org/abs/1709.03007"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Solovay–Kitaev theorem\" (revision 1377562986), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Solovay%E2%80%93Kitaev_theorem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

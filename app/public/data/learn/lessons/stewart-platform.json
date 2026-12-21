@@ -1,0 +1,106 @@
+{
+ "id": "stewart-platform",
+ "title": "Stewart platform",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:19:32+00:00",
+ "tldr": "A Stewart platform is a type of parallel manipulator that has six prismatic actuators, commonly hydraulic jacks or electric linear actuators, attached in pairs to three positions on the platform's baseplate, crossing over to three mounting points on a top plate. All 12 connections are made via universal joints.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Devices placed on the top plate can be moved in the six degrees of freedom in which it is possible for a freely-suspended body to move: three linear movements *x*, *y*, *z* (lateral, longitudinal, and vertical), and the three rotations (pitch, roll, and yaw). The Stewart platform is known by various other names. In many applications, including in flight simulators, it is commonly referred to as a motion base. It is sometimes called a *six-axis platform* or *6-DoF platform* because of its possible motions and, because the motions are produced by a combination of movements of multiple actuators, it may be referred to as a *synergistic motion platform*, due to the synergy (mutual interaction) between the way that the actuators are programmed.\n\n### Actuation\n\nLinear actuation. In industrial applications, linear actuators (hydraulic or electric) are typically used for their simple and unique inverse kinematics closed form solution and their good strength and acceleration.\n\nRotary actuation. For prototyping and low-budget applications, typically rotary servo motors are used. A unique closed-form solution for the inverse kinematics of rotary actuators also exists, as shown by Robert Eisele.",
+ "history": "This specialised six-jack layout was first used by V E (Eric) Gough of the UK and was operational in 1954, the design later being publicised in a 1965 paper by D Stewart to the UK Institution of Mechanical Engineers. In 1962, prior to the publication of Stewart's paper, American engineer Klaus Cappel independently developed the same hexapod. Klaus patented his design and licensed it to the first flight simulator companies, and built the first commercial octahedral hexapod motion simulators.\n\nAlthough the title *Stewart platform* is commonly used, some have posited that *Gough–Stewart platform* is a more appropriate name because the original Stewart platform had a slightly different design, while others argue that the contributions of all three engineers should be recognized.",
+ "researcher_talk": null,
+ "real_world": "Stewart platforms have applications in flight simulators, machine tool technology, animatronics, crane technology, underwater research, simulation of earthquakes, air-to-sea rescue, mechanical bulls, satellite dish positioning, the Hexapod-Telescope, robotics, and orthopedic surgery.\n\nFlight simulation. The Stewart platform design is extensively used in flight simulators, particularly in the full flight simulator which requires all 6 degrees of freedom. This application was developed by Redifon, whose simulators featuring it became available for the Boeing 707, Douglas DC-8, Sud Aviation Caravelle, Canadair CL-44, Boeing 727, Comet, Vickers Viscount, Vickers Vanguard, Convair CV 990, Lockheed C-130 Hercules, Vickers VC10, and Fokker F-27 by 1962.",
+ "connections": [
+  "Parallel manipulator",
+  "Six degrees of freedom",
+  "Inverse kinematics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Stewart platform?",
+   "back": "A Stewart platform is a type of parallel manipulator that has six prismatic actuators, commonly hydraulic jacks or electric linear actuators, attached in pairs to three positions on the platform's baseplate, crossing over to three mounting points on a top plate. All 12 connections are made via universal joints."
+  }
+ ],
+ "figure": {
+  "file": "Hexapod_general_Anim.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hexapod_general_Anim.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Hexapod_general_Anim.gif",
+  "description": "Hexapod in general animated depiction",
+  "author": "UtzOnBike at German Wikipedia",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "Force and Speed in a Soft Stewart Platform",
+   "url": "https://arxiv.org/abs/2504.13127",
+   "summary": "Many soft robots struggle to produce dynamic motions with fast, large displacements. We develop a parallel 6 degree-of-freedom (DoF) Stewart-Gough mechanism using Handed Shearing Auxetic (HSA) actuators. By using soft actuators, we are able to use one third as many mechatronic components as a rigid Stewart platform, while retaining a working payload of 2kg and an open-loop bandwidth greater than 16Hz. We show that the platform is capable of both precise tracing and dynamic disturbance rejection when controlling a ball and sliding puck using a Proportional Integral Derivative (PID) controller. We develop a machine-learning-based kinematics model and demonstrate a functional workspace of…",
+   "published": "2025-04-17",
+   "authors": [
+    "Jake Ketchum",
+    "James Avtges",
+    "Millicent Schlafly",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SPRITE: Stewart Platform Robot for Interactive Tabletop Engagement",
+   "url": "https://arxiv.org/abs/2011.05786",
+   "summary": "We present the design of the Stewart Platform Robot for Interactive Tabletop Engagement (SPRITE). This robot is designed for use in socially assistive robotics, a field focusing on non-contact social interaction to help people achieve goals relating to health, wellness, and education. We describe a series of design goals for a tabletop, socially assistive robot, including expressive movement, affective communication, a friendly, nonthreatening, and customizable appearance, and a safe, robust, and easily-repaired mechanical design.",
+   "published": "2020-11-11",
+   "authors": [
+    "Elaine Schaertl Short",
+    "Dale Short",
+    "Yifeng Fu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Non-Invasive Calibration Of A Stewart Platform By Photogrammetry",
+   "url": "https://arxiv.org/abs/2510.25072",
+   "summary": "Accurate calibration of a Stewart platform is important for their precise and efficient operation. However, the calibration of these platforms using forward kinematics is a challenge for researchers because forward kinematics normally generates multiple feasible and unfeasible solutions for any pose of the moving platform. The complex kinematic relations among the six actuator paths connecting the fixed base to the moving platform further compound the difficulty in establishing a straightforward and efficient calibration method. The authors developed a new forward kinematics-based calibration method using Denavit-Hartenberg convention and used the Stewart platform Tiger 66.1 developed in…",
+   "published": "2025-10-29",
+   "authors": [
+    "Sourabh Karmakar",
+    "Cameron J. Turner"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Stewart platform",
+   "url": "https://en.wikipedia.org/wiki/Stewart_platform"
+  },
+  {
+   "title": "Wikimedia Commons: Hexapod_general_Anim.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:Hexapod_general_Anim.gif"
+  },
+  {
+   "title": "Force and Speed in a Soft Stewart Platform",
+   "url": "https://arxiv.org/abs/2504.13127"
+  },
+  {
+   "title": "SPRITE: Stewart Platform Robot for Interactive Tabletop Engagement",
+   "url": "https://arxiv.org/abs/2011.05786"
+  },
+  {
+   "title": "Non-Invasive Calibration Of A Stewart Platform By Photogrammetry",
+   "url": "https://arxiv.org/abs/2510.25072"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Stewart platform\" (revision 1388626153), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Stewart_platform",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

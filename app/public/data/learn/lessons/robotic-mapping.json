@@ -1,0 +1,94 @@
+{
+ "id": "robotic-mapping",
+ "title": "Robotic mapping",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T04:31:20+00:00",
+ "tldr": "Robotic mapping is a discipline related to computer vision and cartography. The goal for an autonomous robot is to be able to construct (or use) a map (outdoor use) or floor plan (indoor use) and to localize itself and its recharging bases or beacons in it.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Robotic mapping is that branch which deals with the study and application of the ability to localize itself in a map/plan, and sometimes to construct the map or floor plan by the autonomous robot. Evolutionarily shaped blind action may suffice to keep some animals alive. For some insects, for example, the environment is not interpreted as a map, and they survive only with a triggered response. A slightly more elaborate navigation strategy dramatically enhances the capabilities of the robot. Cognitive maps enable planning capacities and the use of current perceptions, memorized events, and expected consequences.\n\n### Operation\n\nThe robot has two sources of information: the idiothetic and the allothetic sources. When in motion, a robot can use dead reckoning methods such as tracking the number of revolutions of its wheels; this corresponds to the idiothetic source and can give the absolute position of the robot, but it is subject to cumulative error, which can grow quickly.\n\nThe allothetic source corresponds to the sensors of the robot, like a camera, a microphone, laser, lidar, or sonar. The problem here is \"perceptual aliasing\". This means that two different places can be perceived as the same. For example, in a building, it is nearly impossible to determine a location solely with visual information, because all the corridors may look the same.\n\n### Map representation\n\nThe internal representation of the map can be \"metric\" or \"topological\":\n\n- The metric framework is the most common for humans and considers a two-dimensional space in which it places the objects. The objects are placed with precise coordinates. This representation is very useful, but it is sensitive to noise, and it is difficult to calculate the distances precisely.\n- The topological framework only considers places and relations between them. Often, the distances between places are stored. The map is then a graph, in which the nodes correspond to places and arcs correspond to the paths.\n\nMany techniques use probabilistic representations of the map in order to handle uncertainty.\n\nThere are three main methods of map representations, i.e., free space maps, object maps, and composite maps.\n\n### Map learning\n\nMap learning cannot be separated from the localization process, and a difficulty arises when errors in localization are incorporated into the map. This problem is commonly referred to as Simultaneous localization and mapping (SLAM).\n\nAn important additional problem is to determine whether the robot is in a part of the environment already stored or never visited. One way to solve this problem is by using electric beacons, Near field communication (NFC), WiFi, Visible light communication (VLC) and Li-Fi and Bluetooth.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Autonomous robot",
+  "Robot",
+  "Robot navigation",
+  "Motion planning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robotic mapping?",
+   "back": "Robotic mapping is a discipline related to computer vision and cartography. The goal for an autonomous robot is to be able to construct (or use) a map (outdoor use) or floor plan (indoor use) and to localize itself and its recharging bases or beacons in it."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Rhythmic Representations: Learning Periodic Patterns for Scalable Place Recognition at a Sub-Linear Storage Cost",
+   "url": "https://arxiv.org/abs/1712.07315",
+   "summary": "Robotic and animal mapping systems share many challenges and characteristics: they must function in a wide variety of environmental conditions, enable the robot or animal to navigate effectively to find food or shelter, and be computationally tractable from both a speed and storage perspective. With regards to map storage, the mammalian brain appears to take a diametrically opposed approach to all current robotic mapping systems. Where robotic mapping systems attempt to solve the data association problem to minimise representational aliasing, neurons in the brain intentionally break data association by encoding large (potentially unlimited) numbers of places with a single neuron. In this…",
+   "published": "2017-12-20",
+   "authors": [
+    "Litao Yu",
+    "Adam Jacobson",
+    "Michael Milford"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Sparse Bayesian Inference for Dense Semantic Mapping",
+   "url": "https://arxiv.org/abs/1709.07973",
+   "summary": "Despite impressive advances in simultaneous localization and mapping, dense robotic mapping remains challenging due to its inherent nature of being a high-dimensional inference problem. In this paper, we propose a dense semantic robotic mapping technique that exploits sparse Bayesian models, in particular, the relevance vector machine, for high-dimensional sequential inference. The technique is based on the principle of automatic relevance determination and produces sparse models that use a small subset of the original dense training set as the dominant basis. The resulting map posterior is continuous, and queries can be made efficiently at any resolution. Moreover, the technique has…",
+   "published": "2017-09-22",
+   "authors": [
+    "Lu Gan",
+    "Maani Ghaffari Jadidi",
+    "Steven A. Parkison",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Time-of-Flight LiDAR-based Precise Mapping",
+   "url": "https://arxiv.org/abs/2009.10170",
+   "summary": "Last two decades, the problem of robotic mapping has made a lot of progress in the research community. However, since the data provided by the sensor still contains noise, how to obtain an accurate map is still an open problem. In this note, we analyze the problem from the perspective of mathematical analysis and propose a probabilistic map update method based on multiple explorations. The proposed method can help us estimate the number of rounds of robot exploration, which is meaningful for the hardware and time costs of the task.",
+   "published": "2020-09-21",
+   "authors": [
+    "Han Wu",
+    "Zhi Yan"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Robotic mapping",
+   "url": "https://en.wikipedia.org/wiki/Robotic_mapping"
+  },
+  {
+   "title": "Rhythmic Representations: Learning Periodic Patterns for Scalable Place Recognition at a Sub-Linear Storage Cost",
+   "url": "https://arxiv.org/abs/1712.07315"
+  },
+  {
+   "title": "Sparse Bayesian Inference for Dense Semantic Mapping",
+   "url": "https://arxiv.org/abs/1709.07973"
+  },
+  {
+   "title": "Time-of-Flight LiDAR-based Precise Mapping",
+   "url": "https://arxiv.org/abs/2009.10170"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robotic mapping\" (revision 1379794961), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robotic_mapping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
