@@ -1,0 +1,94 @@
+{
+ "id": "stabilizer-code",
+ "title": "Stabilizer code",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T14:29:36+00:00",
+ "tldr": "In quantum computing and quantum communication, a stabilizer code is a class of quantum codes for performing quantum error correction. The toric code, and surface codes more generally, are types of stabilizer codes considered very important for the practical realization of quantum information processing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In fact, the toric code and surface codes also belong to a special class of stabilizer codes, CSS codes. An example of a stabilizer code that is not a CSS code is the five-qubit error correcting code. Stabilizer codes are strikingly similar to classical linear block codes in their operation and performance. Just as a classical linear block code can be defined by its parity-check matrix, a quantum stabilizer code also has a \"parity check\" structure defined by its stabilizers. However, stabilizers for a n-qubit code are n-qubit Pauli operators instead of classical n-bit strings, and they must all commute with each other for the code to be valid. The theory of stabilizer codes allows one to import some classical binary or quaternary codes for use as a quantum code. However, when importing the classical code, it must satisfy the dual-containing (or self-orthogonality) constraint.\n\n### Definition\n\nThe stabilizer formalism is based on the n-qubit Pauli group Π*n*, and extensively uses the facts that Hermitian operators (ones with scalar factors ±1 instead of ±*i*) in Π*n* have eigenvalues <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">±</mo><mn>1</mn></mstyle></mrow></math>, and that two operators in Π*n* either commute or anti-commute.\n\nA *stabilizer* of a stabilizer code with n physical qubits is an n-qubit Pauli operator *P* ∈ Π*n* such that all valid code states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> lie in the +1-eigenspace of P, i.e., ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>⁠. A stabilizer code is defined by its stabilizers in the sense that the converse is also true: A state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> is a valid code state for the stabilizer code if and only if ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>⁠ holds for each stabilizer P. Therefore the simultaneous +1-eigenspace of the stabilizers constitutes the *codespace* of the stabilizer code.\n\n### Logical operators\n\nThere are many ways to decompose a 2*k*-dimension codespace into k logical qubits, and one way to specify such a decomposition is by giving Pauli Z and X operators for each logical qubit. For stabilizer codes, there exists decompositions where these logical Z and X operators are also elements of Π*n*.\n\nBy definition, a logical operator P must map a valid code state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> into a valid code state ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>⁠. This means that for each stabilizer S, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mi>P</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mi>P</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mi>P</mi><mi>S</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> (the second equality holds since <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> is itself a valid code state), which is always true when P and S commute and never true when they anti-commute. Therefore the set of valid logical operators in Π*n* is ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝒮</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>⁠, the centralizer of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒮</mi></mrow></mstyle></mrow></math> (i.e., the subgroup of elements that commute with all members of ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒮</mi></mrow></mstyle></mrow></math>⁠, also known as the commutant).\n\n### Stabilizer error-correction conditions\n\nOne of the fundamental notions in quantum error correction theory is that it suffices to correct a discrete error set with support in the Pauli group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi mathvariant=\"normal\">Π</mi><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>. Suppose that the errors affecting an encoded quantum state are a subset <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℰ</mi></mrow></mstyle></mrow></math> of the Pauli group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi mathvariant=\"normal\">Π</mi><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">⊂</mo><msup><mi mathvariant=\"normal\">Π</mi><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nBecause <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℰ</mi></mrow></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒮</mi></mrow></mstyle></mrow></math> are both subsets of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi mathvariant=\"normal\">Π</mi><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>, an error <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℰ</mi></mrow></mstyle></mrow></math> either commutes or anti-commutes with any particular element <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒮</mi></mrow></mstyle></mrow></math>. If E anti-commutes with an element S, then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mi>E</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi>E</mi><mi>S</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> which means that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> is in the −1-eigenspace of S rather than the +1-eigenspace, and thus E is detectable by measuring S. Actually it suffices to measure each stabilizer generator g, since if E commutes with every g, then E will also commute with the product of any number of them. In this case <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi><mo stretchy=\"false\">∈</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝒮</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a logical operator and thus cannot be detected by the code.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Classical repetition code. As a simple example, the 3-bit [3, 1, 3] classical repetition code can be regarded as a [[3, 1, 1]] quantum stabilizer code. It encodes *k* = 1 logical qubit into *n* = 3 physical qubits, and protects against a single bit-flip error (represented as a Pauli X operator Xi in a quantum information context). However, since it does not protect against single-qubit phase-flip errors Zi, its code distance as a quantum code is *d* = 1.\n\nThe stabilizer group of the 3-qubit repetition code has *n* − *k* = 2 generators:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>g</mi><mrow><mn>1</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo></mtd><mtd><mi>Z</mi></mtd><mtd><mi>Z</mi></mtd><mtd><mi>I</mi></mtd></mtr><mtr><mtd><msub><mi>g</mi><mrow><mn>2</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo></mtd><mtd><mi>I</mi></mtd><mtd><mi>Z</mi></mtd><mtd><mi>Z</mi></mtd></mtr></mtable></mstyle></mrow></math>\n\nThe stabilizer *g*1 indicates that, if the first and second qubits in a valid code state are both measured in the Z basis, the results will always be the same (i.e., the product of Z eigenvalues will always be +1). Similarly, *g*2 indicates that the Z basis measurement on the second and third qubits always yield the same result.",
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Code",
+  "Quantum error correction",
+  "Continuous-variable quantum information"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Stabilizer code?",
+   "back": "In quantum computing and quantum communication, a stabilizer code is a class of quantum codes for performing quantum error correction. The toric code, and surface codes more generally, are types of stabilizer codes considered very important for the practical realization of quantum information processing."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to Quantum Error Correction with Stabilizer Codes",
+   "url": "https://arxiv.org/abs/2507.07121",
+   "summary": "We give an introduction to the theory of quantum error correction using stabilizer codes that is geared towards the working computer scientists and mathematicians with an interest in exploring this area. To this end, we begin with an introduction to basic quantum computation for the uninitiated. We then construct several examples of simple error correcting codes without reference to the underlying mathematical formalism in order to develop the readers intuition for the structure of a generic code. With this in hand, we then discuss the more general theory of stabilizer codes and provide the necessary level of mathematical detail for the non-mathematician. Finally, we give a brief look at…",
+   "published": "2025-07-08",
+   "authors": [
+    "Zachary P. Bradshaw",
+    "Jeffrey J. Dale",
+    "Ethan N. Evans"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Universality Classes of Stabilizer Code Hamiltonians",
+   "url": "https://arxiv.org/abs/1907.04180",
+   "summary": "Stabilizer code quantum Hamiltonians have been introduced with the intention of physically realizing a quantum memory because of their resilience to decoherence. In order to analyze their finite temperature thermodynamics, we show how to generically solve their partition function using duality techniques. By unveiling each model's universality class and effective dimension, insights may be gained on their finite temperature dynamics and robustness. Our technique is demonstrated in particular on the 4D Toric Code and Haah's Code -- we find that the former falls into the 4D Ising universality class, whereas Haah's Code exhibits dimensional reduction and falls into the 1D Ising universality…",
+   "published": "2019-07-09",
+   "authors": [
+    "Zack Weinstein",
+    "Gerardo Ortiz",
+    "Zohar Nussinov"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The XYZ$^2$ hexagonal stabilizer code",
+   "url": "https://arxiv.org/abs/2112.06036",
+   "summary": "We consider a topological stabilizer code on a honeycomb grid, the \"XYZ$^2$\" code. The code is inspired by the Kitaev honeycomb model and is a simple realization of a \"matching code\" discussed by Wootton [J. Phys. A: Math. Theor. 48, 215302 (2015)], with a specific implementation of the boundary. It utilizes weight-six ($XYZXYZ$) plaquette stabilizers and weight-two ($XX$) link stabilizers on a planar hexagonal grid composed of $2d^2$ qubits for code distance $d$, with weight-three stabilizers at the boundary, stabilizing one logical qubit. We study the properties of the code using maximum-likelihood decoding, assuming perfect stabilizer measurements. For pure $X$, $Y$, or $Z$ noise, we can…",
+   "published": "2021-12-11",
+   "authors": [
+    "Basudha Srivastava",
+    "Anton Frisk Kockum",
+    "Mats Granath"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Stabilizer code",
+   "url": "https://en.wikipedia.org/wiki/Stabilizer_code"
+  },
+  {
+   "title": "Introduction to Quantum Error Correction with Stabilizer Codes",
+   "url": "https://arxiv.org/abs/2507.07121"
+  },
+  {
+   "title": "Universality Classes of Stabilizer Code Hamiltonians",
+   "url": "https://arxiv.org/abs/1907.04180"
+  },
+  {
+   "title": "The XYZ$^2$ hexagonal stabilizer code",
+   "url": "https://arxiv.org/abs/2112.06036"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Stabilizer code\" (revision 1349886574), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Stabilizer_code",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

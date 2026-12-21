@@ -1,0 +1,104 @@
+{
+ "id": "any-angle-path-planning",
+ "title": "Any-angle path planning",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T14:27:35+00:00",
+ "tldr": "Any-angle path planning algorithms are pathfinding algorithms that search for a Euclidean shortest path between two points on a grid map while allowing the turns in the path to have any angle. The result is a path that cuts directly through open areas and has relatively few turns.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "More traditional pathfinding algorithms such as A* either lack in performance or produce jagged, indirect paths.\n\n### Algorithms\n\nA-based. So far, five main any-angle path planning algorithms that are based on the heuristic search algorithm A* have been developed, all of which propagate information along grid edges:\n\n- Field D* (FD*) and 3D Field D* - Dynamic pathfinding algorithms based on D* that use interpolation during each vertex expansion and find near-optimal paths through regular, nonuniform cost grids. Field D* therefore tries to solve the weighted region problem and 3D Field D* the corresponding three-dimensional problem.\n\n- Multi-resolution Field D* – Extension of Field D* for multi-resolution grids.\n- Theta* - Uses the same main loop as A*, but for each expansion of a vertex <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>, there is a line-of-sight check between <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mi>a</mi><mi>r</mi><mi>e</mi><mi>n</mi><mi>t</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and the successor of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>s</mi><mo>′</mo></msup></mstyle></mrow></math>.",
+ "history": "Real-world and many game maps have open areas that are most efficiently traversed in a direct way. Traditional algorithms are ill-equipped to solve these problems:\n\n- A* with an 8-connected discrete grid graph (2D; 26 for the 3D triple cubic graph) is very fast, but only looks at paths in 45-degree increments. This behavior gives on average 8% extra path length in 2D and 13% in 3D. A quick post-smoothing step can be used to straighten (thus shorten) the jagged output, but the result is not guaranteed to be optimal as it does not look at all the possible paths. (More specifically, they cannot change what side of a blocked cell is traversed.) The advantage is that all optimizations of grid A* like jump point search will apply.\n- A visibility graph with all the grid points can be searched with A* for the optimal solution in 2D space.",
+ "researcher_talk": null,
+ "real_world": "Any-angle path planning are useful for robot navigation and real-time strategy games where more optimal paths are desirable. Hybrid A*, for example, was used as an entry to a DARPA challenge. The steering-aware properties of some examples also translate to autonomous cars.",
+ "connections": [
+  "Motion planning",
+  "Incremental heuristic search",
+  "A* search algorithm",
+  "Dijkstra's algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Any-angle path planning?",
+   "back": "Any-angle path planning algorithms are pathfinding algorithms that search for a Euclidean shortest path between two points on a grid map while allowing the turns in the path to have any angle. The result is a path that cuts directly through open areas and has relatively few turns."
+  }
+ ],
+ "figure": {
+  "file": "Shortest_path_vs_A*_on_octile_grid.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Shortest_path_vs_A%2A_on_octile_grid.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Shortest_path_vs_A*_on_octile_grid.png",
+  "description": "Shows the path found by A* on an octile grid and the shortest path from the start point to the end point. Made in MATLAB.",
+  "author": "AnonymousEditor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Optimal any-angle path planning in static and dynamic environments",
+   "url": "https://arxiv.org/abs/2607.00065",
+   "summary": "Any-angle path planning extends traditional graph-based path planning by allowing movement between any pair of vertices, rather than being restricted by predefined edges. It can find straighter and shorter paths in continuous space with graphs, making it particularly suitable for navigation in open areas. Many any-angle path-planning algorithms have been proposed, but only a few can guarantee optimal solutions. To address this challenge, this article focuses on optimal any-angle path planning on grids and introduces two general techniques that accelerate computation while preserving optimality in both static and dynamic environments: 1) elliptical forward expansion, which leverages…",
+   "published": "2026-06-30",
+   "authors": [
+    "Yiyuan Zou",
+    "Clark Borst"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "R2: Heuristic Bug-Based Any-angle Path-Planning using Lazy Searches",
+   "url": "https://arxiv.org/abs/2206.14071",
+   "summary": "R2 is a novel online any-angle path planner that uses heuristic bug-based or ray casting approaches to find optimal paths in 2D maps with non-convex, polygonal obstacles. R2 is competitive to traditional free-space planners, finding paths quickly if queries have direct line-of-sight. On large sparse maps with few obstacle contours, which are likely to occur in practice, R2 outperforms free-space planners, and can be much faster than state-of-the-art free-space expansion planner Anya. On maps with many contours, Anya performs faster than R2. R2 is built on RayScan, introducing lazy-searches and a source-pledge counter to find successors optimistically on contiguous contours. The novel…",
+   "published": "2022-06-28",
+   "authors": [
+    "Yan Kai Lai",
+    "Prahlad Vadakkepat",
+    "Abdullah Al Mamun",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Rapid Vector-based Any-angle Path Planning with Non-convex Obstacles",
+   "url": "https://arxiv.org/abs/2408.05806",
+   "summary": "Vector-based algorithms are novel algorithms in optimal any-angle path planning that are motivated by bug algorithms, bypassing free space by directly conducting line-of-sight checks between two queried points, and searching along obstacle contours if a check collides with an obstacle. The algorithms outperform conventional free-space planners such as A* especially when the queried points are far apart. The thesis presents novel search methods to speed up vector-based algorithms in non-convex obstacles by delaying line-of-sight checks. The \"best hull\" is a notable method that allows for monotonically increasing path cost estimates even without verifying line-of-sight, utilizing \"phantom…",
+   "published": "2024-08-11",
+   "authors": [
+    "Yan Kai Lai"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Any-angle path planning",
+   "url": "https://en.wikipedia.org/wiki/Any-angle_path_planning"
+  },
+  {
+   "title": "Wikimedia Commons: Shortest_path_vs_A*_on_octile_grid.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Shortest_path_vs_A*_on_octile_grid.png"
+  },
+  {
+   "title": "Optimal any-angle path planning in static and dynamic environments",
+   "url": "https://arxiv.org/abs/2607.00065"
+  },
+  {
+   "title": "R2: Heuristic Bug-Based Any-angle Path-Planning using Lazy Searches",
+   "url": "https://arxiv.org/abs/2206.14071"
+  },
+  {
+   "title": "Rapid Vector-based Any-angle Path Planning with Non-convex Obstacles",
+   "url": "https://arxiv.org/abs/2408.05806"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Any-angle path planning\" (revision 1381299434), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Any-angle_path_planning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

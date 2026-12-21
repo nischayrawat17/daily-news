@@ -1,0 +1,93 @@
+{
+ "id": "vibe",
+ "title": "ViBe",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T14:30:45+00:00",
+ "tldr": "ViBe is a background subtraction algorithm which has been presented at the IEEE ICASSP 2009 conference and was refined in later publications. More precisely, it is a software module for extracting background information from moving images.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It has been developed by Oliver Barnich and Marc Van Droogenbroeck of the Montefiore Institute, University of Liège, Belgium. ViBe is patented: the patent covers various aspects such as stochastic replacement, spatial diffusion, and non-chronological handling. ViBe is written in the programming language C, and has been implemented on CPU, GPU and FPGA.\n\n### Technical description\n\nSource:\n\nPixel model and classification process. Many advanced techniques are used to provide an estimate of the temporal probability density function (pdf) of a pixel x. ViBe's approach is different, as it imposes the influence of a value in the polychromatic space to be limited to the local neighborhood. In practice, ViBe does not estimate the pdf, but uses a set of previously observed sample values as a pixel model. To classify a value pt(x), it is compared to its closest values among the set of samples.\n\nModel update: Sample values lifespan policy. ViBe ensures a smooth exponentially decaying lifespan for the sample values that constitute the pixel models. This makes ViBe able to successfully deal with concomitant events with a single model of a reasonable size for each pixel.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Probability density function",
+  "3D object recognition",
+  "3D pose estimation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is ViBe?",
+   "back": "ViBe is a background subtraction algorithm which has been presented at the IEEE ICASSP 2009 conference and was refined in later publications. More precisely, it is a software module for extracting background information from moving images."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey of Vibe Coding with Large Language Models",
+   "url": "https://arxiv.org/abs/2510.12399",
+   "summary": "The advancement of large language models (LLMs) has catalyzed a paradigm shift from code generation assistance to autonomous coding agents, enabling a novel development methodology termed \"Vibe Coding\" where developers validate AI-generated implementations through outcome observation rather than line-by-line code comprehension. Despite its transformative potential, the effectiveness of this emergent paradigm remains under-explored, with empirical evidence revealing unexpected productivity losses and fundamental challenges in human-AI collaboration. To address this gap, this survey provides the first comprehensive and systematic review of Vibe Coding with large language models, establishing…",
+   "published": "2025-10-14",
+   "authors": [
+    "Yuyao Ge",
+    "Lingrui Mei",
+    "Zenghao Duan",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Position: Vibe Coding Needs Vibe Reasoning: Improving Vibe Coding with Formal Verification",
+   "url": "https://arxiv.org/abs/2511.00202",
+   "summary": "``Vibe coding'' -- the practice of developing software through iteratively conversing with a large language model (LLM) -- has exploded in popularity within the last year. However, developers report key limitations including the accumulation of technical debt, security issues, and code churn to achieve satisfactory results. We argue that these pitfalls result from LLMs' inability to reconcile accumulating human-imposed constraints during vibe coding, with developers inadvertently failing to resolve contradictions because LLMs prioritize user commands over code consistency. Given LLMs' receptiveness to verification-based feedback, we argue that formal methods can mitigate these pitfalls,…",
+   "published": "2025-10-31",
+   "authors": [
+    "Jacqueline Mitchell",
+    "Yasser Shaaban"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "VIBE: Video Instruction-aligned Background music gEneration",
+   "url": "https://arxiv.org/abs/2608.30125",
+   "summary": "Current video-to-music (V2M) models lack semantic control and fail to penalize instruction violations, largely due to their reliance on reconstruction objectives and the representational bottleneck of static cross-modal conditioning in Diffusion Autoregressive (DAR) architectures. To resolve this, we introduce VIBE, a novel text-and-video-to-music (T+V2M) generation model that leverages: (1) Conditioning Connection, a depth-wise cross-layer conditioning mechanism that dynamically bridges the planning and diffusion refinement heads and (2) a comprehensive reward modeling taxonomy, optimizing for both hard, verifiable constraints (e.g., tempo, key) and soft, subjective qualities (e.g.,…",
+   "published": "2026-08-31",
+   "authors": [
+    "Aryan Vijay Bhosale",
+    "Vaibhavi Lokegaonkar",
+    "Vishnu Raj",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: ViBe",
+   "url": "https://en.wikipedia.org/wiki/ViBe"
+  },
+  {
+   "title": "A Survey of Vibe Coding with Large Language Models",
+   "url": "https://arxiv.org/abs/2510.12399"
+  },
+  {
+   "title": "Position: Vibe Coding Needs Vibe Reasoning: Improving Vibe Coding with Formal Verification",
+   "url": "https://arxiv.org/abs/2511.00202"
+  },
+  {
+   "title": "VIBE: Video Instruction-aligned Background music gEneration",
+   "url": "https://arxiv.org/abs/2608.30125"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"ViBe\" (revision 1331773930), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/ViBe",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

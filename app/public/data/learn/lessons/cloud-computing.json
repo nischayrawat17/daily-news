@@ -1,0 +1,102 @@
+{
+ "id": "cloud-computing",
+ "title": "Cloud computing",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T14:29:52+00:00",
+ "tldr": "Cloud computing is defined by the International Organization for Standardization (ISO) as \"a paradigm for enabling network access to a scalable and elastic pool of shareable physical or virtual resources with self-service provisioning and administration on demand\". It is commonly referred to as \"the cloud\".",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Characteristics\n\nIn 2011, the National Institute of Standards and Technology (NIST) identified five \"essential characteristics\" for cloud systems.\n\n### Value proposition\n\nCloud computing can shorten time to market by offering pre-configured tools, scalable resources, and managed services, allowing users to focus on core business value rather than maintaining infrastructure. Cloud platforms can enable organizations and individuals to reduce upfront capital expenditures on physical infrastructure by shifting to an operational expenditure model, where costs scale with usage. Cloud platforms also offer managed services and tools, such as artificial intelligence, data analytics, and machine learning, which might otherwise require significant in-house expertise and infrastructure investment.\n\n### Adoption and suitability\n\nThe decision to adopt cloud computing or maintain on-premises infrastructure depends on factors such as scalability, cost structure, latency requirements, regulatory constraints, and infrastructure customization.\n\nOrganizations with variable or unpredictable workloads, limited capital for upfront investments, or a focus on rapid scalability benefit from cloud adoption. Startups, SaaS companies, and e-commerce platforms often prefer the pay-as-you-go operational expenditure (OpEx) model of cloud infrastructure. Additionally, companies prioritizing global accessibility, remote workforce enablement, disaster recovery, and leveraging advanced services such as AI/ML and analytics are well-suited for the cloud.",
+ "history": "The history of cloud computing extends to the 1960s, with the initial concepts of time-sharing becoming popularized via remote job entry (RJE). The \"data center\" model, where users submitted jobs to operators to run on mainframes, was predominantly used during this era. This period saw broad experimentation with making large-scale computing power more accessible through time-sharing, while optimizing infrastructure, platforms, and applications to improve efficiency for end users.\n\nThe \"cloud\" metaphor for virtualized services dates to 1994, when it was used by General Magic for the universe of \"places\" that mobile agents in the Telescript environment could \"go\". The metaphor is credited to David Hoffman, a General Magic communications specialist, based on its long-standing use in networking and telecom.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Edge computing",
+  "Cloud robotics",
+  "Computer programming"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cloud computing?",
+   "back": "Cloud computing is defined by the International Organization for Standardization (ISO) as \"a paradigm for enabling network access to a scalable and elastic pool of shareable physical or virtual resources with self-service provisioning and administration on demand\". It is commonly referred to as \"the cloud\"."
+  }
+ ],
+ "figure": {
+  "file": "Cloud_computing.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Cloud_computing.svg/960px-Cloud_computing.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Cloud_computing.svg",
+  "description": "Diagram showing overview of cloud computing, with typical types of applications supported by that computing model.",
+  "author": "Sam Johnston",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A Review of Cloud Computing in Seismology",
+   "url": "https://arxiv.org/abs/2506.11307",
+   "summary": "Seismology has entered the petabyte era, driven by decades of continuous recordings of broadband networks, the increase in nodal seismic experiments, and the recent emergence of Distributed Acoustic Sensing (DAS). This review explains how commercial clouds - AWS, Google Cloud, and Azure - by providing object storage, elastic compute, and managed databases, enable researchers to \"bring the code to the data,\" thereby overcoming traditional HPC solutions' bandwidth and capacity limitations. After literature reviews of cloud concepts and their research applications in seismology, we illustrate the capacities of cloud-native workflows using two canonical end-to-end demonstrations: 1) ambient…",
+   "published": "2025-06-12",
+   "authors": [
+    "Yiyu Ni",
+    "Marine A. Denolle",
+    "Jannes Munchmeyer",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Cloud Computing Review: A Decade of Research",
+   "url": "https://arxiv.org/abs/2605.24499",
+   "summary": "The popularity and rapid development of Cloud Computing in recent years has led to a vast number of publications capturing the accumulated knowledge in this field. Due to the interdisciplinary nature and significant relevance of cloud computing research, it has become increasingly challenging to comprehend the overall structure and progress of this field without employing analytical methods. While the evaluation of scientific research has a long tradition in many fields, we have identified a lack of comprehensive scientometric studies specifically focused on cloud computing. This study applies scientometric techniques to empirically examine cloud computing research evolution and current…",
+   "published": "2026-05-23",
+   "authors": [
+    "Smruti Rekha Swain"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Cloud Computing framework for Computer Vision Research:An Introduction",
+   "url": "https://arxiv.org/abs/1302.1326",
+   "summary": "Cloud computing offers the potential to help scientists to process massive number of computing resources often required in machine learning application such as computer vision problems. This proposal would like to show that which benefits can be obtained from cloud in order to help medical image analysis users (including scientists, clinicians, and research institutes). As security and privacy of algorithms are important for most of algorithms inventors, these algorithms can be hidden in a cloud to allow the users to use the algorithms as a package without any access to see/change their inside. In another word, in the user part, users send their images to the cloud and configure the…",
+   "published": "2013-02-06",
+   "authors": [
+    "Yu Zhou"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cloud computing",
+   "url": "https://en.wikipedia.org/wiki/Cloud_computing"
+  },
+  {
+   "title": "Wikimedia Commons: Cloud_computing.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Cloud_computing.svg"
+  },
+  {
+   "title": "A Review of Cloud Computing in Seismology",
+   "url": "https://arxiv.org/abs/2506.11307"
+  },
+  {
+   "title": "Cloud Computing Review: A Decade of Research",
+   "url": "https://arxiv.org/abs/2605.24499"
+  },
+  {
+   "title": "Cloud Computing framework for Computer Vision Research:An Introduction",
+   "url": "https://arxiv.org/abs/1302.1326"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cloud computing\" (revision 1390920739), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cloud_computing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "teknomo-fernandez-algorithm",
+ "title": "Teknomo–Fernandez algorithm",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T14:28:20+00:00",
+ "tldr": "The Teknomo–Fernandez algorithm (TF algorithm), is an efficient algorithm for generating the background image of a given video sequence. By assuming that the background image is shown in the majority of the video, the algorithm is able to generate a good background image of a video in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>R</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>-time using only a small number of binary operations and Boolean bit operations, which require a small amount of memory and has built-in operators found in many programming languages such as C, C++, and Java.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Assumptions\n\n- The camera is stationary.\n- The light of the environment changes only slowly relative to the motions of the people in the scene.\n- The number of people does not occupy the scene for most of the time at the same place.\n\nGenerally, however, the algorithm will certainly work whenever the following single important assumption holds:\n\nFor each pixel position, the majority of the pixel values in the entire video contain the pixel value of the actual background image (at that position).\n\nAs long as each part of the background is shown in the majority of the video, the entire background image needs not to appear in any of its frames. The algorithm is expected to work accurately.\n\n### Theoretical accuracy\n\nAt level <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ℓ</mi></mstyle></mrow></math>, the probability <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>ℓ</mi></mrow></msub></mstyle></mrow></math> that the modal bit predicted is the actual modal bit is represented by the equation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>ℓ</mi></mrow></msub><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>p</mi><mrow><mrow><mi>ℓ</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>3</mn></mrow></msup><mo stretchy=\"false\">+</mo><mn>3</mn><mo stretchy=\"false\">(</mo><msub><mi>p</mi><mrow><mrow><mi>ℓ</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><msub><mi>p</mi><mrow><mrow><mi>ℓ</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The table below gives the computed probability values across several levels using some specific initial probabilities. It can be observed that even if the modal bit at the considered position is at a low 60% of the frames, the probability of accurate modal bit determination is already more than 99% at 6 levels.\n\n### Space complexity\n\nThe space requirement of the Teknomo–Fernandez algorithm is given by the function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>R</mi><mi>F</mi><mo stretchy=\"false\">+</mo><mi>R</mi><msup><mn>3</mn><mrow><mi>L</mi></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, depending on the resolution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>R</mi></mstyle></mrow></math> of the image, the number <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> of frames in the video, and the desired number <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> of levels. However, the fact that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi></mstyle></mrow></math> will probably not exceed 6 reduces the space complexity to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>R</mi><mi>F</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+ "history": "People tracking from videos usually involves some form of background subtraction to segment foreground from background. Once foreground images are extracted, then desired algorithms (such as those for motion tracking, object tracking, and facial recognition) may be executed using these images.\n\nHowever, background subtraction requires that the background image is already available and unfortunately, this is not always the case. Traditionally, the background image is searched for manually or automatically from the video images when there are no objects.",
+ "researcher_talk": null,
+ "real_world": "- Object detection\n- Face detection\n- Face recognition\n- Pedestrian detection\n- Video surveillance\n- Motion capture\n- Human-computer interaction\n- Content-based video coding\n- Traffic monitoring\n- Real-time gesture recognition",
+ "connections": [
+  "Gesture recognition",
+  "Kalman filter",
+  "Monte Carlo method"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Teknomo–Fernandez algorithm?",
+   "back": "The Teknomo–Fernandez algorithm (TF algorithm), is an efficient algorithm for generating the background image of a given video sequence. By assuming that the background image is shown in the majority of the video, the algorithm is able to generate a good background image of a video in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>R</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>-time using only a small number of binary operations and Boolean bit operations, which require a small amount of memory and has built-in operators found in many programming languages such as C, C++, and Java."
+  }
+ ],
+ "figure": {
+  "file": "Street_in_Sendai.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Street_in_Sendai.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Street_in_Sendai.png",
+  "description": "The TF algorithm produces the background image from a video of a street with many pedestrians crossing.",
+  "author": "Kardi Teknomo and Proceso Fernandez",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Teknomo–Fernandez algorithm",
+   "url": "https://en.wikipedia.org/wiki/Teknomo%E2%80%93Fernandez_algorithm"
+  },
+  {
+   "title": "Wikimedia Commons: Street_in_Sendai.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Street_in_Sendai.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Teknomo–Fernandez algorithm\" (revision 1343707526), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Teknomo%E2%80%93Fernandez_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

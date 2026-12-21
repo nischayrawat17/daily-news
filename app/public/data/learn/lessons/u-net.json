@@ -1,0 +1,94 @@
+{
+ "id": "u-net",
+ "title": "U-Net",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T14:30:24+00:00",
+ "tldr": "U-Net is a convolutional neural network that was developed for image segmentation. The network is based on a fully convolutional neural network whose architecture was modified and extended to work with fewer training images and to yield more precise segmentation.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Segmentation of a 512 × 512 image takes less than a second on a modern (2015) GPU using the U-Net architecture. The U-Net architecture has also been employed in diffusion models for iterative image denoising. This technology underlies many modern image generation models, such as DALL-E, Midjourney, and Stable Diffusion. U-Net is also being explored for language models. Tokenization is not a separate step, allowing the model to more easily understand spelling and concurrently vectorizing / tokenizing higher level concepts.\n\n### Description\n\nThe U-Net architecture stems from the so-called \"fully convolutional network\".\n\nThe main idea is to supplement a usual contracting network by successive layers, where pooling operations are replaced by upsampling operators. Hence these layers increase the resolution of the output. A successive convolutional layer can then learn to assemble a precise output based on this information.\n\nOne important modification in U-Net is that there are a large number of feature channels in the upsampling part, which allow the network to propagate context information to higher resolution layers. As a consequence, the expansive path is more or less symmetric to the contracting part, and yields a u-shaped architecture. The network only uses the valid part of each convolution without any fully connected layers.\n\n### Network architecture\n\nThe network consists of a contracting path and an expansive path, which gives it the u-shaped architecture. The contracting path is a typical convolutional network that consists of repeated application of convolutions, each followed by a rectified linear unit (ReLU) and a max pooling operation. During the contraction, the spatial information is reduced while feature information is increased. The expansive pathway combines the feature and spatial information through a sequence of up-convolutions and concatenations with high-resolution features from the contracting path.\n\n### Implementations\n\n- Tensorflow Unet by J Akeret (2017)\n- U-Net source code from Pattern Recognition and Image Processing at Computer Science Department of the University of Freiburg, Germany.",
+ "history": "U-Net was created by Olaf Ronneberger, Philipp Fischer, Thomas Brox in 2015 and reported in the paper \"U-Net: Convolutional Networks for Biomedical Image Segmentation\". It is an improvement and development of FCN: Evan Shelhamer, Jonathan Long, Trevor Darrell (2014). \"Fully convolutional networks for semantic segmentation\".",
+ "researcher_talk": null,
+ "real_world": "There are many applications of U-Net in biomedical image segmentation, such as the segmentation of different organs and bodily systems within computed tomography (CT) and magnetic resonance imaging (MRI) scans. Specific cases include brain image segmentation (''BRATS'') and liver image segmentation (\"siliver07\") as well as protein binding site prediction. U-Net implementations have also found use in the physical sciences, for example in the analysis of micrographs of materials. Variations of the U-Net have also been applied for medical image reconstruction. Here are some variants and applications of U-Net as follows:\n\n- Pixel-wise regression using U-Net and its application on pansharpening;\n- 3D U-Net: Learning Dense Volumetric Segmentation from Sparse Annotation;\n- TernausNet: U-Net with VGG11 Encoder Pre-Trained on ImageNet for Image Segmentation.",
+ "connections": [
+  "Convolutional neural network",
+  "Liquid neural network",
+  "Neural network (machine learning)",
+  "Recurrent neural network",
+  "Upsampling"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is U-Net?",
+   "back": "U-Net is a convolutional neural network that was developed for image segmentation. The network is based on a fully convolutional neural network whose architecture was modified and extended to work with fewer training images and to yield more precise segmentation."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Medical Image Segmentation Review: The success of U-Net",
+   "url": "https://arxiv.org/abs/2211.14830",
+   "summary": "Automatic medical image segmentation is a crucial topic in the medical domain and successively a critical counterpart in the computer-aided diagnosis paradigm. U-Net is the most widespread image segmentation architecture due to its flexibility, optimized modular design, and success in all medical image modalities. Over the years, the U-Net model achieved tremendous attention from academic and industrial researchers. Several extensions of this network have been proposed to address the scale and complexity created by medical tasks. Addressing the deficiency of the naive U-Net model is the foremost step for vendors to utilize the proper U-Net variant model for their business. Having a…",
+   "published": "2022-11-27",
+   "authors": [
+    "Reza Azad",
+    "Ehsan Khodapanah Aghdam",
+    "Amelie Rauland",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "U-Net in Medical Image Segmentation: A Review of Its Applications Across Modalities",
+   "url": "https://arxiv.org/abs/2412.02242",
+   "summary": "Medical imaging is essential in healthcare to provide key insights into patient anatomy and pathology, aiding in diagnosis and treatment. Non-invasive techniques such as X-ray, Magnetic Resonance Imaging (MRI), Computed Tomography (CT), and Ultrasound (US), capture detailed images of organs, tissues, and abnormalities. Effective analysis of these images requires precise segmentation to delineate regions of interest (ROI), such as organs or lesions. Traditional segmentation methods, relying on manual feature-extraction, are labor-intensive and vary across experts. Recent advancements in Artificial Intelligence (AI) and Deep Learning (DL), particularly convolutional models such as U-Net and…",
+   "published": "2024-12-03",
+   "authors": [
+    "Fnu Neha",
+    "Deepshikha Bhati",
+    "Deepak Kumar Shukla",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "U-Net and its variants for Medical Image Segmentation : A short review",
+   "url": "https://arxiv.org/abs/2204.08470",
+   "summary": "The paper is a short review of medical image segmentation using U-Net and its variants. As we understand going through a medical images is not an easy job for any clinician either radiologist or pathologist. Analysing medical images is the only way to perform non-invasive diagnosis. Segmenting out the regions of interest has significant importance in medical images and is key for diagnosis. This paper also gives a bird eye view of how medical image segmentation has evolved. Also discusses challenge's and success of the deep neural architectures. Following how different hybrid architectures have built upon strong techniques from visual recognition tasks. In the end we will see current…",
+   "published": "2022-04-17",
+   "authors": [
+    "Vinay Ummadi"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: U-Net",
+   "url": "https://en.wikipedia.org/wiki/U-Net"
+  },
+  {
+   "title": "Medical Image Segmentation Review: The success of U-Net",
+   "url": "https://arxiv.org/abs/2211.14830"
+  },
+  {
+   "title": "U-Net in Medical Image Segmentation: A Review of Its Applications Across Modalities",
+   "url": "https://arxiv.org/abs/2412.02242"
+  },
+  {
+   "title": "U-Net and its variants for Medical Image Segmentation : A short review",
+   "url": "https://arxiv.org/abs/2204.08470"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"U-Net\" (revision 1372987218), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/U-Net",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

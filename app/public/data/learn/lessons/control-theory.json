@@ -1,0 +1,91 @@
+{
+ "id": "control-theory",
+ "title": "Control theory",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-21T14:30:39+00:00",
+ "tldr": "Control theory is a field of control engineering and applied mathematics that deals with the control of dynamical systems. The aim is to develop a model or algorithm governing the application of system inputs to drive the system to a desired state, while minimizing any *delay*, *overshoot*, or *steady-state error* and ensuring a level of control stability; often with the aim to achieve a degree of optimality.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "To do this, a controller with the requisite corrective behavior is required. This controller monitors the controlled process variable (PV), and compares it with the reference or set point (SP). The difference between actual and desired value of the process variable, called the *error* signal, or SP-PV error, is applied as feedback to generate a control action to bring the controlled process variable to the same value as the set point. Other aspects which are also studied are controllability and observability. Control theory is used in control system engineering to design automation that have revolutionized manufacturing, aircraft, communications and other industries, and created new fields such as robotics.\n\n### Linear and nonlinear control theory\n\nThe field of control theory can be divided into two branches:\n\n- *Linear control theory* – This applies to systems made of devices which obey the superposition principle. They are governed by linear differential equations. A major subclass is systems which in addition have parameters which do not change with time, called *linear time invariant* (LTI) systems. These systems are amenable to powerful frequency domain mathematical techniques of great generality, such as the Laplace transform, Fourier transform, Z transform, Bode plot, root locus, and Nyquist stability criterion. These lead to a description of the system using terms like bandwidth, frequency response, eigenvalues, gain, resonant frequencies, zeros and poles, which give solutions for system response and design techniques for most systems of interest.\n\n### Analysis techniques – frequency domain and time domain\n\nMathematical techniques for analyzing and designing control systems fall into two different categories:\n\n- *Frequency domain* – In this type the values of the state variables, the mathematical variables representing the system's input, output and feedback are represented as functions of frequency. The input signal and the system's transfer function are converted from time functions to functions of frequency by a transform such as the Fourier transform, Laplace transform, or Z transform. The advantage of this technique is that it results in a simplification of the mathematics; the *differential equations* that represent the system are replaced by *algebraic equations* in the frequency domain which is much simpler to solve. However, frequency domain techniques can only be used with linear systems, as mentioned above.\n\n### System interfacing\n\nControl systems can be divided into different categories depending on the number of inputs and outputs.\n\n- Single-input single-output (SISO) – This is the simplest and most common type, in which one output is controlled by one control signal. Examples are the cruise control example above, or an audio power amplifier, in which the control input is the input audio signal and the output drives the loudspeaker.\n- Multiple-input multiple-output (MIMO) – These are found in more complicated systems. For example, modern large telescopes such as the Keck and MMT have mirrors composed of many separate segments each controlled by an actuator.",
+ "history": "Although control systems of various types date back to antiquity, a more formal analysis of the field began with a dynamics analysis of the centrifugal governor, conducted by the physicist James Clerk Maxwell in 1868, entitled *On Governors*. A centrifugal governor was already used to regulate the velocity of windmills. Maxwell described and analyzed the phenomenon of self-oscillation, in which lags in the system may lead to overcompensation and unstable behavior. This generated a flurry of interest in the topic, during which Maxwell's classmate, Edward John Routh, abstracted Maxwell's results for the general class of linear systems. Independently, Adolf Hurwitz analyzed system stability using differential equations in 1877, resulting in what is now known as the Routh–Hurwitz theorem.\n\nA notable application of dynamic control was in the area of crewed flight.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control (management)",
+  "Perceptual control theory",
+  "BIBO stability",
+  "Closed-loop controller",
+  "PID controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Control theory?",
+   "back": "Control theory is a field of control engineering and applied mathematics that deals with the control of dynamical systems. The aim is to develop a model or algorithm governing the application of system inputs to drive the system to a desired state, while minimizing any *delay*, *overshoot*, or *steady-state error* and ensuring a level of control stability; often with the aim to achieve a degree of optimality."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum control theory and applications: A survey",
+   "url": "https://arxiv.org/abs/0910.2350",
+   "summary": "This paper presents a survey on quantum control theory and applications from a control systems perspective. Some of the basic concepts and main developments (including open-loop control and closed-loop control) in quantum control theory are reviewed. In the area of open-loop quantum control, the paper surveys the notion of controllability for quantum systems and presents several control design strategies including optimal control, Lyapunov-based methodologies, variable structure control and quantum incoherent control. In the area of closed-loop quantum control, the paper reviews closed-loop learning control and several important issues related to quantum feedback control including quantum…",
+   "published": "2009-10-13",
+   "authors": [
+    "Daoyi Dong",
+    "Ian R Petersen"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Optimal Control Theory in Intelligent Transportation Systems Research - A Review",
+   "url": "https://arxiv.org/abs/1304.3778",
+   "summary": "Continuous motorization and urbanization around the globe leads to an expansion of population in major cities. Therefore, ever-growing pressure imposed on the existing mass transit systems calls for a better technology, Intelligent Transportation Systems (ITS), to solve many new and demanding management issues. Many studies in the extant ITS literature attempted to address these issues within which various research methodologies were adopted. However, there is very few paper summarized what does optimal control theory (OCT), one of the sharpest tools to tackle management issues in engineering, do in solving these issues. It{\\textquoteright}s both important and interesting to answer the…",
+   "published": "2013-04-13",
+   "authors": [
+    "Jimmy SJ. Ren",
+    "Wei Wang",
+    "Stephen Shaoyi Liao"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Riccati Equation Results in Negative Imaginary Systems Theory and Quantum Control Theory",
+   "url": "https://arxiv.org/abs/1703.10281",
+   "summary": "This paper presents a survey of some new applications of algebraic Riccati equations. In particular, the paper surveys some recent results on the use of algebraic Riccati equations in testing whether a system is negative imaginary and in synthesizing state feedback controllers which make the closed loop system negative imaginary. The paper also surveys the use of Riccati equation methods in the control of quantum linear systems including coherent $H^\\infty$ control.",
+   "published": "2017-03-30",
+   "authors": [
+    "Ian R. Petersen"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Control theory",
+   "url": "https://en.wikipedia.org/wiki/Control_theory"
+  },
+  {
+   "title": "Quantum control theory and applications: A survey",
+   "url": "https://arxiv.org/abs/0910.2350"
+  },
+  {
+   "title": "Optimal Control Theory in Intelligent Transportation Systems Research - A Review",
+   "url": "https://arxiv.org/abs/1304.3778"
+  },
+  {
+   "title": "A Survey of Riccati Equation Results in Negative Imaginary Systems Theory and Quantum Control Theory",
+   "url": "https://arxiv.org/abs/1703.10281"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Control theory\" (revision 1388230713), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Control_theory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
