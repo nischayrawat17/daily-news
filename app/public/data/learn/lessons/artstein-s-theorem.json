@@ -1,0 +1,39 @@
+{
+ "id": "artstein-s-theorem",
+ "title": "Artstein's theorem",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T06:02:09+00:00",
+ "tldr": "Artstein's theorem states that a nonlinear dynamical system in the control-affine form\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mrow><mrow><mi>𝐟</mi><mo mathvariant=\"bold\" stretchy=\"false\">(</mo><mi>𝐱</mi><mo mathvariant=\"bold\" stretchy=\"false\">)</mo></mrow></mrow><mo stretchy=\"false\">+</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><msub><mrow><mi>𝐠</mi></mrow><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><msub><mi>u</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>\n\nhas a differentiable control-Lyapunov function if and only if it admits a regular stabilizing feedback *u*(*x*), that is a locally Lipschitz function on Rn\\{0}. The original 1983 proof by Zvi Artstein proceeds by a nonconstructive argument.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In 1989 Eduardo D. Sontag provided a constructive version of this theorem explicitly exhibiting the feedback.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Artstein's theorem?",
+   "back": "Artstein's theorem states that a nonlinear dynamical system in the control-affine form\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mrow><mrow><mi>𝐟</mi><mo mathvariant=\"bold\" stretchy=\"false\">(</mo><mi>𝐱</mi><mo mathvariant=\"bold\" stretchy=\"false\">)</mo></mrow></mrow><mo stretchy=\"false\">+</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><msub><mrow><mi>𝐠</mi></mrow><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><msub><mi>u</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>\n\nhas a differentiable control-Lyapunov function if and only if it admits a regular stabilizing feedback *u*(*x*), that is a locally Lipschitz function on Rn\\{0}. The original 1983 proof by Zvi Artstein proceeds by a nonconstructive argument."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Artstein's theorem",
+   "url": "https://en.wikipedia.org/wiki/Artstein%27s_theorem"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Artstein's theorem\" (revision 1150283921), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Artstein%27s_theorem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

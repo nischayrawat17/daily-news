@@ -1,0 +1,56 @@
+{
+ "id": "3d-dlp",
+ "title": "Active shutter 3D system",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T05:50:07+00:00",
+ "tldr": "An active shutter 3D system (a.k.a. alternate frame sequencing, alternate image, AI, alternating field, field sequential or eclipse method) is a technique for displaying stereoscopic 3D images. It works by only presenting the image intended for the left eye while blocking the right eye's view, then presenting the right-eye image while blocking the left eye, and repeating this so rapidly that the interruptions do not interfere with the perceived fusion of the two images into a single 3D image.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Modern active shutter 3D systems generally use liquid crystal shutter glasses (also called \"LC shutter glasses\" or \"active shutter glasses\"). Each eye's glass contains a liquid crystal layer which has the property of becoming opaque when voltage is applied, being otherwise transparent. The glasses are controlled by a timing signal that allows the glasses to alternately block one eye, and then the other, in synchronization with the refresh rate of the screen. The timing synchronization to the video equipment may be achieved via a wired signal, or wirelessly by either an infrared or radio frequency (e.g. Bluetooth, DLP link) transmitter.\n\n### Advantages and disadvantages\n\nAlthough virtually all ordinary unmodified video and computer systems can be used to display 3D by adding a plug-in interface and active shutter glasses, disturbing levels of flicker or ghosting may be apparent with systems or displays not designed for such use. The rate of alternation required to eliminate noticeable flicker depends on image brightness and other factors, but is typically well over 30 image pair cycles per second, the maximum possible with a 60 Hz display. A 120 Hz display, allowing 60 images per second per eye, is widely accepted as flicker-free.\n\nAdvantages. - Unlike red/cyan color filter (anaglyph) 3D glasses, LC shutter glasses are color neutral, enabling 3D viewing in the full-color spectrum, though the ColorCode 3-D anaglyph system does come very close to providing full color resolution.\n\n### Crosstalk\n\nCrosstalk is the leakage of frames between left eye and right eye. LCDs have exhibited this problem more often than plasma and DLP displays, due to slower pixel response time. LCDs that utilize a strobe backlight, such as nVidia's LightBoost, reduce crosstalk. This is done by turning off the backlight between refreshes, while waiting for the shutter glasses to switch eyes, and also for the LCD panel to finish pixel transitions.\n\n### Standards\n\nThe M-3DI Standard was a cross-manufacturer standardization initiative to increase compatibility of LC (Active) Shutter Glasses led by Panasonic in collaboration with XpanD 3D and announced in March 2011. It aimed to increase acceptance of 3D products by consumers by extending the agreement to various manufacturers of 3D TV, computers, notebooks, home projectors, and cinema hardware. As of April 2011, the agreement was joined by Hitachi, Changhong, Funai, Hisense, Mitsubishi Electric, Epson, ViewSonic, and SIM2 Multimedia S.p.A.\n\nIn August of the same year, M-3DI was superseded by another agreement, named \"Full HD 3D Glasses Initiative\", formed between Panasonic, Samsung, Sony, Sharp Corporation, TCL Technology, Toshiba and Philips.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Polarized 3D system",
+  "3D display",
+  "3D film"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Active shutter 3D system?",
+   "back": "An active shutter 3D system (a.k.a. alternate frame sequencing, alternate image, AI, alternating field, field sequential or eclipse method) is a technique for displaying stereoscopic 3D images. It works by only presenting the image intended for the left eye while blocking the right eye's view, then presenting the right-eye image while blocking the left eye, and repeating this so rapidly that the interruptions do not interfere with the perceived fusion of the two images into a single 3D image."
+  }
+ ],
+ "figure": {
+  "file": "CrystalEyes_shutter_glasses.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/b6/CrystalEyes_shutter_glasses.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:CrystalEyes_shutter_glasses.jpg",
+  "description": "A pair of CrystalEyes liquid crystal shutter glasses (as used in the CAVE virtual reality system)",
+  "author": "Dave Pape",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Active shutter 3D system",
+   "url": "https://en.wikipedia.org/wiki/Active_shutter_3D_system"
+  },
+  {
+   "title": "Wikimedia Commons: CrystalEyes_shutter_glasses.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:CrystalEyes_shutter_glasses.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Active shutter 3D system\" (revision 1386955814), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Active_shutter_3D_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

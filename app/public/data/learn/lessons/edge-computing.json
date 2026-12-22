@@ -1,0 +1,107 @@
+{
+ "id": "edge-computing",
+ "title": "Edge computing",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T05:53:56+00:00",
+ "tldr": "Edge computing is a distributed computing model that brings computation and data storage closer to the sources of data. More broadly, it refers to any design that pushes computation physically closer to a user, so as to reduce the latency compared to when an application runs on a centralized data center.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term began being used in the 1990s to describe content delivery networks—these were used to deliver website and video content from servers located near users. In the early 2000s, these systems expanded their scope to hosting other applications, leading to early edge computing services. These services could do things like find dealers, manage shopping carts, gather real-time data, and place ads. The Internet of things (IoT), where devices are connected to the Internet, is often linked with edge computing.\n\n### Definition\n\nEdge computing involves running computer programs that deliver quick responses close to where requests are made. Karim Arabi, during an IEEE DAC 2014 keynote and later at an MIT MTL Seminar in 2015, described edge computing as computing that occurs outside the cloud, at the network's edge, particularly for applications needing immediate data processing.\n\nEdge computing is often equated with fog computing, particularly in smaller setups. However, in larger deployments, such as smart cities, fog computing serves as a distinct layer between edge computing and cloud computing, with each layer having its own responsibilities.\n\n\"The State of the Edge\" report explains that edge computing focuses on servers located close to the end-users.\n\n### Concept\n\nIn 2018, the world's data was expected to grow 61 percent to 175 zettabytes by 2025. According to research firm Gartner, around 10 percent of enterprise-generated data is created and processed outside a traditional centralized data center or cloud. By 2025, the firm predicts that this figure will reach 75 percent. The increase in IoT devices at the edge of the network is producing a massive amount of data — storing and using all that data in cloud data centers pushes network bandwidth requirements to the limit. Despite the improvements in network technology, data centers cannot guarantee acceptable transfer rates and response times, which often is a critical requirement for many applications.",
+ "history": "The concept of edge computing dates back to the late 1990s, when a company named Akamai introduced content delivery networks (CDNs) to improve web performance. A CDN uses nodes located at the network edge, close to users, to prefetch and cache web content. These edge nodes can also perform content customization, such as displaying location-relevant advertising. CDNs are particularly valuable for video content because caching can substantially reduce bandwidth requirements. Edge computing generalizes and extends the CDN concept by leveraging cloud computing infrastructure.\n\nIn 1997, Brian Noble and his colleagues demonstrated the potential of edge computing in mobile computing. They showed how speech recognition could be implemented with acceptable performance on a resource-limited mobile device by offloading computation to a nearby server.",
+ "researcher_talk": null,
+ "real_world": "Edge application services reduce the volumes of data that must be moved, the consequent traffic, and the distance that data must travel. That provides lower latency and reduces transmission costs. Computation offloading for real-time applications, such as facial recognition algorithms, showed considerable improvements in response times, as demonstrated in early research. Further research showed that using resource-rich machines called cloudlets, or micro data centers located near mobile users that offer services typically found in the cloud, improved execution times when some tasks were offloaded to the edge node. For example, in 2018, Intel and Alibaba launched a joint edge computing platform that allowed enterprises to develop customizable device-to-cloud IoT solutions for different edge computing scenarios, including industrial manufacturing, smart buildings, and smart communities.",
+ "connections": [
+  "Cloud computing",
+  "Data center",
+  "Internet"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Edge computing?",
+   "back": "Edge computing is a distributed computing model that brings computation and data storage closer to the sources of data. More broadly, it refers to any design that pushes computation physically closer to a user, so as to reduce the latency compared to when an application runs on a centralized data center."
+  }
+ ],
+ "figure": {
+  "file": "Edge_computing_infrastructure.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Edge_computing_infrastructure.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Edge_computing_infrastructure.png",
+  "description": "Edge computing can be seen as an intermediate layer between devices and cloud, where services are handled by distributed edge nodes",
+  "author": "NoMore201",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Neuro-memristive Circuits for Edge Computing: A review",
+   "url": "https://arxiv.org/abs/1807.00962",
+   "summary": "The volume, veracity, variability, and velocity of data produced from the ever-increasing network of sensors connected to Internet pose challenges for power management, scalability, and sustainability of cloud computing infrastructure. Increasing the data processing capability of edge computing devices at lower power requirements can reduce several overheads for cloud computing solutions. This paper provides the review of neuromorphic CMOS-memristive architectures that can be integrated into edge computing devices. We discuss why the neuromorphic architectures are useful for edge devices and show the advantages, drawbacks and open problems in the field of neuro-memristive circuits for edge…",
+   "published": "2018-07-01",
+   "authors": [
+    "Olga Krestinskaya",
+    "Alex Pappachen James",
+    "Leon O. Chua"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Vehicular Edge Computing and Networking: A Survey",
+   "url": "https://arxiv.org/abs/1908.06849",
+   "summary": "As one key enabler of Intelligent Transportation System (ITS), Vehicular Ad Hoc Network (VANET) has received remarkable interest from academia and industry. The emerging vehicular applications and the exponential growing data have naturally led to the increased needs of communication, computation and storage resources, and also to strict performance requirements on response time and network bandwidth. In order to deal with these challenges, Mobile Edge Computing (MEC) is regarded as a promising solution. MEC pushes powerful computational and storage capacities from the remote cloud to the edge of networks in close proximity of vehicular users, which enables low latency and reduced bandwidth…",
+   "published": "2019-07-25",
+   "authors": [
+    "Lei Liu",
+    "Chen Chen",
+    "Qingqi Pei",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Resource Scheduling in Edge Computing: A Survey",
+   "url": "https://arxiv.org/abs/2108.08059",
+   "summary": "With the proliferation of the Internet of Things (IoT) and the wide penetration of wireless networks, the surging demand for data communications and computing calls for the emerging edge computing paradigm. By moving the services and functions located in the cloud to the proximity of users, edge computing can provide powerful communication, storage, networking, and communication capacity. The resource scheduling in edge computing, which is the key to the success of edge computing systems, has attracted increasing research interests. In this paper, we survey the state-of-the-art research findings to know the research progress in this field. Specifically, we present the architecture of edge…",
+   "published": "2021-08-18",
+   "authors": [
+    "Quyuan Luo",
+    "Shihong Hu",
+    "Changle Li",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Edge computing",
+   "url": "https://en.wikipedia.org/wiki/Edge_computing"
+  },
+  {
+   "title": "Wikimedia Commons: Edge_computing_infrastructure.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Edge_computing_infrastructure.png"
+  },
+  {
+   "title": "Neuro-memristive Circuits for Edge Computing: A review",
+   "url": "https://arxiv.org/abs/1807.00962"
+  },
+  {
+   "title": "Vehicular Edge Computing and Networking: A Survey",
+   "url": "https://arxiv.org/abs/1908.06849"
+  },
+  {
+   "title": "Resource Scheduling in Edge Computing: A Survey",
+   "url": "https://arxiv.org/abs/2108.08059"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Edge computing\" (revision 1390033315), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Edge_computing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

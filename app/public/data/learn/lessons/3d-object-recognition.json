@@ -1,0 +1,93 @@
+{
+ "id": "3d-object-recognition",
+ "title": "3D object recognition",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T06:04:45+00:00",
+ "tldr": "In computer vision, 3D object recognition involves recognizing and determining 3D information, such as the pose, volume, or shape, of user-chosen 3D objects in a photograph or range scan. Typically, an example of the object to be recognized is presented to a vision system in a controlled environment, and then for an arbitrary input such as a video stream, the system locates the previously presented object.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This can be done either off-line, or in real-time. The algorithms for solving this problem are specialized for locating a single pre-identified object, and can be contrasted with algorithms which operate on general classes of objects, such as face recognition systems or 3D generic object recognition. Due to the low cost and ease of acquiring photographs, a significant amount of research has been devoted to 3D object recognition in photographs.\n\n### 3D single-object recognition in photographs\n\nThe method of recognizing a 3D object depends on the properties of an object. For simplicity, many existing algorithms have focused on recognizing rigid objects consisting of a single part, that is, objects whose spatial transformation is a Euclidean motion. Two general approaches have been taken to the problem: pattern recognition approaches use low-level image appearance information to locate an object, while feature-based geometric approaches construct a model for the object to be recognized, and match the model against the photograph.\n\nPattern recognition approaches. These methods use appearance information gathered from pre-captured or pre-computed projections of an object to match the object in the potentially cluttered scene.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "Pattern recognition",
+  "Pose (computer vision)",
+  "Feature (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D object recognition?",
+   "back": "In computer vision, 3D object recognition involves recognizing and determining 3D information, such as the pose, volume, or shape, of user-chosen 3D objects in a photograph or range scan. Typically, an example of the object to be recognized is presented to a vision system in a controlled environment, and then for an arbitrary input such as a video stream, the system locates the previously presented object."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Deep Models for Multi-View 3D Object Recognition: A Review",
+   "url": "https://arxiv.org/abs/2404.15224",
+   "summary": "Human decision-making often relies on visual information from multiple perspectives or views. In contrast, machine learning-based object recognition utilizes information from a single image of the object. However, the information conveyed by a single image may not be sufficient for accurate decision-making, particularly in complex recognition problems. The utilization of multi-view 3D representations for object recognition has thus far demonstrated the most promising results for achieving state-of-the-art performance. This review paper comprehensively covers recent progress in multi-view 3D object recognition methods for 3D classification and retrieval tasks. Specifically, we focus on deep…",
+   "published": "2024-04-23",
+   "authors": [
+    "Mona Alzahrani",
+    "Muhammad Usman",
+    "Salma Kammoun",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "TANDEM3D: Active Tactile Exploration for 3D Object Recognition",
+   "url": "https://arxiv.org/abs/2209.08772",
+   "summary": "Tactile recognition of 3D objects remains a challenging task. Compared to 2D shapes, the complex geometry of 3D surfaces requires richer tactile signals, more dexterous actions, and more advanced encoding techniques. In this work, we propose TANDEM3D, a method that applies a co-training framework for exploration and decision making to 3D object recognition with tactile signals. Starting with our previous work, which introduced a co-training paradigm for 2D recognition problems, we introduce a number of advances that enable us to scale up to 3D. TANDEM3D is based on a novel encoder that builds 3D object representation from contact positions and normals using PointNet++. Furthermore, by…",
+   "published": "2022-09-19",
+   "authors": [
+    "Jingxi Xu",
+    "Han Lin",
+    "Shuran Song",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Interactive Open-Ended Learning for 3D Object Recognition",
+   "url": "https://arxiv.org/abs/1912.09539",
+   "summary": "The thesis contributes in several important ways to the research area of 3D object category learning and recognition. To cope with the mentioned limitations, we look at human cognition, in particular at the fact that human beings learn to recognize object categories ceaselessly over time. This ability to refine knowledge from the set of accumulated experiences facilitates the adaptation to new environments. Inspired by this capability, we seek to create a cognitive object perception and perceptual learning architecture that can learn 3D object categories in an open-ended fashion. In this context, ``open-ended'' implies that the set of categories to be learned is not known in advance, and…",
+   "published": "2019-12-19",
+   "authors": [
+    "S. Hamidreza Kasaei"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D object recognition",
+   "url": "https://en.wikipedia.org/wiki/3D_object_recognition"
+  },
+  {
+   "title": "Deep Models for Multi-View 3D Object Recognition: A Review",
+   "url": "https://arxiv.org/abs/2404.15224"
+  },
+  {
+   "title": "TANDEM3D: Active Tactile Exploration for 3D Object Recognition",
+   "url": "https://arxiv.org/abs/2209.08772"
+  },
+  {
+   "title": "Interactive Open-Ended Learning for 3D Object Recognition",
+   "url": "https://arxiv.org/abs/1912.09539"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D object recognition\" (revision 1085905153), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_object_recognition",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

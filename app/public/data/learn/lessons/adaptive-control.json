@@ -1,0 +1,92 @@
+{
+ "id": "adaptive-control",
+ "title": "Adaptive control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T05:47:20+00:00",
+ "tldr": "Adaptive control is the control method used by a controller which must adapt to a controlled system with parameters which vary, or are initially uncertain. For example, as an aircraft flies, its mass will slowly decrease as a result of fuel consumption; a control law is needed that adapts itself to such changing conditions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Adaptive control is different from robust control in that it does not need *a priori* information about the bounds on these uncertain or time-varying parameters; robust control guarantees that if the changes are within given bounds the control law need not be changed, while adaptive control is concerned with control law changing itself.\n\n### Parameter estimation\n\nThe foundation of adaptive control is parameter estimation, which is a branch of system identification. Common methods of estimation include recursive least squares and gradient descent. Both of these methods provide update laws that are used to modify estimates in real-time (i.e., as the system operates). Lyapunov stability is used to derive these update laws and show convergence criteria (typically persistent excitation; relaxation of this condition are studied in Concurrent Learning adaptive control). Projection and normalization are commonly used to improve the robustness of estimation algorithms.\n\n### Classification of adaptive control techniques\n\nIn general, one should distinguish between:\n\n- Feedforward adaptive control\n- Feedback adaptive control\n\nas well as between\n\n- Direct methods\n- Indirect methods\n- Hybrid methods\n\nDirect methods are ones wherein the estimated parameters are those directly used in the adaptive controller. In contrast, indirect methods are those in which the estimated parameters are used to calculate required controller parameters. Hybrid methods rely on both estimation of parameters and direct modification of the control law.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "When designing adaptive control systems, special consideration is necessary of convergence and robustness issues. Lyapunov stability is typically used to derive control adaptation laws and show .",
+ "connections": [
+  "Closed-loop controller",
+  "PID controller",
+  "Robust control",
+  "Gradient descent",
+  "Negative feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Adaptive control?",
+   "back": "Adaptive control is the control method used by a controller which must adapt to a controlled system with parameters which vary, or are initially uncertain. For example, as an aircraft flies, its mass will slowly decrease as a result of fuel consumption; a control law is needed that adapts itself to such changing conditions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Stochastic Deep Model Reference Adaptive Control",
+   "url": "https://arxiv.org/abs/2108.03120",
+   "summary": "In this paper, we present a Stochastic Deep Neural Network-based Model Reference Adaptive Control. Building on our work \"Deep Model Reference Adaptive Control\", we extend the controller capability by using Bayesian deep neural networks (DNN) to represent uncertainties and model non-linearities. Stochastic Deep Model Reference Adaptive Control uses a Lyapunov-based method to adapt the output-layer weights of the DNN model in real-time, while a data-driven supervised learning algorithm is used to update the inner-layers parameters. This asynchronous network update ensures boundedness and guaranteed tracking performance with a learning-based real-time feedback controller. A Bayesian approach…",
+   "published": "2021-08-04",
+   "authors": [
+    "Girish Joshi",
+    "Girish Chowdhary"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Deep Model Reference Adaptive Control",
+   "url": "https://arxiv.org/abs/1909.08602",
+   "summary": "We present a new neuroadaptive architecture: Deep Neural Network based Model Reference Adaptive Control (DMRAC). Our architecture utilizes the power of deep neural network representations for modeling significant nonlinearities while marrying it with the boundedness guarantees that characterize MRAC based controllers. We demonstrate through simulations and analysis that DMRAC can subsume previously studied learning based MRAC methods, such as concurrent learning and GP-MRAC. This makes DMRAC a highly powerful architecture for high-performance control of nonlinear systems with long-term learning properties.",
+   "published": "2019-09-18",
+   "authors": [
+    "Girish Joshi",
+    "Girish Chowdhary"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Input Perturbations for Adaptive Control and Learning",
+   "url": "https://arxiv.org/abs/1811.04258",
+   "summary": "This paper studies adaptive algorithms for simultaneous regulation (i.e., control) and estimation (i.e., learning) of Multiple Input Multiple Output (MIMO) linear dynamical systems. It proposes practical, easy to implement control policies based on perturbations of input signals. Such policies are shown to achieve a worst-case regret that scales as the square-root of the time horizon, and holds uniformly over time. Further, it discusses specific settings where such greedy policies attain the information theoretic lower bound of logarithmic regret. To establish the results, recent advances on self-normalized martingales together with a novel method of policy decomposition are leveraged.",
+   "published": "2018-11-10",
+   "authors": [
+    "Mohamad Kazem Shirani Faradonbeh",
+    "Ambuj Tewari",
+    "George Michailidis"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Adaptive control",
+   "url": "https://en.wikipedia.org/wiki/Adaptive_control"
+  },
+  {
+   "title": "Stochastic Deep Model Reference Adaptive Control",
+   "url": "https://arxiv.org/abs/2108.03120"
+  },
+  {
+   "title": "Deep Model Reference Adaptive Control",
+   "url": "https://arxiv.org/abs/1909.08602"
+  },
+  {
+   "title": "Input Perturbations for Adaptive Control and Learning",
+   "url": "https://arxiv.org/abs/1811.04258"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Adaptive control\" (revision 1358727835), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Adaptive_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "id": "willow-processor",
+ "title": "Willow processor",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T05:53:38+00:00",
+ "tldr": "The Willow processor is a 105-qubit superconducting quantum processor developed by Google's Quantum AI division, manufactured in Santa Barbara, California, and announced in 2024.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Overview\n\nWillow is announced on December 9, 2024 via an article published in *Nature,* succeeding the Sycamore, the company's previous quantum processor. Google claimed improved quantum error correction. The processor completed a random circuit sampling (RCS) benchmark task in 5 minutes, and claimed the task will take 10 septillion (1025) years to complete on the fastest traditional supercomputer at the time.\n\nWillow is constructed with a square grid of superconducting transmon physical qubits. Improvements over past work were attributed to improved fabrication techniques, participation ratio engineering, and circuit parameter optimization.\n\nWillow prompted optimism in accelerating applications in pharmaceuticals, material science, logistics, drug discovery, and energy grid allocation.\n\n### Criticism\n\nPer Google company's claim, Willow is the first chip to achieve below threshold quantum error correction.\n\nHowever, a number of critics have pointed out several limitations:\n\n- The logical error rates reported (around 0.14% per cycle) remain orders of magnitude above the 10−6 levels believed necessary for running meaningful, large-scale quantum algorithms.\n- To date, demonstrations have been limited to quantum memory and the preservation of logical qubits—without yet showing below‑threshold performance of logical gate operations required for universal fault‑tolerant computation.\n- Media coverage has been accused of overstating Willow's practical significance; although error suppression scales exponentially with qubit count, no large‑scale quantum algorithms or commercial applications have yet been demonstrated on Willow.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Qubit",
+  "Quantum error correction",
+  "Transmon"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Willow processor?",
+   "back": "The Willow processor is a 105-qubit superconducting quantum processor developed by Google's Quantum AI division, manufactured in Santa Barbara, California, and announced in 2024."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Machine learning quantum data to accelerate quantum Monte Carlo",
+   "url": "https://arxiv.org/abs/2611.08151",
+   "summary": "Simulating strongly correlated electrons in molecules and materials remains a central goal for quantum computing. A promising strategy uses quantum processors to prepare trial wavefunctions that guide classical quantum Monte Carlo (QMC). However, the enormous computational cost of repeatedly processing quantum measurements has severely limited the practical scalability of this approach. Here, we overcome this bottleneck by compressing quantum measurement data into machine-learning models that efficiently provide the wavefunction overlaps needed by QMC. This accelerates quantum-classical QMC by orders of magnitude, enabling chemically accurate simulations on up to 40 qubits, more than…",
+   "published": "2026-11-05",
+   "authors": [
+    "Tong Jiang",
+    "Andrew Zhao",
+    "Shashwat Kumar",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Sim-to-Real Study of Surface-Code Decoder Benchmarking",
+   "url": "https://arxiv.org/abs/2609.04557",
+   "summary": "Quantum error-correction decoders are typically benchmarked against synthetic circuit-level noise, under the assumption that a decoder's ranking under such noise transfers to hardware and improves as the noise model becomes more realistic. The Willow processor, the first to operate below the surface-code threshold, allows us to test this assumption. We rank a panel of six decoders using a four-rung ladder of noise models with increasing fidelity, evaluated against real data across three code distances, two bases, and fifteen round counts. Rank agreement with hardware appears once the noise model gives each operation type its own error rate. Calibrating the model to the device improves…",
+   "published": "2026-09-03",
+   "authors": [
+    "Shay J. Manor",
+    "Leila S. Erhili",
+    "Yassine Jebbouri"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Rotation Gap Is Not An Error: Ternary Structure in IBM Quantum Hardware",
+   "url": "https://arxiv.org/abs/2604.11963",
+   "summary": "Quantum error correction assumes that all syndrome activations represent errors requiring correction. We present evidence from 756 QEC runs across three IBM Eagle r3 processors that this assumption is wrong. The hardware exhibits sub-Poissonian syndrome statistics (Fano factor F = 0.856, t = -131 against Poisson, zero dependence on code distance), indicating that a fraction of syndrome events are not random noise but structured cooperative transitions. We introduce a regime classifier decoder that distinguishes binary errors (which should be corrected) from ternary transitions (which should not). On a mixed binary/ternary error model calibrated to IBM hardware statistics, the classifier…",
+   "published": "2026-04-13",
+   "authors": [
+    "Selina Stenberg"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Willow processor",
+   "url": "https://en.wikipedia.org/wiki/Willow_processor"
+  },
+  {
+   "title": "Machine learning quantum data to accelerate quantum Monte Carlo",
+   "url": "https://arxiv.org/abs/2611.08151"
+  },
+  {
+   "title": "A Sim-to-Real Study of Surface-Code Decoder Benchmarking",
+   "url": "https://arxiv.org/abs/2609.04557"
+  },
+  {
+   "title": "The Rotation Gap Is Not An Error: Ternary Structure in IBM Quantum Hardware",
+   "url": "https://arxiv.org/abs/2604.11963"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Willow processor\" (revision 1392456797), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Willow_processor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

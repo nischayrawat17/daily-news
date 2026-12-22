@@ -1,0 +1,108 @@
+{
+ "id": "3d-modeling",
+ "title": "3D modeling",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T05:59:55+00:00",
+ "tldr": "In 3D computer graphics, 3D modeling is the process of developing a mathematical coordinate-based representation of a surface of an object (inanimate or living) in three dimensions via specialized software by manipulating edges, vertices, and polygons in a simulated 3D space. Three-dimensional (3D) models represent a physical body using a collection of points in 3D space, connected by various geometric entities such as triangles, lines, curved surfaces, etc. Being a collection of data (points and other information), 3D models can be created manually, algorithmically (procedural modeling), or by scanning.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Their surfaces may be further defined with texture mapping.\n\n### Outline\n\nThe product is called a 3D model, while someone who works with 3D models may be referred to as a 3D artist or a 3D modeler.\n\nA 3D model can also be displayed as a two-dimensional image through a process called 3D rendering or used in a computer simulation of physical phenomena.\n\n3D models may be created automatically or manually. The manual modeling process of preparing geometric data for 3D computer graphics is similar to plastic arts such as sculpting. The 3D model can be physically created using 3D printing devices that form 2D layers of the model with three-dimensional material, one layer at a time. Without a 3D model, a 3D print is not possible.\n\n3D modeling software is a class of 3D computer graphics software used to produce 3D models. Individual programs of this class are called modeling applications.\n\n### Process\n\nThere are four popular ways to represent a model:\n\n- Parametric modeling – A feature-based parametric modeling structure, which relies on parent-child relationships between features, allowing for a number of methods for building specific models in the context of mechanical CAD systems.\n\n- Polygonal modeling – Points in 3D space, called *vertices*, are connected by line segments to form a polygon mesh. The vast majority of 3D models today are built as textured polygonal models because they are flexible and because computers can render them so quickly. However, polygons are planar and can only approximate curved surfaces using many polygons.\n- Curve modeling – Surfaces are defined by curves, which are influenced by weighted control points. The curve follows (but does not necessarily interpolate) the points.\n\n### 3D modeling software\n\nThere are a variety of 3D modeling programs that can be used in the industries of engineering, interior design, film and others. Each 3D modeling software has specific capabilities and can be utilized to fulfill demands for the industry.\n\nG-code. Many programs include export options to form a g-code, applicable to additive or subtractive manufacturing machinery. G-code (computer numerical control) works with automated technology to form a real-world rendition of 3D models. This code is a specific set of instructions to carry out steps of a product's manufacturing.\n\nHuman models. The first widely available commercial application of human virtual models appeared in 1998 on the Lands' End web site. The human virtual models were created by the company My Virtual Mode Inc.",
+ "history": "3D models are now widely used anywhere in 3D graphics and CAD but their history predates the widespread use of 3D graphics on personal computers.\n\nIn the past, many computer games used pre-rendered images of 3D models as sprites before computers could render them in real-time. The designer can then see the model in various directions and views. This can help the designer see if the object is created as intended to compared to their original vision. Seeing the design this way can help the designer or company figure out changes or improvements needed to the product. Simple wireframes were the first versions of early 3D models, which were mainly used to view construction plans and mechanical parts. Better graphics hardware and software allowed for the creation of solid and surface models in the 1970s and 1980s, giving designers a more realistic and clear representation of physical objects.",
+ "researcher_talk": null,
+ "real_world": "3D modeling is used in many industries.\n\n- The medical industry uses detailed models of organs created from multiple two-dimensional image slices from an MRI or CT scan. Other scientific fields can use 3D models to visualize and communicate information such as models of chemical compounds. It is also utilized to create patient specific models. These models are used for pre-operative planning, implant design and surgical guides. It is often used in tandem with 3d printing to produce anatomical models and cutting templates.\n- The movie industry uses 3D models for computer-generated characters and objects in animated and real-life motion pictures. Similarly, the video game industry uses 3D models as assets for computer and video games.",
+ "connections": [
+  "3D computer graphics",
+  "3D scanning",
+  "3D display"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D modeling?",
+   "back": "In 3D computer graphics, 3D modeling is the process of developing a mathematical coordinate-based representation of a surface of an object (inanimate or living) in three dimensions via specialized software by manipulating edges, vertices, and polygons in a simulated 3D space. Three-dimensional (3D) models represent a physical body using a collection of points in 3D space, connected by various geometric entities such as triangles, lines, curved surfaces, etc. Being a collection of data (points and other information), 3D models can be created manually, algorithmically (procedural modeling), or by scanning."
+  }
+ ],
+ "figure": {
+  "file": "Hand-painted_house_3D_model_stages.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hand-painted_house_3D_model_stages.png/960px-Hand-painted_house_3D_model_stages.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Hand-painted_house_3D_model_stages.png",
+  "description": "This image shows a hand-painted low-poly 3D model of a house from my RPG item collection, in wireframe, shaded without texture and textured, along with the 2D diffuse texture. I created the model with Blender, the texture with GIMP and the final image, and I release everything under CC0.",
+  "author": "Drummyfish",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Text-guided Controllable Mesh Refinement for Interactive 3D Modeling",
+   "url": "https://arxiv.org/abs/2406.01592",
+   "summary": "We propose a novel technique for adding geometric details to an input coarse 3D mesh guided by a text prompt. Our method is composed of three stages. First, we generate a single-view RGB image conditioned on the input coarse geometry and the input text prompt. This single-view image generation step allows the user to pre-visualize the result and offers stronger conditioning for subsequent multi-view generation. Second, we use our novel multi-view normal generation architecture to jointly generate six different views of the normal images. The joint view generation reduces inconsistencies and leads to sharper details. Third, we optimize our mesh with respect to all views and generate a fine,…",
+   "published": "2024-06-03",
+   "authors": [
+    "Yun-Chun Chen",
+    "Selena Ling",
+    "Zhiqin Chen",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Disentangling 3D Modeling from Spatial Reasoning",
+   "url": "https://arxiv.org/abs/2608.05242",
+   "summary": "In this work, we explore an alternative paradigm for spatial reasoning by explicitly disentangling 3D perception from reasoning, rather than jointly acquiring implicit 3D perception and reasoning through large-scale training. Our key observation is that modern perception models excel at estimating continuous 3D geometry, whereas large language models (LLMs) are particularly effective at compositional and symbolic reasoning. Motivated by these complementary strengths, we propose the Disentangled Spatial Reasoner (DiSR), a simple yet effective framework that reconstructs the physical world into structured 3D evidence using off-the-shelf expert perception models and fine-tunes an LLM with LoRA…",
+   "published": "2026-08-05",
+   "authors": [
+    "Haoze Sun",
+    "Jiequan Cui",
+    "Qingshan Xu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code",
+   "url": "https://arxiv.org/abs/2606.01057",
+   "summary": "Procedural 3D modeling through code is emerging as a versatile paradigm, offering deterministic, engine-ready, and precisely editable assets that neural 3D generators inherently lack. Authoring such procedural content, however, demands deep expertise in 3D software APIs, parametric design, and code-level geometric reasoning. In this paper, we propose 3DCodeBench, a systematic benchmark for evaluating vision-language model (VLM) agents for procedural 3D generation in 3D modeling software. Specifically, 3DCodeBench evaluates how effectively 12 advanced VLMs can serve as procedural 3D modelers by translating text and image references into procedural code for 3D modeling software. Recognizing…",
+   "published": "2026-05-31",
+   "authors": [
+    "Yipeng Gao",
+    "Lei Shu",
+    "Genzhi Ye",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D modeling",
+   "url": "https://en.wikipedia.org/wiki/3D_modeling"
+  },
+  {
+   "title": "Wikimedia Commons: Hand-painted_house_3D_model_stages.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Hand-painted_house_3D_model_stages.png"
+  },
+  {
+   "title": "Text-guided Controllable Mesh Refinement for Interactive 3D Modeling",
+   "url": "https://arxiv.org/abs/2406.01592"
+  },
+  {
+   "title": "Disentangling 3D Modeling from Spatial Reasoning",
+   "url": "https://arxiv.org/abs/2608.05242"
+  },
+  {
+   "title": "3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code",
+   "url": "https://arxiv.org/abs/2606.01057"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D modeling\" (revision 1389167078), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_modeling",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
