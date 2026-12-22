@@ -1,0 +1,102 @@
+{
+ "id": "3d-ultrasound",
+ "title": "3D ultrasound",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T13:38:24+00:00",
+ "tldr": "3D ultrasound is a medical ultrasound technique, often used in fetal, cardiac, trans-rectal and intra-vascular applications. 3D ultrasound refers specifically to the volume rendering of ultrasound data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "When involving a series of 3D volumes collected over time, it can also be referred to as 4D ultrasound (three spatial dimensions plus one time dimension) or real-time 3D ultrasound.\n\n### Methods\n\nWhen generating a 3D volume, the ultrasound data can be collected in four common ways by a sonographer:\n\n- Freehand, which involves tilting the probe and capturing a series of ultrasound images and recording the transducer orientation for each slice.\n- Mechanically, where the internal linear probe tilt is handled by a motor inside the probe.\n- Using an endoprobe, which generates the volume by inserting a probe and then removing the transducer in a controlled manner.\n- A matrix array transducer, which uses beam steering to sample points throughout a pyramid shaped volume.\n\n### Risks\n\nThe general risks of ultrasound also apply to 3D ultrasound. Essentially, ultrasound is considered safe. While other imaging modalities use radioactive dye or ionizing radiation, for example, ultrasound transducers send pulses of high frequency sound into the body and then listen for the echo.\n\nIn summary, the primary risks associated with ultrasound would be the potential heating of tissue or cavitation. The mechanisms by which tissue heating and cavitation are measured are through the standards called thermal index (TI) and mechanical index (MI). Even though the FDA outlines very safe values for maximum TI and MI, it is still recommended to avoid unnecessary ultrasound imaging.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Obstetrics. 3D ultrasound is useful, among other things, for facilitating the characterization of some congenital defects, such as skeletal anomalies and heart issues. With real-time 3D ultrasound, the fetal heart rate can be examined in real-time.\n\nCardiology. Applications of three-dimensional ultrasound in cardiac treatment have achieved outstanding progress in scanning and treating heart issues. When 3D ultrasound is used to visualize the cardiac state of an individual, it is called 3D echocardiography. With the integration of other technologies, it is possible to obtain quantitative measurements such as chamber volume during the cardiac cycle. It also provides other useful information, for example, tracking the blood flow, or the speed of contractions and expansions.",
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D ultrasound?",
+   "back": "3D ultrasound is a medical ultrasound technique, often used in fetal, cardiac, trans-rectal and intra-vascular applications. 3D ultrasound refers specifically to the volume rendering of ultrasound data."
+  }
+ ],
+ "figure": {
+  "file": "3dultrasound_20_weeks.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/3dultrasound_20_weeks.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:3dultrasound_20_weeks.jpg",
+  "description": "A 3D ultrasound taken of a fetus at 20 weeks.",
+  "author": "Staecker",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "3D Ultrasound image segmentation: A Survey",
+   "url": "https://arxiv.org/abs/1611.09811",
+   "summary": "Three-dimensional Ultrasound image segmentation methods are surveyed in this paper. The focus of this report is to investigate applications of these techniques and a review of the original ideas and concepts. Although many two-dimensional image segmentation in the literature have been considered as a three-dimensional approach by mistake but we review them as a three-dimensional technique. We select the studies that have addressed the problem of medical three-dimensional Ultrasound image segmentation utilizing their proposed techniques. The evaluation methods and comparison between them are presented and tabulated in terms of evaluation techniques, interactivity, and robustness.",
+   "published": "2016-11-29",
+   "authors": [
+    "Mohammad Hamed Mozaffari",
+    "WonSook Lee"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "FetusMap: Fetal Pose Estimation in 3D Ultrasound",
+   "url": "https://arxiv.org/abs/1910.04935",
+   "summary": "The 3D ultrasound (US) entrance inspires a multitude of automated prenatal examinations. However, studies about the structuralized description of the whole fetus in 3D US are still rare. In this paper, we propose to estimate the 3D pose of fetus in US volumes to facilitate its quantitative analyses in global and local scales. Given the great challenges in 3D US, including the high volume dimension, poor image quality, symmetric ambiguity in anatomical structures and large variations of fetal pose, our contribution is three-fold. (i) This is the first work about 3D pose estimation of fetus in the literature. We aim to extract the skeleton of whole fetus and assign different segments/joints…",
+   "published": "2019-10-11",
+   "authors": [
+    "Xin Yang",
+    "Wenlong Shi",
+    "Haoran Dou",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Automatic 3D Ultrasound Segmentation of Uterus Using Deep Learning",
+   "url": "https://arxiv.org/abs/2109.09283",
+   "summary": "On-line segmentation of the uterus can aid effective image-based guidance for precise delivery of dose to the target tissue (the uterocervix) during cervix cancer radiotherapy. 3D ultrasound (US) can be used to image the uterus, however, finding the position of uterine boundary in US images is a challenging task due to large daily positional and shape changes in the uterus, large variation in bladder filling, and the limitations of 3D US images such as low resolution in the elevational direction and imaging aberrations. Previous studies on uterus segmentation mainly focused on developing semi-automatic algorithms where require manual initialization to be done by an expert clinician. Due to…",
+   "published": "2021-09-20",
+   "authors": [
+    "Bahareh Behboodi",
+    "Hassan Rivaz",
+    "Susan Lalondrelle",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D ultrasound",
+   "url": "https://en.wikipedia.org/wiki/3D_ultrasound"
+  },
+  {
+   "title": "Wikimedia Commons: 3dultrasound_20_weeks.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:3dultrasound_20_weeks.jpg"
+  },
+  {
+   "title": "3D Ultrasound image segmentation: A Survey",
+   "url": "https://arxiv.org/abs/1611.09811"
+  },
+  {
+   "title": "FetusMap: Fetal Pose Estimation in 3D Ultrasound",
+   "url": "https://arxiv.org/abs/1910.04935"
+  },
+  {
+   "title": "Automatic 3D Ultrasound Segmentation of Uterus Using Deep Learning",
+   "url": "https://arxiv.org/abs/2109.09283"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D ultrasound\" (revision 1366699544), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_ultrasound",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

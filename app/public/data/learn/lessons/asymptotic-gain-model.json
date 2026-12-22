@@ -1,0 +1,56 @@
+{
+ "id": "asymptotic-gain-model",
+ "title": "Asymptotic gain model",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T13:37:16+00:00",
+ "tldr": "The asymptotic gain model (also known as the Rosenstark method) is a representation of the gain of negative feedback amplifiers given by the asymptotic gain relation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub><mrow><mo>(</mo><mrow><mfrac><mrow><mi>T</mi></mrow><mrow><mrow><mi>T</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></mfrac></mrow><mo>)</mo></mrow><mo stretchy=\"false\">+</mo><msub><mi>G</mi><mrow><mn>0</mn></mrow></msub><mrow><mo>(</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mi>T</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></mfrac></mrow><mo>)</mo></mrow><mtext> </mtext><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math> is the return ratio with the input source disabled (equal to the negative of the loop gain in the case of a single-loop system composed of unilateral blocks), *G∞* is the asymptotic gain and *G0* is the direct transmission term. This form for the gain can provide intuitive insight into the circuit and often is easier to derive than a direct attack on the gain.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Figure 1 shows a block diagram that leads to the asymptotic gain expression. The asymptotic gain relation also can be expressed as a signal flow graph. See Figure 2. The asymptotic gain model is a special case of the extra element theorem. As follows directly from limiting cases of the gain expression, the asymptotic gain *G∞* is simply the gain of the system when the return ratio approaches infinity:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>G</mi><mtext> </mtext><msub><mo maxsize=\"1.624em\" minsize=\"1.624em\" stretchy=\"true\" symmetric=\"true\">|</mo><mrow><mrow><mi>T</mi><mo stretchy=\"false\">→</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow></msub><mtext> </mtext><mo>,</mo></mstyle></mrow></math>\n\nwhile the direct transmission term *G0* is the gain of the system when the return ratio is zero:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>G</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">=</mo><mi>G</mi><mtext> </mtext><msub><mo maxsize=\"1.624em\" minsize=\"1.624em\" stretchy=\"true\" symmetric=\"true\">|</mo><mrow><mrow><mi>T</mi><mo stretchy=\"false\">→</mo><mn>0</mn></mrow></mrow></msub><mtext> </mtext><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\n### Advantages\n\n- This model is useful because it completely characterizes feedback amplifiers, including loading effects and the bilateral properties of amplifiers and feedback networks.\n- Often feedback amplifiers are designed such that the return ratio *T* is much greater than unity. In this case, and assuming the direct transmission term *G0* is small (as it often is), the gain *G* of the system is approximately equal to the asymptotic gain *G∞*.\n- The asymptotic gain is (usually) only a function of passive elements in a circuit, and can often be found by inspection.\n- The feedback topology (series-series, series-shunt, etc.) need not be identified beforehand as the analysis is the same in all cases.\n\n### Implementation\n\nDirect application of the model involves these steps:\n\n- Select a dependent source in the circuit.\n- Find the return ratio for that source.\n- Find the gain *G∞* directly from the circuit by replacing the circuit with one corresponding to *T* = ∞.\n- Find the gain * G0* directly from the circuit by replacing the circuit with one corresponding to *T* = 0.\n- Substitute the values for *T, G∞* and * G0* into the asymptotic gain formula.\n\nThese steps can be implemented directly in SPICE using the small-signal circuit of hand analysis. In this approach the dependent sources of the devices are readily accessed. In contrast, for experimental measurements using real devices or SPICE simulations using numerically generated device models with inaccessible dependent sources, evaluating the return ratio requires special methods.\n\n### Connection with classical feedback theory\n\nClassical feedback theory neglects feedforward (*G*0). If feedforward is dropped, the gain from the asymptotic gain model becomes\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub><mrow><mfrac><mrow><mi>T</mi></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>T</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub><mi>T</mi></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub></mrow></mfrac></mrow><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub><mi>T</mi></mrow></mrow></mfrac></mrow><mtext> </mtext><mo>,</mo></mstyle></mrow></math>\n\nwhile in classical feedback theory, in terms of the open loop gain *A*, the gain with feedback (closed loop gain) is:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>A</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">B</mi></mrow></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mi>A</mi></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><msub><mi>β</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">B</mi></mrow></mrow></mrow></msub><mi>A</mi></mrow></mrow></mfrac></mrow><mtext> </mtext><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nComparison of the two expressions indicates the feedback factor *β*FB is:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>β</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">B</mi></mrow></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub></mrow></mfrac></mrow><mtext> </mtext><mo>,</mo></mstyle></mrow></math>\n\nwhile the open-loop gain is:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mo stretchy=\"false\">=</mo><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub><mtext> </mtext><mi>T</mi><mtext> </mtext><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nIf the accuracy is adequate (usually it is), these formulas suggest an alternative evaluation of *T*: evaluate the open-loop gain and *G∞* and use these expressions to find *T*. Often these two evaluations are easier than evaluation of *T* directly.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The steps in deriving the gain using the asymptotic gain formula are outlined below for two negative feedback amplifiers. The single transistor example shows how the method works in principle for a transconductance amplifier, while the second two-transistor example shows the approach to more complex cases using a current amplifier.\n\nSingle-stage transistor amplifier. Consider the simple FET feedback amplifier in Figure 3. The aim is to find the low-frequency, open-circuit, transresistance gain of this circuit *G* = *v*out / *i*in using the asymptotic gain model.\n\nThe small-signal equivalent circuit is shown in Figure 4, where the transistor is replaced by its hybrid-pi model.\n\nReturn ratio. It is most straightforward to begin by finding the return ratio *T*, because *G0* and *G∞* are defined as limiting forms of the gain as *T* tends to either zero or infinity.",
+ "connections": [
+  "Return ratio",
+  "Mason's gain formula",
+  "Blackman's theorem"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Asymptotic gain model?",
+   "back": "The asymptotic gain model (also known as the Rosenstark method) is a representation of the gain of negative feedback amplifiers given by the asymptotic gain relation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><msub><mi>G</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msub><mrow><mo>(</mo><mrow><mfrac><mrow><mi>T</mi></mrow><mrow><mrow><mi>T</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></mfrac></mrow><mo>)</mo></mrow><mo stretchy=\"false\">+</mo><msub><mi>G</mi><mrow><mn>0</mn></mrow></msub><mrow><mo>(</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mi>T</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></mfrac></mrow><mo>)</mo></mrow><mtext> </mtext><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math> is the return ratio with the input source disabled (equal to the negative of the loop gain in the case of a single-loop system composed of unilateral blocks), *G∞* is the asymptotic gain and *G0* is the direct transmission term. This form for the gain can provide intuitive insight into the circuit and often is easier to derive than a direct attack on the gain."
+  }
+ ],
+ "figure": {
+  "file": "Asymt_feedback.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Asymt_feedback.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Asymt_feedback.png",
+  "description": "Asymptotic gain feedback model",
+  "author": "Rogerbrent (talk) (Uploads)",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Asymptotic gain model",
+   "url": "https://en.wikipedia.org/wiki/Asymptotic_gain_model"
+  },
+  {
+   "title": "Wikimedia Commons: Asymt_feedback.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Asymt_feedback.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Asymptotic gain model\" (revision 1310458474), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Asymptotic_gain_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

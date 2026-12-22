@@ -1,0 +1,92 @@
+{
+ "id": "compiler",
+ "title": "Compiler",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T13:38:08+00:00",
+ "tldr": "In computing, a compiler is software that translates computer code written in one programming language (the *source* language) into another language (the *target* language). The name \"compiler\" is primarily used for programs that translate source code from a high-level programming language to a low-level programming language (e.g., assembly language, object code, or machine code) to create an executable program.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "There are many different types of compilers which produce output in different useful forms. A *cross-compiler* produces code for a different central processing unit (CPU) or operating system than the one on which the cross-compiler itself runs. A *bootstrap compiler* is often a temporary compiler, used for compiling a more permanent or better optimized compiler for a language.\n\n### Comparison with interpreter\n\nWith respect to making source code runnable, an interpreter provides a similar function as a compiler, but via a different mechanism. An interpreter executes code without converting it to machine code. Therefore, some interpreters execute source code while others execute an intermediate form such as bytecode.\n\nA program compiled to native code tends to run faster than when interpreted, while environments with a bytecode-intermediate-form tends toward intermediate-speed. Alternatively, just-in-time compilation allows for native execution speed with a one-time startup processing time cost.\n\nLow-level programming languages, such as assembly and C, are typically compiled, especially when speed is a significant concern, rather than having cross-platform support.\n\n### Compiler construction\n\nA compiler is software that translates a program from high-level source code to a lower-level representation. Compiler design can define an end-to-end solution or tackle a defined subset that interfaces with other compiling tools e.g., preprocessors, assemblers, linkers. Design requirements include rigorously defined interfaces both internally between compiler components and externally between supporting toolsets.\n\nIn the early days, the approach taken to compiler design was directly affected by the complexity of the computer language to be processed, the experience of the person(s) designing it, and the resources available. Resource limitations led to the need to pass through the source code more than once.\n\nA compiler for a relatively simple language written by one person might be a single, monolithic piece of software.\n\n### Compiled vis-à-vis interpreted languages\n\nHigher-level programming languages usually appear with a type of translation in mind: either designed as compiled language or interpreted language. However, in practice there is rarely anything about a language that *requires* it to be exclusively compiled or exclusively interpreted, although it is possible to design languages that rely on re-interpretation at run time. The categorization usually reflects the most popular or widespread implementations of a language. For instance, BASIC is sometimes called an interpreted language, and C a compiled one, despite the existence of BASIC compilers and C interpreters.\n\nInterpretation does not replace compilation completely. It only hides it from the user and makes it gradual.",
+ "history": "Theoretical computing concepts developed by scientists, mathematicians, and engineers formed the basis of digital modern computing development during World War II. Primitive binary languages evolved because digital devices only understand ones and zeros and the circuit patterns in the underlying machine architecture. In the late 1940s, assembly languages were created to offer a more workable abstraction of the computer architectures. Limited memory capacity of early computers led to substantial technical challenges when the first compilers were designed. Therefore, the compiling process needed to be divided into several small programs. The front end programs produce the analysis products used by the back end programs to generate target code. As computer technology provided more resources, compiler designs could align better with the compiling process.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Cloud computing",
+  "Edge computing",
+  "Neuromorphic computing",
+  "Quantum computing",
+  "Computer programming"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Compiler?",
+   "back": "In computing, a compiler is software that translates computer code written in one programming language (the *source* language) into another language (the *target* language). The name \"compiler\" is primarily used for programs that translate source code from a high-level programming language to a low-level programming language (e.g., assembly language, object code, or machine code) to create an executable program."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey of Modern Compiler Fuzzing",
+   "url": "https://arxiv.org/abs/2306.06884",
+   "summary": "Most software that runs on computers undergoes processing by compilers. Since compilers constitute the fundamental infrastructure of software development, their correctness is paramount. Over the years, researchers have invested in analyzing, understanding, and characterizing the bug features over mainstream compilers. These studies have demonstrated that compilers correctness requires greater research attention, and they also pave the way for compiler fuzzing. To improve compilers correctness, researchers have proposed numerous compiler fuzzing techniques. These techniques were initially developed for testing traditional compilers such as GCC/LLVM and have since been generalized to test…",
+   "published": "2023-06-12",
+   "authors": [
+    "Haoyang Ma"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Archer: Towards Agentic Review for Compiler Optimizations",
+   "url": "https://arxiv.org/abs/2607.01808",
+   "summary": "Modern compilers are frequently updated, but expert review capacity is highly limited, leading to delayed integration and, in some cases, subtle semantic bugs entering the compiler codebase. Automating the code review process with modern general code review agents may be feasible, but it faces critical challenges due to compiler complexity. In this paper, we use LLVM as our target compiler and present Archer, the first automated agentic code review tool for compiler optimizations. Archer constrains the agentic review process from both ends by using obligations to guide analysis and a deterministic validation guard to admit only findings backed by executable evidence. We evaluated Archer on…",
+   "published": "2026-07-02",
+   "authors": [
+    "Yunbo Ni",
+    "Shaohua Li"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The New Compiler Stack: A Survey on the Synergy of LLMs and Compilers",
+   "url": "https://arxiv.org/abs/2601.02045",
+   "summary": "This survey has provided a systematic overview of the emerging field of LLM-enabled compilation by addressing several key research questions. We first answered how LLMs are being integrated by proposing a comprehensive, multi-dimensional taxonomy that categorizes works based on their Design Philosophy (Selector, Translator, Generator), LLM Methodology, their operational Level of Code Abstraction, and the specific Task Type they address. In answering what advancements these approaches offer, we identified three primary benefits: the democratization of compiler development, the discovery of novel optimization strategies, and the broadening of the compiler's traditional scope. Finally, in…",
+   "published": "2026-01-05",
+   "authors": [
+    "Shuoming Zhang",
+    "Jiacheng Zhao",
+    "Qiuchu Yu",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Compiler",
+   "url": "https://en.wikipedia.org/wiki/Compiler"
+  },
+  {
+   "title": "A Survey of Modern Compiler Fuzzing",
+   "url": "https://arxiv.org/abs/2306.06884"
+  },
+  {
+   "title": "Archer: Towards Agentic Review for Compiler Optimizations",
+   "url": "https://arxiv.org/abs/2607.01808"
+  },
+  {
+   "title": "The New Compiler Stack: A Survey on the Synergy of LLMs and Compilers",
+   "url": "https://arxiv.org/abs/2601.02045"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Compiler\" (revision 1385866687), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Compiler",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

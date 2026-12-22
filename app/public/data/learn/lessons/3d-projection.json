@@ -1,0 +1,102 @@
+{
+ "id": "3d-projection",
+ "title": "3D projection",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T13:37:22+00:00",
+ "tldr": "A 3D projection (or graphical projection) is a design technique used to display a three-dimensional object (3D object) on a two-dimensional plane. These projections rely on visual perspective and aspect analysis to project a complex object for viewing capability on a simpler plane.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "3D projections use the primary qualities of an object's basic shape to create a map of points, that are then connected to one another to create a visual element. The result is a graphic that contains conceptual properties to interpret the figure or image as not actually flat (2D), but rather, as a solid object (3D) being viewed on a 2D display. 3D objects are largely displayed on two-dimensional mediums (such as paper and computer monitors). As such, graphical projections are a commonly used design element; notably, in engineering drawing, drafting, and computer graphics. Projections can be calculated through employment of mathematical analysis and formulae, or by using various geometric and optical techniques.\n\n### Overview\n\nIn order to display a three-dimensional (3D) object on a two-dimensional (2D) surface, a projection transformation is applied to the 3D object using a projection matrix. This transformation removes information in the third dimension while preserving it in the first two. See *Projective Geometry* for more details.\n\nIf the size and shape of the 3D object should not be distorted by its relative position to the 2D surface, a parallel projection may be used.\n\nExamples of parallel projections:\n\nIf the 3D perspective of an object should be preserved on a 2D surface, the transformation must include scaling and translation based on the object's relative position to the 2D surface. This process is called perspective projection. Examples of perspective projections:\n\n### Parallel projection\n\nIn parallel projection, the lines of sight from the object to the projection plane are parallel to each other. Thus, lines that are parallel in three-dimensional space remain parallel in the two-dimensional projected image. Parallel projection also corresponds to a perspective projection with an infinite focal length (the distance from a camera's lens and focal point), or \"zoom\".\n\nImages drawn in parallel projection rely upon the technique of axonometry (\"to measure along axes\"), as described in Pohlke's theorem. In general, the resulting image is *oblique* (the rays are not perpendicular to the image plane); but in special cases the result is *orthographic* (the rays are perpendicular to the image plane).\n\n### Perspective projection\n\nPerspective projection or perspective transformation is a projection where three-dimensional objects are projected on a *picture plane*. This has the effect that distant objects appear smaller than nearer objects.\n\nIt also means that lines which are parallel in nature (that is, meet at the point at infinity) appear to intersect in the projected image. For example, if railways are pictured with perspective projection, they appear to converge towards a single point, called the vanishing point. Photographic lenses and the human eye work in the same way, therefore the perspective projection looks the most realistic. Perspective projection is usually categorized into *one-point*, *two-point* and *three-point perspective*, depending on the orientation of the projection plane towards the axes of the depicted object.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "3D computer graphics",
+  "Aliasing",
+  "Clipping (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D projection?",
+   "back": "A 3D projection (or graphical projection) is a design technique used to display a three-dimensional object (3D object) on a two-dimensional plane. These projections rely on visual perspective and aspect analysis to project a complex object for viewing capability on a simpler plane."
+  }
+ ],
+ "figure": {
+  "file": "Comparison_of_graphical_projections.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Comparison_of_graphical_projections.svg/960px-Comparison_of_graphical_projections.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Comparison_of_graphical_projections.svg",
+  "description": "Diagram showing relationships between some types of 3D to 2D projections by CMG Lee.",
+  "author": "Cmglee",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Transient Adversarial 3D Projection Attacks on Object Detection in Autonomous Driving",
+   "url": "https://arxiv.org/abs/2409.17403",
+   "summary": "Object detection is a crucial task in autonomous driving. While existing research has proposed various attacks on object detection, such as those using adversarial patches or stickers, the exploration of projection attacks on 3D surfaces remains largely unexplored. Compared to adversarial patches or stickers, which have fixed adversarial patterns, projection attacks allow for transient modifications to these patterns, enabling a more flexible attack. In this paper, we introduce an adversarial 3D projection attack specifically targeting object detection in autonomous driving scenarios. We frame the attack formulation as an optimization problem, utilizing a combination of color mapping and…",
+   "published": "2024-09-25",
+   "authors": [
+    "Ce Zhou",
+    "Qiben Yan",
+    "Sijia Liu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Topo-GS: Continuous Rendering of 3D Projections with Neighborhood-Fitted Gaussians",
+   "url": "https://arxiv.org/abs/2605.17011",
+   "summary": "Dimensionality reduction maps high-dimensional data into 2D or 3D spaces for visual inspection, but drawing each sample as a discrete point leaves gaps along sparsely sampled structures, and a point carries no information about the geometry of its neighborhood. We present Topo-GS, a representation layer that replaces each point of an existing 3D projection with a 3D Gaussian Splatting (3DGS) primitive fitted to the sample's neighborhood in the $n$-dimensional space, with no photometric loss and no differentiable rasterizer in the optimization. Orthogonal Procrustes targets enforce an As-Rigid-As-Possible-style prior on the centers, a covariance term scales and orients each primitive, and an…",
+   "published": "2026-05-16",
+   "authors": [
+    "João Paulo Gois",
+    "Luis Gustavo Nonato"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "HyperShadow: A Benchmark for Detecting 3D Projections of Higher-Dimensional Spatial Objects",
+   "url": "https://arxiv.org/abs/2607.14419",
+   "summary": "Machine-learning datasets labelled \"4D\" universally denote three spatial dimensions plus time. We introduce HyperShadow, the first public benchmark in which the fourth, fifth, and sixth dimensions are spatial: the task is to decide whether a 3D point cloud is a native three-dimensional shape or the projection, the \"shadow\", of a rigid object living in R^N (N = 4-6). We show this task is fundamentally distinct from intrinsic-dimension estimation: a shadow is still at-most-3-dimensional data, and standard estimators (TwoNN, Levina-Bickel MLE) reach only 71-73% accuracy. Detection instead requires projection signatures, density folds, filled volumes with characteristic radial profiles, and…",
+   "published": "2026-07-15",
+   "authors": [
+    "Akshay Sasi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D projection",
+   "url": "https://en.wikipedia.org/wiki/3D_projection"
+  },
+  {
+   "title": "Wikimedia Commons: Comparison_of_graphical_projections.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Comparison_of_graphical_projections.svg"
+  },
+  {
+   "title": "Transient Adversarial 3D Projection Attacks on Object Detection in Autonomous Driving",
+   "url": "https://arxiv.org/abs/2409.17403"
+  },
+  {
+   "title": "Topo-GS: Continuous Rendering of 3D Projections with Neighborhood-Fitted Gaussians",
+   "url": "https://arxiv.org/abs/2605.17011"
+  },
+  {
+   "title": "HyperShadow: A Benchmark for Detecting 3D Projections of Higher-Dimensional Spatial Objects",
+   "url": "https://arxiv.org/abs/2607.14419"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D projection\" (revision 1390385272), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_projection",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

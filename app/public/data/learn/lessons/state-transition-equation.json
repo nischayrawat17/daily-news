@@ -1,0 +1,72 @@
+{
+ "id": "state-transition-equation",
+ "title": "State-transition equation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T13:38:16+00:00",
+ "tldr": "The state-transition equation is defined as the solution of the linear homogeneous state equation. The linear time-invariant state equation given by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mi>d</mi><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>d</mi><mi>t</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mrow><mi>𝐀</mi><mi>𝐱</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐁</mi><mi>𝐮</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐄</mi><mi>𝐰</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> with state vector x, control vector u, vector w of additive disturbances, and fixed matrices A, B, E can be solved by using either the classical method of solving linear differential equations or the Laplace transform method.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The Laplace transform solution is presented in the following equations. The Laplace transform of the above equation yields <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mrow><mi>𝐀</mi><mi>𝐗</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐁</mi><mi>𝐔</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐄</mi><mi>𝐖</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> where x(0) denotes initial-state vector evaluated at *t* = 0. Solving for X(s) gives <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">[</mo><mrow><mrow><mi>𝐁</mi><mi>𝐔</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐄</mi><mi>𝐖</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math> So, the state-transition equation can be obtained by taking inverse Laplace transform as <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msup><mrow><mi>ℒ</mi></mrow><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo maxsize=\"1.624em\" minsize=\"1.624em\">{</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo maxsize=\"1.624em\" minsize=\"1.624em\">}</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msup><mrow><mi>ℒ</mi></mrow><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo maxsize=\"1.624em\" minsize=\"1.624em\">{</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">[</mo><mrow><mrow><mi>𝐁</mi><mi>𝐔</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐄</mi><mi>𝐖</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo maxsize=\"1.624em\" minsize=\"1.624em\">}</mo></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝚽</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msubsup><mo stretchy=\"false\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi>t</mi></mrow></msubsup><mrow><mi>𝚽</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mi>τ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">[</mo><mrow><mrow><mi>𝐁</mi><mi>𝐮</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>τ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐄</mi><mi>𝐰</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>τ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mi>d</mi><mi>t</mi></mtd></mtr></mtable></mstyle></mrow></math> where Φ(*t*) is the state transition matrix. The state-transition equation as derived above is useful only when the initial time is defined to be at *t* = 0.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control system",
+  "Control theory",
+  "Feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is State-transition equation?",
+   "back": "The state-transition equation is defined as the solution of the linear homogeneous state equation. The linear time-invariant state equation given by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mi>d</mi><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>d</mi><mi>t</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mrow><mi>𝐀</mi><mi>𝐱</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐁</mi><mi>𝐮</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐄</mi><mi>𝐰</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> with state vector x, control vector u, vector w of additive disturbances, and fixed matrices A, B, E can be solved by using either the classical method of solving linear differential equations or the Laplace transform method."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Accurate Kernel Learning for Linear Gaussian Markov Processes using a Scalable Likelihood Computation",
+   "url": "https://arxiv.org/abs/1805.07346",
+   "summary": "We report an exact likelihood computation for Linear Gaussian Markov processes that is more scalable than existing algorithms for complex models and sparsely sampled signals. Better scaling is achieved through elimination of repeated computations in the Kalman likelihood, and by using the diagonalized form of the state transition equation. Using this efficient computation, we study the accuracy of kernel learning using maximum likelihood and the posterior mean in a simulation experiment. The posterior mean with a reference prior is more accurate for complex models and sparse sampling. Because of its lower computation load, the maximum likelihood estimator is an attractive option for more…",
+   "published": "2018-05-18",
+   "authors": [
+    "Stijn de Waele"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bellman filtering and smoothing for state-space models",
+   "url": "https://arxiv.org/abs/2008.11477",
+   "summary": "This paper presents a new filter for state-space models based on Bellman's dynamic-programming principle, allowing for nonlinearity, non-Gaussianity and degeneracy in the observation and/or state-transition equations. The resulting Bellman filter is a direct generalisation of the (iterated and extended) Kalman filter, enabling scalability to higher dimensions while remaining computationally inexpensive. It can also be extended to enable smoothing. Under suitable conditions, the Bellman-filtered states are stable over time and contractive towards a region around the true state at every time step. Static (hyper)parameters are estimated by maximising a filter-implied pseudo log-likelihood…",
+   "published": "2020-08-26",
+   "authors": [
+    "Rutger-Jan Lange"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: State-transition equation",
+   "url": "https://en.wikipedia.org/wiki/State-transition_equation"
+  },
+  {
+   "title": "Accurate Kernel Learning for Linear Gaussian Markov Processes using a Scalable Likelihood Computation",
+   "url": "https://arxiv.org/abs/1805.07346"
+  },
+  {
+   "title": "Bellman filtering and smoothing for state-space models",
+   "url": "https://arxiv.org/abs/2008.11477"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"State-transition equation\" (revision 1254656675), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/State-transition_equation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

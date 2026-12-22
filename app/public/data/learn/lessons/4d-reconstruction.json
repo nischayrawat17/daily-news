@@ -1,0 +1,96 @@
+{
+ "id": "4d-reconstruction",
+ "title": "4D reconstruction",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T13:39:13+00:00",
+ "tldr": "In computer vision and computer graphics, 4D reconstruction is the process of capturing the shape and appearance of real objects along a temporal dimension. It adds the concept of time to a 3D representation to show how a scene changes over time.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This process can be accomplished by methods such as depth camera imaging, photometric stereo, or structure from motion, and is also referred to as spatio-temporal reconstruction. The applications include free-viewpoint video and telepresence, and it is also used in other fields, such as medical imaging.\n\n### Methods\n\n4D reconstruction methods can mainly be differentiated in three ways: how to capture data, how to handle changes over time, and how to represent the scene.\n\nFor capturing data, the input can come from a single moving camera, several synchronized cameras, or a sensor that measures depth directly. Many methods use structure from motion to estimate the camera's location first. The next step is to reconstruct the scene.\n\nThere are two main approaches to handling change over time. One is keeping a single canonical model and changing it each frame. The other is reconstructing the scene at each time step.\n\nFor scene representation, early methods used templates or used depth cameras to build it in real time. Later, neural network methods gave higher quality but were slower.\n\n### In medical imaging\n\nBesides computer graphics, the field of medical imaging also has a similar need for 4D reconstruction. Work in computer graphics focuses on the shape of object surfaces, as it is mainly used in film and extended reality. In medical imaging, it focuses on how organs change with human breathing and heartbeat because it is used to evaluate how organs function.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In immersive media, 4D reconstruction is used for free-viewpoint video. A performance is recorded by many cameras at the same time to generate a 3D video that can be compressed and played online, so viewers can choose their own viewing angle.\n\nIt can also be used for telepresence. A person is reconstructed as a 3D model in real time and sent to a distant location, where someone wearing a mixed reality headset can see and interact with them as if they were standing in front of them.\n\nIn virtual reality, a musician's performance can be recorded and compressed into a very small file, and then viewers wearing a VR headset can watch it from any angle. In 2025, researchers developed a framework towards real-time 3D reconstruction about live sport events.",
+ "connections": [
+  "Computer vision",
+  "3D reconstruction",
+  "Photometric stereo",
+  "Structure from motion"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 4D reconstruction?",
+   "back": "In computer vision and computer graphics, 4D reconstruction is the process of capturing the shape and appearance of real objects along a temporal dimension. It adds the concept of time to a 3D representation to show how a scene changes over time."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Any4D: Unified Feed-Forward Metric 4D Reconstruction",
+   "url": "https://arxiv.org/abs/2512.10935",
+   "summary": "We present Any4D, a scalable multi-view transformer for metric-scale, dense feed-forward 4D reconstruction. Any4D directly generates per-pixel motion and geometry predictions for N frames, in contrast to prior work that typically focuses on either 2-view dense scene flow or sparse 3D point tracking. Moreover, unlike other recent methods for 4D reconstruction from monocular RGB videos, Any4D can process additional modalities and sensors such as RGB-D frames, IMU-based egomotion, and Radar Doppler measurements, when available. One of the key innovations that allows for such a flexible framework is a modular representation of a 4D scene; specifically, per-view 4D predictions are encoded using…",
+   "published": "2025-12-11",
+   "authors": [
+    "Jay Karhade",
+    "Nikhil Keetha",
+    "Yuchen Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Flux4D: Flow-based Unsupervised 4D Reconstruction",
+   "url": "https://arxiv.org/abs/2512.03210",
+   "summary": "Reconstructing large-scale dynamic scenes from visual observations is a fundamental challenge in computer vision, with critical implications for robotics and autonomous systems. While recent differentiable rendering methods such as Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) have achieved impressive photorealistic reconstruction, they suffer from scalability limitations and require annotations to decouple actor motion. Existing self-supervised methods attempt to eliminate explicit annotations by leveraging motion cues and geometric priors, yet they remain constrained by per-scene optimization and sensitivity to hyperparameter tuning. In this paper, we introduce Flux4D, a…",
+   "published": "2025-12-02",
+   "authors": [
+    "Jingkang Wang",
+    "Henry Che",
+    "Yun Chen",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "BulletGen: Improving 4D Reconstruction with Bullet-Time Generation",
+   "url": "https://arxiv.org/abs/2506.18601",
+   "summary": "Transforming casually captured, monocular videos into fully immersive dynamic experiences is a highly ill-posed task, and comes with significant challenges, e.g., reconstructing unseen regions, and dealing with the ambiguity in monocular depth estimation. In this work we introduce BulletGen, an approach that takes advantage of generative models to correct errors and complete missing information in a Gaussian-based dynamic scene representation. This is done by aligning the output of a diffusion-based video generation model with the 4D reconstruction at a single frozen \"bullet-time\" step. The generated frames are then used to supervise the optimization of the 4D Gaussian model. Our method…",
+   "published": "2025-06-23",
+   "authors": [
+    "Denis Rozumny",
+    "Jonathon Luiten",
+    "Numair Khan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 4D reconstruction",
+   "url": "https://en.wikipedia.org/wiki/4D_reconstruction"
+  },
+  {
+   "title": "Any4D: Unified Feed-Forward Metric 4D Reconstruction",
+   "url": "https://arxiv.org/abs/2512.10935"
+  },
+  {
+   "title": "Flux4D: Flow-based Unsupervised 4D Reconstruction",
+   "url": "https://arxiv.org/abs/2512.03210"
+  },
+  {
+   "title": "BulletGen: Improving 4D Reconstruction with Bullet-Time Generation",
+   "url": "https://arxiv.org/abs/2506.18601"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"4D reconstruction\" (revision 1388321965), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/4D_reconstruction",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
