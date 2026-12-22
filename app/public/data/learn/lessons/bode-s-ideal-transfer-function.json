@@ -1,0 +1,96 @@
+{
+ "id": "bode-s-ideal-transfer-function",
+ "title": "Iso-damping",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T20:58:15+00:00",
+ "tldr": "Iso-damping is a desirable system property referring to a state where the open-loop phase Bode plot is flat—i.e., the phase derivative with respect to the frequency is zero, at a given frequency called the \"tangent frequency\", <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ω</mi><mrow><mi>c</mi></mrow></msub></mstyle></mrow></math>. At the \"tangent frequency\" the Nyquist curve of the open-loop system tangentially touches the sensitivity circle and the phase Bode is locally flat which implies that the system will be more robust to gain variations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For systems that exhibit iso-damping property, the overshoots of the closed-loop step responses will remain almost constant for different values of the controller gain. This will ensure that the closed-loop system is robust to gain variations. The iso-damping property can be expressed as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mi>d</mi><mi mathvariant=\"normal\">∠</mi><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>d</mi><mi>s</mi></mrow></mrow></mfrac></mrow><msub><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">|</mo><mrow><mrow><mi>s</mi><mo stretchy=\"false\">=</mo><mi>j</mi><msub><mi>ω</mi><mrow><mi>c</mi></mrow></msub></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, or equivalently:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">∠</mi><mrow><mfrac><mrow><mrow><mi>d</mi><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>d</mi><mi>s</mi></mrow></mrow></mfrac></mrow><msub><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">|</mo><mrow><mrow><mi>s</mi><mo stretchy=\"false\">=</mo><mi>j</mi><msub><mi>ω</mi><mrow><mi>c</mi></mrow></msub></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">∠</mi><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><msub><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">|</mo><mrow><mrow><mi>s</mi><mo stretchy=\"false\">=</mo><mi>j</mi><mi>ω</mi></mrow></mrow></msub><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ω</mi><mrow><mi>c</mi></mrow></msub></mstyle></mrow></math> is the tangent frequency and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the open-loop system transfer function.\n\n### Bode's ideal transfer function\n\nIn the middle of the 20th century, Bode proposed the first idea involving the use of fractional-order controllers in a feedback problem by what is known as Bode's ideal transfer function. Bode proposed that the ideal shape of the Nyquist plot for the open loop frequency response is a straight line in the complex plane, which provides theoretically infinite gain margin. Ideal open-loop transfer function is given by:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mrow><mo>(</mo><mrow><mfrac><mrow><mi>s</mi></mrow><mrow><msub><mi>ω</mi><mrow><mrow><mi>g</mi><mi>c</mi></mrow></mrow></msub></mrow></mfrac></mrow><mo>)</mo></mrow><mrow><mi>α</mi></mrow></msup></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ω</mi><mrow><mrow><mi>g</mi><mi>c</mi></mrow></mrow></msub></mstyle></mrow></math> is the desired gain cross over frequency and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo>&lt;</mo><mn>0</mn></mstyle></mrow></math> is the slope of the ideal cut-off characteristic.\n\nThe Bode diagrams of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>L</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">−</mo><mn>2</mn><mo>&lt;</mo><mi>α</mi><mo>&lt;</mo><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>, are very simple. The amplitude curve is a straight line of constant slope <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>20</mn><mi>α</mi></mstyle></mrow></math> dB/dec, and the phase curve is a horizontal line at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mi>α</mi><mi>π</mi></mrow></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mstyle></mrow></math> rad. The Nyquist curve consists of a straight line through the origin with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>arg</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>L</mi><mo stretchy=\"false\">(</mo><mi>j</mi><mi>ω</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>α</mi><mi>π</mi></mrow></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mstyle></mrow></math> rad.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Bode plot",
+  "Nyquist plot",
+  "Frequency response",
+  "Step response"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Iso-damping?",
+   "back": "Iso-damping is a desirable system property referring to a state where the open-loop phase Bode plot is flat—i.e., the phase derivative with respect to the frequency is zero, at a given frequency called the \"tangent frequency\", <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ω</mi><mrow><mi>c</mi></mrow></msub></mstyle></mrow></math>. At the \"tangent frequency\" the Nyquist curve of the open-loop system tangentially touches the sensitivity circle and the phase Bode is locally flat which implies that the system will be more robust to gain variations."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Fractional Order Phase Shaper Design with Routh's Criterion for Iso-damped Control System",
+   "url": "https://arxiv.org/abs/1202.5667",
+   "summary": "Phase curve of an open loop system is flat in nature if the derivative of phase with respect to frequency is zero. With a flat phase curve, the corresponding closed-loop system exhibits an iso-damped property i.e. maintains constant overshoot with the change of gain and with other parametric variations. In recent past application, fractional order (FO) phase shapers have been proposed by contemporary researchers to achieve enhanced parametric robustness. In this paper, a simple Routh tabulation based methodology is proposed to design an appropriate FO phase shaper to achieve phase flattening in a control loop, comprising a system, controlled by a classical PID controller. The method is…",
+   "published": "2012-02-25",
+   "authors": [
+    "Suman Saha",
+    "Saptarshi Das",
+    "Ratna Ghosh",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Design of a Fractional Order Phase Shaper for Iso-damped Control of a PHWR under Step-back Condition",
+   "url": "https://arxiv.org/abs/1202.5657",
+   "summary": "Phase shaping using fractional order (FO) phase shapers has been proposed by many contemporary researchers as a means of producing systems with iso-damped closed loop response due to a stepped variation in input. Such systems, with the closed loop damping remaining invariant to gain changes can be used to produce dead-beat step response with only rise time varying with gain. This technique is used to achieve an active step-back in a Pressurized Heavy Water Reactor (PHWR) where it is desired to change the reactor power to a pre-determined value within a short interval keeping the power undershoot as low as possible. This paper puts forward an approach as an alternative for the present day…",
+   "published": "2012-02-25",
+   "authors": [
+    "Suman Saha",
+    "Saptarshi Das",
+    "Ratna Ghosh",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Simple controller design to achieve iso-damping robustness: Non-iterative data-driven approach based on fractional-order reference model",
+   "url": "https://arxiv.org/abs/2409.20375",
+   "summary": "This study proposes a simple controller design approach to achieve a class of robustness, the so-called iso-damping property. The proposed approach can be executed using only one-shot input/output data. An accurate mathematical model of a controlled plant is not required. The model-reference control problem is defined to achieve the desired closed-loop specifications, including the iso-damping, and the reference model is designed on the basis of fractional-order calculus. The optimization problem for the model-reference control is formulated using the one-shot input/output data while considering the bounded-input bounded-output (BIBO) stability from a bounded reference input to a bounded…",
+   "published": "2024-09-30",
+   "authors": [
+    "Ansei Yonezawa",
+    "Heisei Yonezawa",
+    "Shuichi Yahagi",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Iso-damping",
+   "url": "https://en.wikipedia.org/wiki/Iso-damping"
+  },
+  {
+   "title": "Fractional Order Phase Shaper Design with Routh's Criterion for Iso-damped Control System",
+   "url": "https://arxiv.org/abs/1202.5667"
+  },
+  {
+   "title": "Design of a Fractional Order Phase Shaper for Iso-damped Control of a PHWR under Step-back Condition",
+   "url": "https://arxiv.org/abs/1202.5657"
+  },
+  {
+   "title": "Simple controller design to achieve iso-damping robustness: Non-iterative data-driven approach based on fractional-order reference model",
+   "url": "https://arxiv.org/abs/2409.20375"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Iso-damping\" (revision 1353288073), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Iso-damping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

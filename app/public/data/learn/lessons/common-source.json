@@ -1,0 +1,104 @@
+{
+ "id": "common-source",
+ "title": "Common source",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-22T20:57:26+00:00",
+ "tldr": "In electronics, a common-source amplifier is one of three basic single-stage field-effect transistor (FET) amplifier topologies, typically used as a voltage or transconductance amplifier. The easiest way to tell if a FET is common source, common drain, or common gate is to examine where the signal enters and leaves.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The remaining terminal is what is known as \"common\". In this example, the signal enters the gate, and exits the drain. The only terminal remaining is the source. This is a common-source FET circuit. The analogous bipolar junction transistor circuit may be viewed as a transconductance amplifier or as a voltage amplifier. (See classification of amplifiers). As a transconductance amplifier, the input voltage is seen as modulating the current going to the load. As a voltage amplifier, input voltage modulates the current flowing through the FET, changing the voltage across the output resistance according to Ohm's law. However, the FET device's output resistance typically is not high enough for a reasonable transconductance amplifier (ideally infinite), nor low enough for a decent voltage amplifier (ideally zero).\n\n### Characteristics\n\nAt low frequencies and using a simplified hybrid-pi model (where the output resistance due to channel length modulation is not considered), the following closed-loop small-signal characteristics can be derived.\n\nBandwidth. Bandwidth of common-source amplifier tends to be low, due to high capacitance resulting from the Miller effect. The gate-drain capacitance is effectively multiplied by the factor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><msub><mi>A</mi><mrow><mrow><mtext>v</mtext></mrow></mrow></msub><mo stretchy=\"false\">|</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>, thus increasing the total input capacitance and lowering the overall bandwidth.\n\nFigure 3 shows a MOSFET common-source amplifier with an active load. Figure 4 shows the corresponding small-signal circuit when a load resistor *R*L is added at the output node and a Thévenin driver of applied voltage *V*A and series resistance *R*A is added at the input node.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Transistor",
+  "Bandwidth (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Common source?",
+   "back": "In electronics, a common-source amplifier is one of three basic single-stage field-effect transistor (FET) amplifier topologies, typically used as a voltage or transconductance amplifier. The easiest way to tell if a FET is common source, common drain, or common gate is to examine where the signal enters and leaves."
+  }
+ ],
+ "figure": {
+  "file": "N-channel_JFET_common_source.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/N-channel_JFET_common_source.svg/960px-N-channel_JFET_common_source.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:N-channel_JFET_common_source.svg",
+  "description": "N-channel JFET common source amplifier, with minimal external components.",
+  "author": "Omegatron",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Common-Source Assembly for Spherical Minimal Immersions",
+   "url": "https://arxiv.org/abs/2611.00984",
+   "summary": "We develop a matching principle for assembling maps from a common manifold into spherical minimal immersions. The equations couple the coefficients to the induced metric and yield examples with nonminimal constituent immersions. We establish existence and uniqueness of matching coefficients under suitable hypotheses and sharp rigidity for complete harmonic assemblies over $\\mathbb S^2$. For a Clifford family, the first eigenspace determines the underlying fibration. The principle also produces weighted minimal profiles that generate minimal products in round spheres, with examples formed from finitely many Lawson--Osserman blocks of different degrees over a common Hopf source.",
+   "published": "2026-10-31",
+   "authors": [
+    "Yongsheng Zhang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A common source for neutrino and sparticle masses",
+   "url": "https://arxiv.org/abs/1010.1001",
+   "summary": "We discuss supersymmetric scenarios in which neutrino masses arise from effective d=6 operators in the Kahler potential (including SUSY-breaking insertions). Simple explicit realizations of those Kahler operators are presented in the context of the type II seesaw. An appealing scenario emerges upon identifying the seesaw mediators with SUSY-breaking messengers.",
+   "published": "2010-10-05",
+   "authors": [
+    "Andrea Brignole",
+    "Filipe R. Joaquim",
+    "Anna Rossi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Common Source for Scalars: Axiflavon-Higgs Unification",
+   "url": "https://arxiv.org/abs/1807.10156",
+   "summary": "We propose a unified model of scalar particles that addresses the flavour hierarchies, solves the strong CP problem, delivers a dark matter candidate, and provides the trigger for electroweak symmetry breaking. Besides furnishing a unification of the recently proposed axiflavon with a Goldstone-Higgs sector, the scenario can also be seen as adding a model of flavour (and strong CP conservation along with axion dark matter) to elementary Goldstone-Higgs setups. In particular, we derive bounds on the axion decay constant from the need to generate a SM-like Higgs potential at low energies, which we confront with constraints from flavour physics and cosmology. In the minimal implementation, we…",
+   "published": "2018-07-26",
+   "authors": [
+    "Tommi Alanne",
+    "Simone Blasi",
+    "Florian Goertz"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Common source",
+   "url": "https://en.wikipedia.org/wiki/Common_source"
+  },
+  {
+   "title": "Wikimedia Commons: N-channel_JFET_common_source.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:N-channel_JFET_common_source.svg"
+  },
+  {
+   "title": "Common-Source Assembly for Spherical Minimal Immersions",
+   "url": "https://arxiv.org/abs/2611.00984"
+  },
+  {
+   "title": "A common source for neutrino and sparticle masses",
+   "url": "https://arxiv.org/abs/1010.1001"
+  },
+  {
+   "title": "A Common Source for Scalars: Axiflavon-Higgs Unification",
+   "url": "https://arxiv.org/abs/1807.10156"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Common source\" (revision 1386926668), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Common_source",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

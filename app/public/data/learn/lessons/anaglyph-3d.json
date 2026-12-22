@@ -1,0 +1,56 @@
+{
+ "id": "anaglyph-3d",
+ "title": "Anaglyph 3D",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T20:58:10+00:00",
+ "tldr": "Anaglyph 3D is a stereoscopic 3D effect achieved by overlaying images in different colors with corresponding filters for each eye. The colors are usually chromatically opposite — most typically red and cyan.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Production\n\nAnaglyph from stereoscopic pairs. A stereoscopic pair is a pair of images from slightly different perspectives captured at the same time. Objects closer to the cameras have greater differences in appearance and position within the image frames than objects farther from the camera.\n\nHistorically, cameras captured two black-and-white images from the perspective of the left and right eyes, which were projected or printed together as a single image, one view through a red filter and the other side through a contrasting color such as blue or green or cyan. One may now typically use an image processing computer program to simulate the effect of using color filters, using as a source image a pair of either color or monochrome images. This is called channel mixing, a kind of digital compositing or blending.\n\n### Mechanics\n\nViewing anaglyphs through spectrally opposed glasses or gel filters enables each eye to see independent left and right images from within a single anaglyphic image. Red-cyan filters can be employed because our vision processing systems use red and cyan comparisons, as well as blue and yellow, to determine the color and contours of objects.\n\nIn a red-cyan anaglyph, the eye viewing through the red filter sees red within the anaglyph as white, and the cyan within the anaglyph as black. The eye viewing through the cyan filter perceives the opposite.\n\nActual black or white in the anaglyph display, being void of color, are perceived the same by each eye.\n\n### Types\n\nComplementary color. Complementary color anaglyphs employ one of a pair of complementary color filters for each eye. The most common color filters used are red and cyan. Employing tristimulus theory, the eye is sensitive to three primary colors: red, green, and blue. The red filter admits only red, while the cyan filter blocks red, passing blue and green (the combination of blue and green is perceived as cyan). If a paper viewer containing red and cyan filters is folded so that light passes through both, the image will appear black. Another recently introduced form employs blue and yellow filters. (Yellow is the color perceived when both red and green light passes through the filter.)\n\nAnaglyph images have seen a resurgence since the early 2000s because of the presentation of images on the Internet.",
+ "history": "The oldest known description of anaglyph images was written in August 1853 by W. Rollmann in Stargard and described his \"Farbenstereoscope\" (color stereoscope). He had the best results when viewing a yellow/blue drawing with red/blue glasses. Rollmann found that with a red/blue drawing the red lines were not as distinct as yellow lines when viewed through the blue glass.\n\nIn 1858, in France, Joseph D'Almeida delivered a report to l'Académie des sciences describing how to project three-dimensional magic lantern slide shows using red and green filters to an audience wearing red and green goggles. Subsequently, he was credited with being responsible for the first realization of 3D images using anaglyphs.\n\nLouis Ducos du Hauron produced the first printed anaglyphs in 1891.",
+ "researcher_talk": null,
+ "real_world": "Home entertainment. Disney Studios released *Hannah Montana &amp; Miley Cyrus: Best of Both Worlds Concert* in August 2008, its first anaglyph 3D Blu-ray. This was shown on the Disney Channel with red-cyan paper glasses in July 2008.\n\nHowever, on Blu-ray Disc, anaglyph techniques have more recently been supplanted by the Blu-ray 3D format, which uses Multiview Video Coding (MVC) to encode full stereoscopic images. Though Blu-ray 3D does not require a specific display method, and some Blu-ray 3D software players (such as Arcsoft TotalMedia Theatre) are capable of anaglyphic playback, most Blu-ray 3D players are connected via HDMI 1.4 to 3D televisions and other 3D displays using more advanced stereoscopic display methods, such as alternate-frame sequencing (with active shutter glasses) or FPR polarization (with the same passive glasses as RealD theatrical 3D).\n\nComics.",
+ "connections": [
+  "Digital image processing",
+  "3D display",
+  "3D film"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Anaglyph 3D?",
+   "back": "Anaglyph 3D is a stereoscopic 3D effect achieved by overlaying images in different colors with corresponding filters for each eye. The colors are usually chromatically opposite — most typically red and cyan."
+  }
+ ],
+ "figure": {
+  "file": "Hammer_anaglyph_(14656149338).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hammer_anaglyph_%2814656149338%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hammer_anaglyph_(14656149338).jpg",
+  "description": "An anaglyph, reading \"virtus inexpugnabilis\", based on an emblem by .mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output…",
+  "author": "John Johnston from Glagow, Scotland",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Anaglyph 3D",
+   "url": "https://en.wikipedia.org/wiki/Anaglyph_3D"
+  },
+  {
+   "title": "Wikimedia Commons: Hammer_anaglyph_(14656149338).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Hammer_anaglyph_(14656149338).jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Anaglyph 3D\" (revision 1391089722), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Anaglyph_3D",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

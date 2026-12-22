@@ -1,0 +1,107 @@
+{
+ "id": "bilinear-transform",
+ "title": "Bilinear transform",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T20:58:01+00:00",
+ "tldr": "The bilinear transform (also known as Tustin's method, after Arnold Tustin) is used in digital signal processing and discrete-time control theory to transform continuous-time system representations to discrete-time and vice versa. The bilinear transform is a special case of a conformal mapping (namely, a Möbius transformation), often used for converting a transfer function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of a linear, time-invariant (LTI) filter in the continuous-time domain (often named an analog filter) to a transfer function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>d</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of a linear, shift-invariant filter in the discrete-time domain (often named a digital filter although there are analog filters constructed with switched capacitors that are discrete-time filters).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It maps positions on the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi><mi>ω</mi></mstyle></mrow></math> axis, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">R</mi><mi mathvariant=\"normal\">e</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>s</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, in the s-plane to the unit circle, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>z</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>, in the z-plane. Other bilinear transforms can be used for warping the frequency response of any discrete-time linear system (for example to approximate the non-linear frequency resolution of the human auditory system) and are implementable in the discrete domain by replacing a system's unit delays <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>(</mo><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo>)</mo></mrow></mstyle></mrow></math> with first order all-pass filters.\n\n### Discrete-time approximation\n\nThe bilinear transform is a first-order Padé approximant of the natural logarithm function that is an exact mapping of the *z*-plane to the *s*-plane. When the Laplace transform is performed on a discrete-time signal (with each element of the discrete-time sequence attached to a correspondingly delayed unit impulse), the result is precisely the Z transform of the discrete-time sequence with the substitution of\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mi>z</mi></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>s</mi><mi>T</mi></mrow></mrow></msup></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><msup><mi>e</mi><mrow><mrow><mi>s</mi><mi>T</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msup></mrow><mrow><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>s</mi><mi>T</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msup></mrow></mfrac></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">≈</mo><mrow><mfrac><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>s</mi><mi>T</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">−</mo><mi>s</mi><mi>T</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></mfrac></mrow></mtd></mtr></mtable></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math> is the numerical integration step size of the trapezoidal rule used in the bilinear transform derivation; or, in other words, the sampling period. The above bilinear approximation can be solved for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> or a similar approximation for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mi>T</mi><mo stretchy=\"false\">)</mo><mi>ln</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> can be performed.\n\n### Stability and minimum-phase property preserved\n\nA continuous-time causal filter is stable if the poles of its transfer function fall in the left half of the complex s-plane. A discrete-time causal filter is stable if the poles of its transfer function fall inside the unit circle in the complex z-plane. The bilinear transform maps the left half of the complex s-plane to the interior of the unit circle in the z-plane. Thus, filters designed in the continuous-time domain that are stable are converted to filters in the discrete-time domain that preserve that stability.\n\nLikewise, a continuous-time filter is minimum-phase if the zeros of its transfer function fall in the left half of the complex s-plane. A discrete-time filter is minimum-phase if the zeros of its transfer function fall inside the unit circle in the complex z-plane.\n\n### Transformation of a General LTI System\n\nA general LTI system has the transfer function <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><msub><mi>b</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>b</mi><mrow><mn>1</mn></mrow></msub><mi>s</mi><mo stretchy=\"false\">+</mo><msub><mi>b</mi><mrow><mn>2</mn></mrow></msub><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>b</mi><mrow><mi>Q</mi></mrow></msub><msup><mi>s</mi><mrow><mi>Q</mi></mrow></msup></mrow></mrow><mrow><mrow><msub><mi>a</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mn>1</mn></mrow></msub><mi>s</mi><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mn>2</mn></mrow></msub><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mi>P</mi></mrow></msub><msup><mi>s</mi><mrow><mi>P</mi></mrow></msup></mrow></mrow></mfrac></mrow></mstyle></mrow></math> The order of the transfer function *N* is the greater of *P* and *Q* (in practice this is most likely *P* as the transfer function must be proper for the system to be stable).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "As an example take a simple low-pass RC filter. This continuous-time filter has a transfer function\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mi>H</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mi>s</mi><mi>C</mi></mrow></mrow><mrow><mrow><mi>R</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mi>s</mi><mi>C</mi></mrow></mrow></mfrac></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>R</mi><mi>C</mi><mi>s</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">.</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nIf we wish to implement this filter as a digital filter, we can apply the bilinear transform by substituting for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> the formula above; after some reworking, we get the following filter representation:\n\nThe coefficients of the denominator are the 'feed-backward' coefficients and the coefficients of the numerator are the 'feed-forward' coefficients used for implementing a real-time digital filter.",
+ "connections": [
+  "Audio signal processing",
+  "Speech processing",
+  "Control theory",
+  "Proper transfer function",
+  "Frequency response"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bilinear transform?",
+   "back": "The bilinear transform (also known as Tustin's method, after Arnold Tustin) is used in digital signal processing and discrete-time control theory to transform continuous-time system representations to discrete-time and vice versa. The bilinear transform is a special case of a conformal mapping (namely, a Möbius transformation), often used for converting a transfer function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>a</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of a linear, time-invariant (LTI) filter in the continuous-time domain (often named an analog filter) to a transfer function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>d</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of a linear, shift-invariant filter in the discrete-time domain (often named a digital filter although there are analog filters constructed with switched capacitors that are discrete-time filters)."
+  }
+ ],
+ "figure": {
+  "file": "Bilinear_Transform_Mapping_with_Shading.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Bilinear_Transform_Mapping_with_Shading.svg/960px-Bilinear_Transform_Mapping_with_Shading.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bilinear_Transform_Mapping_with_Shading.svg",
+  "description": "Illustrates how the bilinear transform maps the z-plane to the s-plane, with the unstable regions for a linear control system shaded.",
+  "author": "https://en.wikibooks.org/wiki/User:Whiteknight",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Software Implementation of Digital Filtering via Tustin's Bilinear Transform",
+   "url": "https://arxiv.org/abs/2401.03071",
+   "summary": "The purpose of this work is to provide some notes on a software implementation for digital filtering via Tustins Bilinear Transform. The first section discusses how to solve for the input and output coefficients by hand using a generalized approach called Horners method. The second section presents some results of this generalized digital filtering approach using the IHMC Open Robotics Software stack and Simulation Construction Set 2. This generalized approach can solve for the digital coefficients for any causal transfer function.",
+   "published": "2024-01-05",
+   "authors": [
+    "Connor W. Herron"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Learning Deep Bilinear Transformation for Fine-grained Image Representation",
+   "url": "https://arxiv.org/abs/1911.03621",
+   "summary": "Bilinear feature transformation has shown the state-of-the-art performance in learning fine-grained image representations. However, the computational cost to learn pairwise interactions between deep feature channels is prohibitively expensive, which restricts this powerful transformation to be used in deep neural networks. In this paper, we propose a deep bilinear transformation (DBT) block, which can be deeply stacked in convolutional neural networks to learn fine-grained image representations. The DBT block can uniformly divide input channels into several semantic groups. As bilinear transformation can be represented by calculating pairwise interactions within each group, the…",
+   "published": "2019-11-09",
+   "authors": [
+    "Heliang Zheng",
+    "Jianlong Fu",
+    "Zheng-Jun Zha",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimized Design of the Generalized Bilinear Transformation for Discretizing Analog Systems",
+   "url": "https://arxiv.org/abs/2511.03403",
+   "summary": "A common approach to digital system design involves transforming a continuous-time (s-domain) transfer function into the discrete-time (z-domain) using methods such as Euler or Tustin. These transformations are shown to be specific cases of the Generalized Bilinear Transformation (GBT), characterized by a design parameter, $α$, whose physical interpretation and optimal selection remain inadequately explored. In this paper, we propose an alternative derivation of the GBT derived by employing a new hexagonal shape to approximate the enclosed area of the error function, and we define the parameter $α$ as a shape factor. We reveal, for the first time, the physical meaning of $α$ as the backward…",
+   "published": "2025-11-05",
+   "authors": [
+    "Shen Chen",
+    "Yanlong Li",
+    "Jiamin Cui",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bilinear transform",
+   "url": "https://en.wikipedia.org/wiki/Bilinear_transform"
+  },
+  {
+   "title": "Wikimedia Commons: Bilinear_Transform_Mapping_with_Shading.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bilinear_Transform_Mapping_with_Shading.svg"
+  },
+  {
+   "title": "Software Implementation of Digital Filtering via Tustin's Bilinear Transform",
+   "url": "https://arxiv.org/abs/2401.03071"
+  },
+  {
+   "title": "Learning Deep Bilinear Transformation for Fine-grained Image Representation",
+   "url": "https://arxiv.org/abs/1911.03621"
+  },
+  {
+   "title": "Optimized Design of the Generalized Bilinear Transformation for Discretizing Analog Systems",
+   "url": "https://arxiv.org/abs/2511.03403"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bilinear transform\" (revision 1381253221), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bilinear_transform",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

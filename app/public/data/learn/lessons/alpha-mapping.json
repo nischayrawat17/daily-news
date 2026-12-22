@@ -1,0 +1,91 @@
+{
+ "id": "alpha-mapping",
+ "title": "Alpha mapping",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T20:57:09+00:00",
+ "tldr": "Alpha mapping or transparency mapping is a technique in 3D computer graphics involving the use of texture mapping to designate the amount of transparency/translucency of areas in a certain object. Alpha mapping is used when the given object's transparency is not consistent: when the transparency amount is not the same for the entire object and/or when the object is not entirely transparent.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "If the object has the same level of transparency everywhere, one can either use a solid-color alpha texture or an integer value. The alpha map is often encoded in the alpha channel of an RGBA texture used for coloring, but can also exist as a standalone greyscale or coloured texture. An alpha map is often used in conjunction with a textured flat surface as part of billboarding.\n\n### Blending methods\n\nAlpha mapping is typically used in combination with blending operations in the rendering pipeline to combine transparent fragments with background colors. The most common approach is alpha blending, where the final pixel color is computed by mixing the source color with the destination color based on the alpha value.\n\nIn real-time graphics systems, different blending modes can be selected depending on the desired visual effect, such as standard transparency, additive blending for effects like fire or light glows, or multiplicative blending for shading overlays. Graphics APIs such as OpenGL and Direct3D define these blending operations as part of their fixed-function or programmable pipelines.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "3D computer graphics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Alpha mapping?",
+   "back": "Alpha mapping or transparency mapping is a technique in 3D computer graphics involving the use of texture mapping to designate the amount of transparency/translucency of areas in a certain object. Alpha mapping is used when the given object's transparency is not consistent: when the transparency amount is not the same for the entire object and/or when the object is not entirely transparent."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Generative Multiplane Images: Making a 2D GAN 3D-Aware",
+   "url": "https://arxiv.org/abs/2207.10642",
+   "summary": "What is really needed to make an existing 2D GAN 3D-aware? To answer this question, we modify a classical GAN, i.e., StyleGANv2, as little as possible. We find that only two modifications are absolutely necessary: 1) a multiplane image style generator branch which produces a set of alpha maps conditioned on their depth; 2) a pose-conditioned discriminator. We refer to the generated output as a 'generative multiplane image' (GMPI) and emphasize that its renderings are not only high-quality but also guaranteed to be view-consistent, which makes GMPIs different from many prior works. Importantly, the number of alpha maps can be dynamically adjusted and can differ between training and…",
+   "published": "2022-07-21",
+   "authors": [
+    "Xiaoming Zhao",
+    "Fangchang Ma",
+    "David Güera",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Textured Gaussians for Enhanced 3D Scene Appearance Modeling",
+   "url": "https://arxiv.org/abs/2411.18625",
+   "summary": "3D Gaussian Splatting (3DGS) has recently emerged as a state-of-the-art 3D reconstruction and rendering technique due to its high-quality results and fast training and rendering time. However, pixels covered by the same Gaussian are always shaded in the same color up to a Gaussian falloff scaling factor. Furthermore, the finest geometric detail any individual Gaussian can represent is a simple ellipsoid. These properties of 3DGS greatly limit the expressivity of individual Gaussian primitives. To address these issues, we draw inspiration from texture and alpha mapping in traditional graphics and integrate it with 3DGS. Specifically, we propose a new generalized Gaussian appearance…",
+   "published": "2024-11-27",
+   "authors": [
+    "Brian Chao",
+    "Hung-Yu Tseng",
+    "Lorenzo Porzi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "ChainMark: Model-Free LLM Watermarking with Closed-Form Calibration",
+   "url": "https://arxiv.org/abs/2607.18445",
+   "summary": "Regulatory regimes such as the EU AI Act mandate machine-readable marking of synthetic text, but existing watermark detectors rely on the generating LM and on heuristic thresholds with no closed-form calibration. We introduce ChainMark, an active watermark that partitions the vocabulary into S states via keyed SHA-256 and forces a hard Markov transition on a fraction rho of positions; the detector replays the partition from the same key in O(n) hash operations, with no LM access. We derive a closed-form S*(n, rho, alpha) mapping a target FPR, text length, and budget to the minimum state count (Theorem 1), prove a universal robustness threshold delta* = 1 - 1/sqrt(2) approximately 29.3% that…",
+   "published": "2026-07-20",
+   "authors": [
+    "Chengheng Li-Chen",
+    "Kyuhee Kim"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Alpha mapping",
+   "url": "https://en.wikipedia.org/wiki/Alpha_mapping"
+  },
+  {
+   "title": "Generative Multiplane Images: Making a 2D GAN 3D-Aware",
+   "url": "https://arxiv.org/abs/2207.10642"
+  },
+  {
+   "title": "Textured Gaussians for Enhanced 3D Scene Appearance Modeling",
+   "url": "https://arxiv.org/abs/2411.18625"
+  },
+  {
+   "title": "ChainMark: Model-Free LLM Watermarking with Closed-Form Calibration",
+   "url": "https://arxiv.org/abs/2607.18445"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Alpha mapping\" (revision 1335109229), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Alpha_mapping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

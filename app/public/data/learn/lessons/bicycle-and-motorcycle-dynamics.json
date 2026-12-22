@@ -1,0 +1,56 @@
+{
+ "id": "bicycle-and-motorcycle-dynamics",
+ "title": "Bicycle and motorcycle dynamics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-22T20:57:01+00:00",
+ "tldr": "Bicycle and motorcycle dynamics is the science of the motion of bicycles and motorcycles and their components, due to the forces acting on them. Dynamics falls under a branch of physics known as classical mechanics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Bike motions of interest include balancing, steering, braking, accelerating, suspension activation, and vibration. The study of these motions began in the late 19th century and continues today. Bicycles and motorcycles are both single-track vehicles and so their motions have many fundamental attributes in common and are fundamentally different from and more difficult to study than other wheeled vehicles such as dicycles, tricycles, and quadracycles. As with unicycles, bikes lack lateral stability when stationary, and under most circumstances can only remain upright when moving forward. Experimentation and mathematical analysis have shown that a bike stays upright when it is steered to keep its center of mass over its wheels, that is in line with the resultant force of gravity and centrifugal force. This steering is usually supplied by a rider, or in certain circumstances, by the bike itself.\n\n### Forces\n\nIf the bike and rider are considered to be a single system, the forces that act on that system and its components can be roughly divided into two groups: internal and external. The external forces are due to gravity, inertia, contact with the ground, and contact with the atmosphere. The internal forces are caused by the rider and by interaction between components.\n\nExternal forces. As with all masses, gravity pulls the rider and all the bike components toward the earth. At each tire contact patch there are ground reaction forces with both horizontal and vertical components. The vertical components mostly counteract the force of gravity, but also vary with braking and accelerating. For details, see the section on *longitudinal stability* below.\n\n### Motions\n\nMotions of a bike can be roughly grouped into those out of the central plane of symmetry: lateral; and those in the central plane of symmetry: longitudinal or vertical. Lateral motions include balancing, leaning, steering, and turning. Motions in the central plane of symmetry include rolling forward, of course, but also stoppies, wheelies, brake diving, and most suspension activation. Motions in these two groups are linearly decoupled, that is they do not interact with each other to the first order. An uncontrolled bike is laterally unstable when stationary and can be laterally self-stable when moving under the right conditions or when controlled by a rider. Conversely, a bike is longitudinally stable when stationary and can be longitudinally unstable when undergoing sufficient acceleration or deceleration.\n\n### Lateral dynamics\n\nOf the two, lateral dynamics has proven to be the more complicated, requiring three-dimensional, multibody dynamic analysis with at least two generalized coordinates to analyze. At a minimum, two coupled, second-order differential equations are required to capture the principal motions. Exact solutions are not possible, and numerical methods must be used instead. Competing theories of how bikes balance can still be found in print and online. On the other hand, as shown in later sections, much longitudinal dynamic analysis can be accomplished simply with planar kinetics and just one coordinate.\n\nBalance. When discussing bike balance, it is necessary to distinguish carefully between \"stability\", \"self-stability\", and \"controllability\".",
+ "history": "The history of the study of bike dynamics is nearly as old as the bicycle itself. It includes contributions from famous scientists such as Rankine, Appell, and Whipple. In the early 19th century Karl von Drais, credited with inventing the two-wheeled vehicle variously called the laufmaschine, velocipede, draisine, and dandy horse, showed that a rider could balance his device by steering the front wheel. In 1869, Rankine published an article in *The Engineer* repeating von Drais' assertion that balance is maintained by steering in the direction of a lean. In 1897, the French Academy of Sciences made understanding bicycle dynamics the goal of its Prix Fourneyron competition. Thus, by the end of the 19th century, Carlo Bourlet, Emmanuel Carvallo, and Francis Whipple had shown with rigid-body dynamics that some safety bicycles could actually balance themselves if moving at the right speed.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Degrees of freedom (mechanics)",
+  "Feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bicycle and motorcycle dynamics?",
+   "back": "Bicycle and motorcycle dynamics is the science of the motion of bicycles and motorcycles and their components, due to the forces acting on them. Dynamics falls under a branch of physics known as classical mechanics."
+  }
+ ],
+ "figure": {
+  "file": "BikeModel.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/BikeModel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:BikeModel.jpg",
+  "description": "Created by Andrew Dressel with MATLAB and Cosmo Player AndrewDressel 13:06, 23 June 2006 (UTC)",
+  "author": "AndrewDressel at English Wikipedia",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Bicycle and motorcycle dynamics",
+   "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics"
+  },
+  {
+   "title": "Wikimedia Commons: BikeModel.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:BikeModel.jpg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bicycle and motorcycle dynamics\" (revision 1390737194), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
