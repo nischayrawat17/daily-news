@@ -1,0 +1,103 @@
+{
+ "id": "machine-code",
+ "title": "Machine code",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-23T18:46:14+00:00",
+ "tldr": "In computing, machine code is data encoded and structured to control a computer's central processing unit (CPU) via its programmable interface. A computer program consists primarily of sequences of machine-code instructions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Machine code is classified as native with respect to its host CPU since it is the language that the CPU interprets directly. Some software interpreters translate the programming language that they interpret into a virtual machine code (bytecode) and process it with a P-code machine. A machine-code instruction causes the CPU to perform a specific task such as:\n\n- Load a word from memory to a CPU register\n- Execute an arithmetic logic unit (ALU) operation on one or more registers or memory locations\n- Jump or skip to an instruction that is not the next one\n\nAn instruction set architecture (ISA) defines the interface to a CPU and varies by groupings or families of CPU design such as x86 and ARM. Generally, machine code compatible with one family is not with others, but there are exceptions. The VAX architecture includes optional support of the PDP-11 instruction set. The IA-64 architecture includes optional support of the IA-32 instruction set.\n\n### Assembly language\n\nAssembly language provides a relatively direct mapping from a human-readable source code to machine code. The assembly language source code represents numerical codes in machine code, as mnemonics and labels. For example, NOP in assembly for an x86 processor represents the x86 architecture opcode 0x90 in machine code. While it is possible to write a program in machine code, doing so is tedious and error-prone. Therefore, programs are usually written in assembly or, more commonly, in a high-level programming language.\n\n### Instruction set\n\nA machine instruction encodes an operation as a pattern of bits based on the specified format for the machine's instruction set.\n\nInstruction sets differ in various ways. Instructions of a set might all be the same length or different instructions might have different lengths; they might be smaller than, the same size as, or larger than the word size of the architecture. The number of instructions may be relatively small or large. Instructions may or may not have to be aligned on particular memory boundaries, such as the architecture's word boundary.\n\nAn instruction set needs to execute the circuits of a computer's digital logic level. At the digital level, the program needs to control the computer's registers, bus, memory, ALU, and other hardware components.\n\n### Bytecode\n\nMachine code is similar to yet fundamentally different from bytecode. Like machine code, bytecode is typically generated (i.e. by a compiler) from source code. But, unlike machine code, bytecode is not directly executable by a CPU. An exception is if a processor is designed to use bytecode as its machine code, such as the Pascal MicroEngine or a Java processor. If bytecode is processed by a software interpreter, then that interpreter is a virtual machine for which the bytecode is its machine code.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "IBM 650. The IBM 650, introduced in 1954, was a decimal, word addressed computer with instructions and data stored on a magnetic drum. Each word included ten digits plus sign. Instructions divided the words into a two digit operation code, a four digit address of the data word to be processed and a four digit address of the next instruction to execute. The second address allowed instructions to be placed on the drum near where the drum would be positioned after the previous instruction completed, a practice called optimization.\n\nWith the aid of a physical table of op codes, it was quite feasible to write programs in machine code. IBM provided a form with a grid showing each memory location, so a programmer could keep track of which locations were still available. There was a single-instruction-per-card format that could be loaded directly into the machine and executed.",
+ "connections": [
+  "Computer program",
+  "Compiler"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Machine code?",
+   "back": "In computing, machine code is data encoded and structured to control a computer's central processing unit (CPU) via its programmable interface. A computer program consists primarily of sequences of machine-code instructions."
+  }
+ ],
+ "figure": {
+  "file": "W65C816S_Machine_Code_Monitor.jpeg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/W65C816S_Machine_Code_Monitor.jpeg/960px-W65C816S_Machine_Code_Monitor.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:W65C816S_Machine_Code_Monitor.jpeg",
+  "description": "Screen shot of the output of the machine code monitor of a W65C816S single-board computer following execution of a short program (also illustrated).",
+  "author": "BigDumbDinosaur, representing BCS Technology Limited",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Polymorphic Type Inference for Machine Code",
+   "url": "https://arxiv.org/abs/1603.05495",
+   "summary": "For many compiled languages, source-level types are erased very early in the compilation process. As a result, further compiler passes may convert type-safe source into type-unsafe machine code. Type-unsafe idioms in the original source and type-unsafe optimizations mean that type information in a stripped binary is essentially nonexistent. The problem of recovering high-level types by performing type inference over stripped machine code is called type reconstruction, and offers a useful capability in support of reverse engineering and decompilation. In this paper, we motivate and develop a novel type system and algorithm for machine-code type inference. The features of this type system…",
+   "published": "2016-03-17",
+   "authors": [
+    "Matthew Noonan",
+    "Alexey Loginov",
+    "David Cok"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Machine Code Optimization - Improving Executable Object Code",
+   "url": "https://arxiv.org/abs/1308.4815",
+   "summary": "This dissertation explores classes of compiler optimization techniques that are applicable late in the compilation process, after all executable code for a program has been linked. I concentrate on techniques which, for various reasons, cannot be applied earlier in the compilation process. In addition to a theoretical treatment of this class of optimization techniques, this dissertation reports on an implementation of these techniques in a production environment. I describe the details of the implementation which allows these techniques to be re-targeted easily and report on improvements gained when optimizing production software.",
+   "published": "2013-08-22",
+   "authors": [
+    "Clinton F. Goss"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Generating-Extension-Generator for Machine Code",
+   "url": "https://arxiv.org/abs/2005.06645",
+   "summary": "The problem of \"debloating\" programs for security and performance purposes has begun to see increased attention. Of particular interest in many environments is debloating commodity off-the-shelf (COTS) software, which is most commonly made available to end users as stripped binaries (i.e., neither source code nor symbol-table/debugging information is available). Toward this end, we created a system, called GenXGen[MC], that specializes stripped binaries. Many aspects of the debloating problem can be addressed via techniques from the literature on partial evaluation. However, applying such techniques to real-world programs, particularly stripped binaries, involves non-trivial…",
+   "published": "2020-05-13",
+   "authors": [
+    "Michael Vaughn",
+    "Thomas Reps"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Machine code",
+   "url": "https://en.wikipedia.org/wiki/Machine_code"
+  },
+  {
+   "title": "Wikimedia Commons: W65C816S_Machine_Code_Monitor.jpeg",
+   "url": "https://commons.wikimedia.org/wiki/File:W65C816S_Machine_Code_Monitor.jpeg"
+  },
+  {
+   "title": "Polymorphic Type Inference for Machine Code",
+   "url": "https://arxiv.org/abs/1603.05495"
+  },
+  {
+   "title": "Machine Code Optimization - Improving Executable Object Code",
+   "url": "https://arxiv.org/abs/1308.4815"
+  },
+  {
+   "title": "A Generating-Extension-Generator for Machine Code",
+   "url": "https://arxiv.org/abs/2005.06645"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Machine code\" (revision 1392258775), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Machine_code",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

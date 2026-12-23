@@ -1,0 +1,97 @@
+{
+ "id": "ethics-of-artificial-intelligence",
+ "title": "Ethics of artificial intelligence",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-23T18:47:08+00:00",
+ "tldr": "The ethics of artificial intelligence covers a broad range of topics within AI that are considered to have particular ethical stakes. These include algorithmic biases, fairness, accountability, transparency, privacy, and regulation, particularly where AI systems influence or automate decisions affecting individuals or society.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The field also addresses broader societal and technological challenges, including machine ethics (how to make machines that behave ethically), lethal autonomous weapon systems, arms race dynamics, AI safety and alignment, technological unemployment, AI-enabled misinformation, how to treat certain AI systems if they have a moral status (AI welfare and rights), artificial superintelligence and existential risks. Some application areas may also have particularly important ethical implications, like healthcare, education, criminal justice, or the military.\n\n### Overview\n\nMachine ethics. Machine ethics (or machine morality) is the field of research concerned with designing Artificial Moral Agents (AMAs), robots or artificially intelligent computers that behave morally or as though moral. To account for the nature of these agents, it has been suggested to consider certain philosophical ideas, like the standard characterizations of agency, rational agency, moral agency, and artificial agency, which are related to the concept of AMAs.\n\nThere are discussions on creating tests to see if an AI is capable of making ethical decisions. Alan Winfield concludes that the Turing test is flawed and the requirement for an AI to pass the test is too low.\n\n### Challenges\n\nAlgorithmic biases. AI has become increasingly inherent in facial and voice recognition systems. These systems may be vulnerable to biases and errors introduced by their human creators. The data used to train them can have biases.\n\nAccording to Allison Powell, associate professor at LSE and director of the Data and Society programme, data collection is never neutral and always involves storytelling. She argues that the dominant narrative is that governing with technology is inherently better, faster and cheaper, but proposes instead to make data expensive, and to use it both minimally and valuably, with the cost of its creation factored in. Batya Friedman and Helen Nissenbaum identify three categories of bias in computer systems: existing bias, technical bias, and emergent bias.\n\n### Regulation\n\nAccording to a 2019 report from the Center for the Governance of AI at the University of Oxford, 82% of Americans believe that robots and AI should be carefully managed. Concerns cited ranged from how AI is used in surveillance and in spreading fake content online (known as deep fakes when they include doctored video images and audio generated with help from AI) to cyberattacks, infringements on data privacy, hiring bias, autonomous vehicles, and drones that do not require a human controller. Similarly, according to a five-country study by KPMG and the University of Queensland Australia in 2021, 66–79% of citizens in each country believe that the impact of AI on society is uncertain and unpredictable; 96% of those surveyed expect AI governance challenges to be managed carefully.",
+ "history": "Historically speaking, the investigation of moral and ethical implications of \"thinking machines\" goes back at least to the Enlightenment: Leibniz already posed the question of whether we should attribute intelligence to a mechanism that behaves as if it were a sentient being, and so does Descartes, who describes what could be considered an early version of the Turing test.\n\nThe romantic period has several times envisioned artificial creatures that escape the control of their creator with dire consequences, most famously in Mary Shelley's *Frankenstein*.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Applications of artificial intelligence",
+  "Regulation of artificial intelligence",
+  "Artificial intelligence",
+  "Explainable artificial intelligence",
+  "Friendly artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Ethics of artificial intelligence?",
+   "back": "The ethics of artificial intelligence covers a broad range of topics within AI that are considered to have particular ethical stakes. These include algorithmic biases, fairness, accountability, transparency, privacy, and regulation, particularly where AI systems influence or automate decisions affecting individuals or society."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review of the Ethics of Artificial Intelligence and its Applications in the United States",
+   "url": "https://arxiv.org/abs/2310.05751",
+   "summary": "This study is focused on the ethics of Artificial Intelligence and its application in the United States, the paper highlights the impact AI has in every sector of the US economy and multiple facets of the technological space and the resultant effect on entities spanning businesses, government, academia, and civil society. There is a need for ethical considerations as these entities are beginning to depend on AI for delivering various crucial tasks, which immensely influence their operations, decision-making, and interactions with each other. The adoption of ethical principles, guidelines, and standards of work is therefore required throughout the entire process of AI development,…",
+   "published": "2023-10-09",
+   "authors": [
+    "Esther Taiwo",
+    "Ahmed Akinsola",
+    "Edward Tella",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Ethics of Artificial Intelligence Demarcations",
+   "url": "https://arxiv.org/abs/1904.10239",
+   "summary": "In this paper we present a set of key demarcations, particularly important when discussing ethical and societal issues of current AI research and applications. Properly distinguishing issues and concerns related to Artificial General Intelligence and weak AI, between symbolic and connectionist AI, AI methods, data and applications are prerequisites for an informed debate. Such demarcations would not only facilitate much-needed discussions on ethics on current AI technologies and research. In addition sufficiently establishing such demarcations would also enhance knowledge-sharing and support rigor in interdisciplinary research between technical and social sciences.",
+   "published": "2019-04-23",
+   "authors": [
+    "Anders Braarud Hanssen",
+    "Stefano Nichele"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Building Ethics into Artificial Intelligence",
+   "url": "https://arxiv.org/abs/1812.02953",
+   "summary": "As artificial intelligence (AI) systems become increasingly ubiquitous, the topic of AI governance for ethical decision-making by AI has captured public imagination. Within the AI research community, this topic remains less familiar to many researchers. In this paper, we complement existing surveys, which largely focused on the psychological, social and legal discussions of the topic, with an analysis of recent advances in technical solutions for AI governance. By reviewing publications in leading AI conferences including AAAI, AAMAS, ECAI and IJCAI, we propose a taxonomy which divides the field into four areas: 1) exploring ethical dilemmas; 2) individual ethical decision frameworks; 3)…",
+   "published": "2018-12-07",
+   "authors": [
+    "Han Yu",
+    "Zhiqi Shen",
+    "Chunyan Miao",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ethics of artificial intelligence",
+   "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"
+  },
+  {
+   "title": "A Review of the Ethics of Artificial Intelligence and its Applications in the United States",
+   "url": "https://arxiv.org/abs/2310.05751"
+  },
+  {
+   "title": "Ethics of Artificial Intelligence Demarcations",
+   "url": "https://arxiv.org/abs/1904.10239"
+  },
+  {
+   "title": "Building Ethics into Artificial Intelligence",
+   "url": "https://arxiv.org/abs/1812.02953"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Ethics of artificial intelligence\" (revision 1392914525), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

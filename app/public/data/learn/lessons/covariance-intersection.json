@@ -1,0 +1,90 @@
+{
+ "id": "covariance-intersection",
+ "title": "Covariance intersection",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T18:47:00+00:00",
+ "tldr": "Covariance intersection (CI) is an algorithm for combining two or more estimates of state variables in a Kalman filter when the correlation between them is unknown.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Formulation\n\nItems of information a and b are known and are to be fused into information item c. We know a and b have mean/covariance <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>a</mi><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>b</mi><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math>, but the cross correlation is not known. The covariance intersection update gives mean and covariance for c as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>C</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">=</mo><mi>ω</mi><msup><mi>A</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>ω</mi><mo stretchy=\"false\">)</mo><msup><mi>B</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mspace width=\"0.167em\"></mspace><mo>,</mo></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>c</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>ω</mi><msup><mi>A</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mover><mi>a</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>ω</mi><mo stretchy=\"false\">)</mo><msup><mi>B</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mover><mi>b</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nwhere *ω* is computed to minimize a selected norm, e.g., the trace, or the logarithm of the determinant. While it is necessary to solve an optimization problem for higher dimensions, closed-form solutions exist for lower dimensions.\n\n### Advantages\n\nAccording to a survey paper and, the covariance intersection has the following advantages:\n\n- The identification and computation of the cross covariances are completely avoided.\n- It yields a consistent fused estimate, and thus a non-divergent filter is obtained.\n- The accuracy of the fused estimate outperforms each local one.\n- It gives a common upper bound of actual estimation error variances, which has robustness with respect to unknown correlations.\n\nThese advantages have been demonstrated in the case of simultaneous localization and mapping (SLAM) involving over a million map features/beacons.\n\n### Motivation\n\nIt is widely believed that unknown correlations exist in a diverse range of multi-sensor fusion problems. Neglecting the effects of unknown correlations can result in severe performance degradation, and even divergence. As such, it has attracted and sustained the attention of researchers for decades. However, owing to its intricate, unknown nature, it is not easy to come up with a satisfying scheme to address fusion problems with unknown correlations. If we ignore the correlations, which is the so-called \"naive fusion\", it may lead to filter divergence. To compensate this kind of divergence, a common sub-optimal approach is to artificially increase the system noise. However, this heuristic requires considerable expertise and compromises the integrity of the Kalman filter framework.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "CI can be used in place of the conventional Kalman update equations to ensure that the resulting estimate is conservative, regardless of the correlation between the two estimates, with covariance strictly non-increasing according to the chosen measure. The use of a fixed measure is necessary for rigor to ensure that a sequence of updates does not cause the filtered covariance to increase.",
+ "connections": [
+  "Kalman filter",
+  "Simultaneous localization and mapping",
+  "Sensor fusion"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Covariance intersection?",
+   "back": "Covariance intersection (CI) is an algorithm for combining two or more estimates of state variables in a Kalman filter when the correlation between them is unknown."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Enhanced Sequential Covariance Intersection Fusion",
+   "url": "https://arxiv.org/abs/2110.06598",
+   "summary": "This paper is concerned with the sequential covariance intersection (CI) fusion problem that the fusion result is independent of fusion structure including the fusion order and the number of estimates fused in each sequential fusion. An enhanced sequential CI fusion is first developed to better meet the practical requirements as compared with the existing batch and sequential CI fusion. Meanwhile, it is proved that the enhanced sequential CI fusion ensures the fusion estimate and covariance are unbiased and consistent. Notice that the fusion structure of the enhanced sequential CI fusion is unpredictable in practice, which may have negative impacts on the fusion performance. To this end, a…",
+   "published": "2021-10-13",
+   "authors": [
+    "Zhongyao Hu",
+    "Bo Chen",
+    "Wen-An Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Distributed Poisson multi-Bernoulli filtering via generalised covariance intersection",
+   "url": "https://arxiv.org/abs/2506.18397",
+   "summary": "This paper presents the distributed Poisson multi-Bernoulli (PMB) filter based on the generalised covariance intersection (GCI) fusion rule for distributed multi-object filtering. Since the exact GCI fusion of two PMB densities is intractable, we derive a principled approximation. Specifically, we approximate the power of a PMB density as an unnormalised PMB density, which corresponds to an upper bound of the PMB density. Then, the GCI fusion rule corresponds to the normalised product of two unnormalised PMB densities. We show that the result is a Poisson multi-Bernoulli mixture (PMBM), which can be expressed in closed form. Future prediction and update steps in each filter preserve the…",
+   "published": "2025-06-23",
+   "authors": [
+    "Ángel F. García-Fernández",
+    "Giorgio Battistelli"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "On w-Optimization of the Split Covariance Intersection Filter",
+   "url": "https://arxiv.org/abs/2101.10159",
+   "summary": "The split covariance intersection filter (split CIF) is a useful tool for general data fusion and has the potential to be applied in a variety of engineering tasks. An indispensable optimization step (referred to as w-optimization) involved in the split CIF concerns the performance and implementation efficiency of the Split CIF, but explanation on w-optimization is neglected in the paper [1] that provides a theoretical foundation for the Split CIF. This note complements [1] by providing a theoretical proof for the convexity of the w-optimization problem involved in the split CIF (convexity is always a desired property for optimization problems as it facilitates optimization considerably).",
+   "published": "2021-01-25",
+   "authors": [
+    "Hao Li"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Covariance intersection",
+   "url": "https://en.wikipedia.org/wiki/Covariance_intersection"
+  },
+  {
+   "title": "Enhanced Sequential Covariance Intersection Fusion",
+   "url": "https://arxiv.org/abs/2110.06598"
+  },
+  {
+   "title": "Distributed Poisson multi-Bernoulli filtering via generalised covariance intersection",
+   "url": "https://arxiv.org/abs/2506.18397"
+  },
+  {
+   "title": "On w-Optimization of the Split Covariance Intersection Filter",
+   "url": "https://arxiv.org/abs/2101.10159"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Covariance intersection\" (revision 1379825699), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Covariance_intersection",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

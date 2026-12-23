@@ -1,0 +1,107 @@
+{
+ "id": "control-system",
+ "title": "Control system",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T18:45:10+00:00",
+ "tldr": "A control system manages, commands, directs, or regulates the behavior of other devices or systems using control loops. It can range from a single home heating controller using a thermostat controlling a domestic boiler to large industrial control systems which are used for controlling processes or machines.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The control systems are designed via control engineering process. For continuously modulated control, a feedback controller is used to automatically control a process or operation. The control system compares the value or status of the process variable (PV) being controlled with the desired value or setpoint (SP), and applies the difference as a control signal to bring the process variable output of the plant to the same value as the setpoint. For sequential and combinational logic, software logic, such as in a programmable logic controller, is used.\n\n### Logic control\n\nLogic control systems for industrial and commercial machinery were historically implemented by interconnected electrical relays and cam timers using ladder logic. Today, most such systems are constructed with microcontrollers or more specialized programmable logic controllers (PLCs). The notation of ladder logic is still in use as a programming method for PLCs.\n\nLogic controllers may respond to switches and sensors and can cause the machinery to start and stop various operations through the use of actuators. Logic controllers are used to sequence mechanical operations in many applications. Examples include elevators, washing machines and other systems with interrelated operations. An automatic sequential control system may trigger a series of mechanical actuators in the correct sequence to perform a task.\n\n### On–off control\n\nOn–off control uses a feedback controller that switches abruptly between two states. A simple bi-metallic domestic thermostat can be described as an on-off controller. When the temperature in the room (PV) goes below the user setting (SP), the heater is switched on. Another example is a pressure switch on an air compressor. When the pressure (PV) drops below the setpoint (SP) the compressor is powered. Refrigerators and vacuum pumps contain similar mechanisms. Simple on–off control systems like these can be cheap and effective.\n\n### Fuzzy logic\n\nFuzzy logic is an attempt to apply the easy design of logic controllers to the control of complex continuously varying systems. Basically, a measurement in a fuzzy logic system can be partly true.\n\nThe rules of the system are written in natural language and translated into fuzzy logic. For example, the design for a furnace would start with: \"If the temperature is too high, reduce the fuel to the furnace. If the temperature is too low, increase the fuel to the furnace.\"\n\nMeasurements from the real world (such as the temperature of a furnace) are *fuzzified* and logic is calculated arithmetic, as opposed to Boolean logic, and the outputs are *de-fuzzified* to control equipment.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Hierarchical control system",
+  "Closed-loop controller",
+  "PID controller",
+  "Feedback",
+  "Negative feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Control system?",
+   "back": "A control system manages, commands, directs, or regulates the behavior of other devices or systems using control loops. It can range from a single home heating controller using a thermostat controlling a domestic boiler to large industrial control systems which are used for controlling processes or machines."
+  }
+ ],
+ "figure": {
+  "file": "Loaded_centrifugal_governor_(New_Catechism_of_the_Steam_Engine,_1904).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/b/be/Loaded_centrifugal_governor_%28New_Catechism_of_the_Steam_Engine%2C_1904%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Loaded_centrifugal_governor_(New_Catechism_of_the_Steam_Engine,_1904).jpg",
+  "description": "Loaded centrifugal governor (New Catechism of the Steam Engine, 1904).jpg",
+  "author": "Andy Dingley (scanner)",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Quantifying Security for Networked Control Systems: A Review",
+   "url": "https://arxiv.org/abs/2510.18645",
+   "summary": "Networked Control Systems (NCSs) are integral in critical infrastructures such as power grids, transportation networks, and production systems. Ensuring the resilient operation of these large-scale NCSs against cyber-attacks is crucial for societal well-being. Over the past two decades, extensive research has been focused on developing metrics to quantify the vulnerabilities of NCSs against attacks. Once the vulnerabilities are quantified, mitigation strategies can be employed to enhance system resilience. This article provides a comprehensive overview of methods developed for assessing NCS vulnerabilities and the corresponding mitigation strategies. Furthermore, we emphasize the importance…",
+   "published": "2025-10-21",
+   "authors": [
+    "Sribalaji C. Anand",
+    "Anh Tung Nguyen",
+    "André M. H. Teixeira",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Cybersecurity for Industrial Control Systems: A Survey",
+   "url": "https://arxiv.org/abs/2002.04124",
+   "summary": "Industrial Control System (ICS) is a general term that includes supervisory control & data acquisition (SCADA) systems, distributed control systems (DCS), and other control system configurations such as programmable logic controllers (PLC). ICSs are often found in the industrial sectors and critical infrastructures, such as nuclear and thermal plants, water treatment facilities, power generation, heavy industries, and distribution systems. Though ICSs were kept isolated from the Internet for so long, significant achievable business benefits are driving a convergence between ICSs and the Internet as well as information technology (IT) environments, such as cloud computing. As a result, ICSs…",
+   "published": "2020-02-10",
+   "authors": [
+    "Deval Bhamare",
+    "Maede Zolanvari",
+    "Aiman Erbad",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Flight Control System Design for Autonomous Aerial Surveys of Volcanoes",
+   "url": "https://arxiv.org/abs/2111.11861",
+   "summary": "The controller for a quadrotor working in severe environment is developed in this study. Here, the severe environment indicates the temperature-varying air near the volcano. The controller overcomes the intensively changing temperature above the crater of the volcano which biases the nominal dynamics (25 Celcius). The target Volcano is picked as Satsuma-iojima located in a tiny insular South to the mainland of Japan. The temperature distribution is contributed from previous research by Geological Survey of Japan. To guarantee that the control signal is under the input saturation, a path planning method is developed. Picking the eigenvalue for a system with a moving reference is a novel…",
+   "published": "2021-11-21",
+   "authors": [
+    "Zhe Shen"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Control system",
+   "url": "https://en.wikipedia.org/wiki/Control_system"
+  },
+  {
+   "title": "Wikimedia Commons: Loaded_centrifugal_governor_(New_Catechism_of_the_Steam_Engine,_1904).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Loaded_centrifugal_governor_(New_Catechism_of_the_Steam_Engine,_1904).jpg"
+  },
+  {
+   "title": "Quantifying Security for Networked Control Systems: A Review",
+   "url": "https://arxiv.org/abs/2510.18645"
+  },
+  {
+   "title": "Cybersecurity for Industrial Control Systems: A Survey",
+   "url": "https://arxiv.org/abs/2002.04124"
+  },
+  {
+   "title": "Flight Control System Design for Autonomous Aerial Surveys of Volcanoes",
+   "url": "https://arxiv.org/abs/2111.11861"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Control system\" (revision 1380195685), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Control_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
