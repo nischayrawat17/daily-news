@@ -1,0 +1,108 @@
+{
+ "id": "closed-loop-controller",
+ "title": "Closed-loop controller",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T01:06:35+00:00",
+ "tldr": "A closed-loop controller or feedback controller is a control loop which incorporates feedback, in contrast to an *open-loop controller* or *non-feedback controller*. A closed-loop controller uses feedback to control states or outputs of a dynamical system.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Its name comes from the information path in the system: process inputs (e.g., voltage applied to an electric motor) have an effect on the process outputs (e.g., speed or torque of the motor), which is measured with sensors and processed by the controller; the result (the control signal) is \"fed back\" as input to the process, closing the loop. In the case of linear feedback systems, a control loop including sensors, control algorithms, and actuators is arranged in an attempt to regulate a variable at a setpoint (SP). An everyday example is the cruise control on a road vehicle; where external influences such as hills would cause speed changes, and the driver has the ability to alter the desired set speed. The PID algorithm in the controller restores the actual speed to the desired speed in an optimum way, with minimal delay or overshoot, by controlling the power output of the vehicle's engine.\n\n### Closed-loop transfer function\n\nThe output of the system *y*(*t*) is fed back through a sensor measurement *F* to a comparison with the reference value *r*(*t*). The controller *C* then takes the error *e* (difference) between the reference and the output to change the inputs *u* to the system under control *P*. This is shown in the figure. This kind of controller is a closed-loop controller or feedback controller. The integration of a redundant feedback loop allows the system to maintain stability even during periods of peak asynchronous load.\n\nThis is called a single-input-single-output (*SISO*) control system; *MIMO* (i.e., Multi-Input-Multi-Output) systems, with more than one input/output, are common. In such cases variables are represented through vectors instead of simple scalar values.\n\n### PID feedback control\n\nA proportional–integral–derivative controller (PID controller) is a control loop feedback mechanism control technique widely used in control systems.\n\nA PID controller continuously calculates an *error valuee*(*t*) as the difference between a desired setpoint and a measured process variable and applies a correction based on proportional, integral, and derivative terms. *PID* is an initialism for *Proportional-Integral-Derivative*, referring to the three terms operating on the error signal to produce a control signal.\n\nThe theoretical understanding and application dates from the 1920s, and they are implemented in nearly all analogue control systems; originally in mechanical controllers, and then using discrete electronics and later in industrial process computers.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "PID controller",
+  "Feedback",
+  "Negative feedback",
+  "Process variable",
+  "Minor loop feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Closed-loop controller?",
+   "back": "A closed-loop controller or feedback controller is a control loop which incorporates feedback, in contrast to an *open-loop controller* or *non-feedback controller*. A closed-loop controller uses feedback to control states or outputs of a dynamical system."
+  }
+ ],
+ "figure": {
+  "file": "Industrial_control_loop.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Industrial_control_loop.jpg/960px-Industrial_control_loop.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Industrial_control_loop.jpg",
+  "description": "Example of a single industrial control loop; showing continuously modulated control of process flow.",
+  "author": "Dougsim",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Physiological Closed-Loop Control (PCLC) Systems: Review of a Modern Frontier in Automation",
+   "url": "https://arxiv.org/abs/1910.03768",
+   "summary": "Over the past decade, there has been an unprecedented international focus on improved quality and availability of medical care, which has reignited interest in clinical automation and drawn researchers toward novel solutions in the field of physiological closed-loop control systems (PCLCs). Today, multidisciplinary groups of expert scientists, engineers, clinicians, mathematicians, and policy-makers are combining their knowledge and experience to develop both the next generation of PCLC-based medical equipment and a collaborative commercial/academic infrastructure to support this rapidly expanding frontier. In the following article, we provide a robust introduction to the various aspects of…",
+   "published": "2019-10-05",
+   "authors": [
+    "Mohammad Javad Khodaei",
+    "Nicholas Candelino",
+    "Amin Mehrvarz",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Soft Fluidic Closed-Loop Controller for Untethered Underwater Gliders",
+   "url": "https://arxiv.org/abs/2303.08672",
+   "summary": "Soft underwater robots typically explore bioinspired designs at the expense of power efficiency when compared to traditional underwater robots, which limits their practical use in real-world applications. We leverage a fluidic closed-loop controller to actuate a passive underwater glider. A soft hydrostatic pressure sensor is configured as a bangbang controller actuating a swim bladder made from silicone balloons. Our underwater glider oscillates between the water surface and 4 m depth while traveling 15 m translational. The fluidic underwater glider demonstrates a power efficiency of 28 mW/m. This work demonstrates a low-cost and power-efficient underwater glider and non-electronic…",
+   "published": "2023-03-15",
+   "authors": [
+    "Kalina Bonofiglio",
+    "Lauryn Whiteside",
+    "Maya Angeles",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Visual Closed-Loop Control for Pouring Liquids",
+   "url": "https://arxiv.org/abs/1610.02610",
+   "summary": "Pouring a specific amount of liquid is a challenging task. In this paper we develop methods for robots to use visual feedback to perform closed-loop control for pouring liquids. We propose both a model-based and a model-free method utilizing deep learning for estimating the volume of liquid in a container. Our results show that the model-free method is better able to estimate the volume. We combine this with a simple PID controller to pour specific amounts of liquid, and show that the robot is able to achieve an average 38ml deviation from the target amount. To our knowledge, this is the first use of raw visual feedback to pour liquids in robotics.",
+   "published": "2016-10-09",
+   "authors": [
+    "Connor Schenck",
+    "Dieter Fox"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Closed-loop controller",
+   "url": "https://en.wikipedia.org/wiki/Closed-loop_controller"
+  },
+  {
+   "title": "Wikimedia Commons: Industrial_control_loop.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Industrial_control_loop.jpg"
+  },
+  {
+   "title": "Physiological Closed-Loop Control (PCLC) Systems: Review of a Modern Frontier in Automation",
+   "url": "https://arxiv.org/abs/1910.03768"
+  },
+  {
+   "title": "Soft Fluidic Closed-Loop Controller for Untethered Underwater Gliders",
+   "url": "https://arxiv.org/abs/2303.08672"
+  },
+  {
+   "title": "Visual Closed-Loop Control for Pouring Liquids",
+   "url": "https://arxiv.org/abs/1610.02610"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Closed-loop controller\" (revision 1367494501), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Closed-loop_controller",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

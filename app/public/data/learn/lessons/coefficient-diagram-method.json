@@ -1,0 +1,75 @@
+{
+ "id": "coefficient-diagram-method",
+ "title": "Coefficient diagram method",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T01:08:58+00:00",
+ "tldr": "In control theory, the coefficient diagram method (CDM) is an algebraic approach applied to a polynomial loop in the parameter space.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Method\n\nA special diagram called a \"*coefficient diagram*\" is used as the vehicle to carry the necessary information and as the criterion of good design. The performance of the closed-loop system is monitored by the coefficient diagram.\n\n### Advantages\n\nThe most considerable advantages of CDM can be listed as follows:\n\n- The design procedure is easily understandable, systematic and useful. Therefore, the coefficients of the CDM controller polynomials can be determined more easily than those of the PID or other types of controller. This creates the possibility of an easy realisation for a new designer to control any kind of system.\n- There are explicit relations between the performance parameters specified before the design and the coefficients of the controller polynomials as described in. For this reason, the designer can easily realize many control systems having different performance properties for a given control problem in a wide range of freedom.\n\n### Controller\n\nIt is usually required that the controller for a given plant should be designed under some practical limitations. The controller is desired to be of minimum degree, minimum phase (if possible) and stable. It must have enough bandwidth and power rating limitations. If the controller is designed without considering these limitations, the robustness property will be very poor, even though the stability and time response requirements are met. CDM controllers designed while considering all these problems is of the lowest degree, has a convenient bandwidth and results with a unit step time response without an overshoot. These properties guarantee the robustness, the sufficient damping of the disturbance effects and the low economic property.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Perceptual control theory",
+  "Closed-loop controller",
+  "PID controller",
+  "Minimum phase"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Coefficient diagram method?",
+   "back": "In control theory, the coefficient diagram method (CDM) is an algebraic approach applied to a polynomial loop in the parameter space."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Onboard Multivariable Controller Design for a Small Scale Helicopter Using Coefficient Diagram Method",
+   "url": "https://arxiv.org/abs/0806.0743",
+   "summary": "A mini scale helicopter exhibits not only increased sensitivity to control inputs and disturbances, but also higher bandwidth of its dynamics. These properties make model helicopters, as a flying robot, more difficult to control. The dynamics model accuracy will determine the performance of the designed controller. It is attractive in this regards to have a controller that can accommodate the unmodeled dynamics or parameter changes and perform well in such situations. Coefficient Diagram Method (CDM) is chosen as the candidate to synthesize such a controller due to its simplicity and convenience in demonstrating integrated performance measures including equivalent time constant, stability…",
+   "published": "2008-06-04",
+   "authors": [
+    "A. Budiyono"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A novel computational technique using coefficient diagram method for load frequency control in an interconnected power system",
+   "url": "https://arxiv.org/abs/2208.07054",
+   "summary": "This paper proposes a novel load frequency control (LFC) approach formulated on an optimal structure of the coefficient diagram method (CDM) in a two-area thermal power system. As part of a realistic analysis, nonlinearities related to governor dead band (GDB) and generation rate constraint (GRC) have been considered. In this article, a hybrid CDM method is combined with the optimization of its mathematical equations to achieve an innovative controller. Furthermore, a new metaheuristic optimization technique called the water cycle algorithm (WCA) is used to determine the optimal coefficients of the CDM controller. For the purpose of demonstrating the validity of the proposed scheme, a wide…",
+   "published": "2022-08-15",
+   "authors": [
+    "Jalal Heidary",
+    "Hassan Rastegar"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Coefficient diagram method",
+   "url": "https://en.wikipedia.org/wiki/Coefficient_diagram_method"
+  },
+  {
+   "title": "Onboard Multivariable Controller Design for a Small Scale Helicopter Using Coefficient Diagram Method",
+   "url": "https://arxiv.org/abs/0806.0743"
+  },
+  {
+   "title": "A novel computational technique using coefficient diagram method for load frequency control in an interconnected power system",
+   "url": "https://arxiv.org/abs/2208.07054"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Coefficient diagram method\" (revision 1372389064), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Coefficient_diagram_method",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

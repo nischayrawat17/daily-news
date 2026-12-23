@@ -1,0 +1,93 @@
+{
+ "id": "autostereogram",
+ "title": "Autostereogram",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T01:10:18+00:00",
+ "tldr": "An autostereogram is a two-dimensional (2D) image that can create the optical illusion of a three-dimensional (3D) scene. Autostereograms use only one image to accomplish the effect while normal stereograms require two.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The 3D scene in an autostereogram is often unrecognizable until it is viewed properly, unlike typical stereograms. Viewing any kind of stereogram properly may cause the viewer to experience vergence–accommodation conflict. The optical illusion of an autostereogram is one of depth perception and involves stereopsis: depth perception arising from the different perspective each eye has of a three-dimensional scene, called binocular parallax. Individuals with disordered binocular vision and who cannot perceive depth may require a wiggle stereogram to achieve a similar effect. The simplest type of autostereogram consists of a horizontally repeating pattern, with small changes throughout, that looks like wallpaper. When viewed with proper vergence, the repeating patterns appear to float above or below the background.\n\n### How they work\n\nSimple wallpaper. Stereopsis, or stereo vision, is the visual blending of two similar but not identical images into one, with resulting visual perception of solidity and depth. In the human brain, stereopsis results from complex mechanisms that form a three-dimensional impression by matching each point (or set of points) in one eye's view with the equivalent point (or set of points) in the other eye's view. Using binocular disparity, the brain derives the points' positions in the otherwise inscrutable *z*-axis (depth).\n\nWhen the brain is presented with a repeating pattern like wallpaper, it has difficulty matching the two eyes' views accurately.\n\n### Mechanisms for viewing\n\nMuch advice exists about seeing the intended three-dimensional image in an autostereogram. While some people may quickly see the 3D image in an autostereogram with little effort, others must learn to train their eyes to decouple eye convergence from lens focusing.\n\nNot every person can see the 3D illusion in autostereograms. Because autostereograms are constructed based on stereo vision, persons with a variety of visual impairments, even those affecting only one eye, are unable to see the three-dimensional images.\n\nPeople with amblyopia (also known as lazy eye) are unable to see the three-dimensional images. Children with poor or dysfunctional eyesight during a critical period in childhood may grow up stereoblind, as their brains are not stimulated by stereo images during the critical period.\n\n### Terminology\n\n- Stereogram and autostereogram\n\n*Stereogram* was originally used to describe as a pair of 2D images used in stereoscope to present a 3D image to viewers. The \"auto\" in *autostereogram* describes an image that does not require a stereoscope. The term *stereogram* is now often used interchangeably with *autostereogram*. Dr. Christopher Tyler, inventor of the autostereogram, consistently refers to single image stereograms as autostereograms to distinguish them from other forms of stereograms.\n\n- Random dot stereogram (RDS)\n\nRandom dot stereogram, describes a pair of 2D images containing random dots which, when viewed with a stereoscope, produced a 3D image. The term is now often used interchangeably with random dot autostereogram.\n\n- Single image stereogram (SIS)\n\nSingle image stereogram (SIS).",
+ "history": "In 1593, Giambattista della Porta viewed one page of a book with one eye and another page with the other eye. He was able to read one of the pages, the other being invisible, and switch \"the visual virtue\" to read the other page, the first becoming invisible. This is an early example of dissociating vergence from accommodation—a necessary ability for seeing autostereograms. However, Porta saw competition between images viewed by the two eyes, binocular rivalry.\n\nIt was not until 1838 that the Charles Wheatstone published an example of cooperation between the images in the two eyes: stereopsis (binocular depth perception). He explained that the depth arose from differences in the horizontal positions of the images in the two eyes.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "ASCII stereogram",
+  "Depth perception",
+  "Stereopsis",
+  "Binocular vision",
+  "Binocular disparity"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Autostereogram?",
+   "back": "An autostereogram is a two-dimensional (2D) image that can create the optical illusion of a three-dimensional (3D) scene. Autostereograms use only one image to accomplish the effect while normal stereograms require two."
+  }
+ ],
+ "figure": {
+  "file": "Stereogram_Tut_Random_Dot_Shark.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Stereogram_Tut_Random_Dot_Shark.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Stereogram_Tut_Random_Dot_Shark.png",
+  "description": "Autostereogram Tutorial Random Dot Shark Description: Random dot stereogram showing a shark, to be watched with \"wall-eyed\" Source: Fred Hsu, March 2005. This random dot autostereogram encodes a 3D scene of a (colorfully dotted) shark swimming before a (colorfully dotted) background, like this: It…",
+  "author": "No machine-readable author provided. Fred Hsu assumed (based on copyright claims).",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "NeuralMagicEye: Learning to See and Understand the Scene Behind an Autostereogram",
+   "url": "https://arxiv.org/abs/2012.15692",
+   "summary": "An autostereogram, a.k.a. magic eye image, is a single-image stereogram that can create visual illusions of 3D scenes from 2D textures. This paper studies an interesting question that whether a deep CNN can be trained to recover the depth behind an autostereogram and understand its content. The key to the autostereogram magic lies in the stereopsis - to solve such a problem, a model has to learn to discover and estimate disparity from the quasi-periodic textures. We show that deep CNNs embedded with disparity convolution, a novel convolutional layer proposed in this paper that simulates stereopsis and encodes disparity, can nicely solve such a problem after being sufficiently trained on a…",
+   "published": "2020-12-31",
+   "authors": [
+    "Zhengxia Zou",
+    "Tianyang Shi",
+    "Yi Yuan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Depth Perception in Autostereograms: 1/f-Noise is Best",
+   "url": "https://arxiv.org/abs/1506.05036",
+   "summary": "An autostereogram is a single image that encodes depth information that pops out when looking at it. The trick is achieved by replicating a vertical strip that sets a basic two-dimensional pattern with disparity shifts that encode a three-dimensional scene. It is of interest to explore the dependency between the ease of perceiving depth in autostereograms and the choice of the basic pattern used for generating them. In this work we confirm a theory proposed by Bruckstein et al. to explain the process of autostereographic depth perception, providing a measure for the ease of \"locking into\" the depth profile, based on the spectral properties of the basic pattern used. We report the results of…",
+   "published": "2015-06-16",
+   "authors": [
+    "Yael Yankelevsky",
+    "Ishai Shvartz",
+    "Tamar Avraham",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Autostereogram",
+   "url": "https://en.wikipedia.org/wiki/Autostereogram"
+  },
+  {
+   "title": "Wikimedia Commons: Stereogram_Tut_Random_Dot_Shark.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Stereogram_Tut_Random_Dot_Shark.png"
+  },
+  {
+   "title": "NeuralMagicEye: Learning to See and Understand the Scene Behind an Autostereogram",
+   "url": "https://arxiv.org/abs/2012.15692"
+  },
+  {
+   "title": "Depth Perception in Autostereograms: 1/f-Noise is Best",
+   "url": "https://arxiv.org/abs/1506.05036"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Autostereogram\" (revision 1387391864), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Autostereogram",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "amplitude-amplification",
+ "title": "Amplitude amplification",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T01:08:14+00:00",
+ "tldr": "Amplitude amplification is a technique in quantum computing that generalizes the idea behind Grover's search algorithm, and gives rise to a family of quantum algorithms. It was discovered by Gilles Brassard and Peter Høyer in 1997, and independently rediscovered by Lov Grover in 1998.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In a quantum computer, amplitude amplification can be used to obtain a quadratic speedup over several classical algorithms.\n\n### Algorithm\n\nThe derivation presented here roughly follows the one given by Brassard et al. in 2000. Assume we have an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math>-dimensional Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℋ</mi></mrow></mstyle></mrow></math> representing the state space of a quantum system, spanned by the orthonormal computational basis states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi><mo stretchy=\"false\">:=</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">⟩</mo><msubsup><mo stretchy=\"false\">}</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>N</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msubsup></mstyle></mrow></math>. Furthermore assume we have a Hermitian projection operator <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">:</mo><mrow><mi>ℋ</mi></mrow><mo stretchy=\"false\">→</mo><mrow><mi>ℋ</mi></mrow></mstyle></mrow></math>. Alternatively, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math> may be given in terms of a Boolean oracle function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>χ</mi><mo stretchy=\"false\">:</mo><mrow><mi>ℤ</mi></mrow><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math> and an orthonormal operational basis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>B</mi><mrow><mrow><mtext>op</mtext></mrow></mrow></msub><mo stretchy=\"false\">:=</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><msubsup><mo stretchy=\"false\">}</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>N</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msubsup></mstyle></mrow></math>, in which case\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">:=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>χ</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow></munder><mo stretchy=\"false\">|</mo><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">⟨</mo><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">|</mo></mstyle></mrow></math>.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math> can be used to partition <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℋ</mi></mrow></mstyle></mrow></math> into a direct sum of two mutually orthogonal subspaces, the *good* subspace <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℋ</mi></mrow><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> and the *bad* subspace <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℋ</mi></mrow><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><msub><mrow><mi>ℋ</mi></mrow><mrow><mn>1</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">:=</mo><mrow><mtext>Image</mtext></mrow><mspace width=\"0.278em\"></mspace><mi>P</mi></mtd><mtd><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">span</mi><mo>⁡</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">∈</mo><msub><mi>B</mi><mrow><mrow><mtext>op</mtext></mrow></mrow></msub><mspace width=\"0.278em\"></mspace><mo stretchy=\"false\">|</mo><mspace width=\"0.278em\"></mspace><mi>χ</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">}</mo><mo>,</mo></mtd></mtr><mtr><mtd><msub><mrow><mi>ℋ</mi></mrow><mrow><mn>0</mn></mrow></msub></mtd><mtd><mrow></mrow><mo stretchy=\"false\">:=</mo><mrow><mtext>Ker</mtext></mrow><mspace width=\"0.278em\"></mspace><mi>P</mi></mtd><mtd><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">span</mi><mo>⁡</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">|</mo><msub><mi>ω</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">∈</mo><msub><mi>B</mi><mrow><mrow><mtext>op</mtext></mrow></mrow></msub><mspace width=\"0.278em\"></mspace><mo stretchy=\"false\">|</mo><mspace width=\"0.278em\"></mspace><mi>χ</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">.</mo></mtd></mtr></mtable></mstyle></mrow></math>In other words, we are defining a \"*good subspace*\" <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℋ</mi></mrow><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> via the projector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math>.\n\n### Quantum counting\n\nSuppose that the number of *good* entries is unknown. We aim to estimate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>G</mi><mo>~</mo></mover></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>δ</mi><mo stretchy=\"false\">)</mo><mi>G</mi><mo stretchy=\"false\">≤</mo><mover><mi>G</mi><mo>~</mo></mover><mo stretchy=\"false\">≤</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">+</mo><mi>δ</mi><mo stretchy=\"false\">)</mo><mi>G</mi></mstyle></mrow></math> for small <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>δ</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math>. We can solve for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>G</mi><mo>~</mo></mover></mstyle></mrow></math> by applying the quantum phase estimation algorithm on unitary operator <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi></mstyle></mrow></math>.\n\nSince <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow><mrow><mn>2</mn><mi>i</mi><mi>θ</mi></mrow></mrow></msup></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>2</mn><mi>i</mi><mi>θ</mi></mrow></mrow></msup></mstyle></mrow></math> are the only two eigenvalues of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Q</mi></mstyle></mrow></math>, we can let their corresponding eigenvectors be <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. We can find the eigenvalue <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow><mrow><mn>2</mn><mi>i</mi><mi>θ</mi></mrow></mrow></msup></mstyle></mrow></math> of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, which in this case is equivalent to estimating the phase <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math>. This can be done by applying Fourier transforms and controlled unitary operations, as described in the quantum phase estimation algorithm. With the estimate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>θ</mi><mo>~</mo></mover></mstyle></mrow></math>, we can estimate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>sin</mi><mo>⁡</mo><mi>θ</mi></mstyle></mrow></math>, which in turn estimates <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>.\n\nSuppose we want to estimate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>θ</mi></mstyle></mrow></math> with arbitrary starting state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>s</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, instead of the eigenvectors <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>ψ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Assume we have an unsorted database with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> elements, and an oracle function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>χ</mi></mstyle></mrow></math> which can recognize the *good* entries we are searching for, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>B</mi><mrow><mrow><mtext>op</mtext></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mi>B</mi></mstyle></mrow></math> for simplicity.\n\nIf there are <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> *good* entries in the database in total, then we can find them by initializing a quantum register <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> qubits where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">=</mo><mi>N</mi></mstyle></mrow></math> into a uniform superposition of all the database elements <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> such that\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mi>N</mi></msqrt></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>N</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>\n\nand running the above algorithm. In this case the overlap of the initial state with the *good* subspace is equal to the square root of the frequency of the *good* entries in the database, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mi>P</mi><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><mrow><msqrt><mrow><mi>G</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mi>N</mi></mrow></msqrt></mrow></mstyle></mrow></math>. If <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≪</mo><mn>1</mn></mstyle></mrow></math>, we can approximate the number of required iterations as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><mrow><mo>⌊</mo><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mrow><mn>4</mn><mi>θ</mi></mrow></mrow></mfrac></mrow><mo>⌋</mo></mrow><mo stretchy=\"false\">≈</mo><mrow><mo>⌊</mo><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mrow><mn>4</mn><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo>⌋</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mo>⌊</mo><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac></mrow><mrow><msqrt><mrow><mfrac><mrow><mi>N</mi></mrow><mrow><mi>G</mi></mrow></mfrac></mrow></msqrt></mrow><mo>⌋</mo></mrow><mo stretchy=\"false\">=</mo><mi>O</mi><mo stretchy=\"false\">(</mo><mrow><msqrt><mi>N</mi></msqrt></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nMeasuring the state will now give one of the *good* entries with high probability.",
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "BHT algorithm",
+  "Bernstein–Vazirani algorithm",
+  "Deutsch–Jozsa algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Amplitude amplification?",
+   "back": "Amplitude amplification is a technique in quantum computing that generalizes the idea behind Grover's search algorithm, and gives rise to a family of quantum algorithms. It was discovered by Gilles Brassard and Peter Høyer in 1997, and independently rediscovered by Lov Grover in 1998."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Superlinear Amplitude Amplification",
+   "url": "https://arxiv.org/abs/0806.0154",
+   "summary": "Quantum search/amplitude amplification algorithms are designed to be able to amplify the amplitude in the target state linearly with the number of operations. Since the probability is the square of the amplitude, this results in the success probability rising quadratically with the number of operations. This paper presents a new kind of quantum search algorithm in which the amplitude of the target state, itself increases quadratically with the number of operations. However, the domain of applications of this is much more limited than standard amplitude amplification.",
+   "published": "2008-06-02",
+   "authors": [
+    "Lov K. Grover"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Amplitude Amplification Operators",
+   "url": "https://arxiv.org/abs/2105.09559",
+   "summary": "In this work, we show the characterization of quantum iterations that would generally construct quantum amplitude amplification algorithms with a quadratic speedup, namely, quantum amplitude amplification operators (QAAOs). Exact quantum search algorithms that find a target with certainty and with a quadratic speedup can be composed of sequential applications of QAAO: existing quantum amplitude amplification algorithms thus turn out to be sequences of QAAOs. We show that an optimal and exact quantum amplitude amplification algorithm corresponds to the Grover algorithm together with a single iteration of QAAO. We then realize 3-qubit QAAOs with the current quantum technologies via…",
+   "published": "2021-05-20",
+   "authors": [
+    "Hyeokjea Kwon",
+    "Joonwoo Bae"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Amplitude Amplification and Estimation",
+   "url": "https://arxiv.org/abs/quant-ph/0005055v1",
+   "summary": "Consider a Boolean function $χ: X \\to \\{0,1\\}$ that partitions set $X$ between its good and bad elements, where $x$ is good if $χ(x)=1$ and bad otherwise. Consider also a quantum algorithm $\\mathcal A$ such that $A |0\\rangle= \\sum_{x\\in X} α_x |x\\rangle$ is a quantum superposition of the elements of $X$, and let $a$ denote the probability that a good element is produced if $A |0\\rangle$ is measured. If we repeat the process of running $A$, measuring the output, and using $χ$ to check the validity of the result, we shall expect to repeat $1/a$ times on the average before a solution is found. *Amplitude amplification* is a process that allows to find a good $x$ after an expected number of…",
+   "published": "2000-05-15",
+   "authors": [
+    "Gilles Brassard",
+    "Peter Hoyer",
+    "Michele Mosca",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Amplitude amplification",
+   "url": "https://en.wikipedia.org/wiki/Amplitude_amplification"
+  },
+  {
+   "title": "Superlinear Amplitude Amplification",
+   "url": "https://arxiv.org/abs/0806.0154"
+  },
+  {
+   "title": "Quantum Amplitude Amplification Operators",
+   "url": "https://arxiv.org/abs/2105.09559"
+  },
+  {
+   "title": "Quantum Amplitude Amplification and Estimation",
+   "url": "https://arxiv.org/abs/quant-ph/0005055v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Amplitude amplification\" (revision 1346150076), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Amplitude_amplification",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

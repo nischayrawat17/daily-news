@@ -1,0 +1,93 @@
+{
+ "id": "computing-platform",
+ "title": "Computing platform",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-23T01:08:28+00:00",
+ "tldr": "A computing platform, digital platform, or software platform is the infrastructure on which software is executed. While the individual components of a computing platform may be obfuscated under layers of abstraction, the *summation of the required components comprise the computing platform*.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Sometimes, the most relevant layer for a specific software is called a computing platform in itself to facilitate the communication, referring to the whole using only one of its attributes – i.e. using a metonymy. For example, in a single computer system, this would be the computer's architecture, operating system (OS), and runtime libraries. In the case of an application program or a computer video game, the most relevant layer is the operating system, so it can be called a platform itself (hence the term cross-platform for software that can be executed on multiple OSes, in this context). In a multi-computer system, such as in the case of offloading processing, it would encompass both the host computer's hardware, operating system (OS), and runtime libraries along with other computers utilized for processing that are accessed via application programming interfaces or a web browser.\n\n### Components\n\nPlatforms may also include:\n\n- Hardware alone, in the case of small embedded systems. Embedded systems can access hardware directly, without an OS; this is referred to as running on \"bare metal\".\n- Device drivers and firmware.\n- A browser in the case of web-based software. The browser itself runs on a hardware+OS platform, but this is not relevant to software running within the browser.\n- An application, such as a spreadsheet or word processor, which hosts software written in an application-specific scripting language, such as an Excel macro. This can be extended to writing fully-fledged applications with the Microsoft Office suite as a platform.\n- Software frameworks that provide ready-made functionality.\n- Cloud computing and Platform as a Service.\n\n### Operating system examples\n\nDesktop, laptop, server. - Unix and Unix-like\n\n- BSD\n\n- SunOS\n- NeXTSTEP\n\n- Darwin\n\n- macOS\n- OpenDarwin\n- 386BSD\n\n- NetBSD\n\n- OpenBSD\n- FreeBSD\n\n- DragonFly BSD\n- System V\n\n- HP-UX\n- IBM AIX\n- A/UX\n- Solaris\n\n- OpenSolaris\n\n- illumos\n\n- OpenIndiana\n- Minix\n- GNU Hurd\n- Linux\n\n- Android\n- ChromeOS\n- QubesOS\n- OSF/1\n\n- Tru64 UNIX\n- z/OS\n- VM\n- OpenVMS\n- QNX\n- Classic Mac OS\n- AmigaOS\n- MS-DOS\n- Windows\n- BeOS\n\n- Haiku\n- HarmonyOS\n\nMobile. - Newton OS\n- Palm OS\n- Symbian\n- BlackBerry OS\n- Windows Mobile\n- Unix and Unix-like\n\n- iOS\n\n- iPadOS\n- watchOS\n- Linux\n\n- Android\n\n- Fire OS\n- LineageOS\n- webOS\n- Bada\n- Ubuntu Touch\n- Tizen\n- Firefox OS\n\n- KaiOS\n- Sailfish OS\n- LuneOS\n- postmarketOS\n- Windows\n\n- Windows Phone\n- Windows 10 Mobile\n- BlackBerry 10\n- HarmonyOS\n- Fuchsia\n\n### Software examples\n\n- Shockwave\n- Binary Runtime Environment for Wireless (BREW)\n- Cocoa\n- Cocoa Touch\n- .NET\n\n- Mono\n- .NET Framework\n- Silverlight\n- Flash\n\n- AIR\n- Java\n\n- Java ME\n- Java SE\n- Java EE\n- JavaFX\n- JavaFX Mobile\n- LiveCode\n- Microsoft XNA\n- Mozilla Prism, XUL and XULRunner\n- Mozilla WebExtensions API is modeled after Google Chrome's API. Thus Firefox extensions are now largely compatible with their Chrome counterparts.\n- Web platform\n- Oracle Database\n- Qt\n- SAP NetWeaver\n- Universal Windows Platform\n\n- Windows Runtime\n- HMS Core\n- Cangjie\n- ArkTS\n- ArkUI\n\n- ArkUI-X\n- Huawei Phoenix Engine\n\n- Phoenix Engine Ray Shop",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Cloud computing",
+  "Edge computing",
+  "Neuromorphic computing",
+  "Quantum computing",
+  "Video game"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Computing platform?",
+   "back": "A computing platform, digital platform, or software platform is the infrastructure on which software is executed. While the individual components of a computing platform may be obfuscated under layers of abstraction, the *summation of the required components comprise the computing platform*."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An initial performance review of software components for a heterogeneous computing platform",
+   "url": "https://arxiv.org/abs/1701.00117",
+   "summary": "The design of embedded systems is a complex activity that involves a lot of decisions. With high performance demands of present day usage scenarios and software, they often involve energy hungry state-of-the-art computing units. While focusing on power consumption of computing units, the physical properties of software are often ignored. Recently, there has been a growing interest to quantify and model the physical footprint of software (e.g. consumed power, generated heat, execution time, etc.), and a component based approach facilitates methods for describing such properties. Based on these, software architects can make energy-efficient software design solutions. This paper presents power…",
+   "published": "2016-12-31",
+   "authors": [
+    "Ivan Švogor"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Comparative Review of Cloud Computing Platforms for Data Science Workflows",
+   "url": "https://arxiv.org/abs/2208.14515",
+   "summary": "With the advantages that cloud computing offers in terms of platform as a service, software as a service, and infrastructure as a service, data engineers and data scientists are able to leverage cloud computing for their ETL/ELT (extract, transform and load) and ML (machine learning) requirements and deployments. The proposed framework for the comparative review of cloud computing platforms for data science workflows uses an amalgamation of the analytical hierarchy process, Saaty's fundamental scale of absolute numbers, and a selection of relevant evaluation criteria (namely: automation, error handling, fault tolerance, performance quality, unit testing, data encryption, monitoring, role…",
+   "published": "2022-08-30",
+   "authors": [
+    "Mohammad Rehman",
+    "Hairong Wang"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Literature Survey on Ontology of Different Computing Platforms in Smart Environments",
+   "url": "https://arxiv.org/abs/1803.00087",
+   "summary": "Smart environments integrates various types of technologies, including cloud computing, fog computing, and the IoT paradigm. In such environments, it is essential to organize and manage efficiently the broad and complex set of heterogeneous resources. For this reason, resources classification and categorization becomes a vital issue in the control system. In this paper we make an exhaustive literature survey about the various computing systems and architectures which defines any type of ontology in the context of smart environments, considering both, authors that explicitly propose resources categorization and authors that implicitly propose some resources classification as part of their…",
+   "published": "2018-02-28",
+   "authors": [
+    "Souvik Sengupta",
+    "Jordi Garcia",
+    "Xavi Masip-Bruin"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Computing platform",
+   "url": "https://en.wikipedia.org/wiki/Computing_platform"
+  },
+  {
+   "title": "An initial performance review of software components for a heterogeneous computing platform",
+   "url": "https://arxiv.org/abs/1701.00117"
+  },
+  {
+   "title": "Comparative Review of Cloud Computing Platforms for Data Science Workflows",
+   "url": "https://arxiv.org/abs/2208.14515"
+  },
+  {
+   "title": "A Literature Survey on Ontology of Different Computing Platforms in Smart Environments",
+   "url": "https://arxiv.org/abs/1803.00087"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Computing platform\" (revision 1392635175), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Computing_platform",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

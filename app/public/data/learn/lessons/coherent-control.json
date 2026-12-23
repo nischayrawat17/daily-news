@@ -1,0 +1,92 @@
+{
+ "id": "coherent-control",
+ "title": "Coherent control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T01:09:54+00:00",
+ "tldr": "Coherent control is a quantum mechanics-based method for controlling dynamic processes by light. The basic principle is to control quantum interference phenomena, typically by shaping the phase of laser pulses.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The basic ideas have proliferated, finding vast application in spectroscopy, mass spectra, quantum information processing, laser cooling, ultracold physics and more.\n\n### Brief history\n\nThe initial idea was to control the outcome of chemical reactions. Two approaches were pursued:\n\n- in the time domain, a \"pump-dump\" scheme where the control is the time delay between pulses\n- in the frequency domain, interfering pathways controlled by one and three photons.\n\nThe two basic methods eventually merged with the introduction of optimal control theory.\n\nExperimental realizations soon followed in the time domain and in the frequency domain. Two interlinked developments accelerated the field of coherent control: experimentally, it was the development of pulse shaping by a spatial light modulator and its employment in coherent control. The second development was the idea of automatic feedback control and its experimental realization.\n\n### Controllability\n\nCoherent control aims to steer a quantum system from an initial state to a target state via an external field. For given initial and final (target) states, the coherent control is termed *state-to-state control*. A generalization is steering simultaneously an arbitrary set of initial pure states to an arbitrary set of final states i.e. controlling a unitary transformation or more generally a quantum channel. Such an application sets the foundation for a quantum gate operation.\n\nControllability of a closed quantum system has been addressed by Tarn and Clark. Their theorem based in control theory states that for a finite-dimensional, closed-quantum system, the system is completely controllable, i.e.\n\n### Constructive approach to coherent control\n\nThe constructive approach uses a set of predetermined control fields for which the control outcome can be inferred.\n\nThe pump dump scheme in the time domain and the three vs one photon interference scheme in the frequency domain are prime examples. Another constructive approach is based on adiabatic ideas. The most well studied method is Stimulated raman adiabatic passage STIRAP which employs an auxiliary state to achieve complete state-to-state population transfer.\n\nOne of the most prolific generic pulse shapes is a chirped pulse a pulse with a varying frequency in time.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Optimal control",
+  "Control theory",
+  "Pulse shaping"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Coherent control?",
+   "back": "Coherent control is a quantum mechanics-based method for controlling dynamic processes by light. The basic principle is to control quantum interference phenomena, typically by shaping the phase of laser pulses."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Coherency Control in Power Systems",
+   "url": "https://arxiv.org/abs/2511.05391",
+   "summary": "This paper proposes a coherency control strategy for Inverter-Based Resources (IBRs) to establish coherence among power system devices. Using the equivalence of the Complex Frequency (CF) of the injected currents as the definition for coherency among devices, the control enforces an output current with a proportional magnitude and a constant phase shift relative to a reference. This formulation makes the control technology-agnostic, enabling coherency with any type of resource. Case studies based on the two-area and IEEE 39-bus systems demonstrate the controller's potential to improve damping and overall dynamic behavior. The paper further evaluates practical implementation aspects…",
+   "published": "2025-11-07",
+   "authors": [
+    "Rodrigo Bernal",
+    "Ignacio Ponce",
+    "Federico Milano"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Robustness of quantum algorithms against coherent control errors",
+   "url": "https://arxiv.org/abs/2303.00618",
+   "summary": "Coherent control errors, for which ideal Hamiltonians are perturbed by unknown multiplicative noise terms, are a major obstacle for reliable quantum computing. In this paper, we present a framework for analyzing the robustness of quantum algorithms against coherent control errors using Lipschitz bounds. We derive worst-case fidelity bounds which show that the resilience against coherent control errors is mainly influenced by the norms of the Hamiltonians generating the individual gates. These bounds are explicitly computable even for large circuits, and they can be used to guarantee fault-tolerance via threshold theorems. Moreover, we apply our theoretical framework to derive a novel…",
+   "published": "2023-03-01",
+   "authors": [
+    "Julian Berberich",
+    "Daniel Fink",
+    "Christian Holm"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Guaranteed Cost Dynamic Coherent Control for Uncertain Linear Quantum Systems",
+   "url": "https://arxiv.org/abs/1508.02485",
+   "summary": "This paper concerns a class of uncertain linear quantum systems subject to quadratic perturbations in the system Hamiltonian. A small gain approach is used to evaluate the performance of the given quantum system. In order to get improved control performance, we propose two methods to design a coherent controller for the system. One is to formulate a static quantum controller by adding a controller Hamiltonian to the given system, and the other is to build a dynamic quantum controller which is directly coupled to the given system. Both controller design methods are given in terms of LMIs and a non-convex equality. Hence, a rank constrained LMI method is used as a numerical procedure. An…",
+   "published": "2015-08-11",
+   "authors": [
+    "Chengdi Xiang",
+    "Ian R. Petersen",
+    "Daoyi Dong"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Coherent control",
+   "url": "https://en.wikipedia.org/wiki/Coherent_control"
+  },
+  {
+   "title": "Coherency Control in Power Systems",
+   "url": "https://arxiv.org/abs/2511.05391"
+  },
+  {
+   "title": "Robustness of quantum algorithms against coherent control errors",
+   "url": "https://arxiv.org/abs/2303.00618"
+  },
+  {
+   "title": "Guaranteed Cost Dynamic Coherent Control for Uncertain Linear Quantum Systems",
+   "url": "https://arxiv.org/abs/1508.02485"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Coherent control\" (revision 1391448455), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Coherent_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
