@@ -1,0 +1,97 @@
+{
+ "id": "control-reconfiguration",
+ "title": "Control reconfiguration",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T09:42:00+00:00",
+ "tldr": "Control reconfiguration is an active approach in control theory to achieve fault-tolerant control for dynamic systems. It is used when severe faults, such as actuator or sensor outages, cause a break-up of the control loop, which must be restructured to prevent failure at the system level.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In addition to loop restructuring, the controller parameters must be adjusted to accommodate changed plant dynamics. Control reconfiguration is a building block toward increasing the dependability of systems under feedback control.\n\n### Reconfiguration problem\n\nFault modelling. The figure to the right shows a plant controlled by a controller in a standard control loop.\n\nThe nominal linear model of the plant is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>{</mo><mtable><mtr><mtd><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover></mtd><mtd><mo stretchy=\"false\">=</mo><mrow><mi>𝐀</mi></mrow><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">+</mo><mrow><mi>𝐁</mi></mrow><mrow><mi>𝐮</mi></mrow></mtd></mtr><mtr><mtd><mrow><mi>𝐲</mi></mrow></mtd><mtd><mo stretchy=\"false\">=</mo><mrow><mi>𝐂</mi></mrow><mrow><mi>𝐱</mi></mrow></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow></mstyle></mrow></math>\n\nThe plant subject to a fault (indicated by a red arrow in the figure) is modelled in general by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>{</mo><mtable><mtr><mtd><msub><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mrow><mi>f</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝐀</mi></mrow><mrow><mi>f</mi></mrow></msub><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>f</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mrow><mi>𝐁</mi></mrow><mrow><mi>f</mi></mrow></msub><mrow><mi>𝐮</mi></mrow></mtd></mtr><mtr><mtd><msub><mrow><mi>𝐲</mi></mrow><mrow><mi>f</mi></mrow></msub></mtd><mtd><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝐂</mi></mrow><mrow><mi>f</mi></mrow></msub><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>f</mi></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow></mstyle></mrow></math>\n\nwhere the subscript <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> indicates that the system is faulty. This approach models multiplicative faults by modified system matrices. Specifically, actuator faults are represented by the new input matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐁</mi></mrow><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math>, sensor faults are represented by the output map <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐂</mi></mrow><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math>, and internal plant faults are represented by the system matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐀</mi></mrow><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math>.\n\n### Reconfiguration approaches\n\nFault hiding. This paradigm aims at keeping the nominal controller in the loop. To this end, a reconfiguration block can be placed between the faulty plant and the nominal controller. Together with the faulty plant, it forms the reconfigured plant. The reconfiguration block has to fulfill the requirement that the behaviour of the reconfigured plant matches the behaviour of the nominal, that is fault-free plant.\n\nLinear model following. In linear model following, a formal feature of the nominal closed loop is attempted to be recovered. In the classical pseudo-inverse method, the closed loop system matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">=</mo><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐁</mi></mrow><mrow><mi>𝐊</mi></mrow></mstyle></mrow></math> of a state-feedback control structure is used. The new controller <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐊</mi></mrow><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math> is found to approximate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math> in the sense of an induced matrix norm.\n\n### Mathematical tools and frameworks\n\nThe methods by which reconfiguration is achieved differ considerably. The following list gives an overview of mathematical approaches that are commonly used.\n\n- Adaptive control (AC)\n- Disturbance decoupling (DD)\n- Eigenstructure assignment (EA)\n- Gain scheduling (GS)/linear parameter varying (LPV)\n- Generalised internal model control (GIMC)\n- Intelligent control (IC)\n- Linear matrix inequality (LMI)\n- Linear-quadratic regulator (LQR)\n- Model following (MF)\n- Model predictive control (MPC)\n- Pseudo-inverse method (PIM)\n- Robust control techniques",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Perceptual control theory",
+  "Closed-loop controller",
+  "PID controller",
+  "Feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Control reconfiguration?",
+   "back": "Control reconfiguration is an active approach in control theory to achieve fault-tolerant control for dynamic systems. It is used when severe faults, such as actuator or sensor outages, cause a break-up of the control loop, which must be restructured to prevent failure at the system level."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Robotic Assembly Control Reconfiguration Based on Transfer Reinforcement Learning for Objects with Different Geometric Features",
+   "url": "https://arxiv.org/abs/2211.02443",
+   "summary": "Robotic force-based compliance control is a preferred approach to achieve high-precision assembly tasks. When the geometric features of assembly objects are asymmetric or irregular, reinforcement learning (RL) agents are gradually incorporated into the compliance controller to adapt to complex force-pose mapping which is hard to model analytically. Since force-pose mapping is strongly dependent on geometric features, a compliance controller is only optimal for current geometric features. To reduce the learning cost of assembly objects with different geometric features, this paper is devoted to answering how to reconfigure existing controllers for new assembly objects with different…",
+   "published": "2022-11-04",
+   "authors": [
+    "Yuhang Gai",
+    "Bing Wang",
+    "Jiwen Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Control Reconfiguration of Dynamical Systems for Improved Performance via Reverse- and Forward-engineering",
+   "url": "https://arxiv.org/abs/2003.09279",
+   "summary": "This paper presents a control reconfiguration approach to improve the performance of two classes of dynamical systems. Motivated by recent research on re-engineering cyber-physical systems, we propose a three-step control retrofit procedure. First, we reverse-engineer a dynamical system to dig out an optimization problem it actually solves. Second, we forward-engineer the system by applying a corresponding faster algorithm to solve this optimization problem. Finally, by comparing the original and accelerated dynamics, we obtain the implementation of the redesigned part (the extra dynamics). As a result, the convergence rate/speed or transient behavior of the given system can be improved…",
+   "published": "2020-03-20",
+   "authors": [
+    "Han Shu",
+    "Xuan Zhang",
+    "Na Li",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Design and Operation Principles of a Wave-Controlled Reconfigurable Intelligent Surface",
+   "url": "https://arxiv.org/abs/2409.01760",
+   "summary": "A Reflective Intelligent Surface (RIS) consists of many small reflective elements whose reflection properties can be adjusted to change the wireless propagation environment. Envisioned implementations require that each RIS element be connected to a controller, and as the number of RIS elements on a surface may be on the order of hundreds or more, the number of required electrical connectors creates a difficult wiring problem, especially at high frequencies where the physical space between the elements is limited. A potential solution to this problem was previously proposed by the authors in which \"biasing transmission lines\" carrying standing waves are sampled at each RIS location to…",
+   "published": "2024-09-03",
+   "authors": [
+    "Gal Ben Itzhak",
+    "Miguel Saavedra-Melo",
+    "Benjamin Bradshaw",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Control reconfiguration",
+   "url": "https://en.wikipedia.org/wiki/Control_reconfiguration"
+  },
+  {
+   "title": "Robotic Assembly Control Reconfiguration Based on Transfer Reinforcement Learning for Objects with Different Geometric Features",
+   "url": "https://arxiv.org/abs/2211.02443"
+  },
+  {
+   "title": "Control Reconfiguration of Dynamical Systems for Improved Performance via Reverse- and Forward-engineering",
+   "url": "https://arxiv.org/abs/2003.09279"
+  },
+  {
+   "title": "Design and Operation Principles of a Wave-Controlled Reconfigurable Intelligent Surface",
+   "url": "https://arxiv.org/abs/2409.01760"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Control reconfiguration\" (revision 1358732260), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Control_reconfiguration",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

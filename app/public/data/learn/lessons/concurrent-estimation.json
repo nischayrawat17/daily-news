@@ -1,0 +1,88 @@
+{
+ "id": "concurrent-estimation",
+ "title": "Concurrent estimation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T09:40:17+00:00",
+ "tldr": "In discrete event simulation concurrent estimation is a technique used to estimate the effect of alternate parameter settings on a discrete event system. For example, from observation of a (computer simulated) telecommunications system with a specified buffer size <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>B</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>, one estimates what the performance would be if the buffer size had been set to the alternate values <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>B</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>B</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Effectively the technique generates (during a single simulation run) <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> alternative histories for the system state variables, which have the same probability of occurring as the main simulated state path; this results in a computational saving as compared to running <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> additional simulations, one for each alternative parameter value. The technique was developed by Cassandras, Strickland and Panayiotou.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Concurrent estimation?",
+   "back": "In discrete event simulation concurrent estimation is a technique used to estimate the effect of alternate parameter settings on a discrete event system. For example, from observation of a (computer simulated) telecommunications system with a specified buffer size <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>B</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>, one estimates what the performance would be if the buffer size had been set to the alternate values <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>B</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>B</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Neuromorphic Robust Framework for Concurrent Estimation and Control in Dynamical Systems using Spiking Neural Networks",
+   "url": "https://arxiv.org/abs/2310.03873",
+   "summary": "Concurrent estimation and control of robotic systems remains an ongoing challenge, where controllers rely on data extracted from states/parameters riddled with uncertainties and noises. Framework suitability hinges on task complexity and computational constraints, demanding a balance between computational efficiency and mission-critical accuracy. This study leverages recent advancements in neuromorphic computing, particularly spiking neural networks (SNNs), for estimation and control applications. Our presented framework employs a recurrent network of leaky integrate-and-fire (LIF) neurons, mimicking a linear quadratic regulator (LQR) through a robust filtering strategy, a modified sliding…",
+   "published": "2023-10-05",
+   "authors": [
+    "Reza Ahmadvand",
+    "Sarah Safura Sharif",
+    "Yaser Mike Banad"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Dynamic State Estimation under Cyber Attacks: A Comparative Study of Kalman Filters and Observers",
+   "url": "https://arxiv.org/abs/1508.07252",
+   "summary": "Utilizing highly synchronized measurements from synchrophasors, dynamic state estimation (DSE) can be applied for real-time monitoring of smart grids. Concurrent DSE studies for power systems are intolerant to unknown inputs and potential attack vectors --- a research gap we will fill in this work. Particularly, we (a) present an overview of concurrent estimation techniques, highlighting key deficiencies, (b) develop DSE methods based on cubature Kalman filter and dynamic observers, (c) rigorously examine the strengths and weaknesses of the proposed methods under attack-vectors and unknown inputs, and (d) provide comprehensive recommendations for DSE. Numerical results and in-depth remarks…",
+   "published": "2015-08-28",
+   "authors": [
+    "Ahmad F. Taha",
+    "Junjian Qi",
+    "Jianhui Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Nonlinear Filter for Simultaneous Localization and Mapping on a Matrix Lie Group using IMU and Feature Measurements",
+   "url": "https://arxiv.org/abs/2101.01648",
+   "summary": "Simultaneous Localization and Mapping (SLAM) is a process of concurrent estimation of the vehicle's pose and feature locations with respect to a frame of reference. This paper proposes a computationally cheap geometric nonlinear SLAM filter algorithm structured to mimic the nonlinear motion dynamics of the true SLAM problem posed on the matrix Lie group of $\\mathbb{SLAM}_{n}\\left(3\\right)$. The nonlinear filter on manifold is proposed in continuous form and it utilizes available measurements obtained from group velocity vectors, feature measurements and an inertial measurement unit (IMU). The unknown bias attached to velocity measurements is successfully handled by the proposed estimator.…",
+   "published": "2021-01-05",
+   "authors": [
+    "Hashim A. Hashim",
+    "Abdelrahman E. E. Eltoukhy"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Concurrent estimation",
+   "url": "https://en.wikipedia.org/wiki/Concurrent_estimation"
+  },
+  {
+   "title": "Neuromorphic Robust Framework for Concurrent Estimation and Control in Dynamical Systems using Spiking Neural Networks",
+   "url": "https://arxiv.org/abs/2310.03873"
+  },
+  {
+   "title": "Dynamic State Estimation under Cyber Attacks: A Comparative Study of Kalman Filters and Observers",
+   "url": "https://arxiv.org/abs/1508.07252"
+  },
+  {
+   "title": "Nonlinear Filter for Simultaneous Localization and Mapping on a Matrix Lie Group using IMU and Feature Measurements",
+   "url": "https://arxiv.org/abs/2101.01648"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Concurrent estimation\" (revision 1344987122), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Concurrent_estimation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

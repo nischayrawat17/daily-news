@@ -1,0 +1,92 @@
+{
+ "id": "binocular-vision",
+ "title": "Binocular vision",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T09:41:12+00:00",
+ "tldr": "In visual science, binocular vision focuses on visual perception with two eyes instead of one. Two main areas are directional vision and depth perception (stereopsis).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Both eyes can positively or negatively influence each other's vision through binocular interaction. In medical science, binocular vision refers to binocular vision disorders and tests and exercises to improve binocular vision. In biology, binocular vision refers to the placement of the eyes and its effects on the capabilities of depth perception and directional vision in animals. In society, binocular vision refers to applications for seeing stereoscopic images and aids for binocular vision.\n\n### Directional vision\n\nIn the classical science of vision, directional vision describes; when a point of the retina is stimulated, this not only leads to a *light* sensation (image), but also a *directional* sensation; this is recorded by the brain in a combined image of both eyes, as a direction in which the observer is central (egocentric direction).\n\n### Depth vision\n\nDepth perception focuses on how the brain uses the difference in perspective, between the two eyes; and how the brain uses it to recognize shapes and objects, see through camouflage and gather information about spatial relationships.\n\nThe main article on stereopsis discusses the qualities of depth perception, the area of space they cover, and how the observer controls the input through attention and eye movements.\n\n### Binocular interaction\n\nBinocular interaction is interaction between the vision received from the two eyes, which causes vision with both eyes to be different from vision with one eye alone. Vision can be better (binocular summation) or worse (binocular inhibition).\n\nBinocular summation. In binocular summation, the signals from both eyes reinforce each other so that visual acuity, contrast sensitivity, flicker sensitivity, and brightness sensitivity improve. Maximum binocular summation occurs when the sensitivities of each eye are equal. Differences in sensitivity decrease the effect of binocular summation. The effect of binocular summation decreases with age.\n\nBinocular inhibition. In binocular inhibition, vision with both eyes is worse than with one eye.",
+ "history": "Alhazen (Ibn al-Haytham), an Arab scholar from the 11th century, was the first to propose that vision is possible because light reflects off objects and then enters the eye after which perceptions arise in the brain that are partly the result of activities of the observer, such as directing the eyes. He also conducted experiments using equal scripts on equal paper strips to demonstrate that binocular vision is clearest where the two visual axes meet. In the 19th century, this idea was elaborated by Ewald Hering. He assumed that each eye saw direction (visual direction) and introduced the idea of a \"cyclopean eye\" for egocentric direction, as if we saw the world from a single central point between both eyes. Combined with the results of research on the horopter this can explain single and double images.",
+ "researcher_talk": null,
+ "real_world": "Applications for binocular vision are aids for binocular vision, aimed at making, recording, and viewing stereo images.\n\nThe binocular microscope and binoculars can magnify images. By increasing the distance between the front lenses of the binoculars and decreasing the distance of the front lenses of the microscope, the perceived depth is in proportion to the magnification. In the course of history, various types of stereoscopes have been developed with which specially prepared stereo recordings (stereograms) can be viewed in 3D, both at home and in the cinema. A development which most recently gained popularity are Virtual Reality (VR) glasses - which however have already a long history - with one of the pioneering developments being Ivan Sutherland's Sword of Damocles.\n\nBinocular viewers.",
+ "connections": [
+  "Depth perception",
+  "Stereopsis",
+  "3D film"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Binocular vision?",
+   "back": "In visual science, binocular vision focuses on visual perception with two eyes instead of one. Two main areas are directional vision and depth perception (stereopsis)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Cyclopean Geometry of Binocular Vision",
+   "url": "https://arxiv.org/abs/2012.06363",
+   "summary": "The geometry of binocular projection is analyzed, with reference to the primate visual system. In particular, the effects of coordinated eye movements on the retinal images are investigated. An appropriate oculomotor parameterization is defined, and is shown to complement the classical version and vergence angles. The midline horopter is identified, and subsequently used to construct the epipolar geometry of the system. It is shown that the Essential matrix can be obtained by combining the epipoles with the projection of the midline horopter. A local model of the scene is adopted, in which depth is measured relative to a plane containing the fixation point. The binocular disparity field is…",
+   "published": "2020-12-11",
+   "authors": [
+    "Miles Hansard",
+    "Radu Horaud"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Convolutional Neural Networks: A Binocular Vision Perspective",
+   "url": "https://arxiv.org/abs/1912.10201",
+   "summary": "It is arguable that whether the single camera captured (monocular) image datasets are sufficient enough to train and test convolutional neural networks (CNNs) for imitating the biological neural network structures of the human brain. As human visual system works in binocular, the collaboration of the eyes with the two brain lobes needs more investigation for improvements in such CNN-based visual imagery analysis applications. It is indeed questionable that if respective visual fields of each eye and the associated brain lobes are responsible for different learning abilities of the same scene. There are such open questions in this field of research which need rigorous investigation in order…",
+   "published": "2019-12-21",
+   "authors": [
+    "Yigit Oktar",
+    "Diclehan Karakaya",
+    "Oguzhan Ulucan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "3D Motion Perception of Binocular Vision Target with PID-CNN",
+   "url": "https://arxiv.org/abs/2511.20332",
+   "summary": "This article trained a network for perceiving three-dimensional motion information of binocular vision target, which can provide real-time three-dimensional coordinate, velocity, and acceleration, and has a basic spatiotemporal perception capability. Understood the ability of neural networks to fit nonlinear problems from the perspective of PID. Considered a single-layer neural network as using a second-order difference equation and a nonlinearity to describe a local problem. Multilayer networks gradually transform the raw representation to the desired representation through multiple such combinations. Analysed some reference principles for designing neural networks. Designed a relatively…",
+   "published": "2025-11-25",
+   "authors": [
+    "Jiazhao Shi",
+    "Pan Pan",
+    "Haotian Shi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Binocular vision",
+   "url": "https://en.wikipedia.org/wiki/Binocular_vision"
+  },
+  {
+   "title": "Cyclopean Geometry of Binocular Vision",
+   "url": "https://arxiv.org/abs/2012.06363"
+  },
+  {
+   "title": "Convolutional Neural Networks: A Binocular Vision Perspective",
+   "url": "https://arxiv.org/abs/1912.10201"
+  },
+  {
+   "title": "3D Motion Perception of Binocular Vision Target with PID-CNN",
+   "url": "https://arxiv.org/abs/2511.20332"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Binocular vision\" (revision 1390068381), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Binocular_vision",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

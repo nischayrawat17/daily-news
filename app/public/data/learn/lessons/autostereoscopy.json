@@ -1,0 +1,57 @@
+{
+ "id": "autostereoscopy",
+ "title": "Autostereoscopy",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T09:40:28+00:00",
+ "tldr": "Autostereoscopy is the display of stereoscopic imagery, typically two-view stereoscopic imagery, in a way that does not require special glasses or headgear. Because headgear is not required, it is also called \"glasses-free 3D\" or \"glassesless 3D\".",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "There are two broad approaches currently used to accommodate motion parallax and wider viewing angles: eye-tracking, and multiple views so that the display does not need to sense where the viewer's eyes are located. Examples of autostereoscopic displays technology include lenticular lens, parallax barrier, and integral imaging. Volumetric and holographic displays are also autostereoscopic, as they produce a different image to each eye, although some do make a distinction between those types of displays that create a vergence-accommodation conflict and those that do not. Autostereoscopic displays based on parallax barrier and lenticular methodologies have been known for about 100 years.\n\n### Technology\n\nMany organizations have developed autostereoscopic 3D displays, ranging from experimental displays in university departments to commercial products, and using a range of different technologies. The method of creating autostereoscopic flat panel video displays using lenses was mainly developed in 1985 by Reinhard Boerner at the Heinrich Hertz Institute (HHI) in Berlin. Prototypes of single-viewer displays were already being presented in the 1990s, by Sega AM3 (Floating Image System) and the HHI. Nowadays, this technology has been developed further mainly by European and Japanese companies. One of the best-known 3D displays developed by HHI was the Free2C, a display with very high resolution and very good comfort achieved by an eye tracking system and a seamless mechanical adjustment of the lenses.\n\n### Movement parallax: single view vs. multi-view systems\n\nMovement parallax refers to the fact that the view of a scene changes with movement of the head. Thus, different images of the scene are seen as the head is moved from left to right, and from up to down.\n\nMany autostereoscopic displays are single-view displays and are thus not capable of reproducing the sense of movement parallax, except for a single viewer in systems capable of eye tracking.\n\nSome autostereoscopic displays, however, are multi-view displays, and are thus capable of providing the perception of left–right movement parallax. Eight and sixteen views are typical for such displays. While it is theoretically possible to simulate the perception of up–down movement parallax, no current display systems are known to do so, and the up–down effect is widely seen as less important than left–right movement parallax.\n\n### Vergence-accommodation conflict\n\nAutostereoscopic displays display stereoscopic content without matching focal depth, thereby exhibiting vergence-accommodation conflict.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Eye tracking",
+  "Parallax barrier",
+  "Integral imaging",
+  "Depth perception"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Autostereoscopy?",
+   "back": "Autostereoscopy is the display of stereoscopic imagery, typically two-view stereoscopic imagery, in a way that does not require special glasses or headgear. Because headgear is not required, it is also called \"glasses-free 3D\" or \"glassesless 3D\"."
+  }
+ ],
+ "figure": {
+  "file": "Parallax_barrier_vs_lenticular_screen.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Parallax_barrier_vs_lenticular_screen.svg/960px-Parallax_barrier_vs_lenticular_screen.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Parallax_barrier_vs_lenticular_screen.svg",
+  "description": "Comparison of parallax-barrier and lenticular autostereoscopic displays.",
+  "author": "Cmglee",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Autostereoscopy",
+   "url": "https://en.wikipedia.org/wiki/Autostereoscopy"
+  },
+  {
+   "title": "Wikimedia Commons: Parallax_barrier_vs_lenticular_screen.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Parallax_barrier_vs_lenticular_screen.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Autostereoscopy\" (revision 1384661750), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Autostereoscopy",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

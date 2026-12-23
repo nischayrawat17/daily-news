@@ -1,0 +1,101 @@
+{
+ "id": "mathematics",
+ "title": "Mathematics",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-23T09:41:05+00:00",
+ "tldr": "Mathematics is a field of knowledge concerned with abstract concepts such as numbers, geometric shapes, sets, functions, and probabilities. It uses logical reasoning and proof to study and establish their properties, often expressed as theorems, formulas, and equations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Mathematics is widely used to model and solve problems in science, engineering, technology, economics, and everyday life. There are many areas of mathematics, including number theory (the study of integers and their properties), algebra (the study of operations and the structures they form), geometry (the study of shapes and spaces that contain them), analysis (the quantitative study of approximation and convergence), and set theory (presently used as a foundation for all mathematics). Mathematics involves the description and manipulation of abstract objects that are either abstractions from nature or purely abstract entities that are stipulated to have certain properties, called *axioms*. Mathematics uses pure reason to prove the properties of objects through *proofs*, which consist of a succession of applications of deductive rules to already established results.\n\n### Areas of mathematics\n\nBefore the Renaissance, mathematics was divided into two main areas: arithmetic, regarding the study and manipulation of numbers, and geometry, regarding the study of shapes. Some types of pseudoscience, such as numerology and astrology, were not then clearly distinguished from mathematics.\n\nDuring the Renaissance, two more areas became predominant. New mathematical notation led to modern algebra which is roughly defined as the study and manipulation of algebraic expressions. The field of calculus, consisting of the two subfields *differential calculus* and *integral calculus*, originated from geometry but evolved into the study of continuous functions, which model the typically nonlinear relationships between varying quantities, as represented by variables.\n\n### Symbolic notation and terminology\n\nMathematical notation is widely used in science and engineering for representing complex concepts and properties in a concise, unambiguous, and accurate way. This notation consists of symbols used for representing operations, unspecified numbers, relations, and any other mathematical objects, and then assembling them into expressions and formulas. More precisely, numbers and other mathematical objects are represented by symbols called variables, which are generally Latin or Greek letters, and often include subscripts. Operations and relations are generally represented by specific symbols or glyphs, such as + (plus), × (multiplication), <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mo stretchy=\"false\">∫</mo></mstyle></mrow></math> (integral), = (equal), and &lt; (less than). All these symbols are generally grouped according to specific rules to form expressions and formulas.\n\n### Relationship with sciences\n\nMathematics is used in most sciences for modeling phenomena, which then allows predictions to be made from experimental laws. The independence of mathematical truth from any experimentation implies that the accuracy of such predictions depends only on the adequacy of the model. Inaccurate predictions, rather than being caused by invalid mathematical concepts, imply the need to change the mathematical model used. For example, the perihelion precession of Mercury could only be explained after the emergence of Einstein's general relativity, which replaced Newton's law of gravitation as a better mathematical model.\n\nThere is still a philosophical debate whether mathematics is a science. However, in practice, mathematicians are typically grouped with scientists, and mathematics shares much in common with the physical sciences.",
+ "history": "Etymology. The word *mathematics* comes from the Ancient Greek word *máthēma* (μάθημα), meaning 'something learned, knowledge, mathematics', and the derived expression *mathēmatikḗ tékhnē* (μαθηματικὴ τέχνη), meaning 'mathematical science'. It entered the English language during the Late Middle English period through French and Latin.\n\nTraditionally, one of the two main schools of thought in Pythagoreanism was known as the *mathēmatikoi* (μαθηματικοί)—which at the time meant \"learners\" rather than \"mathematicians\" in the modern sense. The Pythagoreans were likely the first to constrain the use of the word to just the study of arithmetic and geometry. By the time of Aristotle (384–322 BC), this meaning was fully established.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Combinatorial optimization",
+  "Compiler",
+  "Computer program"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mathematics?",
+   "back": "Mathematics is a field of knowledge concerned with abstract concepts such as numbers, geometric shapes, sets, functions, and probabilities. It uses logical reasoning and proof to study and establish their properties, often expressed as theorems, formulas, and equations."
+  }
+ ],
+ "figure": {
+  "file": "Woman_teaching_geometry.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Woman_teaching_geometry.jpg/960px-Woman_teaching_geometry.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg",
+  "description": "Detail of a scene in the bowl of the letter 'P' with a woman with a set square and dividers; using a compass to measure distances on a diagram. In her left hand she holds a square, an implement for testing or drawing right angles. She is watched by a group of students. In the Middle Ages, it is…",
+  "author": "Attributed to Meliacin Master",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A review of Alfred North Whitehead's \"Introduction to Mathematics\"",
+   "url": "https://arxiv.org/abs/2403.19675",
+   "summary": "In 1911, Alfred North Whitehead published a short book \"Introduction to Mathematics\" (IM) intended for students wanting an explanation of the fundamental ideas of mathematics. Whitehead's IM has enduring value because it was written not long after he and Bertrand Russell published their monumental three-volume work \"Principia Mathematica\" (PM) -- a publication of immense historical significance for mathematics. IM sheds light on Whitehead's view of mathematics at that time. Whitehead's book places proofs in predicate logic as the mythical starting point of mathematics, although Whitehead himself was slow to understand the significance of symbolic predicate logic.",
+   "published": "2024-02-19",
+   "authors": [
+    "Thomas Hales"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The Limits of Mathematics---Tutorial Version",
+   "url": "https://arxiv.org/abs/chao-dyn/9509010v1",
+   "summary": "The latest in a series of reports presenting the information-theoretic incompleteness theorems of algorithmic information theory via algorithms written in specially designed versions of LISP. Previously in this LISP code only one-character identifiers were allowed, and arithmetic had to be programmed out. Now identifiers can be many characters long, and arithmetic with arbitrarily large unsigned decimal integers is built in. This and many other changes in the software have made this material much easier to understand and to use.",
+   "published": "1995-09-13",
+   "authors": [
+    "G. J. Chaitin"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to Business Mathematics",
+   "url": "https://arxiv.org/abs/1509.04333",
+   "summary": "These lecture notes provide a self-contained introduction to the mathematical methods required in a Bachelor degree programme in Business, Economics, or Management. In particular, the topics covered comprise real-valued vector and matrix algebra, systems of linear algebraic equations, Leontief's stationary input-output matrix model, linear programming, elementary financial mathematics, as well as differential and integral calculus of real-valued functions of one real variable. A special focus is set on applications in quantitative economical modelling.",
+   "published": "2015-09-11",
+   "authors": [
+    "Henk van Elst"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mathematics",
+   "url": "https://en.wikipedia.org/wiki/Mathematics"
+  },
+  {
+   "title": "Wikimedia Commons: Woman_teaching_geometry.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Woman_teaching_geometry.jpg"
+  },
+  {
+   "title": "A review of Alfred North Whitehead's \"Introduction to Mathematics\"",
+   "url": "https://arxiv.org/abs/2403.19675"
+  },
+  {
+   "title": "The Limits of Mathematics---Tutorial Version",
+   "url": "https://arxiv.org/abs/chao-dyn/9509010v1"
+  },
+  {
+   "title": "An Introduction to Business Mathematics",
+   "url": "https://arxiv.org/abs/1509.04333"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mathematics\" (revision 1392858776), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Mathematics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

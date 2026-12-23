@@ -1,0 +1,105 @@
+{
+ "id": "bernstein-vazirani-algorithm",
+ "title": "Bernstein–Vazirani algorithm",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-23T09:41:00+00:00",
+ "tldr": "The Bernstein–Vazirani algorithm, which solves the Bernstein–Vazirani problem, is a quantum algorithm invented by Ethan Bernstein and Umesh Vazirani in 1997. It is a restricted version of the Deutsch–Jozsa algorithm where instead of distinguishing between two different classes of functions, it tries to learn a string encoded in a function.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The Bernstein–Vazirani algorithm was designed to prove an oracle separation between complexity classes BQP and BPP.\n\n### Problem statement\n\nGiven an oracle that implements a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math> in which <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is promised to be the dot product between <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and a secret string <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> modulo 2, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>x</mi><mo stretchy=\"false\">⋅</mo><mi>s</mi><mo stretchy=\"false\">=</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><msub><mi>s</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">⊕</mo><msub><mi>x</mi><mrow><mn>2</mn></mrow></msub><msub><mi>s</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">⊕</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">⊕</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><msub><mi>s</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>, find <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>.\n\n### Algorithm\n\nClassically, the most efficient method to find the secret string is by evaluating the function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> times with the input values <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow><mi>i</mi></mrow></msup></mstyle></mrow></math> for all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mo>…</mo><mo>,</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1000</mn><mo stretchy=\"false\">⋯</mo><msub><mn>0</mn><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>s</mi><mrow><mn>1</mn></mrow></msub></mtd></mtr><mtr><mtd><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0100</mn><mo stretchy=\"false\">⋯</mo><msub><mn>0</mn><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>s</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr><mtr><mtd><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0010</mn><mo stretchy=\"false\">⋯</mo><msub><mn>0</mn><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>s</mi><mrow><mn>3</mn></mrow></msub></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mspace width=\"0.167em\"></mspace><mspace width=\"0.167em\"></mspace><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">⋮</mo></mtd></mtr><mtr><mtd><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0000</mn><mo stretchy=\"false\">⋯</mo><msub><mn>1</mn><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msub><mi>s</mi><mrow><mi>n</mi></mrow></msub></mtd></mtr></mtable></mstyle></mrow></math>\n\nIn contrast to the classical solution which needs at least <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> queries of the function to find <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>, only one query is needed using quantum computing. The quantum algorithm is as follows:\n\nApply a Hadamard transform to the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> qubit state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><msup><mo stretchy=\"false\">⟩</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math> to get\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></msqrt></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nNext, apply the oracle <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math> which transforms <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. This can be simulated through the standard oracle that transforms <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>b</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">|</mo><mi>b</mi><mo stretchy=\"false\">⊕</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> by applying this oracle to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mrow></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>.\n\n### Classical vs. quantum complexity\n\nThe Bernstein-Vazirani problem is usually stated in its non-decision version. In this form, it is an example of a problem solvable by a Quantum Turing machine (QTM) with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> queries to the problem's oracle, but for which any Probabilistic Turing machine (PTM) algorithm must make <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> queries.\n\nTo provide a separation between BQP and BPP, the problem must be reshaped into a decision problem (as these complexity classes refer to decision problems). This is accomplished with a recursive construction and the inclusion of a second, random oracle. The resulting decision problem is solvable by a QTM with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> queries to the problem's oracle, while a PTM must make <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow><mrow><mi>log</mi><mo>⁡</mo><mi>n</mi></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> queries to solve the same problem. Therefore, Bernstein-Vazirani provides a super-polynomial separation between BPP and BQP.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "BHT algorithm",
+  "Deutsch–Jozsa algorithm",
+  "Grover's algorithm",
+  "HHL algorithm",
+  "Quantum algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bernstein–Vazirani algorithm?",
+   "back": "The Bernstein–Vazirani algorithm, which solves the Bernstein–Vazirani problem, is a quantum algorithm invented by Ethan Bernstein and Umesh Vazirani in 1997. It is a restricted version of the Deutsch–Jozsa algorithm where instead of distinguishing between two different classes of functions, it tries to learn a string encoded in a function."
+  }
+ ],
+ "figure": {
+  "file": "Bernstein-Vazirani_algorithm.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bernstein-Vazirani_algorithm.svg/960px-Bernstein-Vazirani_algorithm.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bernstein-Vazirani_algorithm.svg",
+  "description": "The Bernstein-Vazirani algorithm",
+  "author": "Sjoerd Terlouw",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Entanglement and coherence in Bernstein-Vazirani algorithm",
+   "url": "https://arxiv.org/abs/2205.13610",
+   "summary": "Quantum algorithms allow to outperform their classical counterparts in various tasks, most prominent example being Shor's algorithm for efficient prime factorization on a quantum computer. It is clear that one of the reasons for the speedup is the superposition principle of quantum mechanics, which allows a quantum processor to be in a superposition of different states at the same time. While such superposition can lead to entanglement across different qubits of the processors, there also exists quantum algorithms which outperform classical ones using superpositions of individual qubits without entangling them. As an example, the Bernstein-Vazirani algorithm allows one to determine a bit…",
+   "published": "2022-05-26",
+   "authors": [
+    "Moein Naseri",
+    "Tulja Varun Kondra",
+    "Suchetana Goswami",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Using Bernstein-Vazirani Algorithm to Attack Block Ciphers",
+   "url": "https://arxiv.org/abs/1711.00853",
+   "summary": "In this paper, we study applications of Bernstein-Vazirani algorithm and present several new methods to attack block ciphers. Specifically, we first present a quantum algorithm for finding the linear structures of a function. Based on it, we propose new quantum distinguishers for the 3-round Feistel scheme and a new quantum algorithm to recover partial key of the Even-Mansour construction. Afterwards, by observing that the linear structures of a encryption function are actually high probability differentials of it, we apply our algorithm to differential analysis and impossible differential cryptanalysis respectively. We also propose a new kind of differential cryptanalysis, called quantum…",
+   "published": "2017-11-02",
+   "authors": [
+    "Huiqin Xie",
+    "Li Yang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Pattern-Dependent Performance of the Bernstein-Vazirani Algorithm",
+   "url": "https://arxiv.org/abs/2511.14821",
+   "summary": "Quantum computers promise to redefine the boundaries of computational science, offering the potential for exponential speedups in solving complex problems across chemistry, optimization, and materials science. Yet, their practical utility remains constrained by unpredictable performance degradation under real-world noise conditions. A key question is how problem structure itself influences algorithmic resilience. In this work, we present a comprehensive, hardware-aware benchmarking study of the Bernstein-Vazirani algorithm across 11 diverse test patterns on multiple superconducting quantum processors, revealing that algorithmic performance is exquisitely sensitive to problem structure. Our…",
+   "published": "2025-11-18",
+   "authors": [
+    "Muhammad AbuGhanem"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bernstein–Vazirani algorithm",
+   "url": "https://en.wikipedia.org/wiki/Bernstein%E2%80%93Vazirani_algorithm"
+  },
+  {
+   "title": "Wikimedia Commons: Bernstein-Vazirani_algorithm.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bernstein-Vazirani_algorithm.svg"
+  },
+  {
+   "title": "Entanglement and coherence in Bernstein-Vazirani algorithm",
+   "url": "https://arxiv.org/abs/2205.13610"
+  },
+  {
+   "title": "Using Bernstein-Vazirani Algorithm to Attack Block Ciphers",
+   "url": "https://arxiv.org/abs/1711.00853"
+  },
+  {
+   "title": "Pattern-Dependent Performance of the Bernstein-Vazirani Algorithm",
+   "url": "https://arxiv.org/abs/2511.14821"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bernstein–Vazirani algorithm\" (revision 1371471620), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bernstein%E2%80%93Vazirani_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
