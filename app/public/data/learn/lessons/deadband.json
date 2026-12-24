@@ -1,0 +1,102 @@
+{
+ "id": "deadband",
+ "title": "Deadband",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T09:56:00+00:00",
+ "tldr": "A deadband or dead-band (also known as a dead zone or a neutral zone) is a band of input values in the domain of a transfer function in a control system or signal processing system where the output is zero (the output is 'dead' - no action occurs). Deadband regions can be used in control systems such as servoamplifiers to prevent oscillation or repeated activation-deactivation cycles (called 'hunting' in proportional control systems).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A form of deadband that occurs in mechanical systems, compound machines such as gear trains is backlash.\n\n### Voltage regulators\n\nIn some power substations there are regulators that keep the voltage within certain predetermined limits, but there is a range of voltage in-between during which no changes are made, such as between 112 and 118 volts (the deadband is 6 volts), or between 215 and 225 volts (deadband is 10 volts).\n\n### Backlash\n\nGear teeth with slop (*backlash*) exhibit deadband. There is no drive from the input to the output shaft in either direction while the teeth are not meshed. Leadscrews generally also have backlash and hence a deadband, which must be taken into account when making position adjustments, especially with CNC systems. If mechanical backlash eliminators are not available, the control can compensate for backlash by adding the deadband value to the position vector whenever direction is reversed.\n\n### Hysteresis versus Deadband\n\nDeadband is different from hysteresis. With hysteresis, there is no deadband and so the output is always in one direction or another. Devices with hysteresis have memory, in that previous system states dictate future states. Examples of devices with hysteresis are single-mode thermostats and smoke alarms. Deadband is the range in a process where no changes to output are made. Hysteresis is the difference in a variable depending on the direction of travel.\n\nThermostats. Simple (single mode) thermostats exhibit hysteresis. For example, the furnace in the basement of a house is adjusted automatically by the thermostat to be switched ON as soon as the temperature at the thermostat falls to 18 °C and the furnace is switched OFF by the thermostat as soon as the temperature at the thermostat reaches 22 °C.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control system"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Deadband?",
+   "back": "A deadband or dead-band (also known as a dead zone or a neutral zone) is a band of input values in the domain of a transfer function in a control system or signal processing system where the output is zero (the output is 'dead' - no action occurs). Deadband regions can be used in control systems such as servoamplifiers to prevent oscillation or repeated activation-deactivation cycles (called 'hunting' in proportional control systems)."
+  }
+ ],
+ "figure": {
+  "file": "Deadband.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Deadband.svg/960px-Deadband.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Deadband.svg",
+  "description": "Deadband diagram",
+  "author": "Krishnavedala",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Predictability and Fairness in Load Aggregation with Deadband",
+   "url": "https://arxiv.org/abs/2305.17725",
+   "summary": "Virtual power plants and load aggregation are becoming increasingly common. There, one regulates the aggregate power output of an ensemble of distributed energy resources (DERs). Marecek et al. [Automatica, Volume 147, January 2023, 110743, arXiv:2110.03001] recently suggested that long-term averages of prices or incentives offered should exist and be independent of the initial states of the operators of the DER, the aggregator, and the power grid. This can be seen as predictability, which underlies fairness. Unfortunately, the existence of such averages cannot be guaranteed with many traditional regulators, including the proportional-integral (PI) regulator with or without deadband. Here,…",
+   "published": "2023-05-28",
+   "authors": [
+    "F. V. Difonzo",
+    "M. Roubalik",
+    "J. Marecek"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Convex MPC and Thrust Allocation with Deadband for Spacecraft Rendezvous",
+   "url": "https://arxiv.org/abs/2404.04197",
+   "summary": "This paper delves into a rendezvous scenario involving a chaser and a target spacecraft, focusing on the application of Model Predictive Control (MPC) to design a controller capable of guiding the chaser toward the target. The operational principle of spacecraft thrusters, requiring a minimum activation time that leads to the existence of a control deadband, introduces mixed-integer constraints into the optimization, posing a considerable computational challenge due to the exponential complexity on the number of integer constraints. We address this complexity by presenting two solver algorithms that efficiently approximate the optimal solution in significantly less time than standard…",
+   "published": "2024-04-05",
+   "authors": [
+    "Pedro Taborda",
+    "Hugo Matias",
+    "Daniel Silvestre",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Probe-Conditioned Memory for Actuator-Deadband-Aware Koopman MPC in Industrial Sealing",
+   "url": "https://arxiv.org/abs/2607.07043",
+   "summary": "Industrial sealing and dispensing cells often reuse a pressure chain, nozzle, substrate path, and vision interface across product recipes. For a narrow bead recipe, however, a calibrated static pressure can remain correct while small corrective moves are absorbed by actuator deadband; delivered pressure changes only after a direction- and history-dependent threshold is crossed. Commissioning is defined here as the target setup and retuning interval after such a recipe change. A physical gluing and dispensing cell provides pressure-to-width calibration, a fixed probing sequence, signal-interface limits, residual scales, and actuator bounds. The controller comparison is then run on an…",
+   "published": "2026-07-08",
+   "authors": [
+    "Yue Wu"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Deadband",
+   "url": "https://en.wikipedia.org/wiki/Deadband"
+  },
+  {
+   "title": "Wikimedia Commons: Deadband.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Deadband.svg"
+  },
+  {
+   "title": "Predictability and Fairness in Load Aggregation with Deadband",
+   "url": "https://arxiv.org/abs/2305.17725"
+  },
+  {
+   "title": "Convex MPC and Thrust Allocation with Deadband for Spacecraft Rendezvous",
+   "url": "https://arxiv.org/abs/2404.04197"
+  },
+  {
+   "title": "Probe-Conditioned Memory for Actuator-Deadband-Aware Koopman MPC in Industrial Sealing",
+   "url": "https://arxiv.org/abs/2607.07043"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Deadband\" (revision 1278792465), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Deadband",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

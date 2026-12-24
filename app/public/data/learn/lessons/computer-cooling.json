@@ -1,0 +1,91 @@
+{
+ "id": "computer-cooling",
+ "title": "Computer cooling",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-24T09:56:28+00:00",
+ "tldr": "Computer cooling is required to remove the waste heat produced by computer hardware to keep components within permissible operating temperature limits. Components that are susceptible to temporary malfunction or permanent failure if overheated include integrated circuits such as central processing units (CPUs), chipsets, graphics cards, hard disk drives, and solid state drives (SSDs).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Components are often designed to generate as little heat as possible, and computers and operating systems may be designed to reduce power consumption and consequent heating according to workload, but more heat may still be produced than can be removed without attention to cooling. Use of heatsinks cooled by airflow reduces the temperature rise produced by a given amount of heat. Attention to patterns of airflow can prevent the development of hotspots. Computer fans are widely used along with heatsink fans to reduce temperature by actively exhausting hot air. There are also other cooling techniques, such as liquid cooling. All modern day processors are designed to cut out or reduce their voltage or clock speed if the internal temperature of the processor exceeds a specified limit.\n\n### Generators of unwanted heat\n\nIntegrated circuits (e.g. CPU and GPU) are the main generators of heat in modern computers. Heat generation can be reduced by efficient design and selection of operating parameters such as voltage and frequency, but ultimately, acceptable performance can often only be achieved by managing significant heat generation.\n\nIn operation, the temperature of a computer's components will rise until the heat transferred to the surroundings is equal to the heat produced by the component, that is, when thermal equilibrium is reached. For reliable operation, the temperature must never exceed a specified maximum permissible value unique to each component. For semiconductors, instantaneous junction temperature, rather than component case, heatsink, or ambient temperature is critical.\n\n### Damage prevention\n\nBecause high temperatures can significantly reduce life span or cause permanent damage to components, and the heat output of components can sometimes exceed the computer's cooling capacity, manufacturers often take additional precautions to ensure that temperatures remain within safe limits. A computer with thermal sensors integrated in the CPU, motherboard, chipset, or GPU can shut itself down when high temperatures are detected to prevent permanent damage, although this may not completely guarantee long-term safe operation.\n\nBefore an overheating component reaches this point, it may be \"throttled\" until temperatures fall below a safe point using dynamic frequency scaling technology.\n\n### Mainframes and supercomputers\n\nAs electronic computers became larger and more complex, cooling of the active components became a critical factor for reliable operation. Early vacuum-tube computers, with relatively large cabinets, could rely on natural or forced air circulation for cooling. However, solid-state devices were packed much more densely and had lower allowable operating temperatures.\n\nStarting in 1965, IBM and other manufacturers of mainframe computers sponsored intensive research into the physics of cooling densely packed integrated circuits. Many air and liquid cooling systems were devised and investigated, using methods such as natural and forced convection, direct air impingement, direct liquid immersion and forced convection, pool boiling, falling films, flow boiling, and liquid jet impingement.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Data center",
+  "Graphics processing unit",
+  "Integrated circuit"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Computer cooling?",
+   "back": "Computer cooling is required to remove the waste heat produced by computer hardware to keep components within permissible operating temperature limits. Components that are susceptible to temporary malfunction or permanent failure if overheated include integrated circuits such as central processing units (CPUs), chipsets, graphics cards, hard disk drives, and solid state drives (SSDs)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "QuL: Programming Library for Computational Cooling of Qubits",
+   "url": "https://arxiv.org/abs/2410.13380",
+   "summary": "A key hurdle to the success of quantum computers is the ability to initialize qubits into a pure state, which can be achieved by cooling qubits down to very low temperatures. Computational cooling of qubits, whereby a subset of the qubits is cooled at the expense of heating the other qubits via the application of special sets of logic gates, offers a route to effectively cool qubits. Here, we present QuL, a programming library which can be used to generate, analyze, and test quantum circuits for various computational cooling protocols. In its most basic usage, QuL enables a novice user to easily produce cooling circuits with minimal input or knowledge required. The programming library,…",
+   "published": "2024-10-17",
+   "authors": [
+    "Giuliano Difranco",
+    "Lindsay Bassman Oftelie"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A new chemodynamical tool to study the evolution of galaxies in the local Universe",
+   "url": "https://arxiv.org/abs/astro-ph/0703313v1",
+   "summary": "We present some preliminary results obtained with a new galactic chemodynamical tool under development. In the framework of non-instantaneous recycling approach, we follow the interactions due to star formation and feedback processes. One of the main original features of our code is that we record the abundance evolution of several chemical elements. This allows us to build cooling functions dependent on the real abundances of individual elements. We illustrate the need for such metal-dependent cooling functions using a toy model made of a star cluster embedded in a two-phase gas cloud. Our results suggest that computing cooling rates according to individual abundances of chemical elements…",
+   "published": "2007-03-13",
+   "authors": [
+    "Nicolas Champavert",
+    "Hervé Wozniak"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Cooling schemes for two-component fermions in layered optical lattices",
+   "url": "https://arxiv.org/abs/1710.00521",
+   "summary": "Recently, a cooling scheme for ultracold atoms in a bilayer optical lattice has been proposed [A. Kantian et al., arXiv:1609.03579]. In their scheme, the energy offset between the two layers is increased dynamically such that the entropy of one layer is transferred to the other layer. Using the full-Hilbert-space approach, we compute cooling dynamics subjected to the scheme in order to show that their scheme fails to cool down two-component fermions. We develop an alternative cooling scheme for two-component fermions, in which the spin-exchange interaction of one layer is significantly reduced. Using both full-Hilbert-space and matrix-product-state approaches, we find that our scheme can…",
+   "published": "2017-10-02",
+   "authors": [
+    "Shimpei Goto",
+    "Ippei Danshita"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Computer cooling",
+   "url": "https://en.wikipedia.org/wiki/Computer_cooling"
+  },
+  {
+   "title": "QuL: Programming Library for Computational Cooling of Qubits",
+   "url": "https://arxiv.org/abs/2410.13380"
+  },
+  {
+   "title": "A new chemodynamical tool to study the evolution of galaxies in the local Universe",
+   "url": "https://arxiv.org/abs/astro-ph/0703313v1"
+  },
+  {
+   "title": "Cooling schemes for two-component fermions in layered optical lattices",
+   "url": "https://arxiv.org/abs/1710.00521"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Computer cooling\" (revision 1391052931), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Computer_cooling",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

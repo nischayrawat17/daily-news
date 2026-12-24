@@ -1,0 +1,95 @@
+{
+ "id": "3d-film",
+ "title": "3D film",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T09:57:28+00:00",
+ "tldr": "A three-dimensional film (3D film), also known as a 3D movie, is a motion picture made to give the impression of stereopsis, often by employing special glasses worn by viewers. 3D films were prominently featured in the 1950s in American cinema and later experienced a worldwide resurgence in the 1980s and 1990s driven by IMAX high-end theaters and Disney-themed venues.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "3D films became increasingly successful throughout the 2000s, peaking with the success of 3D presentations of *Avatar* in December 2009, after which 3D films again decreased in popularity. Certain directors have also taken more experimental approaches to 3D filmmaking, most notably Jean-Luc Godard in his film *Goodbye to Language*.\n\n### Techniques\n\nStereoscopic motion pictures can be produced through a variety of different methods. Over the years the popularity of systems being widely employed in film theaters has waxed and waned. Though anaglyph was sometimes used prior to 1948, during the early \"Golden Era\" of 3D cinematography of the 1950s the polarization system was used for every single feature-length film in the United States, and all but one short film. In the 21st century, polarization 3D systems have continued to dominate the scene, though during the 1960s and 1970s some classic films which were converted to anaglyph for theaters not equipped for polarization, and were even shown in 3D on television. In the years following the mid-1980s, some films were made with short segments in anaglyph 3D.\n\n### Health effects\n\nSome viewers have complained of headaches and eyestrain after watching 3D films. Motion sickness, in addition to other health concerns, are more easily induced by 3D presentations. One published study shows that of those who watch 3D films, nearly 55% experience varying levels of headaches, nausea and disorientation. Glasses designed to eliminate eyestrain by converting 3D images back into 2D have been developed.\n\nThere are two primary effects of 3D film that are unnatural for human vision: crosstalk between the eyes, caused by imperfect image separation, and the mismatch between convergence and accommodation, caused by the difference between an object's perceived position in front of, or behind the screen and the real origin of that light on the screen.\n\n### Criticism\n\nMost of the cues required to provide humans with relative depth information are already present in traditional 2D films. For example, closer objects occlude further ones, distant objects are desaturated and hazy relative to near ones, and the brain subconsciously \"knows\" the distance of many objects when the height is known (e.g. a human figure subtending only a small amount of the screen is more likely to be 2 m tall and far away than 10 cm tall and close). In fact, only two of these depth cues are not already present in 2D films: parallax, and the focus of the eyeball (accommodation).\n\n3D film-making addresses accurate presentation of stereopsis from binocular disparity but not of accommodation, and therefore is insufficient in providing a complete 3D effect.",
+ "history": "Before film. The basic components of two-view stereoscopic 3D film were introduced separately between 1833 and 1839. Stroboscopic animation was developed by Joseph Plateau in 1832 and published in 1833 in the form of a stroboscopic disc, which he later called the fantascope and became better known as the phénakisticope. Around the very same time (1832/1833), Charles Wheatstone developed the stereoscope, but he did not really make it public before June 1838. The first practical forms of photography were introduced in January 1839 by Louis Daguerre and Henry Fox Talbot. A combination of these elements into animated stereoscopic photography may have been conceived early on, but for decades it did not become possible to capture motion in real-time photographic recordings due to the long exposure times necessary for the light-sensitive emulsions that were used.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Stereopsis",
+  "Anaglyph 3D",
+  "Binocular disparity"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D film?",
+   "back": "A three-dimensional film (3D film), also known as a 3D movie, is a motion picture made to give the impression of stereopsis, often by employing special glasses worn by viewers. 3D films were prominently featured in the 1950s in American cinema and later experienced a worldwide resurgence in the 1980s and 1990s driven by IMAX high-end theaters and Disney-themed venues."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Beyond Geometry: Artistic Disparity Synthesis for Immersive 2D-to-3D",
+   "url": "https://arxiv.org/abs/2603.05906",
+   "summary": "Current 2D-to-3D conversion methods achieve geometric accuracy but are artistically deficient, failing to replicate the immersive and emotionally resonant experience of professional 3D cinema. This is because geometric reconstruction paradigms mistake deliberate artistic intent, such as strategic zero-plane shifts for pop-out effects and local depth sculpting, for data noise or ambiguity. This paper argues for a new paradigm: Artistic Disparity Synthesis, shifting the goal from physically accurate disparity estimation to artistically coherent disparity synthesis. We propose Art3D, a preliminary framework exploring this paradigm. Art3D uses a dual-path architecture to decouple global depth…",
+   "published": "2026-03-06",
+   "authors": [
+    "Ping Chen",
+    "Zezhou Chen",
+    "Xingpeng Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Dense 3D Facial Reconstruction from a Single Depth Image in Unconstrained Environment",
+   "url": "https://arxiv.org/abs/1704.07142",
+   "summary": "With the increasing demands of applications in virtual reality such as 3D films, virtual Human-Machine Interactions and virtual agents, the analysis of 3D human face analysis is considered to be more and more important as a fundamental step for those virtual reality tasks. Due to information provided by an additional dimension, 3D facial reconstruction enables aforementioned tasks to be achieved with higher accuracy than those based on 2D facial analysis. The denser the 3D facial model is, the more information it could provide. However, most existing dense 3D facial reconstruction methods require complicated processing and high system cost. To this end, this paper presents a novel method…",
+   "published": "2017-04-24",
+   "authors": [
+    "Shu Zhang",
+    "Hui Yu",
+    "Ting Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "DreamCinema: Cinematic Transfer with Free Camera and 3D Character",
+   "url": "https://arxiv.org/abs/2408.12601",
+   "summary": "We are living in a flourishing era of digital media, where everyone has the potential to become a personal filmmaker. Current research on video generation suggests a promising avenue for controllable film creation in pixel space using Diffusion models. However, the reliance on overly verbose prompts and insufficient focus on cinematic elements (e.g., camera movement) results in videos that lack cinematic quality. Furthermore, the absence of 3D modeling often leads to failures in video generation, such as inconsistent character models at different frames, ultimately hindering the immersive experience for viewers. In this paper, we propose a new framework for film creation, Dream-Cinema,…",
+   "published": "2024-08-22",
+   "authors": [
+    "Weiliang Chen",
+    "Fangfu Liu",
+    "Diankun Wu",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D film",
+   "url": "https://en.wikipedia.org/wiki/3D_film"
+  },
+  {
+   "title": "Beyond Geometry: Artistic Disparity Synthesis for Immersive 2D-to-3D",
+   "url": "https://arxiv.org/abs/2603.05906"
+  },
+  {
+   "title": "Dense 3D Facial Reconstruction from a Single Depth Image in Unconstrained Environment",
+   "url": "https://arxiv.org/abs/1704.07142"
+  },
+  {
+   "title": "DreamCinema: Cinematic Transfer with Free Camera and 3D Character",
+   "url": "https://arxiv.org/abs/2408.12601"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D film\" (revision 1389705283), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_film",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

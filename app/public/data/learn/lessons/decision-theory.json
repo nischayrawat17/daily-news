@@ -1,0 +1,105 @@
+{
+ "id": "decision-theory",
+ "title": "Decision theory",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T09:57:03+00:00",
+ "tldr": "Decision theory or the theory of rational choice is a branch of probability, economics, and analytic philosophy that uses expected utility and probability to model how individuals would behave rationally under uncertainty. It differs from the cognitive and behavioral sciences in that it is mainly prescriptive and concerned with identifying optimal decisions for a rational agent, rather than describing how people actually make decisions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Despite this, the field is important to the study of real human behavior by social scientists, as it lays the foundations to mathematically model and analyze individuals in fields such as sociology, economics, criminology, cognitive science, moral philosophy and political science.\n\n### Branches\n\nNormative decision theory is concerned with identification of optimal decisions where optimality is often determined by considering an ideal decision maker who is able to calculate with perfect accuracy and is in some sense fully rational. The practical application of this prescriptive approach (how people *ought to* make decisions) is called decision analysis and is aimed at finding tools, methodologies, and software (decision support systems) to help people make better decisions.\n\nIn contrast, descriptive decision theory is concerned with describing observed behaviors often under the assumption that those making decisions are behaving under some consistent rules. These rules may, for instance, have a procedural framework (e.g. Amos Tversky's elimination by aspects model) or an axiomatic framework (e.g.\n\n### Types of decisions\n\nChoice under uncertainty. The area of choice under uncertainty represents the heart of decision theory. Known from the 17th century (Blaise Pascal invoked it in his famous wager, which is contained in his *Pensées*, published in 1670), the idea of expected value is that, when faced with a number of actions, each of which could give rise to more than one possible outcome with different probabilities, the rational procedure is to identify all possible outcomes, determine their values (positive or negative) and the probabilities that will result from each course of action, and multiply the two to give an \"expected value\", or the average expectation for an outcome; the action to be chosen should be the one that gives rise to the highest total expected value.\n\n### Heuristics\n\nHeuristics are procedures for making a decision without working out the consequences of every option. Heuristics decrease the amount of evaluative thinking required for decisions, focusing on some aspects of the decision while ignoring others. While quicker than step-by-step processing, heuristic thinking is also more likely to involve fallacies or inaccuracies.\n\nOne example of a common and erroneous thought process that arises through heuristic thinking is the *gambler's fallacy* — believing that an isolated random event is affected by previous isolated random events. For example, if flips of a fair coin give repeated tails, the coin still has the same probability (i.e., 0.5) of tails in future turns, though intuitively it might seems that heads becomes more likely.",
+ "history": "The roots of decision theory lie in probability theory, developed by Blaise Pascal and Pierre de Fermat in the 17th century, which was later refined by others like Christiaan Huygens. These developments provided a framework for understanding risk and uncertainty, which are central to decision-making.\n\nIn the 18th century, Daniel Bernoulli introduced the concept of \"expected utility\" in the context of gambling, which was later formalized by John von Neumann and Oskar Morgenstern in the 1940s. Their work on *Game Theory and Expected Utility Theory* helped establish a rational basis for decision-making under uncertainty.\n\nAfter World War II, decision theory expanded into economics, particularly with the work of economists like Milton Friedman and others, who applied it to market behavior and consumer choice theory.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Labour economics",
+  "Multiple-criteria decision analysis",
+  "Analysis of algorithms"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Decision theory?",
+   "back": "Decision theory or the theory of rational choice is a branch of probability, economics, and analytic philosophy that uses expected utility and probability to model how individuals would behave rationally under uncertainty. It differs from the cognitive and behavioral sciences in that it is mainly prescriptive and concerned with identifying optimal decisions for a rational agent, rather than describing how people actually make decisions."
+  }
+ ],
+ "figure": {
+  "file": "Jacques-Clément_Wagrez_-_The_Judgement_of_Paris,_1886.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jacques-Cl%C3%A9ment_Wagrez_-_The_Judgement_of_Paris%2C_1886.jpg/960px-Jacques-Cl%C3%A9ment_Wagrez_-_The_Judgement_of_Paris%2C_1886.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jacques-Cl%C3%A9ment_Wagrez_-_The_Judgement_of_Paris,_1886.jpg",
+  "description": "See source for more info.",
+  "author": "Jacques Clement Wagrez",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Application of information gap decision theory in practical energy problems: A comprehensive review",
+   "url": "https://arxiv.org/abs/1912.00811",
+   "summary": "The uncertainty quantification and risk modeling are hot topics in the operation and planning of energy systems. The system operators and planners are decision-makers that need to handle the uncertainty of input data of their models. As an example, energy consumption has always been a critical problem for operators since the forecasted values, and the actual consumption is never expected to be the same. The penetration of renewable energy resources is continuously increasing in recent and upcoming years. These technologies are not dispatch-able and are highly dependent on natural resources. This would make real-time energy balancing more complicated. Another source of uncertainty is related…",
+   "published": "2019-12-02",
+   "authors": [
+    "Majid Majidi",
+    "Behnam Mohammadi-Ivatlooa",
+    "Alireza Soroudi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Statistical Decision Theory with Counterfactual Loss",
+   "url": "https://arxiv.org/abs/2505.08908",
+   "summary": "Classical statistical decision theory, which is widely used to evaluate treatment decisions and learn optimal policies, typically relies on standard losses that assess decisions based on realized outcomes alone. In contrast, counterfactual losses consider whether the same or different outcome is achieved under alternative decisions by incorporating the joint vector of potential outcomes. The counterfactual risks, however, are generally not identifiable because we never observe multiple potential outcomes at the same time. We study policy selection under counterfactual risks based on observed data. We first illustrate how ambiguity criteria such as minimax, minimax regret, and Pareto can…",
+   "published": "2025-05-13",
+   "authors": [
+    "Benedikt Koch",
+    "Kosuke Imai"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Conformal Decision Theory: Safe Autonomous Decisions from Imperfect Predictions",
+   "url": "https://arxiv.org/abs/2310.05921",
+   "summary": "We introduce Conformal Decision Theory, a framework for producing safe autonomous decisions despite imperfect machine learning predictions. Examples of such decisions are ubiquitous, from robot planning algorithms that rely on pedestrian predictions, to calibrating autonomous manufacturing to exhibit high throughput and low error, to the choice of trusting a nominal policy versus switching to a safe backup policy at run-time. The decisions produced by our algorithms are safe in the sense that they come with provable statistical guarantees of having low risk without any assumptions on the world model whatsoever; the observations need not be I.I.D. and can even be adversarial. The theory…",
+   "published": "2023-10-09",
+   "authors": [
+    "Jordan Lekeufack",
+    "Anastasios N. Angelopoulos",
+    "Andrea Bajcsy",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Decision theory",
+   "url": "https://en.wikipedia.org/wiki/Decision_theory"
+  },
+  {
+   "title": "Wikimedia Commons: Jacques-Clément_Wagrez_-_The_Judgement_of_Paris,_1886.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Jacques-Cl%C3%A9ment_Wagrez_-_The_Judgement_of_Paris,_1886.jpg"
+  },
+  {
+   "title": "Application of information gap decision theory in practical energy problems: A comprehensive review",
+   "url": "https://arxiv.org/abs/1912.00811"
+  },
+  {
+   "title": "Statistical Decision Theory with Counterfactual Loss",
+   "url": "https://arxiv.org/abs/2505.08908"
+  },
+  {
+   "title": "Conformal Decision Theory: Safe Autonomous Decisions from Imperfect Predictions",
+   "url": "https://arxiv.org/abs/2310.05921"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Decision theory\" (revision 1388241170), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Decision_theory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
