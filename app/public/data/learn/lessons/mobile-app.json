@@ -1,0 +1,111 @@
+{
+ "id": "mobile-app",
+ "title": "Mobile app",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-24T01:15:49+00:00",
+ "tldr": "A mobile app or application is a computer program or software application designed to run on a mobile device such as a smartphone, tablet, or smartwatch. Mobile applications often stand in contrast to desktop applications which are designed to run on desktop computers, and web applications which run in mobile web browsers rather than directly on the mobile device.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Apps were originally intended for productivity assistance such as email, calendar, and contact databases, but the public demand for apps caused rapid expansion into other areas such as mobile games, factory automation, GPS and location-based services, order-tracking, and ticket purchases, so that there are now millions of apps available. Many apps require Internet access. Apps are generally downloaded from app stores, which are a type of digital distribution platforms. The term \"app\", short for \"application\", has since become very popular; in 2010, it was listed as \"Word of the Year\" by the American Dialect Society. Apps are broadly classified into three types: native apps, hybrid apps and web apps. Native applications are designed specifically for a mobile operating system, typically iOS or Android.\n\n### Overview\n\nMost mobile devices are sold with several apps bundled as pre-installed software, such as a web browser, email client, calendar, mapping program, and an app for buying music, other media, or more apps. Some pre-installed apps can be removed by an ordinary uninstall process, thus leaving more storage space for desired ones. Where the software does not allow this, some devices can be rooted, jailbroken, or otherwise modified to eliminate the undesired apps.\n\nUsers can download non-preinstalled apps from distribution platforms such as app stores. These may be operated by the owner of the device's mobile operating system, such as the App Store or Google Play Store; by the device manufacturers, such as the Galaxy Store and Huawei AppGallery; or by third parties, such as the Amazon Appstore and F-Droid.\n\n### Types\n\nMobile applications may be classified by numerous methods. A common scheme is to distinguish native, web-based, and hybrid apps.\n\nNative app. All apps targeted toward a particular mobile platform are known as native apps. Therefore, an app intended for Apple device does not run on Android devices. As a result, most businesses develop apps for multiple platforms.\n\nWhile developing native apps, professionals incorporate best-in-class user interface modules. This accounts for better performance, consistency and a good user experience. Users also benefit from wider access to application programming interfaces and make limitless use of all apps from the particular device. Further, they also switch over from one app to another effortlessly.\n\n### Distribution\n\nThe three biggest app stores are Google Play for Android, App Store for iOS, and Microsoft Store for Windows and Xbox.\n\nGoogle Play. Google Play (formerly known as the Android Market) is an international online software store developed by Google for Android devices. It opened in October 2008. In July 2013, the number of apps downloaded via the Google Play Store surpassed 50 billion, of the over 1 million apps available. As of September 2016, according to Statista the number of apps available exceeded 2.4 million. Over 80% of apps in the Google Play Store are free to download. The store generated a revenue of 6 billion U.S. dollars in 2015.\n\nApp Store.",
+ "history": "Developing apps for mobile devices requires considering the constraints and features of these devices. Mobile devices run on battery and have less powerful processors than personal computers and also have more features such as location detection and cameras. Developers also have to consider a wide array of screen sizes, hardware specifications and configurations because of intense competition in mobile software and changes within each of the platforms (although these issues can be overcome with mobile device detection).\n\nMobile application development requires the use of specialized integrated development environments. Mobile apps are first tested within the development environment using emulators and later subjected to field testing. Emulators provide an inexpensive way to test applications on mobile phones to which developers may not have physical access.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer program",
+  "Internet",
+  "Android (robot)",
+  "Computing platform"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Mobile app?",
+   "back": "A mobile app or application is a computer program or software application designed to run on a mobile device such as a smartphone, tablet, or smartwatch. Mobile applications often stand in contrast to desktop applications which are designed to run on desktop computers, and web applications which run in mobile web browsers rather than directly on the mobile device."
+  }
+ ],
+ "figure": {
+  "file": "Instagram_app_on_smartphone_(grass_background)_(cropped).jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Instagram_app_on_smartphone_%28grass_background%29_%28cropped%29.jpg/960px-Instagram_app_on_smartphone_%28grass_background%29_%28cropped%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Instagram_app_on_smartphone_(grass_background)_(cropped).jpg",
+  "description": "Instagram app on smartphone.",
+  "author": "Santeri Viinamäki (both photo and screenshot)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Understanding Mobile App Reviews to Guide Misuse Audits",
+   "url": "https://arxiv.org/abs/2303.10795",
+   "summary": "Problem: We address the challenge in responsible computing where an exploitable mobile app is misused by one app user (an abuser) against another user or bystander (victim). We introduce the idea of a misuse audit of apps as a way of determining if they are exploitable without access to their implementation. Method: We leverage app reviews to identify exploitable apps and their functionalities that enable misuse. First, we build a computational model to identify alarming reviews (which report misuse). Second, using the model, we identify exploitable apps and their functionalities. Third, we validate them through manual inspection of reviews. Findings: Stories by abusers and victims mostly…",
+   "published": "2023-03-19",
+   "authors": [
+    "Vaibhav Garg",
+    "Hui Guo",
+    "Nirav Ajmeri",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Mobile Apps for Foot Measurement: A Scoping Review",
+   "url": "https://arxiv.org/abs/2009.04198",
+   "summary": "With the proliferation of smart phone, a major growth in the use of apps related to the health category, specifically those concerned with foot health can be observed. Although new, these apps are being used practically for scanning feet with an aim to providing accurate information about various properties of the human foot. With the availability of many 'foot scanning and measuring apps' in the app stores, the need for an evaluation system for such apps can be deemed necessary as little information regarding the evidence-based quality of these apps is available. To characterize the assessment of measurement techniques and essential software quality characteristics of mobile foot measuring…",
+   "published": "2020-09-09",
+   "authors": [
+    "Muhammad Ashad Kabir",
+    "Sowmen Rahman",
+    "Mohammad Mainul Islam",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Security and Privacy Taxonomy Generation from Mobile App Reviews",
+   "url": "https://arxiv.org/abs/2608.09049",
+   "summary": "Mobile app reviews are a rich, continuously renewing source of how users experience privacy and security, yet existing taxonomies of these concerns are hand-crafted and cannot keep pace with the evolving nature of the data. Automating taxonomy construction is the natural response, but scalability is the core challenge: current LLM- and clustering-based methods are developed for scientific corpora of a few thousand documents and do not extend to app review collections numbering in the hundreds of thousands. We address this gap in two ways. First, we filter app reviews for privacy- and security-related content, yielding a comprehensive corpus of over 600K reviews. Second, we introduce…",
+   "published": "2026-08-10",
+   "authors": [
+    "Moghis Fereidouni",
+    "Krishna Upadhyay",
+    "Umar Farooq",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Mobile app",
+   "url": "https://en.wikipedia.org/wiki/Mobile_app"
+  },
+  {
+   "title": "Wikimedia Commons: Instagram_app_on_smartphone_(grass_background)_(cropped).jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Instagram_app_on_smartphone_(grass_background)_(cropped).jpg"
+  },
+  {
+   "title": "Understanding Mobile App Reviews to Guide Misuse Audits",
+   "url": "https://arxiv.org/abs/2303.10795"
+  },
+  {
+   "title": "Mobile Apps for Foot Measurement: A Scoping Review",
+   "url": "https://arxiv.org/abs/2009.04198"
+  },
+  {
+   "title": "Security and Privacy Taxonomy Generation from Mobile App Reviews",
+   "url": "https://arxiv.org/abs/2608.09049"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Mobile app\" (revision 1390596110), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Mobile_app",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

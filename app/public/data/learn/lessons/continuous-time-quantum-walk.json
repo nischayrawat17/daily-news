@@ -1,0 +1,88 @@
+{
+ "id": "continuous-time-quantum-walk",
+ "title": "Continuous-time quantum walk",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T01:15:35+00:00",
+ "tldr": "A continuous-time quantum walk (CTQW) is a quantum walk on a given (simple) graph that is dictated by a time-varying unitary matrix that relies on the Hamiltonian of the quantum system and the adjacency matrix. The concept of a CTQW is believed to have been first considered for quantum computation by Edward Farhi and Sam Gutmann; since many classical algorithms are based on (classical) random walks, the concept of CTQWs were originally considered to see if there could be quantum analogues of these algorithms with e.g. better time-complexity than their classical counterparts.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In recent times, problems such as deciding what graphs admit properties such as perfect state transfer with respect to their CTQWs have been of particular interest.\n\n### Definitions\n\nSuppose that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> is a graph on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> vertices, and that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math>.\n\nContinuous-time quantum walks. The continuous-time quantum walk <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><msub><mi mathvariant=\"normal\">Mat</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>ℂ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> is defined as:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>U</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">:=</mo><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>t</mi><mi>A</mi></mrow></mrow></msup></mstyle></mrow></math>letting <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> denote the adjacency matrix of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>.\n\nIt is also possible to similarly define a continuous-time quantum walk on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> relative to its Laplacian matrix; although, unless stated otherwise, a CTQW on a graph will mean a CTQW relative to its adjacency matrix for the remainder of this article.\n\nMixing matrices. The mixing matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><msub><mi mathvariant=\"normal\">Mat</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mrow><mi>ℝ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> is defined as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">:=</mo><mi>U</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∘</mo><mi>U</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nMixing matrices are symmetric doubly-stochastic matrices obtained from CTQWs on graphs: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>M</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mrow><mi>u</mi><mo>,</mo><mi>v</mi></mrow></mrow></msub></mstyle></mrow></math> gives the probability of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi></mstyle></mrow></math> transitioning to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi></mstyle></mrow></math> at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> for any vertices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi></mstyle></mrow></math> and v on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>.\n\nPeriodic vertices. A vertex <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi></mstyle></mrow></math> on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> is said to periodic at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math> if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>M</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow><mrow><mrow><mi>u</mi><mo>,</mo><mi>u</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>.\n\n### Periodic graphs\n\nA graph <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> itself is said to be periodic if there is a time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo stretchy=\"false\">≠</mo><mn>0</mn></mstyle></mrow></math> such that all of its vertices are periodic at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>.\n\nA graph is periodic if and only if its (non-zero) eigenvalues are all rational multiples of each other.\n\nMoreover, a regular graph is periodic if and only if it is an integral graph.\n\n### Perfect state transfer\n\nNecessary conditions. If a pair of vertices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi></mstyle></mrow></math> on a graph <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> admit perfect state transfer at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, then both <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi></mstyle></mrow></math> are periodic at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>2</mn><mi>t</mi></mstyle></mrow></math>.\n\nPerfect state transfer on products of graphs. Consider graphs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math>.\n\nIf both <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math> admit perfect state transfer at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, then their Cartesian product <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mspace width=\"0.167em\"></mspace><mi>◻</mi><mspace width=\"0.167em\"></mspace><mi>H</mi></mstyle></mrow></math> admits perfect state transfer at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>.\n\nIf either <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math> admits perfect state transfer at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, then their disjoint union <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">⊔</mo><mi>H</mi></mstyle></mrow></math> admits perfect state transfer at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>.\n\nPerfect state transfer on walk-regular graphs. If a walk-regular graph admits perfect state transfer, then all of its eigenvalues are integers.\n\nIf <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> is a graph in a homogeneous coherent algebra that admits perfect state transfer at time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>, such as e.g.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum walk"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Continuous-time quantum walk?",
+   "back": "A continuous-time quantum walk (CTQW) is a quantum walk on a given (simple) graph that is dictated by a time-varying unitary matrix that relies on the Hamiltonian of the quantum system and the adjacency matrix. The concept of a CTQW is believed to have been first considered for quantum computation by Edward Farhi and Sam Gutmann; since many classical algorithms are based on (classical) random walks, the concept of CTQWs were originally considered to see if there could be quantum analogues of these algorithms with e.g. better time-complexity than their classical counterparts."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Continuous-Time Quantum Walk on Penrose Lattice",
+   "url": "https://arxiv.org/abs/1611.05160",
+   "summary": "In this paper, we study the quantum walk on the 2D Penrose Lattice, which is intermediate between periodic and disordered structure. Quantum walk on Penrose Lattice is less efficient in transport comparing to the regular lattices. By calculating the final remaining probability on the initial nodes and estimating the low bound. Our results show that the broken of translational symmetry induces both the localized states and degeneracy of eigenstates at $E=0$, this two differences from regular lattices influence efficiency of quantum walk. Also, we observe the transition from inefficient to efficient transport after introducing the near hopping terms, which suggests that we can adjust the…",
+   "published": "2016-11-16",
+   "authors": [
+    "Y. M. Min",
+    "K. Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Continuous-Time Quantum Walk on Locally Infinite Graph",
+   "url": "https://arxiv.org/abs/2602.23970",
+   "summary": "Time-reversal symmetry is of fundamental importance to physics. In the classical theory of time-reversal symmetry, the time-reversal symmetry of a quantum system is described by an anti-unitary operator, which is known as the time-reversal operator of the system. In this paper, we introduce and study a model of continuous-time quantum walk on a special locally infinite graph. After examining its spectral property, we investigate the time-reversal symmetry of the model. To our surprise, we find that its time-reversal symmetry can be described directly by a unitary operator, which contrasts sharply with that in the classical theory of time-reversal symmetry. Some other related results are…",
+   "published": "2026-02-27",
+   "authors": [
+    "Ce Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Multimarked Spatial Search by Continuous-Time Quantum Walk",
+   "url": "https://arxiv.org/abs/2203.14384",
+   "summary": "The quantum-walk-based spatial search problem aims to find a marked vertex using a quantum walk on a graph with marked vertices. We describe a framework for determining the computational complexity of spatial search by continuous-time quantum walk on arbitrary graphs by providing a recipe for finding the optimal running time and the success probability of the algorithm. The quantum walk is driven by a Hamiltonian derived from the adjacency matrix of the graph modified by the presence of the marked vertices. The success of our framework depends on the knowledge of the eigenvalues and eigenvectors of the adjacency matrix. The spectrum of the Hamiltonian is subsequently obtained from the roots…",
+   "published": "2022-03-27",
+   "authors": [
+    "Pedro H. G. Lugão",
+    "Renato Portugal",
+    "Mohamed Sabri",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Continuous-time quantum walk",
+   "url": "https://en.wikipedia.org/wiki/Continuous-time_quantum_walk"
+  },
+  {
+   "title": "Continuous-Time Quantum Walk on Penrose Lattice",
+   "url": "https://arxiv.org/abs/1611.05160"
+  },
+  {
+   "title": "Continuous-Time Quantum Walk on Locally Infinite Graph",
+   "url": "https://arxiv.org/abs/2602.23970"
+  },
+  {
+   "title": "Multimarked Spatial Search by Continuous-Time Quantum Walk",
+   "url": "https://arxiv.org/abs/2203.14384"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Continuous-time quantum walk\" (revision 1385949609), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Continuous-time_quantum_walk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

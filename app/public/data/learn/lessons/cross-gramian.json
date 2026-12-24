@@ -1,0 +1,89 @@
+{
+ "id": "cross-gramian",
+ "title": "Cross Gramian",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T01:14:39+00:00",
+ "tldr": "In control theory, the cross Gramian (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub></mstyle></mrow></math>, also referred to by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mrow><mi>C</mi><mi>O</mi></mrow></mrow></msub></mstyle></mrow></math>) is a Gramian matrix used to determine how controllable and observable a linear system is. For the stable time-invariant linear system\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>x</mi><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nthe cross Gramian is defined as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub><mo stretchy=\"false\">:=</mo><msubsup><mo stretchy=\"false\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mi>A</mi><mi>t</mi></mrow></mrow></msup><mi>B</mi><mi>C</mi><msup><mi>e</mi><mrow><mrow><mi>A</mi><mi>t</mi></mrow></mrow></msup><mi>d</mi><mi>t</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nand thus also given by the solution to the Sylvester equation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub><mi>A</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi>B</mi><mi>C</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nThis means the cross Gramian is not strictly a Gramian matrix, since it is generally neither positive semi-definite nor symmetric.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The triple <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>C</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is controllable and observable, and hence minimal, if and only if the matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub></mstyle></mrow></math> is nonsingular, (i.e. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub></mstyle></mrow></math> has full rank, for any <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math>). If the associated system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo>,</mo><mi>C</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is furthermore symmetric, such that there exists a transformation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>J</mi></mstyle></mrow></math> with\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mi>J</mi><mo stretchy=\"false\">=</mo><mi>J</mi><msup><mi>A</mi><mrow><mi>T</mi></mrow></msup><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi><mo stretchy=\"false\">=</mo><mi>J</mi><msup><mi>C</mi><mrow><mi>T</mi></mrow></msup><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nthen the absolute value of the eigenvalues of the cross Gramian equal Hankel singular values:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>λ</mi><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><mrow><msqrt><mrow><mi>λ</mi><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>C</mi></mrow></msub><msub><mi>W</mi><mrow><mi>O</mi></mrow></msub><mo stretchy=\"false\">)</mo></mrow></msqrt></mrow><mo stretchy=\"false\">.</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nThus the direct truncation of the Eigendecomposition of the cross Gramian allows model order reduction (see [1]) without a balancing procedure as opposed to balanced truncation. The cross Gramian has also applications in decentralized control, sensitivity analysis, and the inverse scattering transform.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Sylvester equation",
+  "Controllability Gramian"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cross Gramian?",
+   "back": "In control theory, the cross Gramian (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub></mstyle></mrow></math>, also referred to by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mrow><mi>C</mi><mi>O</mi></mrow></mrow></msub></mstyle></mrow></math>) is a Gramian matrix used to determine how controllable and observable a linear system is. For the stable time-invariant linear system\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>x</mi><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nthe cross Gramian is defined as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub><mo stretchy=\"false\">:=</mo><msubsup><mo stretchy=\"false\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mi>A</mi><mi>t</mi></mrow></mrow></msup><mi>B</mi><mi>C</mi><msup><mi>e</mi><mrow><mrow><mi>A</mi><mi>t</mi></mrow></mrow></msup><mi>d</mi><mi>t</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nand thus also given by the solution to the Sylvester equation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>W</mi><mrow><mi>X</mi></mrow></msub><mi>A</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi>B</mi><mi>C</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nThis means the cross Gramian is not strictly a Gramian matrix, since it is generally neither positive semi-definite nor symmetric."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Cross-Gramian-Based Dominant Subspaces",
+   "url": "https://arxiv.org/abs/1809.08066",
+   "summary": "A standard approach for model reduction of linear input-output systems is balanced truncation, which is based on the controllability and observability properties of the underlying system. The related dominant subspace projection model reduction method similarly utilizes these system properties, yet instead of balancing, the associated subspaces are directly conjoined. In this work we extend the dominant subspace approach by computation via the cross Gramian for linear systems, and describe an a-priori error indicator for this method. Furthermore, efficient computation is discussed alongside numerical examples illustrating these findings.",
+   "published": "2018-09-21",
+   "authors": [
+    "Peter Benner",
+    "Christian Himpe"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Note on the Cross Gramian for Non-Symmetric Systems",
+   "url": "https://arxiv.org/abs/1501.05519",
+   "summary": "The cross gramian matrix is a tool for model reduction and system identification, but it is only computable for square control systems. For symmetric systems the cross gramian possesses a useful relation to the system's associated Hankel singular values. Yet, many real-life models are neither square nor symmetric. In this work, concepts from decentralized control are used to approximate a cross gramian for non-symmetric and non-square systems. To illustrate this new non-symmetric cross gramian, it is applied in the context of model order reduction.",
+   "published": "2015-01-22",
+   "authors": [
+    "Christian Himpe",
+    "Mario Ohlberger"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Cross-Gramian-Based Combined State and Parameter Reduction for Large-Scale Control Systems",
+   "url": "https://arxiv.org/abs/1302.0634",
+   "summary": "This work introduces the empirical cross gramian for multiple-input-multiple-output systems. The cross gramian is a tool for reducing the state space of control systems, which conjoins controllability and observability information into a single matrix and does not require balancing. Its empirical gramian variant extends the application of the cross gramian to nonlinear systems. Furthermore, for parametrized systems, the empirical gramians can also be utilized for sensitivity analysis or parameter identification and thus for parameter reduction. This work also introduces the empirical joint gramian, which is derived from the empirical cross gramian. The joint gramian not only allows a…",
+   "published": "2013-02-04",
+   "authors": [
+    "Christian Himpe",
+    "Mario Ohlberger"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cross Gramian",
+   "url": "https://en.wikipedia.org/wiki/Cross_Gramian"
+  },
+  {
+   "title": "Cross-Gramian-Based Dominant Subspaces",
+   "url": "https://arxiv.org/abs/1809.08066"
+  },
+  {
+   "title": "A Note on the Cross Gramian for Non-Symmetric Systems",
+   "url": "https://arxiv.org/abs/1501.05519"
+  },
+  {
+   "title": "Cross-Gramian-Based Combined State and Parameter Reduction for Large-Scale Control Systems",
+   "url": "https://arxiv.org/abs/1302.0634"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cross Gramian\" (revision 1285634280), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cross_Gramian",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

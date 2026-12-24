@@ -1,0 +1,107 @@
+{
+ "id": "depth-perception",
+ "title": "Depth perception",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T01:15:11+00:00",
+ "tldr": "Depth perception is the ability to perceive distance to objects in the world using the visual system and visual perception. It is a major factor in perceiving the world in three dimensions\n\nDepth sensation is the corresponding term for non-human animals, since although it is known that they can sense the distance of an object, it is not known whether they perceive it in the same way that humans do.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Depth perception arises from a variety of depth cues. These are typically classified into binocular cues and monocular cues. Binocular cues are based on the receipt of sensory information in three dimensions by both eyes while monocular cues can be observed with just one eye. Binocular cues include retinal disparity, which exploits parallax and vergence. Stereopsis is made possible with binocular vision. Monocular cues include relative size (distant objects subtend smaller visual angles than near objects), texture gradient, occlusion, linear perspective, contrast differences, and motion parallax. Depth cues fall into two categories: Pictorial cues and nonpictorial cues.\n\n### Monocular cues\n\nMonocular cues provide depth information even when viewing a scene with only one eye.\n\nMotion parallax. When an observer moves, the apparent relative motion of several stationary objects against a background gives hints about their relative distance. If information about the direction and velocity of movement is known, motion parallax can provide absolute depth information. This effect can be seen clearly when riding in a car. Nearby things pass quickly, while far-off objects appear stationary. Some animals that lack binocular vision due to their eyes having little common field-of-view employ motion parallax more explicitly than humans for depth cueing (for example, some types of birds, which bob their heads to achieve motion parallax, and squirrels, which move in lines orthogonal to an object of interest to do the same).\n\n### Binocular cues\n\nBinocular cues provide depth information when viewing a scene with both eyes.\n\nStereopsis, or retinal (binocular) disparity, or binocular parallax. Animals that have their eyes placed frontally can also use information derived from the different projections of objects onto each retina to judge depth. By using two images of the same scene obtained from slightly different angles, it is possible to triangulate the distance to an object with a high degree of accuracy. Each eye views a slightly different angle of an object seen by the left and right eyes. This happens because of the horizontal separation parallax of the eyes. If an object is far away, the disparity of that image falling on both retinas will be small. If the object is close or near, the disparity will be large.\n\n### Theories of evolution\n\nThe law of Newton–Müller–Gudden. Isaac Newton proposed that the optic nerve of humans and other primates has a specific architecture on its way from the eye to the brain. Nearly half of the fibres from the human retina project to the brain hemisphere on the same side as the eye from which they originate. That architecture is labelled hemi-decussation or ipsilateral (same sided) visual projections (IVP). In most other animals, these nerve fibres cross to the opposite side of the brain.\n\nBernhard von Gudden showed that the OC contains both crossed and uncrossed retinal fibers, and Ramon y Cajal observed that the grade of hemidecussation differs between species.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Binocular disparity",
+  "Stereopsis",
+  "Binocular vision"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Depth perception?",
+   "back": "Depth perception is the ability to perceive distance to objects in the world using the visual system and visual perception. It is a major factor in perceiving the world in three dimensions\n\nDepth sensation is the corresponding term for non-human animals, since although it is known that they can sense the distance of an object, it is not known whether they perceive it in the same way that humans do."
+  }
+ ],
+ "figure": {
+  "file": "Depth_cues_1.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Depth_cues_1.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Depth_cues_1.png",
+  "description": "Photo illustrating various depth cues: perspective, relative size, occlusion, texture gradients.",
+  "author": "Brazzit",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Stereoscopic Depth Perception Through Foliage",
+   "url": "https://arxiv.org/abs/2310.16120",
+   "summary": "Both humans and computational methods struggle to discriminate the depths of objects hidden beneath foliage. However, such discrimination becomes feasible when we combine computational optical synthetic aperture sensing with the human ability to fuse stereoscopic images. For object identification tasks, as required in search and rescue, wildlife observation, surveillance, and early wildfire detection, depth assists in differentiating true from false findings, such as people, animals, or vehicles vs. sun-heated patches at the ground level or in the tree crowns, or ground fires vs. tree trunks. We used video captured by a drone above dense woodland to test users' ability to discriminate…",
+   "published": "2023-10-24",
+   "authors": [
+    "Robert Kerschner",
+    "Rakesh John Amala Arokia Nathan",
+    "Rafal Mantiuk",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Single-Image Depth Perception in the Wild",
+   "url": "https://arxiv.org/abs/1604.03901",
+   "summary": "This paper studies single-image depth perception in the wild, i.e., recovering depth from a single image taken in unconstrained settings. We introduce a new dataset \"Depth in the Wild\" consisting of images in the wild annotated with relative depth between pairs of random points. We also propose a new algorithm that learns to estimate metric depth using annotations of relative depth. Compared to the state of the art, our algorithm is simpler and performs better. Experiments show that our algorithm, combined with existing RGB-D data and our new relative depth annotations, significantly improves single-image depth perception in the wild.",
+   "published": "2016-04-13",
+   "authors": [
+    "Weifeng Chen",
+    "Zhao Fu",
+    "Dawei Yang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "DEUX: Active Exploration for Learning Unsupervised Depth Perception",
+   "url": "https://arxiv.org/abs/2310.06164",
+   "summary": "Depth perception models are typically trained on non-interactive datasets with predefined camera trajectories. However, this often introduces systematic biases into the learning process correlated to specific camera paths chosen during data acquisition. In this paper, we investigate the role of how data is collected for learning depth completion, from a robot navigation perspective, by leveraging 3D interactive environments. First, we evaluate four depth completion models trained on data collected using conventional navigation techniques. Our key insight is that existing exploration paradigms do not necessarily provide task-specific data points to achieve competent unsupervised depth…",
+   "published": "2023-09-16",
+   "authors": [
+    "Marvin Chancán",
+    "Alex Wong",
+    "Ian Abraham"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Depth perception",
+   "url": "https://en.wikipedia.org/wiki/Depth_perception"
+  },
+  {
+   "title": "Wikimedia Commons: Depth_cues_1.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Depth_cues_1.png"
+  },
+  {
+   "title": "Stereoscopic Depth Perception Through Foliage",
+   "url": "https://arxiv.org/abs/2310.16120"
+  },
+  {
+   "title": "Single-Image Depth Perception in the Wild",
+   "url": "https://arxiv.org/abs/1604.03901"
+  },
+  {
+   "title": "DEUX: Active Exploration for Learning Unsupervised Depth Perception",
+   "url": "https://arxiv.org/abs/2310.06164"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Depth perception\" (revision 1391388422), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Depth_perception",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

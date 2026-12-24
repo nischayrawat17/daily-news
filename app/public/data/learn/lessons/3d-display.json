@@ -1,0 +1,92 @@
+{
+ "id": "3d-display",
+ "title": "3D display",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T01:18:18+00:00",
+ "tldr": "A 3D display is a display device capable of conveying depth to the viewer. Many 3D displays are two-view stereoscopic or autostereoscopic displays, which produce a basic 3D effect from binocular disparity, but can cause eye strain and visual fatigue due to vergence–accommodation conflict.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Newer 3D displays such as holographic and light field displays produce a more realistic 3D effect by combining stereopsis and accurate focal length for the displayed content. Newer 3D displays in this manner cause less visual fatigue than classical stereoscopic displays. As of 2021, the most common type of 3D display is a two-view stereoscopic display, which is the type of display used in almost all virtual reality equipment. 3D displays can be near-eye displays like in VR headsets, or they can be in a device further away from the eyes like a 3D-enabled mobile device or 3D movie theater. The term \"3D display\" can also be used to refer to a volumetric display which may generate content that can be viewed from all angles. A simple form of 3D display is a two-view display, which generates two views, one for the left eye and one for the right eye.\n\n### Two-view stereoscopic displays\n\nStereoscopic displays are commonly referred to as \"stereo displays,\" \"stereo 3D displays,\" \"stereoscopic 3D displays,\" or sometimes as just \"3D displays.\"\n\nThe basic technique of stereoscopic displays is to present offset images that are displayed separately to the left and right eye. Both of these 2D offset images are then combined in the brain to give the perception of 3D depth. Although the term \"3D\" is ubiquitously used, the presentation of dual 2D images is distinctly different from displaying a light field, and is also different from displaying an image in three-dimensional space.\n\nThe most notable difference to displays that can show full 3D is that the observer's head movements and change in accommodation of the eyes will not change the visuals seen by the viewer.\n\n### Volumetric display\n\nVolumetric displays use some physical mechanism to display points of light within a volume. Such displays use voxels instead of pixels. Volumetric displays include multiplanar displays, which have multiple display planes stacked up, and rotating panel displays, where a rotating panel sweeps out a volume.\n\nOther technologies have been developed to project light dots in the air above a device. An infrared laser is focused on the destination in space, generating a small bubble of plasma which emits visible light.\n\n### Light field / holographic display\n\nA light field display recreates a portion of a light field on the surface of the display. In contrast to a 2D display which shows a distinct color on each pixel, a light field display shows a distinct color for each ray. This way, eyes from different positions will see different pictures on the display, creating parallax and thus creating a sense of 3D. A light field display is like a glass window, people see 3D objects behind the glass, despite that all light rays they see come from (through) the glass.\n\nThe light field in front of the display can be created in two ways: 1) by emitting different light rays in different directions at each point on the display; 2) by recreating a wavefront in front of the display. Displays using the first method are called ray-based or light field displays.",
+ "history": "The precursor to a 3D display was created by Sir Charles Wheatstone in 1832. It was a stereoscope that had rudimentary ability for representing depth.\n\nIvan Sutherland developed the first head-mounted display that could show 3D computer graphics.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Binocular disparity",
+  "Stereopsis",
+  "Volumetric display",
+  "Depth perception",
+  "Emerging technologies"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is 3D display?",
+   "back": "A 3D display is a display device capable of conveying depth to the viewer. Many 3D displays are two-view stereoscopic or autostereoscopic displays, which produce a basic 3D effect from binocular disparity, but can cause eye strain and visual fatigue due to vergence–accommodation conflict."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "3D Display Calibration by Visual Pattern Analysis",
+   "url": "https://arxiv.org/abs/1606.07166",
+   "summary": "Nearly all 3D displays need calibration for correct rendering. More often than not, the optical elements in a 3D display are misaligned from the designed parameter setting. As a result, 3D magic does not perform well as intended. The observed images tend to get distorted. In this paper, we propose a novel display calibration method to fix the situation. In our method, a pattern image is displayed on the panel and a camera takes its pictures twice at different positions. Then, based on a quantitative model, we extract all display parameters (i.e., pitch, slanted angle, gap or thickness, offset) from the observed patterns in the captured images. For high accuracy and robustness, our method…",
+   "published": "2016-06-23",
+   "authors": [
+    "Hyoseok Hwang",
+    "Hyun Sung Chang",
+    "Dongkyung Nam",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Measurement of amplitude of the moiré patterns in digital autostereoscopic 3D display",
+   "url": "https://arxiv.org/abs/1709.07745",
+   "summary": "The article presents the experimental measurements of the amplitude of the moiré patterns in a digital autostereoscopic barrier-type 3D display across a wide angular range with a small increment. The period and orientation of the moiré patterns were also measured as functions of the angle. Simultaneous branches are observed and analyzed. The theoretical interpretation is also given. The results can help preventing or minimizing the moiré effect in displays.",
+   "published": "2017-09-18",
+   "authors": [
+    "Vladimir Saveljev",
+    "Sung-Kyu Kim"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A novel 3D display based on micro-volumetric scanning and real time reconstruction of holograms principle",
+   "url": "https://arxiv.org/abs/1901.05064",
+   "summary": "The present study proposes a novel 3D display contains a micro-volumetric scanning system (MVS) and a real time reconstruction hologram system (RTRH).",
+   "published": "2018-12-16",
+   "authors": [
+    "Guangjun Wang"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: 3D display",
+   "url": "https://en.wikipedia.org/wiki/3D_display"
+  },
+  {
+   "title": "3D Display Calibration by Visual Pattern Analysis",
+   "url": "https://arxiv.org/abs/1606.07166"
+  },
+  {
+   "title": "Measurement of amplitude of the moiré patterns in digital autostereoscopic 3D display",
+   "url": "https://arxiv.org/abs/1709.07745"
+  },
+  {
+   "title": "A novel 3D display based on micro-volumetric scanning and real time reconstruction of holograms principle",
+   "url": "https://arxiv.org/abs/1901.05064"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"3D display\" (revision 1389705278), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/3D_display",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

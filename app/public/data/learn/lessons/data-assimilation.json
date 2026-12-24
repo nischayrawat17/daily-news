@@ -1,0 +1,90 @@
+{
+ "id": "data-assimilation",
+ "title": "Data assimilation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T01:15:58+00:00",
+ "tldr": "Data assimilation refers to a large group of methods that update information from numerical computer models with information from observations. Data assimilation is used to update model states, model trajectories over time, model parameters, and combinations thereof.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "What distinguishes data assimilation from other estimation methods is that the computer model is a dynamical model, i.e. the model describes how model variables change over time, and its firm mathematical foundation in Bayesian Inference. As such, it generalizes inverse methods and has close connections with machine learning. Data assimilation initially developed in the field of numerical weather prediction. Numerical weather prediction models are equations describing the evolution of the atmosphere, typically coded into a computer program. When these models are used for forecasting the model output quickly deviates from the real atmosphere. Hence, we use observations of the atmosphere to keep the model on track. Data assimilation provides a very large number of practical ways to bring these observations into the models.\n\n### Details of the data assimilation process\n\nClassically, data assimilation has been applied to chaotic dynamical systems that are too difficult to predict using simple extrapolation methods. The cause of this difficulty is that small changes in initial conditions can lead to large changes in prediction accuracy. This is sometimes known as the butterfly effect – the sensitive dependence on initial conditions in which a small change in one state of a deterministic nonlinear system can result in large differences in a later state.\n\nAt any update time, data assimilation usually takes a forecast (also known as the first guess, or background information) and applies a correction to the forecast based on a set of observed data and estimated errors that are present in both the observations and the forecast itself.\n\n### Data assimilation as statistical estimation\n\nOne of the common mathematical philosophical perspectives is to view data assimilation as a Bayesian estimation problem. From this perspective, the analysis step is an application of Bayes' theorem and the overall assimilation procedure is an example of recursive Bayesian estimation. However, the probabilistic analysis is usually simplified to a computationally feasible form. Advancing the probability distribution in time would be done exactly in the general case by the Fokker–Planck equation, but that is not feasible for high-dimensional systems; so, various approximations operating on simplified representations of the probability distributions are used instead. Often the probability distributions are assumed Gaussian so that they can be represented by their mean and covariance, which gives rise to the Kalman filter.\n\n### Data assimilation as a model update\n\nData assimilation can also be achieved within a model update loop, where we will iterate an initial model (or initial guess) in an optimisation loop to constrain the model to the observed data. Many optimisation approaches exist and all of them can be set up to update the model, for instance, evolutionary algorithm have proven to be efficient as free of hypothesis, but computationally expensive.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Bayes' theorem",
+  "Kalman filter",
+  "Filtering problem (stochastic processes)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Data assimilation?",
+   "back": "Data assimilation refers to a large group of methods that update information from numerical computer models with information from observations. Data assimilation is used to update model states, model trajectories over time, model parameters, and combinations thereof."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to data assimilation for parameter estimation",
+   "url": "https://arxiv.org/abs/2110.11509",
+   "summary": "In this study, two classes of methods including statistical and variational data assimilation algorithms will be described. In statistical methods, the model state is updated sequentially based on the previous estimate. Variational methods, on the other hand, seek an estimation in space and time by minimizing a cost function. Both of these methods require estimates of background state which is the prior information of the system and its error covariances. In terms of linear and Gaussian problems, they have the same solution. In the family of Kalman Filter algorithms, the conventional Kalman Filter (KF) and Ensemble Kalman Filter (EnKF) will be implemented. A three-dimension variational…",
+   "published": "2021-10-18",
+   "authors": [
+    "Loc Luong"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Machine learning with data assimilation and uncertainty quantification for dynamical systems: a review",
+   "url": "https://arxiv.org/abs/2303.10462",
+   "summary": "Data Assimilation (DA) and Uncertainty quantification (UQ) are extensively used in analysing and reducing error propagation in high-dimensional spatial-temporal dynamics. Typical applications span from computational fluid dynamics (CFD) to geoscience and climate systems. Recently, much effort has been given in combining DA, UQ and machine learning (ML) techniques. These research efforts seek to address some critical challenges in high-dimensional dynamical systems, including but not limited to dynamical system identification, reduced order surrogate modelling, error covariance specification and model error correction. A large number of developed techniques and methodologies exhibit a broad…",
+   "published": "2023-03-18",
+   "authors": [
+    "Sibo Cheng",
+    "Cesar Quilodran-Casas",
+    "Said Ouala",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Nonlinear Filtering Methods for Data Assimilation and Recent Advances in Generative AI-Enabled Score Filters",
+   "url": "https://arxiv.org/abs/2611.07160",
+   "summary": "Many real-world applications, such as numerical weather prediction or wildfire tracking, involve modeling highly nonlinear dynamical systems that are chaotic and influenced by various sources of uncertainty. To improve model prediction accuracy and reduce such uncertainties, data assimilation (DA) combines the dynamical model with partial, noisy observations to estimate the evolution of the system's state. Doing so depends on solving the optimal filtering problem: computing the conditional distribution of a hidden state given a sequence of observations. Classical approaches fail along three distinct axes: Kalman-based methods assume Gaussian posteriors and produce biased estimates under…",
+   "published": "2026-11-04",
+   "authors": [
+    "Cath Pham",
+    "Kadesha Reynolds"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Data assimilation",
+   "url": "https://en.wikipedia.org/wiki/Data_assimilation"
+  },
+  {
+   "title": "Introduction to data assimilation for parameter estimation",
+   "url": "https://arxiv.org/abs/2110.11509"
+  },
+  {
+   "title": "Machine learning with data assimilation and uncertainty quantification for dynamical systems: a review",
+   "url": "https://arxiv.org/abs/2303.10462"
+  },
+  {
+   "title": "A Survey of Nonlinear Filtering Methods for Data Assimilation and Recent Advances in Generative AI-Enabled Score Filters",
+   "url": "https://arxiv.org/abs/2611.07160"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Data assimilation\" (revision 1390643439), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Data_assimilation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

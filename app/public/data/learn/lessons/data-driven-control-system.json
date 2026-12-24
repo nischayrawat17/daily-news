@@ -1,0 +1,91 @@
+{
+ "id": "data-driven-control-system",
+ "title": "Data-driven control system",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T01:18:01+00:00",
+ "tldr": "Data-driven control systems are a broad family of control systems, in which the identification of the process model and/or the design of the controller are based entirely on *experimental data* collected from the plant. In many control applications, trying to write a mathematical model of the plant is considered a hard task, requiring efforts and time to the process and control engineers.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This problem is overcome by *data-driven* methods, which fit a system model to the experimental data collected, choosing it in a specific models class. The control engineer can then exploit this model to design a proper controller for the system. However, it is still difficult to find a simple yet reliable model for a physical system, that includes only those dynamics of the system that are of interest for the control specifications. The *direct* data-driven methods allow to tune a controller, belonging to a given class, without the need of an identified model of the system. In this way, one can also simply weight process dynamics of interest inside the control cost function, and exclude those dynamics that are out of interest.\n\n### Overview\n\nThe *standard* approach to control systems design is organized in two-steps:\n\n- Model identification aims at estimating a nominal model of the system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>G</mi><mo stretchy=\"true\">^</mo></mover><mo stretchy=\"false\">=</mo><mi>G</mi><mrow><mo>(</mo><mi>q</mi><mo>;</mo><msub><mover><mi>θ</mi><mo stretchy=\"true\">^</mo></mover><mrow><mi>N</mi></mrow></msub><mo>)</mo></mrow></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi></mstyle></mrow></math> is the unit-delay operator (for discrete-time transfer functions representation) and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>θ</mi><mo stretchy=\"true\">^</mo></mover><mrow><mi>N</mi></mrow></msub></mstyle></mrow></math> is the vector of parameters of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> identified on a set of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> data. Then, validation consists in constructing the *uncertainty set* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Γ</mi></mstyle></mrow></math> that contains the true system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>G</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> at a certain probability level.\n- Controller design aims at finding a controller <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math> achieving closed-loop stability and meeting the required performance with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>G</mi><mo stretchy=\"true\">^</mo></mover></mstyle></mrow></math>.\n\nTypical objectives of system identification are to have <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>G</mi><mo stretchy=\"true\">^</mo></mover></mstyle></mrow></math> as close as possible to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>G</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>, and to have <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Γ</mi></mstyle></mrow></math> as small as possible.\n\n### Iterative feedback tuning\n\nThe iterative feedback tuning (IFT) method was introduced in 1994, starting from the observation that, in identification for control, each iteration is based on the (wrong) certainty equivalence principle.\n\nIFT is a model-free technique for the direct iterative optimization of the parameters of a fixed-order controller; such parameters can be successively updated using information coming from standard (closed-loop) system operation.\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>y</mi><mrow><mi>d</mi></mrow></msup></mstyle></mrow></math> be a desired output to the reference signal <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi></mstyle></mrow></math>; the error between the achieved and desired response is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo>~</mo></mover><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>y</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><msup><mi>y</mi><mrow><mi>d</mi></mrow></msup></mstyle></mrow></math>. The control design objective can be formulated as the minimization of the objective function:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>J</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mn>2</mn><mi>N</mi></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>t</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>N</mi></mrow></munderover><mi>E</mi><mrow><mo>[</mo><mover><mi>y</mi><mo>~</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo>,</mo><mi>ρ</mi><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup><mo>]</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nGiven the objective function to minimize, the *quasi-Newton method* can be applied, i.e.\n\n### Noniterative correlation-based tuning\n\nNoniterative correlation-based tuning (nCbT) is a noniterative method for data-driven tuning of a fixed-structure controller. It provides a one-shot method to directly synthesize a controller based on a single dataset.\n\nSuppose that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> denotes an unknown LTI stable SISO plant, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> a user-defined reference model and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> a user-defined weighting function. An LTI fixed-order controller is indicated as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mi>β</mi><mrow><mi>T</mi></mrow></msup><mi>ρ</mi></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi><mo stretchy=\"false\">∈</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>β</mi></mstyle></mrow></math> is a vector of LTI basis functions. Finally, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>K</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup></mstyle></mrow></math> is an ideal LTI controller of any structure, guaranteeing a closed-loop function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> when applied to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>.\n\nThe goal is to minimize the following objective function:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>J</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msubsup><mrow><mo>‖</mo><mi>F</mi><mo maxsize=\"2.047em\" minsize=\"2.047em\">(</mo><mrow><mfrac><mrow><mrow><msup><mi>K</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup><mi>G</mi><mo stretchy=\"false\">−</mo><mi>K</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mi>G</mi></mrow></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">+</mo><msup><mi>K</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup><mi>G</mi><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mrow></mrow></mfrac></mrow><mo maxsize=\"2.047em\" minsize=\"2.047em\">)</mo><mo>‖</mo></mrow><mrow><mn>2</mn></mrow><mrow><mn>2</mn></mrow></msubsup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>J</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a convex approximation of the objective function obtained from a model reference problem, supposing that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">+</mo><mi>K</mi><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mi>G</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">≈</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">+</mo><msup><mi>K</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup><mi>G</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Automation",
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Data-driven control system?",
+   "back": "Data-driven control systems are a broad family of control systems, in which the identification of the process model and/or the design of the controller are based entirely on *experimental data* collected from the plant. In many control applications, trying to write a mathematical model of the plant is considered a hard task, requiring efforts and time to the process and control engineers."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Overview and Prospective Outlook on Robust Training and Certification of Machine Learning Models",
+   "url": "https://arxiv.org/abs/2208.07464",
+   "summary": "In this discussion paper, we survey recent research surrounding robustness of machine learning models. As learning algorithms become increasingly more popular in data-driven control systems, their robustness to data uncertainty must be ensured in order to maintain reliable safety-critical operations. We begin by reviewing common formalisms for such robustness, and then move on to discuss popular and state-of-the-art techniques for training robust machine learning models as well as methods for provably certifying such robustness. From this unification of robust machine learning, we identify and discuss pressing directions for future research in the area.",
+   "published": "2022-08-15",
+   "authors": [
+    "Brendon G. Anderson",
+    "Tanmay Gautam",
+    "Somayeh Sojoudi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Automated Testing with Temporal Logic Specifications for Robotic Controllers using Adaptive Experiment Design",
+   "url": "https://arxiv.org/abs/2109.08071",
+   "summary": "Many robot control scenarios involve assessing system robustness against a task specification. If either the controller or environment are composed of \"black-box\" components with unknown dynamics, we cannot rely on formal verification to assess our system. Assessing robustness via exhaustive testing is also often infeasible if the space of environments is large compared to experiment cost. Given limited budget, we provide a method to choose experiment inputs which give greatest insight into system performance against a given specification across the domain. By combining smooth robustness metrics for signal temporal logic with techniques from adaptive experiment design, our method chooses…",
+   "published": "2021-09-16",
+   "authors": [
+    "Craig Innes",
+    "Subramanian Ramamoorthy"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Mixing Classifiers to Alleviate the Accuracy-Robustness Trade-Off",
+   "url": "https://arxiv.org/abs/2311.15165",
+   "summary": "Deep neural classifiers have recently found tremendous success in data-driven control systems. However, existing models suffer from a trade-off between accuracy and adversarial robustness. This limitation must be overcome in the control of safety-critical systems that require both high performance and rigorous robustness guarantees. In this work, we develop classifiers that simultaneously inherit high robustness from robust models and high accuracy from standard models. Specifically, we propose a theoretically motivated formulation that mixes the output probabilities of a standard neural network and a robust neural network. Both base classifiers are pre-trained, and thus our method does not…",
+   "published": "2023-11-26",
+   "authors": [
+    "Yatong Bai",
+    "Brendon G. Anderson",
+    "Somayeh Sojoudi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Data-driven control system",
+   "url": "https://en.wikipedia.org/wiki/Data-driven_control_system"
+  },
+  {
+   "title": "An Overview and Prospective Outlook on Robust Training and Certification of Machine Learning Models",
+   "url": "https://arxiv.org/abs/2208.07464"
+  },
+  {
+   "title": "Automated Testing with Temporal Logic Specifications for Robotic Controllers using Adaptive Experiment Design",
+   "url": "https://arxiv.org/abs/2109.08071"
+  },
+  {
+   "title": "Mixing Classifiers to Alleviate the Accuracy-Robustness Trade-Off",
+   "url": "https://arxiv.org/abs/2311.15165"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Data-driven control system\" (revision 1358652780), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Data-driven_control_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
