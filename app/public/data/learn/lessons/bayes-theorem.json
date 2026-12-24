@@ -1,0 +1,87 @@
+{
+ "id": "bayes-theorem",
+ "title": "Bayes' theorem",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T18:25:06+00:00",
+ "tldr": "In probability theory, Bayes' theorem (alternatively Bayes' law or Bayes' rule), named after Thomas Bayes , gives a mathematical rule for inverting conditional probabilities, allowing the probability of a cause to be found given its effect. For example, with Bayes' theorem, the probability that a patient has a disease given that they tested positive for that disease can be found using the probability that the test yields a positive result when the disease is present.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The theorem was developed in the 18th century by Bayes and independently by Pierre-Simon Laplace. One of Bayes' theorem's many applications is Bayesian inference, an approach to statistical inference, where it is used to invert the probability of observations given a model configuration (i.e., the likelihood function) to obtain the probability of the model configuration given the observations (i.e., the posterior probability).\n\n### Statement of theorem\n\nBayes' theorem is stated mathematically as the following equation:\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> are events and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≠</mo><mn>0</mn></mstyle></mrow></math>.\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">|</mo><mi>B</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a conditional probability: the probability of event <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> occurring given that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> is true. It is also called the posterior probability of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math>.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">|</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is also a conditional probability: the probability of event <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> occurring given that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> is true. It can also be interpreted as the likelihood function evaluated at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> given a fixed <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math>.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> are the probabilities of observing <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> respectively without any given conditions. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the quantity of interest, is often called 'the prior probability' (prior to new evidence). Technically both <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> could be called prior, unconditioned, or marginal probabilities.\n\n### Interpretations\n\nThe interpretation of Bayes' rule depends on the interpretation of probability ascribed to the terms. The two predominant classes of interpretation are described below.\n\nBayesian interpretations. In Bayesian (or epistemological) interpretations, probability measures a rational \"degree of belief\". Bayes' theorem links the degree of belief in a proposition before and after rationally accounting for evidence. For example, in a medical testing scenario, if a patient tests positive for a disease, the doctor will find it more plausible that the patient has that disease.\n\nIf *A* denotes a proposition and *B* the evidence or background *B*, then\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the prior probability, the initial degree of belief in *A*.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">¬</mi><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the corresponding initial degree of belief that *A* is false, which is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">¬</mi><mi>A</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Forms\n\nPrior and likelihood. For events *A* and *B*, provided that *P*(*B*) ≠ 0, <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">|</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">|</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>P</mi><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nIn many applications, for instance in Bayesian inference, the event *B* is fixed in the discussion and we wish to consider the effect of its having been observed on our belief in various possible events *A*. In such situations the denominator of the last expression, the probability of the given evidence *B*, is fixed; what we want to vary is *A*. Bayes' theorem shows that the posterior probabilities are proportional to the numerator, so the last equation becomes:\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">|</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∝</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⋅</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">|</mo><mi>A</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nIn other words, the posterior is proportional to the prior times the likelihood.\n\nRandom variables.",
+ "history": "Bayes' theorem is named after Thomas Bayes, a minister, statistician, and philosopher. Bayes used conditional probability to provide an algorithm (his Proposition 9) that uses evidence to calculate limits on an unknown parameter. His work was published in 1763 as *An Essay Towards Solving a Problem in the Doctrine of Chances*. Bayes studied how to compute a distribution for the probability parameter of a binomial distribution (in modern terminology). After Bayes's death, his family gave his papers to a friend, the minister, philosopher, and mathematician Richard Price.\n\nPrice significantly edited the unpublished manuscript for two years before sending it to a friend, John Canton, who read it aloud at the Royal Society on 23 December 1763.",
+ "researcher_talk": null,
+ "real_world": "Medical diagnosis. Suppose that a doctor is testing a patient for the presence of a certain disease. The patient either has the disease or does not; the test returns either positive or negative. If the patient does not have the disease but the test returns a positive result, that is a *false positive.* If the patient has the disease and the test returns a positive result, that is a *true positive.* Bayes' theorem gives the means to calculate the probability that the patient has the disease given a positive test result, using quantities that specify how prevalent the disease is in the population and how well the test works. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi></mstyle></mrow></math> be the event that the patient has the disease. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the probability that the patient has the disease. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> be the event that the patient tests positive. The probability that the patient has the disease given that they test positive is thus denoted <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>E</mi><mo stretchy=\"false\">|</mo><mi>F</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.",
+ "connections": [
+  "Probability theory",
+  "Probability interpretations",
+  "Chain rule (probability)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bayes' theorem?",
+   "back": "In probability theory, Bayes' theorem (alternatively Bayes' law or Bayes' rule), named after Thomas Bayes , gives a mathematical rule for inverting conditional probabilities, allowing the probability of a cause to be found given its effect. For example, with Bayes' theorem, the probability that a patient has a disease given that they tested positive for that disease can be found using the probability that the test yields a positive result when the disease is present."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Fermi's Bayes Theorem",
+   "url": "https://arxiv.org/abs/physics/0509080v1",
+   "summary": "It is curious to learn that Enrico Fermi knew how to base probabilistic inference on Bayes theorem, and that some influential notes on statistics for physicists stem from what the author calls elsewhere, but never in these notes, {\\it the Bayes Theorem of Fermi}. The fact is curious because the large majority of living physicists, educated in the second half of last century -- a kind of middle age in the statistical reasoning -- never heard of Bayes theorem during their studies, though they have been constantly using an intuitive reasoning quite Bayesian in spirit. This paper is based on recollections and notes by Jay Orear and on Gauss' ``Theoria motus corporum coelestium'', being the {\\it…",
+   "published": "2005-09-10",
+   "authors": [
+    "G. D'Agostini"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A non-commutative Bayes' theorem",
+   "url": "https://arxiv.org/abs/2005.03886",
+   "summary": "Using a diagrammatic reformulation of Bayes' theorem, we provide a necessary and sufficient condition for the existence of Bayesian inference in the setting of finite-dimensional $C^*$-algebras. In other words, we prove an analogue of Bayes' theorem in the joint classical and quantum context. Our analogue is justified by recent advances in categorical probability theory, which have provided an abstract formulation of the classical Bayes' theorem. In the process, we further develop non-commutative almost everywhere equivalence and illustrate its important role in non-commutative Bayesian inversion. The construction of such Bayesian inverses, when they exist, involves solving a positive…",
+   "published": "2020-05-08",
+   "authors": [
+    "Arthur J. Parzygnat",
+    "Benjamin P. Russo"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum interference and Bayes theorem",
+   "url": "https://arxiv.org/abs/quant-ph/0601061v1",
+   "summary": "This note is a comment on the \"quantum interferometry\" section of Reference [1]. It points out that the methods of that section can be applied to more general states than the ones that are discussed in Ref. [1].",
+   "published": "2006-01-10",
+   "authors": [
+    "Filippo Neri"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bayes' theorem",
+   "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem"
+  },
+  {
+   "title": "The Fermi's Bayes Theorem",
+   "url": "https://arxiv.org/abs/physics/0509080v1"
+  },
+  {
+   "title": "A non-commutative Bayes' theorem",
+   "url": "https://arxiv.org/abs/2005.03886"
+  },
+  {
+   "title": "Quantum interference and Bayes theorem",
+   "url": "https://arxiv.org/abs/quant-ph/0601061v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bayes' theorem\" (revision 1381079899), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bayes%27_theorem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

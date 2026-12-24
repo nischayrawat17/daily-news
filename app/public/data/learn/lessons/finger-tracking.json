@@ -1,0 +1,94 @@
+{
+ "id": "finger-tracking",
+ "title": "Finger tracking",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T18:24:24+00:00",
+ "tldr": "In the field of gesture recognition and image processing, finger tracking is a high-resolution technique that is employed to know the position of a user's fingers in three-dimensional space. It was first developed in 1969.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Finger tracking can be used as a computer input device.\n\n### Introduction\n\nThe finger tracking system is focused on user-data interaction, where the user interacts with virtual data, by handling through the fingers the volumetric of a 3D object that we want to represent. This system was born based on the human-computer interaction problem. The objective is to allow the communication between them and the use of gestures and hand movements to be more intuitive, Finger tracking systems have been created. These systems track in real time the position in 3D and 2D of the orientation of the fingers of each marker and use the intuitive hand movements and gestures to interact.\n\n### Types of tracking\n\nThere are many options for the implementation of finger tracking, principally those used with or without an interface.\n\nTracking with interface. This system mostly uses inertial and optical motion capture systems.\n\nInertial motion capture gloves. Inertial motion capture systems are able to capture finger motion by reading the rotation of each finger segment in 3D space. Applying these rotations to kinematic chain, the whole human hand can be tracked in real time, without occlusion and wireless.\n\nHand inertial motion capture systems, like for example Synertial mocap gloves, use tiny IMU based sensors, located on each finger segment. Precise capture requires at least 16 sensors to be used.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Hand tracking can be used in virtual reality and augmented reality. Its application has gone to professional level 3D modeling. Thus such systems rarely have been used in consumer applications due to its high price and complexity. In any case, the main objective is to facilitate the task of executing commands to the computer via natural language or interacting gesture.\n\nA main purpose of finger tracking is to enable computers to be easier to use, operating through gesture interaction. This technology offers many possibilities, where virtual sculpture, building, and modeling in 3D in real time through the use of a computer is the most important.",
+ "connections": [
+  "Gesture recognition",
+  "Eye tracking",
+  "Kinematic chain"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Finger tracking?",
+   "back": "In the field of gesture recognition and image processing, finger tracking is a high-resolution technique that is employed to know the position of a user's fingers in three-dimensional space. It was first developed in 1969."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Monocular Biomechanical Tracking of Fingers with Inverse Kinematics to Foundation Models",
+   "url": "https://arxiv.org/abs/2605.09258",
+   "summary": "Accurate hand and finger tracking from video has significant clinical applications for monitoring activities of daily living and measuring range of motion, yet monocular video approaches for obtaining hand biomechanics remain under-developed. We present a method that combines the SAM 3D Body foundation model with inverse kinematics optimization in a full-body biomechanical model to extract anatomically-constrained finger joint angles from single-view video. We port SAM 3D Body from PyTorch to JAX for integration with MuJoCo-MJX, enabling GPU-accelerated optimization, and develop a novel mapping between the Momentum Human Rig (MHR) outputs and biomechanical model markers. Validation against…",
+   "published": "2026-05-10",
+   "authors": [
+    "R. James Cotton",
+    "Pouyan Firouzabadi",
+    "Wendy Murray"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation",
+   "url": "https://arxiv.org/abs/2410.23629",
+   "summary": "We present PiMForce, a novel framework that enhances hand pressure estimation by leveraging 3D hand posture information to augment forearm surface electromyography (sEMG) signals. Our approach utilizes detailed spatial information from 3D hand poses in conjunction with dynamic muscle activity from sEMG to enable accurate and robust whole-hand pressure measurements under diverse hand-object interactions. We also developed a multimodal data collection system that combines a pressure glove, an sEMG armband, and a markerless finger-tracking module. We created a comprehensive dataset from 21 participants, capturing synchronized data of hand posture, sEMG signals, and exerted hand pressure across…",
+   "published": "2024-10-31",
+   "authors": [
+    "Kyungjin Seo",
+    "Junghoon Seo",
+    "Hanseok Jeong",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SHREC 2022 Track on Online Detection of Heterogeneous Gestures",
+   "url": "https://arxiv.org/abs/2207.06706",
+   "summary": "This paper presents the outcomes of a contest organized to evaluate methods for the online recognition of heterogeneous gestures from sequences of 3D hand poses. The task is the detection of gestures belonging to a dictionary of 16 classes characterized by different pose and motion features. The dataset features continuous sequences of hand tracking data where the gestures are interleaved with non-significant motions. The data have been captured using the Hololens 2 finger tracking system in a realistic use-case of mixed reality interaction. The evaluation is based not only on the detection performances but also on the latency and the false positives, making it possible to understand the…",
+   "published": "2022-07-14",
+   "authors": [
+    "Ariel Caputo",
+    "Marco Emporio",
+    "Andrea Giachetti",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Finger tracking",
+   "url": "https://en.wikipedia.org/wiki/Finger_tracking"
+  },
+  {
+   "title": "Monocular Biomechanical Tracking of Fingers with Inverse Kinematics to Foundation Models",
+   "url": "https://arxiv.org/abs/2605.09258"
+  },
+  {
+   "title": "Posture-Informed Muscular Force Learning for Robust Hand Pressure Estimation",
+   "url": "https://arxiv.org/abs/2410.23629"
+  },
+  {
+   "title": "SHREC 2022 Track on Online Detection of Heterogeneous Gestures",
+   "url": "https://arxiv.org/abs/2207.06706"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Finger tracking\" (revision 1376169255), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Finger_tracking",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

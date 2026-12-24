@@ -1,0 +1,108 @@
+{
+ "id": "hadamard-transform",
+ "title": "Hadamard transform",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T18:25:01+00:00",
+ "tldr": "The Hadamard transform (also known as the Walsh–Hadamard transform, Hadamard–Rademacher–Walsh transform, Walsh transform, or Walsh–Fourier transform) is an example of a generalized class of Fourier transforms. It performs an orthogonal, symmetric, involutive, linear operation on a tuple of 2*m* numbers.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The Hadamard transform can be regarded as being built out of size-2 discrete Fourier transforms (DFTs), and is in fact equivalent to a multidimensional DFT of size 2 × 2 × ⋯ × 2 × 2. It decomposes an arbitrary input vector into a superposition of Walsh functions. The transform is named for the French mathematician Jacques Hadamard (French: [adamaʁ]), the German-American mathematician Hans Rademacher, and the American mathematician Joseph L. Walsh.\n\n### Definition\n\nThe Hadamard transform *Hm* is a 2*m* × 2*m* matrix, the Hadamard matrix (scaled by a normalization factor), that transforms 2*m* real numbers *xn* into 2*m* real numbers *Xk*. The Hadamard transform can be defined in two ways: recursively, or by using the binary (base-2) representation of the indices *n* and *k*.\n\nRecursively, we define the 1 × 1 Hadamard transform *H*0 by the identity *H*0 = 1, and then define *Hm* for *m* &gt; 0 by: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mn>2</mn><mrow><mrow><mi>m</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msup></mrow></mfrac></mrow><mrow><mo>(</mo><mtable><mtr><mtd><msub><mi>H</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mtd><mtd><msub><mi>H</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>H</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mtd><mtd><mo stretchy=\"false\">−</mo><msub><mi>H</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow></mstyle></mrow></math> where the division by *2m/2* is a normalization that is sometimes omitted.\n\nFor *m* &gt; 1, we can also define *Hm* by: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>H</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">⊗</mo><msub><mi>H</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⊗</mo></mstyle></mrow></math> represents the Kronecker product. Thus, other than this normalization factor, the Hadamard matrices are made up entirely of 1 and −1.\n\n### Relation to Fourier transform\n\nThe Hadamard transform is equivalent to a multidimensional DFT of size 2 × 2 × ⋯ × 2 × 2.\n\nFormally, the Hadamard transform is a Fourier transform on the Boolean group <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>. Using the Fourier transform on finite (abelian) groups, the Fourier transform of a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">→</mo><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math> is the function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>f</mi><mo stretchy=\"true\">^</mo></mover></mstyle></mrow></math> defined by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>f</mi><mo stretchy=\"true\">^</mo></mover><mo stretchy=\"false\">(</mo><mi>χ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>a</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup></mrow></mrow></munder><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mover><mi>χ</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>χ</mi></mstyle></mrow></math> is a character of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>. Each character has the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>χ</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mi>a</mi><mo stretchy=\"false\">⋅</mo><mi>r</mi></mrow></mrow></msup></mstyle></mrow></math> for some <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>, where the multiplication is the Boolean dot product on bit strings, so we can identify the input to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>f</mi><mo stretchy=\"true\">^</mo></mover></mstyle></mrow></math> with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> (Pontryagin duality) and define <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>f</mi><mo stretchy=\"true\">^</mo></mover><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">→</mo><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math> by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>f</mi><mo stretchy=\"true\">^</mo></mover><mo stretchy=\"false\">(</mo><mi>r</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>a</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">(</mo><mrow><mi>ℤ</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn><mrow><mi>ℤ</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mi>n</mi></mrow></msup></mrow></mrow></munder><mi>f</mi><mo stretchy=\"false\">(</mo><mi>a</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mi>r</mi><mo stretchy=\"false\">⋅</mo><mi>a</mi></mrow></mrow></msup></mstyle></mrow></math>\n\nThis is the Hadamard transform of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>, considering the input to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>f</mi><mo stretchy=\"true\">^</mo></mover></mstyle></mrow></math> as Boolean strings.\n\n### Computational complexity\n\nIn the classical domain, the Hadamard transform can be computed in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi></mstyle></mrow></math> operations (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow><mi>m</mi></mrow></msup></mstyle></mrow></math>), using the fast Hadamard transform algorithm.\n\nIn the quantum domain, the Hadamard transform can be computed in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> time, as it is a quantum logic gate that can be parallelized.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The Hadamard transform can be used to estimate phylogenetic trees from molecular data. In principle, the Hadamard transform can be applied to many different models of sequence evolution, but the case of greatest interest uses data from nucleic acids (NAs).\n\nFormally, consider the four possible strand nucleobases as elements of the Klein 4-group V acting on itself. One C2 axis corresponds to transitions and the other to transversions. NA sequences of length k are elements of *Vk*, and a given index into these length-k sequences is called a site. A phylogenetic tree T is a tree, rooted at some r, in which each point has been identified with a NA sequence.\n\nIn biological applications, one would like to specify mutation rates for each edge of T and then compute the resulting probability of observing T.",
+ "connections": [
+  "Quantum Fourier transform",
+  "Quantum superposition",
+  "Matrix multiplication",
+  "Bernstein–Vazirani algorithm",
+  "Deutsch–Jozsa algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hadamard transform?",
+   "back": "The Hadamard transform (also known as the Walsh–Hadamard transform, Hadamard–Rademacher–Walsh transform, Walsh transform, or Walsh–Fourier transform) is an example of a generalized class of Fourier transforms. It performs an orthogonal, symmetric, involutive, linear operation on a tuple of 2*m* numbers."
+  }
+ ],
+ "figure": {
+  "file": "1010_0110_Walsh_spectrum_(single_row).svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/1010_0110_Walsh_spectrum_%28single_row%29.svg/960px-1010_0110_Walsh_spectrum_%28single_row%29.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:1010_0110_Walsh_spectrum_(single_row).svg",
+  "description": "Walsh spectrum of the 3-ary Boolean function 1010 0110 The binary string is multiplied with a Walsh matrix of order 8. The red squares in the background are additional information, and show the product of the binary string with a binary Walsh matrix. Compare Figure 1 in Walsh Spectrum Computations…",
+  "author": "WatchduckYou can name the author as \"T. Piesk\", \"Tilman Piesk\" or \"Watchduck\".",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Custom Penalty QAOA via Walsh-Hadamard Transform",
+   "url": "https://arxiv.org/abs/2610.04908",
+   "summary": "Inequality constraints in combinatorial optimization are conventionally handled by introducing slack variables and quadratic penalties, which increase the qubit count and distort the optimization landscape. Slack-free formulations instead apply a nonlinear custom penalty function directly to the constraint, which are difficult to be implemented in quantum approximate optimization algorithm (QAOA). We show that the Walsh--Hadamard transform (WHT) removes this obstruction for any penalty function: a penalty applied to a linear constraint is exactly a weighted sum of Pauli-$Z$ strings. We propose this framework as the Walsh custom penalty QAOA (WCP-QAOA). Truncating the expansion at Walsh…",
+   "published": "2026-10-04",
+   "authors": [
+    "Xin Wei LEE",
+    "Siong Thye GOH",
+    "Hoong Chuin LAU"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Pauli Decomposition via the Fast Walsh-Hadamard Transform",
+   "url": "https://arxiv.org/abs/2408.06206",
+   "summary": "The decomposition of a square matrix into a sum of Pauli strings is a classical pre-processing step required to realize many quantum algorithms. Such a decomposition requires significant computational resources for large matrices. We present an exact and explicit formula for the Pauli string coefficients which inspires an efficient algorithm to compute them. More specifically, we show that up to a permutation of the matrix elements, the decomposition coefficients are related to the original matrix by a multiplication of a generalised Hadamard matrix. This allows one to use the Fast Walsh-Hadamard transform and calculate all Pauli decomposition coefficients in $\\mathcal{O}(N^2\\log N)$ time…",
+   "published": "2024-08-12",
+   "authors": [
+    "Timothy N. Georges",
+    "Bjorn K. Berntson",
+    "Christoph Sünderhauf",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Fractional Hadamard transform with continuous variables in the context of quantum optics",
+   "url": "https://arxiv.org/abs/1010.0375",
+   "summary": "We introduce the quantum fractional Hadamard transform with continuous variables. It is found that the corresponding quantum fractional Hadamard operator can be decomposed into a single-mode fractional operator and two single-mode squeezing operators. This is extended to the entangled case by using the bipartite entangled state representation. The new transformation presents more flexibility to represent signals in the fractional Hadamard domain with extra freedom provided by an angle and two-squeezing parameters.",
+   "published": "2010-10-03",
+   "authors": [
+    "Li-yun Hu",
+    "Xue-xiang Xu",
+    "Shan-jun Ma"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hadamard transform",
+   "url": "https://en.wikipedia.org/wiki/Hadamard_transform"
+  },
+  {
+   "title": "Wikimedia Commons: 1010_0110_Walsh_spectrum_(single_row).svg",
+   "url": "https://commons.wikimedia.org/wiki/File:1010_0110_Walsh_spectrum_(single_row).svg"
+  },
+  {
+   "title": "Custom Penalty QAOA via Walsh-Hadamard Transform",
+   "url": "https://arxiv.org/abs/2610.04908"
+  },
+  {
+   "title": "Pauli Decomposition via the Fast Walsh-Hadamard Transform",
+   "url": "https://arxiv.org/abs/2408.06206"
+  },
+  {
+   "title": "Fractional Hadamard transform with continuous variables in the context of quantum optics",
+   "url": "https://arxiv.org/abs/1010.0375"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hadamard transform\" (revision 1387639148), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hadamard_transform",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

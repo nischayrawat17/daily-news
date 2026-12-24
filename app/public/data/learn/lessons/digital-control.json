@@ -1,0 +1,92 @@
+{
+ "id": "digital-control",
+ "title": "Digital control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T18:25:13+00:00",
+ "tldr": "Digital control is a branch of control theory that uses digital computers to act as system controllers. Depending on the requirements, a digital control system can take the form of a microcontroller to an ASIC to a standard desktop computer.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Since a digital computer is a discrete system, the Laplace transform is replaced with the Z-transform. Since a digital computer has finite precision (*See quantization*), extra care is needed to ensure the error in coefficients, analog-to-digital conversion, digital-to-analog conversion, etc. are not producing undesired or unplanned effects. Since the creation of the first digital computer in the early 1940s the price of digital computers has dropped considerably, which has made them key pieces to control systems because they are easy to configure and reconfigure through software, can scale to the limits of the memory or storage space without extra cost, parameters of the program can change with time (*See adaptive control*) and digital computers are much less prone to environmental conditions than capacitors, inductors, etc.\n\n### Digital controller implementation\n\nA digital controller is usually cascaded with the plant in a feedback system. The rest of the system can either be digital or analog.\n\nTypically, a digital controller requires:\n\n- Analog-to-digital conversion to convert analog inputs to machine-readable (digital) format\n- Digital-to-analog conversion to convert digital outputs to a form that can be input to a plant (analog)\n- A program that relates the outputs to the inputs\n\nOutput program. - Outputs from the digital controller are functions of current and past input samples, as well as past output samples - this can be implemented by storing relevant values of input and output in registers. The output can then be formed by a weighted sum of these stored values.",
+ "history": "Digital control emerged from the development of automatic control, sampled-data theory and digital computing. Its origins pre-date the widespread use of digital computers. Engineers had long used feedback systems to regulate physical processes, but analysing and controlling systems became more complicated when measurements or control signals were available only at particular time intervals rather than continuously. In conventional analogue control, signals vary continuously and control actions can be adjusted continuously. In sampled-data systems, measurements are taken at intervals and represented as a sequence of values or pulses. This approach was relevant to systems involving pulsed signals and to applications in which measurements could not be obtained continuously.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Perceptual control theory",
+  "Quantization (signal processing)",
+  "Adaptive control",
+  "Closed-loop controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Digital control?",
+   "back": "Digital control is a branch of control theory that uses digital computers to act as system controllers. Depending on the requirements, a digital control system can take the form of a microcontroller to an ASIC to a standard desktop computer."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Yet another introduction to linear dynamical systems control: From identification and approximation to digital control",
+   "url": "https://arxiv.org/abs/2003.10481",
+   "summary": "This report aims at presenting (yet) a(nother) methodology to design and implement a linear controller for linear dynamical systems on practical applications. The specificity of this report is that authors try to cover (obviously in a non exhaustive way) a wide range of control engineering fields. Indeed, the main purpose is to give a quick overview of standard control engineer approaches to non familiar readers. More specifically, using a simple toy example, we discuss the main steps control engineers usually follow. Namely, (i) the excitation signals construction, (ii) the (continuous-time) linear model construction and approximation, (iii) the (continuous-time) control design, and…",
+   "published": "2020-03-23",
+   "authors": [
+    "Charles Poussot-Vassal",
+    "Pierre Vuillemin"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Model-Free Based Digital Control for Magnetic Measurements",
+   "url": "https://arxiv.org/abs/1703.05395",
+   "summary": "This paper presents a novel digital control strategy successfully implemented for a soft magnetic material characterization bench (Epstein frame type). The main objective is to control the magnetic induction waveform whatever the applied excitation and the material under study. Given the nonlinear nature of the magnetization curves of magnetic materials, an original model-free based control technique is considered. Special mention should be made of the interesting dynamic properties in closed-loop against the changes of the operating point related basically to the hysteresis form. The operation and the performances of the digital control method are illustrated in different working…",
+   "published": "2017-03-15",
+   "authors": [
+    "Loïc Michel",
+    "Olivier Ghibaudo",
+    "Oualid Messal",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Predicting the consequence of action in digital control state spaces",
+   "url": "https://arxiv.org/abs/1609.09681",
+   "summary": "The objective of this dissertation is to shed light on some fundamental impediments in learning control laws in continuous state spaces. In particular, if one wants to build artificial devices capable to learn motor tasks the same way they learn to classify signals and images, one needs to establish control rules that do not necessitate comparisons between quantities of the surrounding space. We propose, in that context, to take inspiration from the \"end effector control\" principle, as suggested by neuroscience studies, as opposed to the \"displacement control\" principle used in the classical control theory.",
+   "published": "2016-09-30",
+   "authors": [
+    "Emmanuel Daucé"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Digital control",
+   "url": "https://en.wikipedia.org/wiki/Digital_control"
+  },
+  {
+   "title": "Yet another introduction to linear dynamical systems control: From identification and approximation to digital control",
+   "url": "https://arxiv.org/abs/2003.10481"
+  },
+  {
+   "title": "Model-Free Based Digital Control for Magnetic Measurements",
+   "url": "https://arxiv.org/abs/1703.05395"
+  },
+  {
+   "title": "Predicting the consequence of action in digital control state spaces",
+   "url": "https://arxiv.org/abs/1609.09681"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Digital control\" (revision 1383264562), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Digital_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

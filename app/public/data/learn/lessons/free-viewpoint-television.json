@@ -1,0 +1,75 @@
+{
+ "id": "free-viewpoint-television",
+ "title": "Free viewpoint television",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T18:25:23+00:00",
+ "tldr": "Free viewpoint television (FTV) is a system for viewing natural video, allowing the user to interactively control the viewpoint and generate new views of a dynamic scene from any 3D position. The equivalent system for computer-simulated video is known as virtual reality.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "With FTV, the focus of attention can be controlled by the viewers rather than a director, meaning that each viewer may be observing a unique viewpoint. It remains to be seen how FTV will affect television watching as a group activity.\n\n### Capture and display\n\nIn order to acquire the views necessary to allow a high-quality rendering of the scene from any angle, several cameras are placed around the scene; either in a studio environment or an outdoor venue, such as a sporting arena for example. The output Multiview Video (MVV) must then be packaged suitably so that the data may be compressed and also so that the users' viewing device may easily access the relevant views to interpolate new views.\n\nIt is not enough to simply place cameras around the scene to be captured. The geometry of the camera set up must be measured by a process known in computer vision as \"camera calibration.\" Manual alignment would be too cumbersome so typically a \"best effort\" alignment is performed prior to capturing a test pattern that is used to generate calibration parameters.\n\n### Standardization\n\nThe Moving Picture Experts Group (MPEG) has normalized Annex H of MPEG-4 AVC in March 2009 called Multiview Video Coding after the work of a group called '3DAV' (3D Audio and Visual) headed by Aljoscha Smolic at the Heinrich-Hertz Institute.",
+ "history": "Systems for rendering arbitrary views of natural scenes have been well known in the computer vision community for a long time but only in the 2010s has the technology been optimized for use as an end-user system.\n\nProfessor Masayuki Tanimoto from Nagoya University (Japan) has done much to promote the use of the term \"free viewpoint television\" and has published many papers on the ray space representation, although other techniques can be, and are used for FTV.\n\nQuickTime VR might be considered a predecessor to FTV.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer vision",
+  "3D display",
+  "3D object recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Free viewpoint television?",
+   "back": "Free viewpoint television (FTV) is a system for viewing natural video, allowing the user to interactively control the viewpoint and generate new views of a dynamic scene from any 3D position. The equivalent system for computer-simulated video is known as virtual reality."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Depth Map Estimation for Free-Viewpoint Television",
+   "url": "https://arxiv.org/abs/1909.02294",
+   "summary": "The paper presents a new method of depth estimation dedicated for free-viewpoint television (FTV). The estimation is performed for segments and thus their size can be used to control a trade-off between the quality of depth maps and the processing time of their estimation. The proposed algorithm can take as its input multiple arbitrarily positioned views which are simultaneously used to produce multiple inter view consistent output depth maps. The presented depth estimation method uses novel parallelization and temporal consistency enhancement methods that significantly reduce the processing time of depth estimation. An experimental assessment of the proposals has been performed, based on…",
+   "published": "2019-09-05",
+   "authors": [
+    "Dawid Mieloch",
+    "Olgierd Stankiewicz",
+    "Marek Domański"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Inter-View Depth Consistency Testing in Depth Difference Subspace",
+   "url": "https://arxiv.org/abs/2301.11752",
+   "summary": "Multiview depth imagery will play a critical role in free-viewpoint television. This technology requires high quality virtual view synthesis to enable viewers to move freely in a dynamic real world scene. Depth imagery at different viewpoints is used to synthesize an arbitrary number of novel views. Usually, depth images at multiple viewpoints are estimated individually by stereo-matching algorithms, and hence, show lack of interview consistency. This inconsistency affects the quality of view synthesis negatively. This paper proposes a method for depth consistency testing in depth difference subspace to enhance the depth representation of a scene across multiple viewpoints. Furthermore, we…",
+   "published": "2023-01-27",
+   "authors": [
+    "Pravin Kumar Rana",
+    "Markus Flierl"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Free viewpoint television",
+   "url": "https://en.wikipedia.org/wiki/Free_viewpoint_television"
+  },
+  {
+   "title": "Depth Map Estimation for Free-Viewpoint Television",
+   "url": "https://arxiv.org/abs/1909.02294"
+  },
+  {
+   "title": "Inter-View Depth Consistency Testing in Depth Difference Subspace",
+   "url": "https://arxiv.org/abs/2301.11752"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Free viewpoint television\" (revision 1363065312), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Free_viewpoint_television",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "discretization",
+ "title": "Discretization",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T18:26:00+00:00",
+ "tldr": "In applied mathematics, discretization is the process of transferring continuous functions, models, variables, and equations into discrete counterparts. This process is usually carried out as a first step toward making them suitable for numerical evaluation and implementation on digital computers.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Dichotomization is the special case of discretization in which the number of discrete classes is 2, which can approximate a continuous variable as a binary variable (creating a dichotomy for modeling purposes, as in binary classification). Discretization is also related to discrete mathematics, and is an important component of granular computing. In this context, *discretization* may also refer to modification of variable or category *granularity*, as when multiple discrete variables are aggregated or multiple discrete categories fused. Whenever continuous data is discretized, there is always some amount of discretization error. The goal is to reduce the amount to a level considered negligible for the modeling purposes at hand. The terms *discretization * and *quantization* often have the same denotation but not always identical connotations.\n\n### Discretization of linear state space models\n\nDiscretization is also concerned with the transformation of continuous differential equations into discrete difference equations, suitable for numerical computing.\n\nThe following continuous-time state space model\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mrow><mi>𝐀</mi><mi>𝐱</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐁</mi><mi>𝐮</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mi>𝐰</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mrow><mi>𝐂</mi><mi>𝐱</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mrow><mi>𝐃</mi><mi>𝐮</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nwhere v and w are continuous zero-mean white noise sources with power spectral densities\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mrow><mi>𝐰</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">∼</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mrow><mi>𝐐</mi></mrow><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">∼</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mrow><mi>𝐑</mi></mrow><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\ncan be discretized, assuming zero-order hold for the input u and continuous integration for the noise v, to\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mrow><msub><mi>𝐀</mi><mrow><mi>𝐝</mi></mrow></msub><mi>𝐱</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">+</mo><mrow><mrow><msub><mi>𝐁</mi><mrow><mi>𝐝</mi></mrow></msub><mi>𝐮</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">+</mo><mrow><mi>𝐰</mi></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo></mtd></mtr><mtr><mtd><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mrow><msub><mi>𝐂</mi><mrow><mi>𝐝</mi></mrow></msub><mi>𝐱</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">+</mo><mrow><mrow><msub><mi>𝐃</mi><mrow><mi>𝐝</mi></mrow></msub><mi>𝐮</mi></mrow></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">+</mo><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nwith covariances\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mrow><mi>𝐰</mi></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">∼</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mrow><msub><mi>𝐐</mi><mrow><mi>𝐝</mi></mrow></msub></mrow><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">[</mo><mi>k</mi><mo stretchy=\"false\">]</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">∼</mo><mi>N</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mrow><msub><mi>𝐑</mi><mrow><mi>𝐝</mi></mrow></msub></mrow><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nwhere\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mrow><msub><mi>𝐀</mi><mrow><mi>𝐝</mi></mrow></msub></mrow></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mrow><mi>𝐀</mi></mrow><mi>T</mi></mrow></mrow></msup><mo stretchy=\"false\">=</mo><msup><mrow><mi>ℒ</mi></mrow><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo maxsize=\"1.624em\" minsize=\"1.624em\">{</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><msub><mo maxsize=\"1.624em\" minsize=\"1.624em\">}</mo><mrow><mrow><mi>t</mi><mo stretchy=\"false\">=</mo><mi>T</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><mrow><msub><mi>𝐁</mi><mrow><mi>𝐝</mi></mrow></msub></mrow></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><msubsup><mo stretchy=\"false\">∫</mo><mrow><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi>T</mi></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mrow><mi>𝐀</mi></mrow><mi>τ</mi></mrow></mrow></msup><mi>d</mi><mi>τ</mi><mo>)</mo></mrow><mrow><mi>𝐁</mi></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>𝐂</mi><mrow><mi>𝐝</mi></mrow></msub></mrow></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝐂</mi></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>𝐃</mi><mrow><mi>𝐝</mi></mrow></msub></mrow></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝐃</mi></mrow></mtd></mtr><mtr><mtd><mrow><msub><mi>𝐐</mi><mrow><mi>𝐝</mi></mrow></msub></mrow></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><msubsup><mo stretchy=\"false\">∫</mo><mrow><mrow><mi>τ</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi>T</mi></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mrow><mi>𝐀</mi></mrow><mi>τ</mi></mrow></mrow></msup><mrow><mi>𝐐</mi></mrow><msup><mi>e</mi><mrow><mrow><msup><mrow><mi>𝐀</mi></mrow><mrow><mi mathvariant=\"normal\">⊤</mi></mrow></msup><mi>τ</mi></mrow></mrow></msup><mi>d</mi><mi>τ</mi></mtd></mtr><mtr><mtd><mrow><msub><mi>𝐑</mi><mrow><mi>𝐝</mi></mrow></msub></mrow></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝐑</mi></mrow><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>T</mi></mrow></mfrac></mrow></mtd></mtr></mtable></mstyle></mrow></math>\n\nand T is the sample time.\n\n### Discretization of continuous features\n\nIn statistics and machine learning, discretization refers to the process of converting continuous features or variables to discretized or nominal features. This can be useful when creating probability mass functions.\n\n### Discretization of smooth functions\n\nIn generalized functions theory, discretization arises as a particular case of the Convolution Theorem on tempered distributions\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℱ</mi></mrow><mo stretchy=\"false\">{</mo><mi>f</mi><mo stretchy=\"false\">∗</mo><mi mathvariant=\"normal\">III</mi><mo>⁡</mo><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">=</mo><mrow><mi>ℱ</mi></mrow><mo stretchy=\"false\">{</mo><mi>f</mi><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">⋅</mo><mi mathvariant=\"normal\">III</mi></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℱ</mi></mrow><mo stretchy=\"false\">{</mo><mi>α</mi><mo stretchy=\"false\">⋅</mo><mi mathvariant=\"normal\">III</mi><mo>⁡</mo><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">=</mo><mrow><mi>ℱ</mi></mrow><mo stretchy=\"false\">{</mo><mi>α</mi><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">∗</mo><mi mathvariant=\"normal\">III</mi></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">III</mi></mstyle></mrow></math> is the Dirac comb, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⋅</mo><mi mathvariant=\"normal\">III</mi></mstyle></mrow></math> is discretization, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">∗</mo><mi mathvariant=\"normal\">III</mi></mstyle></mrow></math> is periodization, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is a rapidly decreasing tempered distribution (e.g. a Dirac delta function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>δ</mi></mstyle></mrow></math> or any other compactly supported function), <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math> is a smooth, slowly growing ordinary function (e.g. the function that is constantly <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn></mstyle></mrow></math> or any other band-limited function) and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℱ</mi></mrow></mstyle></mrow></math> is the (unitary, ordinary frequency) Fourier transform. Functions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math> which are not smooth can be made smooth using a mollifier prior to discretization.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Binary classification",
+  "Quantization (signal processing)",
+  "Zero-order hold",
+  "Dirac comb",
+  "Bilinear transform"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Discretization?",
+   "back": "In applied mathematics, discretization is the process of transferring continuous functions, models, variables, and equations into discrete counterparts. This process is usually carried out as a first step toward making them suitable for numerical evaluation and implementation on digital computers."
+  }
+ ],
+ "figure": {
+  "file": "Finite_element_solution.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Finite_element_solution.svg/960px-Finite_element_solution.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Finite_element_solution.svg",
+  "description": "Illustration of the en:Finite element method, the computed solution.",
+  "author": "Oleg Alexandrov",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "An Introduction to Discrete Variational Autoencoders",
+   "url": "https://arxiv.org/abs/2505.10344",
+   "summary": "Variational Autoencoders (VAEs) are well-established as a principled approach to probabilistic unsupervised learning with neural networks. Typically, an encoder network defines the parameters of a Gaussian distributed latent space from which we can sample and pass realizations to a decoder network. This model is trained to reconstruct its inputs and is optimized through the evidence lower bound. In recent years, discrete latent spaces have grown in popularity, suggesting that they may be a natural choice for many data modalities (e.g. text). In this tutorial, we provide a rigorous, yet practical, introduction to discrete variational autoencoders -- specifically, VAEs in which the latent…",
+   "published": "2025-05-15",
+   "authors": [
+    "Alan Jeffares",
+    "Liyuan Liu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Discretization of Temporal Data: A Survey",
+   "url": "https://arxiv.org/abs/1402.4283",
+   "summary": "In real world, the huge amount of temporal data is to be processed in many application areas such as scientific, financial, network monitoring, sensor data analysis. Data mining techniques are primarily oriented to handle discrete features. In the case of temporal data the time plays an important role on the characteristics of data. To consider this effect, the data discretization techniques have to consider the time while processing to resolve the issue by finding the intervals of data which are more concise and precise with respect to time. Here, this research is reviewing different data discretization techniques used in temporal data applications according to the inclusion or exclusion…",
+   "published": "2014-02-18",
+   "authors": [
+    "P. Chaudhari",
+    "D. P. Rana",
+    "R. G. Mehta",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "MPC for nonlinear systems: a comparative review of discretization methods",
+   "url": "https://arxiv.org/abs/2606.06642",
+   "summary": "This work provides a comparative review of three different numerical methods generally used to discretize continuous-time non-linear equations appearing in model predictive control problems: direct multiple shooting, direct collocation and successive linearizations. An overview of the characteristics of each method is given and the performance of each method is evaluated through the simulation of two test cases.",
+   "published": "2026-06-04",
+   "authors": [
+    "Guido Sanchez",
+    "Marina Murillo",
+    "Lucas Genzelis",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Discretization",
+   "url": "https://en.wikipedia.org/wiki/Discretization"
+  },
+  {
+   "title": "Wikimedia Commons: Finite_element_solution.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Finite_element_solution.svg"
+  },
+  {
+   "title": "An Introduction to Discrete Variational Autoencoders",
+   "url": "https://arxiv.org/abs/2505.10344"
+  },
+  {
+   "title": "Discretization of Temporal Data: A Survey",
+   "url": "https://arxiv.org/abs/1402.4283"
+  },
+  {
+   "title": "MPC for nonlinear systems: a comparative review of discretization methods",
+   "url": "https://arxiv.org/abs/2606.06642"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Discretization\" (revision 1380663025), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Discretization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "differential-game",
+ "title": "Differential game",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-24T18:24:13+00:00",
+ "tldr": "In game theory, differential games are dynamic games that unfold in continuous time, meaning players’ actions and outcomes evolve smoothly rather than in discrete steps, and for which the rate of change of each state variable—like position, speed, or resource level—is governed by a differential equation. This distinguishes them from turn-based games (sequential games) like chess, focusing instead on real-time strategic conflicts.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Differential games are sometimes called continuous-time games, a broader term that includes them. While the two overlap significantly, continuous-time games also encompass models not governed by differential equations, such as those with stochastic jump processes, where abrupt, unpredictable events introduce discontinuities. Early differential games, often inspired by military scenarios, modeled situations like a pursuer chasing an evader, such as a missile targeting an aircraft. Today, they also apply to fields like economics and engineering, analyzing competition over resources or the control of moving systems.\n\n### Connection to optimal control\n\nDifferential games are related closely to optimal control problems. In an optimal control problem there is single control <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and a single criterion to be optimized; differential game theory generalizes this to two controls <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>u</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo><msub><mi>u</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and two criteria, one for each player. Each player attempts to control the state of the system so as to achieve its goal; the system responds to the inputs of all players.\n\n### Random time horizon\n\nGames with a random time horizon are a particular case of differential games. In such games, the terminal time is a random variable with a given probability distribution function. Therefore, the players maximize the mathematical expectancy of the cost function. It was shown that the modified optimization problem can be reformulated as a discounted differential game over an infinite time interval",
+ "history": "In the study of competition, differential games have been employed since a 1925 article by Charles F. Roos. The first to study the formal theory of differential games was Rufus Isaacs, publishing a text-book treatment in 1965. One of the first games analyzed was the 'homicidal chauffeur game'.",
+ "researcher_talk": null,
+ "real_world": "Differential games have been applied to economics. Recent developments include adding stochasticity to differential games and the derivation of the stochastic feedback Nash equilibrium (SFNE). A recent example is the stochastic differential game of capitalism by Leong and Huang (2010). In 2016 Yuliy Sannikov received the John Bates Clark Medal from the *American Economic Association* for his contributions to the analysis of continuous-time dynamic games using stochastic calculus methods.\n\nAdditionally, differential games have applications in missile guidance and autonomous systems.\n\nFor a survey of pursuit–evasion differential games see Pachter.",
+ "connections": [
+  "Game theory",
+  "Optimal control",
+  "Probability distribution"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Differential game?",
+   "back": "In game theory, differential games are dynamic games that unfold in continuous time, meaning players’ actions and outcomes evolve smoothly rather than in discrete steps, and for which the rate of change of each state variable—like position, speed, or resource level—is governed by a differential equation. This distinguishes them from turn-based games (sequential games) like chess, focusing instead on real-time strategic conflicts."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "On the Decomposition of Differential Game",
+   "url": "https://arxiv.org/abs/2411.03802",
+   "summary": "To understand the complexity of the dynamic of learning in differential games, we decompose the game into components where the dynamic is well understood. One of the possible tools is Helmholtz's theorem, which can decompose a vector field into a potential and a harmonic component. This has been shown to be effective in finite and normal-form games. However, applying Helmholtz's theorem by connecting it with the Hodge theorem on $\\mathbb{R}^n$ (which is the strategy space of differential game) is non-trivial due to the non-compactness of $\\mathbb{R}^n$. Bridging the dynamic-strategic disconnect through Hodge/Helmoltz's theorem in differential games is then left as an open problem…",
+   "published": "2024-11-06",
+   "authors": [
+    "Nanxiang Zhou",
+    "Jing Dong",
+    "Yutian Li",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Differentiable Game Mechanics",
+   "url": "https://arxiv.org/abs/1905.04926",
+   "summary": "Deep learning is built on the foundational guarantee that gradient descent on an objective function converges to local minima. Unfortunately, this guarantee fails in settings, such as generative adversarial nets, that exhibit multiple interacting losses. The behavior of gradient-based methods in games is not well understood -- and is becoming increasingly important as adversarial and multi-objective architectures proliferate. In this paper, we develop new tools to understand and control the dynamics in n-player differentiable games. The key result is to decompose the game Jacobian into two components. The first, symmetric component, is related to potential games, which reduce to gradient…",
+   "published": "2019-05-13",
+   "authors": [
+    "Alistair Letcher",
+    "David Balduzzi",
+    "Sebastien Racaniere",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Autonomous Vehicle Convoy Control as a Differential Game",
+   "url": "https://arxiv.org/abs/2101.08858",
+   "summary": "Group control of connected and autonomous vehicles on automated highways is challenging for the advanced driver assistance systems (ADAS) and the automated driving systems (ADS). This paper investigates the differential game-based approach to autonomous convoy control with the aim of deployment on automated highways. Under the non-cooperative differential games, the coupled vehicles make their decisions independently while their states are interdependent. The receding horizon Nash equilibrium of the linear-quadratic differential game provides the convoy a distributed state-feedback control strategy. This approach suffers a fundamental issue that neither a Nash equilibrium's existence nor…",
+   "published": "2021-01-21",
+   "authors": [
+    "Hossein B. Jond",
+    "Jan Platoš"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Differential game",
+   "url": "https://en.wikipedia.org/wiki/Differential_game"
+  },
+  {
+   "title": "On the Decomposition of Differential Game",
+   "url": "https://arxiv.org/abs/2411.03802"
+  },
+  {
+   "title": "Differentiable Game Mechanics",
+   "url": "https://arxiv.org/abs/1905.04926"
+  },
+  {
+   "title": "Autonomous Vehicle Convoy Control as a Differential Game",
+   "url": "https://arxiv.org/abs/2101.08858"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Differential game\" (revision 1360648667), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Differential_game",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
