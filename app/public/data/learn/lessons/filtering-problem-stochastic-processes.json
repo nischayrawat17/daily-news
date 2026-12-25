@@ -1,0 +1,90 @@
+{
+ "id": "filtering-problem-stochastic-processes",
+ "title": "Filtering problem (stochastic processes)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T18:28:05+00:00",
+ "tldr": "In the theory of stochastic processes, filtering describes the problem of determining the state of a system from an incomplete and potentially noisy set of observations. For example, in GPS navigation, filtering helps estimate a car’s true position (the state) from noisy satellite signals (the observations).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "While originally motivated by problems in engineering, filtering found applications in many fields from signal processing to finance. The problem of optimal non-linear filtering (even for the non-stationary case) was solved by Ruslan L. Stratonovich (1959, 1960), see also Harold J. Kushner's work and Moshe Zakai's, who introduced a simplified dynamics for the unnormalized conditional law of the filter known as the Zakai equation. The solution, however, is infinite-dimensional in the general case. Certain approximations and special cases are well understood: for example, the linear filters are optimal for Gaussian random variables, and are known as the Wiener filter and the Kalman-Bucy filter. More generally, as the solution is infinite dimensional, it requires finite dimensional approximations to be implemented in a computer with finite memory.\n\n### The mathematical formalism\n\nConsider a probability space (Ω, Σ, P) and suppose that the (random) state *Yt* in *n*-dimensional Euclidean space R***n* of a system of interest at time *t* is a random variable *Yt* : Ω → R***n* given by the solution to an Itō stochastic differential equation of the form\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi mathvariant=\"normal\">d</mi></mrow><msub><mi>Y</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>b</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo>,</mo><msub><mi>Y</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mrow><mi mathvariant=\"normal\">d</mi></mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mi>σ</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo>,</mo><msub><mi>Y</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mrow><mi mathvariant=\"normal\">d</mi></mrow><msub><mi>B</mi><mrow><mi>t</mi></mrow></msub><mo>,</mo></mstyle></mrow></math>\n\nwhere *B* denotes standard *p*-dimensional Brownian motion, *b* : [0, +∞) × R***n* → R***n* is the drift field, and *σ* : [0, +∞) × R***n* → R***n*×*p* is the diffusion field.\n\n### Basic result: orthogonal projection\n\nThe space *K*(*Z*, *t*) of candidates is a Hilbert space, and the general theory of Hilbert spaces implies that the solution *Ŷt* of the minimization problem (M) is given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>Y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>P</mi><mrow><mrow><mi>K</mi><mo stretchy=\"false\">(</mo><mi>Z</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mo maxsize=\"1.2em\" minsize=\"1.2em\">(</mo><msub><mi>Y</mi><mrow><mi>t</mi></mrow></msub><mo maxsize=\"1.2em\" minsize=\"1.2em\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere *PK*(*Z*,*t*) denotes the orthogonal projection of *L*2(Ω, Σ, P; R***n*) onto the linear subspace *K*(*Z*, *t*) = *L*2(Ω, *Gt*, P; R***n*). Furthermore, it is a general fact about conditional expectations that if *F* is any sub-*σ*-algebra of Σ then the orthogonal projection\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mi>K</mi></mrow></msub><mo stretchy=\"false\">:</mo><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><mi mathvariant=\"normal\">Σ</mi><mo>,</mo><mrow><mi>𝐏</mi></mrow><mo>;</mo><msup><mrow><mi>𝐑</mi></mrow><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">→</mo><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><mi>F</mi><mo>,</mo><mrow><mi>𝐏</mi></mrow><mo>;</mo><msup><mrow><mi>𝐑</mi></mrow><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nis exactly the conditional expectation operator E[·|*F*], i.e.,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mi>K</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝐄</mi></mrow><mo maxsize=\"1.2em\" minsize=\"1.2em\">[</mo><mi>X</mi><mo maxsize=\"1.2em\" minsize=\"1.2em\" stretchy=\"true\" symmetric=\"true\">|</mo><mi>F</mi><mo maxsize=\"1.2em\" minsize=\"1.2em\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nHence,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mi>Y</mi><mo stretchy=\"false\">̂</mo></mover><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>P</mi><mrow><mrow><mi>K</mi><mo stretchy=\"false\">(</mo><mi>Z</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msub><mo maxsize=\"1.2em\" minsize=\"1.2em\">(</mo><msub><mi>Y</mi><mrow><mi>t</mi></mrow></msub><mo maxsize=\"1.2em\" minsize=\"1.2em\">)</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝐄</mi></mrow><mo maxsize=\"1.2em\" minsize=\"1.2em\">[</mo><msub><mi>Y</mi><mrow><mi>t</mi></mrow></msub><mo maxsize=\"1.2em\" minsize=\"1.2em\" stretchy=\"true\" symmetric=\"true\">|</mo><msub><mi>G</mi><mrow><mi>t</mi></mrow></msub><mo maxsize=\"1.2em\" minsize=\"1.2em\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThis elementary result is the basis for the general Fujisaki-Kallianpur-Kunita equation of filtering theory.\n\n### More advanced result: nonlinear filtering SPDE\n\nThe complete knowledge of the filter at a time *t* would be given by the probability law of the signal *Yt* conditional on the sigma-field *Gt* generated by observations *Z* up to time *t*. If this probability law admits a density, informally\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mtext> </mtext><mi>d</mi><mi>y</mi><mo stretchy=\"false\">=</mo><mrow><mi>𝐏</mi></mrow><mo stretchy=\"false\">(</mo><msub><mi>Y</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>d</mi><mi>y</mi><mo stretchy=\"false\">|</mo><msub><mi>G</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nthen under some regularity assumptions the density <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> satisfies a non-linear stochastic partial differential equation (SPDE) driven by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi><msub><mi>Z</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> and called Kushner-Stratonovich equation, or a unnormalized version <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>q</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of the density <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> satisfies a linear SPDE called Zakai equation.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Filter (signal processing)",
+  "Data assimilation",
+  "Extended Kalman filter"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Filtering problem?",
+   "back": "In the theory of stochastic processes, filtering describes the problem of determining the state of a system from an incomplete and potentially noisy set of observations. For example, in GPS navigation, filtering helps estimate a car’s true position (the state) from noisy satellite signals (the observations)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Bayesian Linear Information Filtering Problem",
+   "url": "https://arxiv.org/abs/1605.09088",
+   "summary": "We present a Bayesian sequential decision-making formulation of the information filtering problem, in which an algorithm presents items (news articles, scientific papers, tweets) arriving in a stream, and learns relevance from user feedback on presented items. We model user preferences using a Bayesian linear model, similar in spirit to a Bayesian linear bandit. We compute a computational upper bound on the value of the optimal policy, which allows computing an optimality gap for implementable policies. We then use this analysis as motivation in introducing a pair of new Decompose-Then-Decide (DTD) heuristic policies, DTD-Dynamic-Programming (DTD-DP) and DTD-Upper-Confidence-Bound…",
+   "published": "2016-05-30",
+   "authors": [
+    "Bangrui Chen",
+    "Peter I. Frazier"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Stochastic Gradient Variance Reduction by Solving a Filtering Problem",
+   "url": "https://arxiv.org/abs/2012.12418",
+   "summary": "Deep neural networks (DNN) are typically optimized using stochastic gradient descent (SGD). However, the estimation of the gradient using stochastic samples tends to be noisy and unreliable, resulting in large gradient variance and bad convergence. In this paper, we propose \\textbf{Filter Gradient Decent}~(FGD), an efficient stochastic optimization algorithm that makes the consistent estimation of the local gradient by solving an adaptive filtering problem with different design of filters. Our method reduces variance in stochastic gradient descent by incorporating the historical states to enhance the current estimation. It is able to correct noisy gradient direction as well as to accelerate…",
+   "published": "2020-12-22",
+   "authors": [
+    "Xingyi Yang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Kalman Filter and its Modern Extensions for the Continuous-time Nonlinear Filtering Problem",
+   "url": "https://arxiv.org/abs/1702.07241",
+   "summary": "This paper is concerned with the filtering problem in continuous-time. Three algorithmic solution approaches for this problem are reviewed: (i) the classical Kalman-Bucy filter which provides an exact solution for the linear Gaussian problem, (ii) the ensemble Kalman-Bucy filter (EnKBF) which is an approximate filter and represents an extension of the Kalman-Bucy filter to nonlinear problems, and (iii) the feedback particle filter (FPF) which represents an extension of the EnKBF and furthermore provides for an consistent solution in the general nonlinear, non-Gaussian case. The common feature of the three algorithms is the gain times error formula to implement the update step (to account…",
+   "published": "2017-02-21",
+   "authors": [
+    "Amirhossein Taghvaei",
+    "Jana de Wiljes",
+    "Prashant G. Mehta",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Filtering problem (stochastic processes)",
+   "url": "https://en.wikipedia.org/wiki/Filtering_problem_(stochastic_processes)"
+  },
+  {
+   "title": "The Bayesian Linear Information Filtering Problem",
+   "url": "https://arxiv.org/abs/1605.09088"
+  },
+  {
+   "title": "Stochastic Gradient Variance Reduction by Solving a Filtering Problem",
+   "url": "https://arxiv.org/abs/2012.12418"
+  },
+  {
+   "title": "Kalman Filter and its Modern Extensions for the Continuous-time Nonlinear Filtering Problem",
+   "url": "https://arxiv.org/abs/1702.07241"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Filtering problem (stochastic processes)\" (revision 1371644355), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Filtering_problem_(stochastic_processes)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

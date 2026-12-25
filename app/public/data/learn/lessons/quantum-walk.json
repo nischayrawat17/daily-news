@@ -1,0 +1,88 @@
+{
+ "id": "quantum-walk",
+ "title": "Quantum walk",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T18:26:24+00:00",
+ "tldr": "Quantum walks are quantum analogs of classical random walks. In contrast to the classical random walk, where the walker occupies definite states and the randomness arises due to stochastic transitions between states, in quantum walks randomness arises through:\n\n- Quantum superposition of states,\n- Non-random, reversible unitary evolution and,\n- Collapse of the wave function due to state measurements.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Quantum walks are a technique for building quantum algorithms. As with classical random walks, quantum walks admit formulations in both discrete time and continuous time.\n\n### Motivation\n\nQuantum walks are motivated by the widespread use of classical random walks in the design of randomized algorithms and are part of several quantum algorithms. For some oracular problems, quantum walks provide an exponential speedup over any classical algorithm. Quantum walks also give polynomial speedups over classical algorithms for many practical problems, such as the element distinctness problem, the triangle finding problem, and evaluating NAND trees. The well-known Grover search algorithm can also be viewed as a quantum walk algorithm.\n\n### Distinction from classical random walks\n\nQuantum walks exhibit very different features from classical random walks. In particular, they do not converge to limiting distributions and due to the power of quantum interference, they may spread significantly faster or slower than their classical equivalents. There is also no randomness in quantum walks. Due to the laws of quantum mechanics, the evolution of an isolated quantum system is deterministic. This means that by using current conditions, you can exactly predict the future behaviors of the system. Randomness only occurs in quantum walks when the system is measured and classical information is gathered. Also, instead of the \"coin flip\" used in classical systems, quantum walks enlarge the space of the physical system to create more data.\n\n### Continuous time\n\nContinuous-time quantum walks arise when one replaces the continuum spatial domain in the Schrödinger equation with a discrete set. That is, instead of having a quantum particle propagate in a continuum, one restricts the set of possible position states to the vertex set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> of some graph <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>V</mi><mo>,</mo><mi>E</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> which can be either finite or countably infinite. Under particular conditions, continuous-time quantum walks can provide a model for universal quantum computation.\n\nRelation to non-relativistic Schrödinger dynamics. Consider the dynamics of a non-relativistic, spin-less free quantum particle with mass <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi></mstyle></mrow></math> propagating on an infinite one-dimensional spatial domain.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum superposition",
+  "Grover's algorithm",
+  "Quantum algorithm",
+  "Continuous-time quantum walk"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum walk?",
+   "back": "Quantum walks are quantum analogs of classical random walks. In contrast to the classical random walk, where the walker occupies definite states and the randomness arises due to stochastic transitions between states, in quantum walks randomness arises through:\n\n- Quantum superposition of states,\n- Non-random, reversible unitary evolution and,\n- Collapse of the wave function due to state measurements."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Open Quantum Walks: a short introduction",
+   "url": "https://arxiv.org/abs/1402.2146",
+   "summary": "The concept of open quantum walks (OQW), quantum walks exclusively driven by the interaction with the external environment, is reviewed. OQWs are formulated as discrete completely positive maps on graphs. The basic properties of OQWs are summarised and new examples of OQWs on $\\mathbb{Z}$ and their simulation by means of quantum trajectories are presented.",
+   "published": "2014-02-10",
+   "authors": [
+    "I. Sinayskiy",
+    "F. Petruccione"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum walks: a comprehensive review",
+   "url": "https://arxiv.org/abs/1201.4780",
+   "summary": "Quantum walks, the quantum mechanical counterpart of classical random walks, is an advanced tool for building quantum algorithms that has been recently shown to constitute a universal model of quantum computation. Quantum walks is now a solid field of research of quantum computation full of exciting open problems for physicists, computer scientists, mathematicians and engineers. In this paper we review theoretical advances on the foundations of both discrete- and continuous-time quantum walks, together with the role that randomness plays in quantum walks, the connections between the mathematical models of coined discrete quantum walks and continuous quantum walks, the quantumness of quantum…",
+   "published": "2012-01-23",
+   "authors": [
+    "Salvador E. Venegas-Andraca"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Decoherence in quantum walks - a review",
+   "url": "https://arxiv.org/abs/quant-ph/0606016v3",
+   "summary": "The development of quantum walks in the context of quantum computation, as generalisations of random walk techniques, led rapidly to several new quantum algorithms. These all follow unitary quantum evolution, apart from the final measurement. Since logical qubits in a quantum computer must be protected from decoherence by error correction, there is no need to consider decoherence at the level of algorithms. Nonetheless, enlarging the range of quantum dynamics to include non-unitary evolution provides a wider range of possibilities for tuning the properties of quantum walks. For example, small amounts of decoherence in a quantum walk on the line can produce more uniform spreading (a top-hat…",
+   "published": "2006-06-01",
+   "authors": [
+    "Viv Kendon"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum walk",
+   "url": "https://en.wikipedia.org/wiki/Quantum_walk"
+  },
+  {
+   "title": "Open Quantum Walks: a short introduction",
+   "url": "https://arxiv.org/abs/1402.2146"
+  },
+  {
+   "title": "Quantum walks: a comprehensive review",
+   "url": "https://arxiv.org/abs/1201.4780"
+  },
+  {
+   "title": "Decoherence in quantum walks - a review",
+   "url": "https://arxiv.org/abs/quant-ph/0606016v3"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum walk\" (revision 1388151946), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_walk",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

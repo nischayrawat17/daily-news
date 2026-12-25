@@ -1,0 +1,108 @@
+{
+ "id": "feed-forward-control",
+ "title": "Feed forward (control)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T18:26:13+00:00",
+ "tldr": "A feed forward (sometimes written feedforward) is an element or pathway within a control system that passes a controlling signal from a source in its external environment to a load elsewhere in its external environment. This is often a command signal from an external operator.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In control engineering, a feedforward control system is a control system that uses sensors to detect disturbances affecting the system and then applies an additional input to minimize the effect of the disturbance. This requires a mathematical model of the system so that the effect of disturbances can be properly predicted. A control system which has only feed-forward behavior responds to its control signal in a pre-defined way without responding to the way the system reacts; it is in contrast with a system that also has feedback, which adjusts the input to take account of how it affects the system, and how the system itself may vary unpredictably. In a feed-forward system, the control variable adjustment is not error-based. Instead it is based on knowledge about the process in the form of a mathematical model of the process and knowledge about, or measurements of, the process disturbances.\n\n### Overview\n\nWith feed-forward or feedforward control, the disturbances are measured and accounted for before they have time to affect the system. In the house example, a feed-forward system may measure the fact that the door is opened and automatically turn on the heater before the house can get too cold. The difficulty with feed-forward control is that the effects of the disturbances on the system must be accurately predicted, and there must not be any unmeasured disturbances. For instance, if a window was opened that was not being measured, the feed-forward-controlled thermostat might let the house cool down.\n\nThe term has specific meaning within the field of CPU-based automatic control.\n\n### Benefits\n\nThe benefits of feedforward control are significant and can often justify the extra cost, time and effort required to implement the technology. Control accuracy can often be improved by as much as an order of magnitude if the mathematical model is of sufficient quality and implementation of the feedforward control law is well thought out. Energy consumption by the feedforward control system and its driver is typically substantially lower than with other controls. Stability is enhanced such that the controlled device can be built of lower cost, lighter weight, springier materials while still being highly accurate and able to operate at high speeds. Other benefits of feedforward control include reduced wear and tear on equipment, lower maintenance costs, higher reliability and a substantial reduction in hysteresis.\n\n### Model\n\nThe mathematical model of the plant (machine, process or organism) used by the feedforward control system may be created and input by a control engineer or it may be learned by the control system. Control systems capable of learning and/or adapting their mathematical model have become more practical as microprocessor speeds have increased. The discipline of modern feedforward control was itself made possible by the invention of microprocessors.\n\nFeedforward control requires integration of the mathematical model into the control algorithm such that it is used to determine the control actions based on what is known about the state of the system being controlled.",
+ "history": "Historically, the use of the term *feedforward* is found in works by Harold S. Black in US patent 1686792 (invented 17 March 1923) and D. M. MacKay as early as 1956. While MacKay's work is in the field of biological control theory, he speaks only of feedforward systems. MacKay does not mention *feedforward control* or allude to the discipline of *feedforward controls*. MacKay and other early writers who use the term *feedforward* are generally writing about theories of how human or animal brains work. Black also has US patent 2102671 invented 2 August 1927 on the technique of feedback applied to electronic systems.\n\nThe discipline of *feedforward controls* was largely developed by professors and graduate students at Georgia Tech, MIT, Stanford and Carnegie Mellon. Feedforward is not typically hyphenated in scholarly publications.",
+ "researcher_talk": null,
+ "real_world": "Physiological feed-forward system. In physiology, feed-forward control is exemplified by the normal anticipatory regulation of heartbeat in advance of actual physical exertion by the central autonomic network. Feed-forward control can be likened to learned anticipatory responses to known cues (predictive coding). Feedback regulation of the heartbeat provides further adaptiveness to the running eventualities of physical exertion. Feedforward systems are also found in biological control of other variables by many regions of animals brains.\n\nEven in the case of biological feedforward systems, such as in the human brain, knowledge or a mental model of the plant (body) can be considered to be mathematical as the model is characterized by limits, rhythms, mechanics and patterns.",
+ "connections": [
+  "Control system",
+  "Feedback",
+  "Bandwidth (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Feed forward?",
+   "back": "A feed forward (sometimes written feedforward) is an element or pathway within a control system that passes a controlling signal from a source in its external environment to a load elsewhere in its external environment. This is often a command signal from an external operator."
+  }
+ ],
+ "figure": {
+  "file": "Control_Systems.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Control_Systems.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Control_Systems.png",
+  "description": "The three types of control system (a) open loop (b) feed-forward (c) feedback (closed loop) based on Hopgood (2002)",
+  "author": "Abmcdonald (talk) (Uploads)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Review of Feed-forward 3D Reconstruction: From DUSt3R to VGGT",
+   "url": "https://arxiv.org/abs/2507.08448",
+   "summary": "3D reconstruction, which aims to recover the dense three-dimensional structure of a scene, is a cornerstone technology for numerous applications, including augmented/virtual reality, autonomous driving, and robotics. While traditional pipelines like Structure from Motion (SfM) and Multi-View Stereo (MVS) achieve high precision through iterative optimization, they are limited by complex workflows, high computational cost, and poor robustness in challenging scenarios like texture-less regions. Recently, deep learning has catalyzed a paradigm shift in 3D reconstruction. A new family of models, exemplified by DUSt3R, has pioneered a feed-forward approach. These models employ a unified deep…",
+   "published": "2025-07-11",
+   "authors": [
+    "Wei Zhang",
+    "Yihang Wu",
+    "Songhua Li",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey",
+   "url": "https://arxiv.org/abs/2507.14501",
+   "summary": "3D reconstruction and view synthesis are foundational problems in computer vision, graphics, and immersive technologies such as augmented reality (AR), virtual reality (VR), and digital twins. Traditional methods rely on computationally intensive iterative optimization in a complex chain, limiting their applicability in real-world scenarios. Recent advances in feed-forward approaches, driven by deep learning, have revolutionized this field by enabling fast and generalizable 3D reconstruction and view synthesis. This survey offers a comprehensive review of feed-forward techniques for 3D reconstruction and view synthesis, with a taxonomy according to the underlying representation…",
+   "published": "2025-07-19",
+   "authors": [
+    "Jiahui Zhang",
+    "Yuelei Li",
+    "Anpei Chen",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "F4Splat: Feed-Forward Predictive Densification for Feed-Forward 3D Gaussian Splatting",
+   "url": "https://arxiv.org/abs/2603.21304",
+   "summary": "Feed-forward 3D Gaussian Splatting methods enable single-pass reconstruction and real-time rendering. However, they typically adopt rigid pixel-to-Gaussian or voxel-to-Gaussian pipelines that uniformly allocate Gaussians, leading to redundant Gaussians across views. Moreover, they lack an effective mechanism to control the total number of Gaussians while maintaining reconstruction fidelity. To address these limitations, we present F4Splat, which performs Feed-Forward predictive densification for Feed-Forward 3D Gaussian Splatting, introducing a densification-score-guided allocation strategy that adaptively distributes Gaussians according to spatial complexity and multi-view overlap. Our…",
+   "published": "2026-03-22",
+   "authors": [
+    "Injae Kim",
+    "Chaehyeon Kim",
+    "Minseong Bae",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Feed forward (control)",
+   "url": "https://en.wikipedia.org/wiki/Feed_forward_(control)"
+  },
+  {
+   "title": "Wikimedia Commons: Control_Systems.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Control_Systems.png"
+  },
+  {
+   "title": "Review of Feed-forward 3D Reconstruction: From DUSt3R to VGGT",
+   "url": "https://arxiv.org/abs/2507.08448"
+  },
+  {
+   "title": "Advances in Feed-Forward 3D Reconstruction and View Synthesis: A Survey",
+   "url": "https://arxiv.org/abs/2507.14501"
+  },
+  {
+   "title": "F4Splat: Feed-Forward Predictive Densification for Feed-Forward 3D Gaussian Splatting",
+   "url": "https://arxiv.org/abs/2603.21304"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Feed forward (control)\" (revision 1388103925), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Feed_forward_(control)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

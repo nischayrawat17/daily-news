@@ -1,0 +1,103 @@
+{
+ "id": "feedback",
+ "title": "Feedback",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T18:27:12+00:00",
+ "tldr": "Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause and effect that forms a circuit or loop. The system can then be said to *feed back* into itself.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The notion of cause-and-effect has to be handled carefully when applied to feedback systems:\n\nSimple causal reasoning about a feedback system is difficult because the first system influences the second and second system influences the first, leading to a circular argument. This makes reasoning based upon cause and effect tricky, and it is necessary to analyze the system as a whole. As provided by Webster, feedback in business is the transmission of evaluative or corrective information about an action, event, or process to the original or controlling source.\n\n### Types\n\nPositive and negative feedback. Positive feedback: If the signal feedback from output is in phase with the input signal, the feedback is called positive feedback.\n\nNegative feedback: If the signal feedback is out of phase by 180° with respect to the input signal, the feedback is called negative feedback.\n\nAs an example of negative feedback, the diagram might represent a cruise control system in a car that matches a target speed, such as the speed limit. The controlled system is the car; its input includes the combined torque from the engine and from the changing slope of the road (the disturbance). The car's speed (status) is measured by a speedometer. The error signal is the difference between the speed as measured by the speedometer and the target speed (set point).",
+ "history": "Self-regulating mechanisms have existed since antiquity, and the idea of feedback started to enter economic theory in Britain by the 18th century, but it was not at that time recognized as a universal abstraction and so did not have a name.\n\nThe first ever known artificial feedback device was a float valve, for maintaining water at a constant level, invented in 270 BC in Alexandria, Egypt. This device illustrated the principle of feedback: a low water level opens the valve, the rising water then provides feedback into the system, closing the valve when the required level is reached. This then reoccurs in a circular fashion as the water level fluctuates.\n\nCentrifugal governors were used to regulate the distance and pressure between millstones in windmills since the 17th century.",
+ "researcher_talk": null,
+ "real_world": "Mathematics and dynamical systems. By using feedback properties, the behavior of a system can be altered to meet the needs of an application; systems can be made stable, responsive or held constant. It is shown that dynamical systems with a feedback experience an adaptation to the edge of chaos.\n\nPhysics. Physical systems present feedback through the mutual interactions of their parts. Feedback is also relevant for the regulation of experimental conditions, noise reduction, and signal control. The thermodynamics of feedback-controlled systems has intrigued physicist since the Maxwell's demon, with recent advances on the consequences for entropy reduction and performance increase. Closed-loop feedback is also applied in computational physics to automate data-driven model discovery.",
+ "connections": [
+  "Negative feedback",
+  "Ant colony optimization algorithms",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Feedback?",
+   "back": "Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause and effect that forms a circuit or loop. The system can then be said to *feed back* into itself."
+  }
+ ],
+ "figure": {
+  "file": "General_Feedback_Loop.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/General_Feedback_Loop.svg/960px-General_Feedback_Loop.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg",
+  "description": "General feedback loop where all outputs of a system are available as inputs to that system",
+  "author": "GliderMaven",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Geometric and Feedback Linearization on UAV: Review",
+   "url": "https://arxiv.org/abs/2311.06784",
+   "summary": "The pervasive integration of Unmanned Aerial Vehicles (UAVs) across multifarious domains necessitates a nuanced understanding of control methodologies to ensure their optimal functionality. This exhaustive review meticulously examines two pivotal control paradigms in the UAV landscape, Geometric Control and Feedback Linearization. Delving into the intricate theoretical underpinnings, practical applications, strengths, and challenges of these methodologies, the paper endeavors to provide a comprehensive overview. Geometric Control, grounded in the principles of differential geometry, offers an elegant and intuitive approach to trajectory tracking and mission execution. In contrast, Feedback…",
+   "published": "2023-11-12",
+   "authors": [
+    "Hans Oersted",
+    "Yudong Ma"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review of feedback in Automated Essay Scoring",
+   "url": "https://arxiv.org/abs/2307.05553",
+   "summary": "The first automated essay scoring system was developed 50 years ago. Automated essay scoring systems are developing into systems with richer functions than the previous simple scoring systems. Its purpose is not only to score essays but also as a learning tool to improve the writing skill of users. Feedback is the most important aspect of making an automated essay scoring system useful in real life. The importance of feedback was already emphasized in the first AES system. This paper reviews research on feedback including different feedback types and essay traits on automated essay scoring. We also reviewed the latest case studies of the automated essay scoring system that provides feedback.",
+   "published": "2023-07-09",
+   "authors": [
+    "You-Jin Jong",
+    "Yong-Jin Kim",
+    "Ok-Chol Ri"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Systematic human learning and generalization from a brief tutorial with explanatory feedback",
+   "url": "https://arxiv.org/abs/2107.06994",
+   "summary": "Neural networks have long been used to model human intelligence, capturing elements of behavior and cognition, and their neural basis. Recent advancements in deep learning have enabled neural network models to reach and even surpass human levels of intelligence in many respects, yet unlike humans, their ability to learn new tasks quickly remains a challenge. People can reason not only in familiar domains, but can also rapidly learn to reason through novel problems and situations, raising the question of how well modern neural network models capture human intelligence and in which ways they diverge. In this work, we explore this gap by investigating human adults' ability to learn an abstract…",
+   "published": "2021-07-10",
+   "authors": [
+    "Andrew J. Nam",
+    "James L. McClelland"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Feedback",
+   "url": "https://en.wikipedia.org/wiki/Feedback"
+  },
+  {
+   "title": "Wikimedia Commons: General_Feedback_Loop.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg"
+  },
+  {
+   "title": "Geometric and Feedback Linearization on UAV: Review",
+   "url": "https://arxiv.org/abs/2311.06784"
+  },
+  {
+   "title": "Review of feedback in Automated Essay Scoring",
+   "url": "https://arxiv.org/abs/2307.05553"
+  },
+  {
+   "title": "Systematic human learning and generalization from a brief tutorial with explanatory feedback",
+   "url": "https://arxiv.org/abs/2107.06994"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Feedback\" (revision 1387654775), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Feedback",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
