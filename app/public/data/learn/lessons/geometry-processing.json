@@ -1,0 +1,94 @@
+{
+ "id": "geometry-processing",
+ "title": "Geometry processing",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T01:10:29+00:00",
+ "tldr": "Geometry processing is an area of research that uses concepts from applied mathematics, computer science and engineering to design efficient algorithms for the acquisition, reconstruction, analysis, manipulation, simulation and transmission of complex 3D models. As the name implies, many of the concepts, data structures, and algorithms are directly analogous to signal processing and image processing.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, where image smoothing might convolve an intensity signal with a blur kernel formed using the Laplace operator, geometric smoothing might be achieved by convolving a surface geometry with a blur kernel formed using the Laplace-Beltrami operator. Applications of geometry processing algorithms already cover a wide range of areas from multimedia, entertainment and classical computer-aided design, to biomedical computing, reverse engineering, and scientific computing. Geometry processing is a common research topic at SIGGRAPH, the premier computer graphics academic conference, and the main topic of the annual Symposium on Geometry Processing.\n\n### Geometry processing as a life cycle\n\nGeometry processing involves working with a shape, usually in 2D or 3D, although the shape can live in a space of arbitrary dimensions. The processing of a shape involves three stages, which is known as its life cycle. At its \"birth,\" a shape can be instantiated through one of three methods: a model, a mathematical representation, or a scan. After a shape is born, it can be analyzed and edited repeatedly in a cycle. This usually involves acquiring different measurements, such as the distances between the points of the shape, the smoothness of the shape, or its Euler characteristic. Editing may involve denoising, deforming, or performing rigid transformations. At the final stage of the shape's \"life,\" it is consumed. This can mean it is consumed by a viewer as a rendered asset in a game or movie, for instance.\n\n### Discrete Representation of a Shape\n\nLike any other shape, the shapes used in geometry processing have properties pertaining to their geometry and topology. The geometry of a shape concerns the position of the shape's points in space, tangents, normals, and curvature. It also includes the dimension in which the shape lives (ex. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>R</mi><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math> or <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>R</mi><mrow><mn>3</mn></mrow></msup></mstyle></mrow></math>). The topology of a shape is a collection of properties that do not change even after smooth transformations have been applied to the shape. It concerns dimensions such as the number of holes and boundaries, as well as the orientability of the shape. One example of a non-orientable shape is the Möbius strip.\n\nIn computers, everything must be discretized. Shapes in geometry processing are usually represented as triangle meshes, which can be seen as a graph.\n\n### Surface reconstruction\n\nPoisson reconstruction from surface points to mesh. Depending on how a shape is initialized or \"birthed,\" the shape might exist only as a nebula of sampled points that represent its surface in space. To transform the surface points into a mesh, the Poisson reconstruction strategy can be employed. This method states that the indicator function, a function that determines which points in space belong to the surface of the shape, can actually be computed from the sampled points. The key concept is that gradient of the indicator function is *0* everywhere, except at the sampled points, where it is equal to the inward surface normal. More formally, suppose the collection of sampled points from the surface is denoted by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math>, each point in the space by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>, and the corresponding normal at that point by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>n</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Computer-aided design (CAD)\n- 3D Surface Reconstruction, *e.g.* range scanners in airport security, autonomous vehicles, medical scanner data reconstruction\n- Image-to-world Registration, *e.g.* Image-guided surgery\n- Architecture, *e.g.* creating, reverse engineering\n- Physics simulations\n- Computer games *e.g.* collision detection\n- Geologic modelling\n- Visualization (graphics) *e.g.* Information visualizations, mathematical visualizations\n- Texture mapping\n- Modelling biological systems *e.g.* muscle and bone modelling, real-time hand tracking",
+ "connections": [
+  "Signal processing",
+  "Computer science",
+  "3D reconstruction",
+  "Digital image processing",
+  "3D computer graphics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Geometry processing?",
+   "back": "Geometry processing is an area of research that uses concepts from applied mathematics, computer science and engineering to design efficient algorithms for the acquisition, reconstruction, analysis, manipulation, simulation and transmission of complex 3D models. As the name implies, many of the concepts, data structures, and algorithms are directly analogous to signal processing and image processing."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Neural Geometry Processing via Spherical Neural Surfaces",
+   "url": "https://arxiv.org/abs/2407.07755",
+   "summary": "Neural surfaces (e.g., neural map encoding, deep implicits and neural radiance fields) have recently gained popularity because of their generic structure (e.g., multi-layer perceptron) and easy integration with modern learning-based setups. Traditionally, we have a rich toolbox of geometry processing algorithms designed for polygonal meshes to analyze and operate on surface geometry. In the absence of an analogous toolbox, neural representations are typically discretized and converted into a mesh, before applying any geometry processing algorithm. This is unsatisfactory and, as we demonstrate, unnecessary. In this work, we propose a spherical neural surface representation for genus-0…",
+   "published": "2024-07-10",
+   "authors": [
+    "Romy Williamson",
+    "Niloy J. Mitra"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Iskra: A System for Inverse Geometry Processing",
+   "url": "https://arxiv.org/abs/2602.12105",
+   "summary": "We propose a system for differentiating through solutions to geometry processing problems. Our system differentiates a broad class of geometric algorithms, exploiting existing fast problem-specific schemes common to geometry processing, including local-global and ADMM solvers. It is compatible with machine learning frameworks, opening doors to new classes of inverse geometry processing applications. We marry the scatter-gather approach to mesh processing with tensor-based workflows and rely on the adjoint method applied to user-specified imperative code to generate an efficient backward pass behind the scenes. We demonstrate our approach by differentiating through mean curvature flow,…",
+   "published": "2026-02-12",
+   "authors": [
+    "Ana Dodik",
+    "Ahmed H. Mahmoud",
+    "Justin Solomon"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Meschers: Geometry Processing of Impossible Objects",
+   "url": "https://arxiv.org/abs/2605.14960",
+   "summary": "Impossible objects, geometric constructions that humans can perceive but that cannot exist in real life, have been a topic of intrigue in visual arts, perception, and graphics, yet no satisfying computer representation of such objects exists. Previous work embeds impossible objects in 3D, cutting them or twisting/bending them in the depth axis. Cutting an impossible object changes its local geometry at the cut, which can hamper downstream graphics applications, such as smoothing, while bending makes it difficult to relight the object. Both of these can invalidate geometry operations, such as distance computation. As an alternative, we introduce Meschers, meshes capable of representing…",
+   "published": "2026-05-14",
+   "authors": [
+    "Ana Dodik",
+    "Isabella Yu",
+    "Kartik Chandra",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Geometry processing",
+   "url": "https://en.wikipedia.org/wiki/Geometry_processing"
+  },
+  {
+   "title": "Neural Geometry Processing via Spherical Neural Surfaces",
+   "url": "https://arxiv.org/abs/2407.07755"
+  },
+  {
+   "title": "Iskra: A System for Inverse Geometry Processing",
+   "url": "https://arxiv.org/abs/2602.12105"
+  },
+  {
+   "title": "Meschers: Geometry Processing of Impossible Objects",
+   "url": "https://arxiv.org/abs/2605.14960"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Geometry processing\" (revision 1378946395), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Geometry_processing",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

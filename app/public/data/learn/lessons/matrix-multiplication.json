@@ -1,0 +1,104 @@
+{
+ "id": "matrix-multiplication",
+ "title": "Matrix multiplication",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T01:12:18+00:00",
+ "tldr": "In mathematics, specifically in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The resulting matrix, known as the matrix product, has the number of rows of the first and the number of columns of the second matrix. The product of matrices A and B is denoted as AB. Matrix multiplication was first described by the French mathematician Jacques Philippe Marie Binet in 1812, to represent the composition of linear maps that are represented by matrices. British mathematician Arthur Cayley later formalised and developed the theory of matrices in his 1858 work *A Memoir on the Theory of Matrices*, establishing matrix algebra as a distinct branch of mathematics. Matrix multiplication is thus a basic tool of linear algebra, and as such has numerous applications in many areas of mathematics, as well as in applied mathematics, statistics, physics, economics, and engineering. Computing matrix products is a central operation in all computational applications of linear algebra.\n\n### Notation\n\nThis article will use the following notational conventions: matrices are represented by capital letters in bold, e.g. A; vectors in lowercase bold, e.g. a; and entries of vectors and matrices are italic (they are numbers from a field), e.g. *A* and *a*. Index notation is often the clearest way to express definitions, and is used as standard in the literature. The entry in row i, column j of matrix A is indicated by (A)*ij*, *Aij* or *aij*. In contrast, a single subscript, e.g. A1, A2, is used to select a matrix (not a matrix entry) from a collection of matrices.\n\n### Definitions\n\nMatrix times matrix. If A is an *m* × *n* matrix and B is an *n* × *p* matrix, <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><mtable><mtr><mtd><msub><mi>a</mi><mrow><mn>11</mn></mrow></msub></mtd><mtd><msub><mi>a</mi><mrow><mn>12</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>a</mi><mrow><mrow><mn>1</mn><mi>n</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>a</mi><mrow><mn>21</mn></mrow></msub></mtd><mtd><msub><mi>a</mi><mrow><mn>22</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>a</mi><mrow><mrow><mn>2</mn><mi>n</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><mo stretchy=\"false\">⋮</mo></mtd><mtd><mo stretchy=\"false\">⋮</mo></mtd><mtd><mo stretchy=\"false\">⋱</mo></mtd><mtd><mo stretchy=\"false\">⋮</mo></mtd></mtr><mtr><mtd><msub><mi>a</mi><mrow><mrow><mi>m</mi><mn>1</mn></mrow></mrow></msub></mtd><mtd><msub><mi>a</mi><mrow><mrow><mi>m</mi><mn>2</mn></mrow></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>a</mi><mrow><mrow><mi>m</mi><mi>n</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow><mo>,</mo><mspace width=\"1em\"></mspace><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><mtable><mtr><mtd><msub><mi>b</mi><mrow><mn>11</mn></mrow></msub></mtd><mtd><msub><mi>b</mi><mrow><mn>12</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>b</mi><mrow><mrow><mn>1</mn><mi>p</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>b</mi><mrow><mn>21</mn></mrow></msub></mtd><mtd><msub><mi>b</mi><mrow><mn>22</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>b</mi><mrow><mrow><mn>2</mn><mi>p</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><mo stretchy=\"false\">⋮</mo></mtd><mtd><mo stretchy=\"false\">⋮</mo></mtd><mtd><mo stretchy=\"false\">⋱</mo></mtd><mtd><mo stretchy=\"false\">⋮</mo></mtd></mtr><mtr><mtd><msub><mi>b</mi><mrow><mrow><mi>n</mi><mn>1</mn></mrow></mrow></msub></mtd><mtd><msub><mi>b</mi><mrow><mrow><mi>n</mi><mn>2</mn></mrow></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>b</mi><mrow><mrow><mi>n</mi><mi>p</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow></mstyle></mrow></math> the *matrix product* C = AB (denoted without multiplication signs or dots) is defined to be the *m* × *p* matrix <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐂</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><mtable><mtr><mtd><msub><mi>c</mi><mrow><mn>11</mn></mrow></msub></mtd><mtd><msub><mi>c</mi><mrow><mn>12</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>c</mi><mrow><mrow><mn>1</mn><mi>p</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>c</mi><mrow><mn>21</mn></mrow></msub></mtd><mtd><msub><mi>c</mi><mrow><mn>22</mn></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>c</mi><mrow><mrow><mn>2</mn><mi>p</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><mo stretchy=\"false\">⋮</mo></mtd><mtd><mo stretchy=\"false\">⋮</mo></mtd><mtd><mo stretchy=\"false\">⋱</mo></mtd><mtd><mo stretchy=\"false\">⋮</mo></mtd></mtr><mtr><mtd><msub><mi>c</mi><mrow><mrow><mi>m</mi><mn>1</mn></mrow></mrow></msub></mtd><mtd><msub><mi>c</mi><mrow><mrow><mi>m</mi><mn>2</mn></mrow></mrow></msub></mtd><mtd><mo stretchy=\"false\">⋯</mo></mtd><mtd><msub><mi>c</mi><mrow><mrow><mi>m</mi><mi>p</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow></mstyle></mrow></math> such that <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>a</mi><mrow><mrow><mi>i</mi><mn>1</mn></mrow></mrow></msub><msub><mi>b</mi><mrow><mrow><mn>1</mn><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mrow><mi>i</mi><mn>2</mn></mrow></mrow></msub><msub><mi>b</mi><mrow><mrow><mn>2</mn><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mrow><mi>i</mi><mi>n</mi></mrow></mrow></msub><msub><mi>b</mi><mrow><mrow><mi>n</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>a</mi><mrow><mrow><mi>i</mi><mi>k</mi></mrow></mrow></msub><msub><mi>b</mi><mrow><mrow><mi>k</mi><mi>j</mi></mrow></mrow></msub><mo>,</mo></mstyle></mrow></math> for *i* = 1, ..., *m* and *j* = 1, ..., *p*.\n\nThat is, the entry ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub></mstyle></mrow></math>⁠ of the product is obtained by multiplying term-by-term the entries of the ith row of A and the jth column of B, and summing these n products. In other words, ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub></mstyle></mrow></math>⁠ is the dot product of the ith row of A and the jth column of B.\n\n### Fundamental applications\n\nHistorically, matrix multiplication has been introduced for facilitating and clarifying computations in linear algebra. This strong relationship between matrix multiplication and linear algebra remains fundamental in all mathematics, as well as in physics, chemistry, engineering and computer science.\n\nLinear maps. If a vector space has a finite basis, its vectors are each uniquely represented by a finite sequence of scalars, called a coordinate vector, whose elements are the coordinates of the vector on the basis. These coordinate vectors form another vector space, which is isomorphic to the original vector space. A coordinate vector is commonly organized as a column matrix (also called a *column vector*), which is a matrix with only one column.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Mathematics",
+  "Computer science",
+  "Theoretical computer science"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Matrix multiplication?",
+   "back": "In mathematics, specifically in linear algebra, matrix multiplication is a binary operation that produces a matrix from two matrices. For matrix multiplication, the number of columns in the first matrix must be equal to the number of rows in the second matrix."
+  }
+ ],
+ "figure": {
+  "file": "Matrix_multiplication_qtl1.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Matrix_multiplication_qtl1.svg/960px-Matrix_multiplication_qtl1.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Matrix_multiplication_qtl1.svg",
+  "description": "Schematics of a matrix multiplication.",
+  "author": "Quartl",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "A Systematic Survey of General Sparse Matrix-Matrix Multiplication",
+   "url": "https://arxiv.org/abs/2002.11273",
+   "summary": "General Sparse Matrix-Matrix Multiplication (SpGEMM) has attracted much attention from researchers in graph analyzing, scientific computing, and deep learning. Many optimization techniques have been developed for different applications and computing architectures over the past decades. The objective of this paper is to provide a structured and comprehensive overview of the researches on SpGEMM. Existing researches have been grouped into different categories based on target architectures and design choices. Covered topics include typical applications, compression formats, general formulations, key problems and techniques, architecture-oriented optimizations, and programming models. The…",
+   "published": "2020-02-26",
+   "authors": [
+    "Jianhua Gao",
+    "Weixing Ji",
+    "Fangli Chang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Matrix Multiplication Reductions",
+   "url": "https://arxiv.org/abs/2404.08085",
+   "summary": "In this paper we study a worst case to average case reduction for the problem of matrix multiplication over finite fields. Suppose we have an efficient average case algorithm, that given two random matrices $A,B$ outputs a matrix that has a non-trivial correlation with their product $A \\cdot B$. Can we transform it into a worst case algorithm, that outputs the correct answer for all inputs without incurring a significant overhead in the running time? We present two results in this direction. (1) Two-sided error in the high agreement regime: We begin with a brief remark about a reduction for high agreement algorithms, i.e., an algorithm which agrees with the correct output on a large (say…",
+   "published": "2024-04-11",
+   "authors": [
+    "Ashish Gola",
+    "Igor Shinkar",
+    "Harsimran Singh"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Compressed Matrix Multiplication",
+   "url": "https://arxiv.org/abs/1108.1320",
+   "summary": "Motivated by the problems of computing sample covariance matrices, and of transforming a collection of vectors to a basis where they are sparse, we present a simple algorithm that computes an approximation of the product of two n-by-n real matrices A and B. Let ||AB||_F denote the Frobenius norm of AB, and b be a parameter determining the time/accuracy trade-off. Given 2-wise independent hash functions $_1,h_2: [n] -> [b], and s_1,s_2: [n] -> {-1,+1} the algorithm works by first \"compressing\" the matrix product into the polynomial p(x) = sum_{k=1}^n (sum_{i=1}^n A_{ik} s_1(i) x^{h_1(i)}) (sum_{j=1}^n B_{kj} s_2(j) x^{h_2(j)}) Using FFT for polynomial multiplication, we can compute…",
+   "published": "2011-08-05",
+   "authors": [
+    "Rasmus Pagh"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Matrix multiplication",
+   "url": "https://en.wikipedia.org/wiki/Matrix_multiplication"
+  },
+  {
+   "title": "Wikimedia Commons: Matrix_multiplication_qtl1.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Matrix_multiplication_qtl1.svg"
+  },
+  {
+   "title": "A Systematic Survey of General Sparse Matrix-Matrix Multiplication",
+   "url": "https://arxiv.org/abs/2002.11273"
+  },
+  {
+   "title": "Matrix Multiplication Reductions",
+   "url": "https://arxiv.org/abs/2404.08085"
+  },
+  {
+   "title": "Compressed Matrix Multiplication",
+   "url": "https://arxiv.org/abs/1108.1320"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Matrix multiplication\" (revision 1390326711), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Matrix_multiplication",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

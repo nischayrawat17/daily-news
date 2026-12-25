@@ -1,0 +1,100 @@
+{
+ "id": "double-integrator",
+ "title": "Double integrator",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T01:09:44+00:00",
+ "tldr": "In systems and control theory, the double integrator is a canonical example of a second-order control system. It models the dynamics of a simple mass in one-dimensional space under the effect of a time-varying force input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐮</mtext></mstyle></mrow></math>.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Differential equations\n\nThe differential equations which represent a double integrator are:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>q</mi><mo>¨</mo></mover><mo stretchy=\"false\">=</mo><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">=</mo><mi>q</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nwhere both <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math>. Let us now represent this in state space form with the vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐱(𝐭)</mtext><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mi>q</mi></mtd></mtr><mtr><mtd><mover><mi>q</mi><mo>˙</mo></mover></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mtext mathvariant=\"bold\">𝐱</mtext><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>d</mi><mtext mathvariant=\"bold\">𝐱</mtext></mrow></mrow><mrow><mrow><mi>d</mi><mi>t</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mover><mi>q</mi><mo>˙</mo></mover></mtd></mtr><mtr><mtd><mover><mi>q</mi><mo>¨</mo></mover></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math>\n\nIn this representation, it is clear that the control input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐮</mtext></mstyle></mrow></math> is the second derivative of the output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐱</mtext></mstyle></mrow></math>. In the scalar form, the control input is the second derivative of the output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi></mstyle></mrow></math>.\n\n### State space representation\n\nThe normalized state space model of a double integrator takes the form\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mtext mathvariant=\"bold\">𝐱</mtext><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mtext mathvariant=\"bold\">𝐱</mtext><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mtext mathvariant=\"bold\">𝐮</mtext><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐲</mtext><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mtext mathvariant=\"bold\">𝐱</mtext><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nAccording to this model, the input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐮</mtext></mstyle></mrow></math> is the second derivative of the output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐲</mtext></mstyle></mrow></math>, hence the name double integrator.\n\n### Transfer function representation\n\nTaking the Laplace transform of the state space input-output equation, we see that the transfer function of the double integrator is given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mi>Y</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>U</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nUsing the differential equations dependent on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mi>y</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐱(𝐭)</mtext></mstyle></mrow></math>, and the state space representation:",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Double integrator?",
+   "back": "In systems and control theory, the double integrator is a canonical example of a second-order control system. It models the dynamics of a simple mass in one-dimensional space under the effect of a time-varying force input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext mathvariant=\"bold\">𝐮</mtext></mstyle></mrow></math>."
+  }
+ ],
+ "figure": {
+  "file": "PDcontrol3.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/PDcontrol3.png/960px-PDcontrol3.png",
+  "page": "https://commons.wikimedia.org/wiki/File:PDcontrol3.png",
+  "description": "Feedback system with a PD controller and a double integrator plant.",
+  "author": "Hill.rick.c",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Review of \"Continuous Finite-Time Stabilization of Translational and Rotational Double Integrators\"",
+   "url": "https://arxiv.org/abs/1612.01607",
+   "summary": "We review Bhat et al's paper where a class of bounded, continuous time-invariant finite time stabilizing feedback laws are derived for the double integrator and Lyapunov theory is employed in establishing finite-time convergence.",
+   "published": "2016-12-06",
+   "authors": [
+    "Olalekan Ogunmolu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Traveing Salesperson Problems for a double integrator",
+   "url": "https://arxiv.org/abs/cs/0609097v1",
+   "summary": "In this paper we propose some novel path planning strategies for a double integrator with bounded velocity and bounded control inputs. First, we study the following version of the Traveling Salesperson Problem (TSP): given a set of points in $\\real^d$, find the fastest tour over the point set for a double integrator. We first give asymptotic bounds on the time taken to complete such a tour in the worst-case. Then, we study a stochastic version of the TSP for double integrator where the points are randomly sampled from a uniform distribution in a compact environment in $\\real^2$ and $\\real^3$. We propose novel algorithms that perform within a constant factor of the optimal strategy with high…",
+   "published": "2006-09-17",
+   "authors": [
+    "Ketan Savla",
+    "Francesco Bullo",
+    "Emilio Frazzoli"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bounded Control for Double Integrator in Quadrotor Dynamics",
+   "url": "https://arxiv.org/abs/1510.06074",
+   "summary": "We construct a trajectory tracking controller for a quadrotor system by finding a coordinate change which transforms the quadrotor's vector field into that of a thrust propelled system. In a thrust propelled system, the goal is to stabilize its position around the origin, while the system is actuated by a one dimensional acceleration/thrust along a direction vector, by a time-varying gravity, and by the angular acceleration of the direction vector. For this system, a solution has been proposed in a companion article, submitted to ECC 2016, based on the implicit knowledge of a bounded controller for a double integrator system, and on the implicit knowledge of a Lyapunov function that…",
+   "published": "2015-10-20",
+   "authors": [
+    "Pedro O. Pereira",
+    "Dimos V. Dimarogonas"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Double integrator",
+   "url": "https://en.wikipedia.org/wiki/Double_integrator"
+  },
+  {
+   "title": "Wikimedia Commons: PDcontrol3.png",
+   "url": "https://commons.wikimedia.org/wiki/File:PDcontrol3.png"
+  },
+  {
+   "title": "Review of \"Continuous Finite-Time Stabilization of Translational and Rotational Double Integrators\"",
+   "url": "https://arxiv.org/abs/1612.01607"
+  },
+  {
+   "title": "Traveing Salesperson Problems for a double integrator",
+   "url": "https://arxiv.org/abs/cs/0609097v1"
+  },
+  {
+   "title": "Bounded Control for Double Integrator in Quadrotor Dynamics",
+   "url": "https://arxiv.org/abs/1510.06074"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Double integrator\" (revision 1361877238), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Double_integrator",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

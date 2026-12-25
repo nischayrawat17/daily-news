@@ -1,0 +1,76 @@
+{
+ "id": "dual-control-theory",
+ "title": "Dual control theory",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T01:13:32+00:00",
+ "tldr": "Dual control theory is a branch of control theory that deals with the control of systems whose characteristics are initially unknown. It is called *dual* because in controlling such a system the controller's objectives are twofold:\n\n- (1) Action: To control the system as well as possible based on current system knowledge\n- (2) Investigation: To experiment with the system so as to learn about its behavior and control it better in the future.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These two objectives may be partly in conflict. In the context of reinforcement learning, this is known as the exploration-exploitation trade-off (e.g. Multi-armed bandit#Empirical motivation). Dual control theory was developed by Alexander Aronovich Fel'dbaum in 1960. He showed that in principle the optimal solution can be found by dynamic programming, but this is often impractical; as a result a number of methods for designing sub-optimal dual controllers have been devised.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "To use an analogy: if you are driving a new car you want to get to your destination cheaply and smoothly, but you also want to see how well the car accelerates, brakes and steers so as to get a better feel for how to drive it, so you will do some test manoeuvers for this purpose. Similarly a dual controller will inject a so-called probing (or exploration) signal into the system that may detract from short-term performance but will improve control in the future.",
+ "connections": [
+  "Control theory",
+  "Reinforcement learning",
+  "Multi-armed bandit"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Dual control theory?",
+   "back": "Dual control theory is a branch of control theory that deals with the control of systems whose characteristics are initially unknown. It is called *dual* because in controlling such a system the controller's objectives are twofold:\n\n- (1) Action: To control the system as well as possible based on current system knowledge\n- (2) Investigation: To experiment with the system so as to learn about its behavior and control it better in the future."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Active Uncertainty Reduction for Human-Robot Interaction: An Implicit Dual Control Approach",
+   "url": "https://arxiv.org/abs/2202.07720",
+   "summary": "The ability to accurately predict human behavior is central to the safety and efficiency of robot autonomy in interactive settings. Unfortunately, robots often lack access to key information on which these predictions may hinge, such as people's goals, attention, and willingness to cooperate. Dual control theory addresses this challenge by treating unknown parameters of a predictive model as stochastic hidden states and inferring their values at runtime using information gathered during system operation. While able to optimally and automatically trade off exploration and exploitation, dual control is computationally intractable for general interactive motion planning, mainly due to the…",
+   "published": "2022-02-15",
+   "authors": [
+    "Haimin Hu",
+    "Jaime F. Fisac"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Active Uncertainty Reduction for Safe and Efficient Interaction Planning: A Shielding-Aware Dual Control Approach",
+   "url": "https://arxiv.org/abs/2302.00171",
+   "summary": "The ability to accurately predict others' behavior is central to the safety and efficiency of interactive robotics. Unfortunately, robots often lack access to key information on which these predictions may hinge, such as other agents' goals, attention, and willingness to cooperate. Dual control theory addresses this challenge by treating unknown parameters of a predictive model as stochastic hidden states and inferring their values at runtime using information gathered during system operation. While able to optimally and automatically trade off exploration and exploitation, dual control is computationally intractable for general interactive motion planning. In this paper, we present a novel…",
+   "published": "2023-02-01",
+   "authors": [
+    "Haimin Hu",
+    "David Isele",
+    "Sangjae Bae",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Dual control theory",
+   "url": "https://en.wikipedia.org/wiki/Dual_control_theory"
+  },
+  {
+   "title": "Active Uncertainty Reduction for Human-Robot Interaction: An Implicit Dual Control Approach",
+   "url": "https://arxiv.org/abs/2202.07720"
+  },
+  {
+   "title": "Active Uncertainty Reduction for Safe and Efficient Interaction Planning: A Shielding-Aware Dual Control Approach",
+   "url": "https://arxiv.org/abs/2302.00171"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Dual control theory\" (revision 1379970613), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Dual_control_theory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

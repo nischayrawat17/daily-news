@@ -1,0 +1,94 @@
+{
+ "id": "holographic-display",
+ "title": "Holographic display",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T01:15:17+00:00",
+ "tldr": "A holographic display is a type of 3D display that utilizes light diffraction to reconstruct a 3D wavefront of an object or a scene and therefore display a three-dimensional image to the viewer. Holographic displays are distinguished from other forms of 3D displays in that they do not require the viewer to wear any special glasses or use external equipment to be able to see the image, and do not cause a vergence-accommodation conflict.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some commercially available 3D displays are advertised as being holographic, but are actually multiscopic.\n\n### Timeline\n\n1947 – Hungarian scientist Dennis Gabor first came up with the concept of a hologram while trying to improve the resolution of electron microscopes. He derived the name for holography, with \"holos\" being the Greek word for \"whole,\" and \"gramma\" which is the term for \"message.\"\n\n1960 – The world's first laser was developed by Soviet scientists Nikolay Basov and Alexander Prokhorov, and American scientist Charles H. Townes. This was a major milestone for holography because laser technology serves as the basis of some modern day holographic displays.\n\n1962 – Yuri Denisyuk invented the white-light reflection hologram which was the first hologram that could be viewed under the light given off by an ordinary incandescent light bulb.\n\n### Types of holographic displays\n\nMicromagnetic piston display. The piston display, invented by Belgian company IMEC in 2011, utilizes a MEMS (micro-electro-mechanical system) based structure. In this type of display, thousands of microscopic pistons are able to be manipulated up and down to act as pixels, which in turn reflect light with a desired wavelength to represent an image. This developing technology is currently in the prototype phase, as IMEC is still developing the mechanism that will mobilize their \"pixels\" more effectively. Some of the limitations of this type of this display include the high cost, difficulty of creating large screens, and its susceptibility to mechanical failures due to the relatively large amount of moving parts (microscopic pistons).\n\nHolographic television display.\n\n### Technologies used\n\nLaser. Most modern day holograms use a laser as its light source. In this type of hologram, a laser is shone onto a scene that is then reflected onto a recording apparatus. In addition, part of the laser must shine directly onto a specific area of the display to act as a reference beam. The purpose of the reference beam is to provide the recording device with information such as background light, picture angle, and beam profile. The image is then processed to compensate for any variation in picture fidelity, and then sent to the display.\n\nFull parallax/HPO/VPO. Full parallax holography is the process of delivering optical information in both the x and y directions. The resulting image will therefore provide the same perspective of a scene to all viewers regardless of viewing angle.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "3D display",
+  "Holography",
+  "Emerging technologies"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Holographic display?",
+   "back": "A holographic display is a type of 3D display that utilizes light diffraction to reconstruct a 3D wavefront of an object or a scene and therefore display a three-dimensional image to the viewer. Holographic displays are distinguished from other forms of 3D displays in that they do not require the viewer to wear any special glasses or use external equipment to be able to see the image, and do not cause a vergence-accommodation conflict."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Telepresence System based on Simulated Holographic Display",
+   "url": "https://arxiv.org/abs/1804.02343",
+   "summary": "We present a telepresence system based on a custom-made simulated holographic display that produces a full 3D model of the remote participants using commodity depth sensors. Our display is composed of a video projector and a quadrangular pyramid made of acrylic, that allows the user to experience an omnidirectional visualization of a remote person without the need for head-mounted displays. To obtain a precise representation of the participants, we fuse together multiple views extracted using a deep background subtraction method. Our system represents an attempt to democratize high-fidelity 3D telepresence using off-the-shelf components.",
+   "published": "2018-04-06",
+   "authors": [
+    "Diana-Margarita Córdova-Esparza",
+    "Juan Terven",
+    "Hugo Jiménez-Hernández",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Neural Étendue Expander for Ultra-Wide-Angle High-Fidelity Holographic Display",
+   "url": "https://arxiv.org/abs/2109.08123",
+   "summary": "Holographic displays can generate light fields by dynamically modulating the wavefront of a coherent beam of light using a spatial light modulator, promising rich virtual and augmented reality applications. However, the limited spatial resolution of existing dynamic spatial light modulators imposes a tight bound on the diffraction angle. As a result, modern holographic displays possess low étendue, which is the product of the display area and the maximum solid angle of diffracted light. The low étendue forces a sacrifice of either the field-of-view (FOV) or the display size. In this work, we lift this limitation by presenting neural étendue expanders. This new breed of optical elements,…",
+   "published": "2021-09-16",
+   "authors": [
+    "Ethan Tseng",
+    "Grace Kuo",
+    "Seung-Hwan Baek",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Learned holographic light transport",
+   "url": "https://arxiv.org/abs/2108.08253",
+   "summary": "Computer-Generated Holography (CGH) algorithms often fall short in matching simulations with results from a physical holographic display. Our work addresses this mismatch by learning the holographic light transport in holographic displays. Using a camera and a holographic display, we capture the image reconstructions of optimized holograms that rely on ideal simulations to generate a dataset. Inspired by the ideal simulations, we learn a complex-valued convolution kernel that can propagate given holograms to captured photographs in our dataset. Our method can dramatically improve simulation accuracy and image quality in holographic displays while paving the way for physically informed…",
+   "published": "2021-08-01",
+   "authors": [
+    "Koray Kavaklı",
+    "Hakan Urey",
+    "Kaan Akşit"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Holographic display",
+   "url": "https://en.wikipedia.org/wiki/Holographic_display"
+  },
+  {
+   "title": "Telepresence System based on Simulated Holographic Display",
+   "url": "https://arxiv.org/abs/1804.02343"
+  },
+  {
+   "title": "Neural Étendue Expander for Ultra-Wide-Angle High-Fidelity Holographic Display",
+   "url": "https://arxiv.org/abs/2109.08123"
+  },
+  {
+   "title": "Learned holographic light transport",
+   "url": "https://arxiv.org/abs/2108.08253"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Holographic display\" (revision 1386669932), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Holographic_display",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

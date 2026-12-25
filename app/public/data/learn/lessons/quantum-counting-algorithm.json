@@ -1,0 +1,91 @@
+{
+ "id": "quantum-counting-algorithm",
+ "title": "Quantum counting algorithm",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T01:11:46+00:00",
+ "tldr": "The Quantum counting algorithm is a quantum algorithm for efficiently counting the number of solutions for a given search problem. The algorithm is based on the quantum phase estimation algorithm and on Grover's search algorithm.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Counting problems are common in diverse fields such as statistical estimation, statistical physics, networking, etc. As for quantum computing, the ability to perform quantum counting efficiently is needed in order to use Grover's search algorithm (because running Grover's search algorithm requires knowing how many solutions exist). Moreover, this algorithm solves the quantum existence problem (namely, deciding whether *any* solution exists) as a special case. The algorithm was devised by Gilles Brassard, Peter Høyer and Alain Tapp in 1998.\n\n### The problem\n\nConsider a finite set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> of size <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> and a set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> of \"solutions\" (that is a subset of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>). Define:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>{</mo><mtable><mtr><mtd><mi>f</mi><mo stretchy=\"false\">:</mo><msup><mrow><mo>{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>}</mo></mrow><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mtd></mtr><mtr><mtd><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><mtable><mtr><mtd><mn>1</mn></mtd><mtd><mi>x</mi><mo stretchy=\"false\">∈</mo><mi>B</mi></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mi>x</mi><mo stretchy=\"false\">∉</mo><mi>B</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow></mstyle></mrow></math>\n\nIn other words, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is the indicator function of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math>.\n\nCalculate the number of solutions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi><mo stretchy=\"false\">=</mo><mrow><mo>|</mo><msup><mi>f</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>|</mo></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mi>B</mi><mo stretchy=\"false\">|</mo></mstyle></mrow></math>.\n\nClassical solution. Without any prior knowledge on the set of solutions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> (or the structure of the function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>), a classical deterministic solution cannot perform better than <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><mi>N</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, because all the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> elements of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> must be inspected (consider a case where the last element to be inspected is a solution).\n\n### The algorithm\n\nSetup. The input consists of two registers (namely, two parts): the upper <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> qubits comprise the *first register*, and the lower <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> qubits are the *second register*.\n\nCreate superposition. The initial state of the system is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><msup><mo stretchy=\"false\">⟩</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>p</mi></mrow></mrow></msup><mo stretchy=\"false\">|</mo><mn>0</mn><msup><mo stretchy=\"false\">⟩</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math>. After applying multiple bit Hadamard gate operation on each of the registers separately, the state of the *first register* is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mn>2</mn><mrow><mrow><mi>p</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msup></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>p</mi></mrow></mrow></msup></mstyle></mrow></math>\n\nand the state of the *second register* is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mn>2</mn><mrow><mrow><mi>n</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mrow></mrow></msup></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>n</mi></mrow></mrow></msup><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mi>N</mi></msqrt></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>N</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>\n\nan equal superposition state in the computational basis.\n\nGrover operator. Because the size of the space is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>|</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup><mo>|</mo></mrow><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">=</mo><mi>N</mi></mstyle></mrow></math> and the number of solutions is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>|</mo><mi>B</mi><mo>|</mo></mrow><mo stretchy=\"false\">=</mo><mi>M</mi></mstyle></mrow></math>, we can define the normalized states:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>α</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mrow><mi>N</mi><mo stretchy=\"false\">−</mo><mi>M</mi></mrow></msqrt></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∉</mo><mi>B</mi></mrow></mrow></munder><mrow><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo></mrow><mo>,</mo><mspace width=\"2em\"></mspace><mrow><mtext>and</mtext></mrow><mspace width=\"2em\"></mspace><mo stretchy=\"false\">|</mo><mi>β</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mi>M</mi></msqrt></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∈</mo><mi>B</mi></mrow></mrow></munder><mrow><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nNote that\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mrow><mfrac><mrow><mrow><mi>N</mi><mo stretchy=\"false\">−</mo><mi>M</mi></mrow></mrow><mrow><mi>N</mi></mrow></mfrac></mrow></msqrt></mrow><mo stretchy=\"false\">|</mo><mi>α</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mrow><msqrt><mrow><mfrac><mrow><mi>M</mi></mrow><mrow><mi>N</mi></mrow></mfrac></mrow></msqrt></mrow><mo stretchy=\"false\">|</mo><mi>β</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mi>N</mi></msqrt></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>N</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mrow><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">⟩</mo></mrow><mo>,</mo></mstyle></mrow></math>\n\nwhich is the state of the *second register* after the Hadamard transform.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Grover's search algorithm for an initially-unknown number of solutions. In Grover's search algorithm, the number of iterations that should be done is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mi>π</mi></mrow><mrow><mn>4</mn></mrow></mfrac></mrow><mrow><msqrt><mrow><mfrac><mrow><mi>N</mi></mrow><mrow><mi>M</mi></mrow></mfrac></mrow></msqrt></mrow></mstyle></mrow></math>.\n\nThus, if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> is known and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> is calculated by the quantum counting algorithm, the number of iterations for Grover's algorithm is easily calculated.\n\nSpeeding up NP-complete problems. The quantum counting algorithm can be used to speed up solution to problems which are NP-complete.\n\nAn example of an NP-complete problem is the Hamiltonian cycle problem, which is the problem of determining whether a graph <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>V</mi><mo>,</mo><mi>E</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> has a Hamiltonian cycle.\n\nA simple solution to the Hamiltonian cycle problem is checking, for each ordering of the vertices of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>, whether it is a Hamiltonian cycle or not.",
+ "connections": [
+  "BHT algorithm",
+  "Bernstein–Vazirani algorithm",
+  "Deutsch–Jozsa algorithm",
+  "Grover's algorithm",
+  "HHL algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum counting algorithm?",
+   "back": "The Quantum counting algorithm is a quantum algorithm for efficiently counting the number of solutions for a given search problem. The algorithm is based on the quantum phase estimation algorithm and on Grover's search algorithm."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Simulating the quantum Fourier transform, Grover's algorithm, and the quantum counting algorithm with limited entanglement using tensor-networks",
+   "url": "https://arxiv.org/abs/2304.01751",
+   "summary": "Quantum algorithms reformulate computational problems as quantum evolutions in a large Hilbert space. Most quantum algorithms assume that the time-evolution is perfectly unitary and that the full Hilbert space is available. However, in practice, the available entanglement may be limited, leading to a reduced fidelity of the quantum algorithms. To simulate the execution of quantum algorithms with limited entanglement, tensor-network methods provide a useful framework, since they allow us to restrict the entanglement in a quantum circuit. Thus, we here use tensor-networks to analyze the fidelity of the quantum Fourier transform, Grover's algorithm, and the quantum counting algorithm as the…",
+   "published": "2023-04-04",
+   "authors": [
+    "Marcel Niedermeier",
+    "Jose L. Lado",
+    "Christian Flindt"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Unbiased quantum phase estimation",
+   "url": "https://arxiv.org/abs/2210.00231",
+   "summary": "Quantum phase estimation algorithm (PEA) is one of the most important algorithms in early studies of quantum computation. It is also a key for many other quantum algorithms, such as the quantum counting algorithm and the Shor's integer factorization algorithm. However, we find that the PEA is not an unbiased estimation, which prevents the estimation error from achieving an arbitrarily small level. In this paper, we propose an unbiased phase estimation algorithm (UPEA) based on the original PEA, and study its application in quantum counting. We also show that a maximum likelihood post-processing step can further improve its robustness. In the end, we apply UPEA to quantum counting, and use…",
+   "published": "2022-10-01",
+   "authors": [
+    "Xi Lu",
+    "Hongwei Lin"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Simpler Quantum Counting",
+   "url": "https://arxiv.org/abs/1907.08119",
+   "summary": "A simpler quantum counting algorithm based on amplitude amplification is presented. This algorithm is bounded by O(sqrt(N/M)) calls to the controlled-Grover operator where M is the number of marked states and N is the total number of states in the search space. This algorithm terminates within log(sqrt(N/M)) consecutive measurement steps when the probability p1 of measuring the state |1> is at least 0.5, and the result from the final step is used in estimating M by a classical post processing. The purpose of controlled-Grover iteration is to increase the probability p1. This algorithm requires less quantum resources in terms of the width and depth of the quantum circuit, produces a more…",
+   "published": "2019-07-18",
+   "authors": [
+    "C. R. Wie"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum counting algorithm",
+   "url": "https://en.wikipedia.org/wiki/Quantum_counting_algorithm"
+  },
+  {
+   "title": "Simulating the quantum Fourier transform, Grover's algorithm, and the quantum counting algorithm with limited entanglement using tensor-networks",
+   "url": "https://arxiv.org/abs/2304.01751"
+  },
+  {
+   "title": "Unbiased quantum phase estimation",
+   "url": "https://arxiv.org/abs/2210.00231"
+  },
+  {
+   "title": "Simpler Quantum Counting",
+   "url": "https://arxiv.org/abs/1907.08119"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum counting algorithm\" (revision 1385703351), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_counting_algorithm",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
