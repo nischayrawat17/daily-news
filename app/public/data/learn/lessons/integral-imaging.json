@@ -1,0 +1,94 @@
+{
+ "id": "integral-imaging",
+ "title": "Integral imaging",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T10:00:42+00:00",
+ "tldr": "Integral imaging is a three-dimensional imaging technique that captures and reproduces a light field by using a two-dimensional array of microlenses (or lenslets), sometimes called a fly's-eye lens, normally without the aid of a larger overall objective or viewing lens. In capture mode, in which a film or detector is coupled to the microlens array, each microlens allows an image of the subject as seen from the viewpoint of that lens's location to be acquired.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In reproduction mode, in which an object or source array is coupled to the microlens array, each microlens allows each observing eye to see only the area of the associated micro-image containing the portion of the subject that would have been visible through that space from that eye's location. The optical geometry can perhaps be visualized more easily by substituting pinholes for the microlenses, as has actually been done for some demonstrations and special applications. A display using integral imaging is a type of light field display.\n\n### Etymology\n\nInventor Gabriel Lippmann called the technique \"photographie intégrale\" (in French). It is usually translated literally as \"integral photography\", which suggests the integration of a whole image from parts of many small ones. However, a more usual meaning of the French word \"intégrale\" is \"complete\" or \"unabridged\", so that \"complete photography\" is another valid translation of Lippmann's perhaps deliberately ambiguous name for it.\n\n### Integral video\n\n- 2010 Japan's NHK broadcasting company and Toshiba each showed a demo featuring a prototype display view-able with a 25 degree window.\n- 2015 \"Looking glass factory\" started work on their multiscopic display, the latest is based around an 8k screen showing 45 different possible angles simultaneously",
+ "history": "On March 2, 1908 Nobel prize winning French physicist Gabriel Lippmann presented his ideas for \"Photographie intégrale\", based on insect eyes. He was probably also inspired by the barrier grid autostereograms of Frederic Ives and Eugène Estanave, representing Estanave at several presentations of Estanave's works at the French Academy of Sciences. Lippmann suggested to use a screen of tiny lenses. Spherical segments should be pressed into a sort of film with photographic emulsion on the other side. The screen would be placed inside a lightproof holder and on a tripod for stability. When exposed each tiny lens would function as a camera and record the surroundings from a slightly different angle than neighboring lenses. When developed and lit from behind the lenses should project the life-size image of the recorded subject in space.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "3D display",
+  "3D film",
+  "Anaglyph 3D"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Integral imaging?",
+   "back": "Integral imaging is a three-dimensional imaging technique that captures and reproduces a light field by using a two-dimensional array of microlenses (or lenslets), sometimes called a fly's-eye lens, normally without the aid of a larger overall objective or viewing lens. In capture mode, in which a film or detector is coupled to the microlens array, each microlens allows an image of the subject as seen from the viewpoint of that lens's location to be acquired."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Integrating Image Captioning with Rule-based Entity Masking",
+   "url": "https://arxiv.org/abs/2007.11690",
+   "summary": "Given an image, generating its natural language description (i.e., caption) is a well studied problem. Approaches proposed to address this problem usually rely on image features that are difficult to interpret. Particularly, these image features are subdivided into global and local features, where global features are extracted from the global representation of the image, while local features are extracted from the objects detected locally in an image. Although, local features extract rich visual information from the image, existing models generate captions in a blackbox manner and humans have difficulty interpreting which local objects the caption is aimed to represent. Hence in this paper,…",
+   "published": "2020-07-22",
+   "authors": [
+    "Aditya Mogadala",
+    "Xiaoyu Shen",
+    "Dietrich Klakow"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "FALCON: Fast Visual Concept Learning by Integrating Images, Linguistic descriptions, and Conceptual Relations",
+   "url": "https://arxiv.org/abs/2203.16639",
+   "summary": "We present a meta-learning framework for learning new visual concepts quickly, from just one or a few examples, guided by multiple naturally occurring data streams: simultaneously looking at images, reading sentences that describe the objects in the scene, and interpreting supplemental sentences that relate the novel concept with other concepts. The learned concepts support downstream applications, such as answering questions by reasoning about unseen images. Our model, namely FALCON, represents individual visual concepts, such as colors and shapes, as axis-aligned boxes in a high-dimensional space (the \"box embedding space\"). Given an input image and its paired sentence, our model first…",
+   "published": "2022-03-30",
+   "authors": [
+    "Lingjie Mei",
+    "Jiayuan Mao",
+    "Ziqi Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Integrated Image and Location Analysis for Wound Classification: A Deep Learning Approach",
+   "url": "https://arxiv.org/abs/2308.11877",
+   "summary": "The global burden of acute and chronic wounds presents a compelling case for enhancing wound classification methods, a vital step in diagnosing and determining optimal treatments. Recognizing this need, we introduce an innovative multi-modal network based on a deep convolutional neural network for categorizing wounds into four categories: diabetic, pressure, surgical, and venous ulcers. Our multi-modal network uses wound images and their corresponding body locations for more precise classification. A unique aspect of our methodology is incorporating a body map system that facilitates accurate wound location tagging, improving upon traditional wound image classification techniques. A…",
+   "published": "2023-08-23",
+   "authors": [
+    "Yash Patel",
+    "Tirth Shah",
+    "Mrinal Kanti Dhar",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Integral imaging",
+   "url": "https://en.wikipedia.org/wiki/Integral_imaging"
+  },
+  {
+   "title": "Integrating Image Captioning with Rule-based Entity Masking",
+   "url": "https://arxiv.org/abs/2007.11690"
+  },
+  {
+   "title": "FALCON: Fast Visual Concept Learning by Integrating Images, Linguistic descriptions, and Conceptual Relations",
+   "url": "https://arxiv.org/abs/2203.16639"
+  },
+  {
+   "title": "Integrated Image and Location Analysis for Wound Classification: A Deep Learning Approach",
+   "url": "https://arxiv.org/abs/2308.11877"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Integral imaging\" (revision 1257873498), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Integral_imaging",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

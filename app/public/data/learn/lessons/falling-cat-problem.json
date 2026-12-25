@@ -1,0 +1,74 @@
+{
+ "id": "falling-cat-problem",
+ "title": "Falling cat problem",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T09:59:22+00:00",
+ "tldr": "The falling cat problem is a problem that consists of explaining the underlying physics behind the observation of the cat righting reflex. Although amusing and trivial to pose, the solution of the problem is not as straightforward as its statement would suggest.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The apparent contradiction with the law of conservation of angular momentum is resolved because the cat is not a rigid body, but instead is permitted to change its shape during the fall owing to the cat's flexible backbone and non-functional collar-bone. The behavior of the cat is thus typical of the mechanics of deformable bodies. Several explanations have been proposed for this phenomenon since the late 19th century:\n\n- Cats rely on conservation of angular momentum.\n- The rotation angle of the front body is larger than that of the rear body.\n- The dynamics of the falling cat have been explained using the Udwadia–Kalaba equation.\n\n### Solution\n\nThe problem was initially solved in 1969 by modelling the cat as a pair of cylinders (the front and back halves of the cat) capable of changing their relative orientations and has been described in terms of a connection in the configuration space that encapsulates the relative motions of the two parts of the cat permitted by the physics. The simplified \"cat\" can be modeled as two cylinders connected by a flexible spine in the middle. It is also assumed that the flexible spine disallows twisting, so both cylinders can only rotate by the same degree. Thus, the configuration space of the system has only three dimensions:\n\n- The overall angle of the cat around the horizontal axis.",
+ "history": "The falling cat problem has elicited interest from scientists including George Gabriel Stokes, James Clerk Maxwell, and Étienne-Jules Marey. In a letter to his wife, Katherine Mary Clerk Maxwell, Maxwell wrote, \"There is a tradition in Trinity that when I was here I discovered a method of throwing a cat so as not to light on its feet, and that I used to throw cats out of windows. I had to explain that the proper object of research was to find how quick the cat would turn round, and that the proper method was to let the cat drop on a table or bed from about two inches, and that even then the cat lands on her feet\".\n\nWhereas the cat-falling problem was regarded as a mere curiosity by Maxwell, Stokes, and others, a more rigorous study of the problem was conducted by Étienne-Jules Marey who applied chronophotography to capture the cat's descent.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Motion planning",
+  "Parallel parking problem"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Falling cat problem?",
+   "back": "The falling cat problem is a problem that consists of explaining the underlying physics behind the observation of the cat righting reflex. Although amusing and trivial to pose, the solution of the problem is not as straightforward as its statement would suggest."
+  }
+ ],
+ "figure": {
+  "file": "Cat_fall_150x300_6fps.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Cat_fall_150x300_6fps.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Cat_fall_150x300_6fps.gif",
+  "description": "Diagram of a falling cat rotating with zero net angular momentum",
+  "author": "Eyytee",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "Towards Safe Landing of Falling Quadruped Robots Using a 3-DoF Morphable Inertial Tail",
+   "url": "https://arxiv.org/abs/2209.15337",
+   "summary": "Falling cat problem is well-known where cats show their super aerial reorientation capability and can land safely. For their robotic counterparts, a similar falling quadruped robot problem, has not been fully addressed, although achieving safe landing as the cats has been increasingly investigated. Unlike imposing the burden on landing control, we approach to safe landing of falling quadruped robots by effective flight phase control. Different from existing work like swinging legs and attaching reaction wheels or simple tails, we propose to deploy a 3-DoF morphable inertial tail on a medium-size quadruped robot. In the flight phase, the tail with its maximum length can self-right the body…",
+   "published": "2022-09-30",
+   "authors": [
+    "Yunxi Tang",
+    "Jiajun An",
+    "Xiangyu Chu",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Falling cat problem",
+   "url": "https://en.wikipedia.org/wiki/Falling_cat_problem"
+  },
+  {
+   "title": "Wikimedia Commons: Cat_fall_150x300_6fps.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:Cat_fall_150x300_6fps.gif"
+  },
+  {
+   "title": "Towards Safe Landing of Falling Quadruped Robots Using a 3-DoF Morphable Inertial Tail",
+   "url": "https://arxiv.org/abs/2209.15337"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Falling cat problem\" (revision 1379938834), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Falling_cat_problem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "probability-distribution",
+ "title": "Probability distribution",
+ "field": "general-tech",
+ "level": "intro",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T09:59:13+00:00",
+ "tldr": "In probability theory and statistics, a probability distribution describes how probabilities are assigned to the possible results of a random phenomenon—more precisely, to events, which are sets of possible outcomes of a probabilistic experiment. Informally, a probability distribution tells us how likely different results are.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Formally, it is a probability measure: a function that assigns probabilities to events in a way that satisfies the axioms of probability. Probability distributions are closely linked to random variables. A random variable is a function that assigns a value to each outcome of a probabilistic experiment; it induces a probability distribution on the set of values it can take. For example, the result of a coin toss can be represented by a random variable ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>⁠ that equals ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn></mstyle></mrow></math>⁠ for heads and ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn></mstyle></mrow></math>⁠ for tails. If the coin is fair, this distribution assigns probability ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mstyle></mrow></math>⁠ to *X* = 1 and probability ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mstyle></mrow></math>⁠ to *X* = 0. Viewed as a probability measure, the distribution of ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>⁠ assigns <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">∈</mo><mi>A</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> to each set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mo stretchy=\"false\">⊆</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math>; for a fair coin, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>1</mn><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mn>2</mn></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">∈</mo><mi>∅</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>.\n\n### Introduction\n\nA probability distribution is a mathematical description of the probabilities of events, i.e. subsets of the sample space. The sample space, often represented in notation by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mi mathvariant=\"normal\">Ω</mi><mtext> </mtext><mo>,</mo></mstyle></mrow></math> is the set of all possible outcomes of a random phenomenon being observed. The sample space may be any set of numbers, vectors, labels, or whatever else. For example, the sample space of a coin flip could be Ω = {\"heads\", \"tails\"} , whereas for a die roll, it could be Ω = {1, 2, 3, 4, 5, 6} .\n\nTo define probability distributions for the specific case of random variables (so that the sample space can be mapped to a measurable space, for example the real numbers), it is common to distinguish between discrete and continuous random variables.\n\n### General probability definition\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">Ω</mi><mo>,</mo><mrow><mi>ℱ</mi></mrow><mo>,</mo><mi>P</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> be a probability space, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>E</mi><mo>,</mo><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> be a measurable space, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo stretchy=\"false\">:</mo><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">→</mo><mi>E</mi></mstyle></mrow></math> be a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>E</mi><mo>,</mo><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>-valued random variable. Then the probability distribution of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> is the pushforward measure of the probability measure <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math> onto <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>E</mi><mo>,</mo><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> induced by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>. Explicitly, this pushforward measure on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>E</mi><mo>,</mo><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is given by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">∗</mo></mrow></msub><mo stretchy=\"false\">(</mo><mi>P</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>P</mi><mrow><mo>(</mo><msup><mi>X</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">(</mo><mi>B</mi><mo stretchy=\"false\">)</mo><mo>)</mo></mrow></mstyle></mrow></math> for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nAny probability distribution is a probability measure on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>E</mi><mo>,</mo><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> (in general different from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi></mstyle></mrow></math>, unless <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> happens to be the identity map).\n\nA probability distribution can be described in various forms, such as by a probability mass function or a cumulative distribution function.\n\n### Terminology\n\nSome key concepts and terms, widely used in the literature on the topic of probability distributions, are listed below.\n\nBasic terms. - *Random variable*: takes values from a sample space; probabilities describe which values and set of values are more likely taken.\n- *Event*: set of possible values (outcomes) of a random variable that occurs with a certain probability.\n- *Probability function* or *probability measure*: describes the probability <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">∈</mo><mi>E</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> that the event <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>E</mi><mo>,</mo></mstyle></mrow></math> occurs.\n- *Cumulative distribution function*: function evaluating the probability that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> will take a value less than or equal to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> for a random variable (only for real-valued random variables).\n- *Quantile function*: the inverse of the cumulative distribution function. Gives <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> such that, with probability <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> will not exceed <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Probability theory",
+  "Nakagami distribution",
+  "Almost surely"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Probability distribution?",
+   "back": "In probability theory and statistics, a probability distribution describes how probabilities are assigned to the possible results of a random phenomenon—more precisely, to events, which are sets of possible outcomes of a probabilistic experiment. Informally, a probability distribution tells us how likely different results are."
+  }
+ ],
+ "figure": {
+  "file": "Standard_deviation_diagram_micro.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Standard_deviation_diagram_micro.svg/960px-Standard_deviation_diagram_micro.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg",
+  "description": "Standard deviation",
+  "author": "Ainali",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Review of Probability Distributions for Modeling Count Data",
+   "url": "https://arxiv.org/abs/2001.04343",
+   "summary": "Count data take on non-negative integer values and are challenging to properly analyze using standard linear-Gaussian methods such as linear regression and principal components analysis. Generalized linear models enable direct modeling of counts in a regression context using distributions such as the Poisson and negative binomial. When counts contain only relative information, multinomial or Dirichlet-multinomial models can be more appropriate. We review some of the fundamental connections between multinomial and count models from probability theory, providing detailed proofs. These relationships are useful for methods development in applications such as topic modeling of text data and…",
+   "published": "2020-01-10",
+   "authors": [
+    "F. William Townes"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Sampling Constrained Continuous Probability Distributions: A Review",
+   "url": "https://arxiv.org/abs/2209.12403",
+   "summary": "The problem of sampling constrained continuous distributions has frequently appeared in many machine/statistical learning models. Many Monte Carlo Markov Chain (MCMC) sampling methods have been adapted to handle different types of constraints on the random variables. Among these methods, Hamilton Monte Carlo (HMC) and the related approaches have shown significant advantages in terms of computational efficiency compared to other counterparts. In this article, we first review HMC and some extended sampling methods, and then we concretely explain three constrained HMC-based sampling methods, reflection, reformulation, and spherical HMC. For illustration, we apply these methods to solve three…",
+   "published": "2022-09-26",
+   "authors": [
+    "Shiwei Lan",
+    "Lulu Kang"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The VIMOS Public Extragalactic Redshift Survey (VIPERS): On the correct recovery of the count-in-cell probability distribution function",
+   "url": "https://arxiv.org/abs/1505.00442",
+   "summary": "We compare three methods to measure the count-in-cell probability density function of galaxies in a spectroscopic redshift survey. From this comparison we found that when the sampling is low (the average number of object per cell is around unity) it is necessary to use a parametric method to model the galaxy distribution. We used a set of mock catalogues of VIPERS, in order to verify if we were able to reconstruct the cell-count probability distribution once the observational strategy is applied. We find that in the simulated catalogues, the probability distribution of galaxies is better represented by a Gamma expansion than a Skewed Log-Normal. Finally, we correct the cell-count…",
+   "published": "2015-05-03",
+   "authors": [
+    "J. Bel",
+    "E. Branchini",
+    "C. Di Porto",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Probability distribution",
+   "url": "https://en.wikipedia.org/wiki/Probability_distribution"
+  },
+  {
+   "title": "Wikimedia Commons: Standard_deviation_diagram_micro.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg"
+  },
+  {
+   "title": "Review of Probability Distributions for Modeling Count Data",
+   "url": "https://arxiv.org/abs/2001.04343"
+  },
+  {
+   "title": "Sampling Constrained Continuous Probability Distributions: A Review",
+   "url": "https://arxiv.org/abs/2209.12403"
+  },
+  {
+   "title": "The VIMOS Public Extragalactic Redshift Survey (VIPERS): On the correct recovery of the count-in-cell probability distribution function",
+   "url": "https://arxiv.org/abs/1505.00442"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Probability distribution\" (revision 1389480834), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Probability_distribution",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

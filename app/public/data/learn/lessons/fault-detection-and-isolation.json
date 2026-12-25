@@ -1,0 +1,91 @@
+{
+ "id": "fault-detection-and-isolation",
+ "title": "Fault detection and isolation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T10:00:17+00:00",
+ "tldr": "Fault detection, isolation, and recovery (FDIR) is a subfield of control engineering which concerns itself with monitoring a system, identifying when a fault has occurred, and pinpointing the type of fault and its location. Two approaches can be distinguished: A direct pattern recognition of sensor readings that indicate a fault and an analysis of the discrepancy between the sensor readings and expected values, derived from some model.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In the latter case, it is typical that a fault is said to be detected if the discrepancy or *residual* goes above a certain threshold. It is then the task of fault isolation to categorize the type of fault and its location in the machinery. Fault detection and isolation (FDI) techniques can be broadly classified into two categories. These include model-based FDI and signal processing based FDI.\n\n### Model-based FDI\n\nIn model-based FDI techniques some model of the system is used to decide about the occurrence of fault. The system model may be mathematical or knowledge based. Some of the model-based FDI techniques include observer-based approach, parity-space approach, and parameter identification based methods. There is another trend of model-based FDI schemes, which is called set-membership methods. These methods guarantee the detection of fault under certain conditions. The main difference is that instead of finding the most likely model, these techniques omit the models, which are not compatible with data.\n\nThe example shown in the figure on the right illustrates a model-based FDI technique for an aircraft elevator reactive controller through the use of a truth table and a state chart.\n\n### Signal processing based FDI\n\nIn signal processing based FDI, some mathematical or statistical operations are performed on the measurements, or some neural network is trained using measurements to extract the information about the fault.\n\nA good example of signal processing based FDI is time domain reflectometry where a signal is sent down a cable or electrical line and the reflected signal is compared mathematically to original signal to identify faults. Spread Spectrum Time Domain Reflectometry, for instance, involves sending down a spread spectrum signal down a wire line to detect wire faults. Several clustering methods have also been proposed to identify the novel fault and segment a given signal into normal and faulty segments.\n\n### Machine fault diagnosis\n\nMachine fault diagnosis is a field of mechanical engineering concerned with finding faults arising in machines. A particularly well developed part of it applies specifically to rotating machinery, one of the most common types encountered. To identify the most probable faults leading to failure, many methods are used for data collection, including vibration monitoring, thermal imaging, oil particle analysis, etc. Then these data are processed utilizing methods like spectral analysis, wavelet analysis, wavelet transform, short term Fourier transform, Gabor Expansion, Wigner-Ville distribution (WVD), cepstrum, bispectrum, correlation method, high resolution spectral analysis, waveform analysis (in the time domain, because spectral analysis usually concerns only frequency distribution and not phase information) and others.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Signal",
+  "Convolutional neural network",
+  "Fast Fourier transform",
+  "Short-time Fourier transform"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Fault detection and isolation?",
+   "back": "Fault detection, isolation, and recovery (FDIR) is a subfield of control engineering which concerns itself with monitoring a system, identifying when a fault has occurred, and pinpointing the type of fault and its location. Two approaches can be distinguished: A direct pattern recognition of sensor readings that indicate a fault and an analysis of the discrepancy between the sensor readings and expected values, derived from some model."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Fault Detection and Isolation Tools (FDITOOLS) User's Guide",
+   "url": "https://arxiv.org/abs/1703.08480",
+   "summary": "The Fault Detection and Isolation Tools (FDITOOLS) is a collection of MATLAB functions for the analysis and solution of fault detection and model detection problems. The implemented functions are based on the computational procedures described in the Chapters 5, 6 and 7 of the book: \"A. Varga, Solving Fault Diagnosis Problems - Linear Synthesis Techniques, Springer, 2017\". This document is the User's Guide for the version V1.0 of FDITOOLS. First, we present the mathematical background for solving several basic exact and approximate synthesis problems of fault detection filters and model detection filters. Then, we give in-depth information on the command syntax of the main analysis and…",
+   "published": "2017-03-24",
+   "authors": [
+    "Andreas Varga"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Fault detection and isolation for linear structured systems",
+   "url": "https://arxiv.org/abs/2003.01502",
+   "summary": "This paper deals with the fault detection and isolation (FDI) problem for linear structured systems in which the system matrices are given by zero/nonzero/arbitrary pattern matrices. In this paper, we follow a geometric approach to verify solvability of the FDI problem for such systems. To do so, we first develop a necessary and sufficient condition under which the FDI problem for a given particular linear time-invariant system is solvable. Next, we establish a necessary condition for solvability of the FDI problem for linear structured systems. In addition, we develop a sufficient algebraic condition for solvability of the FDI problem in terms of a rank test on an associated pattern…",
+   "published": "2020-03-03",
+   "authors": [
+    "Jiajia Jia",
+    "Harry L. Trentelman",
+    "M. Kanat Camlibel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Guaranteed Fault Detection and Isolation for Switched Affine Models",
+   "url": "https://arxiv.org/abs/1704.05947",
+   "summary": "This paper considers the problem of fault detection and isolation (FDI) for switched affine models. We first study the model invalidation problem and its application to guaranteed fault detection. Novel and intuitive optimization-based formulations are proposed for model invalidation and T-distinguishability problems, which we demonstrate to be computationally more efficient than an earlier formulation that required a complicated change of variables. Moreover, we introduce a distinguishability index as a measure of separation between the system and fault models, which offers a practical method for finding the smallest receding time horizon that is required for fault detection, and for…",
+   "published": "2017-04-19",
+   "authors": [
+    "Farshad Harirchi",
+    "Sze Zheng Yong",
+    "Necmiye Ozay"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Fault detection and isolation",
+   "url": "https://en.wikipedia.org/wiki/Fault_detection_and_isolation"
+  },
+  {
+   "title": "Fault Detection and Isolation Tools (FDITOOLS) User's Guide",
+   "url": "https://arxiv.org/abs/1703.08480"
+  },
+  {
+   "title": "Fault detection and isolation for linear structured systems",
+   "url": "https://arxiv.org/abs/2003.01502"
+  },
+  {
+   "title": "Guaranteed Fault Detection and Isolation for Switched Affine Models",
+   "url": "https://arxiv.org/abs/1704.05947"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Fault detection and isolation\" (revision 1363457520), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Fault_detection_and_isolation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

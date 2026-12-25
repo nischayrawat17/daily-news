@@ -1,0 +1,92 @@
+{
+ "id": "quantum-sort",
+ "title": "Quantum sort",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-25T09:59:07+00:00",
+ "tldr": "A quantum sort is any sorting algorithm that runs on a quantum computer. Any comparison-based quantum sorting algorithm would take at least <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> steps, which is already achievable by classical algorithms.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Thus, for this task, quantum computers are no better than classical ones, and should be disregarded when it comes to time complexity. However, in space-bounded sorts, quantum algorithms outperform their classical counterparts.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "BHT algorithm",
+  "Bernstein–Vazirani algorithm",
+  "Deutsch–Jozsa algorithm",
+  "Grover's algorithm",
+  "HHL algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum sort?",
+   "back": "A quantum sort is any sorting algorithm that runs on a quantum computer. Any comparison-based quantum sorting algorithm would take at least <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Ω</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> steps, which is already achievable by classical algorithms."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Information-theoretic lower bounds for quantum sorting",
+   "url": "https://arxiv.org/abs/1902.06473",
+   "summary": "We analyze the quantum query complexity of sorting under partial information. In this problem, we are given a partially ordered set $P$ and are asked to identify a linear extension of $P$ using pairwise comparisons. For the standard sorting problem, in which $P$ is empty, it is known that the quantum query complexity is not asymptotically smaller than the classical information-theoretic lower bound. We prove that this holds for a wide class of partially ordered sets, thereby improving on a result from Yao (STOC'04).",
+   "published": "2019-02-18",
+   "authors": [
+    "Jean Cardinal",
+    "Gwenaël Joret",
+    "Jérémie Roland"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum version of the k-NN classifier based on a quantum sorting algorithm",
+   "url": "https://arxiv.org/abs/2204.03761",
+   "summary": "In this work we introduce a quantum sorting algorithm with adaptable requirements of memory and circuit depth, and then use it to develop a new quantum version of the classical machine learning algorithm known as k-nearest neighbors (k-NN). Both the efficiency and performance of this new quantum version of the k-NN algorithm are compared to those of the classical k-NN and another quantum version proposed by Schuld et al. \\cite{Int13}. Results show that the efficiency of both quantum algorithms is similar to each other and superior to that of the classical algorithm. On the other hand, the performance of our proposed quantum k-NN algorithm is superior to the one proposed by Schuld et al. and…",
+   "published": "2022-04-07",
+   "authors": [
+    "L. F. Quezada",
+    "Guo-Hua Sun",
+    "Shi-Hai Dong"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Faster Coherent Quantum Algorithms for Phase, Energy, and Amplitude Estimation",
+   "url": "https://arxiv.org/abs/2103.09717",
+   "summary": "We consider performing phase estimation under the following conditions: we are given only one copy of the input state, the input state does not have to be an eigenstate of the unitary, and the state must not be measured. Most quantum estimation algorithms make assumptions that make them unsuitable for this 'coherent' setting, leaving only the textbook approach. We present novel algorithms for phase, energy, and amplitude estimation that are both conceptually and computationally simpler than the textbook method, featuring both a smaller query complexity and ancilla footprint. They do not require a quantum Fourier transform, and they do not require a quantum sorting network to compute the…",
+   "published": "2021-03-17",
+   "authors": [
+    "Patrick Rall"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum sort",
+   "url": "https://en.wikipedia.org/wiki/Quantum_sort"
+  },
+  {
+   "title": "Information-theoretic lower bounds for quantum sorting",
+   "url": "https://arxiv.org/abs/1902.06473"
+  },
+  {
+   "title": "Quantum version of the k-NN classifier based on a quantum sorting algorithm",
+   "url": "https://arxiv.org/abs/2204.03761"
+  },
+  {
+   "title": "Faster Coherent Quantum Algorithms for Phase, Energy, and Amplitude Estimation",
+   "url": "https://arxiv.org/abs/2103.09717"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum sort\" (revision 1277644888), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_sort",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
