@@ -1,0 +1,42 @@
+{
+ "id": "h-square",
+ "title": "H square",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T09:32:00+00:00",
+ "tldr": "In mathematics and control theory, ***H***2, or *H-square* is a Hardy space with square norm. It is a subspace of *L*2 space, and is thus a Hilbert space.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In particular, it is a reproducing kernel Hilbert space.\n\n### On the unit circle\n\nIn general, elements of *L*2 on the unit circle are given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><msub><mi>a</mi><mrow><mi>n</mi></mrow></msub><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>n</mi><mi>φ</mi></mrow></mrow></msup></mstyle></mrow></math>\n\nwhereas elements of *H*2 are given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><msub><mi>a</mi><mrow><mi>n</mi></mrow></msub><msup><mi>e</mi><mrow><mrow><mi>i</mi><mi>n</mi><mi>φ</mi></mrow></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe projection from *L*2 to *H*2 (by setting *an* = 0 when *n* &lt; 0) is orthogonal.\n\n### On the half-plane\n\nThe Laplace transform <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℒ</mi></mrow></mstyle></mrow></math> given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mrow><mi>ℒ</mi></mrow><mi>f</mi><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msubsup><mo stretchy=\"false\">∫</mo><mrow><mn>0</mn></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msubsup><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>s</mi><mi>t</mi></mrow></mrow></msup><mi>f</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi>d</mi><mi>t</mi></mstyle></mrow></math>\n\ncan be understood as a linear operator\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℒ</mi></mrow><mo stretchy=\"false\">:</mo><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">→</mo><msup><mi>H</mi><mrow><mn>2</mn></mrow></msup><mrow><mo>(</mo><msup><mrow><mi>ℂ</mi></mrow><mrow><mo stretchy=\"false\">+</mo></mrow></msup><mo>)</mo></mrow></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the set of square-integrable functions on the positive real number line, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℂ</mi></mrow><mrow><mo stretchy=\"false\">+</mo></mrow></msup></mstyle></mrow></math> is the right half of the complex plane. It is more; it is an isomorphism, in that it is invertible, and it isometric, in that it satisfies\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mrow><mi>ℒ</mi></mrow><mi>f</mi><msub><mo stretchy=\"false\">‖</mo><mrow><msup><mi>H</mi><mrow><mn>2</mn></mrow></msup></mrow></msub><mo stretchy=\"false\">=</mo><mrow><msqrt><mrow><mn>2</mn><mi>π</mi></mrow></msqrt></mrow><mo stretchy=\"false\">‖</mo><mi>f</mi><msub><mo stretchy=\"false\">‖</mo><mrow><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe Laplace transform is \"half\" of a Fourier transform; from the decomposition\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mrow><mi>ℝ</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⊕</mo><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mn>0</mn><mo>,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\none then obtains an orthogonal decomposition of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mrow><mi>ℝ</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> into two Hardy spaces\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>L</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">(</mo><mrow><mi>ℝ</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mi>H</mi><mrow><mn>2</mn></mrow></msup><mrow><mo>(</mo><msup><mrow><mi>ℂ</mi></mrow><mrow><mo stretchy=\"false\">−</mo></mrow></msup><mo>)</mo></mrow><mo stretchy=\"false\">⊕</mo><msup><mi>H</mi><mrow><mn>2</mn></mrow></msup><mrow><mo>(</mo><msup><mrow><mi>ℂ</mi></mrow><mrow><mo stretchy=\"false\">+</mo></mrow></msup><mo>)</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThis is essentially the Paley-Wiener theorem.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Mathematics",
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is H square?",
+   "back": "In mathematics and control theory, ***H***2, or *H-square* is a Hardy space with square norm. It is a subspace of *L*2 space, and is thus a Hilbert space."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: H square",
+   "url": "https://en.wikipedia.org/wiki/H_square"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"H square\" (revision 1374919440), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/H_square",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

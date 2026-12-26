@@ -1,0 +1,76 @@
+{
+ "id": "h-infinity-loop-shaping",
+ "title": "H-infinity loop-shaping",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T09:32:14+00:00",
+ "tldr": "H-infinity loop-shaping is a design methodology in modern control theory. It combines the traditional intuition of classical control methods, such as Bode's sensitivity integral, with H-infinity optimization techniques to achieve controllers whose stability and performance properties hold despite bounded differences between the nominal plant assumed in design and the true plant encountered in practice.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Essentially, the control system designer describes the desired responsiveness and noise-suppression properties by weighting the plant transfer function in the frequency domain; the resulting 'loop-shape' is then 'robustified' through optimization. Robustification usually has little effect at high and low frequencies, but the response around unity-gain crossover is adjusted to maximise the system's stability margins. H-infinity loop-shaping can be applied to multiple-input multiple-output (MIMO) systems. H-infinity loop-shaping can be carried out using commercially available software. H-infinity loop-shaping has been successfully deployed in industry. In 1995, R. Hyde, K. Glover and G. T.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Perceptual control theory",
+  "Frequency response"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is H-infinity loop-shaping?",
+   "back": "H-infinity loop-shaping is a design methodology in modern control theory. It combines the traditional intuition of classical control methods, such as Bode's sensitivity integral, with H-infinity optimization techniques to achieve controllers whose stability and performance properties hold despite bounded differences between the nominal plant assumed in design and the true plant encountered in practice."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "On the Mixed H2/H-infinity Loop Shaping Trade-offs in Fractional Order Control of the AVR System",
+   "url": "https://arxiv.org/abs/1311.4224",
+   "summary": "This paper looks at frequency domain design of a fractional order (FO) PID controller for an Automatic Voltage Regulator (AVR) system. Various performance criteria of the AVR system are formulated as system norms and is then coupled with an evolutionary multi-objective optimization (MOO) algorithm to yield Pareto optimal design trade-offs. The conflicting performance measures consist of the mixed H2/H-infinity designs for objectives like set-point tracking, load disturbance and noise rejection, controller effort and as such are an exhaustive study of various conflicting design objectives. A fuzzy logic based mechanism is used to identify the best compromise solution on the Pareto fronts.…",
+   "published": "2013-11-17",
+   "authors": [
+    "Saptarshi Das",
+    "Indranil Pan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Comparison of Fractional-Order and Integer-Order H-infinty Control of a Non-Collocated Two-Mass Oscillator",
+   "url": "https://arxiv.org/abs/2205.11957",
+   "summary": "We consider the robust control of a two-mass oscillator with a dominant input delay. Our aim is to compare a fractional-order tuning approach including the partial compensation of non-minimum phase zeros with a classical H-infinity loop-shaping design, since both these designs lead to a relatively high controller order. First of all a detailed physical model is derived and validated using measurement data. Based on the linearized model both controllers are designed to be comparable, i.e. they show a similar crossover frequency in the open loop and the final controller order is reduced to the same range for both designs. The major differences between both are the different methods how the…",
+   "published": "2022-05-24",
+   "authors": [
+    "Benjamin Voß",
+    "Michael Ruderman",
+    "Christoph Weise",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: H-infinity loop-shaping",
+   "url": "https://en.wikipedia.org/wiki/H-infinity_loop-shaping"
+  },
+  {
+   "title": "On the Mixed H2/H-infinity Loop Shaping Trade-offs in Fractional Order Control of the AVR System",
+   "url": "https://arxiv.org/abs/1311.4224"
+  },
+  {
+   "title": "Comparison of Fractional-Order and Integer-Order H-infinty Control of a Non-Collocated Two-Mass Oscillator",
+   "url": "https://arxiv.org/abs/2205.11957"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"H-infinity loop-shaping\" (revision 1359596849), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/H-infinity_loop-shaping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

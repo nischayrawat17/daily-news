@@ -1,0 +1,108 @@
+{
+ "id": "swap-test",
+ "title": "Swap test",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T09:31:08+00:00",
+ "tldr": "The swap test is a procedure in quantum computation that is used to check how much two quantum states differ, appearing first in the work of Barenco et al. and later rediscovered by Harry Buhrman, Richard Cleve, John Watrous, and Ronald de Wolf. It appears commonly in quantum machine learning, and is a circuit used for proofs-of-concept in implementations of quantum computers.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Formally, the swap test takes two input states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and outputs a Bernoulli random variable that is 1 with probability <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">−</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><msup><mrow><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo></mrow><mrow><mn>2</mn></mrow></msup></mstyle></mstyle></mrow></math> (where the expressions here use bra–ket notation). This allows one to, for example, estimate the squared inner product between the two states, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo></mrow><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>, to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ε</mi></mstyle></mrow></math> additive error by taking the average over <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mi>ε</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo></mstyle></mstyle></mrow></math> runs of the swap test. This requires <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msup><mi>ε</mi><mrow><mn>2</mn></mrow></msup></mrow></mfrac></mrow><mo stretchy=\"false\">)</mo></mstyle></mstyle></mrow></math> copies of the input states. The squared inner product roughly measures \"overlap\" between the two states, and can be used in linear-algebraic applications, including clustering quantum states.\n\n### Explanation of the circuit\n\nConsider two states: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. The state of the system at the beginning of the protocol is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo>,</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. After the Hadamard gate, the state of the system is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo>,</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo>,</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The controlled SWAP gate transforms the state into <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mn>2</mn></msqrt></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo>,</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo>,</mo><mi>ψ</mi><mo>,</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The second Hadamard gate results in <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo>,</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo>,</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo>,</mo><mi>ψ</mi><mo>,</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo>,</mo><mi>ψ</mi><mo>,</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo>,</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo>,</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo>,</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nThe measurement gate on the first qubit ensures that it's 0 with a probability of\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mrow><mtext>First qubit</mtext></mrow><mo stretchy=\"false\">=</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo maxsize=\"1.624em\" minsize=\"1.624em\">(</mo><mo stretchy=\"false\">⟨</mo><mi>ϕ</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>ϕ</mi><mo stretchy=\"false\">|</mo><mo maxsize=\"1.624em\" minsize=\"1.624em\">)</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo maxsize=\"1.624em\" minsize=\"1.624em\">(</mo><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mi>ψ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo maxsize=\"1.624em\" minsize=\"1.624em\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">+</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><msup><mrow><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo></mrow><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>\n\nwhen measured. If <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ψ</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> are orthogonal <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msup><mrow><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mn>0</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, then the probability that 0 is measured is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mstyle></mrow></math>. If the states are equal <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msup><mrow><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">⟨</mo><mi>ψ</mi><mo stretchy=\"false\">|</mo><mi>ϕ</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo></mrow><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, then the probability that 0 is measured is 1.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adiabatic quantum computation",
+  "Hamiltonian quantum computation",
+  "Quantum machine learning",
+  "Bra–ket notation",
+  "KLM protocol"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Swap test?",
+   "back": "The swap test is a procedure in quantum computation that is used to check how much two quantum states differ, appearing first in the work of Barenco et al. and later rediscovered by Harry Buhrman, Richard Cleve, John Watrous, and Ronald de Wolf. It appears commonly in quantum machine learning, and is a circuit used for proofs-of-concept in implementations of quantum computers."
+  }
+ ],
+ "figure": {
+  "file": "Quantum-swap-test-circuit-correct.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Quantum-swap-test-circuit-correct.png/960px-Quantum-swap-test-circuit-correct.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Quantum-swap-test-circuit-correct.png",
+  "description": "Correct circuit for quantum swap test.",
+  "author": "Vtomole",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Multi-state Swap Test Algorithm",
+   "url": "https://arxiv.org/abs/2205.07171",
+   "summary": "Estimating the overlap between two states is an important task with several applications in quantum information. However, the typical swap test circuit can only measure a sole pair of quantum states at a time. In this study we designed a recursive quantum circuit to measure overlaps of multiple quantum states $|φ_1...φ_n\\rangle$ concurrently with $O(n\\log n)$ controlled-swap (CSWAP) gates and $O(\\log n)$ ancillary qubits. This circuit enables us to get all pairwise overlaps among input quantum states $|\\langleφ_i|φ_j\\rangle|^2$. Compared with existing schemes for measuring the overlap of multiple quantum states, our scheme provides higher precision and less consumption of ancillary qubits.…",
+   "published": "2022-05-15",
+   "authors": [
+    "Wen Liu",
+    "Han-Wen Yin",
+    "Zhi-Rao Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Multi-Class SWAP-Test Classifier",
+   "url": "https://arxiv.org/abs/2302.02994",
+   "summary": "Multi-class classification problems are fundamental in many varied domains in research and industry. To solve multi-class classification problems, heuristic strategies such as One-vs-One or One-vs-All can be employed. However, these strategies require the number of binary classification models developed to grow with the number of classes. Recent work in quantum machine learning has seen the development of multi-class quantum classifiers that circumvent this growth by learning a mapping between the data and a set of label states. This work presents the first multi-class SWAP-Test classifier inspired by its binary predecessor and the use of label states in recent work. With this classifier,…",
+   "published": "2023-02-06",
+   "authors": [
+    "S M Pillay",
+    "I Sinayskiy",
+    "E Jembere",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Ancilla-free continuous-variable SWAP test",
+   "url": "https://arxiv.org/abs/2202.09923",
+   "summary": "We propose a continuous-variable (CV) SWAP test that requires no ancilla register, thereby generalizing the ancilla-free SWAP test for qubits. In this ancilla-free CV SWAP test, the computational basis measurement is replaced by photon number-resolving measurement, and we calculate an upper bound on the error of the overlap estimate obtained from a finite Fock cutoff in the detector. As an example, we show that estimation of the overlap of pure, centered, single-mode Gaussian states of energy $E$ and squeezed in opposite quadratures can be obtained to error $ε$ using photon statistics below a Fock basis cutoff $O(E\\ln ε^{-1})$. This cutoff is greatly reduced to $E + O(\\sqrt{E}\\ln ε^{-1})$…",
+   "published": "2022-02-20",
+   "authors": [
+    "T. J. Volkoff",
+    "Yiğit Subaşı"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Swap test",
+   "url": "https://en.wikipedia.org/wiki/Swap_test"
+  },
+  {
+   "title": "Wikimedia Commons: Quantum-swap-test-circuit-correct.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Quantum-swap-test-circuit-correct.png"
+  },
+  {
+   "title": "Multi-state Swap Test Algorithm",
+   "url": "https://arxiv.org/abs/2205.07171"
+  },
+  {
+   "title": "A Multi-Class SWAP-Test Classifier",
+   "url": "https://arxiv.org/abs/2302.02994"
+  },
+  {
+   "title": "Ancilla-free continuous-variable SWAP test",
+   "url": "https://arxiv.org/abs/2202.09923"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Swap test\" (revision 1373018416), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Swap_test",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

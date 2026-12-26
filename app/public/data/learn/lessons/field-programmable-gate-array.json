@@ -1,0 +1,107 @@
+{
+ "id": "field-programmable-gate-array",
+ "title": "Field-programmable gate array",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T09:31:16+00:00",
+ "tldr": "A field-programmable gate array (FPGA) is a type of configurable integrated circuit that can be repeatedly programmed after manufacturing. FPGAs are a subset of logic devices referred to as programmable logic devices (PLDs).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "They consist of a grid-connected array of programmable logic blocks that can be configured \"in the field\" to interconnect with other logic blocks to perform various digital functions. FPGAs are often used in limited (low) quantity production of custom-made products, and in research and development, where the higher cost of individual FPGAs is not as important and where creating and manufacturing a custom circuit would not be feasible. Other applications for FPGAs include the telecommunications, automotive, aerospace, and industrial sectors, which benefit from their flexibility, high signal processing speed, and parallel processing abilities. An FPGA configuration is generally written using a hardware description language (HDL), e.g., VHDL, similar to the ones used for application-specific integrated circuits (ASICs). Circuit diagrams were formerly used to write the configuration.\n\n### Design\n\nContemporary FPGAs have ample logic gates and RAM blocks to implement complex digital computations. FPGAs can be used to implement any logical function that an ASIC can perform. The ability to update the functionality after shipping, partial re-configuration of a portion of the design and the low non-recurring engineering costs relative to an ASIC design (notwithstanding the generally higher unit cost), offer advantages for many applications.\n\nAs FPGA designs employ very fast I/O rates and bidirectional data buses, it becomes a challenge to verify correct timing of valid data within setup time and hold time. Floor planning helps resource allocation within FPGAs to meet these timing constraints.\n\nSome FPGAs have analog features in addition to digital functions.\n\n### Programming\n\nTo define the behavior of the FPGA, the user provides a design in a hardware description language (HDL) or as a schematic design. The HDL form is more suited to work with large structures because it's possible to specify high-level functional behavior rather than drawing every piece by hand. However, schematic entry can allow for easier visualization of a design and its component modules.\n\nUsing an electronic design automation tool, a technology-mapped netlist is generated. The netlist can then be fit to the actual FPGA architecture using a process called *place and route*, usually performed by the FPGA company's proprietary place-and-route software. The user will validate the results using timing analysis, simulation, and other verification and validation techniques.\n\n### Manufacturers\n\nIn 2016, long-time industry rivals Xilinx (now part of AMD) and Altera were the FPGA market leaders. At that time, they controlled nearly 90 percent of the market.\n\nBoth Xilinx and Altera provide proprietary electronic design automation software for Windows and Linux (ISE/Vivado and Quartus) which enables engineers to design, analyze, simulate, and synthesize (compile) their designs.\n\nIn March 2010, Tabula announced their FPGA technology that uses time-multiplexed logic and interconnect that claims potential cost savings for high-density applications. On March 24, 2015, Tabula officially shut down.\n\nOn June 1, 2015, Intel announced it would acquire Altera for approximately US$16.7 billion and completed the acquisition on December 30, 2015.",
+ "history": "The FPGA industry sprouted from programmable read-only memory (PROM) and programmable logic devices (PLDs). PROMs and PLDs both had the option of being programmed in batches in a factory or in the field (field-programmable).\n\nAltera was founded in 1983 and delivered the industry's first reprogrammable logic device in 1984 – the EP300 – which featured a quartz window in the package that allowed users to shine an ultraviolet lamp on the die to erase the EPROM cells that held the device configuration.\n\nXilinx (acquired by AMD) produced the first commercially viable field-programmable gate array in 1985 – the XC2064. The XC2064 had programmable gates and programmable interconnects between gates, the beginnings of a new technology and market. The XC2064 had 64 configurable logic blocks (CLBs), with two three-input lookup tables (LUTs).",
+ "researcher_talk": null,
+ "real_world": "An FPGA can be used to solve any problem that is computable. FPGAs can be used to implement a soft microprocessor, such as the Xilinx MicroBlaze or Altera Nios II. But their advantage lies in that they are significantly faster for some applications because of their parallel nature and optimality in terms of the number of gates used for certain processes.\n\nFPGAs were originally introduced as competitors to complex programmable logic devices (CPLDs) to implement glue logic for printed circuit boards. As their size, capabilities, and speed increased, FPGAs took over additional functions to the point where some are now marketed as full systems on chips (SoCs). Particularly with the introduction of dedicated multipliers into FPGA architectures in the late 1990s, applications that had traditionally been the sole reserve of digital signal processors (DSPs) began to use FPGAs instead.",
+ "connections": [
+  "Integrated circuit",
+  "Signal processing",
+  "Cloud computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Field-programmable gate array?",
+   "back": "A field-programmable gate array (FPGA) is a type of configurable integrated circuit that can be repeatedly programmed after manufacturing. FPGAs are a subset of logic devices referred to as programmable logic devices (PLDs)."
+  }
+ ],
+ "figure": {
+  "file": "Altera_StratixIVGX_FPGA.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Altera_StratixIVGX_FPGA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Altera_StratixIVGX_FPGA.jpg",
+  "description": "Altera Stratix IV EP4SGX230 FPGA on a PCB",
+  "author": "Altera Corporation",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Field-Programmable Gate Array Architecture for Deep Learning: Survey & Future Directions",
+   "url": "https://arxiv.org/abs/2404.10076",
+   "summary": "Deep learning (DL) is becoming the cornerstone of numerous applications both in datacenters and at the edge. Specialized hardware is often necessary to meet the performance requirements of state-of-the-art DL models, but the rapid pace of change in DL models and the wide variety of systems integrating DL make it impossible to create custom computer chips for all but the largest markets. Field-programmable gate arrays (FPGAs) present a unique blend of reprogrammability and direct hardware execution that make them suitable for accelerating DL inference. They offer the ability to customize processing pipelines and memory hierarchies to achieve lower latency and higher energy efficiency…",
+   "published": "2024-04-15",
+   "authors": [
+    "Andrew Boutros",
+    "Aman Arora",
+    "Vaughn Betz"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Systematic Unsupervised Recycled Field-Programmable Gate Array Detection",
+   "url": "https://arxiv.org/abs/2204.02159",
+   "summary": "With the expansion of the semiconductor supply chain, the use of recycled field-programmable gate arrays (FPGAs) has become a serious concern. Several methods for detecting recycled FPGAs by analyzing the ring oscillator (RO) frequencies have been proposed; however, most assume the known fresh FPGAs (KFFs) as the training data in machine-learning-based classification. In this study, we propose a novel recycled FPGA detection method based on an unsupervised anomaly detection scheme when there are few or no KFFs available. As the RO frequencies in the neighboring logic blocks on an FPGA are similar because of systematic process variation, our method compares the RO frequencies and does not…",
+   "published": "2022-04-05",
+   "authors": [
+    "Yuya Isaka",
+    "Michihiro Shintani",
+    "Foisal Ahmed",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Computational ghost imaging using a field-programmable gate array",
+   "url": "https://arxiv.org/abs/1810.05670",
+   "summary": "Computational ghost imaging is a promising technique for single-pixel imaging because it is robust to disturbance and can be operated over broad wavelength bands, unlike common cameras. However, one disadvantage of this method is that it has a long calculation time for image reconstruction. In this paper, we have designed a dedicated calculation circuit that accelerated the process of computational ghost imaging. We implemented this circuit by using a field-programmable gate array, which reduced the calculation time for the circuit compared to a CPU. The dedicated circuit reconstructs images at a frame rate of 300 Hz.",
+   "published": "2018-10-10",
+   "authors": [
+    "Ikuo Hoshi",
+    "Tomoyoshi Shimobaba",
+    "Takashi Kakue",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Field-programmable gate array",
+   "url": "https://en.wikipedia.org/wiki/Field-programmable_gate_array"
+  },
+  {
+   "title": "Wikimedia Commons: Altera_StratixIVGX_FPGA.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Altera_StratixIVGX_FPGA.jpg"
+  },
+  {
+   "title": "Field-Programmable Gate Array Architecture for Deep Learning: Survey & Future Directions",
+   "url": "https://arxiv.org/abs/2404.10076"
+  },
+  {
+   "title": "Systematic Unsupervised Recycled Field-Programmable Gate Array Detection",
+   "url": "https://arxiv.org/abs/2204.02159"
+  },
+  {
+   "title": "Computational ghost imaging using a field-programmable gate array",
+   "url": "https://arxiv.org/abs/1810.05670"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Field-programmable gate array\" (revision 1392106466), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Field-programmable_gate_array",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "full-state-feedback",
+ "title": "Full state feedback",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T09:30:15+00:00",
+ "tldr": "Full state feedback (FSF), or pole placement, is a method employed in feedback control system theory to place the closed-loop poles of a plant in predetermined locations in the s-plane. Placing poles is desirable because the location of the poles corresponds directly to the eigenvalues of the system, which control the characteristics of the response of the system.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The system must be considered controllable in order to implement this method.\n\n### Principle\n\nIf the closed-loop dynamics can be represented by the state space equation (see State space (controls))\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mrow><mi>𝐀</mi></mrow><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">+</mo><mrow><mi>𝐁</mi></mrow><mrow><munder><mi>u</mi><mo>_</mo></munder></mrow><mo>,</mo></mstyle></mrow></math>\n\nwith output equation\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><munder><mi>y</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝐂</mi></mrow><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">+</mo><mrow><mi>𝐃</mi></mrow><mrow><munder><mi>u</mi><mo>_</mo></munder></mrow><mo>,</mo></mstyle></mrow></math>\n\nthen the poles of the system transfer function are the roots of the characteristic equation given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>|</mo><mi>s</mi><mtext mathvariant=\"bold\">𝐈</mtext><mo stretchy=\"false\">−</mo><mtext mathvariant=\"bold\">𝐀</mtext><mo>|</mo></mrow><mo stretchy=\"false\">=</mo><mn>0.</mn></mstyle></mrow></math>\n\nFull state feedback is utilized by commanding the input vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><munder><mi>u</mi><mo>_</mo></munder></mrow></mstyle></mrow></math>. Consider an input proportional (in the matrix sense) to the state vector,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><munder><mi>u</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mrow><mi>𝐊</mi></mrow><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow></mstyle></mrow></math>.\n\nSubstituting into the state space equations above, we have\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐁</mi></mrow><mrow><mi>𝐊</mi></mrow><mo stretchy=\"false\">)</mo><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><munder><mi>y</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mrow><mi>𝐂</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐃</mi></mrow><mrow><mi>𝐊</mi></mrow><mo stretchy=\"false\">)</mo><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe poles of the FSF system are given by the characteristic equation of the matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐁</mi></mrow><mrow><mi>𝐊</mi></mrow></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>det</mo><mo>⁡</mo><mrow><mo>[</mo><mi>s</mi><mtext mathvariant=\"bold\">𝐈</mtext><mo stretchy=\"false\">−</mo><mrow><mo>(</mo><mtext mathvariant=\"bold\">𝐀</mtext><mo stretchy=\"false\">−</mo><mtext mathvariant=\"bold\">𝐁</mtext><mtext mathvariant=\"bold\">𝐊</mtext><mo>)</mo></mrow><mo>]</mo></mrow><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Consider a system given by the following state space equations:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mo stretchy=\"false\">−</mo><mn>2</mn></mtd><mtd><mo stretchy=\"false\">−</mo><mn>3</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">+</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>1</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mrow><munder><mi>u</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe uncontrolled system has open-loop poles at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mn>2</mn></mstyle></mrow></math>. These poles are the eigenvalues of the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow></mstyle></mrow></math> matrix and they are the roots of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>|</mo><mi>s</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><mo>|</mo></mrow></mstyle></mrow></math>. Suppose, for considerations of the response, we wish the controlled system eigenvalues to be located at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mn>5</mn></mstyle></mrow></math>, which are not the poles we currently have. The desired characteristic equation is then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mn>6</mn><mi>s</mi><mo stretchy=\"false\">+</mo><mn>5</mn><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">+</mo><mn>5</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nFollowing the procedure given above, the FSF controlled system characteristic equation is\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>|</mo><mi>s</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mo>(</mo><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐁</mi></mrow><mrow><mi>𝐊</mi></mrow><mo>)</mo></mrow><mo>|</mo></mrow><mo stretchy=\"false\">=</mo><mo>det</mo><mo>⁡</mo><mrow><mo>[</mo><mtable><mtr><mtd><mi>s</mi></mtd><mtd><mo stretchy=\"false\">−</mo><mn>1</mn></mtd></mtr><mtr><mtd><mn>2</mn><mo stretchy=\"false\">+</mo><msub><mi>k</mi><mrow><mn>1</mn></mrow></msub></mtd><mtd><mi>s</mi><mo stretchy=\"false\">+</mo><mn>3</mn><mo stretchy=\"false\">+</mo><msub><mi>k</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">=</mo><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">(</mo><mn>3</mn><mo stretchy=\"false\">+</mo><msub><mi>k</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mi>s</mi><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo stretchy=\"false\">+</mo><msub><mi>k</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐊</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>k</mi><mrow><mn>1</mn></mrow></msub></mtd><mtd><msub><mi>k</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nUpon setting this characteristic equation equal to the desired characteristic equation, we find\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐊</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>3</mn></mtd><mtd><mn>3</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math>.\n\nTherefore, setting <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><munder><mi>u</mi><mo>_</mo></munder></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mrow><mi>𝐊</mi></mrow><mrow><munder><mi>x</mi><mo>_</mo></munder></mrow></mstyle></mrow></math> forces the closed-loop poles to the desired locations, affecting the response as desired.\n\nThis only works for Single-Input systems.",
+ "connections": [
+  "Feedback",
+  "Step response",
+  "Linear–quadratic regulator"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Full state feedback?",
+   "back": "Full state feedback (FSF), or pole placement, is a method employed in feedback control system theory to place the closed-loop poles of a plant in predetermined locations in the s-plane. Placing poles is desirable because the location of the poles corresponds directly to the eigenvalues of the system, which control the characteristics of the response of the system."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Power Control of Grid-Forming Converters Based on Full-State Feedback",
+   "url": "https://arxiv.org/abs/2205.03465",
+   "summary": "The active and reactive power controllers of grid-forming converters are traditionally designed separately, which relies on the assumption of loop decoupling. This paper proposes a full-state feedback control for the power loops of grid-forming converters. First, the power loops are modeled considering their natural coupling, which, therefore, can apply to all kinds of line impedance, i.e., resistive, inductive, or complex. Then a full-state feedback control design is used. By this way, the eigenvalues of the system can be arbitrarily placed to any positions in the timescale of power loops. Therefore, the parameters can be directly chosen by the predefined specifications. A step-by-step…",
+   "published": "2022-05-06",
+   "authors": [
+    "Meng Chen",
+    "Dao Zhou",
+    "Frede Blaabjerg"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "On Power Control of Grid-Forming Converters: Modeling, Controllability, and Full-State Feedback Design",
+   "url": "https://arxiv.org/abs/2209.08317",
+   "summary": "The popular single-input single-output control structures and classic design methods (e.g., root locus analysis) for the power control of grid-forming converters have limitations in applying to different line characteristics and providing favorable performance. This paper studies the grid-forming converter power loops from the perspective of multi-input multi-output systems. First, the error dynamics associated with power control loops (error-based state-space model) are derived while taking into account the natural dynamical coupling terms of the power converter models. Thereafter, the controllability Gramian of the grid-forming converter power loops is studied. Last, a full-state feedback…",
+   "published": "2022-09-17",
+   "authors": [
+    "Meng Chen",
+    "Dao Zhou",
+    "Ali Tayyebi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantifying Maximum Actuator Degradation for a Given $H_2/H_{\\infty}$ Performance with Full-State Feedback Control",
+   "url": "https://arxiv.org/abs/2403.01333",
+   "summary": "In this paper, we address the issue of quantifying maximum actuator degradation in linear time-invariant dynamical systems. We present a new unified framework for computing the state-feedback controller gain that meets a user-defined closed-loop performance criterion while also maximizing actuator degradation. This degradation is modeled as a first-order filter with additive noise. Our approach involves two novel convex optimization formulations that concurrently determine the controller gain, maximize actuator degradation, and maintain the desired closed-loop performance in both the $H_2$ and $H_{\\infty}$ system norms. The results are limited to open-loop stable systems. We demonstrate the…",
+   "published": "2024-03-02",
+   "authors": [
+    "Hrishav Das",
+    "Eliot Nychka",
+    "Raktim Bhattacharya"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Full state feedback",
+   "url": "https://en.wikipedia.org/wiki/Full_state_feedback"
+  },
+  {
+   "title": "Power Control of Grid-Forming Converters Based on Full-State Feedback",
+   "url": "https://arxiv.org/abs/2205.03465"
+  },
+  {
+   "title": "On Power Control of Grid-Forming Converters: Modeling, Controllability, and Full-State Feedback Design",
+   "url": "https://arxiv.org/abs/2209.08317"
+  },
+  {
+   "title": "Quantifying Maximum Actuator Degradation for a Given $H_2/H_{\\infty}$ Performance with Full-State Feedback Control",
+   "url": "https://arxiv.org/abs/2403.01333"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Full state feedback\" (revision 1330858276), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Full_state_feedback",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

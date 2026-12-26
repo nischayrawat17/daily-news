@@ -1,0 +1,95 @@
+{
+ "id": "adversarial-machine-learning",
+ "title": "Adversarial machine learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T09:31:02+00:00",
+ "tldr": "Adversarial machine learning is the study of the attacks on machine learning algorithms, and of the defenses against such attacks. Machine learning techniques are mostly designed to work on specific problem sets, under the assumption that the training and test data are generated from the same statistical distribution (IID).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "However, this assumption is often violated in practical high-stake applications, where users may intentionally supply fabricated data that violates the statistical assumption. Most common attacks in adversarial machine learning include evasion attacks, data poisoning attacks, Byzantine attacks and model extraction.\n\n### Challenges in applying machine learning to security\n\nResearchers have observed that the constraints under which machine-learning techniques function in the security domain are different from those of common benchmark domains. Security data may change over time, include mislabeled samples, or reflect adversarial behavior, which complicates evaluation and reproducibility.\n\nData collection issues. Security datasets vary across formats, including binaries, network traces, and log files. Studies have reported that the process of converting these sources into features can introduce bias or inconsistencies. In addition, time-based leakage can occur when related malware samples are not properly separated across training and testing splits, which may lead to overly optimistic results.\n\nLabeling and ground truth challenges.\n\n### Attack modalities\n\nTaxonomy. Attacks against (supervised) machine learning algorithms have been categorized along three primary axes: influence on the classifier, the security violation and their specificity.\n\n- Classifier influence: An attack can influence the classifier by disrupting the classification phase. This may be preceded by an exploration phase to identify vulnerabilities. The attacker's capabilities might be restricted by the presence of data manipulation constraints.\n- Security violation: An attack can supply malicious data that gets classified as legitimate. Malicious data supplied during training can cause legitimate data to be rejected after training.\n- Specificity: A targeted attack attempts to allow a specific intrusion/disruption. Alternatively, an indiscriminate attack creates general mayhem.\n\n### Categories\n\nAdversarial attacks and training in linear models. There is a growing literature about adversarial attacks in linear models. Indeed, since the seminal work from Goodfellow at al. studying these models in linear models has been an important tool to understand how adversarial attacks affect machine learning models. The analysis of these models is simplified because the computation of adversarial attacks can be simplified in linear regression and classification problems. Moreover, adversarial training is convex in this case.\n\nLinear models allow for analytical analysis while still reproducing phenomena observed in state-of-the-art models. One prime example of that is how this model can be used to explain the trade-off between robustness and accuracy.",
+ "history": "At the MIT Spam Conference in January 2004, John Graham-Cumming showed that a machine-learning spam filters could be used to defeat another machine-learning spam filter by automatically learning which words to add to a spam email to get the email classified as not spam.\n\nIn 2004, Nilesh Dalvi and others noted that linear classifiers used in spam filters could be defeated by simple \"evasion attacks\" as spammers inserted \"good words\" into their spam emails. (Around 2007, some spammers added random noise to fuzz words within \"image spam\" in order to defeat OCR-based filters.) In 2006, Marco Barreno and others published \"Can Machine Learning Be Secure?\", outlining a broad taxonomy of attacks.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Adversarial machine learning?",
+   "back": "Adversarial machine learning is the study of the attacks on machine learning algorithms, and of the defenses against such attacks. Machine learning techniques are mostly designed to work on specific problem sets, under the assumption that the training and test data are generated from the same statistical distribution (IID)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Defenses in Adversarial Machine Learning: A Survey",
+   "url": "https://arxiv.org/abs/2312.08890",
+   "summary": "Adversarial phenomenon has been widely observed in machine learning (ML) systems, especially in those using deep neural networks, describing that ML systems may produce inconsistent and incomprehensible predictions with humans at some particular cases. This phenomenon poses a serious security threat to the practical application of ML systems, and several advanced attack paradigms have been developed to explore it, mainly including backdoor attacks, weight attacks, and adversarial examples. For each individual attack paradigm, various defense paradigms have been developed to improve the model robustness against the corresponding attack paradigm. However, due to the independence and diversity…",
+   "published": "2023-12-13",
+   "authors": [
+    "Baoyuan Wu",
+    "Shaokui Wei",
+    "Mingli Zhu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Security Matters: A Survey on Adversarial Machine Learning",
+   "url": "https://arxiv.org/abs/1810.07339",
+   "summary": "Adversarial machine learning is a fast growing research area, which considers the scenarios when machine learning systems may face potential adversarial attackers, who intentionally synthesize input data to make a well-trained model to make mistake. It always involves a defending side, usually a classifier, and an attacking side that aims to cause incorrect output. The earliest studies on the adversarial examples for machine learning algorithms start from the information security area, which considers a much wider varieties of attacking methods. But recent research focus that popularized by the deep learning community places strong emphasis on how the \"imperceivable\" perturbations on the…",
+   "published": "2018-10-16",
+   "authors": [
+    "Guofu Li",
+    "Pengjia Zhu",
+    "Jin Li",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Adversarial Machine Learning In Network Intrusion Detection Domain: A Systematic Review",
+   "url": "https://arxiv.org/abs/2112.03315",
+   "summary": "Due to their massive success in various domains, deep learning techniques are increasingly used to design network intrusion detection solutions that detect and mitigate unknown and known attacks with high accuracy detection rates and minimal feature engineering. However, it has been found that deep learning models are vulnerable to data instances that can mislead the model to make incorrect classification decisions so-called (adversarial examples). Such vulnerability allows attackers to target NIDSs by adding small crafty perturbations to the malicious traffic to evade detection and disrupt the system's critical functionalities. The problem of deep adversarial learning has been extensively…",
+   "published": "2021-12-06",
+   "authors": [
+    "Huda Ali Alatwi",
+    "Charles Morisset"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Adversarial machine learning",
+   "url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning"
+  },
+  {
+   "title": "Defenses in Adversarial Machine Learning: A Survey",
+   "url": "https://arxiv.org/abs/2312.08890"
+  },
+  {
+   "title": "Security Matters: A Survey on Adversarial Machine Learning",
+   "url": "https://arxiv.org/abs/1810.07339"
+  },
+  {
+   "title": "Adversarial Machine Learning In Network Intrusion Detection Domain: A Systematic Review",
+   "url": "https://arxiv.org/abs/2112.03315"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Adversarial machine learning\" (revision 1391472245), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

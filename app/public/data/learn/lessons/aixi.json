@@ -1,0 +1,94 @@
+{
+ "id": "aixi",
+ "title": "AIXI",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T09:32:20+00:00",
+ "tldr": "AIXI is a theoretical mathematical formalism for artificial general intelligence. It combines Solomonoff induction with sequential decision theory.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "AIXI was first proposed by Marcus Hutter in 2000 and several results regarding AIXI are proved in Hutter's 2005 book *Universal Artificial Intelligence*. AIXI is a reinforcement learning (RL) agent. It maximizes the expected total rewards received from the environment. Intuitively, it simultaneously considers every computable hypothesis (or environment). In each time step, it looks at every possible program and evaluates how many rewards that program generates depending on the next action taken. The promised rewards are then weighted by the subjective belief that this program constitutes the true environment. This belief is computed from the length of the program: longer programs are considered less likely, in line with Occam's razor. AIXI then selects the action that has the highest expected total reward in the weighted sum of all these programs.\n\n### Etymology\n\nAccording to Hutter, the word \"AIXI\" can have several interpretations. AIXI can stand for AI based on Solomonoff's distribution, denoted by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ξ</mi></mstyle></mrow></math> (which is the Greek letter xi), or e.g. it can stand for AI \"crossed\" (X) with induction (I). There are other interpretations.\n\n### Definition\n\nAIXI is a reinforcement learning agent that interacts with some stochastic and unknown but computable environment <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>μ</mi></mstyle></mrow></math>. The interaction proceeds in time steps, from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math> to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo stretchy=\"false\">=</mo><mi>m</mi></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℕ</mi></mrow></mstyle></mrow></math> is the lifespan of the AIXI agent. At time step *t*, the agent chooses an action <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mrow><mi>𝒜</mi></mrow></mstyle></mrow></math> (e.g. a limb movement) and executes it in the environment, and the environment responds with a \"percept\" <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>e</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mrow><mi>ℰ</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝒪</mi></mrow><mo stretchy=\"false\">×</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math>, which consists of an \"observation\" <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mrow><mi>𝒪</mi></mrow></mstyle></mrow></math> (e.g., a camera image) and a reward <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>r</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math>, distributed according to the conditional probability <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>μ</mi><mo stretchy=\"false\">(</mo><msub><mi>o</mi><mrow><mi>t</mi></mrow></msub><msub><mi>r</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>a</mi><mrow><mn>1</mn></mrow></msub><msub><mi>o</mi><mrow><mn>1</mn></mrow></msub><msub><mi>r</mi><mrow><mn>1</mn></mrow></msub><mi>...</mi><msub><mi>a</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msub><mi>o</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msub><mi>r</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow><mn>1</mn></mrow></msub><msub><mi>o</mi><mrow><mn>1</mn></mrow></msub><msub><mi>r</mi><mrow><mn>1</mn></mrow></msub><mi>...</mi><msub><mi>a</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msub><mi>o</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msub><mi>r</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub><msub><mi>a</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math> is the \"history\" of actions, observations and rewards.\n\n### Optimality\n\nAIXI's performance is measured by the expected total number of rewards it receives. AIXI has been proven to be optimal in the following ways.\n\n- Pareto optimality: there is no other agent that performs at least as well as AIXI in all environments while performing strictly better in at least one environment.\n- Balanced Pareto optimality: like Pareto optimality, but considering a weighted sum of environments.\n- Self-optimizing: a policy *p* is called self-optimizing for an environment <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>μ</mi></mstyle></mrow></math> if the performance of *p* approaches the theoretical maximum for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>μ</mi></mstyle></mrow></math> when the length of the agent's lifetime (not time) goes to infinity. For environment classes where self-optimizing policies exist, AIXI is self-optimizing.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial general intelligence",
+  "Decision theory",
+  "Reinforcement learning",
+  "Probability distribution"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is AIXI?",
+   "back": "AIXI is a theoretical mathematical formalism for artificial general intelligence. It combines Solomonoff induction with sequential decision theory."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "On the Computability of AIXI",
+   "url": "https://arxiv.org/abs/1510.05572",
+   "summary": "How could we solve the machine learning and the artificial intelligence problem if we had infinite computation? Solomonoff induction and the reinforcement learning agent AIXI are proposed answers to this question. Both are known to be incomputable. In this paper, we quantify this using the arithmetical hierarchy, and prove upper and corresponding lower bounds for incomputability. We show that AIXI is not limit computable, thus it cannot be approximated using finite computation. Our main result is a limit-computable ε-optimal version of AIXI with infinite horizon that maximizes expected rewards.",
+   "published": "2015-10-19",
+   "authors": [
+    "Jan Leike",
+    "Marcus Hutter"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Monte Carlo AIXI Approximation",
+   "url": "https://arxiv.org/abs/0909.0801",
+   "summary": "This paper introduces a principled approach for the design of a scalable general reinforcement learning agent. Our approach is based on a direct approximation of AIXI, a Bayesian optimality notion for general reinforcement learning agents. Previously, it has been unclear whether the theory of AIXI could motivate the design of practical algorithms. We answer this hitherto open question in the affirmative, by providing the first computationally feasible approximation to the AIXI agent. To develop our approximation, we introduce a new Monte-Carlo Tree Search algorithm along with an agent-specific extension to the Context Tree Weighting algorithm. Empirically, we present a set of encouraging…",
+   "published": "2009-09-04",
+   "authors": [
+    "Joel Veness",
+    "Kee Siong Ng",
+    "Marcus Hutter",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Reinforcement Learning via AIXI Approximation",
+   "url": "https://arxiv.org/abs/1007.2049",
+   "summary": "This paper introduces a principled approach for the design of a scalable general reinforcement learning agent. This approach is based on a direct approximation of AIXI, a Bayesian optimality notion for general reinforcement learning agents. Previously, it has been unclear whether the theory of AIXI could motivate the design of practical algorithms. We answer this hitherto open question in the affirmative, by providing the first computationally feasible approximation to the AIXI agent. To develop our approximation, we introduce a Monte Carlo Tree Search algorithm along with an agent-specific extension of the Context Tree Weighting algorithm. Empirically, we present a set of encouraging…",
+   "published": "2010-07-13",
+   "authors": [
+    "Joel Veness",
+    "Kee Siong Ng",
+    "Marcus Hutter",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: AIXI",
+   "url": "https://en.wikipedia.org/wiki/AIXI"
+  },
+  {
+   "title": "On the Computability of AIXI",
+   "url": "https://arxiv.org/abs/1510.05572"
+  },
+  {
+   "title": "A Monte Carlo AIXI Approximation",
+   "url": "https://arxiv.org/abs/0909.0801"
+  },
+  {
+   "title": "Reinforcement Learning via AIXI Approximation",
+   "url": "https://arxiv.org/abs/1007.2049"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"AIXI\" (revision 1389719386), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/AIXI",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
