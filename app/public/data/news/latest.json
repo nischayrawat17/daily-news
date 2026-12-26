@@ -1,65 +1,94 @@
 {
- "generated_at": "2026-12-25T17:31:07+00:00",
- "date": "2026-12-25",
+ "generated_at": "2026-12-26T16:47:55+00:00",
+ "date": "2026-12-26",
  "llm": "none",
  "counts": {
-  "general-tech": 6,
   "ai-ml": 14,
-  "robotics": 14,
-  "quantum": 6
+  "general-tech": 6,
+  "quantum": 6,
+  "robotics": 14
  },
  "items": [
   {
-   "id": "744ea34796e7d9d51ee4958a0265fcf4631a8d11",
-   "title": "Opus disagreed with my decisions changed my project and lied about it",
-   "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-   "source": "twitter.com via HN",
-   "published": "2026-12-25T12:45:18+00:00",
+   "id": "618dd4f1eb2ff2bb9d185b4adf202b493b203e12",
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "url": "https://spectrum.ieee.org/analog-ai-chips",
+   "source": "IEEE Spectrum AI",
+   "published": "2026-12-26T15:00:02+00:00",
    "fields": [
-    "general-tech"
+    "ai",
+    "ml"
    ],
-   "bucket": "general-tech",
+   "bucket": "ai-ml",
    "tier": "top",
-   "score": 6.116,
+   "score": 5.899,
    "coverage": 1,
    "intersection": false,
-   "summary": "",
+   "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI is not a new idea. It operates right on the computer memory, eliminating the time- and…",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "twitter.com via HN",
-     "url": "https://twitter.com/ky__zo/status/2136193907243286847"
+     "title": "IEEE Spectrum AI",
+     "url": "https://spectrum.ieee.org/analog-ai-chips"
     }
    ],
    "also_covered_by": [],
    "kind": "article"
   },
   {
-   "id": "9385db998b2e64294dbe31ba893e9a6a66a7e500",
-   "title": "Tell HN: Merry Christmas",
-   "url": "https://news.ycombinator.com/item?id=51039205",
-   "source": "news.ycombinator.com via HN",
-   "published": "2026-12-24T15:58:26+00:00",
+   "id": "55f67c03b1d6018576db51255a720f7729346f15",
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "published": "2026-12-26T16:00:00+00:00",
    "fields": [
     "general-tech"
    ],
    "bucket": "general-tech",
    "tier": "top",
-   "score": 5.956,
+   "score": 4.954,
    "coverage": 1,
    "intersection": false,
-   "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07:…",
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "news.ycombinator.com via HN",
-     "url": "https://news.ycombinator.com/item?id=51039205"
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "5fb781c5e6acdf0a5ad3c18b31b1c8da42b5e01e",
+   "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+   "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+   "source": "TechCrunch",
+   "published": "2026-12-26T15:00:00+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "top",
+   "score": 4.899,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"
     }
    ],
    "also_covered_by": [],
@@ -76,7 +105,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "top",
-   "score": 5.238,
+   "score": 4.877,
    "coverage": 1,
    "intersection": false,
    "summary": "Hundreds of millions of people ask large language models (LLMs) health questions on a weekly basis, and patients routinely resist medical recommendations that they find costly or inconvenient. In this study, we report the results of a physician evaluation of three frontier LLMs on clinical cases with a guideline-anchored minimum safety standard, delivered as multiturn conversations in which the…",
@@ -104,7 +133,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "top",
-   "score": 5.238,
+   "score": 4.877,
    "coverage": 1,
    "intersection": false,
    "summary": "Bulk of projects now recommended for funding had been discarded by earlier “AI triage”",
@@ -132,7 +161,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "top",
-   "score": 5.238,
+   "score": 4.877,
    "coverage": 1,
    "intersection": false,
    "summary": "A sense of crisis in mathematics has been growing as long-standing research challenges are seemingly conquered by artificial intelligence (AI). Just last month, a mathematician at the AI company Anthropic announced a proof of the Riemann hypothesis , something the field has sought since 1859. Dozens of Fields Medalists have signed a letter describing a “severe misalignment” between AI companies’…",
@@ -150,29 +179,28 @@
    "kind": "article"
   },
   {
-   "id": "bb32aec20a7e73c076350c8ec2d2959085341e74",
-   "title": "MIT at COP31: Progress beyond the negotiating table",
-   "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-   "source": "MIT News AI",
-   "published": "2026-12-24T16:40:00+00:00",
+   "id": "0d0dfe25fe9c3e2a923195ee94817e8c2185578a",
+   "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+   "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+   "source": "The Quantum Insider",
+   "published": "2026-12-26T13:04:10+00:00",
    "fields": [
-    "ai",
-    "ml"
+    "quantum"
    ],
-   "bucket": "ai-ml",
+   "bucket": "quantum",
    "tier": "top",
-   "score": 4.976,
+   "score": 4.796,
    "coverage": 1,
    "intersection": false,
-   "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+   "summary": "Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting toys” and “physics experiments” in the latest episode of The Quantum Kid. He expects quantum computers and supercomputers to stay good at different things: supercomputers at working through […]",
    "why_it_matters": null,
    "key_terms": [],
    "level": null,
    "summary_source": "original",
    "sources": [
     {
-     "title": "MIT News AI",
-     "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+     "title": "The Quantum Insider",
+     "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/"
     }
    ],
    "also_covered_by": [],
@@ -189,7 +217,7 @@
    ],
    "bucket": "robotics",
    "tier": "top",
-   "score": 4.903,
+   "score": 4.461,
    "coverage": 1,
    "intersection": false,
    "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to…",
@@ -218,7 +246,7 @@
    ],
    "bucket": "robotics",
    "tier": "top",
-   "score": 4.61,
+   "score": 3.822,
    "coverage": 1,
    "intersection": false,
    "summary": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
@@ -236,118 +264,6 @@
    "kind": "article"
   },
   {
-   "id": "30ad5ba73d850a0da46a58d895b564b1a99e4583",
-   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-   "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-   "source": "twitter.com via HN",
-   "published": "2026-12-25T05:34:38+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.917,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "twitter.com via HN",
-     "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "0512a3b8980f351bb12affd8f54044f7ca26cf75",
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "source": "reuters.com via HN",
-   "published": "2026-12-24T11:23:22+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.838,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 958 # Comments: 1124",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "reuters.com via HN",
-     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "f4d08581bf21e47249790935839da38031979ebc",
-   "title": "Tiny trackers are unlocking the lives of insects",
-   "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-   "source": "MIT Technology Review",
-   "published": "2026-12-25T10:00:00+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.61,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "MIT Technology Review",
-     "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "60887c54ab01606a4240050244d134c56cad2099",
-   "title": "Backdoor in upstream anacron since Dec 2025",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-   "source": "openwall.com via HN",
-   "published": "2026-12-24T19:48:05+00:00",
-   "fields": [
-    "general-tech"
-   ],
-   "bucket": "general-tech",
-   "tier": "more",
-   "score": 5.568,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "openwall.com via HN",
-     "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
    "id": "3272c444afd3dfd1775e9849b7b673930f9ae4cf",
    "title": "Remote entanglement of solid-state spin qubits integrated in broadband waveguides",
    "url": "https://www.science.org/doi/abs/10.1126/science.aej9605?af=R",
@@ -358,7 +274,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 5.238,
+   "score": 4.877,
    "coverage": 1,
    "intersection": false,
    "summary": "Solid-state spin-photon interfaces promise to scale quantum networks through on-chip photonic integration and multiplexed entanglement generation. To date, remote entanglement between integrated emitters has been realized only in cavity-enhanced systems, where fabrication yield and spectral matching remain major obstacles. We demonstrate heralded remote entanglement between diamond tin-vacancy…",
@@ -376,6 +292,175 @@
    "kind": "article"
   },
   {
+   "id": "f4d08581bf21e47249790935839da38031979ebc",
+   "title": "Tiny trackers are unlocking the lives of insects",
+   "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-25T10:00:00+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 4.822,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "940c8448ce21f5a36b80036872a7d9806817a8d2",
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+   "source": "The Verge",
+   "published": "2026-12-26T12:00:00+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 4.741,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "The Verge",
+     "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "b8d058498513b6d6d143cbcc1ee18dd2343549fd",
+   "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
+   "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/",
+   "source": "Wired",
+   "published": "2026-12-26T12:00:00+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 4.741,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Wired",
+     "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "fa6de52358d4bfd4c00cbcf8afbf216593fcd70e",
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source": "Wired",
+   "published": "2026-12-26T10:30:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.667,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Wired",
+     "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "3fd423ca29c1fa5a97d980ea7a4c0bc3dec34668",
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "source": "Wired",
+   "published": "2026-12-26T10:00:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.643,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "Wired",
+     "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "bb32aec20a7e73c076350c8ec2d2959085341e74",
+   "title": "MIT at COP31: Progress beyond the negotiating table",
+   "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+   "source": "MIT News AI",
+   "published": "2026-12-24T16:40:00+00:00",
+   "fields": [
+    "ai",
+    "ml"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.498,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT News AI",
+     "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
    "id": "1b4114ac26e3d0155ef68ae3a7367ba471bfd4e4",
    "title": "AI is giving people an extreme case of future shock",
    "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -386,7 +471,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.805,
+   "score": 4.411,
    "coverage": 1,
    "intersection": false,
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
@@ -398,6 +483,90 @@
     {
      "title": "MIT Technology Review",
      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "b175221c2e05edff808f08f9b17d780c9b01f50e",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Technology Review",
+   "published": "2026-12-23T17:00:00+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.251,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "9511fc155b2f2668ffb538f2c8abf64895918953",
+   "title": "A look back at the European unicorns of 2026",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "source": "TechCrunch",
+   "published": "2026-12-25T23:45:00+00:00",
+   "fields": [
+    "general-tech"
+   ],
+   "bucket": "general-tech",
+   "tier": "more",
+   "score": 4.222,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "article"
+  },
+  {
+   "id": "c29ce0efef089af14631f4c1a8df753e073b7033",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "published": "2026-12-25T23:25:29+00:00",
+   "fields": [
+    "ai"
+   ],
+   "bucket": "ai-ml",
+   "tier": "more",
+   "score": 4.211,
+   "coverage": 1,
+   "intersection": false,
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     }
    ],
    "also_covered_by": [],
@@ -416,7 +585,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.544,
+   "score": 4.033,
    "coverage": 1,
    "intersection": true,
    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained…",
@@ -428,6 +597,35 @@
     {
      "title": "arXiv cs.AI",
      "url": "https://arxiv.org/abs/2612.41454"
+    }
+   ],
+   "also_covered_by": [],
+   "kind": "paper"
+  },
+  {
+   "id": "985a0b65351daa3135920f67a1e760ed921a31e5",
+   "title": "Motion World Models for Robot Control",
+   "url": "https://arxiv.org/abs/2612.41448",
+   "source": "arXiv cs.RO",
+   "published": "2026-12-24T18:59:23+00:00",
+   "fields": [
+    "ml",
+    "robotics"
+   ],
+   "bucket": "robotics",
+   "tier": "more",
+   "score": 4.033,
+   "coverage": 1,
+   "intersection": true,
+   "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view…",
+   "why_it_matters": null,
+   "key_terms": [],
+   "level": null,
+   "summary_source": "original",
+   "sources": [
+    {
+     "title": "arXiv cs.RO",
+     "url": "https://arxiv.org/abs/2612.41448"
     }
    ],
    "also_covered_by": [],
@@ -446,7 +644,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.543,
+   "score": 4.032,
    "coverage": 1,
    "intersection": true,
    "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can…",
@@ -464,35 +662,6 @@
    "kind": "paper"
   },
   {
-   "id": "985a0b65351daa3135920f67a1e760ed921a31e5",
-   "title": "Motion World Models for Robot Control",
-   "url": "https://arxiv.org/abs/2612.41448",
-   "source": "arXiv cs.RO",
-   "published": "2026-12-24T18:59:23+00:00",
-   "fields": [
-    "ml",
-    "robotics"
-   ],
-   "bucket": "robotics",
-   "tier": "more",
-   "score": 4.543,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.RO",
-     "url": "https://arxiv.org/abs/2612.41448"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
    "id": "6c570250e3337108a57619a05aabc82131efc998",
    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
    "url": "https://arxiv.org/abs/2612.41439",
@@ -504,7 +673,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.543,
+   "score": 4.032,
    "coverage": 1,
    "intersection": true,
    "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR,…",
@@ -533,7 +702,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.542,
+   "score": 4.032,
    "coverage": 1,
    "intersection": true,
    "summary": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for…",
@@ -561,7 +730,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 4.541,
+   "score": 4.031,
    "coverage": 1,
    "intersection": true,
    "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen diagnostics and hand-derived correction rules that may require redesign when hardware changes. We present a learning-based quantum compiler that…",
@@ -590,7 +759,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.511,
+   "score": 4.016,
    "coverage": 1,
    "intersection": true,
    "summary": "Long-horizon mobile manipulation requires sustaining physical progress across coupled actions. Existing robot-use agents close the loop over vision and controller status, but these signals alone fail to expose coupled feasibility, realized physical effects, or how local repairs disturb prior progress. Rather than perfecting every motion, reliable long-horizon robot use requires grounding this…",
@@ -619,7 +788,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 4.483,
+   "score": 4.002,
    "coverage": 1,
    "intersection": true,
    "summary": "Quantum feature-map bandwidth controls the geometry and sensitivity of quantum representations, yet it is typically selected using validation data from the source distribution. Whether this bandwidth remains suitable under distribution shift is less understood. We investigate this question using periodic ($R_Y$) and Gaussian radial basis function (RBF) fidelity kernels across three medical…",
@@ -648,7 +817,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.481,
+   "score": 4.001,
    "coverage": 1,
    "intersection": true,
    "summary": "Physics-based retargeting of human motions provides dynamically feasible trajectories as high quality training data for general robot control, but retargeting whole-body motions that involve human-object interaction is difficult. Trajectory optimization, the main approach to this problem, has so far worked mostly on hand-only manipulation clips or full-body motions without objects. We present…",
@@ -676,7 +845,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.479,
+   "score": 4.0,
    "coverage": 1,
    "intersection": true,
    "summary": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of…",
@@ -706,7 +875,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.469,
+   "score": 3.994,
    "coverage": 1,
    "intersection": true,
    "summary": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates obscure and reflect how policies compare on real robots. We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the…",
@@ -734,7 +903,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.461,
+   "score": 3.991,
    "coverage": 1,
    "intersection": true,
    "summary": "Retargeting a demonstrated manipulation skill to a new scene requires millimeter-level precision even though the object's appearance, scale and pose have all changed - the situation of one-shot robot programming on short-batch lines, where a fixture is rebuilt every few days and no data budget exists to retrain a policy. We present a retargeting method that consumes one demonstration and trains…",
@@ -763,7 +932,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.458,
+   "score": 3.989,
    "coverage": 1,
    "intersection": true,
    "summary": "Robot-use agents rely on dialogue history to track task progress, yet when the physical state changes mid-task, outdated dialogue contradicts reality and can hurt execution. Using grasp validity as a clean testbed to isolate when dialogue helps or hurts, we introduce counterfactual post-grasp branching, comparing retained versus cleared dialogue from identical states and fresh cameras when a…",
@@ -793,7 +962,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 4.451,
+   "score": 3.986,
    "coverage": 1,
    "intersection": true,
    "summary": "Latent world models have emerged as a compelling approach to learning environment dynamics through reward-free representation learning. However, their latent dynamics often remain entangled and geometrically unstructured, limiting their interpretability and utility for downstream planning. In this paper, we introduce Spatial World Model (SWM), a framework for learning spatially structured latent…",
@@ -823,7 +992,7 @@
    ],
    "bucket": "robotics",
    "tier": "more",
-   "score": 4.445,
+   "score": 3.982,
    "coverage": 1,
    "intersection": true,
    "summary": "Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot…",
@@ -852,7 +1021,7 @@
    ],
    "bucket": "quantum",
    "tier": "more",
-   "score": 4.441,
+   "score": 3.98,
    "coverage": 1,
    "intersection": true,
    "summary": "Total energy is widely used to benchmark error mitigation in digital quantum simulations, yet lower energy bias does not ensure improved accuracy for other observables on the same compiled circuit. In twelve-qubit kicked Ising and spinless $t$--$V$ circuits under post-gate biased Pauli noise at fault probability $p=10^{-3}$, global folding reduces the absolute energy bias nearly tenfold and…",
@@ -870,35 +1039,6 @@
    "kind": "paper"
   },
   {
-   "id": "2d2b56face69217c6f0bce3e7c463c6befadc805",
-   "title": "On multiresolution of Hartree-Fock theory in strong magnetic fields",
-   "url": "https://arxiv.org/abs/2612.41066",
-   "source": "arXiv quant-ph",
-   "published": "2026-12-24T14:43:06+00:00",
-   "fields": [
-    "ml",
-    "quantum"
-   ],
-   "bucket": "quantum",
-   "tier": "more",
-   "score": 4.422,
-   "coverage": 1,
-   "intersection": true,
-   "summary": "I present a multiwavelet study of Hartree-Fock theory in strong magnetic fields. Working in the diamagnetic Sobolev space, I factorize the Mehler kernel into separable operators and correct the metric exactly on the lowest Landau level. Riemannian conjugate gradients in this metric converge for helium up to $B = 500$ atomic units.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv quant-ph",
-     "url": "https://arxiv.org/abs/2612.41066"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
-  },
-  {
    "id": "95c68ee5701809132329ce9f8c6303a56ba57a44",
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -909,7 +1049,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.156,
+   "score": 3.59,
    "coverage": 1,
    "intersection": false,
    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -937,7 +1077,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 4.014,
+   "score": 3.518,
    "coverage": 1,
    "intersection": false,
    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
@@ -965,7 +1105,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 3.975,
+   "score": 3.498,
    "coverage": 1,
    "intersection": false,
    "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
@@ -993,7 +1133,7 @@
    ],
    "bucket": "ai-ml",
    "tier": "more",
-   "score": 3.958,
+   "score": 3.489,
    "coverage": 1,
    "intersection": false,
    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
@@ -1009,146 +1149,6 @@
    ],
    "also_covered_by": [],
    "kind": "article"
-  },
-  {
-   "id": "030bc2c4c896d30146a7feaf83f55d5008fbc2b1",
-   "title": "Popular to-do app Things now works with ChatGPT and Claude",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "published": "2026-12-24T15:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.93,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "bf20d7d609998c102da596af8ee65d8019f0a610",
-   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-   "source": "The Verge",
-   "published": "2026-12-24T13:08:03+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.881,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "The Verge",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "32baa9e46141e89b2adf824858f554d7f6c39c1e",
-   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-   "source": "Wired",
-   "published": "2026-12-24T11:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.828,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Wired",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "afbd6a4a82488b70dd32c48b23f088464833a2bf",
-   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-   "source": "Wired",
-   "published": "2026-12-24T11:00:00+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.828,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "Wired",
-     "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "article"
-  },
-  {
-   "id": "2ebe0731306ede0d2baf53090acb6910135a7af2",
-   "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-   "url": "https://arxiv.org/abs/2612.41455",
-   "source": "arXiv cs.AI",
-   "published": "2026-12-24T18:59:54+00:00",
-   "fields": [
-    "ai"
-   ],
-   "bucket": "ai-ml",
-   "tier": "more",
-   "score": 3.044,
-   "coverage": 1,
-   "intersection": false,
-   "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that…",
-   "why_it_matters": null,
-   "key_terms": [],
-   "level": null,
-   "summary_source": "original",
-   "sources": [
-    {
-     "title": "arXiv cs.AI",
-     "url": "https://arxiv.org/abs/2612.41455"
-    }
-   ],
-   "also_covered_by": [],
-   "kind": "paper"
   }
  ]
 }
