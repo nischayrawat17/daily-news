@@ -1,0 +1,106 @@
+{
+ "id": "semiconductor-device-fabrication",
+ "title": "Semiconductor device fabrication",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T00:59:08+00:00",
+ "tldr": "Semiconductor device fabrication is the process used to manufacture semiconductor devices, typically integrated circuits (ICs) such as microprocessors, microcontrollers, and memories (such as RAM and flash memory). It is a multiple-step photolithographic and physico-chemical process, with steps such as thermal oxidation, thin-film deposition, ion implantation, and etching, during which electronic circuits are gradually created on a wafer, typically made of pure single-crystal semiconducting material.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These processing steps are repeated in different sequences to form the device structure and the interconnection required for an integrated circuits. Silicon is almost always used, but various compound semiconductors are used for specialized applications. Steps such as etching and photolithography can be used to manufacture other devices, such as LCD and OLED displays. The fabrication process is performed in highly specialized semiconductor fabrication plants, also called foundries or \"fabs\", with the central part being the \"clean room\".\n\n### Feature size\n\nFeature size (or process size) is determined by the width of the smallest lines that can be patterned in a semiconductor fabrication process; this measurement is known as the linewidth. Patterning often refers to photolithography which allows a device design or pattern to be defined on the device during fabrication. F2 is used as a measurement of area for different parts of a semiconductor device, based on the feature size of a semiconductor manufacturing process. Many semiconductor devices are designed in sections called cells, and each cell represents a small part of the device, such as a memory cell to store data. Thus F2 is used to measure the area taken up by these cells or sections.\n\n### List of steps\n\nThis is a list of processing techniques that are employed numerous times throughout the construction of a modern electronic device; this list does not necessarily imply a specific order, nor that all techniques are taken during manufacture as, in practice the order and which techniques are applied, are often specific to process offerings by foundries, or specific to an integrated device manufacturer (IDM) for their own products, and a semiconductor device might not need all techniques. Equipment for carrying out these processes is made by a handful of companies. All equipment needs to be tested before a semiconductor fabrication plant is started. These processes are done after integrated circuit design. A semiconductor fab operates 24/7 and many fabs use large amounts of water, primarily for rinsing the chips.\n\n### Prevention of contamination and defects\n\nWhen feature widths were far greater than about 10 micrometres, semiconductor purity was not as big of an issue as it is today in device manufacturing. In the 1960s, workers could work on semiconductor devices in street clothing. As devices become more integrated, cleanrooms must become even cleaner. Today, fabrication plants are pressurized with filtered air to remove even the smallest particles, which could come to rest on the wafers and contribute to defects. The ceilings of semiconductor cleanrooms have fan filter units (FFUs) at regular intervals to constantly replace and filter the air in the cleanroom; semiconductor capital equipment may also have its own FFUs to clean air in the equipment's EFEM, which allows the equipment to receive wafers in FOUPs.",
+ "history": "20th century. In 1955, Carl Frosch and Lincoln Derick, working at Bell Telephone Laboratories, accidentally grew a layer of silicon dioxide over the silicon wafer, for which they observed surface passivation effects. By 1957 Frosch and Derick, using masking and predeposition, were able to manufacture silicon dioxide transistors; the first planar field effect transistors, in which drain and source were adjacent at the same surface. At Bell Labs, the importance of their discoveries was immediately realized. Memos describing the results of their work circulated at Bell Labs before being formally published in 1957. At Shockley Semiconductor, Shockley had circulated the preprint of their article in December 1956 to all his senior staff, including Jean Hoerni, who would later invent the planar process in 1959 while at Fairchild Semiconductor.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Integrated circuit",
+  "Moore's law",
+  "Transistor"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Semiconductor device fabrication?",
+   "back": "Semiconductor device fabrication is the process used to manufacture semiconductor devices, typically integrated circuits (ICs) such as microprocessors, microcontrollers, and memories (such as RAM and flash memory). It is a multiple-step photolithographic and physico-chemical process, with steps such as thermal oxidation, thin-film deposition, ion implantation, and etching, during which electronic circuits are gradually created on a wafer, typically made of pure single-crystal semiconducting material."
+  }
+ ],
+ "figure": {
+  "file": "How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png/960px-How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+  "page": "https://commons.wikimedia.org/wiki/File:How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+  "description": "screenshot of the video, interior of a manufacturing industry of STMicroelectronics, a cleanroom for Semiconductor device fabrication.",
+  "author": "STMicroelectronics (original work) Una tantum (screenshot)",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Efficacy of Boron Nitride Encapsulation against Plasma-Processing in van der Waals Heterostructures",
+   "url": "https://arxiv.org/abs/2011.07448",
+   "summary": "Two-dimensional (2D) transition metal dichalcogenides (TMDCs) are the subject of intense investigation for applications in optics, electronics, catalysis, and energy storage. Their optical and electronic properties can be significantly enhanced when encapsulated in an environment that is free of charge disorder. Because hexagonal boron nitride (h-BN) is atomically thin, highly-crystalline, and is a strong insulator, it is one of the most commonly used 2D materials to encapsulate and passivate TMDCs. In this report, we examine how ultrathin h-BN shields an underlying MoS2 TMDC layer from the energetic argon plasmas that are routinely used during semiconductor device fabrication and…",
+   "published": "2020-11-15",
+   "authors": [
+    "Pawan Kumar",
+    "Kelotchi S. Figueroa",
+    "Alexandre C. Foucher",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Defect Modulation Doping",
+   "url": "https://arxiv.org/abs/1907.02888",
+   "summary": "The doping of semiconductor materials is a fundamental part of modern technology, but the classical approaches have in many cases reached their limits both in regard to achievable charge carrier density, as well as mobility. Modulation doping, a mechanism that exploits the energy band alignment at an interface between two materials to induce free charge carriers in one of them, has been shown to circumvent the mobility restriction. Due to an alignment of doping limits by intrinsic defects, however, the carrier density limit cannot be lifted using this approach. Here we present a novel doping strategy using defects in a wide band gap material to dope the surface of a second semiconductor…",
+   "published": "2019-07-05",
+   "authors": [
+    "Mirko Weidner",
+    "Anne Fuchs",
+    "Thorsten J. M. Bayer",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Sub-Pixel Calibration of CMOS Sensors for Precision Astrometry",
+   "url": "https://arxiv.org/abs/2608.14874",
+   "summary": "Many sources of systematic error are important to centroid the position of a star below the level of $10^{-4}$ of the FWHM of the stellar image. One of the more important sources of centroiding error is the imperfect position of the pixels in a focal plane array. In this paper, we discuss the calibration of pixel position of multiple commercial CMOS detectors. Focal plane arrays are semiconductor devices fabricated with 10's nanometer precision. However, the effective location of a pixel can be biased if there's a QE gradient across the pixel. We typically see pixel position variations of 1--3\\% of a pixel in most CMOS imagers. This paper describes how we measure the position of each pixel…",
+   "published": "2026-08-14",
+   "authors": [
+    "M. Shao",
+    "I. Hahn"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Semiconductor device fabrication",
+   "url": "https://en.wikipedia.org/wiki/Semiconductor_device_fabrication"
+  },
+  {
+   "title": "Wikimedia Commons: How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png",
+   "url": "https://commons.wikimedia.org/wiki/File:How_ST_designs_and_manufactures_semiconductor_devices_-_screenshot_1.png"
+  },
+  {
+   "title": "Efficacy of Boron Nitride Encapsulation against Plasma-Processing in van der Waals Heterostructures",
+   "url": "https://arxiv.org/abs/2011.07448"
+  },
+  {
+   "title": "Defect Modulation Doping",
+   "url": "https://arxiv.org/abs/1907.02888"
+  },
+  {
+   "title": "Sub-Pixel Calibration of CMOS Sensors for Precision Astrometry",
+   "url": "https://arxiv.org/abs/2608.14874"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Semiconductor device fabrication\" (revision 1391297509), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Semiconductor_device_fabrication",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

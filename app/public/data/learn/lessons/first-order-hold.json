@@ -1,0 +1,95 @@
+{
+ "id": "first-order-hold",
+ "title": "First-order hold",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T00:58:15+00:00",
+ "tldr": "First-order hold (FOH) is a mathematical model of the practical reconstruction of sampled signals that could be done by a conventional digital-to-analog converter (DAC) and an analog circuit called an integrator. For FOH, the signal is reconstructed as a piecewise linear approximation to the original signal that was sampled.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A mathematical model such as FOH (or, more commonly, the zero-order hold) is necessary because, in the sampling and reconstruction theorem, a sequence of Dirac impulses, *x*s(*t*), representing the discrete samples, *x*(*nT*), is low-pass filtered to recover the original signal that was sampled, *x*(*t*). However, the Dirac impulse function is a mathematical abstraction that cannot be manifested in reality, and outputting a sequence of impulses that approximate Dirac impulses is impractical. Instead, devices can be implemented, using a conventional DAC and some linear analog circuitry, to reconstruct the piecewise linear output for either predictive or delayed FOH.\n\n### Basic first-order hold\n\nFirst-order hold is the hypothetical filter or LTI system that converts the ideally sampled signal\n\nto the piecewise linear signal\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">O</mi><mi mathvariant=\"normal\">H</mi></mrow></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><mi>x</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>T</mi><mo stretchy=\"false\">)</mo><mrow><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">i</mi></mrow></mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mi>n</mi><mi>T</mi></mrow></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mo>)</mo></mrow><mtext> </mtext></mstyle></mrow></math>\n\nresulting in an effective impulse response of\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">O</mi><mi mathvariant=\"normal\">H</mi></mrow></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mrow><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">i</mi></mrow></mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mi>t</mi></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mo>)</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><mtable><mtr><mtd><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mrow><mo>(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">|</mo><mi>t</mi><mo stretchy=\"false\">|</mo></mrow></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mo>)</mo></mrow></mtd><mtd><mrow><mtext>if </mtext></mrow><mo stretchy=\"false\">|</mo><mi>t</mi><mo stretchy=\"false\">|</mo><mo>&lt;</mo><mi>T</mi></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mrow><mtext>otherwise</mtext></mrow></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow><mtext> </mtext></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">i</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the triangular function.\n\nThe effective frequency response is the continuous Fourier transform of the impulse response.\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi><mi mathvariant=\"normal\">c</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>sin</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>π</mi><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>π</mi><mi>x</mi></mrow></mrow></mfrac></mrow><mtext> </mtext></mstyle></mrow></math> is the normalized sinc function.\n\nThe Laplace transform transfer function of FOH is found by substituting s = i⋅2πf:\n\nThis is an acausal system in that the linear interpolation function moves toward the value of the next sample before such sample is applied to the hypothetical FOH filter.\n\n### Delayed first-order hold\n\nDelayed first-order hold, sometimes called causal first-order hold, is identical to FOH above except that its output is delayed by one sample period resulting in a delayed piecewise linear output signal\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">O</mi><mi mathvariant=\"normal\">H</mi></mrow></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><mi>x</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>T</mi><mo stretchy=\"false\">)</mo><mrow><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">i</mi></mrow></mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mi>T</mi><mo stretchy=\"false\">−</mo><mi>n</mi><mi>T</mi></mrow></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mo>)</mo></mrow><mtext> </mtext></mstyle></mrow></math>\n\nresulting in an effective impulse response of\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">F</mi><mi mathvariant=\"normal\">O</mi><mi mathvariant=\"normal\">H</mi></mrow></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mrow><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">i</mi></mrow></mrow><mrow><mo>(</mo><mrow><mfrac><mrow><mrow><mi>t</mi><mo stretchy=\"false\">−</mo><mi>T</mi></mrow></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mo>)</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><mtable><mtr><mtd><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mrow><mo>(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mrow><mfrac><mrow><mrow><mo stretchy=\"false\">|</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mi>T</mi><mo stretchy=\"false\">|</mo></mrow></mrow><mrow><mi>T</mi></mrow></mfrac></mrow><mo>)</mo></mrow></mtd><mtd><mrow><mtext>if </mtext></mrow><mo stretchy=\"false\">|</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mi>T</mi><mo stretchy=\"false\">|</mo><mo>&lt;</mo><mi>T</mi></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mrow><mtext>otherwise</mtext></mrow></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow><mtext> </mtext></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">i</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the triangular function.\n\nThe effective frequency response is the continuous Fourier transform of the impulse response.\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi><mi mathvariant=\"normal\">c</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is the sinc function.\n\nThe Laplace transform transfer function of the delayed FOH is found by substituting s = i⋅2πf:\n\nThe delayed output makes this a causal system. The impulse response of the delayed FOH does not respond before the input impulse.\n\n### Predictive first-order hold\n\nLastly, the predictive first-order hold is quite different. This is a *causal* hypothetical LTI system or filter that converts the ideally sampled signal\n\ninto a piecewise linear output such that the current sample and immediately previous sample are used to linearly extrapolate up to the next sampling instance. The output of such a filter would be\n\nresulting in an effective impulse response of\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">e</mi><mi mathvariant=\"normal\">c</mi><mi mathvariant=\"normal\">t</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the rectangular function and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">t</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">i</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the triangular function.\n\nThe effective frequency response is the continuous Fourier transform of the impulse response.\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">s</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi><mi mathvariant=\"normal\">c</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the sinc function.\n\nThe Laplace transform transfer function of the predictive FOH is found by substituting *s* = *i* 2 π *f*:\n\nThis a causal system. The impulse response of the predictive FOH does not respond before the input impulse.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Zero-order hold",
+  "Sinc function",
+  "Filter (signal processing)",
+  "Impulse response"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is First-order hold?",
+   "back": "First-order hold (FOH) is a mathematical model of the practical reconstruction of sampled signals that could be done by a conventional digital-to-analog converter (DAC) and an analog circuit called an integrator. For FOH, the signal is reconstructed as a piecewise linear approximation to the original signal that was sampled."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Improving the Closed-Loop Tracking Performance Using the First-Order Hold Sensing Technique with Experiments",
+   "url": "https://arxiv.org/abs/1801.01263",
+   "summary": "This paper proposes a new perspective in the enhancement of the closed-loop tracking performance by using the first-order hold (FOH) sensing technique. Firstly, the literature review and fundamentals of the FOH are outlined. Secondly, the performance of the most commonly used zero-order hold (ZOH) and that of the FOH are compared. Lastly, the detailed implementation of the FOH on a pendulum tracking setup is presented to verify the superiority of the FOH over the ZOH in terms of the steady state tracking error. The results of the simulation and the experiment are in agreement.",
+   "published": "2018-01-04",
+   "authors": [
+    "Chifu Yang",
+    "Shuang Gao",
+    "Zhu Xue"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Consistent identification of continuous-time systems under multisine input signal excitation",
+   "url": "https://arxiv.org/abs/2005.02662",
+   "summary": "For many years, the Simplified Refined Instrumental Variable method for Continuous-time systems (SRIVC) has been widely used for identification. The intersample behaviour of the input plays an important role in this method, and it has been shown recently that the SRIVC estimator is not consistent if an incorrect assumption on the intersample behaviour is considered. In this paper, we present an extension of the SRIVC algorithm that is able to deal with continuous-time multisine signals, which cannot be interpolated exactly through hold reconstructions. The proposed estimator is generically consistent for any input reconstructed through zero or first-order-hold devices, and we show that it…",
+   "published": "2020-05-06",
+   "authors": [
+    "Rodrigo A. González",
+    "Cristian R. Rojas",
+    "Siqi Pan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "First-order State Space Model for Lightweight Image Super-resolution",
+   "url": "https://arxiv.org/abs/2509.08458",
+   "summary": "State space models (SSMs), particularly Mamba, have shown promise in NLP tasks and are increasingly applied to vision tasks. However, most Mamba-based vision models focus on network architecture and scan paths, with little attention to the SSM module. In order to explore the potential of SSMs, we modified the calculation process of SSM without increasing the number of parameters to improve the performance on lightweight super-resolution tasks. In this paper, we introduce the First-order State Space Model (FSSM) to improve the original Mamba module, enhancing performance by incorporating token correlations. We apply a first-order hold condition in SSMs, derive the new discretized form, and…",
+   "published": "2025-09-10",
+   "authors": [
+    "Yujie Zhu",
+    "Xinyi Zhang",
+    "Yekai Lu",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: First-order hold",
+   "url": "https://en.wikipedia.org/wiki/First-order_hold"
+  },
+  {
+   "title": "Improving the Closed-Loop Tracking Performance Using the First-Order Hold Sensing Technique with Experiments",
+   "url": "https://arxiv.org/abs/1801.01263"
+  },
+  {
+   "title": "Consistent identification of continuous-time systems under multisine input signal excitation",
+   "url": "https://arxiv.org/abs/2005.02662"
+  },
+  {
+   "title": "First-order State Space Model for Lightweight Image Super-resolution",
+   "url": "https://arxiv.org/abs/2509.08458"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"First-order hold\" (revision 1369639860), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/First-order_hold",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

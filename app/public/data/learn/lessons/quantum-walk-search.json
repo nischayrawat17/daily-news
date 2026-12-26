@@ -1,0 +1,92 @@
+{
+ "id": "quantum-walk-search",
+ "title": "Quantum walk search",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T00:58:31+00:00",
+ "tldr": "In the context of quantum computing, the quantum walk search (sometimes regarded as QFS, similar to DFS and BFS) is a quantum algorithm for finding a marked node in a graph. The concept of a quantum walk is inspired by classical random walks, in which a walker moves randomly through a graph or lattice.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In a classical random walk, the position of the walker can be described using a probability distribution over the different nodes of the graph. In a quantum walk, on the other hand, the walker is represented by a quantum state, which can be in a superposition of several locations simultaneously. Search algorithms based on quantum walks have the potential to find applications in various fields, including optimization, machine learning, cryptography, and network analysis. The efficiency and probability of success of a quantum walk search depend heavily on the structure of the search space. In general, quantum walk search algorithms offer an asymptotic quadratic speedup similar to that of Grover's algorithm. One of the first works on the application of quantum walk to search problems was proposed by Neil Shenvi, Julia Kempe, and K. Birgitta Whaley.\n\n### Classical problem description\n\nGiven a search space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> and a subset <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi><mo stretchy=\"false\">⊆</mo><mi>X</mi></mstyle></mrow></math> which contains the marked elements, a probabilistic search algorithm samples an element <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mi>X</mi></mstyle></mrow></math> uniformly at random at each step, until it finds a marked element from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math>. If we define <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϵ</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mi>M</mi><mo stretchy=\"false\">|</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mo stretchy=\"false\">|</mo><mi>N</mi><mo stretchy=\"false\">|</mo></mstyle></mrow></math> as the fraction of marked elements, a procedure of that kind must be repeated <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><mi>ϵ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> times to find a marked element.\n\nIf we have information about the structure of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> we can model it as a graph <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>V</mi><mo>,</mo><mi>E</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where every vertex <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>v</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">}</mo></mstyle></mrow></math> represents a sample from the search space with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>X</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><mi>n</mi></mstyle></mrow></math>, while the edges represent the conditional probability to sample the next element starting from the current sample.\n\nWe perform a search by starting from a random vertex <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>and, if it does not belong to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math>, we sample the next vertex <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>v</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> among the ones connected to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math>. This procedure is known as random walk search.\n\n### Algorithm description\n\nThe quantum walk search algorithm was first proposed by Magniez et al., also known as MNRS algorithm, and is based on the quantum walk formulation proposed by Mario Szegedy. The walk is performed on the directed edges of the graph so to represent the quantum state associated with the search space we need two quantum registers <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>i</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>j</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, which correspond to the edge from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>v</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>v</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math>. To easily understand how it works, the algorithm can be explained through its geometric interpretation. We first define <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><mrow><msqrt><msub><mi>P</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub></msqrt></mrow><mo stretchy=\"false\">|</mo><mi>j</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> as the uniform superposition over the neighbours of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>i</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. We additionally define the superposition over the marked and non-marked states, often referred to as the good and bad states, as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>G</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mrow><mo stretchy=\"false\">|</mo><mi>M</mi><mo stretchy=\"false\">|</mo></mrow></msqrt></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">∈</mo><mi>M</mi></mrow></mrow></munder><mo stretchy=\"false\">|</mo><mi>i</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>B</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><mrow><mi>X</mi><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">|</mo><mi>M</mi><mo stretchy=\"false\">|</mo></mrow></msqrt></mrow></mrow></mfrac></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">∉</mo><mi>M</mi></mrow></mrow></munder><mo stretchy=\"false\">|</mo><mi>i</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> is the set of marked elements.\n\n### Hypercube example\n\nThis is an example of how to apply the quantum walk search on a hypercube graph.\n\nAlthough in the original description Szegedy quantum walks are used, for this example we show the use of coined quantum walk as it is more intuitive to understand. In any case, the two formalizations turn out to be equivalent under specific assumptions.\n\nThe search space is a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>-hypercube with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><mn>4</mn></mstyle></mrow></math>, it has <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>V</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><msup><mn>2</mn><mrow><mn>4</mn></mrow></msup></mstyle></mrow></math> vertices and it has a degree equal to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>4</mn></mstyle></mrow></math>. Each node <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>v</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> can be labeled with a binary string of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>4</mn></mstyle></mrow></math> bits and two nodes are connected by an edge if their Hamming distance is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>1</mn></mstyle></mrow></math>. To set up the quantum walk search we need a coin register of dimension <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℋ</mi></mrow><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> to encode all the possible directions which a walker can choose and a vertex register of dimension <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℋ</mi></mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></mrow></msup></mstyle></mrow></math>to represent the vertices.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The following applications are based on quantum walk on Johnson graph <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>J</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo>,</mo><mi>k</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nElement distinctness\n\nGiven a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> defined on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">{</mo><mi>n</mi><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, it asks to find two distinct elements <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mi>n</mi><mo stretchy=\"false\">}</mo></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>i</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> if there exist such a pair.\n\nMatrix product verification\n\nGiven three <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math> matrices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mo>,</mo><mi>B</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math>, the problem asks to verify if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mi>B</mi><mo stretchy=\"false\">=</mo><mi>C</mi></mstyle></mrow></math> or otherwise find the indices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo>,</mo><mi>j</mi></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>A</mi><mi>B</mi><msub><mo stretchy=\"false\">)</mo><mrow><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">≠</mo><msub><mi>C</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>j</mi></mrow></mrow></msub></mstyle></mrow></math>.\n\nTriangle\n\nA triangle is a complete subgraph on three vertices part of an undirected graph <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>. Given the adjacent matrix of a graph the problem asks to find a triangle if there is any.",
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Quantum walk",
+  "Quantum algorithm",
+  "BHT algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum walk search?",
+   "back": "In the context of quantum computing, the quantum walk search (sometimes regarded as QFS, similar to DFS and BFS) is a quantum algorithm for finding a marked node in a graph. The concept of a quantum walk is inspired by classical random walks, in which a walker moves randomly through a graph or lattice."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum-walk search in motion",
+   "url": "https://arxiv.org/abs/2310.14345",
+   "summary": "In quantum computing, the quantum walk search algorithm is designed for locating fixed marked nodes within a graph. However, when multiple marked nodes exist, the conventional search algorithm lacks the capacity to simultaneously amplify the marked nodes as well as identify the correct chronological ordering between the marked nodes, if any. To address this limitation, we explore a potential extension of the algorithm by introducing additional quantum states to label the marked nodes. The labels resolve the ambiguity of simultaneous amplification of the marked nodes. Additionally, by associating the label states with a chronological ordering, we can extend the algorithm to track a moving…",
+   "published": "2023-10-22",
+   "authors": [
+    "Himanshu Sahu",
+    "Kallol Sen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Generalized exceptional quantum walk search",
+   "url": "https://arxiv.org/abs/2011.01629",
+   "summary": "We mainly study exceptional configuration for coined quantum walk search. For searching on a two-dimensional grid by AKR algorithm, we find some new classes of exceptional configurations that cannot be found by the AKR algorithm effectively and the known diagonal configuration can be regarded as its special case. Meanwhile, we give two modified quantum walk models that can improve the success probability in the exceptional configurations by numerical simulation. Furthermore, we introduce the concept of generalized exceptional configuration and consider search by quantum walk on a cycle with Grover coin. We find that the most natural coin combination model (G,-), where G is a Grover…",
+   "published": "2020-11-03",
+   "authors": [
+    "Meng Li",
+    "Yun Shang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Stationary States in Quantum Walk Search",
+   "url": "https://arxiv.org/abs/1608.00136",
+   "summary": "When classically searching a database, having additional correct answers makes the search easier. For a discrete-time quantum walk searching a graph for a marked vertex, however, additional marked vertices can make the search harder by causing the system to approximately begin in a stationary state, so the system fails to evolve. In this paper, we completely characterize the stationary states, or 1-eigenvectors, of the quantum walk search operator for general graphs and configurations of marked vertices by decomposing their amplitudes into uniform and flip states. This infinitely expands the number of known stationary states and gives an optimization procedure to find the stationary state…",
+   "published": "2016-07-30",
+   "authors": [
+    "Krišjānis Prūsis",
+    "Jevgēnijs Vihrovs",
+    "Thomas G. Wong"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum walk search",
+   "url": "https://en.wikipedia.org/wiki/Quantum_walk_search"
+  },
+  {
+   "title": "Quantum-walk search in motion",
+   "url": "https://arxiv.org/abs/2310.14345"
+  },
+  {
+   "title": "Generalized exceptional quantum walk search",
+   "url": "https://arxiv.org/abs/2011.01629"
+  },
+  {
+   "title": "Stationary States in Quantum Walk Search",
+   "url": "https://arxiv.org/abs/1608.00136"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum walk search\" (revision 1388556873), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_walk_search",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

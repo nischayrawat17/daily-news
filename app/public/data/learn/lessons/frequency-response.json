@@ -1,0 +1,92 @@
+{
+ "id": "frequency-response",
+ "title": "Frequency response",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T00:59:27+00:00",
+ "tldr": "In signal processing, electronics and mechanical vibration, the frequency response of a system is the quantitative measure of the magnitude and phase of the output as a function of input frequency. The frequency response is widely used in the design and analysis of systems, such as audio equipment and control systems, where they simplify mathematical analysis by converting governing differential equations into algebraic equations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In an audio system, it may be used to minimize audible distortion by designing components (such as microphones, amplifiers and loudspeakers) so that the overall response is as flat (uniform) as possible across the system's bandwidth. In control systems, such as a vehicle's cruise control, it may be used to assess system stability, often through the use of Bode plots. Systems with a specific frequency response can be designed using analog and digital filters. The frequency response characterizes systems in the frequency domain, just as the impulse response characterizes systems in the time domain.\n\n### Measurement and plotting\n\nMeasuring the frequency response typically involves exciting the system with an input signal and measuring the resulting output signal, calculating the frequency spectra of the two signals (for example, using the fast Fourier transform for discrete signals), and comparing the spectra to isolate the effect of the system. In linear systems, the frequency range of the input signal should cover the frequency range of interest.\n\nSeveral methods using different input signals may be used to measure the frequency response of a system, including:\n\n- Applying constant amplitude sinusoids stepped through a range of frequencies and comparing the amplitude and phase shift of the output relative to the input.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In the audible range, frequency response is usually referred to in connection with electronic amplifiers, microphones and loudspeakers. Radio spectrum frequency response can refer to measurements of coaxial cable, twisted-pair cable, video switching equipment, Wireless communications devices, and antenna systems. Infrasonic frequency response measurements include earthquakes and electroencephalography (brain waves).\n\nFrequency response curves are often used to indicate the accuracy of electronic components or systems. When a system or component reproduces all desired input signals with no emphasis or attenuation of a particular frequency band, the system or component is said to be \"flat\", or to have a flat frequency response curve. In other cases, 3D-form of frequency response graphs are sometimes used.\n\nFrequency response requirements differ depending on the application.",
+ "connections": [
+  "Signal processing",
+  "Impulse response",
+  "Transient response",
+  "Bandwidth (signal processing)",
+  "Fast Fourier transform"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Frequency response?",
+   "back": "In signal processing, electronics and mechanical vibration, the frequency response of a system is the quantitative measure of the magnitude and phase of the output as a function of input frequency. The frequency response is widely used in the design and analysis of systems, such as audio equipment and control systems, where they simplify mathematical analysis by converting governing differential equations into algebraic equations."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Frequency Response Characteristic (FRC) Curve and Fast Frequency Response Assessment in High Renewable Power Systems",
+   "url": "https://arxiv.org/abs/2010.13623",
+   "summary": "This paper introduces a frequency response characteristic (FRC) curve and its application in high renewable power systems. In addition, the paper presents a method for fast frequency response assessment and frequency nadir prediction without performing dynamic simulations using detailed models. The proposed FRC curve and fast frequency response assessment method are useful for operators to understand frequency response performance of high renewable systems in real time.",
+   "published": "2020-10-21",
+   "authors": [
+    "Shutang You"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "On the hierarchical Bayesian modelling of frequency response functions",
+   "url": "https://arxiv.org/abs/2307.06263",
+   "summary": "For situations that may benefit from information sharing among datasets, e.g., population-based SHM of similar structures, the hierarchical Bayesian approach provides a useful modelling structure. Hierarchical Bayesian models learn statistical distributions at the population (or parent) and the domain levels simultaneously, to bolster statistical strength among the parameters. As a result, variance is reduced among the parameter estimates, particularly when data are limited. In this paper, a combined probabilistic FRF model is developed for a small population of nominally-identical helicopter blades, using a hierarchical Bayesian structure, to support information transfer in the context of…",
+   "published": "2023-07-12",
+   "authors": [
+    "T. A. Dardeno",
+    "K. Worden",
+    "N. Dervilis",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Approximating the Frequency Response of Contractive Systems",
+   "url": "https://arxiv.org/abs/1702.06576",
+   "summary": "We consider contractive systems whose trajectories evolve on a compact and convex state-space. It is well-known that if the time-varying vector field of the system is periodic then the system admits a unique globally asymptotically stable periodic solution. Obtaining explicit information on this periodic solution and its dependence on various parameters is important both theoretically and in numerous applications. We develop an approach for approximating such a periodic trajectory using the periodic trajectory of a simpler system (e.g. an LTI system). Our approximation includes an error bound that is based on the input-to-state stability property of contractive systems. We show that in some…",
+   "published": "2017-02-21",
+   "authors": [
+    "Michael Margaliot",
+    "Samuel Coogan"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Frequency response",
+   "url": "https://en.wikipedia.org/wiki/Frequency_response"
+  },
+  {
+   "title": "Frequency Response Characteristic (FRC) Curve and Fast Frequency Response Assessment in High Renewable Power Systems",
+   "url": "https://arxiv.org/abs/2010.13623"
+  },
+  {
+   "title": "On the hierarchical Bayesian modelling of frequency response functions",
+   "url": "https://arxiv.org/abs/2307.06263"
+  },
+  {
+   "title": "Approximating the Frequency Response of Contractive Systems",
+   "url": "https://arxiv.org/abs/1702.06576"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Frequency response\" (revision 1379040966), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Frequency_response",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

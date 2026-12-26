@@ -1,0 +1,94 @@
+{
+ "id": "active-learning-machine-learning",
+ "title": "Active learning (machine learning)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T01:00:00+00:00",
+ "tldr": "Active learning is a special case of machine learning in which a learning algorithm can interactively query a human user (or some other information source) to label new data points with the desired outputs. The human user must possess expertise in the problem domain, including the ability to consult authoritative sources when necessary.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In statistics literature, it is sometimes also called optimal experimental design. The information source is also called *teacher* or *oracle*. There are situations in which unlabeled data is abundant but manual labeling is expensive. In such a scenario, learning algorithms can actively query the teacher for labels. Since the learner chooses the examples, the number of examples to learn a concept can often be much lower than the number required in normal supervised learning. However, there is a risk that the algorithm is overwhelmed by uninformative examples. Recent developments are dedicated to multi-label active learning, hybrid active learning and active learning in a single-pass (on-line) context, combining concepts from the field of machine learning (e.g.\n\n### Definitions\n\nLet T be the total set of all data under consideration. For example, in a protein engineering problem, T would include all proteins that are known to have a certain interesting activity and all additional proteins that one might want to test for that activity.\n\nDuring each iteration, i, T is broken up into three subsets\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐓</mi></mrow><mrow><mrow><mi>K</mi><mo>,</mo><mi>i</mi></mrow></mrow></msub></mstyle></mrow></math>: Data points where the label is known.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐓</mi></mrow><mrow><mrow><mi>U</mi><mo>,</mo><mi>i</mi></mrow></mrow></msub></mstyle></mrow></math>: Data points where the label is unknown.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐓</mi></mrow><mrow><mrow><mi>C</mi><mo>,</mo><mi>i</mi></mrow></mrow></msub></mstyle></mrow></math>: A subset of TU,i that is chosen to be labeled.\n\nMost of the current research in active learning involves the best method to choose the data points for TC,i.\n\n### Scenarios\n\n- Pool-based sampling: In this approach, which is the most well known scenario, the learning algorithm attempts to evaluate *the entire dataset* before selecting data points (instances) for labeling. It is often initially trained on a fully labeled subset of the data using a machine-learning method such as logistic regression or SVM that yields class-membership probabilities for individual data instances. The candidate instances are those for which the prediction is most ambiguous. Instances are drawn from the entire data pool and assigned a confidence score, a measurement of how well the learner \"understands\" the data. The system then selects the instances for which it is the least confident and queries the teacher for the labels.\n\n### Query strategies\n\nAlgorithms for determining which data points should be labeled can be organized into a number of different categories, based upon their purpose:\n\n- Balance exploration and exploitation: the choice of examples to label is seen as a dilemma between the exploration and the exploitation over the data space representation. This strategy manages this compromise by modelling the active learning problem as a contextual bandit problem. For example, Bouneffouf et al. propose a sequential algorithm named Active Thompson Sampling (ATS), which, in each round, assigns a sampling distribution on the pool, samples one point from this distribution, and queries the oracle for this sample point label.\n- Expected model change: label those points that would most change the current model.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning",
+  "Machine learning",
+  "Reinforcement learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Active learning?",
+   "back": "Active learning is a special case of machine learning in which a learning algorithm can interactively query a human user (or some other information source) to label new data points with the desired outputs. The human user must possess expertise in the problem domain, including the ability to consult authoritative sources when necessary."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Improving Active Learning in Systematic Reviews",
+   "url": "https://arxiv.org/abs/1801.09496",
+   "summary": "Systematic reviews are essential to summarizing the results of different clinical and social science studies. The first step in a systematic review task is to identify all the studies relevant to the review. The task of identifying relevant studies for a given systematic review is usually performed manually, and as a result, involves substantial amounts of expensive human resource. Lately, there have been some attempts to reduce this manual effort using active learning. In this work, we build upon some such existing techniques, and validate by experimenting on a larger and comprehensive dataset than has been attempted until now. Our experiments provide insights on the use of different…",
+   "published": "2018-01-29",
+   "authors": [
+    "Gaurav Singh",
+    "James Thomas",
+    "John Shawe-Taylor"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Deep Active Learning",
+   "url": "https://arxiv.org/abs/2009.00236",
+   "summary": "Active learning (AL) attempts to maximize the performance gain of the model by marking the fewest samples. Deep learning (DL) is greedy for data and requires a large amount of data supply to optimize massive parameters, so that the model learns how to extract high-quality features. In recent years, due to the rapid development of internet technology, we are in an era of information torrents and we have massive amounts of data. In this way, DL has aroused strong interest of researchers and has been rapidly developed. Compared with DL, researchers have relatively low interest in AL. This is mainly because before the rise of DL, traditional machine learning requires relatively few labeled…",
+   "published": "2020-08-30",
+   "authors": [
+    "Pengzhen Ren",
+    "Yun Xiao",
+    "Xiaojun Chang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Active learning for data streams: a survey",
+   "url": "https://arxiv.org/abs/2302.08893",
+   "summary": "Online active learning is a paradigm in machine learning that aims to select the most informative data points to label from a data stream. The problem of minimizing the cost associated with collecting labeled observations has gained a lot of attention in recent years, particularly in real-world applications where data is only available in an unlabeled form. Annotating each observation can be time-consuming and costly, making it difficult to obtain large amounts of labeled data. To overcome this issue, many active learning strategies have been proposed in the last decades, aiming to select the most informative observations for labeling in order to improve the performance of machine learning…",
+   "published": "2023-02-17",
+   "authors": [
+    "Davide Cacciarelli",
+    "Murat Kulahci"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Active learning (machine learning)",
+   "url": "https://en.wikipedia.org/wiki/Active_learning_(machine_learning)"
+  },
+  {
+   "title": "Improving Active Learning in Systematic Reviews",
+   "url": "https://arxiv.org/abs/1801.09496"
+  },
+  {
+   "title": "A Survey of Deep Active Learning",
+   "url": "https://arxiv.org/abs/2009.00236"
+  },
+  {
+   "title": "Active learning for data streams: a survey",
+   "url": "https://arxiv.org/abs/2302.08893"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Active learning (machine learning)\" (revision 1390073700), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Active_learning_(machine_learning)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

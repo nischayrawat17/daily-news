@@ -1,0 +1,93 @@
+{
+ "id": "simon-s-problem",
+ "title": "Simon's problem",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T01:00:13+00:00",
+ "tldr": "In computational complexity theory and quantum computing, Simon's problem is a computational problem that is proven to be solved exponentially faster on a quantum computer than on a classical (that is, traditional) computer. The quantum algorithm solving Simon's problem, usually called Simon's algorithm, served as the inspiration for Shor's algorithm.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Both problems are special cases of the abelian hidden subgroup problem, which is now known to have efficient quantum algorithms. The problem is set in the model of decision tree complexity or query complexity and was conceived by Daniel R. Simon in 1994. Simon exhibited a quantum algorithm that solves Simon's problem exponentially faster with exponentially fewer queries than the best probabilistic (or deterministic) classical algorithm. In particular, Simon's algorithm uses a linear number of queries and any classical probabilistic algorithm must use an exponential number of queries. This problem yields an oracle separation between the complexity classes BPP (bounded-error classical query complexity) and BQP (bounded-error quantum query complexity).\n\n### Problem description\n\nSimon's problem considers access to a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>m</mi></mrow></msup><mo>,</mo><mspace width=\"0.278em\"></mspace><mi>m</mi><mo stretchy=\"false\">≥</mo><mi>n</mi></mstyle></mrow></math> as implemented by a black box or an oracle. This function is promised to be either a one-to-one function, or a two-to-one function; if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is two-to-one, it is furthermore promised that two inputs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup></mstyle></mrow></math> evaluate to the same value if and only if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup></mstyle></mrow></math> differ in a fixed set of bits. I.e.,\n\nIf <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is not one-to-one, it is promised that there exists a non-zero <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> such that, for all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">≠</mo><msup><mi>x</mi><mo>′</mo></msup></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msup><mi>x</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> if and only if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup><mo stretchy=\"false\">=</mo><mi>x</mi><mo stretchy=\"false\">⊕</mo><mi>s</mi></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⊕</mo></mstyle></mrow></math> denotes bitwise exclusive-or. Simon's problem asks, in its decision version, whether <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is one-to-one or two-to-one. In its non-decision version, Simon's problem asks whether <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is one-to-one or what is the value of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math> (as defined above). The goal is to solve this task with the least number of queries (evaluations) of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math>.\n\n### Simon's algorithm\n\nThe algorithm as a whole uses a subroutine to execute the following two steps:\n\n- Run the quantum subroutine an expected <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> times to get a list of linearly independent bitstrings <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>y</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math>.\n- Each <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>k</mi></mrow></msub></mstyle></mrow></math> satisfies <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">⋅</mo><mi>s</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, so we can solve the system of equations this produces to get <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>.\n\nQuantum subroutine. The quantum circuit (see the picture) is the implementation of the quantum part of Simon's algorithm. The quantum subroutine of the algorithm makes use of the Hadamard transform<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>H</mi><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>n</mi></mrow></mrow></msup><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></msqrt></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">⋅</mo><mi>j</mi></mrow></mrow></msup><mo stretchy=\"false\">|</mo><mi>j</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo stretchy=\"false\">⋅</mo><mi>j</mi><mo stretchy=\"false\">=</mo><msub><mi>k</mi><mrow><mn>1</mn></mrow></msub><msub><mi>j</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">⊕</mo><mo stretchy=\"false\">…</mo><mo stretchy=\"false\">⊕</mo><msub><mi>k</mi><mrow><mi>n</mi></mrow></msub><msub><mi>j</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⊕</mo></mstyle></mrow></math> denotes XOR.\n\nFirst, the algorithm starts with two registers, initialized to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><msup><mo stretchy=\"false\">⟩</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>n</mi></mrow></mrow></msup><mo stretchy=\"false\">|</mo><mn>0</mn><msup><mo stretchy=\"false\">⟩</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math>. Then, we apply the Hadamard transform to the first register, which gives the state\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></msqrt></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mn>0</mn><msup><mo stretchy=\"false\">⟩</mo><mrow><mrow><mo stretchy=\"false\">⊗</mo><mi>n</mi></mrow></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nQuery the oracle <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math> to get the state\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><msqrt><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup></msqrt></mrow></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><msup><mn>2</mn><mrow><mi>n</mi></mrow></msup><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><mo stretchy=\"false\">|</mo><mi>k</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>.\n\n### Explicit examples of Simon's algorithm for few qubits\n\nOne qubit. Consider the simplest instance of the algorithm, with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>. In this case evolving the input state through an Hadamard gate and the oracle results in the state (up to renormalization):\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">|</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nIf <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>, that is, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, then measuring the second register always gives the outcome <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, and always results in the first register collapsing to the state (up to renormalization):\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThus applying an Hadamard and measuring the first register always gives the outcome <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. On the other hand, if <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi></mstyle></mrow></math> is one-to-one, that is, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math>, then measuring the first register after the second Hadamard can result in both <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, with equal probability.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "Kane quantum computer",
+  "One-way quantum computer",
+  "Topological quantum computer"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Simon's problem?",
+   "back": "In computational complexity theory and quantum computing, Simon's problem is a computational problem that is proven to be solved exponentially faster on a quantum computer than on a classical (that is, traditional) computer. The quantum algorithm solving Simon's problem, usually called Simon's algorithm, served as the inspiration for Shor's algorithm."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Simon's problem for linear functions",
+   "url": "https://arxiv.org/abs/1810.12030",
+   "summary": "Simon's problem asks the following: determine if a function $f: \\{0,1\\}^n \\rightarrow \\{0,1\\}^n$ is one-to-one or if there exists a unique $s \\in \\{0,1\\}^n$ such that $f(x) = f(x \\oplus s)$ for all $x \\in \\{0,1\\}^n$, given the promise that exactly one of the two holds. A classical algorithm that can solve this problem for every $f$ requires $2^{Ω(n)}$ queries to $f$. Simon showed that there is a quantum algorithm that can solve this promise problem for every $f$ using only $\\mathcal O(n)$ quantum queries to $f$. A matching lower bound on the number of quantum queries was given by Koiran et al., even for functions $f: {\\mathbb{F}_p^n} \\to {\\mathbb{F}_p^n}$. We give a short proof that…",
+   "published": "2018-10-29",
+   "authors": [
+    "Joran van Apeldoorn",
+    "Sander Gribling"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Distributed quantum algorithm for Simon's problem",
+   "url": "https://arxiv.org/abs/2204.11388",
+   "summary": "Limited by today's physical devices, quantum circuits are usually noisy and difficult to be designed deeply. The novel computing architecture of distributed quantum computing is expected to reduce the noise and depth of quantum circuits. In this paper, we study the Simon's problem in distributed scenarios and design a distributed quantum algorithm to solve the problem. The algorithm proposed by us has the advantage of exponential acceleration compared with the classical distributed computing, and has the advantage of square acceleration compared with the best distributed quantum algorithm proposed before. In particular, the previous distributed quantum algorithm for Simon's problem can not…",
+   "published": "2022-04-25",
+   "authors": [
+    "Jiawei Tan",
+    "Ligang Xiao",
+    "Daowen Qiu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Improved distributed quantum algorithm for Simon's problem",
+   "url": "https://arxiv.org/abs/2504.09605",
+   "summary": "Simon's problem is one of the most important problems demonstrating the power of quantum computing. Recently, an interesting distributed quantum algorithm for Simon's problem was proposed, where a key sorting operator requiring a large number of qubits was employed. In this paper, we design an improved distributed quantum algorithm for Simon's problem without using sorting operators, and our algorithm has the advantage of reducing half number of qubits required for a single computing node. Moreover, our algorithm does not involve the classical search process.",
+   "published": "2025-04-13",
+   "authors": [
+    "Hao Li",
+    "Daowen Qiu"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Simon's problem",
+   "url": "https://en.wikipedia.org/wiki/Simon%27s_problem"
+  },
+  {
+   "title": "Simon's problem for linear functions",
+   "url": "https://arxiv.org/abs/1810.12030"
+  },
+  {
+   "title": "Distributed quantum algorithm for Simon's problem",
+   "url": "https://arxiv.org/abs/2204.11388"
+  },
+  {
+   "title": "Improved distributed quantum algorithm for Simon's problem",
+   "url": "https://arxiv.org/abs/2504.09605"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Simon's problem\" (revision 1344411835), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Simon%27s_problem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

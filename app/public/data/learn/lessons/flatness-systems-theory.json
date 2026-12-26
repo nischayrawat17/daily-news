@@ -1,0 +1,93 @@
+{
+ "id": "flatness-systems-theory",
+ "title": "Flatness (systems theory)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T00:59:13+00:00",
+ "tldr": "Flatness in systems theory is a system property that extends the notion of controllability from linear systems to nonlinear dynamical systems. A system that has the flatness property is called a *flat system*.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Flat systems have a (fictitious) *flat output*, which can be used to explicitly express all states and inputs in terms of the flat output and a finite number of its derivatives.\n\n### Definition\n\nA nonlinear system\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝐟</mi></mrow><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo><mo>,</mo><mspace width=\"1em\"></mspace><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mn>0</mn></mrow></msub><mo>,</mo><mspace width=\"1em\"></mspace><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><msup><mi>R</mi><mrow><mi>m</mi></mrow></msup><mo>,</mo><mspace width=\"1em\"></mspace><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><msup><mi>R</mi><mrow><mi>n</mi></mrow></msup><mo>,</mo><mrow><mtext>Rank</mtext></mrow><mrow><mfrac><mrow><mrow><mi>∂</mi><mrow><mi>𝐟</mi></mrow><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo>,</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>∂</mi><mrow><mi>𝐮</mi></mrow></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mi>m</mi></mstyle></mrow></math>\n\nis flat, if there exists an output\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>y</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nthat satisfies the following conditions:\n\n- The signals <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><mi>m</mi></mstyle></mrow></math> are representable as functions of the states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><mi>n</mi></mstyle></mrow></math> and inputs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>u</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><mi>m</mi></mstyle></mrow></math> and a finite number of derivatives with respect to time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>u</mi><mrow><mi>i</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msubsup><mo>,</mo><mi>k</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><msub><mi>α</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math>: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">Φ</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo>,</mo><mrow><mi>𝐮</mi></mrow><mo>,</mo><mover><mrow><mi>𝐮</mi></mrow><mo>˙</mo></mover><mo>,</mo><mi>...</mi><mo>,</mo><msup><mrow><mi>𝐮</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>α</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n- The states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><mi>n</mi></mstyle></mrow></math> and inputs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>u</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><mi>m</mi></mstyle></mrow></math> are representable as functions of the outputs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><mi>m</mi></mstyle></mrow></math> and of its derivatives with respect to time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>y</mi><mrow><mi>i</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msubsup><mo>,</mo><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mi>...</mi><mo>,</mo><mi>m</mi></mstyle></mrow></math>.\n- The components of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐲</mi></mrow></mstyle></mrow></math> are differentially independent, that is, they satisfy no differential equation of the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐲</mi></mrow><mo>,</mo><mover><mrow><mi>𝐲</mi></mrow><mo>˙</mo></mover><mo>,</mo><mi>...</mi><mo>,</mo><msup><mrow><mi>𝐲</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>γ</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mn>𝟎</mn></mrow></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> is not the null function.\n\n### Relation to controllability of linear systems\n\nA linear system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mrow><mi>𝐱</mi></mrow><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝐀</mi></mrow><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mrow><mi>𝐁</mi></mrow><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>,</mo><mspace width=\"1em\"></mspace><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> with the same signal dimensions for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow><mo>,</mo><mrow><mi>𝐮</mi></mrow></mstyle></mrow></math> as the nonlinear system is flat, if and only if it is controllable, hence both flatness and controllability are interchangeable terms.\n\n### Significance\n\nThe flatness property is useful for both the analysis of and controller synthesis for nonlinear dynamical systems. It is particularly advantageous for solving trajectory planning problems and asymptotical setpoint following control.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Flat pseudospectral method"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Flatness?",
+   "back": "Flatness in systems theory is a system property that extends the notion of controllability from linear systems to nonlinear dynamical systems. A system that has the flatness property is called a *flat system*."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Flatness After All?",
+   "url": "https://arxiv.org/abs/2506.17809",
+   "summary": "Recent literature generalization in deep learning has examined the relationship between the curvature of the loss function at minima and generalization, mainly in the context of overparameterized neural networks. A key observation is that \"flat\" minima tend to generalize better than \"sharp\" minima. While this idea is supported by empirical evidence, it has also been shown that deep networks can generalize even with arbitrary sharpness, as measured by either the trace or the spectral norm of the Hessian. In this paper, we argue that generalization could be assessed by measuring flatness using a soft rank measure of the Hessian. We show that when an exponential family neural network model is…",
+   "published": "2025-06-21",
+   "authors": [
+    "Neta Shoham",
+    "Liron Mor-Yosef",
+    "Haim Avron"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Relative Flatness and Generalization",
+   "url": "https://arxiv.org/abs/2001.00939",
+   "summary": "Flatness of the loss curve is conjectured to be connected to the generalization ability of machine learning models, in particular neural networks. While it has been empirically observed that flatness measures consistently correlate strongly with generalization, it is still an open theoretical problem why and under which circumstances flatness is connected to generalization, in particular in light of reparameterizations that change certain flatness measures but leave generalization unchanged. We investigate the connection between flatness and generalization by relating it to the interpolation from representative data, deriving notions of representativeness, and feature robustness. The…",
+   "published": "2020-01-03",
+   "authors": [
+    "Henning Petzka",
+    "Michael Kamp",
+    "Linara Adilova",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Adversarial Defense via Local Flatness Regularization",
+   "url": "https://arxiv.org/abs/1910.12165",
+   "summary": "Adversarial defense is a popular and important research area. Due to its intrinsic mechanism, one of the most straightforward and effective ways of defending attacks is to analyze the property of loss surface in the input space. In this paper, we define the local flatness of the loss surface as the maximum value of the chosen norm of the gradient regarding to the input within a neighborhood centered on the benign sample, and discuss the relationship between the local flatness and adversarial vulnerability. Based on the analysis, we propose a novel defense approach via regularizing the local flatness, dubbed local flatness regularization (LFR). We also demonstrate the effectiveness of the…",
+   "published": "2019-10-27",
+   "authors": [
+    "Jia Xu",
+    "Yiming Li",
+    "Yong Jiang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Flatness (systems theory)",
+   "url": "https://en.wikipedia.org/wiki/Flatness_(systems_theory)"
+  },
+  {
+   "title": "Flatness After All?",
+   "url": "https://arxiv.org/abs/2506.17809"
+  },
+  {
+   "title": "Relative Flatness and Generalization",
+   "url": "https://arxiv.org/abs/2001.00939"
+  },
+  {
+   "title": "Adversarial Defense via Local Flatness Regularization",
+   "url": "https://arxiv.org/abs/1910.12165"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Flatness (systems theory)\" (revision 1330452751), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Flatness_(systems_theory)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
