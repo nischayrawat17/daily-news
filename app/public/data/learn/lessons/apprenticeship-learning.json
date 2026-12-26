@@ -1,0 +1,93 @@
+{
+ "id": "apprenticeship-learning",
+ "title": "Apprenticeship learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T21:30:39+00:00",
+ "tldr": "In artificial intelligence, apprenticeship learning (or learning from demonstration or imitation learning) is the process of learning by observing an expert. It can be viewed as a form of supervised learning, where the training dataset consists of task executions by a demonstration teacher.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Mapping function approach\n\nMapping methods try to mimic the expert by forming a direct mapping either from states to actions or from states to reward values. For example, in 2002, researchers used such an approach to teach an AIBO robot basic soccer skills.\n\nInverse reinforcement learning approach. Inverse reinforcement learning (IRL) is the process of deriving a reward function from observed behavior. While ordinary \"reinforcement learning\" involves using rewards and punishments to learn behavior, in IRL the direction is reversed, and a robot observes a person's behavior to figure out what goal that behavior seems to be trying to achieve.\n\n### Plan approach\n\nThe system learns rules to associate preconditions and postconditions with each action. In one 1994 demonstration, a humanoid learns a generalized plan from only two demonstrations of a repetitive ball collection task.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Learning from demonstration is often explained from a perspective that the working Robot-control-system is available and the human demonstrator is using it. And indeed, if the software works, the Human operator takes the robot arm, makes a move with it, and the robot will reproduce the action later. For example, he teaches the robot arm how to put a cup under a coffeemaker and press the start button. In the replay phase, the robot is imitating this behavior 1:1, but that is not how the system works internally; it is only what the audience can observe. In reality, learning from demonstration is much more complex. One of the first works on learning by robot apprentices (anthropomorphic robots learning by imitation) was Adrian Stoica's PhD thesis in 1995.\n\nIn 1997, robotics expert Stefan Schaal was working on the Sarcos robot arm. The goal was simple: solve the pendulum s task.",
+ "connections": [
+  "Artificial intelligence",
+  "Active learning (machine learning)",
+  "Deep learning",
+  "Few-shot learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Apprenticeship learning?",
+   "back": "In artificial intelligence, apprenticeship learning (or learning from demonstration or imitation learning) is the process of learning by observing an expert. It can be viewed as a form of supervised learning, where the training dataset consists of task executions by a demonstration teacher."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Online Apprenticeship Learning",
+   "url": "https://arxiv.org/abs/2102.06924",
+   "summary": "In Apprenticeship Learning (AL), we are given a Markov Decision Process (MDP) without access to the cost function. Instead, we observe trajectories sampled by an expert that acts according to some policy. The goal is to find a policy that matches the expert's performance on some predefined set of cost functions. We introduce an online variant of AL (Online Apprenticeship Learning; OAL), where the agent is expected to perform comparably to the expert while interacting with the environment. We show that the OAL problem can be effectively solved by combining two mirror descent based no-regret algorithms: one for policy optimization and another for learning the worst case cost. By employing…",
+   "published": "2021-02-13",
+   "authors": [
+    "Lior Shani",
+    "Tom Zahavy",
+    "Shie Mannor"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Deep Apprenticeship Learning for Playing Games",
+   "url": "https://arxiv.org/abs/2205.07959",
+   "summary": "In the last decade, deep learning has achieved great success in machine learning tasks where the input data is represented with different levels of abstractions. Driven by the recent research in reinforcement learning using deep neural networks, we explore the feasibility of designing a learning model based on expert behaviour for complex, multidimensional tasks where reward function is not available. We propose a novel method for apprenticeship learning based on the previous research on supervised learning techniques in reinforcement learning. Our method is applied to video frames from Atari games in order to teach an artificial agent to play those games. Even though the reported results…",
+   "published": "2022-05-16",
+   "authors": [
+    "Dejan Markovikj"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Apprenticeship Learning via Frank-Wolfe",
+   "url": "https://arxiv.org/abs/1911.01679",
+   "summary": "We consider the applications of the Frank-Wolfe (FW) algorithm for Apprenticeship Learning (AL). In this setting, we are given a Markov Decision Process (MDP) without an explicit reward function. Instead, we observe an expert that acts according to some policy, and the goal is to find a policy whose feature expectations are closest to those of the expert policy. We formulate this problem as finding the projection of the feature expectations of the expert on the feature expectations polytope -- the convex hull of the feature expectations of all the deterministic policies in the MDP. We show that this formulation is equivalent to the AL objective and that solving this problem using the FW…",
+   "published": "2019-11-05",
+   "authors": [
+    "Tom Zahavy",
+    "Alon Cohen",
+    "Haim Kaplan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Apprenticeship learning",
+   "url": "https://en.wikipedia.org/wiki/Apprenticeship_learning"
+  },
+  {
+   "title": "Online Apprenticeship Learning",
+   "url": "https://arxiv.org/abs/2102.06924"
+  },
+  {
+   "title": "Deep Apprenticeship Learning for Playing Games",
+   "url": "https://arxiv.org/abs/2205.07959"
+  },
+  {
+   "title": "Apprenticeship Learning via Frank-Wolfe",
+   "url": "https://arxiv.org/abs/1911.01679"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Apprenticeship learning\" (revision 1388581485), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Apprenticeship_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

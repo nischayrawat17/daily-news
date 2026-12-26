@@ -1,0 +1,41 @@
+{
+ "id": "hautus-lemma",
+ "title": "Hautus lemma",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T21:30:32+00:00",
+ "tldr": "In control theory and in particular when studying the properties of a linear time-invariant system in state space form, the Hautus lemma (after Malo L. J. Hautus), also commonly known as the Popov-Belevitch-Hautus test or PBH test, gives equivalent conditions for certain properties of control systems. A special case of this result appeared first in 1963 in a paper by Elmer G. Gilbert, and was later expanded to the current PBH test with contributions by Vasile M. Popov in 1966, Vitold Belevitch in 1968, and Malo Hautus in 1969, who emphasized its applicability in proving results for linear time-invariant systems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Statement\n\nThere exist multiple forms of the lemma:\n\nHautus Lemma for controllability. The Hautus lemma for controllability says that given a square matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>M</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">ℜ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>M</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">×</mo><mi>m</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">ℜ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> the following are equivalent:\n\n- The pair <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow><mi>𝐀</mi></mrow><mo>,</mo><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is controllable\n- For all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math> it holds that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">rank</mi><mo>⁡</mo><mo stretchy=\"false\">[</mo><mi>λ</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><mo>,</mo><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mi>n</mi></mstyle></mrow></math>\n- For all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math> that are eigenvalues of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow></mstyle></mrow></math> it holds that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">rank</mi><mo>⁡</mo><mo stretchy=\"false\">[</mo><mi>λ</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><mo>,</mo><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mi>n</mi></mstyle></mrow></math>\n\nHautus Lemma for stabilizability. The Hautus lemma for stabilizability says that given a square matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>M</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">ℜ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>M</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">×</mo><mi>m</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">ℜ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> the following are equivalent:\n\n- The pair <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow><mi>𝐀</mi></mrow><mo>,</mo><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is stabilizable\n- For all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math> that are eigenvalues of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow></mstyle></mrow></math> and for which <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">ℜ</mi><mo stretchy=\"false\">(</mo><mi>λ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≥</mo><mn>0</mn></mstyle></mrow></math> it holds that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">rank</mi><mo>⁡</mo><mo stretchy=\"false\">[</mo><mi>λ</mi><mrow><mi>𝐈</mi></mrow><mo stretchy=\"false\">−</mo><mrow><mi>𝐀</mi></mrow><mo>,</mo><mrow><mi>𝐁</mi></mrow><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mi>n</mi></mstyle></mrow></math>\n\nHautus Lemma for observability. The Hautus lemma for observability says that given a square matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐀</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>M</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">ℜ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and a <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐂</mi></mrow><mo stretchy=\"false\">∈</mo><msub><mi>M</mi><mrow><mrow><mi>m</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi mathvariant=\"normal\">ℜ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> the following are equivalent:\n\n- The pair <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mrow><mi>𝐀</mi></mrow><mo>,</mo><mrow><mi>𝐂</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is observable.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hautus lemma?",
+   "back": "In control theory and in particular when studying the properties of a linear time-invariant system in state space form, the Hautus lemma (after Malo L. J. Hautus), also commonly known as the Popov-Belevitch-Hautus test or PBH test, gives equivalent conditions for certain properties of control systems. A special case of this result appeared first in 1963 in a paper by Elmer G. Gilbert, and was later expanded to the current PBH test with contributions by Vasile M. Popov in 1966, Vitold Belevitch in 1968, and Malo Hautus in 1969, who emphasized its applicability in proving results for linear time-invariant systems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Hautus lemma",
+   "url": "https://en.wikipedia.org/wiki/Hautus_lemma"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hautus lemma\" (revision 1323067282), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hautus_lemma",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "hybrid-system",
+ "title": "Hybrid system",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T21:30:46+00:00",
+ "tldr": "A hybrid system is a dynamical system that exhibits both continuous and discrete dynamic behavior – a system that can both *flow* (described by a differential equation) and *jump* (described by a state machine, automaton, or a difference equation). Often, the term \"hybrid dynamical system\" is used instead of \"hybrid system\", to distinguish from other usages of \"hybrid system\", such as the combination neural nets and fuzzy logic, or of electrical and mechanical drivelines.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A hybrid system has the benefit of encompassing a larger class of systems within its structure, allowing for more flexibility in modeling dynamic phenomena. In general, the *state* of a hybrid system is defined by the values of the *continuous variables* and a discrete *mode*. The state changes either continuously, according to a flow condition, or discretely according to a *control graph*. Continuous flow is permitted as long as so-called *invariants* hold, while discrete transitions can occur as soon as given *jump conditions* are satisfied. Discrete transitions may be associated with *events*.\n\n### Hybrid systems verification\n\nThere are approaches to automatically proving properties of hybrid systems (e.g., some of the tools mentioned below). Common techniques for proving safety of hybrid systems are computation of reachable sets, abstraction refinement, and barrier certificates.\n\nMost verification tasks are undecidable, making general verification algorithms impossible. Instead, the tools are analyzed for their capabilities on benchmark problems. A possible theoretical characterization of this is algorithms that succeed with hybrid systems verification in all robust cases implying that many problems for hybrid systems, while undecidable, are at least quasi-decidable.\n\n### Other modeling approaches\n\nTwo basic hybrid system modeling approaches can be classified, an implicit and an explicit one. The explicit approach is often represented by a hybrid automaton, a hybrid program or a hybrid Petri net. The implicit approach is often represented by guarded equations to result in systems of differential algebraic equations (DAEs) where the active equations may change, for example by means of a hybrid bond graph.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Formal verification",
+  "Internet",
+  "Joint spectral radius"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hybrid system?",
+   "back": "A hybrid system is a dynamical system that exhibits both continuous and discrete dynamic behavior – a system that can both *flow* (described by a differential equation) and *jump* (described by a state machine, automaton, or a difference equation). Often, the term \"hybrid dynamical system\" is used instead of \"hybrid system\", to distinguish from other usages of \"hybrid system\", such as the combination neural nets and fuzzy logic, or of electrical and mechanical drivelines."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Automated Verification and Synthesis of Stochastic Hybrid Systems: A Survey",
+   "url": "https://arxiv.org/abs/2101.07491",
+   "summary": "Stochastic hybrid systems have received significant attentions as a relevant modelling framework describing many systems, from engineering to the life sciences: they enable the study of numerous applications, including transportation networks, biological systems and chemical reaction networks, smart energy and power grids, and beyond. Automated verification and policy synthesis for stochastic hybrid systems can be inherently challenging: this is due to the heterogeneity of their dynamics (presence of continuous and discrete components), the presence of uncertainty, and in some applications the large dimension of state and input sets. Over the past few years, a few hundred articles have…",
+   "published": "2021-01-19",
+   "authors": [
+    "Abolfazl Lavaei",
+    "Sadegh Soudjani",
+    "Alessandro Abate",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Hybrid system identification using switching density networks",
+   "url": "https://arxiv.org/abs/1907.04360",
+   "summary": "Behaviour cloning is a commonly used strategy for imitation learning and can be extremely effective in constrained domains. However, in cases where the dynamics of an environment may be state dependent and varying, behaviour cloning places a burden on model capacity and the number of demonstrations required. This paper introduces switching density networks, which rely on a categorical reparametrisation for hybrid system identification. This results in a network comprising a classification layer that is followed by a regression layer. We use switching density networks to predict the parameters of hybrid control laws, which are toggled by a switching layer to produce different controller…",
+   "published": "2019-07-09",
+   "authors": [
+    "Michael Burke",
+    "Yordan Hristov",
+    "Subramanian Ramamoorthy"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Linear Hybrid System Falsification With Descent",
+   "url": "https://arxiv.org/abs/1105.1733",
+   "summary": "In this paper, we address the problem of local search for the falsification of hybrid automata with affine dynamics. Namely, if we are given a sequence of locations and a maximum simulation time, we return the trajectory that comes the closest to the unsafe set. In order to solve this problem, we formulate it as a differentiable optimization problem which we solve using Sequential Quadratic Programming. The purpose of developing such a local search method is to combine it with high level stochastic optimization algorithms in order to falsify hybrid systems with complex discrete dynamics and high dimensional continuous spaces. Experimental results indicate that indeed the local search…",
+   "published": "2011-05-09",
+   "authors": [
+    "Houssam Abbas",
+    "Georgios Fainekos"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hybrid system",
+   "url": "https://en.wikipedia.org/wiki/Hybrid_system"
+  },
+  {
+   "title": "Automated Verification and Synthesis of Stochastic Hybrid Systems: A Survey",
+   "url": "https://arxiv.org/abs/2101.07491"
+  },
+  {
+   "title": "Hybrid system identification using switching density networks",
+   "url": "https://arxiv.org/abs/1907.04360"
+  },
+  {
+   "title": "Linear Hybrid System Falsification With Descent",
+   "url": "https://arxiv.org/abs/1105.1733"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hybrid system\" (revision 1374119066), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hybrid_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

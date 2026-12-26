@@ -1,0 +1,104 @@
+{
+ "id": "darpa-quantum-network",
+ "title": "DARPA Quantum Network",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T21:30:01+00:00",
+ "tldr": "The DARPA Quantum Network (2002–2007) was the world's first quantum key distribution (QKD) network, operating 10 optical nodes across Boston and Cambridge, Massachusetts. It became fully operational on October 23, 2003 in BBN's laboratories, and in June 2004 was fielded through dark fiber under the streets of Cambridge and Boston, where it ran continuously for over 3 years.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The project also created and fielded the world's first superconducting nanowire single-photon detector. It was sponsored by DARPA as part of the QuIST program, and built and operated by BBN Technologies in close collaboration with colleagues at Harvard University and the Boston University Photonics Center. The DARPA Quantum Network was fully compatible with standard Internet technology, and could provide QKD-derived key material to create Virtual Private Networks, to support IPsec or other authentication, or for any other purpose. All control mechanisms and protocols were implemented in the Unix kernel and field-programmable gate arrays. QKD-derived key material was routinely used for video-conferencing or other applications. The DARPA Quantum Network was built in stages.\n\n### Selected papers\n\n- \"Building the quantum network\", Chip Elliott, in *New Journal of Physics*, July 2002.\n- \"Quantum cryptography in practice\", Chip Elliott, David Pearson, Gregory Troxel, ACM SIGCOMM 2002.\n- \"Path-length control in an interferometric QKD link\", Chip Elliott, Oleksiy Pikalo, John Schlafer, Greg Troxel, *Proceedings AeroSense 2003*, Volume 5105, *Quantum Information and Computation*, 2003.\n- \"The DARPA Quantum Network\", Chip Elliott, December 2004.\n- \"Current status of the DARPA Quantum Network\", Chip Elliott, Alexander Colvin, David Pearson, Oleksiy Pikalo, John Schlafer, Henry Yeh, SPIE Defense + Commercial Sensing 2005.\n- \"Building a QKD Network out of Theories and Devices\" (slide presentation), David Pearson,\n- \"The DARPA Quantum Network\", C. Elliott, in *Quantum Communications and Cryptography*, edited by Alexander V.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum key distribution",
+  "BB84",
+  "Field-programmable gate array"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is DARPA Quantum Network?",
+   "back": "The DARPA Quantum Network (2002–2007) was the world's first quantum key distribution (QKD) network, operating 10 optical nodes across Boston and Cambridge, Massachusetts. It became fully operational on October 23, 2003 in BBN's laboratories, and in June 2004 was fielded through dark fiber under the streets of Cambridge and Boston, where it ran continuously for over 3 years."
+  }
+ ],
+ "figure": {
+  "file": "Entangled_link_-_Barb_-_DARPA_Quantum_Network_-_P1010012.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Entangled_link_-_Barb_-_DARPA_Quantum_Network_-_P1010012.jpg/960px-Entangled_link_-_Barb_-_DARPA_Quantum_Network_-_P1010012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Entangled_link_-_Barb_-_DARPA_Quantum_Network_-_P1010012.jpg",
+  "description": "Entangled link - Barb - DARPA Quantum Network, in the BBN laboratory. December 2004. Created by Boston University and BBN.",
+  "author": "Daderot",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "The DARPA Quantum Network",
+   "url": "https://arxiv.org/abs/quant-ph/0412029v1",
+   "summary": "A team from BBN Technologies, Boston University, and Harvard University has recently built and begun to operate the world's first Quantum Key Distribution (QKD)network under DARPA sponsorship. The DARPA Quantum Network became fully operational on October 23, 2003 in BBN's laboratories, and in June 2004 was fielded through dark fiber under the streets of Cambridge, Mass., to link our campuses with non-stop quantum cryptography, twenty-four hours per day. As of December 2004, it consists of six nodes. Four are 5 MHz, BBN-built BB84 systems designed for telecommunications fiber and inter-connected by a photonic switch. Two are the electronics subsystems for a high speed free-space system…",
+   "published": "2004-12-03",
+   "authors": [
+    "Chip Elliott"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Current status of the DARPA Quantum Network",
+   "url": "https://arxiv.org/abs/quant-ph/0503058v2",
+   "summary": "This paper reports the current status of the DARPA Quantum Network, which became fully operational in BBN's laboratory in October 2003, and has been continuously running in 6 nodes operating through telecommunications fiber between Harvard University, Boston University, and BBN since June 2004. The DARPA Quantum Network is the world's first quantum cryptography network, and perhaps also the first QKD systems providing continuous operation across a metropolitan area. Four more nodes are now being added to bring the total to 10 QKD nodes. This network supports a variety of QKD technologies, including phase-modulated lasers through fiber, entanglement through fiber, and freespace QKD. We…",
+   "published": "2005-03-05",
+   "authors": [
+    "Chip Elliott",
+    "Alexander Colvin",
+    "David Pearson",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Cryptography in Practice",
+   "url": "https://arxiv.org/abs/quant-ph/0307049v1",
+   "summary": "BBN, Harvard, and Boston University are building the DARPA Quantum Network, the world's first network that delivers end-to-end network security via high-speed Quantum Key Distribution, and testing that Network against sophisticated eavesdropping attacks. The first network link has been up and steadily operational in our laboratory since December 2002. It provides a Virtual Private Network between private enclaves, with user traffic protected by a weak-coherent implementation of quantum cryptography. This prototype is suitable for deployment in metro-size areas via standard telecom (dark) fiber. In this paper, we introduce quantum cryptography, discuss its relation to modern secure networks,…",
+   "published": "2003-07-07",
+   "authors": [
+    "Chip Elliott",
+    "David Pearson",
+    "Gregory Troxel"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: DARPA Quantum Network",
+   "url": "https://en.wikipedia.org/wiki/DARPA_Quantum_Network"
+  },
+  {
+   "title": "Wikimedia Commons: Entangled_link_-_Barb_-_DARPA_Quantum_Network_-_P1010012.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Entangled_link_-_Barb_-_DARPA_Quantum_Network_-_P1010012.jpg"
+  },
+  {
+   "title": "The DARPA Quantum Network",
+   "url": "https://arxiv.org/abs/quant-ph/0412029v1"
+  },
+  {
+   "title": "Current status of the DARPA Quantum Network",
+   "url": "https://arxiv.org/abs/quant-ph/0503058v2"
+  },
+  {
+   "title": "Quantum Cryptography in Practice",
+   "url": "https://arxiv.org/abs/quant-ph/0307049v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"DARPA Quantum Network\" (revision 1387452932), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/DARPA_Quantum_Network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

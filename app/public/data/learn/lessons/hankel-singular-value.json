@@ -1,0 +1,89 @@
+{
+ "id": "hankel-singular-value",
+ "title": "Hankel singular value",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T21:29:15+00:00",
+ "tldr": "In control theory, Hankel singular values, named after Hermann Hankel, provide a measure of energy for each state in a system. They are the basis for balanced model reduction, in which high energy states are retained while low energy states are discarded.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The reduced model retains the important features of the original model. Hankel singular values are calculated as the square roots, {σ*i* ≥ 0, *i* = 1,…,*n*}, of the eigenvalues, {λ*i* ≥ 0, *i* = 1,…,*n*}, for the product of the controllability Gramian, *WC*, and the observability Gramian, *WO*.\n\n### Properties\n\n- The square of the Hilbert-Schmidt norm of the Hankel operator associated with a linear system is the sum of squares of the Hankel singular values of this system. Moreover, the area enclosed by the oriented Nyquist diagram of an BIBO stable and strictly proper linear system is equal π times the square of the Hilbert-Schmidt norm of the Hankel operator associated with this system.\n- Hankel singular values also provide the optimal range of analog filters.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Perceptual control theory",
+  "Controllability Gramian"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hankel singular value?",
+   "back": "In control theory, Hankel singular values, named after Hermann Hankel, provide a measure of energy for each state in a system. They are the basis for balanced model reduction, in which high energy states are retained while low energy states are discarded."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Hankel Singular Value Regularization for Highly Compressible State Space Models",
+   "url": "https://arxiv.org/abs/2510.22951",
+   "summary": "Deep neural networks using state space models as layers are well suited for long-range sequence tasks but can be challenging to compress after training. We use that regularizing the sum of Hankel singular values of state space models leads to a fast decay of these singular values and thus to compressible models. To make the proposed Hankel singular value regularization scalable, we develop an algorithm to efficiently compute the Hankel singular values during training iterations by exploiting the specific block-diagonal structure of the system matrices that we use in our state space model parametrization. Experiments on Long Range Arena benchmarks demonstrate that the regularized state space…",
+   "published": "2025-10-27",
+   "authors": [
+    "Paul Schwerdtner",
+    "Jules Berman",
+    "Benjamin Peherstorfer"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "From Black-Box to White-Box: Control-Theoretic Neural Network Interpretability",
+   "url": "https://arxiv.org/abs/2511.12852",
+   "summary": "Deep neural networks achieve state of the art performance but remain difficult to interpret mechanistically. In this work, we propose a control theoretic framework that treats a trained neural network as a nonlinear state space system and uses local linearization, controllability and observability Gramians, and Hankel singular values to analyze its internal computation. For a given input, we linearize the network around the corresponding hidden activation pattern and construct a state space model whose state consists of hidden neuron activations. The input state and state output Jacobians define local controllability and observability Gramians, from which we compute Hankel singular values…",
+   "published": "2025-11-17",
+   "authors": [
+    "Jihoon Moon"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Kolmogorov $n$-widths for linear dynamical systems",
+   "url": "https://arxiv.org/abs/1806.09880",
+   "summary": "Kolmogorov $n$-widths and Hankel singular values are two commonly used concepts in model reduction. Here we show that for the special case of linear time-invariant dynamical (LTI) systems, these two concepts are directly connected. More specifically, the greedy search applied to the Hankel operator of an LTI system resembles the minimizing subspace for the Kolmogorov n-width and the Kolmogorov $n$-width of an LTI system equals its $(n+1)st$ Hankel singular value once the subspaces are appropriately defined. We also establish a lower bound for the Kolmorogov $n$-width for parametric LTI systems and illustrate that the method of active subspaces can be viewed as the dual concept to the…",
+   "published": "2018-06-26",
+   "authors": [
+    "Benjamin Unger",
+    "Serkan Gugercin"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hankel singular value",
+   "url": "https://en.wikipedia.org/wiki/Hankel_singular_value"
+  },
+  {
+   "title": "Hankel Singular Value Regularization for Highly Compressible State Space Models",
+   "url": "https://arxiv.org/abs/2510.22951"
+  },
+  {
+   "title": "From Black-Box to White-Box: Control-Theoretic Neural Network Interpretability",
+   "url": "https://arxiv.org/abs/2511.12852"
+  },
+  {
+   "title": "Kolmogorov $n$-widths for linear dynamical systems",
+   "url": "https://arxiv.org/abs/1806.09880"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hankel singular value\" (revision 1358744040), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hankel_singular_value",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
