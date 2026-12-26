@@ -1,0 +1,43 @@
+{
+ "id": "h-infinity-methods-in-control-theory",
+ "title": "H-infinity methods in control theory",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T17:26:14+00:00",
+ "tldr": "***H*∞ (i.e. \"***H*-infinity\") methods are used in control theory to synthesize controllers to achieve stabilization with guaranteed performance. To use *H*∞ methods, a control designer expresses the control problem as a mathematical optimization problem and then finds the controller that solves this optimization.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "*H*∞ techniques have the advantage over classical control techniques in that *H*∞ techniques are readily applicable to problems involving multivariate systems with cross-coupling between channels; disadvantages of *H*∞ techniques include the level of mathematical understanding needed to apply them successfully and the need for a reasonably good model of the system to be controlled. It is important to keep in mind that the resulting controller is only optimal with respect to the prescribed cost function and does not necessarily represent the best controller in terms of the usual performance measures used to evaluate controllers such as settling time, energy expended, etc. Also, non-linear constraints such as saturation are generally not well-handled.\n\n### Problem formulation\n\nFirst, the process has to be represented according to the following standard configuration:\n\nThe plant *P* has two inputs, the exogenous input *w*, that includes reference signal and disturbances, and the manipulated variables *u*. There are two outputs, the error signals *z* that we want to minimize, and the measured variables *v*, that we use to control the system. *v* is used in *K* to calculate the manipulated variables *u*. Notice that all these are generally vectors, whereas P and K are matrices.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Mathematical optimization",
+  "H-infinity loop-shaping"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is H-infinity methods in control theory?",
+   "back": "***H*∞ (i.e. \"***H*-infinity\") methods are used in control theory to synthesize controllers to achieve stabilization with guaranteed performance. To use *H*∞ methods, a control designer expresses the control problem as a mathematical optimization problem and then finds the controller that solves this optimization."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: H-infinity methods in control theory",
+   "url": "https://en.wikipedia.org/wiki/H-infinity_methods_in_control_theory"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"H-infinity methods in control theory\" (revision 1386814374), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/H-infinity_methods_in_control_theory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

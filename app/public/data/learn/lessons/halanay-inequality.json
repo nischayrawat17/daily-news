@@ -1,0 +1,57 @@
+{
+ "id": "halanay-inequality",
+ "title": "Halanay inequality",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T17:27:13+00:00",
+ "tldr": "Halanay inequality is a comparison theorem for differential equations with delay. This inequality and its generalizations have been applied to analyze the stability of delayed differential equations, and in particular, the stability of industrial processes with dead-time and delayed neural networks.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Statement\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> be a real number and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>τ</mi></mstyle></mrow></math> be a non-negative number. If <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi><mo stretchy=\"false\">:</mo><mo stretchy=\"false\">[</mo><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">−</mo><mi>τ</mi><mo>,</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">→</mo><msup><mrow><mi>ℝ</mi></mrow><mrow><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">+</mo></mrow></msup></mstyle></mrow></math> satisfies <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mi>d</mi></mrow><mrow><mrow><mi>d</mi><mi>t</mi></mrow></mrow></mfrac></mrow><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≤</mo><mo stretchy=\"false\">−</mo><mi>α</mi><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>β</mi><mrow><mo>[</mo><munder><mo>sup</mo><mrow><mrow><mi>s</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">[</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mi>τ</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">]</mo></mrow></mrow></munder><mi>v</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo>]</mo></mrow><mo>,</mo><mi>t</mi><mo stretchy=\"false\">≥</mo><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>β</mi></mstyle></mrow></math> are constants with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>α</mi><mo>&gt;</mo><mi>β</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math>, then <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>v</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≤</mo><mi>k</mi><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>η</mi><mrow><mo>(</mo><mi>t</mi><mo stretchy=\"false\">−</mo><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub><mo>)</mo></mrow></mrow></mrow></msup><mo>,</mo><mi>t</mi><mo stretchy=\"false\">≥</mo><msub><mi>t</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>η</mi><mo>&gt;</mo><mn>0</mn></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Delay differential equation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Halanay inequality?",
+   "back": "Halanay inequality is a comparison theorem for differential equations with delay. This inequality and its generalizations have been applied to analyze the stability of delayed differential equations, and in particular, the stability of industrial processes with dead-time and delayed neural networks."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Delayed finite-dimensional observer-based control of 2D linear parabolic PDEs",
+   "url": "https://arxiv.org/abs/2401.07246",
+   "summary": "Recently, a constructive method was suggested for finite-dimensional observer-based control of 1D linear heat equation, which is robust to input/output delays. In this paper, we aim to extend this method to the 2D case with general time-varying input/output delays (known output delay and unknown input delay) or sawtooth delays (that correspond to network-based control). We use the modal decomposition approach and consider boundary or non-local sensing together with non-local actuation, or Neumann actuation with non-local sensing. To compensate the output delay that appears in the infinite-dimensional part of the closed-loop system, for the first time for delayed PDEs we suggest a vector…",
+   "published": "2024-01-14",
+   "authors": [
+    "Pengfei Wang",
+    "Emilia Fridman"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Halanay inequality",
+   "url": "https://en.wikipedia.org/wiki/Halanay_inequality"
+  },
+  {
+   "title": "Delayed finite-dimensional observer-based control of 2D linear parabolic PDEs",
+   "url": "https://arxiv.org/abs/2401.07246"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Halanay inequality\" (revision 1387686556), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Halanay_inequality",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

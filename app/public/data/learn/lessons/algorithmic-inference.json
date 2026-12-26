@@ -1,0 +1,91 @@
+{
+ "id": "algorithmic-inference",
+ "title": "Algorithmic inference",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T17:28:08+00:00",
+ "tldr": "Algorithmic inference gathers new developments in the statistical inference methods made feasible by the powerful computing devices widely available to any data analyst. Cornerstones in this field are computational learning theory, granular computing, bioinformatics, and, long ago, structural probability (Fraser 1966).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The main focus is on the algorithms which compute statistics rooting the study of a random phenomenon, along with the amount of data they must feed on to produce reliable results. This shifts the interest of mathematicians from the study of the distribution laws to the functional properties of the statistics, and the interest of computer scientists from the algorithms for processing data to the information they process.\n\n### The Fisher parametric inference problem\n\nConcerning the identification of the parameters of a distribution law, the mature reader may recall lengthy disputes in the mid 20th century about the interpretation of their variability in terms of fiducial distribution (Fisher 1956), structural probabilities (Fraser 1966), priors/posteriors (Ramsey 1925), and so on. From an epistemology viewpoint, this entailed a companion dispute as to the nature of probability: is it a physical feature of phenomena to be described through random variables or a way of synthesizing data about a phenomenon? Opting for the latter, Fisher defines a *fiducial distribution* law of parameters of a given random variable that he deduces from a sample of its specifications.\n\n### The classic solution\n\nFisher fought hard to defend the difference and superiority of his notion of parameter distribution in comparison to analogous notions, such as Bayes' posterior distribution, Fraser's constructive probability and Neyman's confidence intervals. For half a century, Neyman's confidence intervals won out for all practical purposes, crediting the phenomenological nature of probability. With this perspective, when you deal with a Gaussian variable, its mean μ is fixed by the physical features of the phenomenon you are observing, where the observations are random operators, hence the observed values are specifications of a random sample. Because of their randomness, you may compute from the sample specific intervals containing the fixed *μ* with a given probability that you denote *confidence*.\n\nExample.\n\n### Inferring functions with the help of a computer\n\nFrom a modeling perspective the entire dispute looks like a chicken-egg dilemma: either fixed data by first and probability distribution of their properties as a consequence, or fixed properties by first and probability distribution of the observed data as a corollary. The classic solution has one benefit and one drawback. The former was appreciated particularly back when people still did computations with sheet and pencil. Per se, the task of computing a Neyman confidence interval for the fixed parameter θ is hard: you do not know θ, but you look for disposing around it an interval with a possibly very low probability of failing. The analytical solution is allowed for a very limited number of theoretical cases.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Probability distribution",
+  "Degrees of freedom (mechanics)",
+  "Support vector machine"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Algorithmic inference?",
+   "back": "Algorithmic inference gathers new developments in the statistical inference methods made feasible by the powerful computing devices widely available to any data analyst. Cornerstones in this field are computational learning theory, granular computing, bioinformatics, and, long ago, structural probability (Fraser 1966)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An Algorithmic Inference Approach to Learn Copulas",
+   "url": "https://arxiv.org/abs/1910.02678",
+   "summary": "We introduce a new method for estimating the parameter of the bivariate Clayton copulas within the framework of Algorithmic Inference. The method consists of a variant of the standard boot-strapping procedure for inferring random parameters, which we expressly devise to bypass the two pitfalls of this specific instance: the non independence of the Kendall statistics, customarily at the basis of this inference task, and the absence of a sufficient statistic w.r.t. α. The variant is rooted on a numerical procedure in order to find the αestimate at a fixed point of an iterative routine. Although paired with the customary complexity of the program which computes them, numerical results show an…",
+   "published": "2019-10-07",
+   "authors": [
+    "Bruno Apolloni"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Graph Languages",
+   "url": "https://arxiv.org/abs/2505.22948",
+   "summary": "Recent data-efficient molecular generation approaches exploit graph grammars to introduce interpretability into the generative models. However, grammar learning therein relies on expert annotation or unreliable heuristics for algorithmic inference. We propose Foundation Molecular Grammar (FMG), which leverages multi-modal foundation models (MMFMs) to induce an interpretable molecular language. By exploiting the chemical knowledge of an MMFM, FMG renders molecules as images, describes them as text, and aligns information across modalities using prompt learning. FMG can be used as a drop-in replacement for the prior grammar learning approaches in molecular generation and property prediction.…",
+   "published": "2025-05-29",
+   "authors": [
+    "Michael Sun",
+    "Weize Yuan",
+    "Gang Liu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Statistical Inference for Linear Functionals of Online SGD in High-dimensional Linear Regression",
+   "url": "https://arxiv.org/abs/2302.09727",
+   "summary": "Stochastic gradient descent (SGD) has emerged as the quintessential method in a data scientist's toolbox. Using SGD for high-stakes applications requires, however, careful quantification of the associated uncertainty. Towards that end, in this work, we establish a high-dimensional Central Limit Theorem (CLT) for linear functionals of online SGD iterates for overparametrized least-squares regression with non-isotropic Gaussian inputs. We first show that a bias-corrected CLT holds when the number of iterations of the online SGD, $t$, grows sub-linearly in the dimensionality, $d$. In order to use the developed result in practice, we further develop an online approach for estimating the…",
+   "published": "2023-02-20",
+   "authors": [
+    "Bhavya Agrawalla",
+    "Krishnakumar Balasubramanian",
+    "Promit Ghosal"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Algorithmic inference",
+   "url": "https://en.wikipedia.org/wiki/Algorithmic_inference"
+  },
+  {
+   "title": "An Algorithmic Inference Approach to Learn Copulas",
+   "url": "https://arxiv.org/abs/1910.02678"
+  },
+  {
+   "title": "Foundation Molecular Grammar: Multi-Modal Foundation Models Induce Interpretable Molecular Graph Languages",
+   "url": "https://arxiv.org/abs/2505.22948"
+  },
+  {
+   "title": "Statistical Inference for Linear Functionals of Online SGD in High-dimensional Linear Regression",
+   "url": "https://arxiv.org/abs/2302.09727"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Algorithmic inference\" (revision 1349080432), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Algorithmic_inference",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

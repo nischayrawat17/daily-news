@@ -1,0 +1,109 @@
+{
+ "id": "algorithmic-bias",
+ "title": "Algorithmic bias",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T17:27:21+00:00",
+ "tldr": "Algorithmic bias describes the systematic and repeatable harmful tendency in a computerized sociotechnical system to create \"unfair\" outcomes, such as \"privileging\" one category over another in ways that may or may not be different from the intended function of the algorithm. Bias can emerge from many factors, including intentionally biased design decisions or the unintended or unanticipated use or decisions relating to the way data is coded, collected, selected or used to train the algorithm.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, algorithmic bias has been observed in search engine results and social media platforms. This bias can have impacts ranging from privacy violations to reinforcing social biases of race, gender, sexuality, and ethnicity. The study of algorithmic bias is most concerned with algorithms that reflect \"systematic and unfair\" discrimination. This bias has only recently been addressed in legal frameworks, such as the European Union's General Data Protection Regulation (enforced in 2018) and the Artificial Intelligence Act (proposed in 2021 and adopted in 2024).\n\n### Definitions\n\nAlgorithms are difficult to define, but may be generally understood as lists of instructions that determine how programs read, collect, process, and analyze data to generate a usable output. For a rigorous technical introduction, see Algorithms. Advances in computer hardware and software have led to an increased capability to process, store and transmit data. This has in turn made the design and adoption of technologies such as machine learning and artificial intelligence technically and commercially feasible. By analyzing and processing data, algorithms are the backbone of search engines, social media websites, recommendation engines, online retail, online advertising, and more.\n\n### Methods\n\nAI bias may result from three primary sources, according to the National Institute of Standards and Technology (NIST). These include systemic bias, computational/statistical bias, and human bias. These types of bias can exist even without an intention to discriminate.\n\nBias can be introduced to an algorithm in several ways. During the assemblage of a dataset, data may be collected, digitized, adapted, and entered into a database according to human-designed cataloging criteria. Next, programmers assign priorities, or hierarchies, for how a program assesses and sorts that data. This requires human decisions about how data is categorized, and which data is included or discarded. Some algorithms collect their own data based on human-selected criteria, which can also reflect the bias of human designers.\n\n### Types\n\nPre-existing. Pre-existing bias in an algorithm is a consequence of underlying social and institutional ideologies. Bias can be placed intentionally or accidentally.Poorly selected input data, or simply data from a biased source, will influence the outcomes created by machines. Encoding pre-existing bias into software can preserve social and institutional bias, and, without correction, could be replicated in all future uses of that algorithm.\n\nAn example of this form of bias is the British Nationality Act Program, designed to automate the evaluation of new British citizens after the 1981 British Nationality Act.",
+ "history": "Early critiques. The earliest computer programs were designed to mimic human reasoning and deductions, and were deemed to be functioning when they successfully and consistently reproduced that human logic. In his 1976 book *Computer Power and Human Reason*, artificial intelligence pioneer Joseph Weizenbaum suggested that bias could arise both from the data used in a program, but also from the way a program is coded.\n\nWeizenbaum wrote that programs are a sequence of rules created by humans for a computer to follow. By following those rules consistently, such programs \"embody law\", that is, enforce a specific way to solve problems. The rules a computer follows are based on the assumptions of a computer programmer for how these problems might be solved. That means the code could incorporate the programmer's imagination of how the world works, including their biases and expectations.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Explainable artificial intelligence",
+  "Friendly artificial intelligence",
+  "Open-source artificial intelligence",
+  "Symbolic artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Algorithmic bias?",
+   "back": "Algorithmic bias describes the systematic and repeatable harmful tendency in a computerized sociotechnical system to create \"unfair\" outcomes, such as \"privileging\" one category over another in ways that may or may not be different from the intended function of the algorithm. Bias can emerge from many factors, including intentionally biased design decisions or the unintended or unanticipated use or decisions relating to the way data is coded, collected, selected or used to train the algorithm."
+  }
+ ],
+ "figure": {
+  "file": "02-Sandvig-Seeing-the-Sort-2014-WEB.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/f/f7/02-Sandvig-Seeing-the-Sort-2014-WEB.png",
+  "page": "https://commons.wikimedia.org/wiki/File:02-Sandvig-Seeing-the-Sort-2014-WEB.png",
+  "description": "A flow chart displaying the algorithm behind a recommendation engine.",
+  "author": "Jennifer A. Jacobi, Eric A. Benson, and Gregory D. Linden",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Whither Bias Goes, I Will Go: An Integrative, Systematic Review of Algorithmic Bias Mitigation",
+   "url": "https://arxiv.org/abs/2410.19003",
+   "summary": "Machine learning (ML) models are increasingly used for personnel assessment and selection (e.g., resume screeners, automatically scored interviews). However, concerns have been raised throughout society that ML assessments may be biased and perpetuate or exacerbate inequality. Although organizational researchers have begun investigating ML assessments from traditional psychometric and legal perspectives, there is a need to understand, clarify, and integrate fairness operationalizations and algorithmic bias mitigation methods from the computer science, data science, and organizational research literatures. We present a four-stage model of developing ML assessments and applying bias…",
+   "published": "2024-10-21",
+   "authors": [
+    "Louis Hickman",
+    "Christopher Huynh",
+    "Jessica Gass",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Machine Learning and Public Health: Identifying and Mitigating Algorithmic Bias through a Systematic Review",
+   "url": "https://arxiv.org/abs/2510.14669",
+   "summary": "Machine learning (ML) promises to revolutionize public health through improved surveillance, risk stratification, and resource allocation. However, without systematic attention to algorithmic bias, ML may inadvertently reinforce existing health disparities. We present a systematic literature review of algorithmic bias identification, discussion, and reporting in Dutch public health ML research from 2021 to 2025. To this end, we developed the Risk of Algorithmic Bias Assessment Tool (RABAT) by integrating elements from established frameworks (Cochrane Risk of Bias, PROBAST, Microsoft Responsible AI checklist) and applied it to 35 peer-reviewed studies. Our analysis reveals pervasive gaps:…",
+   "published": "2025-10-16",
+   "authors": [
+    "Sara Altamirano",
+    "Arjan Vreeken",
+    "Sennay Ghebreab"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Exacerbating Algorithmic Bias through Fairness Attacks",
+   "url": "https://arxiv.org/abs/2012.08723",
+   "summary": "Algorithmic fairness has attracted significant attention in recent years, with many quantitative measures suggested for characterizing the fairness of different machine learning algorithms. Despite this interest, the robustness of those fairness measures with respect to an intentional adversarial attack has not been properly addressed. Indeed, most adversarial machine learning has focused on the impact of malicious attacks on the accuracy of the system, without any regard to the system's fairness. We propose new types of data poisoning attacks where an adversary intentionally targets the fairness of a system. Specifically, we propose two families of attacks that target fairness measures. In…",
+   "published": "2020-12-16",
+   "authors": [
+    "Ninareh Mehrabi",
+    "Muhammad Naveed",
+    "Fred Morstatter",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Algorithmic bias",
+   "url": "https://en.wikipedia.org/wiki/Algorithmic_bias"
+  },
+  {
+   "title": "Wikimedia Commons: 02-Sandvig-Seeing-the-Sort-2014-WEB.png",
+   "url": "https://commons.wikimedia.org/wiki/File:02-Sandvig-Seeing-the-Sort-2014-WEB.png"
+  },
+  {
+   "title": "Whither Bias Goes, I Will Go: An Integrative, Systematic Review of Algorithmic Bias Mitigation",
+   "url": "https://arxiv.org/abs/2410.19003"
+  },
+  {
+   "title": "Machine Learning and Public Health: Identifying and Mitigating Algorithmic Bias through a Systematic Review",
+   "url": "https://arxiv.org/abs/2510.14669"
+  },
+  {
+   "title": "Exacerbating Algorithmic Bias through Fairness Attacks",
+   "url": "https://arxiv.org/abs/2012.08723"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Algorithmic bias\" (revision 1391262818), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Algorithmic_bias",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

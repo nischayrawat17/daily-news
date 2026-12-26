@@ -1,0 +1,56 @@
+{
+ "id": "hall-circles",
+ "title": "Hall circles",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T17:28:00+00:00",
+ "tldr": "Hall circles (also known as M-circles and N-circles) are a graphical tool in control theory used to obtain values of a closed-loop transfer function from the Nyquist plot (or the Nichols plot) of the associated open-loop transfer function. Hall circles have been introduced in control theory by Albert C. Hall in his thesis.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Construction\n\nConsider a closed-loop linear control system with open-loop transfer function given by transfer function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and with a unit gain in the feedback loop. The closed-loop transfer function is given by <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>.\n\nTo check the stability of *T*(*s*), it is possible to use the Nyquist stability criterion with the Nyquist plot of the open-loop transfer function *G*(*s*). Note, however, that the Nyquist plot of *G*(*s*) does not give the actual values of *T*(*s*). To get this information from the G(s)-plane, Hall proposed to construct the locus of points in the *G*(*s*)-plane such that *T*(*s*) has constant magnitude and also the locus of points in the *G*(*s*)-plane such that *T*(*s*) has constant phase angle.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "To use the Hall circles, a plot of M and N circles is done over the Nyquist plot of the open-loop transfer function. The points of the intersection between these graphics give the corresponding value of the closed-loop transfer function.\n\nHall circles are also used with the Nichols plot and in this setting, are also known as Nichols chart. Rather than overlaying directly the Hall circles over the Nichols plot, the points of the circles are transferred to a new coordinate system where the ordinate is given by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>20</mn><msub><mi>log</mi><mrow><mn>10</mn></mrow></msub><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">|</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and the abscissa is given by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>arg</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The advantage of using Nichols chart is that adjusting the gain of the open loop transfer function directly reflects in up and down translation of the Nichols plot in the chart.",
+ "connections": [
+  "Control theory",
+  "Nyquist plot",
+  "Nichols plot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hall circles?",
+   "back": "Hall circles (also known as M-circles and N-circles) are a graphical tool in control theory used to obtain values of a closed-loop transfer function from the Nyquist plot (or the Nichols plot) of the associated open-loop transfer function. Hall circles have been introduced in control theory by Albert C. Hall in his thesis."
+  }
+ ],
+ "figure": {
+  "file": "Nyquist_grid.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Nyquist_grid.svg/960px-Nyquist_grid.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyquist_grid.svg",
+  "description": "Nyquist plot of transfer function 1/(s+0.5) with Nyquist grids",
+  "author": "Saung Tadashi",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Hall circles",
+   "url": "https://en.wikipedia.org/wiki/Hall_circles"
+  },
+  {
+   "title": "Wikimedia Commons: Nyquist_grid.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nyquist_grid.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hall circles\" (revision 1344181880), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hall_circles",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

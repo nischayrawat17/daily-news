@@ -1,0 +1,106 @@
+{
+ "id": "analog-computer",
+ "title": "Analog computer",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-26T17:27:05+00:00",
+ "tldr": "An analog computer or analogue computer is a type of computation machine (computer) that uses physical phenomena such as electrical, mechanical, or hydraulic quantities behaving according to the mathematical principles in question (*analog signals*) to model the problem being solved. In contrast, digital computers represent varying quantities symbolically and by discrete values of both time and amplitude (digital signals).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Analog computers can have a very wide range of complexity. Slide rules and nomograms are the simplest, while naval gunfire control computers and large hybrid digital/analog computers were among the most complicated. Complex mechanisms for process control and protective relays used analog computation to perform control and protective functions. The common property of all of them is that they don't use algorithms to determine the fashion of how the computer works. They rather use a structure analogous to the system to be solved (a so called analogon, model or analogy) which is also eponymous to the term analog computer, because they represent a model.\n\n### Timeline of analog computers\n\nPrecursors. This is a list of examples of early computation devices considered precursors of the modern computers. Some of them may even have been dubbed 'computers' by the press, though they may fail to fit modern definitions.\n\nThe Antikythera mechanism, a type of device used to determine the positions of heavenly bodies known as an orrery, was described as an early mechanical analog computer by British physicist, information scientist, and historian of science Derek J. de Solla Price. It was discovered in 1901, in the Antikythera wreck off the Greek island of Antikythera, between Kythera and Crete, and has been dated to c. 150~100 BC, during the Hellenistic period. Devices of a level of complexity comparable to that of the Antikythera mechanism would not reappear until a thousand years later.\n\n### Electronic analog computers\n\nThe similarity between linear mechanical components, such as springs and dashpots (viscous-fluid dampers), and electrical components, such as capacitors, inductors, and resistors is striking in terms of mathematics. They can be modeled using equations of the same form.\n\nHowever, the difference between these systems is what makes analog computing useful. Complex systems often are not amenable to pen-and-paper analysis, and require some form of testing or simulation. Complex mechanical systems, such as suspensions for racing cars, are expensive to fabricate and hard to modify. And taking precise mechanical measurements during high-speed tests adds further difficulty.\n\nBy contrast, it is very inexpensive to build an electrical equivalent of a complex mechanical system, to simulate its behavior.\n\n### Analog–digital hybrids\n\nAnalog computing devices are fast; digital computing devices are more versatile and accurate. The idea behind an analog-digital hybrid is to combine the two processes for the best efficiency. An example of such hybrid elementary device is the hybrid multiplier, where one input is an analog signal, the other input is a digital signal and the output is analog. It acts as an analog potentiometer, upgradable digitally. This kind of hybrid technique is mainly used for fast dedicated real time computation when computing time is very critical, as signal processing for radars and generally for controllers in embedded systems.\n\nIn the early 1970s, analog computer manufacturers tried to tie together their analog computers with a digital computers to get the advantages of the two techniques.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Neuromorphic computing",
+  "Signal",
+  "Control system"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Analog computer?",
+   "back": "An analog computer or analogue computer is a type of computation machine (computer) that uses physical phenomena such as electrical, mechanical, or hydraulic quantities behaving according to the mathematical principles in question (*analog signals*) to model the problem being solved. In contrast, digital computers represent varying quantities symbolically and by discrete values of both time and amplitude (digital signals)."
+  }
+ ],
+ "figure": {
+  "file": "Bifnordennomenclature.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Bifnordennomenclature.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Bifnordennomenclature.jpg",
+  "description": "Here is an excerpt from the Bombardier's Information File (BIF) that describes the components and controls of the Norden Bombsight.",
+  "author": "Source: http://www.twinbeech.com/images/bombsight/bifnordennomenclature.jpg",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "When Optical Microscopy Meets All-Optical Analog Computing: A Brief Review",
+   "url": "https://arxiv.org/abs/2303.04988",
+   "summary": "As a revolutionary observation tool in life science, biomedical, and material science, optical microscopy allows imaging of samples with high spatial resolution and a wide field of view. However, conventional microscopy methods are limited to single imaging and cannot accomplish real-time image processing. The edge detection, image enhancement and phase visualization schemes have attracted great interest with the rapid development of optical analog computing. The two main physical mechanisms that enable optical analog computing originate from two geometric phases: the spin-redirection Rytov-Vlasimirskii-Berry (RVB) phase and the Pancharatnam-Berry (PB) phase. Here, we review the basic…",
+   "published": "2023-03-09",
+   "authors": [
+    "Yichang Shou",
+    "Jiawei Liu",
+    "Hailu Luo"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Ingredients of a Casimir analog computer",
+   "url": "https://arxiv.org/abs/0903.0599",
+   "summary": "We present the basic ingredients of a technique to compute quantum Casimir forces at micrometer scales using antenna measurements at tabletop, e.g. centimeter, scales, forming a type of analog computer for the Casimir force. This technique relies on a correspondence that we derive between the contour integration of the Casimir force in the complex frequency plane and the electromagnetic response of a physical dissipative medium in a finite, real frequency bandwidth.",
+   "published": "2009-03-03",
+   "authors": [
+    "Alejandro W. Rodriguez",
+    "Alexander P. McCauley",
+    "John D. Joannopoulos",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Reconfigurable Analog Computers",
+   "url": "https://arxiv.org/abs/2510.25942",
+   "summary": "The Achilles heel of classic analog computers was the complex, error prone, and time consuming process of programming. This typically involved manually patching hundreds or even thousands of connections between individual computing elements as well as setting many precision 10-turn potentiometers manually, often taking hours, or even days. Albeit being simplified by means of removable patch panels, switching from one program to another still was time consuming and thus expensive. With digital computers about to hit physical boundaries with respect to energy consumption, clock frequency, and integration density, analog computers have gained a lot of interest as co-processors for certain…",
+   "published": "2025-10-29",
+   "authors": [
+    "Bernd Ulmann"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Analog computer",
+   "url": "https://en.wikipedia.org/wiki/Analog_computer"
+  },
+  {
+   "title": "Wikimedia Commons: Bifnordennomenclature.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bifnordennomenclature.jpg"
+  },
+  {
+   "title": "When Optical Microscopy Meets All-Optical Analog Computing: A Brief Review",
+   "url": "https://arxiv.org/abs/2303.04988"
+  },
+  {
+   "title": "Ingredients of a Casimir analog computer",
+   "url": "https://arxiv.org/abs/0903.0599"
+  },
+  {
+   "title": "Reconfigurable Analog Computers",
+   "url": "https://arxiv.org/abs/2510.25942"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Analog computer\" (revision 1384555661), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Analog_computer",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

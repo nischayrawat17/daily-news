@@ -1,0 +1,93 @@
+{
+ "id": "quantum-cryptography",
+ "title": "Quantum cryptography",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-26T17:26:23+00:00",
+ "tldr": "Quantum cryptography is the exploiting of quantum-mechanical properties such as quantum entanglement, measurement disturbance, no-cloning theorem, and the principle of superposition to perform encryption tasks. Quantum encryption plays a crucial role in the secure processing, storage, and transmission of information.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "One aspect of quantum cryptography is quantum key distribution (QKD), which offers an information-theoretically secure solution to the key-exchange problem. Quantum cryptography allows the completion of cryptographic tasks that are proven or conjectured to be impossible using only classical (i.e., non-quantum) communication. Furthermore, quantum cryptography affords the authentication of messages, which allows the legitimate parties to prove that the messages were not wiretapped during transmission. Thus, in a cryptographic set-up, it is impossible to copy, with perfect fidelity, the data encrypted in a quantum state. If one attempts to read the encrypted data, the quantum state will be changed due to wave function collapse (no-cloning theorem). This could be used to detect eavesdropping in QKD schemes, or in quantum communication links and networks.\n\n### Advantages\n\nCryptography is the strongest link in the chain of data security. However, interested parties cannot assume that cryptographic keys will remain secure indefinitely. Quantum cryptography has the potential to encrypt data for longer periods than classical cryptography. Using classical cryptography, scientists cannot guarantee encryption beyond approximately 30 years, but some stakeholders could use longer periods of protection. Take, for example, the healthcare industry. As of 2017, 85.9% of office-based physicians are using electronic medical record systems to store and transmit patient data. Under the Health Insurance Portability and Accountability Act, medical records must be kept secret. Quantum key distribution can protect electronic records for periods of up to 100 years.\n\n### Post-quantum cryptography\n\nCryptographically-relevant quantum computers may become a technological reality; it is therefore important to study cryptographic schemes used against adversaries with access to a quantum computer. The study of such schemes is often referred to as post-quantum cryptography. The need for post-quantum cryptography arises from the fact that many popular encryption and signature schemes, mainly those based on ECC and RSA, can be broken using Shor's algorithm for factoring and computing discrete logarithms on a quantum computer. Examples for schemes that are, as of today's knowledge, secure against quantum adversaries are McEliece and lattice-based schemes, as well as most symmetric-key algorithms. Surveys of post-quantum cryptography are available.\n\n### Quantum cryptography beyond key distribution\n\nHistorically, quantum cryptography has been closely associated with the development of quantum key distribution (QKD), which enables two distant parties to establish a shared secret key with information-theoretic security. While QKD addresses the fundamental problem of secure key establishment, it does not by itself provide solutions to many other important cryptographic tasks, such as public-key encryption, digital signatures, authentication, or secure computation. Moreover, in large communication networks, pairwise secret-key establishment and management may become increasingly demanding. These considerations have motivated the development of a broader range of quantum cryptographic primitives and protocols that extend quantum cryptography well beyond key distribution.",
+ "history": "In the early 1970s, Stephen Wiesner, then at Columbia University in New York, introduced the concept of quantum conjugate coding. His seminal paper titled \"Conjugate Coding\" was rejected by the IEEE Information Theory Society but was eventually published in 1983 in *SIGACT News*. In this paper he showed how to store or transmit two messages by encoding them in two \"conjugate observables\", such as linear and circular polarization of photons, so that either, but not both, properties may be received and decoded. It was not until Charles H. Bennett, of the IBM's Thomas J. Watson Research Center, and Gilles Brassard met in 1979 at the 20th IEEE Symposium on the Foundations of Computer Science, held in Puerto Rico, that they discovered how to incorporate Wiesner's findings.",
+ "researcher_talk": null,
+ "real_world": "Quantum cryptography is a general subject that covers a broad range of cryptographic practices and protocols. While encryption techniques are widely recognized and understood, a significant challenge remains in the secure distribution of shared keys, often referred to as key establishment or key agreement. Quantum key distribution (QKD) aims to address this particular challenge. Below, we explore various notable methodologies and applications currently employed in quantum cryptography.\n\nThe best-known and developed application of quantum cryptography is QKD, which is the process of using quantum communication to establish a shared key between two parties (Alice and Bob, for example) without a third party (Eve) learning anything about that key, even if Eve can eavesdrop on all communication between Alice and Bob.",
+ "connections": [
+  "Cryptography",
+  "Elliptic-curve cryptography",
+  "Post-quantum cryptography",
+  "Public-key cryptography",
+  "Quantum entanglement"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum cryptography?",
+   "back": "Quantum cryptography is the exploiting of quantum-mechanical properties such as quantum entanglement, measurement disturbance, no-cloning theorem, and the principle of superposition to perform encryption tasks. Quantum encryption plays a crucial role in the secure processing, storage, and transmission of information."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to Quantum Cryptography",
+   "url": "https://arxiv.org/abs/physics/0511120v1",
+   "summary": "We show in details the four quantum key distribution protocols which initiated the important field of quantum cryptography, using an accessible language for undergraduate students. We begin presenting the BB84 protocol, which uses polarization states of photons in order to transmit cryptographic keys. Thereupon we show the E91 protocol, whose security is based on the use of singlet states to generate a random sequence of bits. We end the paper with the BBM92 and the B92 protocol. These last two protocols can be seen as simplified versions of the first two.",
+   "published": "2005-11-14",
+   "authors": [
+    "Gustavo Rigolin",
+    "Andres A. Rieznik"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A brief introduction of quantum cryptography for engineers",
+   "url": "https://arxiv.org/abs/1002.1237",
+   "summary": "We present the fundamental principles behind quantum key distribution and discuss a few well-known QKD protocols. Bearing in mind that the majority of our readers are from engineering and experimental optics, we focus more on the experimental implementation of various QKD protocols rather than security analysis. Another important topic that is covered here is the study of the security of practical QKD systems.",
+   "published": "2010-02-05",
+   "authors": [
+    "Bing Qi",
+    "Li Qian",
+    "Hoi-Kwong Lo"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Cryptography",
+   "url": "https://arxiv.org/abs/quant-ph/0601207v3",
+   "summary": "Elementary review article on quantum cryptography.",
+   "published": "2006-01-31",
+   "authors": [
+    "Miloslav Dusek",
+    "Norbert Lutkenhaus",
+    "Martin Hendrych"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum cryptography",
+   "url": "https://en.wikipedia.org/wiki/Quantum_cryptography"
+  },
+  {
+   "title": "Introduction to Quantum Cryptography",
+   "url": "https://arxiv.org/abs/physics/0511120v1"
+  },
+  {
+   "title": "A brief introduction of quantum cryptography for engineers",
+   "url": "https://arxiv.org/abs/1002.1237"
+  },
+  {
+   "title": "Quantum Cryptography",
+   "url": "https://arxiv.org/abs/quant-ph/0601207v3"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum cryptography\" (revision 1392645429), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_cryptography",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
