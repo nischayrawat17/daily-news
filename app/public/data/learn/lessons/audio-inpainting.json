@@ -1,0 +1,106 @@
+{
+ "id": "audio-inpainting",
+ "title": "Audio inpainting",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T04:59:23+00:00",
+ "tldr": "Audio inpainting (also known as audio interpolation) is an audio restoration task which deals with the reconstruction of missing or corrupted portions of a digital audio signal. Inpainting techniques are employed when parts of the audio have been lost due to various factors such as transmission errors, data corruption or errors during recording.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The goal of audio inpainting is to fill in the gaps (i.e., the missing portions) in the audio signal seamlessly, making the reconstructed portions indistinguishable from the original content and avoiding the introduction of audible distortions or alterations. Many techniques have been proposed to solve the audio inpainting problem and this is usually achieved by analyzing the temporal and spectral information surrounding each missing portion of the considered audio signal. Classic methods employ statistical models or digital signal processing algorithms to predict and synthesize the missing or damaged sections. Recent solutions, instead, take advantage of deep learning models, thanks to the growing trend of exploiting data-driven methods in the context of audio restoration.\n\n### Definition\n\nConsider a digital audio signal <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math>. A corrupted version of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math>, which is the audio signal presenting missing gaps to be reconstructed, can be defined as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mover><mi>𝐱</mi><mo>~</mo></mover></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝐦</mi></mrow><mo stretchy=\"false\">∘</mo><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math>, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐦</mi></mrow></mstyle></mrow></math> is a binary mask encoding the reliable or missing samples of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">∘</mo></mstyle></mrow></math> represents the element-wise product. Audio inpainting aims at finding <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mover><mi>𝐱</mi><mo stretchy=\"false\">̂</mo></mover></mrow></mstyle></mrow></math> (i.e., the reconstruction), which is an estimation of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math>. This is an ill-posed inverse problem, which is characterized by a non-unique set of solutions. For this reason, similarly to the formulation used for the inpainting problem in other domains, the reconstructed audio signal can be found through an optimization problem that is formally expressed as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mover><mi>𝐱</mi><mo stretchy=\"false\">̂</mo></mover></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msup><mo stretchy=\"false\">=</mo><mrow><munder><mrow><mtext>argmin</mtext></mrow><mover><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">̂</mo></mover></munder></mrow><mtext> </mtext><mi>L</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐦</mi></mrow><mo stretchy=\"false\">∘</mo><mrow><mover><mi>𝐱</mi><mo stretchy=\"false\">̂</mo></mover></mrow><mo>,</mo><mrow><mover><mi>𝐱</mi><mo>~</mo></mover></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>R</mi><mo stretchy=\"false\">(</mo><mrow><mover><mi>𝐱</mi><mo stretchy=\"false\">̂</mo></mover></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Techniques\n\nThere exist various techniques to perform audio inpainting. These can vary significantly, influenced by factors such as the specific application requirements, the length of the gaps and the available data. In the literature, these techniques are broadly divided in model-based techniques (sometimes also referred as signal processing techniques) and data-driven techniques.\n\nModel-based techniques. Model-based techniques involve the exploitation of mathematical models or assumptions about the underlying structure of the audio signal. These models can be based on prior knowledge of the audio content or statistical properties observed in the data. By leveraging these models, missing or corrupted portions of the audio signal can be inferred or estimated.\n\nAn example of a model-based techniques are autoregressive models.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Audio inpainting finds applications in a wide range of fields, including audio restoration and audio forensics among the others. In these fields, audio inpainting can be used to eliminate noise, glitches, or undesired distortions from an audio recording, thus enhancing its quality and intelligibility. It can also be employed to recover deteriorated old recordings that have been affected by local modifications or have missing audio samples due to scratches on CDs.\n\nAudio inpainting is also closely related to packet loss concealment (PLC). In the PLC problem, it is necessary to compensate the loss of audio packets in communication networks. While both problems aim at filling missing gaps in an audio signal, PLC has more computation time restrictions and only the packets preceding a gap are considered to be reliable (the process is said to be causal).",
+ "connections": [
+  "Deep learning",
+  "Autoregressive model",
+  "Clipping (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Audio inpainting?",
+   "back": "Audio inpainting (also known as audio interpolation) is an audio restoration task which deals with the reconstruction of missing or corrupted portions of a digital audio signal. Inpainting techniques are employed when parts of the audio have been lost due to various factors such as transmission errors, data corruption or errors during recording."
+  }
+ ],
+ "figure": {
+  "file": "Corrupted_and_reconstructed_spectrogram.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Corrupted_and_reconstructed_spectrogram.png/960px-Corrupted_and_reconstructed_spectrogram.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Corrupted_and_reconstructed_spectrogram.png",
+  "description": "Corrupted spectrogram (top) and its reconstruction after performing audio inpainting (bottom)",
+  "author": "Fdrc.Mtll",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Vision-Infused Deep Audio Inpainting",
+   "url": "https://arxiv.org/abs/1910.10997",
+   "summary": "Multi-modality perception is essential to develop interactive intelligence. In this work, we consider a new task of visual information-infused audio inpainting, \\ie synthesizing missing audio segments that correspond to their accompanying videos. We identify two key aspects for a successful inpainter: (1) It is desirable to operate on spectrograms instead of raw audios. Recent advances in deep semantic image inpainting could be leveraged to go beyond the limitations of traditional audio inpainting. (2) To synthesize visually indicated audio, a visual-audio joint feature space needs to be learned with synchronization of audio and video. To facilitate a large-scale study, we collect a new…",
+   "published": "2019-10-24",
+   "authors": [
+    "Hang Zhou",
+    "Ziwei Liu",
+    "Xudong Xu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Audio inpainting with generative adversarial network",
+   "url": "https://arxiv.org/abs/2003.07704",
+   "summary": "We study the ability of Wasserstein Generative Adversarial Network (WGAN) to generate missing audio content which is, in context, (statistically similar) to the sound and the neighboring borders. We deal with the challenge of audio inpainting long range gaps (500 ms) using WGAN models. We improved the quality of the inpainting part using a new proposed WGAN architecture that uses a short-range and a long-range neighboring borders compared to the classical WGAN model. The performance was compared with two different audio instruments (piano and guitar) and on virtuoso pianists together with a string orchestra. The objective difference grading (ODG) was used to evaluate the performance of both…",
+   "published": "2020-03-13",
+   "authors": [
+    "P. P. Ebner",
+    "A. Eltelt"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Token-Based Audio Inpainting via Discrete Diffusion",
+   "url": "https://arxiv.org/abs/2507.08333",
+   "summary": "Audio inpainting seeks to restore missing segments in degraded recordings. Previous diffusion-based methods exhibit impaired performance when the missing region is large. We introduce the first approach that applies discrete diffusion over tokenized music representations from a pre-trained audio tokenizer, enabling stable and semantically coherent restoration of long gaps. Our method further incorporates two training approaches: a derivative-based regularization loss that enforces smooth temporal dynamics, and a span-based absorbing transition that provides structured corruption during diffusion. Experiments on the MusicNet and MAESTRO datasets with gaps up to 750 ms show that our approach…",
+   "published": "2025-07-11",
+   "authors": [
+    "Tali Dror",
+    "Iftach Shoham",
+    "Moshe Buchris",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Audio inpainting",
+   "url": "https://en.wikipedia.org/wiki/Audio_inpainting"
+  },
+  {
+   "title": "Wikimedia Commons: Corrupted_and_reconstructed_spectrogram.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Corrupted_and_reconstructed_spectrogram.png"
+  },
+  {
+   "title": "Vision-Infused Deep Audio Inpainting",
+   "url": "https://arxiv.org/abs/1910.10997"
+  },
+  {
+   "title": "Audio inpainting with generative adversarial network",
+   "url": "https://arxiv.org/abs/2003.07704"
+  },
+  {
+   "title": "Token-Based Audio Inpainting via Discrete Diffusion",
+   "url": "https://arxiv.org/abs/2507.08333"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Audio inpainting\" (revision 1350972298), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Audio_inpainting",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

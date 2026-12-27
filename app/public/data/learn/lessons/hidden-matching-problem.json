@@ -1,0 +1,43 @@
+{
+ "id": "hidden-matching-problem",
+ "title": "Hidden matching problem",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T04:52:06+00:00",
+ "tldr": "In quantum information, the hidden matching problem is a computational complexity problem that can be solved using quantum protocols: Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> be a positive even integer. In the hidden matching problem, Alice is given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> and Bob is given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi><mo stretchy=\"false\">∈</mo><msub><mrow><mi>ℳ</mi></mrow><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>(<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℳ</mi></mrow><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> denotes the family of all possible perfect matchings on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> nodes).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Their goal is to output a tuple <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo>,</mo><mi>b</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> such that the edge <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>i</mi><mo>,</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> belongs to the matching <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>b</mi><mo stretchy=\"false\">=</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">⊕</mo><msub><mi>x</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math>. It has been used to find quantum communication problems that demonstrate super-polynomial advantage of over classical ones.",
+ "history": "Communication complexity is a model of computation first introduced by Andrew Yao in 1979. Two parties (normally called Alice and Bob) each hold a piece of data and want to solve some computational task that jointly depends on their data. Alice knows only information <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and Bob knows only information <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math>, and they want to solve some function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. In order to do so, they will need to communicate between themselves, and their goal is to solve the problem with minimal communication obeying the restrictions of a specific communication model.\n\nThere are two key communication models that can be considered:\n\n- One-way communication is the model where Alice sends a single message to Bob who has to give an answer, based on the content of the message and his part of input.",
+ "researcher_talk": null,
+ "real_world": "The hidden matching problem was used as the basis of Gavinsky's 2012 quantum coin scheme. Bob has been given a coin as payment for some goods or services. This coin consists of a quantum register containing multiple qubits. Bob wishes to verify that the coin is legitimate.\n\nIn a classical scenario, a digital coin is made up of a unique string of classical bits, a coin holder sends this string to the bank and the bank compares it to a static database of valid strings. If the string exists in the database then the bank confirms that the coin is valid. However, this leaves the potential for an adversary to masquerade as the bank and steal a coin holder's coin under the pretence of verifying it.",
+ "connections": [
+  "Continuous-variable quantum information",
+  "Adiabatic quantum computation",
+  "Algorithmic cooling"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hidden matching problem?",
+   "back": "In quantum information, the hidden matching problem is a computational complexity problem that can be solved using quantum protocols: Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> be a positive even integer. In the hidden matching problem, Alice is given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><msup><mo stretchy=\"false\">}</mo><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math> and Bob is given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>M</mi><mo stretchy=\"false\">∈</mo><msub><mrow><mi>ℳ</mi></mrow><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>(<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℳ</mi></mrow><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> denotes the family of all possible perfect matchings on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> nodes)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Hidden matching problem",
+   "url": "https://en.wikipedia.org/wiki/Hidden_matching_problem"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hidden matching problem\" (revision 1337957095), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hidden_matching_problem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

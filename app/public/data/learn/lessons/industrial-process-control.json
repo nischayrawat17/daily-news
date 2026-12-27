@@ -1,0 +1,96 @@
+{
+ "id": "industrial-process-control",
+ "title": "Industrial process control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T04:58:33+00:00",
+ "tldr": "Industrial process control (IPC) or simply process control is a system used in modern manufacturing which uses the principles of control theory and physical industrial control systems to monitor, control and optimize continuous industrial production processes using control algorithms. This ensures that the industrial machines run smoothly and safely in factories and efficiently use energy to transform raw materials into high-quality finished products with reliable consistency while reducing energy waste and economic costs, something which could not be achieved purely by human manual control.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In IPC, control theory provides the theoretical framework to understand system dynamics, predict outcomes and design control strategies to ensure predetermined objectives, utilizing concepts like feedback loops, stability analysis and controller design. On the other hand, the physical apparatus of IPC, based on automation technologies, consists of several components. Firstly, a network of sensors continuously measure various process variables (such as temperature, pressure, etc.) and product quality variables.\n\n### Hierarchy\n\nThe accompanying diagram is a general model which shows functional manufacturing levels in a large process using processor and computer-based control.\n\nReferring to the diagram: Level 0 contains the field devices such as flow and temperature sensors (process value readings - PV), and final control elements (FCE), such as control valves; Level 1 contains the industrialized Input/Output (I/O) modules, and their associated distributed electronic processors; Level 2 contains the supervisory computers, which collate information from processor nodes on the system, and provide the operator control screens; Level 3 is the production control level, which does not directly control the process, but is concerned with monitoring production and monitoring targets; Level 4 is the production scheduling level.\n\n### Control model\n\nTo determine the fundamental model for any process, the inputs and outputs of the system are defined differently than for other chemical processes. The balance equations are defined by the control inputs and outputs rather than the material inputs. The control model is a set of equations used to predict the behavior of a system and can help determine what the response to change will be. The state variable (x) is a measurable variable that is a good indicator of the state of the system, such as temperature (energy balance), volume (mass balance) or concentration (component balance). Input variable (u) is a specified variable that commonly include flow rates.\n\nThe entering and exiting flows are both considered control inputs. The control input can be classified as a manipulated, disturbance, or unmonitored variable.\n\n### Types\n\nProcesses can be characterized as batch, continuous, or hybrid. Batch applications require that specific quantities of raw materials be combined in specific ways for particular duration to produce an intermediate or end result. One example is the production of adhesives and glues, which normally require the mixing of raw materials in a heated vessel for a period of time to form a quantity of end product. Other important examples are the production of food, beverages and medicine. Batch processes are generally used to produce a relatively low to intermediate quantity of product per year (a few pounds to millions of pounds).\n\nA continuous physical system is represented through variables that are smooth and uninterrupted in time.",
+ "history": "Early process control breakthroughs came most frequently in the form of water control devices. Ktesibios of Alexandria is credited for inventing float valves to regulate water level of water clocks in the 3rd century BC. In the 1st century AD, Heron of Alexandria invented a water valve similar to the fill valve used in modern toilets.\n\nLater process controls inventions involved basic physics principles. In 1620, Cornelis Drebbel invented a bimetallic thermostat for controlling the temperature in a furnace. In 1681, Denis Papin discovered the pressure inside a vessel could be regulated by placing weights on top of the vessel lid. In 1745, Edmund Lee created the fantail to improve windmill efficiency; a fantail was a smaller windmill placed 90° of the larger fans to keep the face of the windmill pointed directly into the oncoming wind.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Energy (signal processing)",
+  "Feedback",
+  "Negative feedback",
+  "Closed-loop controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Industrial process control?",
+   "back": "Industrial process control (IPC) or simply process control is a system used in modern manufacturing which uses the principles of control theory and physical industrial control systems to monitor, control and optimize continuous industrial production processes using control algorithms. This ensures that the industrial machines run smoothly and safely in factories and efficiently use energy to transform raw materials into high-quality finished products with reliable consistency while reducing energy waste and economic costs, something which could not be achieved purely by human manual control."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Impact of Markov Decision Process Design on Sim-to-Real Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2603.09427",
+   "summary": "Reinforcement Learning (RL) has demonstrated strong potential for industrial process control, yet policies trained in simulation often suffer from a significant sim-to-real gap when deployed on physical hardware. This work systematically analyzes how core Markov Decision Process (MDP) design choices -- state composition, target inclusion, reward formulation, termination criteria, and environment dynamics models -- affect this transfer. Using a color mixing task, we evaluate different MDP configurations and mixing dynamics across simulation and real-world experiments. We validate our findings on physical hardware, demonstrating that physics-based dynamics models achieve up to 50% real-world…",
+   "published": "2026-03-10",
+   "authors": [
+    "Tatjana Krau",
+    "Jorge Mandlmaier",
+    "Tobias Damm",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "iCPS-DL: A Description Language for Autonomic Industrial Cyber-Physical Systems",
+   "url": "https://arxiv.org/abs/2408.17133",
+   "summary": "Modern industrial systems require frequent updates to their cyber and physical infrastructures, often demanding considerable reconfiguration effort. This paper introduces the industrial Cyber-Physical Systems Description Language, iCPS-DL, which enables autonomic reconfigurations for industrial Cyber-Physical Systems. The iCPS-DL maps an industrial process using semantics for physical and cyber-physical components, a state estimation model, and agent interactions. A novel aspect is using communication semantics to ensure live interaction among distributed agents. Reasoning on the semantic description facilitates the configuration of the industrial process control loop. A Water Distribution…",
+   "published": "2024-08-30",
+   "authors": [
+    "Dimitrios Kouzapas",
+    "Christos G. Panayiotou",
+    "Demetrios G. Eliades"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Learning Disturbance-Rejecting Controllers from Closed-Loop Data",
+   "url": "https://arxiv.org/abs/2612.13036",
+   "summary": "Owing to their simplicity and robustness, proportional-integral-derivative (PID) controllers dominate industrial process control. Retuning the feedback loop to better reject disturbances is challenging and entails a trade-off between performance and robustness. We propose a complementary controller that learns how to reject measurable disturbances, leaving the in-service feedback controller unchanged. It optimizes an uncertainty-aware receding-horizon cost built on direct multi-step predictors of the control error. The predictors are estimated consistently from closed-loop data during operation through constrained probing, which generates valid instrumental variables while limiting the…",
+   "published": "2026-12-08",
+   "authors": [
+    "Jingwei Hu",
+    "Dave Zachariah",
+    "Petre Stoica",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Industrial process control",
+   "url": "https://en.wikipedia.org/wiki/Industrial_process_control"
+  },
+  {
+   "title": "Impact of Markov Decision Process Design on Sim-to-Real Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2603.09427"
+  },
+  {
+   "title": "iCPS-DL: A Description Language for Autonomic Industrial Cyber-Physical Systems",
+   "url": "https://arxiv.org/abs/2408.17133"
+  },
+  {
+   "title": "Learning Disturbance-Rejecting Controllers from Closed-Loop Data",
+   "url": "https://arxiv.org/abs/2612.13036"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Industrial process control\" (revision 1327810116), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Industrial_process_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

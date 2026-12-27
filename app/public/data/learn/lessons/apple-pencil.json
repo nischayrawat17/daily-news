@@ -1,0 +1,79 @@
+{
+ "id": "apple-pencil",
+ "title": "Apple Pencil",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-27T04:55:07+00:00",
+ "tldr": "The Apple Pencil is a line of wireless stylus pen accessories designed and developed by Apple for use with supported iPad tablets and the iPhone Duo. The first-generation Apple Pencil was announced alongside the first iPad Pro on September 9, 2015.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It communicates wirelessly via Bluetooth and has a removable cap that conceals a Lightning connector used for charging. The Pencil is compatible with the first- and second-generation iPad Pro models, and the sixth through eleventh-generation iPad models (with the latter two requiring a USB-C adapter). The second-generation Apple Pencil was announced on October 30, 2018, alongside the third-generation iPad Pro, and is used with most iPad models from 2018 through 2022 that contain a USB-C port (excluding the base iPads). It uses a magnetic connector on the side of the tablet for charging rather than a Lightning port, and includes touch-sensitive areas that can be tapped to perform actions within supported apps. A successor to the second-generation Apple Pencil known as Apple Pencil Pro was released in 2024; which adds roll and squeezing gestures, as well as haptic feedback. It is used on non-base iPad models released since 2024.\n\n### Specifications\n\nFirst generation. The Apple Pencil has pressure sensitivity and angle detection, and it was designed for low latency to enable smooth marking on the screen. The Pencil and the user's fingers can be used simultaneously while rejecting input from the user's palm. One end of the device has a magnetically-fastened removable cap which covers a Lightning connector which is used for charging from an iPad's Lightning port. A complete charge lasts about twelve hours, fifteen seconds of charging provides sufficient power for 30 minutes of use and it takes about 10 minutes to charge it fully. It also ships with a female-to-female Lightning adapter that allows it to be used with charging cables.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Apple silicon",
+  "Haptic technology"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Apple Pencil?",
+   "back": "The Apple Pencil is a line of wireless stylus pen accessories designed and developed by Apple for use with supported iPad tablets and the iPhone Duo. The first-generation Apple Pencil was announced alongside the first iPad Pro on September 9, 2015."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "S3: Side-Channel Attack on Stylus Pencil through Sensors",
+   "url": "https://arxiv.org/abs/2103.05840",
+   "summary": "With smart devices being an essential part of our everyday lives, unsupervised access to the mobile sensors' data can result in a multitude of side-channel attacks. In this paper, we study potential data leaks from Apple Pencil (2nd generation) supported by the Apple iPad Pro, the latest stylus pen which attaches to the iPad body magnetically for charging. We observe that the Pencil's body affects the magnetic readings sensed by the iPad's magnetometer when a user is using the Pencil. Therefore, we ask: Can we infer what a user is writing on the iPad screen with the Apple Pencil, given access to only the iPad's motion sensors' data? To answer this question, we present Side-channel attack on…",
+   "published": "2021-03-10",
+   "authors": [
+    "Habiba Farrukh",
+    "Tinghan Yang",
+    "Hanwen Xu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Lirot.ai: A Novel Platform for Crowd-Sourcing Retinal Image Segmentations",
+   "url": "https://arxiv.org/abs/2208.10100",
+   "summary": "Introduction: For supervised deep learning (DL) tasks, researchers need a large annotated dataset. In medical data science, one of the major limitations to develop DL models is the lack of annotated examples in large quantity. This is most often due to the time and expertise required to annotate. We introduce Lirot. ai, a novel platform for facilitating and crowd-sourcing image segmentations. Methods: Lirot. ai is composed of three components; an iPadOS client application named Lirot. ai-app, a backend server named Lirot. ai-server and a python API name Lirot. ai-API. Lirot. ai-app was developed in Swift 5.6 and Lirot. ai-server is a firebase backend. Lirot. ai-API allows the management of…",
+   "published": "2022-08-22",
+   "authors": [
+    "Jonathan Fhima",
+    "Jan Van Eijgen",
+    "Moti Freiman",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Apple Pencil",
+   "url": "https://en.wikipedia.org/wiki/Apple_Pencil"
+  },
+  {
+   "title": "S3: Side-Channel Attack on Stylus Pencil through Sensors",
+   "url": "https://arxiv.org/abs/2103.05840"
+  },
+  {
+   "title": "Lirot.ai: A Novel Platform for Crowd-Sourcing Retinal Image Segmentations",
+   "url": "https://arxiv.org/abs/2208.10100"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Apple Pencil\" (revision 1392720880), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Apple_Pencil",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

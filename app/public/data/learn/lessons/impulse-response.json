@@ -1,0 +1,58 @@
+{
+ "id": "impulse-response",
+ "title": "Impulse response",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T04:43:40+00:00",
+ "tldr": "In signal processing and control theory, the impulse response, or impulse response function (IRF), of a dynamic system is its output when presented with a brief input signal, called an impulse (δ(*t*)). More generally, an impulse response is the reaction of any dynamic system in response to some external change.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In both cases, the impulse response describes the reaction of the system as a function of time (or possibly as a function of some other independent variable that parameterizes the dynamic behavior of the system). In all these cases, the dynamic system and its impulse response may be actual physical objects, or may be mathematical systems of equations describing such objects. Since the impulse function contains all frequencies (see the Fourier transform of the Dirac delta function, showing infinite frequency bandwidth that the Dirac delta function has), the impulse response defines the response of a linear time-invariant system for all frequencies.\n\n### Mathematical considerations\n\nMathematically, how the impulse is described depends on whether the system is modeled in discrete or continuous time. The impulse can be modeled as a Dirac delta function for continuous-time systems, or as the discrete unit sample function for discrete-time systems. The Dirac delta represents the limiting case of a pulse made very short in time while maintaining its area or integral (thus giving an infinitely high peak). While this is impossible in any real system, it is a useful idealization. In Fourier analysis theory, such an impulse comprises equal portions of all possible excitation frequencies, which makes it a convenient test probe.\n\nAny system in a large class known as *linear, time-invariant* (LTI) is completely characterized by its impulse response.\n\n### Practical applications\n\nIn practice, it is not possible to perturb a system with a perfect impulse. One can use a brief pulse as a first approximation. Limitations of this approach include the duration of the pulse and its magnitude. The response can be close, compared to the ideal case, provided the pulse is short enough. Additionally, in many systems, a pulse of large intensity may drive the system into the nonlinear regime. Other methods exist to construct an impulse response. The impulse response can be calculated from the input and output of a system driven with a pseudo-random sequence, such as maximum length sequences. Another approach is to take a sine sweep measurement and process the result to get the impulse response.\n\nLoudspeakers. Impulse response loudspeaker testing was first developed in the 1970s.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Signal processing",
+  "Control theory",
+  "Frequency response",
+  "Step response",
+  "Transient response"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Impulse response?",
+   "back": "In signal processing and control theory, the impulse response, or impulse response function (IRF), of a dynamic system is its output when presented with a brief input signal, called an impulse (δ(*t*)). More generally, an impulse response is the reaction of any dynamic system in response to some external change."
+  }
+ ],
+ "figure": {
+  "file": "Impulse.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Impulse.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Impulse.png",
+  "description": "The Impulse response from a simple audio system. Showing the original impulse, the response after high frequency boosting, and the response after low frequency boosting.",
+  "author": "Iain 09:41, 7 June 2006 (UTC)",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Impulse response",
+   "url": "https://en.wikipedia.org/wiki/Impulse_response"
+  },
+  {
+   "title": "Wikimedia Commons: Impulse.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Impulse.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Impulse response\" (revision 1384856039), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Impulse_response",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

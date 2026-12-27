@@ -1,0 +1,41 @@
+{
+ "id": "inerter-mechanical-networks",
+ "title": "Inerter (mechanical networks)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T05:01:28+00:00",
+ "tldr": "In the study of mechanical networks in control theory, an inerter is a two-terminal device in which the forces applied at the terminals are equal, opposite, and proportional to relative acceleration between the nodes. Under the intentionally misleading name of \"J-damper\" the concept has been used in Formula 1 racing car suspension systems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It can be constructed with a flywheel mounted on a rack and pinion. It has a similar effect to increasing the inertia of the sprung object.\n\n### Discovery\n\nMalcolm C. Smith, a control engineering professor at the University of Cambridge, first introduced inerters in a 2002 paper. Smith extended the analogy between electrical and mechanical networks (the mobility analogy). He observed that the analogy was incomplete, since it was missing a mechanical device playing the same role as an electrical capacitor. The analogy makes mass the analog of capacitance, but the capacitor representing a mass always has one terminal connected to the equivalent of ground potential. In a real electrical network, capacitors can be connected between any two arbitrary potentials, they are not limited to ground. Noticing this, Smith set about finding a mechanical device that was a true analog of a capacitor.\n\n### Construction\n\nA linear inerter can be constructed by meshing a flywheel with a rack gear. The pivot of the flywheel forms one terminal of the device, and the rack gear forms the other.\n\nA rotational inerter can be constructed by meshing a flywheel with the ring gear of a differential. The side gears of the differential form the two terminals.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Shortly after its discovery, the inerter principle was used under the intentionally misleading code name of J-damper in the suspension systems of Formula 1 racing cars. When tuned to the natural oscillation frequencies of the tires, the inerter reduced the mechanical load on the suspension. McLaren Mercedes began using a J-damper in early 2005, and Renault shortly thereafter. J-dampers were at the center of the 2007 Formula One espionage controversy which arose when Phil Mackereth left McLaren for Renault.\n\nResearchers are developing new vibration-control devices based on inerters to build high-rise skyscrapers which can withstand high winds.",
+ "connections": [
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Inerter?",
+   "back": "In the study of mechanical networks in control theory, an inerter is a two-terminal device in which the forces applied at the terminals are equal, opposite, and proportional to relative acceleration between the nodes. Under the intentionally misleading name of \"J-damper\" the concept has been used in Formula 1 racing car suspension systems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Inerter (mechanical networks)",
+   "url": "https://en.wikipedia.org/wiki/Inerter_(mechanical_networks)"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Inerter (mechanical networks)\" (revision 1324266229), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Inerter_(mechanical_networks)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
