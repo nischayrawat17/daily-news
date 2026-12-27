@@ -1,0 +1,93 @@
+{
+ "id": "ball-tree",
+ "title": "Ball tree",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T19:29:22+00:00",
+ "tldr": "In computer science, a ball tree, balltree or metric tree, is a space partitioning data structure for organizing points in a multi-dimensional space. A ball tree partitions data points into a nested set of balls.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The resulting data structure has characteristics that make it useful for a number of applications, most notably nearest neighbor search.\n\n### Informal description\n\nA ball tree is a binary tree in which every node defines a D-dimensional ball containing a subset of the points to be searched. Each internal node of the tree partitions the data points into two disjoint sets which are associated with different balls. While the balls themselves may intersect, each point is assigned to one or the other ball in the partition according to its distance from the ball's center. Each leaf node in the tree defines a ball and enumerates all data points inside that ball.\n\nEach node in the tree defines the smallest ball that contains all data points in its subtree. This gives rise to the useful property that, for a given test point t outside the ball, the distance to any point in a ball B in the tree is greater than or equal to the distance from t to the surface of the ball.\n\n### Construction\n\nA number of ball tree construction algorithms are available. The goal of such an algorithm is to produce a tree that will efficiently support queries of the desired type (e.g. nearest-neighbor) in the average case. The specific criteria of an ideal tree will depend on the type of question being answered and the distribution of the underlying data. However, a generally applicable measure of an efficient tree is one that minimizes the total volume of its internal nodes. Given the varied distributions of real-world data sets, this is a difficult task, but there are several heuristics that partition the data well in practice. In general, there is a tradeoff between the cost of constructing a tree and the efficiency achieved by this metric.\n\nThis section briefly describes the simplest of these algorithms.\n\n### Nearest-neighbor search\n\nAn important application of ball trees is expediting nearest neighbor search queries, in which the objective is to find the k points in the tree that are closest to a given test point by some distance metric (e.g. Euclidean distance). A simple search algorithm, sometimes called KNS1, exploits the distance property of the ball tree. In particular, if the algorithm is searching the data structure with a test point *t*, and has already seen some point *p* that is closest to *t* among the points encountered so far, then any subtree whose ball is further from *t* than *p* can be ignored for the rest of the search.\n\nDescription. The ball tree nearest-neighbor algorithm examines nodes in depth-first order, starting at the root.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer science",
+  "Nearest neighbor search"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Ball tree?",
+   "back": "In computer science, a ball tree, balltree or metric tree, is a space partitioning data structure for organizing points in a multi-dimensional space. A ball tree partitions data points into a nested set of balls."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Minimum Description Length based Granular-Ball Tree Regularization for Spectral Clustering",
+   "url": "https://arxiv.org/abs/2605.22410",
+   "summary": "Spectral clustering characterizes the underlying structure of data through an affinity graph, with its performance largely depending on how affinities between samples are modeled. Existing methods primarily construct affinity graphs based on pairwise sample relations, while the complementary information provided by the geometry of local regions remains relatively underexplored. This paper proposes Minimum Description Length based Granular-Ball Tree Regularized Spectral Clustering (MDL-GBTRSC). By incorporating reciprocal-neighborhood continuity into a refinement criterion based on description-length comparisons, MDL-GBTRSC learns a hierarchy of granular balls that accounts for both regional…",
+   "published": "2026-05-21",
+   "authors": [
+    "Zeqiang Xian",
+    "Caihui Liu",
+    "Yong Zhang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems",
+   "url": "https://arxiv.org/abs/2502.17019",
+   "summary": "Large-scale physical systems defined on irregular grids pose significant scalability challenges for deep learning methods, especially in the presence of long-range interactions and multi-scale coupling. Traditional approaches that compute all pairwise interactions, such as attention, become computationally prohibitive as they scale quadratically with the number of nodes. We present Erwin, a hierarchical transformer inspired by methods from computational many-body physics, which combines the efficiency of tree-based algorithms with the expressivity of attention mechanisms. Erwin employs ball tree partitioning to organize computation, which enables linear-time attention by processing nodes in…",
+   "published": "2025-02-24",
+   "authors": [
+    "Maksim Zhdanov",
+    "Max Welling",
+    "Jan-Willem van de Meent"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "BSA: Ball Sparse Attention for Large-scale Geometries",
+   "url": "https://arxiv.org/abs/2506.12541",
+   "summary": "Self-attention scales quadratically with input size, limiting its use for large-scale physical systems. Although sparse attention mechanisms provide a viable alternative, they are primarily designed for regular structures such as text or images, making them inapplicable for irregular geometries. In this work, we present Ball Sparse Attention (BSA), which adapts Native Sparse Attention (NSA) (Yuan et al., 2025) to unordered point sets by imposing regularity using the Ball Tree structure from the Erwin Transformer (Zhdanov et al., 2025). We modify NSA's components to work with ball-based neighborhoods, yielding a global receptive field at sub-quadratic cost. On an airflow pressure prediction…",
+   "published": "2025-06-14",
+   "authors": [
+    "Catalin E. Brita",
+    "Hieu Nguyen",
+    "Lohithsai Yadala Chanchu",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ball tree",
+   "url": "https://en.wikipedia.org/wiki/Ball_tree"
+  },
+  {
+   "title": "Minimum Description Length based Granular-Ball Tree Regularization for Spectral Clustering",
+   "url": "https://arxiv.org/abs/2605.22410"
+  },
+  {
+   "title": "Erwin: A Tree-based Hierarchical Transformer for Large-scale Physical Systems",
+   "url": "https://arxiv.org/abs/2502.17019"
+  },
+  {
+   "title": "BSA: Ball Sparse Attention for Large-scale Geometries",
+   "url": "https://arxiv.org/abs/2506.12541"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Ball tree\" (revision 1369580746), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Ball_tree",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

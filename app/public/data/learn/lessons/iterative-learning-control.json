@@ -1,0 +1,91 @@
+{
+ "id": "iterative-learning-control",
+ "title": "Iterative learning control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T19:29:13+00:00",
+ "tldr": "Iterative Learning Control (ILC) is an open-loop control approach of tracking control for systems that work in a repetitive mode. Examples of systems that operate in a repetitive manner include robot arm manipulators, chemical batch processes and reliability testing rigs.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In each of these tasks the system is required to perform the same action over and over again with high precision. This action is represented by the objective of accurately tracking a chosen reference signal <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> on a finite time interval. Repetition allows the system to sequentially improve tracking accuracy, in effect learning the required input needed to track the reference as closely as possible. The learning process uses information from previous repetitions to improve the control signal, ultimately enabling a suitable control action to be found iteratively. The internal model principle yields conditions under which perfect tracking can be achieved but the design of the control algorithm still leaves many decisions to be made to suit the application.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Robot",
+  "Low-pass filter"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Iterative learning control?",
+   "back": "Iterative Learning Control (ILC) is an open-loop control approach of tracking control for systems that work in a repetitive mode. Examples of systems that operate in a repetitive manner include robot arm manipulators, chemical batch processes and reliability testing rigs."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "On the Effectiveness of Iterative Learning Control",
+   "url": "https://arxiv.org/abs/2111.09434",
+   "summary": "Iterative learning control (ILC) is a powerful technique for high performance tracking in the presence of modeling errors for optimal control applications. There is extensive prior work showing its empirical effectiveness in applications such as chemical reactors, industrial robots and quadcopters. However, there is little prior theoretical work that explains the effectiveness of ILC even in the presence of large modeling errors, where optimal control methods using the misspecified model (MM) often perform poorly. Our work presents such a theoretical study of the performance of both ILC and MM on Linear Quadratic Regulator (LQR) problems with unknown transition dynamics. We show that the…",
+   "published": "2021-11-17",
+   "authors": [
+    "Anirudh Vemula",
+    "Wen Sun",
+    "Maxim Likhachev",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Iterative Learning Control -- Deep Dive",
+   "url": "https://arxiv.org/abs/2211.07354",
+   "summary": "The stability and convergence of an Iterative Learning Controller (ILC) may be assessed either by directly iterating the equations for a variety of inputs, or by finding the eigenvalues of the iterated system, or by forming the Z-transform and applying pole-zero or equivalent root locus. Two often-used criteria are (i) Asymptotic Convergence (AC) of the difference vectors, and (ii) mono-tonic convergence (MC) of the vector norm. The latter (MC) has a Z- domain counterpart. In this paper we apply all three methods and both convergence tests to a simple plant with an ILC wrapper. One, two and three-term learning functions are used. We can then ask the questions: do all the tests work, and do…",
+   "published": "2022-10-21",
+   "authors": [
+    "Shane Rupert Koscielniak"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quasi-Periodic Gaussian Process Predictive Iterative Learning Control",
+   "url": "https://arxiv.org/abs/2602.18014",
+   "summary": "Repetitive motion tasks are common in robotics, but performance can degrade over time due to environmental changes and robot wear and tear. Iterative learning control (ILC) improves performance by using information from previous iterations to compensate for expected errors in future iterations. This work incorporates the use of Quasi-Periodic Gaussian Processes (QPGPs) into a predictive ILC framework to model and forecast disturbances and drift across iterations. Using a recent structural equation formulation of QPGPs, the proposed approach enables efficient inference with complexity $\\mathcal{O}(p^3)$ instead of $\\mathcal{O}(i^2p^3)$, where $p$ denotes the number of points within an…",
+   "published": "2026-02-20",
+   "authors": [
+    "Unnati Nigam",
+    "Radhendushka Srivastava",
+    "Faezeh Marzbanrad",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Iterative learning control",
+   "url": "https://en.wikipedia.org/wiki/Iterative_learning_control"
+  },
+  {
+   "title": "On the Effectiveness of Iterative Learning Control",
+   "url": "https://arxiv.org/abs/2111.09434"
+  },
+  {
+   "title": "Iterative Learning Control -- Deep Dive",
+   "url": "https://arxiv.org/abs/2211.07354"
+  },
+  {
+   "title": "Quasi-Periodic Gaussian Process Predictive Iterative Learning Control",
+   "url": "https://arxiv.org/abs/2602.18014"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Iterative learning control\" (revision 1343031306), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Iterative_learning_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

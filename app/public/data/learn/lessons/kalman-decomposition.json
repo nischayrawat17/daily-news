@@ -1,0 +1,91 @@
+{
+ "id": "kalman-decomposition",
+ "title": "Kalman decomposition",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T19:30:47+00:00",
+ "tldr": "In control theory, a Kalman decomposition provides a mathematical means to convert a representation of any linear time-invariant (LTI) control system to a form in which the system can be decomposed into a standard form which makes clear the observable and controllable components of the system. This decomposition results in the system being presented with a more illuminating structure, making it easier to draw conclusions on the system's reachable and observable subspaces.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Definition\n\nConsider the continuous-time LTI control system\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>x</mi><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>,\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mi>y</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>D</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>,\n\nor the discrete-time LTI control system\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mi>x</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">+</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>,\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mi>y</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>D</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>k</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nThe Kalman decomposition is defined as the realization of this system obtained by transforming the original matrices as follows:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mi>T</mi><mi>A</mi><msup><mi>T</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup></mstyle></mrow></math>,\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>B</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mi>T</mi><mi>B</mi></mstyle></mrow></math>,\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>C</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mi>C</mi><msup><mi>T</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup></mstyle></mrow></math>,\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>D</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mi>D</mi></mstyle></mrow></math>,\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><msup><mi>T</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup></mstyle></mrow></math> is the coordinate transformation matrix defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><msup><mi>T</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>T</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mover><mrow><mi>r</mi><mi>o</mi></mrow><mo>‾</mo></mover></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mrow><mover><mi>r</mi><mo>‾</mo></mover></mrow><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math>,\n\nand whose submatrices are\n\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><msub><mi>T</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mstyle></mrow></math> : a matrix whose columns span the subspace of states which are both reachable and unobservable.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><msub><mi>T</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mstyle></mrow></math> : chosen so that the columns of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>T</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math> are a basis for the reachable subspace.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><msub><mi>T</mi><mrow><mrow><mover><mrow><mi>r</mi><mi>o</mi></mrow><mo>‾</mo></mover></mrow></mrow></msub></mstyle></mrow></math> : chosen so that the columns of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>T</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mover><mrow><mi>r</mi><mi>o</mi></mrow><mo>‾</mo></mover></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math> are a basis for the unobservable subspace.\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><msub><mi>T</mi><mrow><mrow><mrow><mover><mi>r</mi><mo>‾</mo></mover></mrow><mi>o</mi></mrow></mrow></msub></mstyle></mrow></math> : chosen so that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>T</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mover><mrow><mi>r</mi><mi>o</mi></mrow><mo>‾</mo></mover></mrow></mrow></msub></mtd><mtd><msub><mi>T</mi><mrow><mrow><mrow><mover><mi>r</mi><mo>‾</mo></mover></mrow><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math> is invertible.\n\n### Consequences\n\nBy using results from controllability and observability, it can be shown that the transformed system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">(</mo><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover><mo>,</mo><mover><mi>B</mi><mo stretchy=\"false\">̂</mo></mover><mo>,</mo><mover><mi>C</mi><mo stretchy=\"false\">̂</mo></mover><mo>,</mo><mover><mi>D</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">)</mo></mstyle></mrow></math> has matrices in the following form:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>A</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>A</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd><mtd><msub><mi>A</mi><mrow><mn>12</mn></mrow></msub></mtd><mtd><msub><mi>A</mi><mrow><mn>13</mn></mrow></msub></mtd><mtd><msub><mi>A</mi><mrow><mn>14</mn></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd><mtd><mn>0</mn></mtd><mtd><msub><mi>A</mi><mrow><mn>24</mn></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><msub><mi>A</mi><mrow><mrow><mover><mrow><mi>r</mi><mi>o</mi></mrow><mo>‾</mo></mover></mrow></mrow></msub></mtd><mtd><msub><mi>A</mi><mrow><mn>34</mn></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd><mtd><msub><mi>A</mi><mrow><mrow><mrow><mover><mi>r</mi><mo>‾</mo></mover></mrow><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>B</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>B</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>B</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>C</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><msub><mi>C</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd><mtd><mn>0</mn></mtd><mtd><msub><mi>C</mi><mrow><mrow><mrow><mover><mi>r</mi><mo>‾</mo></mover></mrow><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mover><mi>D</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mi>D</mi></mstyle></mrow></math>\n\nThis leads to the conclusion that\n\n- The subsystem <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">(</mo><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub><mo>,</mo><msub><mi>B</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub><mo>,</mo><msub><mi>C</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub><mo>,</mo><mi>D</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is both reachable and observable.\n- The subsystem <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mrow><mo>(</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>A</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd><mtd><msub><mi>A</mi><mrow><mn>12</mn></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo>,</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>B</mi><mrow><mrow><mi>r</mi><mrow><mover><mi>o</mi><mo>‾</mo></mover></mrow></mrow></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>B</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo>,</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><msub><mi>C</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo>,</mo><mi>D</mi><mo>)</mo></mrow></mstyle></mrow></math> is reachable.\n- The subsystem <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"0.167em\"></mspace><mrow><mo>(</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>A</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd><mtd><msub><mi>A</mi><mrow><mn>24</mn></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><msub><mi>A</mi><mrow><mrow><mrow><mover><mi>r</mi><mo>‾</mo></mover></mrow><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo>,</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>B</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd></mtr><mtr><mtd><mn>0</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo>,</mo><mrow><mo>[</mo><mtable><mtr><mtd><msub><mi>C</mi><mrow><mrow><mi>r</mi><mi>o</mi></mrow></mrow></msub></mtd><mtd><msub><mi>C</mi><mrow><mrow><mrow><mover><mi>r</mi><mo>‾</mo></mover></mrow><mi>o</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo>,</mo><mi>D</mi><mo>)</mo></mrow></mstyle></mrow></math> is observable.\n\n### Variants\n\nA Kalman decomposition also exists for linear dynamical quantum systems. Unlike classical dynamical systems, the coordinate transformation used in this variant requires to be in a specific class of transformations due to the physical laws of quantum mechanics.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Control system"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Kalman decomposition?",
+   "back": "In control theory, a Kalman decomposition provides a mathematical means to convert a representation of any linear time-invariant (LTI) control system to a form in which the system can be decomposed into a standard form which makes clear the observable and controllable components of the system. This decomposition results in the system being presented with a more illuminating structure, making it easier to draw conclusions on the system's reachable and observable subspaces."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Quantum Kalman Decomposition: A Gramian Matrix Approach",
+   "url": "https://arxiv.org/abs/2312.16082",
+   "summary": "The Kalman canonical form for quantum linear systems was derived in \\cite{ZGPG18}. The purpose of this paper is to present an alternative derivation by means of a Gramian matrix approach. Controllability and observability Gramian matrices are defined for linear quantum systems, which are used to characterize various subspaces. Based on these characterizations, real orthogonal and block symplectic coordinate transformation matrices are constructed to transform a given quantum linear system to the Kalman canonical form. An example is used to illustrate the main results.",
+   "published": "2023-12-26",
+   "authors": [
+    "Guofeng Zhang",
+    "Jinghao Li",
+    "Zhiyuan Dong",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Kalman Decomposition for Possibly Controllable Uncertain Linear Systems",
+   "url": "https://arxiv.org/abs/1108.0488",
+   "summary": "This paper considers the structure of uncertain linear systems building on concepts of robust unobservability and possible controllability which were introduced in previous papers. The paper presents a new geometric characterization of the possibly controllable states. When combined with previous geometric results on robust unobservability, the results of this paper lead to a general Kalman type decomposition for uncertain linear systems which can be applied to the problem of obtaining reduced order uncertain system models.",
+   "published": "2011-08-02",
+   "authors": [
+    "Ian R. Petersen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "KD-EKF: A Consistent Cooperative Localization Estimator Based on Kalman Decomposition",
+   "url": "https://arxiv.org/abs/2210.16086",
+   "summary": "In this paper, we revisit the inconsistency problem of EKF-based cooperative localization (CL) from the perspective of system decomposition. By transforming the linearized system used by the standard EKF into its Kalman observable canonical form, the observable and unobservable components of the system are separated. Consequently, the factors causing the dimension reduction of the unobservable subspace are explicitly isolated in the state propagation and measurement Jacobians of the Kalman observable canonical form. Motivated by these insights, we propose a new CL algorithm called KD-EKF which aims to enhance consistency. The key idea behind the KD-EKF algorithm involves perform state…",
+   "published": "2022-10-28",
+   "authors": [
+    "Ning Hao",
+    "Fenghua He",
+    "Chungeng Tian",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Kalman decomposition",
+   "url": "https://en.wikipedia.org/wiki/Kalman_decomposition"
+  },
+  {
+   "title": "The Quantum Kalman Decomposition: A Gramian Matrix Approach",
+   "url": "https://arxiv.org/abs/2312.16082"
+  },
+  {
+   "title": "A Kalman Decomposition for Possibly Controllable Uncertain Linear Systems",
+   "url": "https://arxiv.org/abs/1108.0488"
+  },
+  {
+   "title": "KD-EKF: A Consistent Cooperative Localization Estimator Based on Kalman Decomposition",
+   "url": "https://arxiv.org/abs/2210.16086"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Kalman decomposition\" (revision 1307949182), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Kalman_decomposition",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

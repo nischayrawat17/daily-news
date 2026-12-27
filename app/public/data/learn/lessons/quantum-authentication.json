@@ -1,0 +1,105 @@
+{
+ "id": "quantum-authentication",
+ "title": "Quantum authentication",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T19:30:00+00:00",
+ "tldr": "Quantum authentication is the sub-field of quantum cryptography that aims to apply quantum information theory for the purpose of authentication of quantum messages, users or devices. Counterintuitively, it refers to a different problem from the authentication of the classical channel assumed in QKD protocols, which doesn't natively require quantum resources.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A number of authentication protocols have been proposed since the advent of quantum cryptography, often inspired by quantum key distribution counterparts. Ongoing research aims to both design new schemes and experimentally implement already proposed ones, as the technologies needed are mostly still under development.\n\n### Types of quantum authentication\n\nQuantum authentication includes several related research areas that can be distinguished according to what is being authenticated: while some protocols authenticate the identity of a user or communicating party, others authenticate the integrity of transmitted quantum information or provide signature-like security. Although these areas share common cryptographic techniques, they address different security objectives and are often studied independently.\n\nQuantum identity authentication. Quantum identity authentication (QIA) aims to authenticate a user, device or other communicating party by exploiting quantum-mechanical properties.\n\n### Protocol classification\n\nQuantum authentication protocols can be classified along multiple independent dimensions, including the quantum resources they employ or the underlying cryptographic primitive; these classification schemes are not mutually exclusive but highlight different aspects of protocol design, ranging from theoretical foundations to practical implementation constraints.\n\nBy underlying cryptographic primitive. Quantum authentication protocols can be categorized according to the classical or quantum cryptographic primitive they are built on. Many schemes are derived from QKD, reusing conjugate coding or BB84-like states: in these constructions, authentication is often achieved as an additional layer on top of key establishment, or by embedding authentication information directly into quantum states exchanged during the protocol.\n\n### Security\n\nThe security of quantum authentication protocols derives from fundamental properties of quantum mechanics instead of computational assumptions. The no-cloning theorem prevents an attacker from creating copies of unknown quantum states, and any measurement disturbs the measured system: any eavesdropping or tampering attempts are detected. This prevents adversaries from perfectly replicating authentication tokens encoded in quantum information.\n\nAnother key property is the disturbance caused by measurement: any attempt to extract information from a quantum system generally introduces detectable disturbances. This ensures that eavesdropping or tampering during transmission can be identified with non-zero probability.",
+ "history": "The first quantum authentication protocol was proposed in 1995, based on oblivious transfer. Subsequent results in quantum cryptography showed that unconditionally secure two-party oblivious transfer in the quantum setting is impossible, limiting the feasibility of such constructions.\n\nEarly work also addressed the broader problem of quantum message authentication. It was proposed that quantum states can be authenticated against tampering using symmetric-key techniques, but that general quantum public-key authentication is not achievable without additional assumptions or restricted adversarial models. These results also influenced following work on quantum digital signatures, using pre-distributed quantum states and restricted security assumptions.",
+ "researcher_talk": null,
+ "real_world": "Quantum authentication has been proposed as a building block for secure quantum communication infrastructures. By providing authentication of users, devices or quantum messages, it complements confidentiality mechanisms such as quantum key distribution.\n\nIn QKD networks, authentication ensures that legitimate parties can securely establish keys without interference during initial communication. In a broader quantum internet context, authentication mechanisms are expected to play a central role in securing routing, entanglement distribution, and inter-network communication between heterogeneous quantum devices.\n\nAdditional proposed applications include distributed quantum computing environments, where authentication is necessary to verify participating nodes and ensure integrity of distributed quantum operations.",
+ "connections": [
+  "Quantum cryptography",
+  "Cryptography",
+  "Post-quantum cryptography",
+  "Quantum key distribution",
+  "BB84"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum authentication?",
+   "back": "Quantum authentication is the sub-field of quantum cryptography that aims to apply quantum information theory for the purpose of authentication of quantum messages, users or devices. Counterintuitively, it refers to a different problem from the authentication of the classical channel assumed in QKD protocols, which doesn't natively require quantum resources."
+  }
+ ],
+ "figure": {
+  "file": "Authenticated_qubit.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Authenticated_qubit.svg/960px-Authenticated_qubit.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Authenticated_qubit.svg",
+  "description": "This icon shows a shield with a qubit inside, showing its authenticated security.",
+  "author": "Livgiac",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Quantum authentication protocol",
+   "url": "https://arxiv.org/abs/quant-ph/0001046v1",
+   "summary": "In this letter, we proposed a quantum authentication protocol. The authentication process is implemented by the symmetric cryptographic scheme with quantum effects.",
+   "published": "2000-01-13",
+   "authors": [
+    "Guihua Zeng",
+    "Guangcan Guo"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Pseudorandom quantum authentication",
+   "url": "https://arxiv.org/abs/2501.00951",
+   "summary": "We introduce the pseudorandom quantum authentication scheme (PQAS), an efficient method for encrypting quantum states that relies solely on the existence of pseudorandom unitaries (PRUs). The scheme guarantees that for any eavesdropper with quantum polynomial-time (QPT) computational power, the encrypted states are indistinguishable from the maximally mixed state. Furthermore, the receiver can verify that the state has not been tampered with and recover the original state with asymptotically unit fidelity. Our scheme is cost-effective, requiring only polylogarithmic circuit depth and a single shared key to encrypt a polynomial number of states. Notably, the PQAS can potentially exist even…",
+   "published": "2025-01-01",
+   "authors": [
+    "Tobias Haug",
+    "Nikhil Bansal",
+    "Wai-Keong Mok",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Authentication Protocols for GSM",
+   "url": "https://arxiv.org/abs/1812.02081",
+   "summary": "Security deficiencies and bugs in the Authentication of SIM cards in Global Systems for Mobile (GSM) have led us to present new protocols for these networks using the principles of quantum cryptography. In this paper first, we provide a protocol for detecting and removing SIM card that has a copy, using three entangle particles source and quantum channel when the original SIM card and its copy simultaneously logging in the mobile network. Then, another protocol based on the use of quantum memory (which is embedded in the SIM card) is presented. Both of these protocols can use to authenticate and remove SIM card that has a copy.",
+   "published": "2018-12-05",
+   "authors": [
+    "Behzad Lari"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum authentication",
+   "url": "https://en.wikipedia.org/wiki/Quantum_authentication"
+  },
+  {
+   "title": "Wikimedia Commons: Authenticated_qubit.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Authenticated_qubit.svg"
+  },
+  {
+   "title": "Quantum authentication protocol",
+   "url": "https://arxiv.org/abs/quant-ph/0001046v1"
+  },
+  {
+   "title": "Pseudorandom quantum authentication",
+   "url": "https://arxiv.org/abs/2501.00951"
+  },
+  {
+   "title": "Quantum Authentication Protocols for GSM",
+   "url": "https://arxiv.org/abs/1812.02081"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum authentication\" (revision 1392643546), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_authentication",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

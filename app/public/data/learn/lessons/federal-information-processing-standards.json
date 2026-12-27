@@ -1,0 +1,90 @@
+{
+ "id": "federal-information-processing-standards",
+ "title": "Federal Information Processing Standards",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-27T19:30:08+00:00",
+ "tldr": "The Federal Information Processing Standards (FIPS) of the United States are a set of publicly announced standards that the National Institute of Standards and Technology (NIST) has developed for use in computer systems of non-military United States government agencies and contractors. FIPS standards establish requirements for ensuring computer security and interoperability, and are intended for cases in which suitable industry standards do not already exist.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Many FIPS specifications are modified versions of standards the technical communities use, such as the American National Standards Institute (ANSI), the Institute of Electrical and Electronics Engineers (IEEE), and the International Organization for Standardization (ISO).\n\n### Specific areas of FIPS standardization\n\nThe U.S. government has developed various FIPS specifications to standardize a number of topics including:\n\n- Codes, e.g., FIPS county codes or codes to indicate weather conditions or emergency indications. In 1994, National Oceanic and Atmospheric Administration (NOAA) began broadcasting FIPS codes along with their standard weather broadcasts from local stations. These codes identify the type of emergency and the specific geographic area, such as a county, affected by the emergency.\n- Encryption standards, such as AES (FIPS 197), and its predecessor, the withdrawn 56-bit DES (FIPS 46-3).\n\n### Data security standards\n\nSome FIPS standards are related to the security of data processing systems. Some of these include the use of key escrow systems.\n\n### Withdrawal of geographic codes\n\nSome examples of FIPS Codes for geographical areas include FIPS 10-4 for country codes or region codes and FIPS 5-2 for state codes. These codes were similar to or comparable with, but not the same as, ISO 3166, or the NUTS standard of the European Union. In 2002, the National Institute of Standards and Technology (NIST) withdrew several geographic FIPS code standards, including those for countries (FIPS 10-4), U.S. states (FIPS 5-2), and counties (FIPS 6-4). These are to be replaced by ISO 3166 and INCITS standards 38 and 31, respectively. Some of the codes maintain the previous numerical system, particularly for states.\n\nIn 2008, NIST withdrew the FIPS 55-3 database. This database included 5-digit numeric place codes for cities, towns, and villages, or other centers of population in the United States.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Federal Information Processing Standards?",
+   "back": "The Federal Information Processing Standards (FIPS) of the United States are a set of publicly announced standards that the National Institute of Standards and Technology (NIST) has developed for use in computer systems of non-military United States government agencies and contractors. FIPS standards establish requirements for ensuring computer security and interoperability, and are intended for cases in which suitable industry standards do not already exist."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "TAREEK: An Automated Traffic Simulation Framework for Any U.S. Metropolitan Area",
+   "url": "https://arxiv.org/abs/2612.32080",
+   "summary": "Deploying agent-based traffic simulations to new regions typically requires weeks of manual data preparation, proprietary survey data, and specialized expertise, limiting adoption by planners and researchers. We present TAREEK (from Arabic tariq, meaning road or path), an open-source, configuration-driven system designed with two central goals: automation and accuracy. Given only a set of Federal Information Processing Standards (FIPS) county codes, TAREEK automatically downloads Census and employment data, discovers and integrates multimodal transit feeds, generates a synthetic population with activity-based travel plans, executes the simulation via MATSim, and validates outputs against…",
+   "published": "2026-09-26",
+   "authors": [
+    "Jalal Khalil",
+    "Arein Duaibes",
+    "Da Yan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "RAMSES: Secure high-performance computing for sensitive data",
+   "url": "https://arxiv.org/abs/2606.27919",
+   "summary": "Traditionally, the architecture of high-performance computing (HPC) systems is tailored for speed, while highly secure computer systems must sacrifice speed for security. However, a wide range of scientific domains, such as the life sciences, call for a combination of performance and security to allow processing sensitive data at scale. Here, we present RAMSES (Research Accelerator for Modeling and Simulation with Enhanced Security), an HPC system designed from the ground up to deliver high performance within a robust security framework. RAMSES integrates hardware-based memory encryption of AMD processors with state-of-the-art file encryption from IBM Storage Scale and the Thales…",
+   "published": "2026-06-26",
+   "authors": [
+    "Peter Heger",
+    "Lech Nieroda",
+    "Roland Pabel",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "NIST Post-Quantum Cryptography Standard Algorithms Based on Quantum Random Number Generators",
+   "url": "https://arxiv.org/abs/2507.21151",
+   "summary": "In recent years, the advancement of quantum computing technology has posed potential security threats to RSA cryptography and elliptic curve cryptography. In response, the National Institute of Standards and Technology (NIST) published several Federal Information Processing Standards (FIPS) of post-quantum cryptography (PQC) in August 2024, including the Module-Lattice-Based Key-Encapsulation Mechanism (ML-KEM), Module-Lattice-Based Digital Signature Algorithm (ML-DSA), and Stateless Hash-Based Digital Signature Algorithm (SLH-DSA). Although these PQC algorithms are designed to resist quantum computing attacks, they may not provide adequate security in certain specialized application…",
+   "published": "2025-07-24",
+   "authors": [
+    "Abel C. H. Chen"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Federal Information Processing Standards",
+   "url": "https://en.wikipedia.org/wiki/Federal_Information_Processing_Standards"
+  },
+  {
+   "title": "TAREEK: An Automated Traffic Simulation Framework for Any U.S. Metropolitan Area",
+   "url": "https://arxiv.org/abs/2612.32080"
+  },
+  {
+   "title": "RAMSES: Secure high-performance computing for sensitive data",
+   "url": "https://arxiv.org/abs/2606.27919"
+  },
+  {
+   "title": "NIST Post-Quantum Cryptography Standard Algorithms Based on Quantum Random Number Generators",
+   "url": "https://arxiv.org/abs/2507.21151"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Federal Information Processing Standards\" (revision 1385992686), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Federal_Information_Processing_Standards",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

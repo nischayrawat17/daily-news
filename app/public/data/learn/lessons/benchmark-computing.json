@@ -1,0 +1,96 @@
+{
+ "id": "benchmark-computing",
+ "title": "Benchmark (computing)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-27T19:31:01+00:00",
+ "tldr": "In computing, a benchmark is the act of running a computer program, a set of programs, or other operations, in order to assess the relative performance of an object, normally by running a number of standard tests and trials against it. The term *benchmark* is also commonly utilized for the purposes of elaborately designed benchmarking programs themselves.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Benchmarking is usually associated with assessing performance characteristics of computer hardware, for example, the floating point operation performance of a CPU, but there are circumstances when the technique is also applicable to software. Software benchmarks are, for example, run against compilers or database management systems (DBMS). Benchmarks provide a method of comparing the performance of various subsystems across different chip/system architectures. Benchmarking as a part of continuous integration is called Continuous Benchmarking.\n\n### Purpose\n\nAs computer architecture advanced, it became more difficult to compare the performance of various computer systems simply by looking at their specifications. Therefore, tests were developed that allowed comparison of different architectures. For example, Pentium 4 processors generally operated at a higher clock frequency than Athlon XP or PowerPC processors, which did not necessarily translate to more computational power; a processor with a slower clock frequency might perform as well as or even better than a processor operating at a higher frequency. See BogoMips and the megahertz myth.\n\nBenchmarks are designed to mimic a particular type of workload on a component or system. Synthetic benchmarks do this by specially created programs that impose the workload on the component.\n\n### Functionality\n\nFeatures of benchmarking software may include recording/exporting the course of performance to a spreadsheet file, visualization such as drawing line graphs or color-coded tiles, and pausing the process to be able to resume without having to start over. Software can have additional features specific to its purpose, for example, disk benchmarking software may be able to optionally start measuring the disk speed within a specified range of the disk rather than the full disk, measure random access reading speed and latency, have a \"quick scan\" feature which measures the speed through samples of specified intervals and sizes, and allow specifying a data block size, meaning the number of requested bytes per read request.\n\n### Challenges\n\nBenchmarking is not easy and often involves several iterative rounds in order to arrive at predictable, useful conclusions. Interpretation of benchmarking data is also extraordinarily difficult. Here is a partial list of common challenges:\n\n- Vendors tend to tune their products specifically for industry-standard benchmarks.\n- Some vendors have been accused of \"cheating\" at benchmarks — designing their systems such that they give much higher benchmark numbers, but are not as effective at the actual likely workload.\n- Many benchmarks focus entirely on the speed of computational performance, neglecting other important features of a computer system, such as:\n\n- Qualities of service, aside from raw performance.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer program",
+  "Computer performance",
+  "Compiler"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Benchmark?",
+   "back": "In computing, a benchmark is the act of running a computer program, a set of programs, or other operations, in order to assess the relative performance of an object, normally by running a number of standard tests and trials against it. The term *benchmark* is also commonly utilized for the purposes of elaborately designed benchmarking programs themselves."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Reservoir Computing Benchmarks: a tutorial review and critique",
+   "url": "https://arxiv.org/abs/2405.06561",
+   "summary": "Reservoir Computing is an Unconventional Computation model to perform computation on various different substrates, such as recurrent neural networks or physical materials. The method takes a 'black-box' approach, training only the outputs of the system it is built on. As such, evaluating the computational capacity of these systems can be challenging. We review and critique the evaluation methods used in the field of reservoir computing. We introduce a categorisation of benchmark tasks. We review multiple examples of benchmarks from the literature as applied to reservoir computing, and note their strengths and shortcomings. We suggest ways in which benchmarks and their uses may be improved…",
+   "published": "2024-05-10",
+   "authors": [
+    "Chester Wringe",
+    "Martin Trefzer",
+    "Susan Stepney"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "RelevAI-Reviewer: A Benchmark on AI Reviewers for Survey Paper Relevance",
+   "url": "https://arxiv.org/abs/2406.10294",
+   "summary": "Recent advancements in Artificial Intelligence (AI), particularly the widespread adoption of Large Language Models (LLMs), have significantly enhanced text analysis capabilities. This technological evolution offers considerable promise for automating the review of scientific papers, a task traditionally managed through peer review by fellow researchers. Despite its critical role in maintaining research quality, the conventional peer-review process is often slow and subject to biases, potentially impeding the swift propagation of scientific knowledge. In this paper, we propose RelevAI-Reviewer, an automatic system that conceptualizes the task of survey paper review as a classification…",
+   "published": "2024-06-13",
+   "authors": [
+    "Paulo Henrique Couto",
+    "Quang Phuoc Ho",
+    "Nageeta Kumari",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "SurveyReview: A Reviewer-Aligned Benchmark for Survey Evaluators",
+   "url": "https://arxiv.org/abs/2608.07641",
+   "summary": "The rapid advancement of large language models has transformed survey writing from a months-long manual effort into an automated process. As generation scales, reliable evaluation becomes the bottleneck, and LLMs are increasingly used as survey evaluators. However, existing approaches largely rely on off-the-shelf LLM-as-a-judge methods without systematic alignment to human reviewers, and there remains a lack of systematic frameworks for quantifying alignment with human reviewers. To address this gap, we propose SurveyReview, a reviewer-aligned, multi-dimensional benchmark and dataset for survey evaluation. We collect and annotate 675 survey papers with 1,630 review reports. We structure…",
+   "published": "2026-08-07",
+   "authors": [
+    "Yuheng Zhang",
+    "Yuanchun Wang",
+    "Fanjin Zhang",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Benchmark (computing)",
+   "url": "https://en.wikipedia.org/wiki/Benchmark_(computing)"
+  },
+  {
+   "title": "Reservoir Computing Benchmarks: a tutorial review and critique",
+   "url": "https://arxiv.org/abs/2405.06561"
+  },
+  {
+   "title": "RelevAI-Reviewer: A Benchmark on AI Reviewers for Survey Paper Relevance",
+   "url": "https://arxiv.org/abs/2406.10294"
+  },
+  {
+   "title": "SurveyReview: A Reviewer-Aligned Benchmark for Survey Evaluators",
+   "url": "https://arxiv.org/abs/2608.07641"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Benchmark (computing)\" (revision 1390010985), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Benchmark_(computing)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
