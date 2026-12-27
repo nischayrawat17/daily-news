@@ -1,0 +1,94 @@
+{
+ "id": "automated-machine-learning",
+ "title": "Automated machine learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T12:47:03+00:00",
+ "tldr": "Automated machine learning (AutoML) is the process of automating the tasks of applying machine learning to real-world problems. It is the combination of automation and ML.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "AutoML potentially includes every stage from beginning with a raw dataset to building a machine learning model ready for deployment. AutoML was proposed as an artificial intelligence-based solution to the growing challenge of applying machine learning. The high degree of automation in AutoML aims to allow non-experts to make use of machine learning models and techniques without requiring them to become experts in machine learning. Automating the process of applying machine learning end-to-end additionally offers the advantages of producing simpler solutions, faster creation of those solutions, and models that often outperform hand-designed models. Common techniques used in AutoML include hyperparameter optimization, meta-learning and neural architecture search.\n\n### Comparison to the standard approach\n\nIn a typical machine learning application, practitioners have a set of input data points to be used for training. The raw data may not be in a form that all algorithms can be applied to. To make the data amenable for machine learning, an expert may have to apply appropriate data pre-processing, feature engineering, feature extraction, and feature selection methods. After these steps, practitioners must then perform algorithm selection and hyperparameter optimization to maximize the predictive performance of their model. If deep learning is used, the architecture of the neural network must also be chosen manually by the machine learning expert.\n\nEach of these steps may be challenging, resulting in significant hurdles to using machine learning.\n\n### Targets of automation\n\nAutomated machine learning can target various stages of the machine learning process.\n\n### Challenges and limitations\n\nThere are a number of key challenges being tackled around automated machine learning. A big issue surrounding the field is referred to as \"development as a cottage industry\". This phrase refers to the issue in machine learning where development relies on manual decisions and biases of experts. This is contrasted to the goal of machine learning which is to create systems that can learn and improve from their own usage and analysis of the data. Basically, it's the struggle between how much experts should get involved in the learning of the systems versus how much freedom they should be giving the machines. However, experts and developers must help create and guide these machines to prepare them for their own learning.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Automated machine learning?",
+   "back": "Automated machine learning (AutoML) is the process of automating the tasks of applying machine learning to real-world problems. It is the combination of automation and ML."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Benchmark and Survey of Automated Machine Learning Frameworks",
+   "url": "https://arxiv.org/abs/1904.12054",
+   "summary": "Machine learning (ML) has become a vital part in many aspects of our daily life. However, building well performing machine learning applications requires highly specialized data scientists and domain experts. Automated machine learning (AutoML) aims to reduce the demand for data scientists by enabling domain experts to build machine learning applications automatically without extensive knowledge of statistics and machine learning. This paper is a combination of a survey on current AutoML methods and a benchmark of popular AutoML frameworks on real data sets. Driven by the selected frameworks for evaluation, we summarize and review important AutoML techniques and methods concerning every…",
+   "published": "2019-04-26",
+   "authors": [
+    "Marc-André Zöller",
+    "Marco F. Huber"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Automated Machine Learning on Graphs: A Survey",
+   "url": "https://arxiv.org/abs/2103.00742",
+   "summary": "Machine learning on graphs has been extensively studied in both academic and industry. However, as the literature on graph learning booms with a vast number of emerging methods and techniques, it becomes increasingly difficult to manually design the optimal machine learning algorithm for different graph-related tasks. To solve this critical challenge, automated machine learning (AutoML) on graphs which combines the strength of graph machine learning and AutoML together, is gaining attention from the research community. Therefore, we comprehensively survey AutoML on graphs in this paper, primarily focusing on hyper-parameter optimization (HPO) and neural architecture search (NAS) for graph…",
+   "published": "2021-03-01",
+   "authors": [
+    "Ziwei Zhang",
+    "Xin Wang",
+    "Wenwu Zhu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Comprehensive Survey on Automated Machine Learning for Recommendations",
+   "url": "https://arxiv.org/abs/2204.01390",
+   "summary": "Deep recommender systems (DRS) are critical for current commercial online service providers, which address the issue of information overload by recommending items that are tailored to the user's interests and preferences. They have unprecedented feature representations effectiveness and the capacity of modeling the non-linear relationships between users and items. Despite their advancements, DRS models, like other deep learning models, employ sophisticated neural network architectures and other vital components that are typically designed and tuned by human experts. This article will give a comprehensive summary of automated machine learning (AutoML) for developing DRS models. We first…",
+   "published": "2022-04-04",
+   "authors": [
+    "Bo Chen",
+    "Xiangyu Zhao",
+    "Yejing Wang",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Automated machine learning",
+   "url": "https://en.wikipedia.org/wiki/Automated_machine_learning"
+  },
+  {
+   "title": "Benchmark and Survey of Automated Machine Learning Frameworks",
+   "url": "https://arxiv.org/abs/1904.12054"
+  },
+  {
+   "title": "Automated Machine Learning on Graphs: A Survey",
+   "url": "https://arxiv.org/abs/2103.00742"
+  },
+  {
+   "title": "A Comprehensive Survey on Automated Machine Learning for Recommendations",
+   "url": "https://arxiv.org/abs/2204.01390"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Automated machine learning\" (revision 1381632716), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Automated_machine_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

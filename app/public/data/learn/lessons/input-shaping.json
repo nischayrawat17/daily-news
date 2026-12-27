@@ -1,0 +1,108 @@
+{
+ "id": "input-shaping",
+ "title": "Input shaping",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T12:47:00+00:00",
+ "tldr": "In control theory, input shaping is an open-loop control technique for reducing vibrations in computer-controlled machines. The method works by creating a command signal that cancels its own vibration.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "That is, a vibration excited by previous parts of the command signal is cancelled by vibration excited by latter parts of the command. Input shaping is implemented by convolving a sequence of impulses, known as an input shaper, with any arbitrary command. The shaped command that results from the convolution is then used to drive the system. If the impulses in the shaper are chosen correctly, then the shaped command will excite less residual vibration than the unshaped command. The amplitudes and time locations of the impulses are obtained from the system's natural frequencies and damping ratios. Shaping can be made very robust to errors in the system parameters.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "As an example, consider a linear system with a resonant frequency of 1Hz. If a step input is applied, the system will oscillate at 1 hertz for a length of time determined by the damping associated with the resonant mode. For some systems, such as cranes, the oscillation can last for minutes, while a comparable rigid system could be maneuvered in seconds.\n\nHowever, if the original step input is applied at half magnitude, and again at half magnitude 0.5 seconds later (which for 1 Hz is half the period of the resonant frequency), the resulting oscillations in the system are out of phase and cancel entirely. This applies to both acceleration and deceleration of the system.",
+ "connections": [
+  "Control theory",
+  "Control system",
+  "Impulse response"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Input shaping?",
+   "back": "In control theory, input shaping is an open-loop control technique for reducing vibrations in computer-controlled machines. The method works by creating a command signal that cancels its own vibration."
+  }
+ ],
+ "figure": {
+  "file": "Voron_3D_printer.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Voron_3D_printer.jpg/960px-Voron_3D_printer.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Voron_3D_printer.jpg",
+  "description": "Voron 3D printer",
+  "author": "disinterpreter",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Input-Shaping for Feed-Forward Control of Cable-Driven Parallel Robots",
+   "url": "https://arxiv.org/abs/2010.11676",
+   "summary": "This paper deals with the use of input-shaping filters in conjunction with a feed-forward control of Cable-Driven Parallel Robots (CDPRs), while integrating cable tension calculation to satisfy positive cable tensions along the prescribed trajectory of the moving-platform. This method aims to attenuate the oscillatory motions of the moving-platform. Thus, the input signal is modified to make it self-cancel residual vibrations. 5 The effectiveness, in terms of moving-platform oscillation attenuation, of the proposed closed-loop control method combined with shaping inputs is experimentally studied on a suspended and non-redundant CDPR prototype. This confirms residual vibration reduction…",
+   "published": "2020-09-09",
+   "authors": [
+    "Sana Baklouti",
+    "Eric Courteille",
+    "Philippe Lemoine",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Global Sensitive-Based Input Shaping for UAV-Payload Precision Motion Control",
+   "url": "https://arxiv.org/abs/2607.26717",
+   "summary": "This work presents a comprehensive analysis and design of global sensitivity-based input shapers for a 3D Unmanned Aerial Vehicle-payload system, emphasizing robustness against uncertainties in payload mass and rope length. The proposed approach also leverages the Shapley value concept in controller design to systematically account for uncertainties, thereby reducing the controller's sensitivity to unknown parameters. To validate the effectiveness of the methodology, numerical simulations are conducted, comparing the proposed controller against non-robust, robust, and minimax designs. The results demonstrate that the standard global sensitivity or Shapley-based input shapers improve…",
+   "published": "2026-07-29",
+   "authors": [
+    "Karan Baker",
+    "Sanjay Maharjan",
+    "Tariq Hlayel",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Input Shaping for Point-to-Point Motion with a Continuum Robot Arm",
+   "url": "https://arxiv.org/abs/2607.25071",
+   "summary": "A cable-driven continuum robot arm is an underactuated mechanism and may suffer residual vibration at the end of a rest-to-rest maneuver. In this work, a time-delay filter is applied as an input shaper to the system to eliminate the excitation of vibratory modes. A non-robust and a robust time-delay filter are designed based on a linear system model and demonstrate improved response compared to a velocity-driven pulse input. Experimental results using the continuum robot validate the application of the input shaper, with reduced overshoot and settling time exemplifying the reduction in oscillation at the end of the maneuver. It is also shown that utilizing the robust shaper further improves…",
+   "published": "2026-07-27",
+   "authors": [
+    "Rodolfo Hdz. Ibarra",
+    "Karan Baker",
+    "Parsa Molaei",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Input shaping",
+   "url": "https://en.wikipedia.org/wiki/Input_shaping"
+  },
+  {
+   "title": "Wikimedia Commons: Voron_3D_printer.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Voron_3D_printer.jpg"
+  },
+  {
+   "title": "Input-Shaping for Feed-Forward Control of Cable-Driven Parallel Robots",
+   "url": "https://arxiv.org/abs/2010.11676"
+  },
+  {
+   "title": "Global Sensitive-Based Input Shaping for UAV-Payload Precision Motion Control",
+   "url": "https://arxiv.org/abs/2607.26717"
+  },
+  {
+   "title": "Input Shaping for Point-to-Point Motion with a Continuum Robot Arm",
+   "url": "https://arxiv.org/abs/2607.25071"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Input shaping\" (revision 1326696659), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Input_shaping",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "automation-in-construction",
+ "title": "Automation in construction",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T12:48:00+00:00",
+ "tldr": "Automation in construction is the combination of methods, processes, and systems that allow for greater machine autonomy in construction activities. Construction automation may have multiple goals, including but not limited to, reducing jobsite injuries, decreasing activity completion times, and assisting with quality control and quality assurance.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Some systems may be fielded as a direct response to increasing skilled labor shortages in some countries. Opponents claim that increased automation may lead to less construction jobs and that software leaves heavy equipment vulnerable to hackers. Research insights on this subject are today published in several journals such as Automation in Construction by Elsevier.\n\n### Autonomous heavy equipment\n\nAdvances in sensors, machine learning, and autonomous vehicle technology have led to the development of self-operating construction equipment and retrofit systems designed to automate excavators, bulldozers, tracked loaders, skid steer loaders, and haul trucks, allowing them to perform tasks with limited human supervision.\n\nSince 2017, tech companies have developed autonomous or semi-autonomous retrofit kits that can be installed on existing construction machinery. Examples include Bedrock Robotics, Built Robotics, and SafeAI, which develop sensor and software systems that enable excavators and other earthmoving machines to operate with varying degrees of autonomy.\n\n### Transportation сonstruction\n\nKratos Defense &amp; Security Solutions fielded the world’s first Autonomous Truck-Mounted Attenuator (ATMA) in 2017, in conjunction with Royal Truck &amp; Equipment.\n\n### Benefits of automation in construction\n\nThe use of automation in construction has become increasingly prevalent in recent years due to its numerous benefits. Automation in construction refers to the use of machinery, software, and other technologies to perform tasks that were previously done manually by workers.\n\nOne of the most significant benefits of automation in construction is increased productivity. Automation can help speed up construction processes, reduce project completion times, and improve overall efficiency. For example, using automated machinery for tasks such as concrete pouring, bricklaying, and welding can significantly increase the speed and accuracy of these tasks, allowing for more work to be completed in a shorter amount of time.\n\nAnother benefit of automation in construction is improved safety.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Equipment control and management: Automation can be used to control and monitor construction equipment, such as cranes, excavators, and bulldozers.\n- Material handling: Automated systems can be used to handle, transport, and place materials such as concrete, bricks, and stones.\n- Surveying: Automated survey equipment and drones can be used to collect and analyze data on construction sites.\n- Quality control: Automated systems can be used to monitor and control the quality of materials and construction processes.\n- Safety management: Automated systems can be used to monitor and control safety conditions on construction sites.\n- Scheduling and planning: Automated systems can be used to manage schedules, resources, and costs.\n- Waste management: Automated systems can be used to manage and dispose of waste materials generated during construction.",
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Automation in construction?",
+   "back": "Automation in construction is the combination of methods, processes, and systems that allow for greater machine autonomy in construction activities. Construction automation may have multiple goals, including but not limited to, reducing jobsite injuries, decreasing activity completion times, and assisting with quality control and quality assurance."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "AutoSINDy: Discovery of Nonlinear Dynamics with Automated Library Construction",
+   "url": "https://arxiv.org/abs/2605.09696",
+   "summary": "Discovering governing equations from observational data remains a fundamental challenge in scientific modeling, particularly when the underlying mathematical structure is unknown. Traditional sparse identification methods like SINDy excel at discovering parsimonious models but require researchers to specify candidate basis functions a priori, a limitation that often leads to model failure when critical terms are omitted. We present AutoSINDy, a hybrid Discovery-then-Solve framework that combines the exploratory power of symbolic regression with the robust sparsity-promoting capabilities of SINDy. Our method operates in three stages: (1) PySR-based symbolic regression discovers candidate…",
+   "published": "2026-05-10",
+   "authors": [
+    "Mohammad Amin Basiri",
+    "Charles Nicholson"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Incorporating network based protein complex discovery into automated model construction",
+   "url": "https://arxiv.org/abs/2010.00387",
+   "summary": "We propose a method for gene expression based analysis of cancer phenotypes incorporating network biology knowledge through unsupervised construction of computational graphs. The structural construction of the computational graphs is driven by the use of topological clustering algorithms on protein-protein networks which incorporate inductive biases stemming from network biology research in protein complex discovery. This structurally constrains the hypothesis space over the possible computational graph factorisation whose parameters can then be learned through supervised or unsupervised task settings. The sparse construction of the computational graph enables the differential protein…",
+   "published": "2020-09-29",
+   "authors": [
+    "Paul Scherer",
+    "Maja Trȩbacz",
+    "Nikola Simidjievski",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "TaxCE : A Framework for Automated Taxonomy Construction and Evaluation at Scale",
+   "url": "https://arxiv.org/abs/2608.30614",
+   "summary": "Organizing unstructured feedback text into hierarchical taxonomy is a fundamental challenge in NLP, particularly in domains where feedback arrives at massive scale in varied forms such as reviews, transcripts, and surveys. Existing approaches either produce shallow hierarchies, neglect long-tail topics, or lack rigorous evaluation frameworks. We present TaxCE, a fully automated framework that constructs multi-level hierarchical taxonomies from raw text through progressive condensation of corpus content into actionable segments, deduplicated semantic units, and granular topics with definitions, which are then organized bottom-up into a hierarchy with corpus-groundedness. We also introduce…",
+   "published": "2026-08-31",
+   "authors": [
+    "Sandeep Sricharan Mukku",
+    "Albert Aristotle Nanda",
+    "Rohit Pyati"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Automation in construction",
+   "url": "https://en.wikipedia.org/wiki/Automation_in_construction"
+  },
+  {
+   "title": "AutoSINDy: Discovery of Nonlinear Dynamics with Automated Library Construction",
+   "url": "https://arxiv.org/abs/2605.09696"
+  },
+  {
+   "title": "Incorporating network based protein complex discovery into automated model construction",
+   "url": "https://arxiv.org/abs/2010.00387"
+  },
+  {
+   "title": "TaxCE : A Framework for Automated Taxonomy Construction and Evaluation at Scale",
+   "url": "https://arxiv.org/abs/2608.30614"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Automation in construction\" (revision 1382097314), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Automation_in_construction",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

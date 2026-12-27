@@ -1,0 +1,93 @@
+{
+ "id": "bag-of-words-model",
+ "title": "Bag-of-words model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T12:48:26+00:00",
+ "tldr": "The bag-of-words (BoW) model is a model of text which uses an unordered collection (a \"bag\") of words. It is used in natural language processing and information retrieval (IR).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It disregards word order (and thus most of syntax or grammar) but captures multiplicity. The bag-of-words model is commonly used in methods of document classification where, for example, the (frequency of) occurrence of each word is used as a feature for training a classifier. It has also been used for computer vision. An early reference to \"bag of words\" in a linguistic context can be found in Zellig Harris's 1954 article on *Distributional Structure*.\n\n### Definition\n\nThe following models a text document using bag-of-words. Here are two simple text documents:\n\nBased on these two text documents, a list is constructed as follows for each document:\n\nRepresenting each bag-of-words as a JSON object, and attributing to the respective JavaScript variable:\n\nEach key is the word, and each value is the number of occurrences of that word in the given text document.\n\nThe order of elements is free, so, for example {\"too\":1,\"Mary\":1,\"movies\":2,\"John\":1,\"watch\":1,\"likes\":2,\"to\":1} is also equivalent to *BoW1*. It is also what we expect from a strict *JSON object* representation.\n\n### Implementations\n\nImplementations of the bag-of-words model might involve using frequencies of words in a document to represent its contents. The frequencies can be \"normalized\" by the inverse of document frequency, or tf–idf. Additionally, for the specific purpose of classification, supervised alternatives have been developed to account for the class label of a document. Lastly, binary (presence/absence or 1/0) weighting is used in place of frequencies for some problems (e.g., this option is implemented in the WEKA machine learning software system).\n\n### Hashing trick\n\nA common alternative to using dictionaries is the hashing trick, where words are mapped directly to indices with a hash function. When using a hash function, no memory is required to store a dictionary. In practice, hashing simplifies the implementation of bag-of-words models and improves scalability. Collisions can occur when two words are hashed to the same index, but this happens infrequently and may function as a form of regularization.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Document classification",
+  "Feature (machine learning)",
+  "Machine learning",
+  "Supervised learning",
+  "Regularization (mathematics)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bag-of-words model?",
+   "back": "The bag-of-words (BoW) model is a model of text which uses an unordered collection (a \"bag\") of words. It is used in natural language processing and information retrieval (IR)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Image Retrieval based on Bag-of-Words model",
+   "url": "https://arxiv.org/abs/1304.5168",
+   "summary": "This article gives a survey for bag-of-words (BoW) or bag-of-features model in image retrieval system. In recent years, large-scale image retrieval shows significant potential in both industry applications and research problems. As local descriptors like SIFT demonstrate great discriminative power in solving vision problems like object recognition, image classification and annotation, more and more state-of-the-art large scale image retrieval systems are trying to rely on them. A common way to achieve this is first quantizing local descriptors into visual words, and then applying scalable textual indexing and retrieval schemes. We call this model as bag-of-words or bag-of-features model.…",
+   "published": "2013-04-18",
+   "authors": [
+    "Jialu Liu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Multi-Document Summarization using Distributed Bag-of-Words Model",
+   "url": "https://arxiv.org/abs/1710.02745",
+   "summary": "As the number of documents on the web is growing exponentially, multi-document summarization is becoming more and more important since it can provide the main ideas in a document set in short time. In this paper, we present an unsupervised centroid-based document-level reconstruction framework using distributed bag of words model. Specifically, our approach selects summary sentences in order to minimize the reconstruction error between the summary and the documents. We apply sentence selection and beam search, to further improve the performance of our model. Experimental results on two different datasets show significant performance gains compared with the state-of-the-art baselines.",
+   "published": "2017-10-07",
+   "authors": [
+    "Kaustubh Mani",
+    "Ishan Verma",
+    "Hardik Meisheri",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "CLIP Behaves like a Bag-of-Words Model Cross-modally but not Uni-modally",
+   "url": "https://arxiv.org/abs/2502.03566",
+   "summary": "CLIP (Contrastive Language-Image Pretraining) has become a popular choice for various downstream tasks. However, recent studies have questioned its ability to represent compositional concepts effectively. These works suggest that CLIP often acts like a bag-of-words (BoW) model, interpreting images and text as sets of individual concepts without grasping the structural relationships. In particular, CLIP struggles to correctly bind attributes to their corresponding objects when multiple objects are present in an image or text. In this work, we investigate why CLIP exhibits this BoW-like behavior. Our key finding is that CLIP does not lack binding information. Through linear probing,…",
+   "published": "2025-02-05",
+   "authors": [
+    "Darina Koishigarina",
+    "Arnas Uselis",
+    "Seong Joon Oh"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bag-of-words model",
+   "url": "https://en.wikipedia.org/wiki/Bag-of-words_model"
+  },
+  {
+   "title": "Image Retrieval based on Bag-of-Words model",
+   "url": "https://arxiv.org/abs/1304.5168"
+  },
+  {
+   "title": "Multi-Document Summarization using Distributed Bag-of-Words Model",
+   "url": "https://arxiv.org/abs/1710.02745"
+  },
+  {
+   "title": "CLIP Behaves like a Bag-of-Words Model Cross-modally but not Uni-modally",
+   "url": "https://arxiv.org/abs/2502.03566"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bag-of-words model\" (revision 1376504151), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bag-of-words_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "intelligent-control",
+ "title": "Intelligent control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T12:47:21+00:00",
+ "tldr": "Intelligent control is a class of control techniques that use various artificial intelligence computing approaches like neural networks, Bayesian probability, fuzzy logic, machine learning, reinforcement learning, evolutionary computation and genetic algorithms.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Overview\n\nIntelligent control can be divided into the following major sub-domains:\n\n- Neural network control\n- Machine learning control\n- Reinforcement learning\n- Bayesian control\n- Fuzzy control\n- Neuro-fuzzy control\n- Expert Systems\n- Genetic control\n\nNew control techniques are created continuously as new models of intelligent behavior are created and computational methods developed to support them.\n\nNeural network controller. Neural networks have been used to solve problems in almost all spheres of science and technology. Neural network control basically involves two steps:\n\n- System identification\n- Control\n\nIt has been shown that a feedforward network with nonlinear, continuous and differentiable activation functions have universal approximation capability. Recurrent networks have also been used for system identification.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Machine learning",
+  "Reinforcement learning",
+  "Recurrent neural network",
+  "Closed-loop controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Intelligent control?",
+   "back": "Intelligent control is a class of control techniques that use various artificial intelligence computing approaches like neural networks, Bayesian probability, fuzzy logic, machine learning, reinforcement learning, evolutionary computation and genetic algorithms."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Intelligent Control of Robotic X-ray Devices using a Language-promptable Digital Twin",
+   "url": "https://arxiv.org/abs/2412.08020",
+   "summary": "Natural language offers a convenient, flexible interface for controlling robotic C-arm X-ray systems, making advanced functionality and controls accessible. However, enabling language interfaces requires specialized AI models that interpret X-ray images to create a semantic representation for reasoning. The fixed outputs of such AI models limit the functionality of language controls. Incorporating flexible, language-aligned AI models prompted through language enables more versatile interfaces for diverse tasks and procedures. Using a language-aligned foundation model for X-ray image segmentation, our system continually updates a patient digital twin based on sparse reconstructions of…",
+   "published": "2024-12-11",
+   "authors": [
+    "Benjamin D. Killeen",
+    "Anushri Suresh",
+    "Catalina Gomez",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "An intelligent controller for underactuated mechanical systems",
+   "url": "https://arxiv.org/abs/2205.11585",
+   "summary": "This paper presents an intelligent controller for uncertain underactuated nonlinear systems. The adopted approach is based on sliding mode control and enhanced by an artificial neural network to cope with modeling inaccuracies and external disturbances that can arise. The sliding surfaces are defined as a linear combination of both actuated and unactuated variables. A radial basis function is added to compensate the performance drop when, in order to avoid the chattering phenomenon, the sign function is substituted by a saturation function in the conventional sliding mode controller. An application of the proposed scheme is introduced for an inverted pendulum, in order to illustrate the…",
+   "published": "2022-05-23",
+   "authors": [
+    "Josiane Maria de Macedo Fernande",
+    "Marcelo Costa Tanaka",
+    "Wallace Moreira Bessa",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Co-designing Intelligent Control of Building HVACs and Microgrids",
+   "url": "https://arxiv.org/abs/2107.08378",
+   "summary": "Building loads consume roughly 40% of the energy produced in developed countries, a significant part of which is invested towards building temperature-control infrastructure. Therein, renewable resource-based microgrids offer a greener and cheaper alternative. This communication explores the possible co-design of microgrid power dispatch and building HVAC (heating, ventilation and air conditioning system) actuations with the objective of effective temperature control under minimised operating cost. For this, we attempt control designs with various levels of abstractions based on information available about microgrid and HVAC system models using the Deep Reinforcement Learning (DRL)…",
+   "published": "2021-07-18",
+   "authors": [
+    "Rumia Masburah",
+    "Sayan Sinha",
+    "Rajib Lochan Jana",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Intelligent control",
+   "url": "https://en.wikipedia.org/wiki/Intelligent_control"
+  },
+  {
+   "title": "Intelligent Control of Robotic X-ray Devices using a Language-promptable Digital Twin",
+   "url": "https://arxiv.org/abs/2412.08020"
+  },
+  {
+   "title": "An intelligent controller for underactuated mechanical systems",
+   "url": "https://arxiv.org/abs/2205.11585"
+  },
+  {
+   "title": "Co-designing Intelligent Control of Building HVACs and Microgrids",
+   "url": "https://arxiv.org/abs/2107.08378"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Intelligent control\" (revision 1372248772), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Intelligent_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

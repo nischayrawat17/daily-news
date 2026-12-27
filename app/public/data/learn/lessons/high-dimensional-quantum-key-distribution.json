@@ -1,0 +1,93 @@
+{
+ "id": "high-dimensional-quantum-key-distribution",
+ "title": "High-dimensional quantum key distribution",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T12:47:08+00:00",
+ "tldr": "High-dimensional quantum key distribution (HDQKD) is a technology for secure communication between two parties. It allows for higher information efficiency than traditional binary quantum key distribution (QKD) protocols, which are limited to 1 bit/photon.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "HDQKD also exhibits higher resilience to noise, enabling lower signal-to-noise ratios and longer transmission distances.\n\n### Implementation\n\nOne way to implement HDQKD is by using space division multiplexing technology and encoding quantum information in the spatial dimension, such as with optical angular momentum (OAM) modes. While OAM modes have been demonstrated for HDQKD over free-space links, transmission over long-distance fiber links is challenging due to intermodal crosstalk. An alternative approach is to use multicore fibers (MCFs) with separate cores, which offer a large multiplicity of cores and low crosstalk between cores.\n\nHowever, there are also challenges to implementing HDQKD with MCFs. Manipulating high-dimensional quantum states in MCFs requires precise phase stability, which can be difficult to achieve.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum key distribution"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is High-dimensional quantum key distribution?",
+   "back": "High-dimensional quantum key distribution (HDQKD) is a technology for secure communication between two parties. It allows for higher information efficiency than traditional binary quantum key distribution (QKD) protocols, which are limited to 1 bit/photon."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey of OAM-Encoded High-Dimensional Quantum Key Distribution: Foundations, Experiments, and Recent Trends",
+   "url": "https://arxiv.org/abs/2512.11286",
+   "summary": "High-dimensional quantum key distribution (HD-QKD) enhances information efficiency and noise tolerance by encoding data in large Hilbert spaces. The orbital angular momentum (OAM) of light provides a scalable basis for such encoding and supports high-dimensional photonic communication. Practical OAM-based implementations remain constrained by challenges in state generation, transmission, and detection. This survey offers a consolidated overview of OAM-encoded HD-QKD, outlining fundamental principles, representative experiments, and system-level limitations. Recent progress in hybrid encodings, mode sorting, adaptive optics, and TF, CV, MDI, and DI frameworks is summarized with emphasis on…",
+   "published": "2025-12-12",
+   "authors": [
+    "Huan Zhang",
+    "Zhenyu Cao",
+    "Yu Sun",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Detector-decoy high-dimensional quantum key distribution",
+   "url": "https://arxiv.org/abs/1606.01110",
+   "summary": "The decoy-state high-dimensional quantum key distribution provides a practical secure way to share more private information with high photon-information efficiency. In this paper, based on detector-decoy method, we propose a detector-decoy high-dimensional quantum key distribution protocol. Employing threshold detectors and a variable attenuator, we can estimate single-photon fraction of postselected events and Eves Holevo information under the Gaussian collective attack with much simpler operations in practical implementation. By numerical evaluation, we show that without varying source intensity and optimizing decoy-state intensity, our protocol could perform much better than…",
+   "published": "2016-06-03",
+   "authors": [
+    "Hai-ze Bao",
+    "Wan-su Bao",
+    "Yang Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "High-dimensional quantum key distribution using dispersive optics",
+   "url": "https://arxiv.org/abs/1210.4501",
+   "summary": "We propose a high-dimensional quantum key distribution (QKD) protocol that employs temporal correlations of entangled photons. The security of the protocol relies on measurements by Alice and Bob in one of two conjugate bases, implemented using dispersive optics. We show that this dispersion-based approach is secure against general coherent attacks. The protocol is additionally compatible with standard fiber telecommunications channels and wavelength division multiplexers. We offer multiple implementations to enhance the transmission rate and describe a heralded qudit source that is easy to implement and enables secret-key generation at up to 100 Mbps at over 2 bits per photon.",
+   "published": "2012-10-16",
+   "authors": [
+    "Jacob Mower",
+    "Zheshen Zhang",
+    "Pierre Desjardins",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: High-dimensional quantum key distribution",
+   "url": "https://en.wikipedia.org/wiki/High-dimensional_quantum_key_distribution"
+  },
+  {
+   "title": "A Survey of OAM-Encoded High-Dimensional Quantum Key Distribution: Foundations, Experiments, and Recent Trends",
+   "url": "https://arxiv.org/abs/2512.11286"
+  },
+  {
+   "title": "Detector-decoy high-dimensional quantum key distribution",
+   "url": "https://arxiv.org/abs/1606.01110"
+  },
+  {
+   "title": "High-dimensional quantum key distribution using dispersive optics",
+   "url": "https://arxiv.org/abs/1210.4501"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"High-dimensional quantum key distribution\" (revision 1381996016), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/High-dimensional_quantum_key_distribution",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

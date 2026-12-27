@@ -1,0 +1,92 @@
+{
+ "id": "rsa-cryptosystem",
+ "title": "RSA cryptosystem",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-27T12:47:15+00:00",
+ "tldr": "The RSA (Rivest–Shamir–Adleman) cryptosystem is a family of one of the oldest public-key cryptosystems, widely used for secure data transmission. The initialism \"RSA\" comes from the surnames of Ron Rivest, Adi Shamir and Leonard Adleman, who publicly described the algorithm in 1977.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "An equivalent system was developed secretly in 1973 at Government Communications Headquarters (GCHQ), the British signals intelligence agency, by the English mathematician Clifford Cocks. That system was declassified in 1997. RSA is used in digital signature such as RSASSA-PSS or RSA-FDH, public-key encryption of very short messages (almost always a single-use symmetric key in a hybrid cryptosystem) such as RSAES-OAEP, and public-key key encapsulation. In RSA-based cryptography, a user's *private key*—which can be used to sign messages, or decrypt messages sent to that user—is a pair of large prime numbers chosen at random and kept secret. A user's *public key*—which can be used to verify messages from the user, or encrypt messages so that only that user can decrypt them—is the product of the prime numbers.\n\n### Patent\n\nA patent describing the RSA algorithm was granted to MIT on 20 September 1983: U.S. patent 4,405,829 \"Cryptographic communications system and method\". From DWPI's abstract of the patent:\n\nThe system includes a communications channel coupled to at least one terminal having an encoding device and to at least one terminal having a decoding device. A message-to-be-transferred is enciphered to ciphertext at the encoding terminal by encoding the message as a number M in a predetermined set. That number is then raised to a first predetermined power (associated with the intended receiver) and finally computed. The remainder or residue, C, is... computed when the exponentiated number is divided by the product of two predetermined prime numbers (associated with the intended receiver).\n\n### Operation\n\nThe RSA algorithm involves four steps: key generation, key distribution, public-key operation (used for encryption or verifying a signature), and private key operation (used for decryption or signing a message).\n\nA basic principle behind RSA is the observation that it is practical to find three very large positive integers e, d, and n, such that for all integers x (0 ≤ *x* &lt; *n*), both (*xe*)*d* and x have the same remainder when divided by n (they are congruent modulo n):<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msup><mi>x</mi><mrow><mi>e</mi></mrow></msup><msup><mo stretchy=\"false\">)</mo><mrow><mi>d</mi></mrow></msup><mo stretchy=\"false\">≡</mo><mi>x</mi><mrow><mspace width=\"1em\"></mspace><mo stretchy=\"false\">(</mo><mi>mod</mi><mspace width=\"0.333em\"></mspace><mi>n</mi><mo stretchy=\"false\">)</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>However, when given only e and n, it is infeasible to compute eth roots modulo n; that is, for uniform random y (0 ≤ *y* &lt; *n*), it is extremely difficult to find x such that *xe* ≡ *y* (mod *n*).\n\nThe integers n and e form the public key and d is the private key.\n\n### Proofs of correctness\n\nProof using Fermat's little theorem. The proof of the correctness of RSA is based on Fermat's little theorem, stating that *ap* − 1 ≡ 1 (mod *p*) for any integer a and prime p, not dividing a.\n\nWe want to show that <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msup><mi>m</mi><mrow><mi>e</mi></mrow></msup><msup><mo stretchy=\"false\">)</mo><mrow><mi>d</mi></mrow></msup><mo stretchy=\"false\">≡</mo><mi>m</mi><mrow><mspace width=\"1em\"></mspace><mo stretchy=\"false\">(</mo><mi>mod</mi><mspace width=\"0.333em\"></mspace><mrow><mi>p</mi><mi>q</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mstyle></mrow></math> for every integer m when p and q are distinct prime numbers and e and d are positive integers satisfying *ed* ≡ 1 (mod *λ*(*pq*)).\n\nSince *λ*(*pq*) = lcm(*p* − 1, *q* − 1) is, by construction, divisible by both *p* − 1 and *q* − 1, we can write <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>e</mi><mi>d</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">=</mo><mi>h</mi><mo stretchy=\"false\">(</mo><mi>p</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>k</mi><mo stretchy=\"false\">(</mo><mi>q</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for some nonnegative integers h and k.\n\nTo check whether two numbers, such as m*ed* and m, are congruent mod *pq*, it suffices (and in fact is equivalent) to check that they are congruent mod *p* and mod *q* separately.\n\nTo show *med* ≡ *m* (mod *p*), we consider two cases:\n\n- If *m* ≡ 0 (mod *p*), m is a multiple of p.",
+ "history": "The idea of an asymmetric public-private key cryptosystem is attributed to Whitfield Diffie and Martin Hellman, who published this concept in 1976. They also introduced digital signatures and attempted to apply number theory. Their formulation used a shared-secret-key created from exponentiation of some number, modulo a prime number. However, they left open the problem of realizing a one-way function, possibly because the difficulty of factoring was not well-studied at the time. Moreover, like Diffie-Hellman, RSA is based on modular exponentiation.\n\nRon Rivest, Adi Shamir, and Leonard Adleman at the Massachusetts Institute of Technology made several attempts over the course of a year to create a function that was hard to invert. Rivest and Shamir, as computer scientists, proposed many potential functions, while Adleman, as a mathematician, was responsible for finding their weaknesses.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "McEliece cryptosystem",
+  "Shor's algorithm",
+  "Artificial intelligence",
+  "Cryptography",
+  "Elliptic-curve cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is RSA cryptosystem?",
+   "back": "The RSA (Rivest–Shamir–Adleman) cryptosystem is a family of one of the oldest public-key cryptosystems, widely used for secure data transmission. The initialism \"RSA\" comes from the surnames of Ron Rivest, Adi Shamir and Leonard Adleman, who publicly described the algorithm in 1977."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Study and Implementation of RSA Cryptosystem",
+   "url": "https://arxiv.org/abs/1506.04265",
+   "summary": "This project involves an implementation of the Rivest Shamir Adleman (RSA) encryption algorithm in C. It consists of generation of two random prime numbers and a number co- prime to phi(n) also called euler toitent function. These three are used to generate a public key and private key. The user has to enter a message which is encrypted by the public key. The algorithm also decrypts the generated cipher text with the help of the private key and returns the plain text message which was encrypted earlier.",
+   "published": "2015-06-13",
+   "authors": [
+    "Sinjan Chakraborty",
+    "Vineet Kumar"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "RSA cryptosystem for rings with commuting ideals",
+   "url": "https://arxiv.org/abs/2206.14775",
+   "summary": "This article presents a generalization of the RSA cryptosystem for rings with commuting ideals. An analogue of the Euler function for ideals and the concept of an RSA-ideal are defined. An analog of a cryptosystem for the ring with commuting ideals is formulated and a description of the RSA-ideals for which this is possible is obtained.",
+   "published": "2022-06-29",
+   "authors": [
+    "Marat Nasrutdinov",
+    "Serge Tronin"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Continued Fraction-Hyperbola based Attack on RSA cryptosystem",
+   "url": "https://arxiv.org/abs/2304.03957",
+   "summary": "In this paper we present new arithmetical and algebraic results following the work of Babindamana and al. on hyperbolas and describe in the new results an approach to attacking a RSA-type modulus based on continued fractions, independent and not bounded by the size of the private key $d$ nor the public exponent $e$ compared to Wiener's attack. When successful, this attack is bounded by $\\displaystyle\\mathcal{O}\\left( b\\log{α_{j4}}\\log{(α_{i3}+α_{j3})}\\right)$ with $b=10^{y}$, $α_{i3}+α_{j3}$ a non trivial factor of $n$ and $α_{j4}$ such that $(n+1)/(n-1)=α_{i4}/α_{j4}$. The primary goal of this attack is to find a point $\\displaystyle X_α=\\left(-α_{3}, \\ α_{3}+1 \\right) \\in…",
+   "published": "2023-04-08",
+   "authors": [
+    "Gilda Rech Bansimba",
+    "Regis Freguin Babindamana",
+    "Basile Guy R. Bossoto"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: RSA cryptosystem",
+   "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem"
+  },
+  {
+   "title": "A Study and Implementation of RSA Cryptosystem",
+   "url": "https://arxiv.org/abs/1506.04265"
+  },
+  {
+   "title": "RSA cryptosystem for rings with commuting ideals",
+   "url": "https://arxiv.org/abs/2206.14775"
+  },
+  {
+   "title": "A Continued Fraction-Hyperbola based Attack on RSA cryptosystem",
+   "url": "https://arxiv.org/abs/2304.03957"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"RSA cryptosystem\" (revision 1391955448), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/RSA_cryptosystem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
