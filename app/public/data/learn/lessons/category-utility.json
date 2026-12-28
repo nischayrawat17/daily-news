@@ -1,0 +1,93 @@
+{
+ "id": "category-utility",
+ "title": "Category utility",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T10:57:22+00:00",
+ "tldr": "Category utility is a measure of \"category goodness\" defined in Gluck &amp; Corter (1985) and Corter &amp; Gluck (1992). It attempts to maximize both the probability that two objects in the same category have attribute values in common, and the probability that objects from different categories have different attribute values.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It was intended to supersede more limited measures of category goodness such as \"cue validity\" and \"collocation index\". It provides a normative information-theoretic measure of the *predictive advantage* gained by the observer who possesses knowledge of the given category structure (i.e., the class labels of instances) over the observer who does *not* possess knowledge of the category structure. In this sense the motivation for the category utility measure is similar to the information gain metric used in decision tree learning. In certain presentations, it is also formally equivalent to the mutual information, as discussed below. A review of category utility in its probabilistic incarnation, with applications to machine learning, is provided in Witten and Frank's 2005 book.\n\n### Probability-theoretic definition of category utility\n\nThe probability-theoretic definition of category utility given in Fisher (1987) and Witten and Frank (2005) is as follows:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mi>U</mi><mo stretchy=\"false\">(</mo><mi>C</mi><mo>,</mo><mi>F</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>p</mi></mrow></mfrac></mrow></mstyle></mrow><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>C</mi></mrow></mrow></munder><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">)</mo><mrow><mo>[</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>F</mi></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mrow><mi>i</mi><mi>k</mi></mrow></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">−</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>F</mi></mrow></mrow></munder><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></munderover><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mrow><mi>i</mi><mi>k</mi></mrow></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup><mo>]</mo></mrow></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">}</mo><mo>,</mo><mtext> </mtext><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">…</mo><mi>n</mi></mstyle></mrow></math> is a size-<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mtext> </mtext></mstyle></mrow></math> set of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>m</mi><mtext> </mtext></mstyle></mrow></math>-ary features, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">}</mo><mtext> </mtext><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">…</mo><mi>p</mi></mstyle></mrow></math> is a set of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mtext> </mtext></mstyle></mrow></math>categories. The term <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mrow><mi>i</mi><mi>k</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math>designates the marginal probability that feature <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mtext> </mtext></mstyle></mrow></math> takes on value <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mtext> </mtext></mstyle></mrow></math>, and the term <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mrow><mi>i</mi><mi>k</mi></mrow></mrow></msub><mo stretchy=\"false\">|</mo><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> designates the category-conditional probability that feature <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mtext> </mtext></mstyle></mrow></math> takes on value <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>k</mi><mtext> </mtext></mstyle></mrow></math> *given* that the object in question belongs to category <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub><mtext> </mtext></mstyle></mrow></math>.\n\nThe motivation and development of this expression for category utility, and the role of the multiplicand <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>p</mi></mrow></mfrac></mrow></mstyle></mrow></mstyle></mstyle></mrow></math> as a crude overfitting control, is given in the above sources.\n\n### Information-theoretic definition of category utility\n\nThe information-theoretic definition of category utility for a set of entities with size-<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mtext> </mtext></mstyle></mrow></math> binary feature set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">}</mo><mo>,</mo><mtext> </mtext><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">…</mo><mi>n</mi></mstyle></mrow></math>, and a binary category <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><mi>c</mi><mo>,</mo><mover><mi>c</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">}</mo></mstyle></mrow></math> is given in Gluck &amp; Corter (1985) as follows:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mi>U</mi><mo stretchy=\"false\">(</mo><mi>C</mi><mo>,</mo><mi>F</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mi>c</mi><mo stretchy=\"false\">)</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mi>c</mi><mo stretchy=\"false\">)</mo><mi>log</mi><mo>⁡</mo><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mi>c</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mover><mi>c</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">)</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mover><mi>c</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">)</mo><mi>log</mi><mo>⁡</mo><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mover><mi>c</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">)</mo><mo>]</mo></mrow><mo stretchy=\"false\">−</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mi>log</mi><mo>⁡</mo><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>c</mi><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the prior probability of an entity belonging to the positive category <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi><mtext> </mtext></mstyle></mrow></math> (in the absence of any feature information), <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mi>c</mi><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the conditional probability of an entity having feature <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mtext> </mtext></mstyle></mrow></math> given that the entity belongs to category <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>c</mi><mtext> </mtext></mstyle></mrow></math>, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">|</mo><mover><mi>c</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is likewise the conditional probability of an entity having feature <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mtext> </mtext></mstyle></mrow></math> given that the entity belongs to category <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>c</mi><mo stretchy=\"false\">¯</mo></mover></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mtext> </mtext></mstyle></mrow></math> is the prior probability of an entity possessing feature <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>f</mi><mrow><mi>i</mi></mrow></msub><mtext> </mtext></mstyle></mrow></math> (in the absence of any category information).\n\n### Insensitivity of category utility to ordinality\n\nLike the mutual information, the category utility is not sensitive to any *ordering* in the feature or category variable values. That is, as far as the category utility is concerned, the category set {small,medium,large,jumbo} is not qualitatively different from the category set {desk,fish,tree,mop} since the formulation of the category utility does not account for any ordering of the class variable. Similarly, a feature variable adopting values {1,2,3,4,5} is not qualitatively different from a feature variable adopting values {fred,joe,bob,sue,elaine}. As far as the category utility or *mutual information* are concerned, *all* category and feature variables are *nominal variables.* For this reason, category utility does not reflect any *gestalt* aspects of \"category goodness\" that might be based on such ordering effects.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Category utility is used as the category evaluation measure in the popular conceptual clustering algorithm called COBWEB.",
+ "connections": [
+  "Machine learning",
+  "Unsupervised learning",
+  "Overfitting"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Category utility?",
+   "back": "Category utility is a measure of \"category goodness\" defined in Gluck &amp; Corter (1985) and Corter &amp; Gluck (1992). It attempts to maximize both the probability that two objects in the same category have attribute values in common, and the probability that objects from different categories have different attribute values."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Cobweb: An Incremental and Hierarchical Model of Human-Like Category Learning",
+   "url": "https://arxiv.org/abs/2403.03835",
+   "summary": "Cobweb, a human-like category learning system, differs from most cognitive science models in incrementally constructing hierarchically organized tree-like structures guided by the category utility measure. Prior studies have shown that Cobweb can capture psychological effects such as basic-level, typicality, and fan effects. However, a broader evaluation of Cobweb as a model of human categorization remains lacking. The current study addresses this gap. It establishes Cobweb's alignment with classical human category learning effects. It also explores Cobweb's flexibility to exhibit both exemplar- and prototype-like learning within a single framework. These findings set the stage for further…",
+   "published": "2024-03-06",
+   "authors": [
+    "Xin Lian",
+    "Sashank Varma",
+    "Christopher J. MacLellan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Incremental and Data-Efficient Concept Formation to Support Masked Word Prediction",
+   "url": "https://arxiv.org/abs/2409.12440",
+   "summary": "This paper introduces Cobweb4L, a novel approach for efficient language model learning that supports masked word prediction. The approach builds on Cobweb, an incremental system that learns a hierarchy of probabilistic concepts. Each concept stores the frequencies of words that appear in instances tagged with that concept label. The system utilizes an attribute value representation to encode words and their surrounding context into instances. Cobweb4L uses the information theoretic variant of category utility and a new performance mechanism that leverages multiple concepts to generate predictions. We demonstrate that with these extensions it significantly outperforms prior Cobweb…",
+   "published": "2024-09-19",
+   "authors": [
+    "Xin Lian",
+    "Nishant Baglodi",
+    "Christopher J. MacLellan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories",
+   "url": "https://arxiv.org/abs/2305.15028",
+   "summary": "Recently, Large Language Models (LLMs) have been serving as general-purpose interfaces, posing a significant demand for comprehensive visual knowledge. However, it remains unclear how well current LLMs and their visually augmented counterparts (VaLMs) can master visual commonsense knowledge. To investigate this, we propose ImageNetVC, a human-annotated dataset specifically designed for zero- and few-shot visual commonsense evaluation across 1,000 ImageNet categories. Utilizing ImageNetVC, we benchmark the fundamental visual commonsense knowledge of both unimodal LLMs and VaLMs. Furthermore, we analyze the factors affecting the visual commonsense knowledge of large-scale models, providing…",
+   "published": "2023-05-24",
+   "authors": [
+    "Heming Xia",
+    "Qingxiu Dong",
+    "Lei Li",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Category utility",
+   "url": "https://en.wikipedia.org/wiki/Category_utility"
+  },
+  {
+   "title": "Cobweb: An Incremental and Hierarchical Model of Human-Like Category Learning",
+   "url": "https://arxiv.org/abs/2403.03835"
+  },
+  {
+   "title": "Incremental and Data-Efficient Concept Formation to Support Masked Word Prediction",
+   "url": "https://arxiv.org/abs/2409.12440"
+  },
+  {
+   "title": "ImageNetVC: Zero- and Few-Shot Visual Commonsense Evaluation on 1000 ImageNet Categories",
+   "url": "https://arxiv.org/abs/2305.15028"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Category utility\" (revision 1379281867), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Category_utility",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

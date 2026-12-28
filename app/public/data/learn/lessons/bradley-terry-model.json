@@ -1,0 +1,91 @@
+{
+ "id": "bradley-terry-model",
+ "title": "Bradley–Terry model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T10:56:23+00:00",
+ "tldr": "The Bradley–Terry model is a probability model for the outcome of pairwise comparisons between items, teams, or objects. Given a pair of items i and j drawn from some population, it estimates the probability that the pairwise comparison *i* &gt; *j* turns out true, as\n\nwhere pi is a positive real-valued score assigned to individual i. The comparison *i* &gt; *j* can be read as \"i is preferred to j\", \"i ranks higher than j\", or \"i beats j\", depending on the application.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "For example, pi might represent the skill of a team in a sports tournament and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> the probability that i wins a game against j. Or pi might represent the quality or desirability of a commercial product and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> the probability that a consumer will prefer product i over product j.\n\nThe Bradley–Terry model can be used in the forward direction to predict outcomes, as described, but is more commonly used in reverse to infer the scores pi given an observed set of outcomes. In this type of application pi represents some measure of the strength or quality of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> and the model lets us estimate the strengths from a series of pairwise comparisons.\n\n### Definition\n\nThe Bradley–Terry model can be parametrized in various ways. Equation (1) is perhaps the most common, but there are a number of others. Bradley and Terry themselves defined exponential score functions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><msub><mi>β</mi><mrow><mi>i</mi></mrow></msub></mrow></msup></mstyle></mrow></math>, so that\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><msup><mi>e</mi><mrow><msub><mi>β</mi><mrow><mi>i</mi></mrow></msub></mrow></msup></mrow><mrow><mrow><msup><mi>e</mi><mrow><msub><mi>β</mi><mrow><mi>i</mi></mrow></msub></mrow></msup><mo stretchy=\"false\">+</mo><msup><mi>e</mi><mrow><msub><mi>β</mi><mrow><mi>j</mi></mrow></msub></mrow></msup></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><msup><mi>e</mi><mrow><mrow><msub><mi>β</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>β</mi><mrow><mi>i</mi></mrow></msub></mrow></mrow></msup></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nAlternatively, one can use a logit, such that\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">logit</mi><mo>⁡</mo><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>log</mi><mo>⁡</mo><mrow><mfrac><mrow><mrow><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">−</mo><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mi>log</mi><mo>⁡</mo><mrow><mfrac><mrow><mrow><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>j</mi><mo>&gt;</mo><mi>i</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><msub><mi>β</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>β</mi><mrow><mi>j</mi></mrow></msub><mo>,</mo></mstyle></mrow></math>\n\nwhere ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">logit</mi><mo>⁡</mo><mi>p</mi><mo stretchy=\"false\">=</mo><mi>log</mi><mo>⁡</mo><mrow><mfrac><mrow><mi>p</mi></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">−</mo><mi>p</mi></mrow></mrow></mfrac></mrow></mstyle></mrow></math>⁠ for ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mn>1</mn></mstyle></mrow></math>⁠.\n\nThis formulation highlights the similarity between the Bradley–Terry model and logistic regression. Both employ essentially the same model but in different ways. In logistic regression one typically knows the parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>β</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> and attempts to infer the functional form of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>; in ranking under the Bradley–Terry model one knows the functional form and attempts to infer the parameters.\n\n### Plackett–Luce model\n\nA standard generalization of the BT model is the Plackett–Luce model, which models ranking <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> items. In the same notation as BT model: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo>&gt;</mo><mo stretchy=\"false\">⋯</mo><mo>&gt;</mo><msub><mi>y</mi><mrow><mi>N</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∏</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>N</mi></mrow></munderover><mrow><mfrac><mrow><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub></mrow></msub></mrow><mrow><mrow><msubsup><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>k</mi><mo stretchy=\"false\">=</mo><mi>i</mi></mrow></mrow><mrow><mi>N</mi></mrow></msubsup><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mi>k</mi></mrow></msub></mrow></msub></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub></mrow></msub></mrow><mrow><mrow><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">+</mo><mo>⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mi>N</mi></mrow></msub></mrow></msub></mrow></mrow></mfrac></mrow><mrow><mfrac><mrow><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mn>2</mn></mrow></msub></mrow></msub></mrow><mrow><mrow><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mn>2</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo><mo stretchy=\"false\">+</mo><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mi>N</mi></mrow></msub></mrow></msub></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">⋯</mo><mrow><mfrac><mrow><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mi>N</mi></mrow></msub></mrow></msub></mrow><mrow><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mi>N</mi></mrow></msub></mrow></msub></mrow></mfrac></mrow></mstyle></mrow></math> The factor with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo stretchy=\"false\">=</mo><mi>N</mi></mstyle></mrow></math> is always just unity, so for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi><mo stretchy=\"false\">=</mo><mn>2</mn></mstyle></mrow></math> this reduces to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo>Pr</mo><mo>⁡</mo><mo stretchy=\"false\">(</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo>&gt;</mo><msub><mi>y</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo lspace=\"0\" rspace=\"0\">/</mo><mo stretchy=\"false\">(</mo><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>p</mi><mrow><msub><mi>y</mi><mrow><mn>2</mn></mrow></msub></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nThis can be imagined as drawing from an urn with replacement. The urn contains balls colored in proportion to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>p</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>p</mi><mrow><mi>N</mi></mrow></msub></mstyle></mrow></math>, and one draws from the urn with replacement. If a ball has a new color, then that ball is placed as the next-ranked ball. Otherwise, if the ball has a color already drawn, then it is discarded.\n\nGiven the proportions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>p</mi><mrow><mn>2</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>p</mi><mrow><mi>N</mi></mrow></msub></mstyle></mrow></math>, the PL model can be sampled by the \"exponential race\" method. One samples \"radioactive decay times\" from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> \"exponential clocks\", that is, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">∼</mo><mrow><mrow><mi mathvariant=\"normal\">E</mi><mi mathvariant=\"normal\">x</mi><mi mathvariant=\"normal\">p</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msub><mi>p</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>t</mi><mrow><mi>N</mi></mrow></msub><mo stretchy=\"false\">∼</mo><mrow><mrow><mi mathvariant=\"normal\">E</mi><mi mathvariant=\"normal\">x</mi><mi mathvariant=\"normal\">p</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msub><mi>p</mi><mrow><mi>N</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Inference\n\nThe most common application of the Bradley–Terry model is to infer the values of the parameters <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> given an observed set of outcomes <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo>&gt;</mo><mi>j</mi></mstyle></mrow></math>, such as wins and losses in a competition. The simplest way to estimate the parameters is by maximum likelihood estimation, i.e., by maximizing the likelihood of the observed outcomes given the model and parameter values.\n\nSuppose we know the outcomes of a set of pairwise competitions between a certain group of individuals, and let wij be the number of times individual i beats individual j.",
+ "history": "The model is named after Ralph A. Bradley and Milton E. Terry, who presented it in 1952, although it had already been studied by Ernst Zermelo in the 1920s. Applications of the model include the ranking of competitors in sports, chess, and other competitions, the ranking of products in paired comparison surveys of consumer choice, analysis of dominance hierarchies within animal and human communities, ranking of journals, ranking of AI models, and is foundational to the field of training reward models in reinforcement learning from human feedback. It also plays a role in the estimation of the relevance of documents in machine-learned search engines.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Logistic regression",
+  "Learning to rank",
+  "Probability theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bradley–Terry model?",
+   "back": "The Bradley–Terry model is a probability model for the outcome of pairwise comparisons between items, teams, or objects. Given a pair of items i and j drawn from some population, it estimates the probability that the pairwise comparison *i* &gt; *j* turns out true, as\n\nwhere pi is a positive real-valued score assigned to individual i. The comparison *i* &gt; *j* can be read as \"i is preferred to j\", \"i ranks higher than j\", or \"i beats j\", depending on the application."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Bradley-Terry model under general comparison graphs",
+   "url": "https://arxiv.org/abs/2610.06237",
+   "summary": "The Bradley-Terry model is a parametric model for ranking from pairwise comparisons. Existing asymptotic theory for the maximum likelihood estimator (MLE) in regimes where the number of objects grows often requires homogeneity assumptions or compatibility conditions on comparison graphs, which limits its applicability to many practical settings. In this work, we establish uniform consistency of the MLE under general deterministic comparison designs. Our pairwise error bound consists of a pair-specific term governed by the effective resistance between the corresponding objects and a global term governed by the spectral gap of the unnormalized graph Laplacian. The bound is tight up to…",
+   "published": "2026-10-05",
+   "authors": [
+    "Ruijian Han",
+    "Yuanhang Luo",
+    "Yiming Xu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Nonparametric Estimation in the Dynamic Bradley-Terry Model",
+   "url": "https://arxiv.org/abs/2003.00083",
+   "summary": "We propose a time-varying generalization of the Bradley-Terry model that allows for nonparametric modeling of dynamic global rankings of distinct teams. We develop a novel estimator that relies on kernel smoothing to pre-process the pairwise comparisons over time and is applicable in sparse settings where the Bradley-Terry may not be fit. We obtain necessary and sufficient conditions for the existence and uniqueness of our estimator. We also derive time-varying oracle bounds for both the estimation error and the excess risk in the model-agnostic setting where the Bradley-Terry model is not necessarily the true data generating process. We thoroughly test the practical effectiveness of our…",
+   "published": "2020-02-28",
+   "authors": [
+    "Heejong Bong",
+    "Wanshan Li",
+    "Shamindra Shrotriya",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Isotonic Bradley-Terry Model for Paired Comparison Data",
+   "url": "https://arxiv.org/abs/2608.02081",
+   "summary": "In this paper, we study prediction problems for paired comparison data, for example, predicting the win probability between two unmatched players and ranking all the players according to the order of their strengths by using win probability data between two matched players. Paired comparison data are typically analyzed using Bradley-Terry and Thurstone-Mosteller models. These models predict the win probability by transforming the difference between learned rate parameters, which represent players'\\;strengths, with a pre-specified inverse link function, and employ the order of learned rate parameters for player ranking. However, these models may suffer from model misspecification owing to…",
+   "published": "2026-08-03",
+   "authors": [
+    "Ryoya Yamasaki"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bradley–Terry model",
+   "url": "https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model"
+  },
+  {
+   "title": "Bradley-Terry model under general comparison graphs",
+   "url": "https://arxiv.org/abs/2610.06237"
+  },
+  {
+   "title": "Nonparametric Estimation in the Dynamic Bradley-Terry Model",
+   "url": "https://arxiv.org/abs/2003.00083"
+  },
+  {
+   "title": "Isotonic Bradley-Terry Model for Paired Comparison Data",
+   "url": "https://arxiv.org/abs/2608.02081"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bradley–Terry model\" (revision 1388201014), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bradley%E2%80%93Terry_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "matched-z-transform-method",
+ "title": "Matched Z-transform method",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T10:57:33+00:00",
+ "tldr": "The matched Z-transform method, also called the pole–zero mapping or pole–zero matching method, and abbreviated MPZ or MZT, is a technique for converting a continuous-time filter design to a discrete-time filter (digital filter) design. The method works by mapping all poles and zeros of the *s*-plane design to *z*-plane locations <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>s</mi><mi>T</mi></mrow></mrow></msup></mstyle></mrow></math>, for a sample interval <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><msub><mi>f</mi><mrow><mrow><mi mathvariant=\"normal\">s</mi></mrow></mrow></msub></mstyle></mrow></math>.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "So an analog filter with transfer function:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>k</mi><mrow><mrow><mi mathvariant=\"normal\">a</mi></mrow></mrow></msub><mrow><mfrac><mrow><mrow><msubsup><mo movablelimits=\"false\" stretchy=\"false\">∏</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>M</mi></mrow></msubsup><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">−</mo><msub><mi>ξ</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><msubsup><mo movablelimits=\"false\" stretchy=\"false\">∏</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>N</mi></mrow></msubsup><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">−</mo><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nis transformed into the digital transfer function\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>k</mi><mrow><mrow><mi mathvariant=\"normal\">d</mi></mrow></mrow></msub><mrow><mfrac><mrow><mrow><msubsup><mo movablelimits=\"false\" stretchy=\"false\">∏</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>M</mi></mrow></msubsup><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><msup><mi>e</mi><mrow><mrow><msub><mi>ξ</mi><mrow><mi>i</mi></mrow></msub><mi>T</mi></mrow></mrow></msup><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><msubsup><mo movablelimits=\"false\" stretchy=\"false\">∏</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>N</mi></mrow></msubsup><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><msup><mi>e</mi><mrow><mrow><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mi>T</mi></mrow></mrow></msup><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nThe gain <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>k</mi><mrow><mrow><mi mathvariant=\"normal\">d</mi></mrow></mrow></msub></mstyle></mrow></math> must be adjusted to normalize the desired gain, typically set to match the analog filter's gain at DC by setting <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math> and solving for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>k</mi><mrow><mrow><mi mathvariant=\"normal\">d</mi></mrow></mrow></msub></mstyle></mrow></math>. Since the mapping wraps the *s*-plane's <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi><mi>ω</mi></mstyle></mrow></math> axis around the *z*-plane's unit circle repeatedly, any zeros (or poles) greater than the Nyquist frequency will be mapped to an aliased location. In the (common) case that the analog transfer function has more poles than zeros, the zeros at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi><mo stretchy=\"false\">=</mo><mi mathvariant=\"normal\">∞</mi></mstyle></mrow></math> may optionally be shifted down to the Nyquist frequency by putting them at <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>, causing the transfer function to drop off as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math> in much the same manner as with the bilinear transform (BLT).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Bilinear transform",
+  "Aliasing",
+  "Audio signal processing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Matched Z-transform method?",
+   "back": "The matched Z-transform method, also called the pole–zero mapping or pole–zero matching method, and abbreviated MPZ or MZT, is a technique for converting a continuous-time filter design to a discrete-time filter (digital filter) design. The method works by mapping all poles and zeros of the *s*-plane design to *z*-plane locations <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi><mo stretchy=\"false\">=</mo><msup><mi>e</mi><mrow><mrow><mi>s</mi><mi>T</mi></mrow></mrow></msup></mstyle></mrow></math>, for a sample interval <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo lspace=\"0\" rspace=\"0\">/</mo><msub><mi>f</mi><mrow><mrow><mi mathvariant=\"normal\">s</mi></mrow></mrow></msub></mstyle></mrow></math>."
+  }
+ ],
+ "figure": {
+  "file": "Chebyshev_s_plane.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chebyshev_s_plane.svg/960px-Chebyshev_s_plane.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Chebyshev_s_plane.svg",
+  "description": "s-plane pole-zero plot of 5th-order inverse Chebyshev (Chebyshev Type II) lowpass filter; data from https://books.google.com/books?id=NuRvHVMuzI4C&pg=PA109",
+  "author": "Richard F. Lyon",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Matched Z-transform method",
+   "url": "https://en.wikipedia.org/wiki/Matched_Z-transform_method"
+  },
+  {
+   "title": "Wikimedia Commons: Chebyshev_s_plane.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Chebyshev_s_plane.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Matched Z-transform method\" (revision 1334247756), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Matched_Z-transform_method",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
