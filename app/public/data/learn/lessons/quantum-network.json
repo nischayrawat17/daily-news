@@ -1,0 +1,106 @@
+{
+ "id": "quantum-network",
+ "title": "Quantum network",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T00:43:04+00:00",
+ "tldr": "Quantum networks form an important element of quantum computing and quantum communication systems. Quantum networks facilitate the transmission of information in the form of quantum bits, also called qubits, between physically separated quantum processors.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A quantum processor is a machine able to perform quantum circuits on a certain number of qubits. Quantum networks work in a similar way to classical networks. The main difference is that quantum networking, like quantum computing, is better at solving certain problems, such as modeling quantum systems.\n\n### Basics\n\nComputation. Networked quantum computing or distributed quantum computing works by linking multiple quantum processors through a quantum network by sending qubits in between them. Doing this creates a quantum computing cluster and therefore creates more computing potential. Less powerful computers can be linked in this way to create one more powerful processor. This is analogous to connecting several classical computers to form a computer cluster in classical computing. Like classical computing, this system is scalable by adding more and more quantum computers to the network. Currently quantum processors are only separated by short distances.\n\nCommunication. In the realm of quantum communication, one wants to send qubits from one quantum processor to another over long distances.\n\n### Elements\n\nEnd nodes: quantum processors. End nodes can both receive and emit information. Telecommunication lasers and parametric down-conversion combined with photodetectors can be used for quantum key distribution. In this case, the end nodes can in many cases be very simple devices consisting only of beamsplitters and photodetectors.\n\nHowever, for many protocols more sophisticated end nodes are desirable. These systems provide advanced processing capabilities and can also be used as quantum repeaters. Their chief advantage is that they can store and retransmit quantum information without disrupting the underlying quantum state. The quantum state being stored can either be the relative spin of an electron in a magnetic field or the energy state of an electron. They can also perform quantum logic gates.\n\n### Current status\n\nQuantum internet. One example of a prototype quantum communication network is the eight-user city-scale quantum network described in a paper published in September 2020. The network located in Bristol used already deployed fibre-infrastructure and worked without active switching or trusted nodes.\n\nIn 2022, Researchers at the University of Science and Technology of China and Jinan Institute of Quantum Technology demonstrated quantum entanglement between two memory devices located at 12.5 km apart from each other within an urban environment.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "A quantum internet supports numerous applications, enabled by quantum entanglement. In general, quantum entanglement is well suited for tasks that require coordination, synchronization or privacy.\n\nExamples of such applications include quantum key distribution, clock stabilization, protocols for distributed system problems such as leader election or Byzantine agreement, extending the baseline of telescopes, as well as position verification, secure identification and two-party cryptography in the noisy-storage model. A quantum internet also enables secure access to a quantum computer in the cloud.",
+ "connections": [
+  "Quantum computing",
+  "Superconducting quantum computing",
+  "DARPA Quantum Network",
+  "Quantum key distribution",
+  "Continuous-variable quantum information"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum network?",
+   "back": "Quantum networks form an important element of quantum computing and quantum communication systems. Quantum networks facilitate the transmission of information in the form of quantum bits, also called qubits, between physically separated quantum processors."
+  }
+ ],
+ "figure": {
+  "file": "Quantum_Optical_Ground_Station_Marietta_Blau.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Quantum_Optical_Ground_Station_Marietta_Blau.jpg/960px-Quantum_Optical_Ground_Station_Marietta_Blau.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Quantum_Optical_Ground_Station_Marietta_Blau.jpg",
+  "description": "The Quantum Optical Ground Station is located on the Hafelekar mountain at an altitude of 2,265 m and operated by the University of Innsbruck.",
+  "author": "Evacreateva Eva Fessler / University of Innsbruck",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "A Brief Introduction to Quantum Network Control",
+   "url": "https://arxiv.org/abs/2407.19899",
+   "summary": "Quantum networking is an emerging area with the potential to transform information processing and communications. In this paper, we present a brief introduction to quantum network control, an area in quantum networking dedicated to designing algorithms for distributing entanglement (i.e., entangled qubits). We start by explaining what qubits and entanglement are and how they furnish quantum network control operations such as entanglement swapping and teleportation. With those operations, we present a model for distributing entanglement in a multi-hop quantum network to enable applications such as quantum key distribution and distributed quantum computing. We conclude the paper by presenting…",
+   "published": "2024-07-29",
+   "authors": [
+    "Víctor Valls",
+    "Panagiotis Promponas",
+    "Leandros Tassiulas"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Simulators for Quantum Network Modelling: A Comprehensive Review",
+   "url": "https://arxiv.org/abs/2408.11993",
+   "summary": "Quantum network research, is exploring new networking protocols, physics-based hardware and novel experiments to demonstrate how quantum distribution will work over large distances. Current work explores much of these concepts in simulations, that are developed to understand how quantum networking will be set up and researchers can experiment virtually. Exposing flaws in network designs, like unsustainable topologies, or develop protocols that efficiently utilize network resources, simulators can also help assess whether workloads are balanced across virtual machines in the network. However, much of these simulation models come without reliable verification methods, for testing performance…",
+   "published": "2024-08-21",
+   "authors": [
+    "Oceane Bel",
+    "Mariam Kiran"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Complex Quantum Networks: a Topical Review",
+   "url": "https://arxiv.org/abs/2311.16265",
+   "summary": "These are exciting times for quantum physics as new quantum technologies are expected to soon transform computing at an unprecedented level. Simultaneously network science is flourishing proving an ideal mathematical and computational framework to capture the complexity of large interacting systems. Here we provide a comprehensive and timely review of the rising field of complex quantum networks. On one side, this subject is key to harness the potential of complex networks in order to provide design principles to boost and enhance quantum algorithms and quantum technologies. On the other side this subject can provide a new generation of quantum algorithms to infer significant complex…",
+   "published": "2023-11-27",
+   "authors": [
+    "Johannes Nokkala",
+    "Jyrki Piilo",
+    "Ginestra Bianconi"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum network",
+   "url": "https://en.wikipedia.org/wiki/Quantum_network"
+  },
+  {
+   "title": "Wikimedia Commons: Quantum_Optical_Ground_Station_Marietta_Blau.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Quantum_Optical_Ground_Station_Marietta_Blau.jpg"
+  },
+  {
+   "title": "A Brief Introduction to Quantum Network Control",
+   "url": "https://arxiv.org/abs/2407.19899"
+  },
+  {
+   "title": "Simulators for Quantum Network Modelling: A Comprehensive Review",
+   "url": "https://arxiv.org/abs/2408.11993"
+  },
+  {
+   "title": "Complex Quantum Networks: a Topical Review",
+   "url": "https://arxiv.org/abs/2311.16265"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum network\" (revision 1390272853), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

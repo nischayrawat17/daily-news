@@ -1,0 +1,93 @@
+{
+ "id": "bayesian-structural-time-series",
+ "title": "Bayesian structural time series",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T00:42:23+00:00",
+ "tldr": "Bayesian structural time series (BSTS) model is a statistical technique used for feature selection, time series forecasting, nowcasting, inferring causal impact and other applications. The model is designed to work with time series data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The model has also promising application in the field of analytical marketing. In particular, it can be used in order to assess how much different marketing campaigns have contributed to the change in web search volumes, product sales, brand popularity and other relevant indicators. Difference-in-differences models and interrupted time series designs are alternatives to this approach. \"In contrast to classical difference-in-differences schemes, state-space models make it possible to (i) infer the temporal evolution of attributable impact, (ii) incorporate empirical priors on the parameters in a fully Bayesian treatment, and (iii) flexibly accommodate multiple sources of variation, including the time-varying influence of contemporaneous covariates, i.e., synthetic controls.\"\n\n### General model description\n\nThe model consists of three main components:\n\n- Kalman filter. The technique for time series decomposition. In this step, a researcher can add different state variables: trend, seasonality, regression, and others.\n- Spike-and-slab method. In this step, the most important regression predictors are selected.\n- Bayesian model averaging. Combining the results and prediction calculation.\n\nThe model could be used to discover the causations with its counterfactual prediction and the observed data.\n\nA possible drawback of the model can be its relatively complicated mathematical underpinning and difficult implementation as a computer program. However, the programming language R has ready-to-use packages for calculating the BSTS model, which do not require strong mathematical background from a researcher.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Time series",
+  "Feature selection",
+  "Kalman filter",
+  "Spike-and-slab regression"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bayesian structural time series?",
+   "back": "Bayesian structural time series (BSTS) model is a statistical technique used for feature selection, time series forecasting, nowcasting, inferring causal impact and other applications. The model is designed to work with time series data."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Multivariate Bayesian Structural Time Series Model",
+   "url": "https://arxiv.org/abs/1801.03222",
+   "summary": "This paper deals with inference and prediction for multiple correlated time series, where one has also the choice of using a candidate pool of contemporaneous predictors for each target series. Starting with a structural model for the time-series, Bayesian tools are used for model fitting, prediction, and feature selection, thus extending some recent work along these lines for the univariate case. The Bayesian paradigm in this multivariate setting helps the model avoid overfitting as well as capture correlations among the multiple time series with the various state components. The model provides needed flexibility to choose a different set of components and available predictors for each…",
+   "published": "2018-01-10",
+   "authors": [
+    "S. Rao Jammalamadaka",
+    "Jinwen Qiu",
+    "Ning Ning"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The mbsts package: Multivariate Bayesian Structural Time Series Models in R",
+   "url": "https://arxiv.org/abs/2106.14045",
+   "summary": "The multivariate Bayesian structural time series (MBSTS) model is a general machine learning model that deals with inference and prediction for multiple correlated time series, where one also has the choice of using a different candidate pool of contemporaneous predictors for each target series. The MBSTS model has wide applications and is ideal for feature selection, time series forecasting, nowcasting, inferring causal impact, and others. This paper demonstrates how to use the R package mbsts for MBSTS modeling, establishing a bridge between user-friendly and developer-friendly functions in the package and the corresponding methodology. Object-oriented functions in the package are…",
+   "published": "2021-06-26",
+   "authors": [
+    "Ning Ning",
+    "Jinwen Qiu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Assessing the effect of advertising expenditures upon sales: a Bayesian structural time series model",
+   "url": "https://arxiv.org/abs/1801.03050",
+   "summary": "We propose a robust implementation of the Nerlove--Arrow model using a Bayesian structural time series model to explain the relationship between advertising expenditures of a country-wide fast-food franchise network with its weekly sales. Thanks to the flexibility and modularity of the model, it is well suited to generalization to other markets or situations. Its Bayesian nature facilitates incorporating \\emph{a priori} information (the manager's views), which can be updated with relevant data. This aspect of the model will be used to present a strategy of budget scheduling across time and channels.",
+   "published": "2018-01-09",
+   "authors": [
+    "Víctor Gallego",
+    "Pablo Suárez-García",
+    "Pablo Angulo",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bayesian structural time series",
+   "url": "https://en.wikipedia.org/wiki/Bayesian_structural_time_series"
+  },
+  {
+   "title": "Multivariate Bayesian Structural Time Series Model",
+   "url": "https://arxiv.org/abs/1801.03222"
+  },
+  {
+   "title": "The mbsts package: Multivariate Bayesian Structural Time Series Models in R",
+   "url": "https://arxiv.org/abs/2106.14045"
+  },
+  {
+   "title": "Assessing the effect of advertising expenditures upon sales: a Bayesian structural time series model",
+   "url": "https://arxiv.org/abs/1801.03050"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bayesian structural time series\" (revision 1307979873), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bayesian_structural_time_series",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

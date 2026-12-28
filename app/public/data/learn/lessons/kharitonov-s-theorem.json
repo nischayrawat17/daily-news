@@ -1,0 +1,43 @@
+{
+ "id": "kharitonov-s-theorem",
+ "title": "Kharitonov's theorem",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T00:41:14+00:00",
+ "tldr": "Kharitonov's theorem is a result used in control theory to assess the stability of a dynamical system when the physical parameters of the system are not known precisely. When the coefficients of the characteristic polynomial are known, the Routh–Hurwitz stability criterion can be used to check if the system is stable (i.e. if all roots have negative real parts).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Kharitonov's theorem can be used in the case where the coefficients are only known to be within specified ranges. It provides a test of stability for a so-called interval polynomial, while Routh–Hurwitz is concerned with an ordinary polynomial.\n\n### Definition\n\nAn interval polynomial is the family of all polynomials\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>a</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mn>1</mn></mrow></msub><msup><mi>s</mi><mrow><mn>1</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mn>2</mn></mrow></msub><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><mi>...</mi><mo stretchy=\"false\">+</mo><msub><mi>a</mi><mrow><mi>n</mi></mrow></msub><msup><mi>s</mi><mrow><mi>n</mi></mrow></msup></mstyle></mrow></math>\n\nwhere each coefficient <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>a</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>R</mi></mstyle></mrow></math> can take any value in the specified intervals\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>l</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">≤</mo><msub><mi>a</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">≤</mo><msub><mi>u</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nIt is also assumed that the leading coefficient cannot be zero: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mn>0</mn><mo stretchy=\"false\">∉</mo><mo stretchy=\"false\">[</mo><msub><mi>l</mi><mrow><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>u</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">]</mo></mstyle></mrow></math>.\n\n### Theorem\n\nAn interval polynomial is stable (i.e. all members of the family are stable) if and only if the four so-called Kharitonov polynomials\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>k</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>l</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>1</mn></mrow></msub><msup><mi>s</mi><mrow><mn>1</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>2</mn></mrow></msub><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>3</mn></mrow></msub><msup><mi>s</mi><mrow><mn>3</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>4</mn></mrow></msub><msup><mi>s</mi><mrow><mn>4</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>5</mn></mrow></msub><msup><mi>s</mi><mrow><mn>5</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>k</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>u</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>1</mn></mrow></msub><msup><mi>s</mi><mrow><mn>1</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>2</mn></mrow></msub><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>3</mn></mrow></msub><msup><mi>s</mi><mrow><mn>3</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>4</mn></mrow></msub><msup><mi>s</mi><mrow><mn>4</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>5</mn></mrow></msub><msup><mi>s</mi><mrow><mn>5</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>k</mi><mrow><mn>3</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>l</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>1</mn></mrow></msub><msup><mi>s</mi><mrow><mn>1</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>2</mn></mrow></msub><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>3</mn></mrow></msub><msup><mi>s</mi><mrow><mn>3</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>4</mn></mrow></msub><msup><mi>s</mi><mrow><mn>4</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>5</mn></mrow></msub><msup><mi>s</mi><mrow><mn>5</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo></mstyle></mrow></math>\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>k</mi><mrow><mn>4</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>u</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>1</mn></mrow></msub><msup><mi>s</mi><mrow><mn>1</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>2</mn></mrow></msub><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>3</mn></mrow></msub><msup><mi>s</mi><mrow><mn>3</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>u</mi><mrow><mn>4</mn></mrow></msub><msup><mi>s</mi><mrow><mn>4</mn></mrow></msup><mo stretchy=\"false\">+</mo><msub><mi>l</mi><mrow><mn>5</mn></mrow></msub><msup><mi>s</mi><mrow><mn>5</mn></mrow></msup><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo></mstyle></mrow></math>\n\nare stable.\n\nWhat is somewhat surprising about Kharitonov's result is that although in principle we are testing an infinite number of polynomials for stability, in fact we need to test only four. This we can do using Routh–Hurwitz or any other method. So it only takes four times more work to be informed about the stability of an interval polynomial than it takes to test one ordinary polynomial for stability.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Stability (learning theory)",
+  "Routh–Hurwitz stability criterion"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Kharitonov's theorem?",
+   "back": "Kharitonov's theorem is a result used in control theory to assess the stability of a dynamical system when the physical parameters of the system are not known precisely. When the coefficients of the characteristic polynomial are known, the Routh–Hurwitz stability criterion can be used to check if the system is stable (i.e. if all roots have negative real parts)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Kharitonov's theorem",
+   "url": "https://en.wikipedia.org/wiki/Kharitonov%27s_theorem"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Kharitonov's theorem\" (revision 1338892289), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Kharitonov%27s_theorem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

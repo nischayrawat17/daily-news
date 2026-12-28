@@ -1,0 +1,74 @@
+{
+ "id": "japanese-dictionary",
+ "title": "Japanese dictionary",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-28T00:42:07+00:00",
+ "tldr": "Japanese dictionaries (Japanese: 国語辞典, Hepburn: *Kokugo jiten*) have a history that began over 1300 years ago when Japanese Buddhist priests, who wanted to understand Chinese sutras, adapted Chinese character dictionaries. Present-day Japanese lexicographers are exploring computerized editing and electronic dictionaries.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "According to Nakao Keisuke (中尾啓介):\n\nIt has often been said that dictionary publishing in Japan is active and prosperous, that Japanese people are well provided for with reference tools, and that lexicography here, in practice as well as in research, has produced a number of valuable reference books together with voluminous academic studies. (1998:35)\n\nAfter introducing some Japanese \"dictionary\" words, this article will discuss early and modern Japanese dictionaries, demarcated at the 1603 CE lexicographical sea-change from *Nippo Jisho*, the first bilingual Japanese–Portuguese dictionary. \"Early\" here will refer to lexicography during the Heian, Kamakura, and Muromachi periods (794–1573); and \"modern\" to Japanese dictionaries from the Edo or Tokugawa shogunate era (1603–1867) through the present.\n\n### Lexicographical terminology\n\nFirst, it will be useful to introduce some key Japanese terms for dictionaries and collation (ordering of entry words) that the following discussion will be using.\n\nThe Wiktionary uses the English word *dictionary* to define a few synonyms including lexicon, wordbook, vocabulary, thesaurus, and translating dictionary. It also uses *dictionary* to translate six Japanese words.\n\n- *jiten* (辞典, lit. \"word reference-work\") \"dictionary; lexicon; glossary\"\n- *jiten* (字典, lit. \"character reference-work\") \"character dictionary\"\n- *jiten* (事典, lit. \"thing reference-work\") \"encyclopedia, encyclopedic dictionary\"\n- *jisho* (辞書, lit. \"word book\") \"dictionary; wordbook; lexicon; glossary\"\n- *jisho* (字書, lit. \"character book\") \"character dictionary; dictionary\"\n- *jibiki* (字引, lit.\n\n### Early Japanese lexicography\n\nThe first Japanese dictionaries are no longer extant and only known by titles. For example, the *Nihon Shoki* (tr. Aston 1896:354) says Emperor Tenmu was presented a dictionary in 682 CE, the *Niina* (新字, \"New Characters\") with 44 fascicles (*kan* 巻). The earliest dictionaries made in Japan were not for the Japanese language but rather dictionaries of Chinese characters written in Chinese and annotated in Japanese.\n\nJapanese lexicography flowered during the Heian period, when Chinese culture and Buddhism began to spread throughout Japan. During the Kamakura and Muromachi eras, despite advances in woodblock printing technology, there was a decline in lexicography that Bailey (1960:22) describes as \"a tendency toward simplification and popularization\".\n\n### Modern Japanese lexicography\n\nThe development of early Japanese lexicography from Chinese–Japanese dictionaries has cross-linguistic parallels, for instance, early English language lexicography developed from Latin–English dictionaries. Nonetheless, modern Japanese lexicography adapted to an unparalleled second foreign wave from Western language dictionaries and romanization.\n\nDuring the Nanban trade Period (1543–1650 CE) when Japan was opened to Europeans, the Jesuit Mission Press published two groundbreaking dictionaries. The 1598 monolingual *Rakuyōshū* (落葉集, \"Collection of Fallen Leaves\") gave Sino-Japanese and native Japanese readings of characters, and introduced the small raised circle (*handakuten* 半濁点) to indicate the *p* sound (compare *ha* は and *pa* ぱ).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Japanese dictionary?",
+   "back": "Japanese dictionaries (Japanese: 国語辞典, Hepburn: *Kokugo jiten*) have a history that began over 1300 years ago when Japanese Buddhist priests, who wanted to understand Chinese sutras, adapted Chinese character dictionaries. Present-day Japanese lexicographers are exploring computerized editing and electronic dictionaries."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Accent Estimation of Japanese Words from Their Surfaces and Romanizations for Building Large Vocabulary Accent Dictionaries",
+   "url": "https://arxiv.org/abs/2009.09679",
+   "summary": "In Japanese text-to-speech (TTS), it is necessary to add accent information to the input sentence. However, there are a limited number of publicly available accent dictionaries, and those dictionaries e.g. UniDic, do not contain many compound words, proper nouns, etc., which are required in a practical TTS system. In order to build a large scale accent dictionary that contains those words, the authors developed an accent estimation technique that predicts the accent of a word from its limited information, namely the surface (e.g. kanji) and the yomi (simplified phonetic information). It is experimentally shown that the technique can estimate accents with high accuracies, especially for some…",
+   "published": "2020-09-21",
+   "authors": [
+    "Hideyuki Tachibana",
+    "Yotaro Katayama"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Towards Automated Lexicography: Generating and Evaluating Definitions for Learner's Dictionaries",
+   "url": "https://arxiv.org/abs/2601.01842",
+   "summary": "Dictionary definitions are an essential resource for learning word senses, but manually creating them is costly. We thus study dictionary definition generation (DDG), i.e., the generation of non-contextualized definitions for given headwords. Specifically, we address learner's dictionary definition generation (LDDG), where definitions should be written using simple vocabulary. First, we introduce a reliable evaluation approach for DDG, based on newly proposed evaluation criteria and powered by an LLM-as-a-judge. To provide reference definitions for the evaluation, we construct a dataset of Japanese dictionary definitions in collaboration with a professional lexicographer. Validation results…",
+   "published": "2026-01-05",
+   "authors": [
+    "Yusuke Ide",
+    "Adam Nohejl",
+    "Joshua Tanner",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Japanese dictionary",
+   "url": "https://en.wikipedia.org/wiki/Japanese_dictionary"
+  },
+  {
+   "title": "Accent Estimation of Japanese Words from Their Surfaces and Romanizations for Building Large Vocabulary Accent Dictionaries",
+   "url": "https://arxiv.org/abs/2009.09679"
+  },
+  {
+   "title": "Towards Automated Lexicography: Generating and Evaluating Definitions for Learner's Dictionaries",
+   "url": "https://arxiv.org/abs/2601.01842"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Japanese dictionary\" (revision 1390406691), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Japanese_dictionary",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "binary-classification",
+ "title": "Binary classification",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T00:43:01+00:00",
+ "tldr": "Binary classification is the task of putting things into one of two categories (each called a *class*). As such, it is the simplest form of the general task of classification into any number of classes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Typical binary classification problems include:\n\n- Medical testing to determine if a patient has a certain disease or not;\n- Quality control in industry, deciding whether a specification has been met;\n- In information retrieval, deciding whether a page should be in the result set of a search or not\n- In administration, deciding whether someone should be issued with a driving licence or not\n- In cognition, deciding whether an object is food or not food. A common statistical technique to effect the classification is binary regression. When measuring the accuracy of a binary classifier, the simplest way is to count the errors. But in the real world often one of the two classes is more important, so that the number of both of the different types of errors is of interest. For example, in medical testing, detecting a disease when it is not present (a *false positive*) is considered differently from not detecting a disease when it is present (a *false negative*).\n\n### Four outcomes\n\nGiven a classification of a specific data set, there are four basic combinations of actual data category and assigned category: true positives TP (correct positive assignments), true negatives TN (correct negative assignments), false positives FP (incorrect positive assignments), and false negatives FN (incorrect negative assignments).\n\nThese can be arranged into a 2×2 contingency table, with rows corresponding to actual value – condition positive or condition negative – and columns corresponding to classification value – test outcome positive or test outcome negative.\n\n### Evaluation\n\nFrom tallies of the four basic outcomes, there are many approaches that can be used to measure the accuracy of a classifier or predictor. Different fields have different preferences.\n\nThe eight basic ratios. A common approach to evaluation is to begin by computing two ratios of a standard pattern. There are eight basic ratios of this form that one can compute from the contingency table, which come in four complementary pairs (each pair summing to 1). These are obtained by dividing each of the four numbers by the sum of its row or column, yielding eight numbers, which can be referred to generically in the form \"true positive row ratio\" or \"false negative column ratio\".\n\n### Statistical binary classification\n\nStatistical classification is a problem studied in machine learning in which the classification is performed on the basis of a classification rule. It is a type of supervised learning, a method of machine learning where the categories are predefined, and is used to categorize new probabilistic observations into said categories. When there are only two categories the problem is known as statistical binary classification.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Linear regression",
+  "Logistic regression",
+  "Machine learning",
+  "Supervised learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Binary classification?",
+   "back": "Binary classification is the task of putting things into one of two categories (each called a *class*). As such, it is the simplest form of the general task of classification into any number of classes."
+  }
+ ],
+ "figure": {
+  "file": "Binary-classification-labeled.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Binary-classification-labeled.svg/960px-Binary-classification-labeled.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Binary-classification-labeled.svg",
+  "description": "labeled measures in binary classification",
+  "author": "Nichtich",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Bias Mitigation Methods for Binary Classification Decision-Making Systems: Survey and Recommendations",
+   "url": "https://arxiv.org/abs/2305.20020",
+   "summary": "Bias mitigation methods for binary classification decision-making systems have been widely researched due to the ever-growing importance of designing fair machine learning processes that are impartial and do not discriminate against individuals or groups based on protected personal characteristics. In this paper, we present a structured overview of the research landscape for bias mitigation methods, report on their benefits and limitations, and provide recommendations for the development of future bias mitigation methods for binary classification.",
+   "published": "2023-05-31",
+   "authors": [
+    "Madeleine Waller",
+    "Odinaldo Rodrigues",
+    "Oana Cocarascu"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Optimal Symmetries in Binary Classification",
+   "url": "https://arxiv.org/abs/2408.08823",
+   "summary": "We develop a theoretical foundation for designing group-equivariant neural networks that align the choice of symmetries with the underlying probability distributions of the data. Utilising the general structure of fibre decompositions on the domain under group equivariant maps and its relation to that of the likelihood ratio, we present a theoretical framework for identifying group actions that maintain optimal classification performance via the Neyman-Pearson lemma. This provides a unified methodology for improving classification accuracy especially in fundamental applications where one has knowledge of the inherent symmetries of the distributions and how they are broken by measurement. As…",
+   "published": "2024-08-16",
+   "authors": [
+    "Vishal S. Ngairangbam",
+    "Michael Spannowsky"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimizing Shallow Networks for Binary Classification",
+   "url": "https://arxiv.org/abs/1905.10161",
+   "summary": "Data driven classification that relies on neural networks is based on optimization criteria that involve some form of distance between the output of the network and the desired label. Using the same mathematical analysis, for a multitude of such measures, we can show that their optimum solution matches the ideal likelihood ratio test classifier. In this work we introduce a different family of optimization problems which is not covered by the existing approaches and, therefore, opens possibilities for new training algorithms for neural network based classification. We give examples that lead to algorithms that are simple in implementation, exhibit stable convergence characteristics and are…",
+   "published": "2019-05-24",
+   "authors": [
+    "Kalliopi Basioti",
+    "George V. Moustakides"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Binary classification",
+   "url": "https://en.wikipedia.org/wiki/Binary_classification"
+  },
+  {
+   "title": "Wikimedia Commons: Binary-classification-labeled.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Binary-classification-labeled.svg"
+  },
+  {
+   "title": "Bias Mitigation Methods for Binary Classification Decision-Making Systems: Survey and Recommendations",
+   "url": "https://arxiv.org/abs/2305.20020"
+  },
+  {
+   "title": "Optimal Symmetries in Binary Classification",
+   "url": "https://arxiv.org/abs/2408.08823"
+  },
+  {
+   "title": "Optimizing Shallow Networks for Binary Classification",
+   "url": "https://arxiv.org/abs/1905.10161"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Binary classification\" (revision 1389249751), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Binary_classification",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

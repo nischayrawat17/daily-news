@@ -1,0 +1,91 @@
+{
+ "id": "quantum-capacity",
+ "title": "Quantum capacity",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T00:41:32+00:00",
+ "tldr": "In the theory of quantum communication, the quantum capacity is the highest rate at which quantum information can be communicated over many independent uses of a noisy quantum channel from a sender to a receiver. It is also equal to the highest rate at which entanglement can be generated over the channel, and forward classical communication cannot improve it.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The quantum capacity theorem is important for the theory of quantum error correction, and more broadly for the theory of quantum computation. The theorem giving a lower bound on the quantum capacity of any channel is colloquially known as the Lloyd–Shor–Devetak (LSD) theorem, after the authors Seth Lloyd, Peter Shor, and Igor Devetak who proved it with increasing standards of rigor.\n\n### Hashing bound for Pauli channels\n\nThe LSD theorem states that the coherent information of a quantum channel is an achievable rate for reliable quantum communication. For a Pauli channel, the coherent information has a simple form and the proof that it is achievable is particularly simple as well. We prove the theorem for this special case by exploiting random stabilizer codes and correcting only the likely errors that the channel produces.\n\nTheorem (hashing bound). There exists a stabilizer quantum error-correcting code that achieves the hashing limit <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>R</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>H</mi><mrow><mo>(</mo><mrow><mi>𝐩</mi></mrow><mo>)</mo></mrow></mstyle></mrow></math> for a Pauli channel of the following form:<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi><mo stretchy=\"false\">↦</mo><msub><mi>p</mi><mrow><mi>I</mi></mrow></msub><mi>ρ</mi><mo stretchy=\"false\">+</mo><msub><mi>p</mi><mrow><mi>X</mi></mrow></msub><mi>X</mi><mi>ρ</mi><mi>X</mi><mo stretchy=\"false\">+</mo><msub><mi>p</mi><mrow><mi>Y</mi></mrow></msub><mi>Y</mi><mi>ρ</mi><mi>Y</mi><mo stretchy=\"false\">+</mo><msub><mi>p</mi><mrow><mi>Z</mi></mrow></msub><mi>Z</mi><mi>ρ</mi><mi>Z</mi><mo>,</mo></mstyle></mrow></math>where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐩</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><msub><mi>p</mi><mrow><mi>I</mi></mrow></msub><mo>,</mo><msub><mi>p</mi><mrow><mi>X</mi></mrow></msub><mo>,</mo><msub><mi>p</mi><mrow><mi>Y</mi></mrow></msub><mo>,</mo><msub><mi>p</mi><mrow><mi>Z</mi></mrow></msub><mo>)</mo></mrow></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mrow><mo>(</mo><mrow><mi>𝐩</mi></mrow><mo>)</mo></mrow></mstyle></mrow></math> is the entropy of this probability vector.\n\nProof. Consider correcting only the typical errors.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Continuous-variable quantum information",
+  "Quantum entanglement",
+  "Quantum error correction",
+  "Adiabatic quantum computation",
+  "Hamiltonian quantum computation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum capacity?",
+   "back": "In the theory of quantum communication, the quantum capacity is the highest rate at which quantum information can be communicated over many independent uses of a noisy quantum channel from a sender to a receiver. It is also equal to the highest rate at which entanglement can be generated over the channel, and forward classical communication cannot improve it."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum capacities of transducers",
+   "url": "https://arxiv.org/abs/2203.00012",
+   "summary": "High-performance quantum transducers, which faithfully convert quantum information between disparate physical carriers, are essential in quantum science and technology. Different figures of merit, including efficiency, bandwidth, and added noise, are typically used to characterize the transducers' ability to transfer quantum information. Here we utilize quantum capacity, the highest achievable qubit communication rate through a channel, to define a single metric that unifies various criteria of a desirable transducer. Using the continous-time quantum capacities of bosonic pure-loss channels as benchmarks, we investigate the optimal designs of generic quantum transduction schemes implemented…",
+   "published": "2022-02-28",
+   "authors": [
+    "Chiao-Hsuan Wang",
+    "Fangxin Li",
+    "Liang Jiang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The uncomputability of quantum capacity",
+   "url": "https://arxiv.org/abs/2612.19998",
+   "summary": "We prove that the unassisted quantum capacity of a finite-dimensional memoryless channel is uncomputable as a function of its Choi matrix. Even an additive error of one qubit per use is impossible to guarantee uniformly on positive definite Choi matrices with rational real and imaginary parts. The dimensions are part of the input. We reduce the halting problem to tests of fixed points of words in finite permutations, and then encode such tests in the entropy difference of two classical-input quantum channels. Near-optimality forces a common permutation for each generator. We recover the permutations by varying the density of sampled outputs, using the fourth-order term in the binary entropy…",
+   "published": "2026-12-12",
+   "authors": [
+    "Mingkun Xiao"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Capacity with Incoherent Codes",
+   "url": "https://arxiv.org/abs/2611.32514",
+   "summary": "Arbitrarily weak depolarizing noise drives the quantum capacity to zero in every input basis when the encoder is restricted to incoherent operations. Even one qubit cannot then be sent reliably: if the output is replaced by the maximally mixed state with probability $\\varepsilon\\le1/2$, the entanglement fidelity is at most $1-\\varepsilon/2$ at every block length. With unrestricted decoding, a single-letter formula gives the capacity with incoherent encoding as the maximum Holevo information over ensembles of basis states with identical environment outputs. For either incoherent or unrestricted encoding, imposing incoherent decoding reduces the capacity by at most a factor of two; this…",
+   "published": "2026-11-24",
+   "authors": [
+    "Oxana Shaya",
+    "Zahra Baghali Khanian"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum capacity",
+   "url": "https://en.wikipedia.org/wiki/Quantum_capacity"
+  },
+  {
+   "title": "Quantum capacities of transducers",
+   "url": "https://arxiv.org/abs/2203.00012"
+  },
+  {
+   "title": "The uncomputability of quantum capacity",
+   "url": "https://arxiv.org/abs/2612.19998"
+  },
+  {
+   "title": "Quantum Capacity with Incoherent Codes",
+   "url": "https://arxiv.org/abs/2611.32514"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum capacity\" (revision 1379865841), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_capacity",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
