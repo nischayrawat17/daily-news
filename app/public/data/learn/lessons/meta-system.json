@@ -1,0 +1,74 @@
+{
+ "id": "meta-system",
+ "title": "Meta-system",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T22:05:00+00:00",
+ "tldr": "A metasystem or meta-system is a \"system about other systems\", such as describing, generalizing, modelling, or analyzing the other system(s). It links the concepts of a system and meta.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Aurelio Peccei conceived of environmental degradation, poverty, population health challenges, urban decay, and criminality as comprising an interrelated, generalized meta-problem — a meta-system of problems he termed the problematic.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Meta-learning (computer science)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Meta-system?",
+   "back": "A metasystem or meta-system is a \"system about other systems\", such as describing, generalizing, modelling, or analyzing the other system(s). It links the concepts of a system and meta."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Learning to Decouple Complex Systems",
+   "url": "https://arxiv.org/abs/2302.01581",
+   "summary": "A complex system with cluttered observations may be a coupled mixture of multiple simple sub-systems corresponding to latent entities. Such sub-systems may hold distinct dynamics in the continuous-time domain; therein, complicated interactions between sub-systems also evolve over time. This setting is fairly common in the real world but has been less considered. In this paper, we propose a sequential learning approach under this setting by decoupling a complex system for handling irregularly sampled and cluttered sequential observations. Such decoupling brings about not only subsystems describing the dynamics of each latent entity but also a meta-system capturing the interaction between…",
+   "published": "2023-02-03",
+   "authors": [
+    "Zihan Zhou",
+    "Tianshu Yu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Falsification of Autonomous Systems in Rich Environments",
+   "url": "https://arxiv.org/abs/2412.17992",
+   "summary": "Validating the behavior of autonomous Cyber-Physical Systems (CPS) and Artificial Intelligence (AI) agents, which rely on automated controllers, is an objective of great importance. In recent years, Neural-Network (NN) controllers have been demonstrating great promise. Unfortunately, such learned controllers are often not certified and can cause the system to suffer from unpredictable or unsafe behavior. To mitigate this issue, a great effort has been dedicated to automated verification of systems. Specifically, works in the category of ``black-box testing'' rely on repeated system simulations to find a falsifying counterexample of a system run that violates a specification. As running…",
+   "published": "2024-12-23",
+   "authors": [
+    "Khen Elimelech",
+    "Morteza Lahijanian",
+    "Lydia E. Kavraki",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Meta-system",
+   "url": "https://en.wikipedia.org/wiki/Meta-system"
+  },
+  {
+   "title": "Learning to Decouple Complex Systems",
+   "url": "https://arxiv.org/abs/2302.01581"
+  },
+  {
+   "title": "Falsification of Autonomous Systems in Rich Environments",
+   "url": "https://arxiv.org/abs/2412.17992"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Meta-system\" (revision 1374068336), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Meta-system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

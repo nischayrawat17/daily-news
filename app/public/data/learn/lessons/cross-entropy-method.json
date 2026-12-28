@@ -1,0 +1,91 @@
+{
+ "id": "cross-entropy-method",
+ "title": "Cross-entropy method",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T22:06:24+00:00",
+ "tldr": "The cross-entropy (CE) method is a Monte Carlo method for importance sampling and optimization. It is applicable to both combinatorial and continuous problems, with either a static or noisy objective.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The method approximates the optimal importance sampling estimator by repeating two phases:\n\n- Draw a sample from a probability distribution.\n- Minimize the *cross-entropy* between this distribution and a target distribution to produce a better sample in the next iteration. Reuven Rubinstein developed the method in the context of *rare-event simulation*, where tiny probabilities must be estimated, for example in network reliability analysis, queueing models, or performance analysis of telecommunication systems. The method has also been applied to the traveling salesman, quadratic assignment, DNA sequence alignment, max-cut and buffer allocation problems.\n\n### Estimation via importance sampling\n\nConsider the general problem of estimating the quantity\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ℓ</mi><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝔼</mi></mrow><mrow><mrow><mi>𝐮</mi></mrow></mrow></msub><mo stretchy=\"false\">[</mo><mi>H</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">∫</mo><mi>H</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mi>f</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo>;</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mtext>d</mtext><mrow><mi>𝐱</mi></mrow></mstyle></mrow></math>,\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math> is some *performance function* and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo>;</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a member of some parametric family of distributions. Using importance sampling this quantity can be estimated as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>ℓ</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>N</mi></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>N</mi></mrow></munderover><mi>H</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mrow><mfrac><mrow><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>;</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>g</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>,\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐗</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>N</mi></mrow></msub></mstyle></mrow></math> is a random sample from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>g</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>. For positive <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math>, the theoretically *optimal* importance sampling density (PDF) is given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>g</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>H</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo>;</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">)</mo><mo lspace=\"0\" rspace=\"0\">/</mo><mi>ℓ</mi></mstyle></mrow></math>.\n\nThis, however, depends on the unknown <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ℓ</mi></mstyle></mrow></math>. The CE method aims to approximate the optimal PDF by adaptively selecting members of the parametric family that are closest (in the Kullback–Leibler sense) to the optimal PDF <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>g</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup></mstyle></mrow></math>.\n\n### Generic CE algorithm\n\n- Choose initial parameter vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝐯</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mstyle></mrow></math>; set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>.\n- Generate a random sample <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐗</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>N</mi></mrow></msub></mstyle></mrow></math> from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>;</mo><msup><mrow><mi>𝐯</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n- Solve for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝐯</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mstyle></mrow></math>, where\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝐯</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">=</mo><munder><mrow><mtext>argmax</mtext></mrow><mrow><mrow><mi>𝐯</mi></mrow></mrow></munder><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>N</mi></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>N</mi></mrow></munderover><mi>H</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mrow><mfrac><mrow><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>;</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>;</mo><msup><mrow><mi>𝐯</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mi>log</mi><mo>⁡</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>;</mo><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n- If convergence is reached then stop; otherwise, increase t by 1 and reiterate from step 2.\n\nIn several cases, the solution to step 3 can be found *analytically*. Situations in which this occurs are\n\n- When <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> belongs to the natural exponential family\n- When <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> is discrete with finite support\n- When <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐗</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mrow><mi mathvariant=\"normal\">I</mi></mrow><mrow><mrow><mo stretchy=\"false\">{</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">∈</mo><mi>A</mi><mo stretchy=\"false\">}</mo></mrow></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>;</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>f</mi><mo stretchy=\"false\">(</mo><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>i</mi></mrow></msub><mo>;</mo><msup><mrow><mi>𝐯</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>𝐯</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mstyle></mrow></math> corresponds to the maximum likelihood estimator based on those <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝐗</mi></mrow><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>A</mi></mstyle></mrow></math>.\n\n### Continuous optimization—example\n\nThe same CE algorithm can be used for optimization, rather than estimation. Suppose the problem is to maximize some function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math>, for example, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mtext>e</mtext><mrow><mrow><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">−</mo><mn>2</mn><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mrow></mrow></msup><mo stretchy=\"false\">+</mo><mn>0.8</mn><mspace width=\"0.167em\"></mspace><msup><mtext>e</mtext><mrow><mrow><mo stretchy=\"false\">−</mo><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">+</mo><mn>2</mn><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mrow></mrow></msup></mstyle></mrow></math>. To apply CE, one considers first the *associated stochastic problem* of estimating <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℙ</mi></mrow><mrow><mrow><mi>𝜽</mi></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>S</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≥</mo><mi>γ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for a given *level* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>, and parametric family <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>{</mo><mi>f</mi><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>;</mo><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">)</mo><mo>}</mo></mrow></mstyle></mrow></math>, for example the 1-dimensional Gaussian distribution, parameterized by its mean <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>μ</mi><mrow><mi>t</mi></mrow></msub><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> and variance <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>σ</mi><mrow><mi>t</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle></mrow></math> (so <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝜽</mi></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>μ</mi><mo>,</mo><msup><mi>σ</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> here). Hence, for a given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>γ</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>, the goal is to find <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝜽</mi></mrow></mstyle></mrow></math> so that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mrow><mrow><mi mathvariant=\"normal\">K</mi><mi mathvariant=\"normal\">L</mi></mrow></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mtext>I</mtext><mrow><mrow><mo stretchy=\"false\">{</mo><mi>S</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≥</mo><mi>γ</mi><mo stretchy=\"false\">}</mo></mrow></mrow></msub><mo stretchy=\"false\">‖</mo><msub><mi>f</mi><mrow><mrow><mi>𝜽</mi></mrow></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is minimized. This is done by solving the sample version (stochastic counterpart) of the KL divergence minimization problem, as in step 3 above.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Monte Carlo method",
+  "Combinatorial optimization",
+  "Continuous optimization",
+  "Probability distribution"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cross-entropy method?",
+   "back": "The cross-entropy (CE) method is a Monte Carlo method for importance sampling and optimization. It is applicable to both combinatorial and continuous problems, with either a static or noisy objective."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Differentiable Cross-Entropy Method",
+   "url": "https://arxiv.org/abs/1909.12830",
+   "summary": "We study the cross-entropy method (CEM) for the non-convex optimization of a continuous and parameterized objective function and introduce a differentiable variant that enables us to differentiate the output of CEM with respect to the objective function's parameters. In the machine learning setting this brings CEM inside of the end-to-end learning pipeline where this has otherwise been impossible. We show applications in a synthetic energy-based structured prediction task and in non-convex continuous control. In the control setting we show how to embed optimal action sequences into a lower-dimensional space. DCEM enables us to fine-tune CEM-based controllers with policy optimization.",
+   "published": "2019-09-27",
+   "authors": [
+    "Brandon Amos",
+    "Denis Yarats"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Cross-Entropy Method Variants for Optimization",
+   "url": "https://arxiv.org/abs/2009.09043",
+   "summary": "The cross-entropy (CE) method is a popular stochastic method for optimization due to its simplicity and effectiveness. Designed for rare-event simulations where the probability of a target event occurring is relatively small, the CE-method relies on enough objective function calls to accurately estimate the optimal parameters of the underlying distribution. Certain objective functions may be computationally expensive to evaluate, and the CE-method could potentially get stuck in local minima. This is compounded with the need to have an initial covariance wide enough to cover the design space of interest. We introduce novel variants of the CE-method to address these concerns. To mitigate…",
+   "published": "2020-09-18",
+   "authors": [
+    "Robert J. Moss"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bregman Centroid Guided Cross-Entropy Method",
+   "url": "https://arxiv.org/abs/2506.02205",
+   "summary": "The Cross-Entropy Method (CEM) is a widely adopted trajectory optimizer in model-based reinforcement learning (MBRL), but its unimodal sampling strategy often leads to premature convergence in multimodal landscapes. In this work, we propose Bregman Centroid Guided CEM ($\\mathcal{BC}$-EvoCEM), a lightweight enhancement to ensemble CEM that leverages $\\textit{Bregman centroids}$ for principled information aggregation and diversity control. $\\textbf{$\\mathcal{BC}$-EvoCEM}$ computes a performance-weighted Bregman centroid across CEM workers and updates the least contributing ones by sampling within a trust region around the centroid. Leveraging the duality between Bregman divergences and…",
+   "published": "2025-06-02",
+   "authors": [
+    "Yuliang Gu",
+    "Hongpeng Cao",
+    "Marco Caccamo",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cross-entropy method",
+   "url": "https://en.wikipedia.org/wiki/Cross-entropy_method"
+  },
+  {
+   "title": "The Differentiable Cross-Entropy Method",
+   "url": "https://arxiv.org/abs/1909.12830"
+  },
+  {
+   "title": "Cross-Entropy Method Variants for Optimization",
+   "url": "https://arxiv.org/abs/2009.09043"
+  },
+  {
+   "title": "Bregman Centroid Guided Cross-Entropy Method",
+   "url": "https://arxiv.org/abs/2506.02205"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cross-entropy method\" (revision 1389468579), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cross-entropy_method",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "internal-environment",
+ "title": "Internal environment",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T22:07:01+00:00",
+ "tldr": "The internal environment (or ***milieu intérieur*** in French; French pronunciation: [mi.ljø ɛ̃.te.ʁjœʁ]) was a concept developed by Claude Bernard, a French physiologist in the 19th century, to describe the interstitial fluid and its physiological capacity to ensure protective stability for the tissues and organs of multicellular organisms.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Etymology\n\nClaude Bernard used the French phrase *milieu intérieur* (internal environment in English) in several works from 1854 until his death in 1878. He most likely adopted it from the histologist Charles Robin, who had employed the phrase \"milieu de l’intérieur\" as a synonym for the ancient hippocratic idea of humors. Bernard was initially only concerned with the role of the blood but he later included that of the whole body in ensuring this internal stability. He summed up his idea as follows:\n\nThe fixity of the milieu supposes a perfection of the organism such that the external variations are at each instant compensated for and equilibrated.... All of the vital mechanisms, however varied they may be, have always one goal, to maintain the uniformity of the conditions of life in the internal environment....",
+ "history": "Bernard created his concept to replace the ancient idea of life forces with that of a mechanistic process in which the body's physiology was regulated through multiple mechanical equilibrium adjustment feedbacks. Walter Cannon's later notion of homeostasis (while also mechanistic) lacked this concern, and was even advocated in the context of such ancient notions as vis medicatrix naturae.\n\nCannon, in contrast to Bernard, saw the self-regulation of the body as a requirement for the evolutionary emergence and exercise of intelligence, and further placed the idea in a political context: \"What corresponds in a nation to the internal environment of the body? The closest analogue appears to be the whole intricate system of production and distribution of merchandise\".",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Negative feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Internal environment?",
+   "back": "The internal environment (or ***milieu intérieur*** in French; French pronunciation: [mi.ljø ɛ̃.te.ʁjœʁ]) was a concept developed by Claude Bernard, a French physiologist in the 19th century, to describe the interstitial fluid and its physiological capacity to ensure protective stability for the tissues and organs of multicellular organisms."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "World Modelling Improves Language Model Agents",
+   "url": "https://arxiv.org/abs/2506.02918",
+   "summary": "Tool use in stateful environments presents unique challenges for large language models (LLMs), where existing test-time compute strategies relying on repeated trials in the environment are impractical. We propose dynamics modelling (DyMo), a method that augments LLMs with a state prediction capability alongside function calling during post-training. This enables LLMs to predict the future states of their actions through an internal environment model. On the Berkeley Function Calling Leaderboard V2, DyMo improves success rates and significantly reduces hallucinations. We further integrate the internal environment model into self-verification sampling (SVS), and show that this substantially…",
+   "published": "2025-06-03",
+   "authors": [
+    "Shangmin Guo",
+    "Omar Darwiche Domingues",
+    "Raphaël Avalos",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Attention-based Pin Site Image Classification in Orthopaedic Patients with External Fixators",
+   "url": "https://arxiv.org/abs/2603.24815",
+   "summary": "Pin sites represent the interface where a metal pin or wire from the external environment passes through the skin into the internal environment of the limb. These pins or wires connect an external fixator to the bone to stabilize the bone segments in a patient with trauma or deformity. Because these pin sites represent an opportunity for external skin flora to enter the internal environment of the limb, infections of the pin site are common. These pin site infections are painful, annoying, and cause increased morbidity to the patients. Improving the identification and management of pin site infections would greatly enhance the patient experience when external fixators are used. For this,…",
+   "published": "2026-03-25",
+   "authors": [
+    "Yubo Wang",
+    "Marie Fridberg",
+    "Anirejuoritse Bafor",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Automatic Image Unfolding and Stitching Framework for Esophageal Lining Video Based on Density-Weighted Feature Matching",
+   "url": "https://arxiv.org/abs/2410.01148",
+   "summary": "Endoscopy is a crucial tool for diagnosing the gastrointestinal tract, but its effectiveness is often limited by a narrow field of view and the dynamic nature of the internal environment, especially in the esophagus, where complex and repetitive patterns make image stitching challenging. This paper introduces a novel automatic image unfolding and stitching framework tailored for esophageal videos captured during endoscopy. The method combines feature matching algorithms, including LoFTR, SIFT, and ORB, to create a feature filtering pool and employs a Density-Weighted Homography Optimization (DWHO) algorithm to enhance stitching accuracy. By merging consecutive frames, the framework…",
+   "published": "2024-10-02",
+   "authors": [
+    "Muyang Li",
+    "Juming Xiong",
+    "Ruining Deng",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Internal environment",
+   "url": "https://en.wikipedia.org/wiki/Internal_environment"
+  },
+  {
+   "title": "World Modelling Improves Language Model Agents",
+   "url": "https://arxiv.org/abs/2506.02918"
+  },
+  {
+   "title": "Attention-based Pin Site Image Classification in Orthopaedic Patients with External Fixators",
+   "url": "https://arxiv.org/abs/2603.24815"
+  },
+  {
+   "title": "Automatic Image Unfolding and Stitching Framework for Esophageal Lining Video Based on Density-Weighted Feature Matching",
+   "url": "https://arxiv.org/abs/2410.01148"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Internal environment\" (revision 1351342324), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Internal_environment",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "confusion-matrix",
+ "title": "Confusion matrix",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T22:06:00+00:00",
+ "tldr": "A confusion matrix, also known as error matrix, is a specific table layout that allows visualization of the performance of a person or an algorithm on a specific task. In audiology these matrices measure how a person can hear specific words or sounds.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In machine learning these matrices show the success of the learning system both in supervised learning and unsupervised learning, where they are usually called matching matrix. Each row of the matrix represents the instances in an actual class while each column represents the instances in a predicted class, or vice versa – both variants are found in the literature. The diagonal of the matrix therefore represents all instances that are correctly predicted. The name stems from the fact that it makes it easy to identify whether the system is confusing two classes (i.e., commonly mislabeling one class as another). The confusion matrix has its origins in human perceptual studies of auditory stimuli. It was adapted for machine learning studies and used by Frank Rosenblatt, among other early researchers, to compare human and machine classifications of visual (and later auditory) stimuli.\n\n### Table of confusion\n\nIn predictive analytics, a table of confusion or Santhosh's table of confusion (sometimes also called a confusion matrix) is a table with two rows and two columns that reports the number of *true positives*, *false negatives*, *false positives*, and *true negatives*. This allows more detailed analysis than simply observing the proportion of correct classifications (accuracy). Accuracy will yield misleading results if the data set is unbalanced; that is, when the numbers of observations in different classes vary greatly.\n\nFor example, if there were 95 cancer samples and only 5 non-cancer samples in the data, a particular classifier might classify all the observations as having cancer.\n\n### Confusion matrices with more than two categories\n\nConfusion matrix is not limited to binary classification and can be used in multi-class classifiers as well. The confusion matrices discussed above have only two conditions: positive and negative. For example, the table below summarizes communication of a whistled language between two speakers, with zero values omitted for clarity.\n\n### Confusion matrices in multi-label and soft-label classification\n\nConfusion matrices are not limited to single-label classification (where only one class is present) or hard-label settings (where classes are either fully present, 1, or absent, 0). They can also be extended to Multi-label classification (where multiple classes can be predicted at once) and soft-label classification (where classes can be partially present).\n\nOne such extension is the Transport-based Confusion Matrix (TCM), which builds on the theory of optimal transport and the principle of maximum entropy. TCM applies to single-label, multi-label, and soft-label settings. It retains the familiar structure of the standard confusion matrix: a square matrix sized by the number of classes, with diagonal entries indicating correct predictions and off-diagonal entries indicating confusion.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Given a sample of 12 individuals, 8 that are known to have cancer and 4 that are cancer-free, where individuals with cancer belong to class 1 (positive) and non-cancer individuals belong to class 0 (negative), we can display that data as follows:\n\nAssume that we have a classifier that distinguishes between individuals with and without cancer in some way, we can take the 12 individuals and run them through the classifier. The classifier then makes 9 accurate predictions and misses 3: 2 individuals with cancer wrongly predicted as being cancer-free (sample 1 and 2), and 1 person without cancer that is wrongly predicted to have cancer (sample 9).",
+ "connections": [
+  "Expectation–maximization algorithm",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Confusion matrix?",
+   "back": "A confusion matrix, also known as error matrix, is a specific table layout that allows visualization of the performance of a person or an algorithm on a specific task. In audiology these matrices measure how a person can hear specific words or sounds."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Confusion Matrix Stability Bounds for Multiclass Classification",
+   "url": "https://arxiv.org/abs/1202.6221",
+   "summary": "In this paper, we provide new theoretical results on the generalization properties of learning algorithms for multiclass classification problems. The originality of our work is that we propose to use the confusion matrix of a classifier as a measure of its quality; our contribution is in the line of work which attempts to set up and study the statistical properties of new evaluation measures such as, e.g. ROC curves. In the confusion-based learning framework we propose, we claim that a targetted objective is to minimize the size of the confusion matrix C, measured through its operator norm ||C||. We derive generalization bounds on the (size of the) confusion matrix in an extended framework…",
+   "published": "2012-02-28",
+   "authors": [
+    "Pierre Machart",
+    "Liva Ralaivola"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hierarchical confusion matrix for classification performance evaluation",
+   "url": "https://arxiv.org/abs/2306.09461",
+   "summary": "In this work we propose a novel concept of a hierarchical confusion matrix, opening the door for popular confusion matrix based (flat) evaluation measures from binary classification problems, while considering the peculiarities of hierarchical classification problems. We develop the concept to a generalized form and prove its applicability to all types of hierarchical classification problems including directed acyclic graphs, multi path labelling, and non mandatory leaf node prediction. Finally, we use measures based on the novel confusion matrix to evaluate models within a benchmark for three real world hierarchical classification applications and compare the results to established…",
+   "published": "2023-06-15",
+   "authors": [
+    "Kevin Riehl",
+    "Michael Neunteufel",
+    "Martin Hemberg"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Soft Confusion Matrix Classifier for Stream Classification",
+   "url": "https://arxiv.org/abs/2109.07857",
+   "summary": "In this paper, the issue of tailoring the soft confusion matrix (SCM) based classifier to deal with stream learning task is addressed. The main goal of the work is to develop a wrapping-classifier that allows incremental learning to classifiers that are unable to learn incrementally. The goal is achieved by making two improvements in the previously developed SCM classifier. The first one is aimed at reducing the computational cost of the SCM classifier. To do so, the definition of the fuzzy neighborhood of an object is changed. The second one is aimed at effective dealing with the concept drift. This is done by employing the ADWIN-driven concept drift detector that is not only used to…",
+   "published": "2021-09-16",
+   "authors": [
+    "Pawel Trajdos",
+    "Marek Kurzynski"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Confusion matrix",
+   "url": "https://en.wikipedia.org/wiki/Confusion_matrix"
+  },
+  {
+   "title": "Confusion Matrix Stability Bounds for Multiclass Classification",
+   "url": "https://arxiv.org/abs/1202.6221"
+  },
+  {
+   "title": "Hierarchical confusion matrix for classification performance evaluation",
+   "url": "https://arxiv.org/abs/2306.09461"
+  },
+  {
+   "title": "Soft Confusion Matrix Classifier for Stream Classification",
+   "url": "https://arxiv.org/abs/2109.07857"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Confusion matrix\" (revision 1388816397), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Confusion_matrix",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

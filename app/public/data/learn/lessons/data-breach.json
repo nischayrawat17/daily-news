@@ -1,0 +1,92 @@
+{
+ "id": "data-breach",
+ "title": "Data breach",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-28T22:06:14+00:00",
+ "tldr": "A data breach, also known as a data leak, is \"the unauthorized exposure, disclosure, or loss of personal information\". Attackers have a variety of motives, from financial gain to political activism, political repression, and espionage.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "There are several technical root causes of data breaches, including accidental or intentional disclosure of information by insiders, loss or theft of unencrypted devices, hacking into a system by exploiting software vulnerabilities, and social engineering attacks such as phishing where insiders are tricked into disclosing information. Although prevention efforts can reduce the risk of a data breach, they cannot eliminate it. A large number of data breaches are never detected. If a breach becomes known to the company holding the data, post-breach efforts commonly include containing the breach, investigating its scope and cause, and notifications to people whose records were compromised, as required by law in many jurisdictions. Law enforcement agencies may investigate breaches, although the hackers responsible are rarely caught. Criminals often sell data obtained in breaches on the dark web.\n\n### Definition\n\nLike almost all terms in cyber security, the definition of \"data breach\" is context-dependent.\n\n- According to the National Institute of Standards and Technology (NIST), a data breach is \"An occurrence that actually or potentially jeopardizes the confidentiality, integrity, or availability of an information system or that constitutes a violation or imminent threat of violating security policies, security procedures, or acceptable use policies.\".\n- The UK National Cyber Security Centre (NCSC) defines a data breach as occurring \"when information held by an organisation is stolen or accessed without authorisation\".\n- Others define a data breach as a violation of \"organizational, regulatory, legislative or contractual\" law or policy that causes \"the unauthorized exposure, disclosure, or loss of personal information\".\n\n### Prevalence\n\nBefore the widespread adoption of data breach notification laws around 2005, the prevalence of data breaches is difficult to determine. Even afterwards, annual statistics may be unreliable because breaches are sometimes reported years after they occur, or not at all. Nevertheless, the statistics show a continued increase in the number and severity of data breaches that continues as of 2022. The Identity Theft Resource Center tracked a record 3,322 data compromises in 2025, compared with 3,152 in 2024. In 2016, researcher Sasha Romanosky estimated that data breaches (excluding phishing) outnumbered other security breaches by a factor of four.\n\n### Threat actors\n\nAccording to a 2020 estimate, 55 percent of data breaches were caused by organized crime, 10 percent by system administrators, 10 percent by end users such as customers or employees, and 10 percent by states or state-affiliated actors. Opportunistic criminals may cause data breaches—often using malware or social engineering attacks, but they will typically move on if the security is above average. More organized criminals have more resources and are more focused in their targeting of particular data. Both groups sell the information they obtain for financial gain. Another source of data breaches are politically motivated hackers, for example Anonymous, that target particular objectives.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Data security",
+  "Anomaly detection",
+  "Cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Data breach?",
+   "back": "A data breach, also known as a data leak, is \"the unauthorized exposure, disclosure, or loss of personal information\". Attackers have a variety of motives, from financial gain to political activism, political repression, and espionage."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Bayesian Nowcasting Data Breach IBNR Incidents",
+   "url": "https://arxiv.org/abs/2407.18377",
+   "summary": "The reporting delay in data breach incidents poses a formidable challenge for Incurred But Not Reported (IBNR) studies, complicating reserve estimation for actuarial professionals. This work presents a novel Bayesian nowcasting model designed to accurately model and predict the number of IBNR data breach incidents. Leveraging a Bayesian modeling framework, the model integrates time and heterogeneous effects to enhance predictive accuracy. Synthetic and empirical studies demonstrate the superior performance of the proposed model, highlighting its efficacy in addressing the complexities of IBNR estimation. Furthermore, we examine reserve estimation for IBNR incidents using the proposed model,…",
+   "published": "2024-07-25",
+   "authors": [
+    "Maochao Xu",
+    "Hong Sun",
+    "Peng Zhao"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Data breaches in the catastrophe framework & beyond",
+   "url": "https://arxiv.org/abs/1901.00699",
+   "summary": "Development of sustainable insurance for cyber risks, with associated benefits, inter alia requires reduction of ambiguity of the risk. Considering cyber risk, and data breaches in particular, as a man-made catastrophe clarifies the actuarial need for multiple levels of analysis - going beyond claims-driven loss statistics alone to include exposure, hazard, breach size, and so on - and necessitating specific advances in scope, quality, and standards of both data and models. The prominent human element, as well as dynamic, networked, and multi-type nature, of cyber risk makes it perhaps uniquely challenging. Complementary top-down statistical, and bottom-up analytical approaches are…",
+   "published": "2019-01-03",
+   "authors": [
+    "Spencer Wheatley",
+    "Annette Hofmann",
+    "Didier Sornette"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Cryptographic Implications of the LinkedIn Data Breach",
+   "url": "https://arxiv.org/abs/1703.06586",
+   "summary": "Data security and personal privacy are difficult to maintain in the Internet age. In 2012, professional networking site LinkedIn suffered a breach, compromising the login of over 100 million accounts. The passwords were cracked and sold online, exposing the authentication credentials millions of users. This manuscript dissects the cryptographic failures implicated in the breach, and explores more secure methods of storing passwords.",
+   "published": "2017-03-20",
+   "authors": [
+    "Aditya Gune"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Data breach",
+   "url": "https://en.wikipedia.org/wiki/Data_breach"
+  },
+  {
+   "title": "Bayesian Nowcasting Data Breach IBNR Incidents",
+   "url": "https://arxiv.org/abs/2407.18377"
+  },
+  {
+   "title": "Data breaches in the catastrophe framework & beyond",
+   "url": "https://arxiv.org/abs/1901.00699"
+  },
+  {
+   "title": "The Cryptographic Implications of the LinkedIn Data Breach",
+   "url": "https://arxiv.org/abs/1703.06586"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Data breach\" (revision 1392012323), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Data_breach",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

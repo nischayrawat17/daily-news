@@ -1,0 +1,105 @@
+{
+ "id": "cross-validation-statistics",
+ "title": "Cross-validation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T22:07:07+00:00",
+ "tldr": "Cross-validation, sometimes called rotation estimation or out-of-sample testing, is any of various similar model validation techniques for assessing how the results of a statistical analysis will generalize to an independent data set. Cross-validation includes resampling and sample splitting methods that use different portions of the data to test and train a model on different iterations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is often used in settings where the goal is prediction, and one wants to estimate how accurately a predictive model will perform in practice. It can also be used to assess the quality of a fitted model and the stability of its parameters. In a prediction problem, a model is usually given a dataset of *known data* on which training is run (*training dataset*), and a dataset of *unknown data* (or *first seen* data) against which the model is tested (called the validation dataset or *testing set*).\n\n### Motivation\n\nAssume a model with one or more unknown parameters, and a data set to which the model can be fit (the training data set). The fitting process optimizes the model parameters to make the model fit the training data as well as possible. If an independent sample of validation data is taken from the same population as the training data, it will generally turn out that the model does not fit the validation data as well as it fits the training data. The size of this difference is likely to be large especially when the size of the training data set is small, or when the number of parameters in the model is large. Cross-validation is a way to estimate the size of this effect.\n\nExample: linear regression. In linear regression, there exist real *response values* <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math>-dimensional vector *covariates* <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mrow><mi>𝐱</mi></mrow><mrow><mn>1</mn></mrow></msub><mo>,</mo><mi>...</mi><mo>,</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>.\n\n### Types\n\nTwo types of cross-validation can be distinguished: exhaustive and non-exhaustive cross-validation.\n\nExhaustive cross-validation. Exhaustive cross-validation methods are cross-validation methods which learn and test on all possible ways to divide the original sample into a training and a validation set.\n\nLeave-p-out cross-validation. Leave-<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math>-out cross-validation (LpO CV) involves using <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> observations as the validation set and the remaining observations as the training set. This is repeated on all ways to cut the original sample on a validation set of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi></mstyle></mrow></math> observations and a training set.\n\nLpO cross-validation require training and validating the model <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>C</mi><mrow><mi>p</mi></mrow><mrow><mi>n</mi></mrow></msubsup></mstyle></mrow></math> times, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> is the number of observations in the original sample, and where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msubsup><mi>C</mi><mrow><mi>p</mi></mrow><mrow><mi>n</mi></mrow></msubsup></mstyle></mrow></math> is the binomial coefficient.\n\n### Nested cross-validation\n\nWhen cross-validation is used simultaneously for selection of the best set of hyperparameters and for error estimation (and assessment of generalization capacity), a nested cross-validation is required. Many variants exist. At least two variants can be distinguished:\n\nkl-fold cross-validation. This is a truly nested variant which contains an outer loop of *k* sets and an inner loop of *l* sets. The total data set is split into *k* sets. One by one, a set is selected as the (outer) test set and the *k* - 1 other sets are combined into the corresponding outer training set. This is repeated for each of the *k* sets. Each outer training set is further sub-divided into *l* sets. One by one, a set is selected as inner test (validation) set and the *l* - 1 other sets are combined into the corresponding inner training set.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Cross-validation can be used to compare the performances of different predictive modeling procedures. For example, suppose we are interested in optical character recognition, and we are considering using either a Support Vector Machine (SVM) or *k*-nearest neighbors (KNN) to predict the true character from an image of a handwritten character. Using cross-validation, we can obtain empirical estimates comparing these two methods in terms of their respective fractions of misclassified characters. In contrast, the in-sample estimate will not represent the quantity of interest (i.e. the generalization error).\n\nCross-validation can also be used in *variable selection*. Suppose we are using the expression levels of 20 proteins to predict whether a cancer patient will respond to a drug.",
+ "connections": [
+  "Stability (learning theory)",
+  "Linear regression",
+  "Logistic regression",
+  "Validation set",
+  "Feature selection"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Cross-validation?",
+   "back": "Cross-validation, sometimes called rotation estimation or out-of-sample testing, is any of various similar model validation techniques for assessing how the results of a statistical analysis will generalize to an independent data set. Cross-validation includes resampling and sample splitting methods that use different portions of the data to test and train a model on different iterations."
+  }
+ ],
+ "figure": {
+  "file": "Confusion_matrix.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Confusion_matrix.png/960px-Confusion_matrix.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Confusion_matrix.png",
+  "description": "This figure compares the mean accuracy and percent of false negative (overestimation) for five machine learning (multi-class) classification models. The figure is recreated based on the data of the following reference: Piryonesi, S. M. and El-Diraby (2020). Data analytics in asset management:…",
+  "author": "Pirehelokan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "The Theory Behind Overfitting, Cross Validation, Regularization, Bagging, and Boosting: Tutorial",
+   "url": "https://arxiv.org/abs/1905.12787",
+   "summary": "In this tutorial paper, we first define mean squared error, variance, covariance, and bias of both random variables and classification/predictor models. Then, we formulate the true and generalization errors of the model for both training and validation/test instances where we make use of the Stein's Unbiased Risk Estimator (SURE). We define overfitting, underfitting, and generalization using the obtained true and generalization errors. We introduce cross validation and two well-known examples which are $K$-fold and leave-one-out cross validations. We briefly introduce generalized cross validation and then move on to regularization where we use the SURE again. We work on both $\\ell_2$ and…",
+   "published": "2019-05-28",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Mark Crowley"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A survey of cross-validation procedures for model selection",
+   "url": "https://arxiv.org/abs/0907.4728",
+   "summary": "Used to estimate the risk of an estimator or to perform model selection, cross-validation is a widespread strategy because of its simplicity and its apparent universality. Many results exist on the model selection performances of cross-validation procedures. This survey intends to relate these results to the most recent advances of model selection theory, with a particular emphasis on distinguishing empirical statements from rigorous theoretical results. As a conclusion, guidelines are provided for choosing the best cross-validation procedure according to the particular features of the problem in hand.",
+   "published": "2009-07-27",
+   "authors": [
+    "Sylvain Arlot",
+    "Alain Celisse"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Targeted Cross-Validation",
+   "url": "https://arxiv.org/abs/2109.06949",
+   "summary": "In many applications, we have access to the complete dataset but are only interested in the prediction of a particular region of predictor variables. A standard approach is to find the globally best modeling method from a set of candidate methods. However, it is perhaps rare in reality that one candidate method is uniformly better than the others. A natural approach for this scenario is to apply a weighted $L_2$ loss in performance assessment to reflect the region-specific interest. We propose a targeted cross-validation (TCV) to select models or procedures based on a general weighted $L_2$ loss. We show that the TCV is consistent in selecting the best performing candidate under the…",
+   "published": "2021-09-14",
+   "authors": [
+    "Jiawei Zhang",
+    "Jie Ding",
+    "Yuhong Yang"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Cross-validation",
+   "url": "https://en.wikipedia.org/wiki/Cross-validation"
+  },
+  {
+   "title": "Wikimedia Commons: Confusion_matrix.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Confusion_matrix.png"
+  },
+  {
+   "title": "The Theory Behind Overfitting, Cross Validation, Regularization, Bagging, and Boosting: Tutorial",
+   "url": "https://arxiv.org/abs/1905.12787"
+  },
+  {
+   "title": "A survey of cross-validation procedures for model selection",
+   "url": "https://arxiv.org/abs/0907.4728"
+  },
+  {
+   "title": "Targeted Cross-Validation",
+   "url": "https://arxiv.org/abs/2109.06949"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Cross-validation\" (revision 1393188643), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Cross-validation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

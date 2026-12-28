@@ -1,0 +1,95 @@
+{
+ "id": "microgrid",
+ "title": "Microgrid",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-28T22:06:17+00:00",
+ "tldr": "A microgrid is a local electrical grid with defined electrical boundaries, acting as a single and controllable entity. It is able to operate in grid-connected and off-grid modes.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Microgrids may be linked as a cluster or operated as stand-alone or isolated microgrid which only operates off-the-grid not be connected to a wider electric power system. Very small microgrids are sometimes called nanogrids when they serve a single building or load. A grid-connected microgrid normally operates connected to and synchronous with the traditional wide area synchronous grid (macrogrid), but is able to disconnect from the interconnected grid and to function autonomously in \"island mode\" as technical or economic conditions dictate. In this way, they improve the security of supply within the microgrid cell, and can supply emergency power, changing between island and connected modes. This kind of grid is called an islandable microgrid. One version of a microgrid implements control of small-scale distributed generation (DG) at a single house/small building level: the nanogrid.\n\n### Definitions\n\nThe United States Department of Energy Microgrid Exchange Group defines a microgrid as \"a group of interconnected loads and distributed energy resources within clearly defined electrical boundaries that acts as a single controllable entity with respect to the grid. A microgrid can connect and disconnect from the grid to enable it to operate in both grid-connected or island-mode.\"\n\nThe Berkeley Lab defines: \"A microgrid consists of energy generation and energy storage that can power a building, campus, or community when not connected to the electric grid, e.g. in the event of a disaster.\" A microgrid that can be disconnected from the utility grid (at the 'point of common coupling' or PCC) is called an 'islandable microgrid'.\n\n### Topologies\n\nArchitectures are needed to manage the flow of energy from different types of sources into the electrical grid. Thus, the microgrid can be classified into three topologies:\n\nAC microgrid. Power sources with AC output are interfaced to AC bus through AC/AC converter which will transform the AC variable frequency and voltage to AC waveform with another frequency at another voltage. Whilst power sources with DC output use DC/AC converters for the connection to the AC bus.\n\nDC microgrid. In DC microgrid topology, power sources with DC output are connected to DC bus directly or by DC/DC converters. On the other hand, power sources with AC output are connected to the DC bus through AC/DC converter.\n\nHybrid microgrid. The hybrid microgrid has topology for both power source AC and DC output.\n\n### Basic components\n\nLocal generation. A microgrid presents various types of generation sources that feed electricity, heating, and cooling to the user. These sources are include gaseous fuels such as natural gas, biogas or hydrogen typically as [gas engines] in combined heat and power (CHP) or combined cooling heat and power (CCHP) configuration and/or intermittent renewable generation sources such as wind turbines or solar PV units.\n\nConsumption. In a microgrid, consumption simply refers to elements that consume electricity, heat, and cooling, which range from single devices to the lighting and heating systems of buildings, commercial centers, etc. In the case of controllable loads, electricity consumption can be modified according to the demands of the network.\n\nEnergy storage.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Tibetan Plateau, Qinghai, China. In 2026, Sieyuan Electric commissioned a microgrid in Qinghai province, China, to supply electricity to a remote area of the Tibetan Plateau lacking conventional grid access. The system combines a 1.6 MW solar photovoltaic array, a 6 MW / 12 MWh grid-forming battery energy storage system with black-start capability, a 300 kW diesel backup generator, and a 10 kV distribution network.\n\nCalistoga Resiliency Center. A zero-emission microgrid serving roughly 5,000 people in Calistoga, Napa County, California. The distribution-level microgrid infrastructure is owned by utility, Pacific Gas &amp; Electric Company, and is powered by the Calistoga Resiliency Center facility.",
+ "connections": [
+  "Data center",
+  "Deep reinforcement learning",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Microgrid?",
+   "back": "A microgrid is a local electrical grid with defined electrical boundaries, acting as a single and controllable entity. It is able to operate in grid-connected and off-grid modes."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Fusion of Model-free Reinforcement Learning with Microgrid Control: Review and Vision",
+   "url": "https://arxiv.org/abs/2206.11398",
+   "summary": "Challenges and opportunities coexist in microgrids as a result of emerging large-scale distributed energy resources (DERs) and advanced control techniques. In this paper, a comprehensive review of microgrid control is presented with its fusion of model-free reinforcement learning (MFRL). A high-level research map of microgrid control is developed from six distinct perspectives, followed by bottom-level modularized control blocks illustrating the configurations of grid-following (GFL) and grid-forming (GFM) inverters. Then, mainstream MFRL algorithms are introduced with an explanation of how MFRL can be integrated into the existing control framework. Next, the application guideline of MFRL…",
+   "published": "2022-06-22",
+   "authors": [
+    "Buxin She",
+    "Fangxing Li",
+    "Hantao Cui",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review of the State-of-the-Art on Adaptive Protection for Microgrids based on Communications",
+   "url": "https://arxiv.org/abs/2007.13479",
+   "summary": "The dominance of distributed energy resources in microgrids and the associated weather dependency require flexible protection. They include devices capable of adapting their protective settings as a reaction to (potential) changes in system state. Communication technologies have a key role in this system since the reactions of the adaptive devices shall be coordinated. This coordination imposes strict requirements: communications must be available and ultra-reliable with bounded latency in the order of milliseconds. This paper reviews the state-of-the-art in the field and provides a thorough analysis of the main related communication technologies and optimization techniques. We also present…",
+   "published": "2020-07-01",
+   "authors": [
+    "Daniel Gutierrez-Rojas",
+    "Pedro H. J. Nardelli",
+    "Goncalo Mendes",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A survey on modeling of microgrids - from fundamental physics to phasors and voltage sources",
+   "url": "https://arxiv.org/abs/1505.00136",
+   "summary": "Microgrids have been identified as key components of modern electrical systems to facilitate the integration of renewable distributed generation units. Their analysis and controller design requires the development of advanced (typically model-based) techniques naturally posing an interesting challenge to the control community. Although there are widely accepted reduced order models to describe the dynamic behavior of microgrids, they are typically presented without details about the reduction procedure---hampering the understanding of the physical phenomena behind them. Preceded by an introduction to basic notions and definitions in power systems, the present survey reviews key…",
+   "published": "2015-05-01",
+   "authors": [
+    "Johannes Schiffer",
+    "Daniele Zonetti",
+    "Romeo Ortega",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Microgrid",
+   "url": "https://en.wikipedia.org/wiki/Microgrid"
+  },
+  {
+   "title": "Fusion of Model-free Reinforcement Learning with Microgrid Control: Review and Vision",
+   "url": "https://arxiv.org/abs/2206.11398"
+  },
+  {
+   "title": "Review of the State-of-the-Art on Adaptive Protection for Microgrids based on Communications",
+   "url": "https://arxiv.org/abs/2007.13479"
+  },
+  {
+   "title": "A survey on modeling of microgrids - from fundamental physics to phasors and voltage sources",
+   "url": "https://arxiv.org/abs/1505.00136"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Microgrid\" (revision 1389726434), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Microgrid",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
