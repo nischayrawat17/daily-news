@@ -1,0 +1,93 @@
+{
+ "id": "discovery-system-artificial-intelligence",
+ "title": "Discovery system (artificial intelligence)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T23:27:04+00:00",
+ "tldr": "A discovery system is an artificial intelligence system that attempts to discover new scientific concepts or laws. The aim of discovery systems is to automate scientific data analysis and the scientific discovery process.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Ideally, an artificial intelligence system should be able to search systematically through the space of all possible hypotheses and yield the hypothesis - or set of equally likely hypotheses - that best describes the complex patterns in data. During the era known as the second AI summer (approximately 1978–1987), various systems akin to the era's dominant expert systems were developed to tackle the problem of extracting scientific hypotheses from data, with or without interacting with a human scientist. These systems included Autoclass, Automated Mathematician, Eurisko, which aimed at general-purpose hypothesis discovery, and more specific systems such as Dalton, which uncovers molecular properties from data. The dream of building systems that discover scientific hypotheses was pushed to the background with the second AI winter and the subsequent resurgence of subsymbolic methods such as neural networks.\n\n### Discovery systems from the 1970s and 1980s\n\n- Autoclass was a Bayesian Classification System written in 1986\n- Automated Mathematician was one of the earliest successful discovery systems. It was written in 1977 and worked by generating a modifying small Lisp programs\n- Eurisko was a Sequel to Automated Mathematician written in 1984\n- Dalton is a still maintained program capable of calculating various molecular properties initially launched in 1983 and available in open source since 2017\n- Glauber is a scientific discovery method written in the context of computational philosophy of science launched in 1983\n\n### Modern discovery systems (2009–present)\n\nAfter a couple of decades with little interest in discovery systems, the interest in using AI to uncover natural laws and scientific explanations was renewed by the work of Michael Schmidt, then a PhD student in Computational Biology at Cornell University. Schmidt and his advisor, Hod Lipson, invented Eureqa, which they described as a symbolic regression approach to \"distilling free-form natural laws from experimental data\". This work effectively demonstrated that symbolic regression was a promising way forward for AI-driven scientific discovery.\n\nSince 2009, symbolic regression has matured further, and today, various commercial and open source systems are actively used in scientific research. Notable examples include Eureqa, now a part of DataRobot AI Cloud Platform, AI Feynman, and QLattice.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Automated Mathematician",
+  "AI winter",
+  "Symbolic regression"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Discovery system?",
+   "back": "A discovery system is an artificial intelligence system that attempts to discover new scientific concepts or laws. The aim of discovery systems is to automate scientific data analysis and the scientific discovery process."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Didact: A Cross-Domain Capability Discovery System for Defence",
+   "url": "https://arxiv.org/abs/2606.06942",
+   "summary": "Policymakers in defence and defence-aligned sectors must monitor rapidly evolving research alongside sector priorities relevant to operational and strategic needs. In practice, these sources are fragmented across heterogeneous formats, disjoint repositories, and siloed update streams, making capability discovery slow and difficult to audit. We present Didact, a prototype that integrates publicly available defence reports and policy documents from Australia with a purpose-built knowledge graph derived from Australian research publications. Didact provides natural language conversations for policy-oriented workflows, and leverages a composite retrieval-augmented generation (RAG) pipeline. A…",
+   "published": "2026-06-05",
+   "authors": [
+    "Aarya Bodhankar",
+    "Aditya Joshi",
+    "Bao Gia Doan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "RESEARCHHUB: A Personalized Literature Discovery System for Biomedical Preprints",
+   "url": "https://arxiv.org/abs/2610.28636",
+   "summary": "We present ResearchHub, an interactive system for personalized literature discovery over biomedical preprints. Given a researcher profile or a free-form query, ResearchHub retrieves relevant papers from a domain-specific MedRxiv corpus and helps users move beyond near-duplicate recommendations through controllable novelty, diversity, and curriculum ordering. At the core of the system is prism, a bi-encoder retriever adapted to biomedical preprints using GPT-4o-generated natural language queries and a hybrid Multiple Negatives Ranking plus MarginMSE objective with cross-encoder soft labels. On 44,937 MedRxiv papers from 2023--2025, prism outperforms strong off-the-shelf dense retrievers,…",
+   "published": "2026-08-05",
+   "authors": [
+    "Viswonathan Manoranjan",
+    "Taeyoon Kim",
+    "Nicholas Do",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Knowledge Discovery System For Fiber Reinforced Polymer Matrix Composite Laminate",
+   "url": "https://arxiv.org/abs/1301.0173",
+   "summary": "In this paper Knowledge Discovery System (KDS) is proposed and implemented for the extraction of knowledge-mean stiffness of a polymer composite material in which when fibers are placed at different orientations. Cosine amplitude method is implemented for retrieving compatible polymer matrix and reinforcement fiber which is coming under predicted fiber class, from the polymer and reinforcement database respectively, based on the design requirements. Fuzzy classification rules to classify fibers into short, medium and long fiber classes are derived based on the fiber length and the computed or derive critical length of fiber. Longitudinal and Transverse module of Polymer Matrix Composite…",
+   "published": "2013-01-02",
+   "authors": [
+    " Doreswamy"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Discovery system (artificial intelligence)",
+   "url": "https://en.wikipedia.org/wiki/Discovery_system_(artificial_intelligence)"
+  },
+  {
+   "title": "Didact: A Cross-Domain Capability Discovery System for Defence",
+   "url": "https://arxiv.org/abs/2606.06942"
+  },
+  {
+   "title": "RESEARCHHUB: A Personalized Literature Discovery System for Biomedical Preprints",
+   "url": "https://arxiv.org/abs/2610.28636"
+  },
+  {
+   "title": "Knowledge Discovery System For Fiber Reinforced Polymer Matrix Composite Laminate",
+   "url": "https://arxiv.org/abs/1301.0173"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Discovery system (artificial intelligence)\" (revision 1385822366), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Discovery_system_(artificial_intelligence)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

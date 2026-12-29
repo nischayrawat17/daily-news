@@ -1,0 +1,55 @@
+{
+ "id": "nullator",
+ "title": "Nullator",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T23:26:28+00:00",
+ "tldr": "In electronics, a nullator is a theoretical linear, time-invariant one-port defined as having zero current and voltage across its terminals. Nullators are strange in the sense that they simultaneously have properties of both a short (zero voltage) and an open circuit (zero current).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "They are neither current nor voltage sources, yet both at the same time. Inserting a nullator in a circuit schematic imposes a mathematical constraint on how that circuit must behave, forcing the circuit itself to adopt whatever arrangements needed to meet the condition. For example, the inputs of an ideal operational amplifier (with negative feedback) behave like a nullator, as they draw no current and have no voltage across them, and these conditions are used to analyze the circuitry surrounding the operational amplifier. A nullator is normally paired with a norator to form a nullor. Two trivial cases are worth noting: A nullator in parallel with a norator is equivalent to a short (zero voltage any current) and a nullator in series with a norator is an open circuit (zero current, any voltage).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Norator",
+  "Nullor"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Nullator?",
+   "back": "In electronics, a nullator is a theoretical linear, time-invariant one-port defined as having zero current and voltage across its terminals. Nullators are strange in the sense that they simultaneously have properties of both a short (zero voltage) and an open circuit (zero current)."
+  }
+ ],
+ "figure": {
+  "file": "Nullatore.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Nullatore.svg/960px-Nullatore.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nullatore.svg",
+  "description": "Nullator electrical component",
+  "author": "EffeX2",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Nullator",
+   "url": "https://en.wikipedia.org/wiki/Nullator"
+  },
+  {
+   "title": "Wikimedia Commons: Nullatore.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nullatore.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Nullator\" (revision 1278331350), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Nullator",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

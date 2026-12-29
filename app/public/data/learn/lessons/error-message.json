@@ -1,0 +1,102 @@
+{
+ "id": "error-message",
+ "title": "Error message",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-29T23:26:01+00:00",
+ "tldr": "In computing, an error message is a relatively short text message that describes a problematic situation. An error message generally indicates that an operation failed and may imply if not direct the user to a corrective action.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "An error message is a classification of information reported by software. Other information can be classified as a warning to describe a potential problem or as purely informational (not about a problem). Additionally, not all error information is classified as an error message. For example, a core dump or a stack trace may be reported about an error condition, but although they are a form of error information, they are not considered error messages. A more abstract representation of an error is sometimes used instead of a message such as an indicator light or a numeric display which may require the user to consult documentation to interpret the error. An error message can be reported in a variety of ways. For example, in a graphical user interface (GUI), an error message may be displayed in a dialog box. In a command-line interface (CLI), an error message may be printed to a standard stream. A program may write an error message to a log file.\n\n### Presentation\n\nModal dialog box (a.k.a. pop-up message)\nAppears in a window on the screen, blocking further interaction until it is dismissed.\n\nNotification icon\nAn icon appears to notify the user about a condition without interrupting their work (not modal). On Windows, a notification icon appears in the taskbar. On Mac OS X, a notification icon may appear in the menu bar, or may take the form of an application's icon \"bouncing\" in the Dock. The GNOME user interface for Unix-based systems can display notification icons in a panel.\n\nStatus bar\nRelatively short error messages may be displayed in a status bar which is generally at the bottom of an application's window.\n\n### Content\n\nThe three main factors that influence the design of error messages are technical limitations, the amount of information to be presented, and what kind of user input is required.\n\nSome systems have technical limitations that may constrain the amount of information an error message can contain. For example, a printer with a sixteen-character alphanumeric display can only show a very limited amount of information at once, so it may need to display very terse error messages. Even with computer monitors, the programmer must consider the smallest monitor that a user might reasonably use (both in terms of display size and resolution), and ensure that any error messages will fit on that screen.\n\nThe nature of the error determines the amount of information required to effectively convey the error message.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Common errors. The following error conditions are often reported via an error message. When such a condition occurs, the section header text might be reported as an error message and in fact is in some contexts, but different text is used for the condition in other contexts.\n\nAccess denied\nThe user does not have privilege to complete an operation.\n\nDevice not ready\nMost often occurs when there is no floppy disk (or a bad disk) in the disk drive and the system tries to a access that disk.\n\nDisk Boot Failure\nCommonly occurs when the computer's disk storage is having problems. If the computer can boot from a network, it may instead display the message \"Media test failure, check cable\".\n\nFile not found\nA specified file is not found as specified. A similar error occurs on the web as HTTP status code 404 to indicate that a resource is not found.",
+ "connections": [
+  "User (computing)",
+  "Android (robot)",
+  "Computer program"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Error message?",
+   "back": "In computing, an error message is a relatively short text message that describes a problematic situation. An error message generally indicates that an operation failed and may imply if not direct the user to a corrective action."
+  }
+ ],
+ "figure": {
+  "file": "System_Message_\"Visualeditor-dialog-error\"_pop-up.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/51/System_Message_%22Visualeditor-dialog-error%22_pop-up.png",
+  "page": "https://commons.wikimedia.org/wiki/File:System_Message_%22Visualeditor-dialog-error%22_pop-up.png",
+  "description": "System Message \"Visualeditor-dialog-error\" pop-up",
+  "author": "Revansx",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "FSM Error Messages",
+   "url": "https://arxiv.org/abs/1906.11421",
+   "summary": "Computer Science students, in general, find Automata Theory difficult and mostly unrelated to their area of study. To mitigate these perceptions, FSM, a library to program state machines and grammars, was developed to bring programming to the Automata Theory classroom. The results of the library's maiden voyage at Seton Hall University had a positive impact on students, but the students found the library difficult to use due to the error messages generated. These messages were generated by the host language meaning that students needed to be familiar with the library's implementation to make sense of them. This article presents the design of and results obtained from using an…",
+   "published": "2019-06-27",
+   "authors": [
+    "Marco T. Morazán",
+    "Josephine A. Des Rosiers"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Frequency Distribution of Error Messages",
+   "url": "https://arxiv.org/abs/1509.07238",
+   "summary": "Which programming error messages are the most common? We investigate this question, motivated by writing error explanations for novices. We consider large data sets in Python and Java that include both syntax and run-time errors. In both data sets, after grouping essentially identical messages, the error message frequencies empirically resemble Zipf-Mandelbrot distributions. We use a maximum-likelihood approach to fit the distribution parameters. This gives one possible way to contrast languages or compilers quantitatively.",
+   "published": "2015-09-24",
+   "authors": [
+    "David Pritchard"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Improving Type Error Messages in OCaml",
+   "url": "https://arxiv.org/abs/1512.01897",
+   "summary": "Cryptic type error messages are a major obstacle to learning OCaml or other ML-based languages. In many cases, error messages cannot be interpreted without a sufficiently-precise model of the type inference algorithm. The problem of improving type error messages in ML has received quite a bit of attention over the past two decades, and many different strategies have been considered. The challenge is not only to produce error messages that are both sufficiently concise and systematically useful to the programmer, but also to handle a full-blown programming language and to cope with large-sized programs efficiently. In this work, we present a modification to the traditional ML type inference…",
+   "published": "2015-12-07",
+   "authors": [
+    "Arthur Charguéraud"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Error message",
+   "url": "https://en.wikipedia.org/wiki/Error_message"
+  },
+  {
+   "title": "Wikimedia Commons: System_Message_\"Visualeditor-dialog-error\"_pop-up.png",
+   "url": "https://commons.wikimedia.org/wiki/File:System_Message_%22Visualeditor-dialog-error%22_pop-up.png"
+  },
+  {
+   "title": "FSM Error Messages",
+   "url": "https://arxiv.org/abs/1906.11421"
+  },
+  {
+   "title": "Frequency Distribution of Error Messages",
+   "url": "https://arxiv.org/abs/1509.07238"
+  },
+  {
+   "title": "Improving Type Error Messages in OCaml",
+   "url": "https://arxiv.org/abs/1512.01897"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Error message\" (revision 1391576129), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Error_message",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

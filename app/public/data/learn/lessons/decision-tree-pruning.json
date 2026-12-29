@@ -1,0 +1,105 @@
+{
+ "id": "decision-tree-pruning",
+ "title": "Decision tree pruning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T23:26:19+00:00",
+ "tldr": "Pruning is a data compression technique in machine learning and search algorithms that reduces the size of decision trees by removing sections of the tree that are non-critical and redundant to classify instances. Pruning reduces the complexity of the final classifier, and hence improves predictive accuracy by the reduction of overfitting.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "One of the questions that arises in a decision tree algorithm is the optimal size of the final tree. A tree that is too large risks overfitting the training data and poorly generalizing to new samples. A small tree might not capture important structural information about the sample space. However, it is hard to tell when a tree algorithm should stop because it is impossible to tell if the addition of a single extra node will dramatically decrease error. This problem is known as the horizon effect. A common strategy is to grow the tree until each node contains a small number of instances then use pruning to remove nodes that do not provide additional information. Pruning should reduce the size of a learning tree without reducing predictive accuracy as measured by a cross-validation set.\n\n### Techniques\n\nPruning processes can be divided into two types (pre- and post-pruning).\n\nPre-pruning procedures prevent a complete induction of the training set by replacing a stop criterion in the induction algorithm (e.g. max. Tree depth or information gain (Attr)&gt; minGain). Pre-pruning methods are considered to be more efficient because they do not induce an entire set, but rather trees remain small from the start. Prepruning methods share a common problem, the horizon effect. This is to be understood as the undesired premature termination of the induction by the stop criterion.\n\nPost-pruning (or just pruning) is the most common way of simplifying trees. Here, nodes and subtrees are replaced with leaves to reduce complexity.\n\n### Pruning algorithms\n\nReduced error pruning. One of the simplest forms of pruning is reduced error pruning. Starting at the leaves, each node is replaced with its most popular class. If the prediction accuracy is not affected then the change is kept. While somewhat naive, reduced error pruning has the advantage of simplicity and speed.\n\nCost complexity pruning. Cost complexity pruning generates a series of trees ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>T</mi><mrow><mn>0</mn></mrow></msub><mo>…</mo><msub><mi>T</mi><mrow><mi>m</mi></mrow></msub></mstyle></mrow></math>⁠ where ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>T</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>⁠ is the initial tree and ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>T</mi><mrow><mi>m</mi></mrow></msub></mstyle></mrow></math>⁠ is the root alone. At step ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math>⁠, the tree is created by removing a subtree from tree ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>⁠ and replacing it with a leaf node with value chosen as in the tree building algorithm. The subtree that is removed is chosen as follows:\n\n- Define the error rate of tree ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math>⁠ over data set ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math>⁠ as ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">err</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>T</mi><mo>,</mo><mi>S</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>⁠.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Pruning could be applied in a compression scheme of a learning algorithm to remove the redundant details without compromising the model's performances.\n\nIn neural networks, pruning falls into two broad categories. Unstructured pruning removes individual weights or connections, typically those below a chosen magnitude threshold, producing a sparse weight matrix. While this can dramatically reduce parameter count, the irregular pattern of remaining weights makes it difficult to accelerate on standard hardware. Structured pruning, by contrast, removes entire neurons, channels, filters, or layers, producing a smaller but still dense network that is easier to accelerate on conventional hardware, though it is generally more difficult to achieve high sparsity ratios without degrading accuracy.",
+ "connections": [
+  "Machine learning",
+  "Overfitting",
+  "Cross-validation (statistics)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Decision tree pruning?",
+   "back": "Pruning is a data compression technique in machine learning and search algorithms that reduces the size of decision trees by removing sections of the tree that are non-critical and redundant to classify instances. Pruning reduces the complexity of the final classifier, and hence improves predictive accuracy by the reduction of overfitting."
+  }
+ ],
+ "figure": {
+  "file": "Before_after_pruning.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Before_after_pruning.png/960px-Before_after_pruning.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Before_after_pruning.png",
+  "description": "Visual representation of Pruning to see the difference before and after Pruning.",
+  "author": "CrumpledBenito",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Interpretable reinforcement learning with decision-tree pruning",
+   "url": "https://arxiv.org/abs/2608.07151",
+   "summary": "Reinforcement learning policies are difficult to inspect, but interpreting them is a prerequisite for trustworthiness. Converting a trained policy into explicit decision-tree rules improves transparency and the resulting artifacts often remain too complex for human understanding. We present a pruning process that simplifies such rule-based policies while preserving task performance and making edits to the policy auditable. The process defines a small set of structural and usage-aware operators and evaluates candidate edits by re-executing the policy to measure return and interpretability proxies. This exposes an transformation process from complex to compact policy structures. We…",
+   "published": "2026-08-07",
+   "authors": [
+    "Mark Leon Ringer",
+    "Michel Tokic"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimal Decision Tree Pruning Revisited: Algorithms and Complexity",
+   "url": "https://arxiv.org/abs/2503.03576",
+   "summary": "We present a comprehensive classical and parameterized complexity analysis of decision tree pruning operations, extending recent research on the complexity of learning small decision trees. Thereby, we offer new insights into the computational challenges of decision tree simplification, a crucial aspect of developing interpretable and efficient machine learning models. We focus on fundamental pruning operations of subtree replacement and raising, which are used in heuristics. Surprisingly, while optimal pruning can be performed in polynomial time for subtree replacement, the problem is NP-complete for subtree raising. Therefore, we identify parameters and combinations thereof that lead to…",
+   "published": "2025-03-05",
+   "authors": [
+    "Juha Harviainen",
+    "Frank Sommer",
+    "Manuel Sorge",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Multi-Armed Bandits-Based Optimization of Decision Trees",
+   "url": "https://arxiv.org/abs/2508.05957",
+   "summary": "Decision trees, without appropriate constraints, can easily become overly complex and prone to overfit, capturing noise rather than generalizable patterns. To resolve this problem,pruning operation is a crucial part in optimizing decision trees, as it not only reduces the complexity of trees but also decreases the probability of generating overfit models. The conventional pruning techniques like Cost-Complexity Pruning (CCP) and Reduced Error Pruning (REP) are mostly based on greedy approaches that focus on immediate gains in performance while pruning nodes of the decision tree. However, this might result in a lower generalization in the long run, compromising the robust ability of the tree…",
+   "published": "2025-08-08",
+   "authors": [
+    "Hasibul Karim Shanto",
+    "Umme Ayman Koana",
+    "Shadikur Rahman"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Decision tree pruning",
+   "url": "https://en.wikipedia.org/wiki/Decision_tree_pruning"
+  },
+  {
+   "title": "Wikimedia Commons: Before_after_pruning.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Before_after_pruning.png"
+  },
+  {
+   "title": "Interpretable reinforcement learning with decision-tree pruning",
+   "url": "https://arxiv.org/abs/2608.07151"
+  },
+  {
+   "title": "Optimal Decision Tree Pruning Revisited: Algorithms and Complexity",
+   "url": "https://arxiv.org/abs/2503.03576"
+  },
+  {
+   "title": "Multi-Armed Bandits-Based Optimization of Decision Trees",
+   "url": "https://arxiv.org/abs/2508.05957"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Decision tree pruning\" (revision 1388401373), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Decision_tree_pruning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

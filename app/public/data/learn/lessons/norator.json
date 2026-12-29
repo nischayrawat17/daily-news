@@ -1,0 +1,55 @@
+{
+ "id": "norator",
+ "title": "Norator",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T23:26:09+00:00",
+ "tldr": "In electronics, a norator is a theoretical linear, time-invariant one-port which can have an arbitrary current and voltage between its terminals. A norator represents a controlled voltage or current source with infinite gain.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Inserting a norator in a circuit schematic provides whatever current and voltage the outside circuit demands, in particular, the demands of Kirchhoff's circuit laws. For example, the output of an ideal opamp behaves as a norator, producing nonzero output voltage and current that meet circuit requirements despite a zero input. A norator is often paired with a nullator to form a nullor. A nullator in parallel with a norator is equivalent to a short (zero voltage any current). A nullator in series with a norator is an open circuit (zero current, any voltage).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Nullator",
+  "Nullor"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Norator?",
+   "back": "In electronics, a norator is a theoretical linear, time-invariant one-port which can have an arbitrary current and voltage between its terminals. A norator represents a controlled voltage or current source with infinite gain."
+  }
+ ],
+ "figure": {
+  "file": "Noratore.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Noratore.svg/960px-Noratore.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Noratore.svg",
+  "description": "Electronic symbol for a norator",
+  "author": "EffeX2",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Norator",
+   "url": "https://en.wikipedia.org/wiki/Norator"
+  },
+  {
+   "title": "Wikimedia Commons: Noratore.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Noratore.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Norator\" (revision 1352222024), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Norator",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

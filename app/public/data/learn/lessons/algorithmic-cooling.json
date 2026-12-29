@@ -1,0 +1,97 @@
+{
+ "id": "algorithmic-cooling",
+ "title": "Algorithmic cooling",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T23:25:17+00:00",
+ "tldr": "Algorithmic cooling is an algorithmic method for transferring heat (or entropy) from some qubits to others or outside the system and into the environment, which results in a cooling effect. This method uses regular quantum operations on ensembles of qubits, and it can be shown that it can succeed beyond Shannon's bound on data compression.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The phenomenon is a result of the connection between thermodynamics and information theory. The cooling itself is done in an algorithmic manner using ordinary quantum operations. The input is a set of qubits, and the output is a subset of qubits cooled to a desired threshold determined by the user. This cooling effect may have usages in initializing cold (highly pure) qubits for quantum computation and in increasing polarization of certain spins in nuclear magnetic resonance. Therefore, it can be used in the initializing process taking place before a regular quantum computation.\n\n### Overview\n\nQuantum computers need qubits (quantum bits) on which they operate. Generally, in order to make the computation more reliable, the qubits must be as pure as possible, minimizing possible fluctuations. Since the purity of a qubit is related to von Neumann entropy and to temperature, making the qubits as pure as possible is equivalent to making them as cold as possible (or having as little entropy as possible). One method of cooling qubits is extracting entropy from them, thus purifying them. This can be done in two general ways: reversibly (namely, using unitary operations) or irreversibly (for example, using a heat bath). Algorithmic cooling is the name of a family of algorithms that are given a set of qubits and purify (cool) a subset of them to a desirable level.\n\nThis can also be viewed in a probabilistic manner.\n\n### Intuition\n\nAn intuition for this family of algorithms can come from various fields and mindsets, which are not necessarily quantum. This is due to the fact that these algorithms do not explicitly use quantum phenomena in their operations or analysis, and mainly rely on information theory. Therefore, the problem can be inspected from a classical (physical, computational, etc.) point of view.\n\nPhysics. The physical intuition for this family of algorithms comes from classical thermodynamics.\n\nReversible case. The basic scenario is an array of qubits with equal initial biases. This means that the array contains small thermodynamic systems, each with the same entropy.\n\n### Reversible algorithmic cooling - basic compression subroutine\n\nThe algorithm operates on an array of equally (and independently) biased qubits. After the algorithm transfers heat (and entropy) from some qubits to the others, the resulting qubits are rearranged in increasing order of bias. Then this array is divided into two sub-arrays: \"cold\" qubits (with bias exceeding a certain threshold chosen by the user) and \"hot\" qubits (with bias lower than that threshold). Only the \"cold\" qubits are used for further quantum computation. The basic procedure is called \"Basic Compression Subroutine\" or \"3 Bit Compression\".\n\nThe reversible case can be demonstrated on 3 qubits, using the probabilistic approach.",
+ "history": "Thermodynamics. Algorithmic cooling can be discussed using classical and quantum thermodynamics points of view.\n\nCooling. The classical interpretation of \"cooling\" is transferring heat from one object to the other. However, the same process can be viewed as entropy transfer. For example, if two gas containers that are both in thermal equilibrium with two different temperatures are put in contact, entropy will be transferred from the \"hotter\" object (with higher entropy) to the \"colder\" one. This approach can be used when discussing the cooling of an object whose temperature is not always intuitively defined, e.g. a single particle. Therefore, the process of cooling spins can be thought of as a process of transferring entropy between spins, or outside of the system.\n\nHeat reservoir.",
+ "researcher_talk": null,
+ "real_world": "Two typical applications that require a large number of pure qubits are quantum error correction (QEC) and ensemble computing. In realizations of quantum computing (implementing and applying the algorithms on actual qubits), algorithmic cooling was involved in realizations in optical lattices. In addition, algorithmic cooling can be applied to *in vivo* magnetic resonance spectroscopy.\n\nQuantum error correction. Quantum error correction is a quantum algorithm for protection from errors. The algorithm operates on the relevant qubits (which operate within the computation) and needs a supply of new pure qubits for each round. This requirement can be weakened to purity above a certain threshold instead of requiring fully pure qubits. For this, algorithmic cooling can be used to produce qubits with the desired purity for quantum error correction.\n\nEnsemble computing.",
+ "connections": [
+  "Entropy (information theory)",
+  "Adiabatic quantum computation",
+  "Hamiltonian quantum computation",
+  "Qubit",
+  "BHT algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Algorithmic cooling?",
+   "back": "Algorithmic cooling is an algorithmic method for transferring heat (or entropy) from some qubits to others or outside the system and into the environment, which results in a cooling effect. This method uses regular quantum operations on ensembles of qubits, and it can be shown that it can succeed beyond Shannon's bound on data compression."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Heat Bath Algorithmic Cooling with Spins: Review and Prospects",
+   "url": "https://arxiv.org/abs/1501.00952",
+   "summary": "Application of multiple rounds of Quantum Error Correction (QEC) is an essential milestone towards the construction of scalable quantum information processing devices. However, experimental realizations of it are still in their infancy. The requirements for multiple round QEC are high control fidelity and the ability to extract entropy from ancilla qubits. Nuclear Magnetic Resonance (NMR) based quantum devices have demonstrated high control fidelity with up to 12 qubits. On the other hand, the major challenge in the NMR QEC experiment is to efficiently supply ancilla qubits in highly pure states at the beginning of each round of QEC. Purification of qubits in NMR, or in other ensemble based…",
+   "published": "2015-01-05",
+   "authors": [
+    "Daniel K. Park",
+    "Nayeli A. Rodriguez-Briones",
+    "Guanru Feng",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Correlation-Enhanced Algorithmic Cooling",
+   "url": "https://arxiv.org/abs/1703.03816",
+   "summary": "We propose a method for increasing purity of interacting quantum systems that takes advantage of correlations present due to the internal interaction. In particular we show that by using the system's quantum correlations one can achieve cooling beyond established limits of previous conventional algorithmic cooling proposals which assume no interaction.",
+   "published": "2017-03-10",
+   "authors": [
+    "Nayeli A. Rodriguez-Briones",
+    "Eduardo Martin-Martinez",
+    "Achim Kempf",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Double-Bracket Algorithmic Cooling",
+   "url": "https://arxiv.org/abs/2510.00302",
+   "summary": "Algorithmic cooling shows that it is possible to locally reduce the entropy of a qubit belonging to an isolated ensemble such as nuclear spins in molecules or nitrogen-vacancy centers in diamonds. In the same physical setting, we introduce double-bracket algorithmic cooling (DBAC), a protocol that systematically suppresses quantum coherence of pure states. DBAC achieves this by simulating quantum imaginary-time evolution through recursive unitary synthesis of Riemannian steepest-descent flows and it utilizes density-matrix exponentiation as a subroutine. This subroutine makes DBAC a concrete instance of a dynamic quantum algorithm that operates using quantum information stored in copies of…",
+   "published": "2025-09-30",
+   "authors": [
+    "Mohammed Alghadeer",
+    "Khanh Uyen Giang",
+    "Shuxiang Cao",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Algorithmic cooling",
+   "url": "https://en.wikipedia.org/wiki/Algorithmic_cooling"
+  },
+  {
+   "title": "Heat Bath Algorithmic Cooling with Spins: Review and Prospects",
+   "url": "https://arxiv.org/abs/1501.00952"
+  },
+  {
+   "title": "Correlation-Enhanced Algorithmic Cooling",
+   "url": "https://arxiv.org/abs/1703.03816"
+  },
+  {
+   "title": "Double-Bracket Algorithmic Cooling",
+   "url": "https://arxiv.org/abs/2510.00302"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Algorithmic cooling\" (revision 1314450880), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Algorithmic_cooling",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

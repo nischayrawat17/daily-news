@@ -1,0 +1,58 @@
+{
+ "id": "noncommutative-signal-flow-graph",
+ "title": "Noncommutative signal-flow graph",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T23:25:09+00:00",
+ "tldr": "In automata theory and control theory, branches of mathematics, theoretical computer science and systems engineering, a noncommutative signal-flow graph is a tool for modeling interconnected systems and state machines by mapping the edges of a directed graph to a ring or semiring. A single edge weight might represent an array of impulse responses of a complex system (see figure to the right), or a character from an alphabet picked off the input tape of a finite automaton, while the graph might represent the flow of information or state transitions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "As diverse as these applications are, they share much of the same underlying theory.\n\n### Definition\n\nConsider *n* equations involving *n*+1 variables {*x*0, *x*1,...,*x*n}.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><msub><mi>a</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><msub><mi>x</mi><mrow><mi>j</mi></mrow></msub><mo>,</mo><mspace width=\"0.278em\"></mspace><mspace width=\"0.278em\"></mspace><mspace width=\"0.278em\"></mspace><mn>1</mn><mo stretchy=\"false\">≤</mo><mi>i</mi><mo stretchy=\"false\">≤</mo><mi>n</mi><mo>,</mo></mstyle></mrow></math>\n\nwith *a*ij elements in a ring or semiring *R*. The free variable *x*0 corresponds to a source vertex *v*0, thus having no defining equation. Each equation corresponds to a fragment of a directed graph *G*=(*V*,*E*) as show in the figure.\n\nThe edge weights define a function *f* from *E* to *R*. Finally fix an output vertex *vm*. A signal-flow graph is the collection of this data *S* = (*G*=(*V*,*E*), *v0*,*vm* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">∈</mo></mstyle></mrow></math> *V*, *f* : *E* → *R*). The equations may not have a solution, but when they do,\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>m</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>T</mi><msub><mi>x</mi><mrow><mn>0</mn></mrow></msub><mo>,</mo></mstyle></mrow></math>\n\nwith *T* an element of *R* called the gain.\n\n### Return Loop Method\n\nThere exist several noncommutative generalizations of Mason's rule. The most common is the return loop method (sometimes called the forward return loop method (FRL), having a dual backward return loop method (BRL)). The first rigorous proof is attributed to Riegle, so it is sometimes called Riegle's rule.\n\nAs with Mason's rule, these gain expressions combine terms in a graph-theoretic manner (loop-gains, path products, etc.). They are known to hold over an arbitrary noncommutative ring and over the semiring of regular expressions.\n\nFormal Description. The method starts by enumerating all paths from input to output, indexed by *j* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">∈</mo></mstyle></mrow></math> *J*.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Matrix Signal-Flow Graphs. Consider equations\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mn>2</mn></mrow></munderover><msub><mi>a</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><msub><mi>x</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">+</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mn>2</mn></mrow></munderover><msub><mi>b</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><msub><mi>y</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math>\n\nand\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>z</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>j</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mn>2</mn></mrow></munderover><msub><mi>c</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><msub><mi>y</mi><mrow><mi>j</mi></mrow></msub><mo>,</mo></mstyle></mrow></math>\n\nThis system could be modeled as scalar signal-flow graph with multiple inputs and outputs. But, the variables naturally fall into layers, which can be collected into vectors *x*=(*x*1,*x*2)*ty*=(*y*1,*y*2)*t* and *z*=(*z*1,*z*2)*t*. This results in much simpler matrix signal-flow graph as shown in the figure at the top of the article.\n\nApplying the forward return loop method is trivial as there's a single path product (*C*,*A*) with a single loop-gain *B* at *y*. Thus as a matrix, this system has a very compact representation of its input-output map:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">=</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>B</mi><msup><mo stretchy=\"false\">)</mo><mrow><mrow><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msup><mi>A</mi><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nFinite Automata. An important kind of noncommutative signal-flow graph is a finite state automaton over an alphabet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Σ</mi></mstyle></mrow></math>.",
+ "connections": [
+  "Control theory",
+  "Mathematics",
+  "Theoretical computer science",
+  "Signal-flow graph",
+  "Automaton"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Noncommutative signal-flow graph?",
+   "back": "In automata theory and control theory, branches of mathematics, theoretical computer science and systems engineering, a noncommutative signal-flow graph is a tool for modeling interconnected systems and state machines by mapping the edges of a directed graph to a ring or semiring. A single edge weight might represent an array of impulse responses of a complex system (see figure to the right), or a character from an alphabet picked off the input tape of a finite automaton, while the graph might represent the flow of information or state transitions."
+  }
+ ],
+ "figure": {
+  "file": "Matrix_Signal-Flow_Graph.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Matrix_Signal-Flow_Graph.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Matrix_Signal-Flow_Graph.png",
+  "description": "reduction of multi-input multi-output graph to matrix signal-flow graph",
+  "author": "Purfideas",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/png"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Noncommutative signal-flow graph",
+   "url": "https://en.wikipedia.org/wiki/Noncommutative_signal-flow_graph"
+  },
+  {
+   "title": "Wikimedia Commons: Matrix_Signal-Flow_Graph.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Matrix_Signal-Flow_Graph.png"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Noncommutative signal-flow graph\" (revision 1387234765), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Noncommutative_signal-flow_graph",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
