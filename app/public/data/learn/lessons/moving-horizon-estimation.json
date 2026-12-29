@@ -1,0 +1,91 @@
+{
+ "id": "moving-horizon-estimation",
+ "title": "Moving horizon estimation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T17:02:59+00:00",
+ "tldr": "Moving horizon estimation (MHE) is an optimization approach that uses a series of measurements observed over time, containing noise (random variations) and other inaccuracies, and produces estimates of unknown variables or parameters. Unlike deterministic approaches, MHE requires an iterative approach that relies on quadratic programming or nonlinear programming solvers to find a solution.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "MHE reduces to the Kalman filter under certain simplifying conditions. A critical evaluation of the extended Kalman filter and the MHE found that the MHE improved performance at the cost of increased computational expense. Because of the computational expense, MHE has generally been applied to systems where there are greater computational resources and moderate to slow system dynamics. However, in the literature there are some methods to accelerate this method.\n\n### Overview\n\nThe application of MHE is generally to estimate measured or unmeasured states of dynamical systems. Initial conditions and parameters within a model are adjusted by MHE to align measured and predicted values. MHE is based on a finite horizon optimization of a process model and measurements. At time t the current process state is sampled and a minimizing strategy is computed (via a numerical minimization algorithm) for a relatively short time horizon in the past: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><mi>t</mi><mo stretchy=\"false\">−</mo><mi>T</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">]</mo></mstyle></mrow></math>. Specifically, an online or on-the-fly calculation is used to explore state trajectories that find (via the solution of Euler–Lagrange equations) an objective-minimizing strategy until time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>t</mi></mstyle></mrow></math>.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- MATLAB, Python, and Simulink source code for MHE: Python, MATLAB, and Simulink CSTR Example\n- Monitoring of industrial process fouling\n- Oil and gas industry\n- Polymer manufacture\n- Unmanned aerial systems",
+ "connections": [
+  "Extended Kalman filter",
+  "Kalman filter",
+  "Alpha beta filter"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Moving horizon estimation?",
+   "back": "Moving horizon estimation (MHE) is an optimization approach that uses a series of measurements observed over time, containing noise (random variations) and other inaccuracies, and produces estimates of unknown variables or parameters. Unlike deterministic approaches, MHE requires an iterative approach that relies on quadratic programming or nonlinear programming solvers to find a solution."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Neural Moving Horizon Estimation: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2406.15578",
+   "summary": "The neural moving horizon estimator (NMHE) is a relatively new and powerful state estimator that combines the strengths of neural networks (NNs) and model-based state estimation techniques. Various approaches exist for constructing NMHEs, each with its unique advantages and limitations. However, a comprehensive literature review that consolidates existing knowledge, outlines design guidelines and highlights future research directions is currently lacking. This systematic literature review synthesizes the existing knowledge on NMHE, addressing the above knowledge gap. The paper (1) explains the fundamental principles of NMHE, (2) explores different NMHE architectures, discussing the pros and…",
+   "published": "2024-06-21",
+   "authors": [
+    "Surrayya Mobeen",
+    "Jann Cristobal",
+    "Shashank Singoji",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Metamorphic Moving Horizon Estimation",
+   "url": "https://arxiv.org/abs/1807.01845",
+   "summary": "This paper considers a practical scenario where a classical estimation method might have already been implemented on a certain platform when one tries to apply more advanced techniques such as moving horizon estimation (MHE). We are interested to utilize MHE to upgrade, rather than completely discard, the existing estimation technique. This immediately raises the question how one can improve the estimation performance gradually based on the pre-estimator. To this end, we propose a general methodology which incorporates the pre-estimator with a tuning parameter λ between 0 and 1 into the quadratic cost functions that are usually adopted in MHE. We examine the above idea in two standard MHE…",
+   "published": "2018-07-05",
+   "authors": [
+    "He Kong",
+    "Salah Sukkarieh"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Suboptimal nonlinear moving horizon estimation",
+   "url": "https://arxiv.org/abs/2108.13750",
+   "summary": "In this paper, we propose a suboptimal moving horizon estimator for a general class of nonlinear systems. For the stability analysis, we transfer the \"feasibility-implies-stability/robustness\" paradigm from model predictive control to the context of moving horizon estimation in the following sense: Using a suitably defined, feasible candidate solution based on an auxiliary observer, robust stability of the proposed suboptimal estimator is inherited independently of the horizon length and even if no optimization is performed. Moreover, the proposed design allows for the choice between two cost functions different in structure: the former in the manner of a standard least squares approach,…",
+   "published": "2021-08-31",
+   "authors": [
+    "Julian D. Schiller",
+    "Matthias A. Müller"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Moving horizon estimation",
+   "url": "https://en.wikipedia.org/wiki/Moving_horizon_estimation"
+  },
+  {
+   "title": "Neural Moving Horizon Estimation: A Systematic Literature Review",
+   "url": "https://arxiv.org/abs/2406.15578"
+  },
+  {
+   "title": "Metamorphic Moving Horizon Estimation",
+   "url": "https://arxiv.org/abs/1807.01845"
+  },
+  {
+   "title": "Suboptimal nonlinear moving horizon estimation",
+   "url": "https://arxiv.org/abs/2108.13750"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Moving horizon estimation\" (revision 1380541080), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Moving_horizon_estimation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

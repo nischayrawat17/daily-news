@@ -1,0 +1,105 @@
+{
+ "id": "negative-feedback",
+ "title": "Negative feedback",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T17:03:32+00:00",
+ "tldr": "Negative feedback (or balancing feedback) occurs when some function of the output of a system, process, or mechanism is fed back in a manner that tends to reduce the fluctuations in the output, whether caused by changes in the input or by other disturbances. Whereas positive feedback tends to instability via exponential growth, oscillation or chaotic behavior, negative feedback generally promotes stability.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Negative feedback tends to promote a settling to equilibrium, and reduces the effects of perturbations. Negative feedback loops in which just the right amount of correction is applied with optimum timing, can be very stable, accurate, and responsive. Negative feedback is widely used in mechanical and electronic engineering, and it is observed in many other fields including biology, chemistry and economics. General negative feedback systems are studied in control systems engineering. Negative feedback loops also play an integral role in maintaining the atmospheric balance in various climate systems on Earth. One such feedback system is the interaction between solar radiation, cloud cover, and planet temperature.\n\n### General description\n\nIn many physical and biological systems, qualitatively different influences can oppose each other. For example, in biochemistry, one set of chemicals drives the system in a given direction, whereas another set of chemicals drives it in an opposing direction. If one or both of these opposing influences are non-linear, equilibrium point(s) result.\n\nIn biology, this process (in general, biochemical) is often referred to as homeostasis; whereas in mechanics, the more common term is equilibrium.\n\nIn engineering, mathematics and the physical, and biological sciences, common terms for the points around which the system gravitates include: attractors, stable states, eigenstates/eigenfunctions, equilibrium points, and setpoints.\n\n### Detailed implementations\n\nError-controlled regulation. One use of feedback is to make a system (say *T*) self-regulating to minimize the effect of a disturbance (say *D*). Using a negative feedback loop, a measurement of some variable (for example, a process variable, say *E*) is subtracted from a required value (the 'set point') to estimate an operational error in system status, which is then used by a regulator (say *R*) to reduce the gap between the measurement and the required value. The regulator modifies the input to the system *T* according to its interpretation of the error in the status of the system. This error may be introduced by a variety of possible disturbances or 'upsets', some slow and some rapid. The regulation in such systems can range from a simple 'on-off' control to a more complex processing of the error signal.\n\n### Areas of application\n\nMechanical engineering. An example of the use of negative feedback control is the ballcock control of water level (see diagram), or a pressure regulator. In modern engineering, negative feedback loops are found in engine governors, fuel injection systems and carburettors. Similar control mechanisms are used in heating and cooling systems, such as those involving air conditioners, refrigerators, or freezers.\n\nBiology. Some biological systems exhibit negative feedback such as the baroreflex in blood pressure regulation and erythropoiesis. Many biological processes (e.g., in the human anatomy) use negative feedback. Examples of this are numerous, from the regulating of body temperature, to the regulating of blood glucose levels.",
+ "history": "Negative feedback as a control technique may be seen in the refinements of the water clock introduced by Ktesibios of Alexandria in the 3rd century BCE. Self-regulating mechanisms have existed since antiquity, and were used to maintain a constant level in the reservoirs of water clocks as early as 200 BCE.\n\nNegative feedback was implemented in the 17th century. Cornelius Drebbel had built thermostatically controlled incubators and ovens in the early 1600s, and centrifugal governors were used to regulate the distance and pressure between millstones in windmills. James Watt patented a form of governor in 1788 to control the speed of his steam engine, and James Clerk Maxwell in 1868 described \"component motions\" associated with these governors that lead to a decrease in a disturbance or the amplitude of an oscillation.",
+ "researcher_talk": null,
+ "real_world": "Engineering. - Mercury thermostats (circa 1600) using expansion and contraction of columns of mercury in response to temperature changes were used in negative feedback systems to control vents in furnaces, maintaining a steady internal temperature.\n- In centrifugal governors (1788), negative feedback is used to maintain a near-constant speed of an engine, irrespective of the load or fuel-supply conditions.\n- In a steering engine (1866), power assistance is applied to the rudder with a feedback loop, to maintain the direction set by the steersman.\n- In servomechanisms, the speed or position of an output, as determined by a sensor, is compared to a set value, and any error is reduced by negative feedback to the input.\n\nElectrical engineering.",
+ "connections": [
+  "Feedback",
+  "Mathematics",
+  "Process variable"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Negative feedback?",
+   "back": "Negative feedback (or balancing feedback) occurs when some function of the output of a system, process, or mechanism is fed back in a manner that tends to reduce the fluctuations in the output, whether caused by changes in the input or by other disturbances. Whereas positive feedback tends to instability via exponential growth, oscillation or chaotic behavior, negative feedback generally promotes stability."
+  }
+ ],
+ "figure": {
+  "file": "Negative_Feedback_Gif.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Negative_Feedback_Gif.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Negative_Feedback_Gif.gif",
+  "description": "Blood glucose levels are maintained at a constant level in the body by a negative feedback mechanism. When the blood glucose level is too high, the pancreas secretes insulin and when the level is too low, the pancreas then secretes glucagon. The flat line shown represents the homeostatic set point.…",
+  "author": "Helloportobello",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [
+  {
+   "title": "Negative Feedback for Music Personalization",
+   "url": "https://arxiv.org/abs/2406.04488",
+   "summary": "Next-item recommender systems are often trained using only positive feedback with randomly-sampled negative feedback. We show the benefits of using real negative feedback both as inputs into the user sequence and also as negative targets for training a next-song recommender system for internet radio. In particular, using explicit negative samples during training helps reduce training time by ~60% while also improving test accuracy by ~6%; adding user skips as additional inputs also can considerably increase user coverage alongside slightly improving accuracy. We test the impact of using a large number of random negative samples to capture a 'harder' one and find that the test accuracy…",
+   "published": "2024-06-06",
+   "authors": [
+    "M. Jeffrey Mei",
+    "Oliver Bembom",
+    "Andreas F. Ehmann"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Negative Feedback System as Optimizer for Machine Learning Systems",
+   "url": "https://arxiv.org/abs/2103.14115",
+   "summary": "With high forward gain, a negative feedback system has the ability to perform the inverse of a linear or non-linear function that is in the feedback path. This property of negative feedback systems has been widely used in analog electronic circuits to construct precise closed-loop functions. This paper describes how the function-inverting process of a negative feedback system serves as a physical analogy of the optimization technique in machine learning. We show that this process is able to learn some non-differentiable functions in cases where a gradient descent-based method fails. We also show that the optimization process reduces to gradient descent under the constraint of squared error…",
+   "published": "2021-03-25",
+   "authors": [
+    "Md Munir Hasan",
+    "Jeremy Holleman"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Learning from negative feedback, or positive feedback or both",
+   "url": "https://arxiv.org/abs/2410.04166",
+   "summary": "Existing preference optimization methods often assume scenarios where paired preference feedback (preferred/positive vs. dis-preferred/negative examples) is available. This requirement limits their applicability in scenarios where only unpaired feedback--for example, either positive or negative--is available. To address this, we introduce a novel approach that decouples learning from positive and negative feedback. This decoupling enables control over the influence of each feedback type and, importantly, allows learning even when only one feedback type is present. A key contribution is demonstrating stable learning from negative feedback alone, a capability not well-addressed by current…",
+   "published": "2024-10-05",
+   "authors": [
+    "Abbas Abdolmaleki",
+    "Bilal Piot",
+    "Bobak Shahriari",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Negative feedback",
+   "url": "https://en.wikipedia.org/wiki/Negative_feedback"
+  },
+  {
+   "title": "Wikimedia Commons: Negative_Feedback_Gif.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:Negative_Feedback_Gif.gif"
+  },
+  {
+   "title": "Negative Feedback for Music Personalization",
+   "url": "https://arxiv.org/abs/2406.04488"
+  },
+  {
+   "title": "Negative Feedback System as Optimizer for Machine Learning Systems",
+   "url": "https://arxiv.org/abs/2103.14115"
+  },
+  {
+   "title": "Learning from negative feedback, or positive feedback or both",
+   "url": "https://arxiv.org/abs/2410.04166"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Negative feedback\" (revision 1391623887), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Negative_feedback",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

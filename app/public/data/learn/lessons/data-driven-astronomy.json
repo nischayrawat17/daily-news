@@ -1,0 +1,109 @@
+{
+ "id": "data-driven-astronomy",
+ "title": "Astroinformatics",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T17:03:19+00:00",
+ "tldr": "Astroinformatics is an interdisciplinary field of study involving the combination of astronomy, data science, machine learning, informatics, and information/communications technologies. The field is closely related to astrostatistics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Data-driven astronomy (DDA) refers to the use of data science and machine learning techniques to analyze large astronomical datasets produced by telescopes and other observation platforms.\n\n### Methodology\n\nThe data retrieved from the sky surveys are first brought for data preprocessing. In this, redundancies are removed and filtrated. Further, feature extraction is performed on this filtered data set, which is further taken for processes. Some of the renowned sky surveys are listed below:\n\n- The Palomar Digital Sky Survey (DPOSS)\n- The Two-Micron All Sky Survey (2MASS)\n- Green Bank Telescope (GBT)\n- The Galaxy Evolution Explorer (GALEX)\n- The Sloan Digital Sky Survey (SDSS)\n- SkyMapper Southern Sky Survey (SMSS)\n- The Panoramic Survey Telescope and Rapid Response System (PanSTARRS)\n- The Large Synoptic Survey Telescope (LSST)\n- The Square Kilometer Array (SKA)\n\nThe size of data from the above-mentioned sky surveys ranges from 3 TB to almost 4.6 EB.\n\n### Conferences\n\nAdditional conferences and conference lists:",
+ "history": "Astroinformatics is primarily focused on developing the tools, methods, and applications of computational science, data science, machine learning, and statistics for research and education in data-oriented astronomy. Early efforts in this direction included data discovery, metadata standards development, data modeling, astronomical data dictionary development, data access, information retrieval, data integration, and data mining in the astronomical Virtual Observatory initiatives. Further development of the field, along with astronomy community endorsement, was presented to the National Research Council (United States) in 2009 in the astroinformatics \"state of the profession\" position paper for the 2010 Astronomy and Astrophysics Decadal Survey.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning",
+  "Behavior informatics",
+  "Astrostatistics",
+  "Data preprocessing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Astroinformatics?",
+   "back": "Astroinformatics is an interdisciplinary field of study involving the combination of astronomy, data science, machine learning, informatics, and information/communications technologies. The field is closely related to astrostatistics."
+  }
+ ],
+ "figure": {
+  "file": "The_Hyperion_Proto-Supercluster.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/The_Hyperion_Proto-Supercluster.jpg/960px-The_Hyperion_Proto-Supercluster.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Hyperion_Proto-Supercluster.jpg",
+  "description": "An international team of astronomers using the VIMOS instrument of ESO’s Very Large Telescope have uncovered a colossal structure in the early Universe. This galaxy proto-supercluster — which they nickname Hyperion — was unveiled by new measurements and a complex examination of archive data. This…",
+  "author": "ESO/L. Calçada & Olga Cucciati et al.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Astroinformatics of galaxies and quasars: a new general method for photometric redshifts estimation",
+   "url": "https://arxiv.org/abs/1107.3160",
+   "summary": "With the availability of the huge amounts of data produced by current and future large multi-band photometric surveys, photometric redshifts have become a crucial tool for extragalactic astronomy and cosmology. In this paper we present a novel method, called Weak Gated Experts (WGE), which allows to derive photometric redshifts through a combination of data mining techniques. \\noindent The WGE, like many other machine learning techniques, is based on the exploitation of a spectroscopic knowledge base composed by sources for which a spectroscopic value of the redshift is available. This method achieves a variance σ^2(Δz)=2.3x10^{-4} (σ^2(Δz) =0.08), where Δz = z_{phot} - z_{spec}) for the…",
+   "published": "2011-07-15",
+   "authors": [
+    "Omar Laurino",
+    "Raffaele D'Abrusco",
+    "Giuseppe Longo",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SBAF: A New Activation Function for Artificial Neural Net based Habitability Classification",
+   "url": "https://arxiv.org/abs/1806.01844",
+   "summary": "We explore the efficacy of using a novel activation function in Artificial Neural Networks (ANN) in characterizing exoplanets into different classes. We call this Saha-Bora Activation Function (SBAF) as the motivation is derived from long standing understanding of using advanced calculus in modeling habitability score of Exoplanets. The function is demonstrated to possess nice analytical properties and doesn't seem to suffer from local oscillation problems. The manuscript presents the analytical properties of the activation function and the architecture implemented on the function. Keywords: Astroinformatics, Machine Learning, Exoplanets, ANN, Activation Function.",
+   "published": "2018-06-06",
+   "authors": [
+    "Snehanshu Saha",
+    "Archana Mathur",
+    "Kakoli Bora",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bioinformatics and Medicine in the Era of Deep Learning",
+   "url": "https://arxiv.org/abs/1802.09791",
+   "summary": "Many of the current scientific advances in the life sciences have their origin in the intensive use of data for knowledge discovery. In no area this is so clear as in bioinformatics, led by technological breakthroughs in data acquisition technologies. It has been argued that bioinformatics could quickly become the field of research generating the largest data repositories, beating other data-intensive areas such as high-energy physics or astroinformatics. Over the last decade, deep learning has become a disruptive advance in machine learning, giving new live to the long-standing connectionist paradigm in artificial intelligence. Deep learning methods are ideally suited to large-scale data…",
+   "published": "2018-02-27",
+   "authors": [
+    "Davide Bacciu",
+    "Paulo J. G. Lisboa",
+    "José D. Martín",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Astroinformatics",
+   "url": "https://en.wikipedia.org/wiki/Astroinformatics"
+  },
+  {
+   "title": "Wikimedia Commons: The_Hyperion_Proto-Supercluster.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Hyperion_Proto-Supercluster.jpg"
+  },
+  {
+   "title": "Astroinformatics of galaxies and quasars: a new general method for photometric redshifts estimation",
+   "url": "https://arxiv.org/abs/1107.3160"
+  },
+  {
+   "title": "SBAF: A New Activation Function for Artificial Neural Net based Habitability Classification",
+   "url": "https://arxiv.org/abs/1806.01844"
+  },
+  {
+   "title": "Bioinformatics and Medicine in the Era of Deep Learning",
+   "url": "https://arxiv.org/abs/1802.09791"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Astroinformatics\" (revision 1389618999), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Astroinformatics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

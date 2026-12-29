@@ -1,0 +1,94 @@
+{
+ "id": "motion-control",
+ "title": "Motion control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T17:00:14+00:00",
+ "tldr": "Motion control is a sub-field of automation, encompassing the systems or sub-systems involved in moving parts of machines in a controlled manner. Motion control systems are extensively used in a variety of fields for automation purposes, including precision engineering, micromanufacturing, biotechnology, and nanotechnology.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The main components involved typically include a motion controller, an energy amplifier, and one or more prime movers or actuators. Motion control may be open loop or closed loop. In open loop systems, the controller sends a command through the amplifier to the prime mover or actuator, and does not know if the desired motion was actually achieved. Typical systems include stepper motor or fan control. For tighter control with more precision, a measuring device may be added to the system (usually near the end motion). When the measurement is converted to a signal that is sent back to the controller, and the controller compensates for any error, it becomes a Closed loop System. Typically the position or velocity of machines are controlled using some type of device such as a hydraulic pump, linear actuator, or electric motor, generally a servo.\n\n### Overview\n\nThe basic architecture of a motion control system contains:\n\n- A motion controller, which calculates and controls the mechanical trajectories (motion profile) an actuator must follow (*i.e.*, motion planning) and, in closed loop systems, employs feedback to make control corrections and thus implement closed-loop control.\n- A drive or amplifier to transform the control signal from the motion controller into energy that is presented to the actuator. Newer \"intelligent\" drives can close the position and velocity loops internally, resulting in much more accurate control.\n- A prime mover or actuator such as a hydraulic pump, pneumatic cylinder, linear actuator, or electric motor for output motion.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automation",
+  "Closed-loop controller",
+  "PID controller",
+  "Actuator",
+  "Control system"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Motion control?",
+   "back": "Motion control is a sub-field of automation, encompassing the systems or sub-systems involved in moving parts of machines in a controlled manner. Motion control systems are extensively used in a variety of fields for automation purposes, including precision engineering, micromanufacturing, biotechnology, and nanotechnology."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Motion Control on Bionic Eyes: A Comprehensive Review",
+   "url": "https://arxiv.org/abs/1901.01494",
+   "summary": "Biology can provide biomimetic components and new control principles for robotics. Developing a robot system equipped with bionic eyes is a difficult but exciting task. Researchers have been studying the control mechanisms of bionic eyes for many years and considerable models are available. In this paper, control model and its implementation on robots for bionic eyes are reviewed, which covers saccade, smooth pursuit, vergence, vestibule-ocular reflex (VOR), optokinetic reflex (OKR) and eye-head coordination. What is more, some problems and possible solutions in the field of bionic eyes are discussed and analyzed. This review paper can be used as a guide for researchers to identify…",
+   "published": "2019-01-06",
+   "authors": [
+    "Zheng Zhu",
+    "Qingbin Wang",
+    "Wei Zou",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Actuator Fault-Tolerant Vehicle Motion Control: A Survey",
+   "url": "https://arxiv.org/abs/2103.13671",
+   "summary": "The advent of automated vehicles operating at SAE levels 4 and 5 poses high fault tolerance demands for all functions contributing to the driving task. At the actuator level, fault-tolerant vehicle motion control, which exploits functional redundancies among the actuators, is one means to achieve the required degree of fault tolerance. Therefore, we give a comprehensive overview of the state of the art in actuator fault-tolerant vehicle motion control with a focus on drive, brake, and steering degradations, as well as tire blowouts. This review shows that actuator fault-tolerant vehicle motion is a widely studied field; yet, the presented approaches differ with respect to many aspects. To…",
+   "published": "2021-03-25",
+   "authors": [
+    "Torben Stolte"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "MoRight: Motion Control Done Right",
+   "url": "https://arxiv.org/abs/2604.07348",
+   "summary": "Generating motion-controlled videos--where user-specified actions drive physically plausible scene dynamics under freely chosen viewpoints--demands two capabilities: (1) disentangled motion control, allowing users to separately control the object motion and adjust camera viewpoint; and (2) motion causality, ensuring that user-driven actions trigger coherent reactions from other objects rather than merely displacing pixels. Existing methods fall short on both fronts: they entangle camera and object motion into a single tracking signal and treat motion as kinematic displacement without modeling causal relationships between object motion. We introduce MoRight, a unified framework that…",
+   "published": "2026-04-08",
+   "authors": [
+    "Shaowei Liu",
+    "Xuanchi Ren",
+    "Tianchang Shen",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Motion control",
+   "url": "https://en.wikipedia.org/wiki/Motion_control"
+  },
+  {
+   "title": "Motion Control on Bionic Eyes: A Comprehensive Review",
+   "url": "https://arxiv.org/abs/1901.01494"
+  },
+  {
+   "title": "Actuator Fault-Tolerant Vehicle Motion Control: A Survey",
+   "url": "https://arxiv.org/abs/2103.13671"
+  },
+  {
+   "title": "MoRight: Motion Control Done Right",
+   "url": "https://arxiv.org/abs/2604.07348"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Motion control\" (revision 1368420548), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Motion_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

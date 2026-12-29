@@ -1,0 +1,96 @@
+{
+ "id": "data-driven-model",
+ "title": "Data-driven model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T17:03:37+00:00",
+ "tldr": "Data-driven models are a class of computational models that primarily rely on historical data collected throughout a system's or process' lifetime to establish relationships between input, internal, and output variables. Commonly found in numerous articles and publications, data-driven models have evolved from earlier statistical models, overcoming limitations posed by strict assumptions about probability distributions.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "These models have gained prominence across various fields, particularly in the era of big data, artificial intelligence, and machine learning, where they offer valuable insights and predictions based on the available data.\n\n### Key Concepts\n\nData-driven models encompass a wide range of techniques and methodologies that aim to intelligently process and analyse large datasets. Examples include fuzzy logic, fuzzy and rough sets for handling uncertainty, neural networks for approximating functions, global optimization and evolutionary computing, statistical learning theory, and Bayesian methods. These models have found applications in various fields, including economics, customer relations management, financial services, medicine, and the military, among others.\n\nMachine learning, a subfield of artificial intelligence, is closely related to data-driven modelling as it also focuses on using historical data to create models that can make predictions and identify patterns.",
+ "history": "These models have evolved from earlier statistical models, which were based on certain assumptions about probability distributions that often proved to be overly restrictive. The emergence of data-driven models in the 1950s and 1960s coincided with the development of digital computers, advancements in artificial intelligence research, and the introduction of new approaches in non-behavioural modelling, such as pattern recognition and automatic classification.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Artificial intelligence",
+  "Machine learning",
+  "Global optimization",
+  "Statistical learning theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Data-driven model?",
+   "back": "Data-driven models are a class of computational models that primarily rely on historical data collected throughout a system's or process' lifetime to establish relationships between input, internal, and output variables. Commonly found in numerous articles and publications, data-driven models have evolved from earlier statistical models, overcoming limitations posed by strict assumptions about probability distributions."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Data-driven Modeling in Metrology -- A Short Introduction, Current Developments and Future Perspectives",
+   "url": "https://arxiv.org/abs/2406.16659",
+   "summary": "Mathematical models are vital to the field of metrology, playing a key role in the derivation of measurement results and the calculation of uncertainties from measurement data, informed by an understanding of the measurement process. These models generally represent the correlation between the quantity being measured and all other pertinent quantities. Such relationships are used to construct measurement systems that can interpret measurement data to generate conclusions and predictions about the measurement system itself. Classic models are typically analytical, built on fundamental physical principles. However, the rise of digital technology, expansive sensor networks, and…",
+   "published": "2024-06-24",
+   "authors": [
+    "Linda-Sophie Schneider",
+    "Patrick Krauss",
+    "Nadine Schiering",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Data-Driven Modeling of Human Drivers' Lane-Changing Decisions",
+   "url": "https://arxiv.org/abs/2505.06680",
+   "summary": "Lane-changing (LC) behavior, a critical yet complex driving maneuver, significantly influences driving safety and traffic dynamics. Traditional analytical LC decision (LCD) models, while effective in specific environments, often oversimplify behavioral heterogeneity and complex interactions, limiting their capacity to capture real LCD. Data-driven approaches address these gaps by leveraging rich empirical data and machine learning to decode latent decision-making patterns, enabling adaptive LCD modeling in dynamic environments. In light of the rapid development of artificial intelligence and the demand for data-driven models oriented towards connected vehicles and autonomous vehicles, this…",
+   "published": "2025-05-10",
+   "authors": [
+    "Linxuan Huang",
+    "Dong-Fan Xie",
+    "Li Li",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on Data-Driven Models for Soil Moisture Regression and Classification",
+   "url": "https://arxiv.org/abs/2606.18316",
+   "summary": "Soil Moisture (SM) modelling constitutes a complex spatiotemporal learning problem characterised by nonlinear environmental interactions, heterogeneous data sources, and limited ground observations. Physics-based approaches, such as water balance models, rely on explicit hydrological equations and high-quality inputs, but their computational cost and scalability limitations restrict large-scale deployment. Data-driven artificial intelligence (AI) methods have emerged as flexible alternatives, enabling the extraction of empirical relationships between soil moisture and environmental variables with reduced modelling assumptions. This work presents a structured survey of AI-based models for…",
+   "published": "2026-06-16",
+   "authors": [
+    "Ilektra Tsimpidi",
+    "George Georgoulas",
+    "Vidya Sumathy",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Data-driven model",
+   "url": "https://en.wikipedia.org/wiki/Data-driven_model"
+  },
+  {
+   "title": "Data-driven Modeling in Metrology -- A Short Introduction, Current Developments and Future Perspectives",
+   "url": "https://arxiv.org/abs/2406.16659"
+  },
+  {
+   "title": "A Survey on Data-Driven Modeling of Human Drivers' Lane-Changing Decisions",
+   "url": "https://arxiv.org/abs/2505.06680"
+  },
+  {
+   "title": "A Survey on Data-Driven Models for Soil Moisture Regression and Classification",
+   "url": "https://arxiv.org/abs/2606.18316"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Data-driven model\" (revision 1349176242), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Data-driven_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

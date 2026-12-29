@@ -1,0 +1,104 @@
+{
+ "id": "fast-fourier-transform",
+ "title": "Fast Fourier transform",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T17:02:33+00:00",
+ "tldr": "A fast Fourier transform (FFT) is an algorithm that computes the discrete Fourier transform (DFT), or its inverse (IDFT), of a sequence. A Fourier transform converts a signal from its original domain (often time or space) to a representation in the frequency domain and vice versa.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The DFT is obtained by decomposing a sequence of values into components of different frequencies. This operation is useful in many fields, but computing it directly from the definition is often too slow to be practical. An FFT rapidly computes such transformations by factorizing the DFT matrix into a product of sparse (mostly zero) factors. As a result, it manages to reduce the complexity of computing the DFT from <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, which arises if one simply applies the definition of DFT, to <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, where n is the length of the sequence. The difference in speed can be enormous, especially for long sequences where n may be in the thousands or millions. As the FFT is merely an algebraic refactoring of terms within the DFT, the DFT and the FFT both perform mathematically equivalent and interchangeable operations, assuming that all terms are computed with infinite precision.\n\n### Definition\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mn>0</mn></mrow></msub><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><msub><mi>x</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></msub></mstyle></mrow></math> be complex numbers. The DFT is defined by the formula\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mi>k</mi></mrow></msub><mo stretchy=\"false\">=</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>m</mi><mo stretchy=\"false\">=</mo><mn>0</mn></mrow></mrow><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn></mrow></mrow></munderover><msub><mi>x</mi><mrow><mi>m</mi></mrow></msub><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>i</mi><mn>2</mn><mi>π</mi><mi>k</mi><mi>m</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mi>n</mi></mrow></mrow></msup><mspace width=\"2em\"></mspace><mi>k</mi><mo stretchy=\"false\">=</mo><mn>0</mn><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mi>n</mi><mo stretchy=\"false\">−</mo><mn>1</mn><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>e</mi><mrow><mrow><mi>i</mi><mn>2</mn><mi>π</mi><mo lspace=\"0\" rspace=\"0\">/</mo><mi>n</mi></mrow></mrow></msup></mstyle></mrow></math> is a primitive nth root of 1.\n\nEvaluating this definition directly requires <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><msup><mi>n</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">)</mo></mstyle></mrow></math> operations: there are n outputs Xk , and each output requires a sum of n terms. An FFT is any method to compute the same results in <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> operations. All known FFT algorithms require <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mi>log</mi><mo>⁡</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> operations, although there is no known proof that lower complexity is impossible.\n\nTo illustrate the savings of an FFT, consider the count of complex multiplications and additions for <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><mn>4096</mn></mstyle></mrow></math> data points.\n\n### Algorithms\n\nCooley–Tukey algorithm. By far the most commonly used FFT is the Cooley–Tukey algorithm. This is a divide-and-conquer algorithm that recursively breaks down a DFT of any composite size <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><msub><mi>n</mi><mrow><mn>1</mn></mrow></msub><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> into <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>n</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> smaller DFTs of size <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>n</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>, along with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> multiplications by complex roots of unity traditionally called twiddle factors (after W. M. Gentleman and Sande, 1966).\n\nThis method (and the general idea of an FFT) was popularized by a publication of Cooley and Tukey in 1965, but it was later discovered that those two authors had together independently re-invented an algorithm known to Carl Friedrich Gauss around 1805 (and subsequently rediscovered several times in limited forms).\n\n### FFT algorithms specialized for real or symmetric data\n\nIn many applications, the input data for the DFT are purely real, in which case the outputs satisfy the symmetry\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>X</mi><mrow><mrow><mi>n</mi><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><msubsup><mi>X</mi><mrow><mi>k</mi></mrow><mrow><mo stretchy=\"false\">∗</mo></mrow></msubsup></mstyle></mrow></math>\n\nand efficient FFT algorithms have been designed for this situation (see e.g., Sorensen, 1987). One approach consists of taking an ordinary algorithm (e.g., Cooley–Tukey) and removing the redundant parts of the computation, saving roughly a factor of two in time and memory. Alternatively, it is possible to express an *even*-length real-input DFT as a complex DFT of half the length (whose real and imaginary parts are the even/odd elements of the original real data), followed by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>O</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> post-processing operations.",
+ "history": "The development of fast algorithms for DFT was prefigured in Carl Friedrich Gauss's unpublished 1805 work on the orbits of asteroids Pallas and Juno. Gauss wanted to interpolate the orbits from sample observations; his method was very similar to the one that would be published in 1965 by James Cooley and John Tukey, who are generally credited with the invention of the modern generic FFT algorithm. While Gauss's work predated even Joseph Fourier's 1822 results, he did not analyze the method's complexity, and eventually used other methods to achieve the same end.\n\nBetween 1805 and 1965, some versions of FFT were published by other authors. Frank Yates in 1932 published his version called *interaction algorithm*, which provided efficient computation of Hadamard and Walsh transforms. Yates' algorithm is still used in the field of statistical design and analysis of experiments. In 1942, G. C.",
+ "researcher_talk": null,
+ "real_world": "The FFT is used in digital recording, sampling, additive synthesis and pitch correction software.\n\nThe FFT's importance derives from the fact that it has made working in the frequency domain equally computationally feasible as working in the temporal or spatial domain. Some of the important applications of the FFT include:\n\n- fast large-integer multiplication algorithms and polynomial multiplication,\n- efficient matrix–vector multiplication for Toeplitz, circulant and other structured matrices,\n- filtering algorithms (see overlap–add and overlap–save methods),\n- fast algorithms for discrete cosine or sine transforms (e.g. fast DCT used for JPEG and MPEG/MP3 encoding and decoding),\n- fast Chebyshev approximation,\n- solving difference equations,\n- computation of isotopic distributions.\n\nTelecommunications.",
+ "connections": [
+  "Quantum Fourier transform",
+  "Short-time Fourier transform",
+  "Fast folding algorithm"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Fast Fourier transform?",
+   "back": "A fast Fourier transform (FFT) is an algorithm that computes the discrete Fourier transform (DFT), or its inverse (IDFT), of a sequence. A Fourier transform converts a signal from its original domain (often time or space) to a representation in the frequency domain and vice versa."
+  }
+ ],
+ "figure": {
+  "file": "DIT-FFT-butterfly.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/DIT-FFT-butterfly.svg/960px-DIT-FFT-butterfly.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:DIT-FFT-butterfly.svg",
+  "description": "Decimation in time of a length-N DFT into two length-N/2 DFTs followed by a combining stage.",
+  "author": "Yangwenbo99",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Frobenius Additive Fast Fourier Transform",
+   "url": "https://arxiv.org/abs/1802.03932",
+   "summary": "In ISSAC 2017, van der Hoeven and Larrieu showed that evaluating a polynomial P in GF(q)[x] of degree <n at all n-th roots of unity in GF($q^d$) can essentially be computed d-time faster than evaluating Q in GF($q^d$)[x] at all these roots, assuming GF($q^d$) contains a primitive n-th root of unity. Termed the Frobenius FFT, this discovery has a profound impact on polynomial multiplication, especially for multiplying binary polynomials, which finds ample application in coding theory and cryptography. In this paper, we show that the theory of Frobenius FFT beautifully generalizes to a class of additive FFT developed by Cantor and Gao-Mateer. Furthermore, we demonstrate the power of Frobenius…",
+   "published": "2018-02-12",
+   "authors": [
+    "Wen-Ding Li",
+    "Ming-Shing Chen",
+    "Po-Chun Kuo",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Inverse Fast Fourier Transform",
+   "url": "https://arxiv.org/abs/2409.07983",
+   "summary": "In this paper, an algorithm for Quantum Inverse Fast Fourier Transform (QIFFT) is developed to work for quantum data. Analogous to a classical discrete signal, a quantum signal can be represented in Dirac notation, application of QIFFT is a tensor transformation from frequency domain to time domain. If the tensors are merely complex entries, then we get the classical scenario. We have included the complete formulation of QIFFT algorithm from the classical model and have included butterfly diagram. QIFFT outperforms regular inversion of Quantum Fourier Transform (QFT) in terms of computational complexity, quantum parallelism and improved versatility.",
+   "published": "2024-09-12",
+   "authors": [
+    "Mayank Roy",
+    "Devi Maheswaran"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Fast Fourier Transform Telescope",
+   "url": "https://arxiv.org/abs/0805.4414",
+   "summary": "We propose an all-digital telescope for 21 cm tomography, which combines key advantages of both single dishes and interferometers. The electric field is digitized by antennas on a rectangular grid, after which a series of Fast Fourier Transforms recovers simultaneous multifrequency images of up to half the sky. Thanks to Moore's law, the bandwidth up to which this is feasible has now reached about 1 GHz, and will likely continue doubling every couple of years. The main advantages over a single dish telescope are cost and orders of magnitude larger field-of-view, translating into dramatically better sensitivity for large-area surveys. The key advantages over traditional interferometers are…",
+   "published": "2008-05-29",
+   "authors": [
+    "Max Tegmark",
+    "Matias Zaldarriaga"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Fast Fourier transform",
+   "url": "https://en.wikipedia.org/wiki/Fast_Fourier_transform"
+  },
+  {
+   "title": "Wikimedia Commons: DIT-FFT-butterfly.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:DIT-FFT-butterfly.svg"
+  },
+  {
+   "title": "Frobenius Additive Fast Fourier Transform",
+   "url": "https://arxiv.org/abs/1802.03932"
+  },
+  {
+   "title": "Quantum Inverse Fast Fourier Transform",
+   "url": "https://arxiv.org/abs/2409.07983"
+  },
+  {
+   "title": "The Fast Fourier Transform Telescope",
+   "url": "https://arxiv.org/abs/0805.4414"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Fast Fourier transform\" (revision 1393408161), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

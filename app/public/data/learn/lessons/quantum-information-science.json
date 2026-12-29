@@ -1,0 +1,92 @@
+{
+ "id": "quantum-information-science",
+ "title": "Quantum information science",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T17:01:01+00:00",
+ "tldr": "Quantum information science is an interdisciplinary field that combines the principles of quantum mechanics, information theory, and computer science to explore how quantum phenomena can be harnessed for the processing, analysis, and transmission of information. Quantum information science covers both theoretical and experimental aspects of quantum physics, including the limits of what can be achieved with quantum information.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term quantum information theory is sometimes used, but it refers to the theoretical aspects of information processing and does not include experimental research. At its core, quantum information science explores how information behaves when stored and manipulated using quantum systems. Unlike classical information, which is encoded in bits that can only be 0 or 1, quantum information uses quantum bits or qubits that can exist simultaneously in multiple states because of superposition. Additionally, entanglement—a uniquely quantum linkage between particles—enables correlations that have no classical counterpart.\n\n### Scientific and engineering studies\n\nQuantum information science is inherently interdisciplinary, bringing together physics, computer science, mathematics, and engineering. It involves developing theoretical frameworks, designing quantum algorithms, constructing quantum hardware, and implementing quantum communication protocols.\n\nQuantum teleportation, entanglement and the manufacturing of quantum computers depend on a comprehensive understanding of quantum physics and engineering. Google and IBM, among others, have invested significantly in quantum computer hardware research, leading to significant progress in manufacturing quantum computers since the 2010s.\n\n### Related mathematical subjects\n\nQuantum algorithms and quantum complexity theory are two of the subjects in algorithms and computational complexity theory. In 1994, mathematician Peter Shor introduced a quantum algorithm for prime factorization that, with a quantum computer containing 4,000 logical qubits, could potentially break widely used ciphers like RSA and ECC, posing a major security threat. This led to increased investment in quantum computing research and the development of post-quantum cryptography to prepare for the fault-tolerant quantum computing (FTQC) era.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Continuous-variable quantum information",
+  "Quantum mechanics",
+  "Computer science",
+  "Quantum superposition",
+  "Quantum entanglement"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum information science?",
+   "back": "Quantum information science is an interdisciplinary field that combines the principles of quantum mechanics, information theory, and computer science to explore how quantum phenomena can be harnessed for the processing, analysis, and transmission of information. Quantum information science covers both theoretical and experimental aspects of quantum physics, including the limits of what can be achieved with quantum information."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Hello Quantum World! A rigorous, non-mathematical introduction to quantum information science",
+   "url": "https://arxiv.org/abs/2612.14278",
+   "summary": "Quantum information science promises to revolutionize computing, communication, and information processing by harnessing the remarkable properties of quantum mechanics. However, learning the fundamental principles of quantum information traditionally requires substantial mathematical preparation, particularly in linear algebra. Hello Quantum World! takes a different approach, offering a rigorous yet accessible introduction to quantum information science that requires no prior knowledge of quantum mechanics and no mathematics beyond the high-school level. Building on an intuitive pictorial formalism, this book introduces quantum states, gates, and circuits using simple shapes and visual…",
+   "published": "2026-12-09",
+   "authors": [
+    "Edwin Barnes",
+    "Sophia E. Economou"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "The interdisciplinary quantum information classroom: Themes from a survey of quantum information science instructors",
+   "url": "https://arxiv.org/abs/2202.05944",
+   "summary": "Interdisciplinary introduction to quantum information science (QIS) courses are proliferating at universities across the US, but the experiences of instructors in these courses have remained largely unexplored in the discipline-based education research (DBER) communities. Here, we address this gap by reporting on the findings of a survey of instructors teaching introduction to QIS courses at institutions across the US, primarily at the undergraduate or hybrid undergraduate/graduate level, as well as follow-up focus interviews with six individual instructors. Key themes from this analysis include challenges and opportunities associated with the diversity of instructor and student…",
+   "published": "2022-02-12",
+   "authors": [
+    "Josephine C. Meyer",
+    "Gina Passante",
+    "Steven J. Pollock",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Information Science and Nanotechnology",
+   "url": "https://arxiv.org/abs/0903.1204",
+   "summary": "In this note is touched upon an application of quantum information science (QIS) in nanotechnology area. The laws of quantum mechanics may be very important for nano-scale objects. A problem with simulating of quantum systems is well known and quantum computer was initially suggested by R. Feynman just as the way to overcome such difficulties. Mathematical methods developed in QIS also may be applied for description of nano-devices. Few illustrative examples are mentioned and they may be related with so-called fourth generation of nanotechnology products.",
+   "published": "2009-03-06",
+   "authors": [
+    "Alexander Yu. Vlasov"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum information science",
+   "url": "https://en.wikipedia.org/wiki/Quantum_information_science"
+  },
+  {
+   "title": "Hello Quantum World! A rigorous, non-mathematical introduction to quantum information science",
+   "url": "https://arxiv.org/abs/2612.14278"
+  },
+  {
+   "title": "The interdisciplinary quantum information classroom: Themes from a survey of quantum information science instructors",
+   "url": "https://arxiv.org/abs/2202.05944"
+  },
+  {
+   "title": "Quantum Information Science and Nanotechnology",
+   "url": "https://arxiv.org/abs/0903.1204"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum information science\" (revision 1389728593), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_information_science",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
