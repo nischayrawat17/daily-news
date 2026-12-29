@@ -1,0 +1,91 @@
+{
+ "id": "minimal-realization",
+ "title": "Minimal realization",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T06:11:07+00:00",
+ "tldr": "In control theory, given any transfer function, any state-space model that is both controllable and observable and has the same input-output behaviour as the transfer function is said to be a minimal realization of the transfer function. The realization is called \"minimal\" because it describes the system with the minimum number of states.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The minimum number of state variables required to describe a system equals the order of the differential equation; more state variables than the minimum can be defined. For example, a second order system can be defined by two or more state variables, with two being the minimal realization.\n\n### Gilbert's realization\n\nGiven a matrix transfer function, it is possible to directly construct a minimal state-space realization by using Gilbert's method (also known as Gilbert's realization).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Minimal realization?",
+   "back": "In control theory, given any transfer function, any state-space model that is both controllable and observable and has the same input-output behaviour as the transfer function is said to be a minimal realization of the transfer function. The realization is called \"minimal\" because it describes the system with the minimum number of states."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Sparse Representation Learning with Modified q-VAE towards Minimal Realization of World Model",
+   "url": "https://arxiv.org/abs/2208.03936",
+   "summary": "Extraction of low-dimensional latent space from high-dimensional observation data is essential to construct a real-time robot controller with a world model on the extracted latent space. However, there is no established method for tuning the dimension size of the latent space automatically, suffering from finding the necessary and sufficient dimension size, i.e. the minimal realization of the world model. In this study, we analyze and improve Tsallis-based variational autoencoder (q-VAE), and reveal that, under an appropriate configuration, it always facilitates making the latent space sparse. Even if the dimension size of the pre-specified latent space is redundant compared to the minimal…",
+   "published": "2022-08-08",
+   "authors": [
+    "Taisuke Kobayashi",
+    "Ryoma Watanuki"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Identification of MISO systems in Minimal Realization Form",
+   "url": "https://arxiv.org/abs/2008.05150",
+   "summary": "The paper is concerned with identifying transfer functions of individual input channels in minimal realization form of a Multi-Input Single Output (MISO) from the input-output data corrupted by the error in all the variables. Such a framework is commonly referred to as error-in-variables (EIV). A common approach in the existing methods for identification of MISO systems is to estimate a non-minimal order transfer function under a subset of simplistic assumptions like homoskedastic error variances, known order, and delay. In this work, we deal with the challenging problem of identifying order, delay in each input of minimal realization form separately while estimating the transfer functions.…",
+   "published": "2020-08-12",
+   "authors": [
+    "Chaithanya K. Donda",
+    "Deepak Maurya",
+    "Arun K. Tangirala",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Stability of input-output maps and their minimal realizations in state-linear, state-affine, LPV, and linear switched systems",
+   "url": "https://arxiv.org/abs/2607.03849",
+   "summary": "Stability is often assumed in learning and identification, yet it is rarely characterized directly from input--output data. We show that an input--output family admits a stable finite-dimensional state-linear realization iff it has finite Hankel-rank and its response decays uniformly with time; for state-linear realizable maps this decay is necessarily exponential. We extend these results to state-affine, LPV, and linear switched systems via suitable input-forgetting notions, and relate forgetting to decay of impulse responses (sub-Markov parameters). In all cases, the decay/forgetting rate determines the decay rate of every minimal realization.",
+   "published": "2026-07-04",
+   "authors": [
+    "Mihály Petreczky",
+    "Juan-Pablo Ortega",
+    "Florian Rossmannek",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Minimal realization",
+   "url": "https://en.wikipedia.org/wiki/Minimal_realization"
+  },
+  {
+   "title": "Sparse Representation Learning with Modified q-VAE towards Minimal Realization of World Model",
+   "url": "https://arxiv.org/abs/2208.03936"
+  },
+  {
+   "title": "Identification of MISO systems in Minimal Realization Form",
+   "url": "https://arxiv.org/abs/2008.05150"
+  },
+  {
+   "title": "Stability of input-output maps and their minimal realizations in state-linear, state-affine, LPV, and linear switched systems",
+   "url": "https://arxiv.org/abs/2607.03849"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Minimal realization\" (revision 1355387288), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Minimal_realization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

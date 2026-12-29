@@ -1,0 +1,92 @@
+{
+ "id": "data-exploration",
+ "title": "Data exploration",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T06:18:20+00:00",
+ "tldr": "Data exploration is an approach similar to initial data analysis, whereby a data analyst uses visual exploration to understand what is in a dataset and the characteristics of the data, rather than through traditional data management systems. These characteristics can include size or amount of data, completeness of the data, correctness of the data, possible relationships amongst data elements or files/tables in the data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Data exploration is typically conducted using a combination of automated and manual activities. Automated activities can include data profiling or data visualization or tabular reports to give the analyst an initial view into the data and an understanding of key characteristics. This is often followed by manual drill-down or filtering of the data to identify anomalies or patterns identified through the automated actions. Data exploration can also require manual scripting and queries into the data (e.g. using languages such as SQL or R) or using spreadsheets or similar tools to view the raw data.\n\n### Interactive Data Exploration\n\nThis area of data exploration has become an area of interest in the field of machine learning. This is a relatively new field and is still evolving. As its most basic level, a machine-learning algorithm can be fed a data set and can be used to identify whether a hypothesis is true based on the dataset. Common machine learning algorithms can focus on identifying specific patterns in the data. Many common patterns include regression and classification or clustering, but there are many possible patterns and algorithms that can be applied to data via machine learning.\n\nBy employing machine learning, it is possible to find patterns or relationships in the data that would be difficult or impossible to find via manual inspection, trial and error or traditional exploration techniques.\n\n### Software\n\n- Trifacta – a data preparation and analysis platform\n- Paxata – self-service data preparation software\n- Alteryx – data blending and advanced data analytics software\n- Microsoft Power BI - interactive visualization and data analysis tool\n- OpenRefine - a standalone open source desktop application for data clean-up and data transformation\n- Tableau software – interactive data visualization software",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Data exploration?",
+   "back": "Data exploration is an approach similar to initial data analysis, whereby a data analyst uses visual exploration to understand what is in a dataset and the characteristics of the data, rather than through traditional data management systems. These characteristics can include size or amount of data, completeness of the data, correctness of the data, possible relationships amongst data elements or files/tables in the data."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Human-Guided Data Exploration",
+   "url": "https://arxiv.org/abs/1804.03194",
+   "summary": "The outcome of the explorative data analysis (EDA) phase is vital for successful data analysis. EDA is more effective when the user interacts with the system used to carry out the exploration. In the recently proposed paradigm of iterative data mining the user controls the exploration by inputting knowledge in the form of patterns observed during the process. The system then shows the user views of the data that are maximally informative given the user's current knowledge. Although this scheme is good at showing surprising views of the data to the user, there is a clear shortcoming: the user cannot steer the process. In many real cases we want to focus on investigating specific questions…",
+   "published": "2018-04-09",
+   "authors": [
+    "Andreas Henelius",
+    "Emilia Oikarinen",
+    "Kai Puolamäki"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Supervised Visualization for Data Exploration",
+   "url": "https://arxiv.org/abs/2006.08701",
+   "summary": "Dimensionality reduction is often used as an initial step in data exploration, either as preprocessing for classification or regression or for visualization. Most dimensionality reduction techniques to date are unsupervised; they do not take class labels into account (e.g., PCA, MDS, t-SNE, Isomap). Such methods require large amounts of data and are often sensitive to noise that may obfuscate important patterns in the data. Various attempts at supervised dimensionality reduction methods that take into account auxiliary annotations (e.g., class labels) have been successfully implemented with goals of increased classification accuracy or improved data visualization. Many of these supervised…",
+   "published": "2020-06-15",
+   "authors": [
+    "Jake S. Rhodes",
+    "Adele Cutler",
+    "Guy Wolf",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Human-guided data exploration using randomisation",
+   "url": "https://arxiv.org/abs/1805.07725",
+   "summary": "An explorative data analysis system should be aware of what the user already knows and what the user wants to know of the data: otherwise the system cannot provide the user with the most informative and useful views of the data. We propose a principled way to do exploratory data analysis, where the user's background knowledge is modeled by a distribution parametrised by subsets of rows and columns in the data, called tiles. The user can also use tiles to describe his or her interests concerning relations in the data. We provide a computationally efficient implementation of this concept based on constrained randomisation. The implementation is used to model both the background knowledge and…",
+   "published": "2018-05-20",
+   "authors": [
+    "Kai Puolamäki",
+    "Emilia Oikarinen",
+    "Buse Atli",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Data exploration",
+   "url": "https://en.wikipedia.org/wiki/Data_exploration"
+  },
+  {
+   "title": "Human-Guided Data Exploration",
+   "url": "https://arxiv.org/abs/1804.03194"
+  },
+  {
+   "title": "Supervised Visualization for Data Exploration",
+   "url": "https://arxiv.org/abs/2006.08701"
+  },
+  {
+   "title": "Human-guided data exploration using randomisation",
+   "url": "https://arxiv.org/abs/1805.07725"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Data exploration\" (revision 1390208558), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Data_exploration",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

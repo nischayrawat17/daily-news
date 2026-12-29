@@ -1,0 +1,94 @@
+{
+ "id": "minimum-phase",
+ "title": "Minimum phase",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T06:15:10+00:00",
+ "tldr": "In control theory and signal processing, a linear, time-invariant system is said to be minimum-phase if the system and its inverse are causal and stable. The most general causal LTI transfer function can be uniquely factored into a series of an all-pass and a minimum phase system.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The system function is then the product of the two parts, and in the time domain the response of the system is the convolution of the two part responses. The difference between a minimum-phase and a general transfer function is that a minimum-phase system has all of the poles and zeros of its transfer function in the left half of the *s*-plane representation (in discrete time, respectively, inside the unit circle of the *z* plane). Since inverting a system function leads to poles turning to zeros and conversely, and poles on the right side (*s*-plane imaginary line) or outside (*z*-plane unit circle) of the complex plane lead to unstable systems, only the class of minimum-phase systems is closed under inversion.\n\n### Inverse system\n\nA system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℍ</mi></mrow></mstyle></mrow></math> is invertible if we can uniquely determine its input from its output. I.e., we can find a system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub></mstyle></mrow></math> such that if we apply <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℍ</mi></mrow></mstyle></mrow></math> followed by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub></mstyle></mrow></math>, we obtain the identity system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝕀</mi></mrow></mstyle></mrow></math>. (See Inverse matrix for a finite-dimensional analog). That is, <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mrow><mi>ℍ</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mi>𝕀</mi></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nSuppose that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>x</mi><mo>~</mo></mover></mstyle></mrow></math> is input to system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℍ</mi></mrow></mstyle></mrow></math> and gives output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo>~</mo></mover></mstyle></mrow></math>: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℍ</mi></mrow><mover><mi>x</mi><mo>~</mo></mover><mo stretchy=\"false\">=</mo><mover><mi>y</mi><mo>~</mo></mover><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nApplying the inverse system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub></mstyle></mrow></math> to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo>~</mo></mover></mstyle></mrow></math> gives <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mover><mi>y</mi><mo>~</mo></mover><mo stretchy=\"false\">=</mo><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mrow><mi>ℍ</mi></mrow><mover><mi>x</mi><mo>~</mo></mover><mo stretchy=\"false\">=</mo><mrow><mi>𝕀</mi></mrow><mover><mi>x</mi><mo>~</mo></mover><mo stretchy=\"false\">=</mo><mover><mi>x</mi><mo>~</mo></mover><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nSo we see that the inverse system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mi>i</mi><mi>n</mi><mi>v</mi></mrow></mrow></msub></mstyle></mrow></math> allows us to determine uniquely the input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>x</mi><mo>~</mo></mover></mstyle></mrow></math> from the output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>y</mi><mo>~</mo></mover></mstyle></mrow></math>.\n\nDiscrete-time example. Suppose that the system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℍ</mi></mrow></mstyle></mrow></math> is a discrete-time, linear, time-invariant (LTI) system described by the impulse response <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for n in Z. Additionally, suppose <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub></mstyle></mrow></math> has impulse response <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The cascade of two LTI systems is a convolution.\n\n### Minimum-phase system\n\nWhen we impose the constraints of causality and stability, the inverse system is unique; and the system <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℍ</mi></mrow></mstyle></mrow></math> and its inverse <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℍ</mi></mrow><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub></mstyle></mrow></math> are called minimum-phase. The causality and stability constraints in the discrete-time case are the following (for time-invariant systems where h is the system's impulse response, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">‖</mo><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">⋅</mo><msub><mo stretchy=\"false\">‖</mo><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> is the *ℓ*1 norm):\n\nCausality. <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>&lt;</mo><mn>0</mn></mstyle></mrow></math> and <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>h</mi><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn><mtext> </mtext><mi mathvariant=\"normal\">∀</mi><mi>n</mi><mo>&lt;</mo><mn>0.</mn></mstyle></mrow></math>\n\nStability. <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><mo stretchy=\"false\">|</mo><mi>h</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">‖</mo><mi>h</mi><msub><mo stretchy=\"false\">‖</mo><mrow><mn>1</mn></mrow></msub><mo>&lt;</mo><mi mathvariant=\"normal\">∞</mi></mstyle></mrow></math> and <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>n</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow><mrow><mi mathvariant=\"normal\">∞</mi></mrow></munderover><mo stretchy=\"false\">|</mo><msub><mi>h</mi><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">‖</mo><msub><mi>h</mi><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><msub><mo stretchy=\"false\">‖</mo><mrow><mn>1</mn></mrow></msub><mo>&lt;</mo><mi mathvariant=\"normal\">∞</mi><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nSee the article on stability for the analogous conditions for the continuous-time case.\n\n### Frequency analysis\n\nDiscrete-time frequency analysis. Performing frequency analysis for the discrete-time case will provide some insight. The time-domain equation is <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>h</mi><mo stretchy=\"false\">∗</mo><msub><mi>h</mi><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>δ</mi><mo stretchy=\"false\">(</mo><mi>n</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nApplying the Z-transform gives the following relation in the *z* domain: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><msub><mi>H</mi><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1.</mn></mstyle></mrow></math>\n\nFrom this relation, we realize that <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mrow><mtext>inv</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mi>H</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nFor simplicity, we consider only the case of a rational transfer function *H*(*z*). Causality and stability imply that all poles of *H*(*z*) must be strictly inside the unit circle (see stability). Suppose <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>A</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mi>D</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo>,</mo></mstyle></mrow></math> where *A*(*z*) and *D*(*z*) are polynomial in z. Causality and stability imply that the poles – the roots of *D*(*z*) – must be strictly inside the unit circle.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Signal processing",
+  "Frequency response",
+  "Impulse response",
+  "BIBO stability"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Minimum phase?",
+   "back": "In control theory and signal processing, a linear, time-invariant system is said to be minimum-phase if the system and its inverse are causal and stable. The most general causal LTI transfer function can be uniquely factored into a series of an all-pass and a minimum phase system."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Nonlinear Robust Periodic Output Regulation of Minimum Phase Systems",
+   "url": "https://arxiv.org/abs/2109.06504",
+   "summary": "In linear systems theory it's a well known fact that a regulator given by the cascade of an oscillatory dynamics, driven by some regulated variables, and of a stabiliser stabilising the cascade of the plant and of the oscillators has the ability of blocking on the steady state of the regulated variables any harmonics matched with the ones of the oscillators. This is the well-celebrated internal model principle. In this paper we are interested to follow the same design route for a controlled plant that is a nonlinear and periodic system with period T : we add a bunch of linear oscillators, embedding n o harmonics that are multiple of 2$π$/T , driven by a \"regulated variable\" of the nonlinear…",
+   "published": "2021-09-14",
+   "authors": [
+    "Daniele Astolfi",
+    "Laurent Praly",
+    "Lorenzo Marconi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Hybrid Systems, Iterative Learning Control, and Non-minimum Phase",
+   "url": "https://arxiv.org/abs/2102.13070",
+   "summary": "Hybrid systems have steadily grown in popularity over the last few decades because they ease the task of modeling complicated nonlinear systems. Legged locomotion, robotic manipulation, and additive manufacturing are representative examples of systems benefiting from hybrid modeling. They are also prime examples of repetitive processes; gait cycles in walking, product assembly tasks in robotic manipulation, and material deposition in additive manufacturing. Thus, they would also benefit substantially from Iterative Learning Control (ILC), a class of feedforward controllers for repetitive systems that achieve high performance in output reference tracking by learning from the errors of past…",
+   "published": "2021-02-25",
+   "authors": [
+    "Isaac A. Spiegel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimal Controller Identification for multivariable non-minimum phase systems",
+   "url": "https://arxiv.org/abs/2305.18938",
+   "summary": "This paper extends the formulation of a data-driven control method - the Optimal Controller Identification (OCI) - to cope with non-minimum phase (NMP) systems, without a priori knowledge of the NMP transmission zero, i.e. without obtaining a prior model of the plant - as in any data-driven approach. The method is based on the Model Reference paradigm, in which the desired closed-loop performance is specified by means of a closed-loop transfer function - the reference model. Considering a convenient parametrization of the latter and a flexible performance criterion, it is possible to identify the NMP transmission zeros of the plant along with the optimal controller parameters, as it will be…",
+   "published": "2023-05-30",
+   "authors": [
+    "D. D. Huff",
+    "L. Campestrini",
+    "G. R. Gonçalves da Silva",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Minimum phase",
+   "url": "https://en.wikipedia.org/wiki/Minimum_phase"
+  },
+  {
+   "title": "Nonlinear Robust Periodic Output Regulation of Minimum Phase Systems",
+   "url": "https://arxiv.org/abs/2109.06504"
+  },
+  {
+   "title": "Hybrid Systems, Iterative Learning Control, and Non-minimum Phase",
+   "url": "https://arxiv.org/abs/2102.13070"
+  },
+  {
+   "title": "Optimal Controller Identification for multivariable non-minimum phase systems",
+   "url": "https://arxiv.org/abs/2305.18938"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Minimum phase\" (revision 1367496530), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Minimum_phase",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

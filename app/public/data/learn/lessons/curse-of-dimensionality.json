@@ -1,0 +1,94 @@
+{
+ "id": "curse-of-dimensionality",
+ "title": "Curse of dimensionality",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T06:11:41+00:00",
+ "tldr": "The curse of dimensionality refers to various phenomena that arise when analyzing and organizing data in high-dimensional spaces that do not occur in low-dimensional settings such as the three-dimensional physical space of everyday experience. The expression was coined by Richard E. Bellman when considering problems in dynamic programming.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The curse generally refers to issues that arise when the number of datapoints is small (in a suitably defined sense) relative to the intrinsic dimension of the data. Dimensionally cursed phenomena occur in domains such as numerical analysis, sampling, combinatorics, machine learning, data mining and databases. The common theme of these problems is that when the dimensionality increases, the volume of the space increases so fast that the available data becomes sparse. In order to obtain a reliable result, the amount of data needed often grows exponentially with the dimensionality.\n\n### Domains\n\nCombinatorics. In some problems, each variable can take one of several discrete values, or the range of possible values is divided to give a finite number of possibilities. As the number of measurable variables increases, the number of the possible combinations of values also increases; this effect is known as the combinatorial explosion. Even in the simplest case of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi></mstyle></mrow></math> binary variables, the number of possible combinations already is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mn>2</mn><mrow><mi>d</mi></mrow></msup></mstyle></mrow></math>, exponential in the dimensionality. Naively, each additional dimension doubles the effort needed to try all combinations.\n\nSampling. There is an exponential increase in volume associated with adding extra dimensions to a mathematical space. For example, 102 = 100 evenly spaced sample points suffice to sample a unit interval (try to visualize a \"1-dimensional\" cube, i.e.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Sampling (signal processing)",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Curse of dimensionality?",
+   "back": "The curse of dimensionality refers to various phenomena that arise when analyzing and organizing data in high-dimensional spaces that do not occur in low-dimensional settings such as the three-dimensional physical space of everyday experience. The expression was coined by Richard E. Bellman when considering problems in dynamic programming."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Why and When Can Deep -- but Not Shallow -- Networks Avoid the Curse of Dimensionality: a Review",
+   "url": "https://arxiv.org/abs/1611.00740",
+   "summary": "The paper characterizes classes of functions for which deep learning can be exponentially better than shallow learning. Deep convolutional networks are a special case of these conditions, though weight sharing is not the main reason for their exponential advantage.",
+   "published": "2016-11-02",
+   "authors": [
+    "Tomaso Poggio",
+    "Hrushikesh Mhaskar",
+    "Lorenzo Rosasco",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Curse of Dimensionality in Neural Network Optimization",
+   "url": "https://arxiv.org/abs/2502.05360",
+   "summary": "This paper demonstrates that when a shallow neural network with a Lipschitz continuous activation function is trained using either empirical or population risk to approximate a target function that is $r$ times continuously differentiable on $[0,1]^d$, the population risk may not decay at a rate faster than $t^{-\\frac{4r}{d-2r}}$, where $t$ denotes the time parameter of the gradient flow dynamics. This result highlights the presence of the curse of dimensionality in the optimization computation required to achieve a desired accuracy. Instead of analyzing parameter evolution directly, the training dynamics are examined through the evolution of the parameter distribution under the…",
+   "published": "2025-02-07",
+   "authors": [
+    "Sanghoon Na",
+    "Haizhao Yang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Breaking the curse of dimensionality in structured density estimation",
+   "url": "https://arxiv.org/abs/2410.07685",
+   "summary": "We consider the problem of estimating a structured multivariate density, subject to Markov conditions implied by an undirected graph. In the worst case, without Markovian assumptions, this problem suffers from the curse of dimensionality. Our main result shows how the curse of dimensionality can be avoided or greatly alleviated under the Markov property, and applies to arbitrary graphs. While existing results along these lines focus on sparsity or manifold assumptions, we introduce a new graphical quantity called \"graph resilience\" and show how it controls the sample complexity. Surprisingly, although one might expect the sample complexity of this problem to scale with local graph…",
+   "published": "2024-10-10",
+   "authors": [
+    "Robert A. Vandermeulen",
+    "Wai Ming Tai",
+    "Bryon Aragam"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Curse of dimensionality",
+   "url": "https://en.wikipedia.org/wiki/Curse_of_dimensionality"
+  },
+  {
+   "title": "Why and When Can Deep -- but Not Shallow -- Networks Avoid the Curse of Dimensionality: a Review",
+   "url": "https://arxiv.org/abs/1611.00740"
+  },
+  {
+   "title": "Curse of Dimensionality in Neural Network Optimization",
+   "url": "https://arxiv.org/abs/2502.05360"
+  },
+  {
+   "title": "Breaking the curse of dimensionality in structured density estimation",
+   "url": "https://arxiv.org/abs/2410.07685"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Curse of dimensionality\" (revision 1393651015), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Curse_of_dimensionality",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

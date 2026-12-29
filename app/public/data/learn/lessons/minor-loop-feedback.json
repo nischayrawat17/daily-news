@@ -1,0 +1,43 @@
+{
+ "id": "minor-loop-feedback",
+ "title": "Minor loop feedback",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T06:16:57+00:00",
+ "tldr": "Minor loop feedback is a classical method used to design stable robust linear feedback control systems using feedback loops around sub-systems within the overall feedback loop. The method is sometimes called *minor loop synthesis* in college textbooks, some government documents.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The method is suitable for design by graphical methods and was used before digital computers became available. In World War 2 this method was used to design gun laying control systems. It is still used now, but not always referred to by name. It is often discussed within the context of Bode plot methods. Minor loop feedback can be used to stabilize opamps.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Telescope position servo. This example is slightly simplified (no gears between the motor and the load) from the control system for the Harlan J. Smith Telescope at the McDonald Observatory. In the figure there are three feedback loops: current control loop, velocity control loop and position control loop. The last is the main loop. The other two are minor loops. The forward path, considering only the forward path without the minor loop feedback, has three unavoidable phase shifting stages. The motor inductance and winding resistance form a low-pass filter with a bandwidth around 200 Hz. Acceleration to velocity is an integrator and velocity to position is an integrator. This would have a total phase shift of 180 to 270 degrees. Simply connecting position feedback would almost always result in unstable behaviour.\n\nCurrent control loop.",
+ "connections": [
+  "Feedback",
+  "Negative feedback",
+  "Bode plot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Minor loop feedback?",
+   "back": "Minor loop feedback is a classical method used to design stable robust linear feedback control systems using feedback loops around sub-systems within the overall feedback loop. The method is sometimes called *minor loop synthesis* in college textbooks, some government documents."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Minor loop feedback",
+   "url": "https://en.wikipedia.org/wiki/Minor_loop_feedback"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Minor loop feedback\" (revision 1358744173), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Minor_loop_feedback",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

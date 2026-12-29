@@ -1,0 +1,107 @@
+{
+ "id": "quantum-neural-network",
+ "title": "Quantum neural network",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T06:12:45+00:00",
+ "tldr": "Quantum neural networks (QNN) are computational neural network models which are based on the principles of quantum mechanics. The first ideas on quantum neural computation were published independently in 1995 by Subhash Kak and Ron Chrisley, engaging with the theory of quantum mind, which posits that quantum effects play a role in cognitive function.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "However, typical research in quantum neural networks involves combining classical artificial neural network models (which are widely used in machine learning for the important task of pattern recognition) with the advantages of quantum information in order to develop more efficient algorithms. One important motivation for these investigations is the difficulty to train classical neural networks, especially in big data applications. The hope is that features of quantum computing such as quantum parallelism or the effects of interference and entanglement can be used as resources. Since the technological implementation of a quantum computer is still in a premature stage, such quantum neural network models are mostly theoretical proposals that await their full implementation in physical experiments.\n\n### Training\n\nQuantum neural networks can be theoretically trained similarly to training classical/artificial neural networks. A key difference lies in communication between the layers of a neural networks. For classical neural networks, at the end of a given operation, the current perceptron copies its output to the next layer of perceptron(s) in the network. However, in a quantum neural network, where each perceptron is a qubit, this would violate the no-cloning theorem. A proposed generalized solution to this is to replace the classical fan-out method with an arbitrary unitary that spreads out, but does not copy, the output of one qubit to the next layer of qubits. Using this fan-out Unitary (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>U</mi><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math>) with a dummy state qubit in a known state (Ex.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Quantum neural network research is still in its infancy, and a conglomeration of proposals and ideas of varying scope and mathematical rigor have been put forward. Most of them are based on the idea of replacing classical binary or McCulloch–Pitts neurons with a qubit (which can be called a \"quron\"), resulting in neural units that can be in a superposition of the state 'firing' and 'resting'.\n\nQuantum perceptrons. A lot of proposals attempt to find a quantum equivalent for the perceptron unit from which neural nets are constructed. A problem is that nonlinear activation functions do not immediately correspond to the mathematical structure of quantum theory, since a quantum evolution is described by linear operations and leads to probabilistic observation.",
+ "connections": [
+  "Neural network (machine learning)",
+  "Quantum mechanics",
+  "Neural computation",
+  "Quantum machine learning",
+  "Pattern recognition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantum neural network?",
+   "back": "Quantum neural networks (QNN) are computational neural network models which are based on the principles of quantum mechanics. The first ideas on quantum neural computation were published independently in 1995 by Subhash Kak and Ron Chrisley, engaging with the theory of quantum mind, which posits that quantum effects play a role in cognitive function."
+  }
+ ],
+ "figure": {
+  "file": "Neural_Network_-_basic_scheme_with_legends.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Neural_Network_-_basic_scheme_with_legends.png/960px-Neural_Network_-_basic_scheme_with_legends.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Neural_Network_-_basic_scheme_with_legends.png",
+  "description": "Useful in illustrating how neural networks, both classical and quantum, are most frequently implemented",
+  "author": "fdecomite",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Quantum neural network",
+   "url": "https://arxiv.org/abs/quant-ph/0107012v2",
+   "summary": "It is suggested that a quantum neural network (QNN), a type of artificial neural network, can be built using the principles of quantum information processing. The input and output qubits in the QNN can be implemented by optical modes with different polarization, the weights of the QNN can be implemented by optical beam splitters and phase shifters",
+   "published": "2001-07-03",
+   "authors": [
+    "M. V. Altaisky"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Neural Network Compression",
+   "url": "https://arxiv.org/abs/2207.01578",
+   "summary": "Model compression, such as pruning and quantization, has been widely applied to optimize neural networks on resource-limited classical devices. Recently, there are growing interest in variational quantum circuits (VQC), that is, a type of neural network on quantum computers (a.k.a., quantum neural networks). It is well known that the near-term quantum devices have high noise and limited resources (i.e., quantum bits, qubits); yet, how to compress quantum neural networks has not been thoroughly studied. One might think it is straightforward to apply the classical compression techniques to quantum scenarios. However, this paper reveals that there exist differences between the compression of…",
+   "published": "2022-07-04",
+   "authors": [
+    "Zhirui Hu",
+    "Peiyan Dong",
+    "Zhepeng Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Measurement-Induced Quantum Neural Network",
+   "url": "https://arxiv.org/abs/2603.19200",
+   "summary": "We introduce a measurement-induced quantum neural network (MINN), an adaptive monitored-circuit architecture in which mid-circuit measurement outcomes determine the entangling gates in subsequent layers. In contrast to standard monitored circuits where sites and gates are sampled randomly, the gates are parametrized and variational, producing correlated history-dependent dynamics and injecting nonlinearity through measurement back-action. A generic MINN is not expected to be efficiently classically simulable. To demonstrate feasibility, we study a matchgate MINN that admits exact fermionic simulation and can be trained with gradient estimators. We apply the architecture to continuous…",
+   "published": "2026-03-19",
+   "authors": [
+    "Paul Argyle",
+    "Djamil Lakhdar-Hamina",
+    "Sarah H. Miller",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantum neural network",
+   "url": "https://en.wikipedia.org/wiki/Quantum_neural_network"
+  },
+  {
+   "title": "Wikimedia Commons: Neural_Network_-_basic_scheme_with_legends.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Neural_Network_-_basic_scheme_with_legends.png"
+  },
+  {
+   "title": "Quantum neural network",
+   "url": "https://arxiv.org/abs/quant-ph/0107012v2"
+  },
+  {
+   "title": "Quantum Neural Network Compression",
+   "url": "https://arxiv.org/abs/2207.01578"
+  },
+  {
+   "title": "Measurement-Induced Quantum Neural Network",
+   "url": "https://arxiv.org/abs/2603.19200"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantum neural network\" (revision 1376377741), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantum_neural_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

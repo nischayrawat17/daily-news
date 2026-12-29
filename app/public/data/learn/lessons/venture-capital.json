@@ -1,0 +1,93 @@
+{
+ "id": "venture-capital",
+ "title": "Venture capital",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-29T06:13:23+00:00",
+ "tldr": "Venture capital (VC) is a form of private equity financing provided by firms or funds to startup, early-stage, and emerging companies, that have been deemed to have high growth potential or that have demonstrated high growth in terms of number of employees, annual revenue, scale of operations, etc. Venture capital firms or funds invest in these early-stage companies in exchange for equity, or an ownership stake. Venture capitalists take on the risk of financing start-ups in the hopes that some of the companies they support will become successful.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Because startups face high uncertainty, VC investments have high rates of failure. Start-ups are usually based on an innovative technology or business model and often come from high technology industries such as information technology (IT) or biotechnology. Pre-seed and seed rounds are the initial stages of funding for a startup company, typically occurring early in its development. During a seed round, entrepreneurs seek investment from angel investors, venture capital firms, or other sources to finance the initial operations and development of their business idea.\n\n### Financing\n\nObtaining venture capital is substantially different from raising debt or a loan. Lenders have a legal right to interest on a loan and repayment of the capital irrespective of the success or failure of a business. Venture capital is invested in exchange for an equity stake in the business. The return of the venture capitalist as a shareholder depends on the growth and profitability of the business. This return is generally earned when the venture capitalist \"exits\" by selling its shareholdings when the business is sold to another owner.\n\nVenture capitalists are typically very selective in deciding what to invest in, with a Stanford survey of venture capitalists revealing that 100 companies were considered for every company receiving financing.\n\n### Firms and funds\n\nVenture capitalist. A venture capitalist, or sometimes simply called a capitalist, is a person who makes capital investments in companies in exchange for an equity stake. The venture capitalist is often expected to bring managerial and technical expertise, as well as capital, to their investments. A venture capital fund refers to a pooled investment vehicle (in the United States, often an LP or LLC) that primarily invests the financial capital of third-party investors in enterprises that are too risky for the standard capital markets or bank loans. These funds are typically managed by a venture capital firm, which often employs individuals with technology backgrounds (scientists, researchers), business training and/or deep industry experience.\n\n### Role in employment\n\nEvery year, there are nearly 2 million businesses created in the US, but only 600–800 get venture capital funding. According to the National Venture Capital Association, 11% of private sector jobs come from venture-backed companies and venture-backed revenue accounts for 21% of US GDP.",
+ "history": "Modern venture capital first emerged in the post-World War II era. The American Research and Development Corporation (ARDC) was established in 1946 by Georges Doriot, who is regarded as the \"father of venture capitalism,\" Karl Compton, and Ralph Flanders. As the first institutional private equity firm to combine funds from non-family sources, ARDC was a trailblazer that made it possible for corporate and institutional investors to support early-stage startups.\n\nTechnological advancements, especially in the field of artificial intelligence, caused the industry to grow significantly. By 2025, a significant portion of venture capital funding worldwide went to artificial intelligence companies. AI startups accounted for 61% of all venture capital investments made worldwide in 2025, totaling $258.7 billion out of $427.1 billion, according to an OECD analysis.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Clean technology",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Venture capital?",
+   "back": "Venture capital (VC) is a form of private equity financing provided by firms or funds to startup, early-stage, and emerging companies, that have been deemed to have high growth potential or that have demonstrated high growth in terms of number of employees, annual revenue, scale of operations, etc. Venture capital firms or funds invest in these early-stage companies in exchange for equity, or an ownership stake. Venture capitalists take on the risk of financing start-ups in the hopes that some of the companies they support will become successful."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Sustainable Venture Capital",
+   "url": "https://arxiv.org/abs/2209.10518",
+   "summary": "Sustainability initiatives are set to benefit greatly from the growing involvement of venture capital, in the same way that other technological endeavours have been enabled and accelerated in the post-war period. With the spoils increasingly being shared between shareholders and other stakeholders, this requires a more nuanced view than the finance-first methodologies deployed to date. Indeed, it is possible for a venture-backed sustainability startup to deliver outstanding results to society in general without returning a cent to investors, though the most promising outcomes deliver profit with purpose, satisfying all stakeholders in ways that make existing 'extractive' venture capital…",
+   "published": "2022-09-13",
+   "authors": [
+    "Sam Johnston"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "VCBench: Benchmarking LLMs in Venture Capital",
+   "url": "https://arxiv.org/abs/2509.14448",
+   "summary": "Benchmarks such as SWE-bench and ARC-AGI demonstrate how shared datasets accelerate progress toward artificial general intelligence (AGI). We introduce VCBench, the first benchmark for predicting founder success in venture capital (VC), a domain where signals are sparse, outcomes are uncertain, and even top investors perform modestly. At inception, the market index achieves a precision of 1.9%. Y Combinator outperforms the index by a factor of 1.7x, while tier-1 firms are 2.9x better. VCBench provides 9,000 anonymized founder profiles, standardized to preserve predictive features while resisting identity leakage, with adversarial tests showing more than 90% reduction in re-identification…",
+   "published": "2025-09-17",
+   "authors": [
+    "Rick Chen",
+    "Joseph Ternasky",
+    "Afriyie Samuel Kwesi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Probabilistic Modeling of Venture Capital Portfolio Outliers",
+   "url": "https://arxiv.org/abs/2602.07761",
+   "summary": "In this paper, we define probabilistic measures for venture portfolio performance based on individual outlier probability for each investment and the dependence across investments. This work is inspired by loan portfolio modeling against default risk used in banking. In mathematical terms, we calculate the probability distribution of the sum of N non-homogeneous Boolean outcomes (investments becoming outliers) that are correlated through common factors such as overall market conditions and sector effects. Specifically, we implemented a latent-factor model in which each investment's success is the exceedance of a Gaussian latent variable composed of idiosyncratic returns and returns from…",
+   "published": "2026-02-08",
+   "authors": [
+    "Kensei Sakamoto",
+    "Hasan Ugur Koyluoglu",
+    "Fuat Alican",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Venture capital",
+   "url": "https://en.wikipedia.org/wiki/Venture_capital"
+  },
+  {
+   "title": "Sustainable Venture Capital",
+   "url": "https://arxiv.org/abs/2209.10518"
+  },
+  {
+   "title": "VCBench: Benchmarking LLMs in Venture Capital",
+   "url": "https://arxiv.org/abs/2509.14448"
+  },
+  {
+   "title": "Probabilistic Modeling of Venture Capital Portfolio Outliers",
+   "url": "https://arxiv.org/abs/2602.07761"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Venture capital\" (revision 1392807477), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Venture_capital",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

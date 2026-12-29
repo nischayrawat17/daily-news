@@ -1,0 +1,96 @@
+{
+ "id": "data-augmentation",
+ "title": "Data augmentation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-29T06:15:27+00:00",
+ "tldr": "Data augmentation is a statistical technique which allows maximum likelihood estimation from incomplete data. Data augmentation has important applications in Bayesian analysis, and the technique is widely used in machine learning to reduce overfitting when training machine learning models, achieved by training models on several slightly-modified copies of existing data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Synthetic oversampling techniques for traditional machine learning\n\nSynthetic Minority Over-sampling Technique (SMOTE) is a method used to address imbalanced datasets in machine learning. In such datasets, the number of samples in different classes varies significantly, leading to biased model performance. For example, in a medical diagnosis dataset with 90 samples representing healthy individuals and only 10 samples representing individuals with a particular disease, traditional algorithms may struggle to accurately classify the minority class. SMOTE rebalances the dataset by generating synthetic samples for the minority class.\n\n### Data augmentation for image classification\n\nWhen convolutional neural networks grew larger in mid-1990s, there was a lack of data to use, especially considering that some part of the overall dataset should be spared for later testing. It was proposed to perturb existing data with affine transformations to create new examples with the same labels, which were complemented by so-called elastic distortions in 2003, and the technique was widely used as of 2010s. Data augmentation can enhance CNN performance and acts as a countermeasure against CNN profiling attacks.\n\nData augmentation has become fundamental in image classification, enriching training dataset diversity to improve model generalization and performance.\n\n### Data augmentation for signal processing\n\nResidual or block bootstrap can be used for time series augmentation.\n\nBiological signals. Synthetic data augmentation is of paramount importance for machine learning classification, particularly for biological data, which tend to be high dimensional and scarce. The applications of robotic control and augmentation in disabled and able-bodied subjects still rely mainly on subject-specific analyses. Data scarcity is notable in signal processing problems such as for Parkinson's Disease Electromyography signals, which are difficult to source - Zanini, et al. noted that it is possible to use a generative adversarial network (in particular, a DCGAN) to perform style transfer in order to generate synthetic electromyographic signals that corresponded to those exhibited by sufferers of Parkinson's Disease.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Data augmentation?",
+   "back": "Data augmentation is a statistical technique which allows maximum likelihood estimation from incomplete data. Data augmentation has important applications in Bayesian analysis, and the technique is widely used in machine learning to reduce overfitting when training machine learning models, achieved by training models on several slightly-modified copies of existing data."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Survey on Face Data Augmentation",
+   "url": "https://arxiv.org/abs/1904.11685",
+   "summary": "The quality and size of training set have great impact on the results of deep learning-based face related tasks. However, collecting and labeling adequate samples with high quality and balanced distributions still remains a laborious and expensive work, and various data augmentation techniques have thus been widely used to enrich the training dataset. In this paper, we systematically review the existing works of face data augmentation from the perspectives of the transformation types and methods, with the state-of-the-art approaches involved. Among all these approaches, we put the emphasis on the deep learning-based works, especially the generative adversarial networks which have been…",
+   "published": "2019-04-26",
+   "authors": [
+    "Xiang Wang",
+    "Kai Wang",
+    "Shiguo Lian"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Comprehensive Survey on Data Augmentation",
+   "url": "https://arxiv.org/abs/2405.09591",
+   "summary": "Data augmentation is a series of techniques that generate high-quality artificial data by manipulating existing data samples. By leveraging data augmentation techniques, AI models can achieve significantly improved applicability in tasks involving scarce or imbalanced datasets, thereby substantially enhancing AI models' generalization capabilities. Existing literature surveys only focus on a certain type of specific modality data and categorize these methods from modality-specific and operation-centric perspectives, which lacks a consistent summary of data augmentation methods across multiple modalities and limits the comprehension of how existing data samples serve the data augmentation…",
+   "published": "2024-05-15",
+   "authors": [
+    "Zaitian Wang",
+    "Pengfei Wang",
+    "Kunpeng Liu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Data Augmentation Approaches for NLP",
+   "url": "https://arxiv.org/abs/2105.03075",
+   "summary": "Data augmentation has recently seen increased interest in NLP due to more work in low-resource domains, new tasks, and the popularity of large-scale neural networks that require large amounts of training data. Despite this recent upsurge, this area is still relatively underexplored, perhaps due to the challenges posed by the discrete nature of language data. In this paper, we present a comprehensive and unifying survey of data augmentation for NLP by summarizing the literature in a structured manner. We first introduce and motivate data augmentation for NLP, and then discuss major methodologically representative approaches. Next, we highlight techniques that are used for popular NLP…",
+   "published": "2021-05-07",
+   "authors": [
+    "Steven Y. Feng",
+    "Varun Gangal",
+    "Jason Wei",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Data augmentation",
+   "url": "https://en.wikipedia.org/wiki/Data_augmentation"
+  },
+  {
+   "title": "A Survey on Face Data Augmentation",
+   "url": "https://arxiv.org/abs/1904.11685"
+  },
+  {
+   "title": "A Comprehensive Survey on Data Augmentation",
+   "url": "https://arxiv.org/abs/2405.09591"
+  },
+  {
+   "title": "A Survey of Data Augmentation Approaches for NLP",
+   "url": "https://arxiv.org/abs/2105.03075"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Data augmentation\" (revision 1368922770), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Data_augmentation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
