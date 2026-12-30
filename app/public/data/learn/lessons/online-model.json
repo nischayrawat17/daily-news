@@ -1,0 +1,92 @@
+{
+ "id": "online-model",
+ "title": "Online model",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T13:47:18+00:00",
+ "tldr": "An online model is a mathematical model which tracks and mirrors a plant or process in real-time, and which is implemented with some form of automatic adaptivity to compensate for model degradation over time.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Relationship to other kinds of models\n\nAn online model is also sometimes referred to as an \"online simulator\" or \"online system\".\n\nAn online model is related to the concept of real-time simulation, as an online model runs in real-time by definition. Conversely, a real-time simulation is not necessarily an online model as it by definition does not require adaptivity in either states or parameters.\n\nWhile many models are adjusted to better fit historical data, traditionally this is done in campaigns or during initial design, and often this is done either manually or with a combination of mathematical and manual methods. By contrast, online models include some automatic procedure to adapt to new process data.\n\n### Techniques\n\nThe concepts of online models have origins in control engineering.\n\nOnline models have three commonalities:\n\n- feeding the same control and disturbance signals to the model as is fed to the plant,\n- synchronizing simulation clock with the real-world clock, and\n- adaptivity: adjustment in states and/or parameters at regular intervals by feedback from measurements.\n\nOne important aspect of bringing a model online is parameter estimation. By some means the parameters of the online model should match the real plant for the model to be a useful analog. System identification and estimation theory describe techniques to estimate values of unknown parameters.",
+ "history": "Online models are an aspect of process simulation that deals with the use of estimation techniques to ensure that the state and parameter of the process model are as close a match as possible to the real plant.\n\nReasons that models may need to be taken online include that it is not possible to find offline data for the entire range of operating conditions or that the process is time-varying .\n\nParameter estimation can also be used as a technique to capture the influence of effects that are not explicitly modeled, in which case parameters may need to take on values that differ from text-book or table values.",
+ "researcher_talk": null,
+ "real_world": "An online model as defined here has the useful property that it closely resembles the real plant, and for this reason the online model can at any time be used to assess planned changes in operations, either for control, for optimization and for different operational tasks to be performed. It can then be used amongst other things for real-time monitoring, de-bottlenecking or plant redesign, or for \"what-if\" analysis.\n\nAnalyzing trends of how estimated parameters and states in the updated model have changed over time may itself be useful for detecting errors or events in that have occurred during operation and influenced the plant.",
+ "connections": [
+  "Estimation theory",
+  "Data assimilation",
+  "Kalman filter"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Online model?",
+   "back": "An online model is a mathematical model which tracks and mirrors a plant or process in real-time, and which is implemented with some form of automatic adaptivity to compensate for model degradation over time."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Online Model-based Anomaly Detection in Multivariate Time Series: Taxonomy, Survey, Research Challenges and Future Directions",
+   "url": "https://arxiv.org/abs/2408.03747",
+   "summary": "Time-series anomaly detection plays an important role in engineering processes, like development, manufacturing and other operations involving dynamic systems. These processes can greatly benefit from advances in the field, as state-of-the-art approaches may aid in cases involving, for example, highly dimensional data. To provide the reader with understanding of the terminology, this survey introduces a novel taxonomy where a distinction between online and offline, and training and inference is made. Additionally, it presents the most popular data sets and evaluation metrics used in the literature, as well as a detailed analysis. Furthermore, this survey provides an extensive overview of…",
+   "published": "2024-08-07",
+   "authors": [
+    "Lucas Correia",
+    "Jan-Christoph Goos",
+    "Philipp Klein",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Conformal online model aggregation",
+   "url": "https://arxiv.org/abs/2403.15527",
+   "summary": "Conformal prediction equips machine learning models with a reasonable notion of uncertainty quantification without making strong distributional assumptions. It wraps around any prediction model and converts point predictions into set predictions with a predefined marginal coverage guarantee. However, conformal prediction only works if we fix the underlying machine learning model in advance. A relatively unaddressed issue in conformal prediction is that of model selection and/or aggregation: given a set of prediction models, which one should we conformalize? This paper suggests that instead of performing model selection, it can be prudent and practical to perform conformal set aggregation in…",
+   "published": "2024-03-22",
+   "authors": [
+    "Matteo Gasparin",
+    "Aaditya Ramdas"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bayesian Online Model Selection",
+   "url": "https://arxiv.org/abs/2602.17958",
+   "summary": "Online model selection in Bayesian bandits raises a fundamental exploration challenge: When an environment instance is sampled from a prior distribution, how can we design an adaptive strategy that explores multiple bandit learners and competes with the best one in hindsight? We address this problem by introducing a new Bayesian algorithm for online model selection in stochastic bandits. We prove an oracle-style guarantee of $O\\left( d^* M \\sqrt{T} + \\sqrt{(MT)} \\right)$ on the Bayesian regret, where $M$ is the number of base learners, $d^*$ is the regret coefficient of the optimal base learner, and $T$ is the time horizon. We also validate our method empirically across a range of…",
+   "published": "2026-02-20",
+   "authors": [
+    "Aida Afshar",
+    "Yuke Zhang",
+    "Aldo Pacchiano"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Online model",
+   "url": "https://en.wikipedia.org/wiki/Online_model"
+  },
+  {
+   "title": "Online Model-based Anomaly Detection in Multivariate Time Series: Taxonomy, Survey, Research Challenges and Future Directions",
+   "url": "https://arxiv.org/abs/2408.03747"
+  },
+  {
+   "title": "Conformal online model aggregation",
+   "url": "https://arxiv.org/abs/2403.15527"
+  },
+  {
+   "title": "Bayesian Online Model Selection",
+   "url": "https://arxiv.org/abs/2602.17958"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Online model\" (revision 1287677050), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Online_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

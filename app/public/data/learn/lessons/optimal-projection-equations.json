@@ -1,0 +1,42 @@
+{
+ "id": "optimal-projection-equations",
+ "title": "Optimal projection equations",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T13:48:19+00:00",
+ "tldr": "In control theory, optimal projection equations constitute necessary and sufficient conditions for a locally optimal reduced-order LQG controller. The linear-quadratic-Gaussian (LQG) control problem is one of the most fundamental optimal control problems.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It concerns uncertain linear systems disturbed by additive white Gaussian noise, incomplete state information (i.e. not all the state variables are measured and available for feedback) also disturbed by additive white Gaussian noise and quadratic costs. Moreover, the solution is unique and constitutes a linear dynamic feedback control law that is easily computed and implemented. Finally the LQG controller is also fundamental to the optimal perturbation control of non-linear systems. The LQG controller itself is a dynamic system like the system it controls. Both systems have the same state dimension. Therefore, implementing the LQG controller may be problematic if the dimension of the system state is large. The reduced-order LQG problem (fixed-order LQG problem) overcomes this by fixing a-priori the number of states of the LQG controller. This problem is more difficult to solve because it is no longer separable.\n\n### Mathematical problem formulation and solution\n\nContinuous-time. The reduced-order LQG control problem is almost identical to the conventional full-order LQG control problem. Let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> represent the state of the reduced-order LQG controller. Then the only difference is that the state dimension <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>n</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><msub><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of the LQG controller is a-priori fixed to be smaller than <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">=</mo><mi>d</mi><mi>i</mi><mi>m</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, the state dimension of the controlled system.\n\nThe reduced-order LQG controller is represented by the following equations:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mo>˙</mo></mover><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi>A</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><msub><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>B</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>K</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mrow><mo>(</mo><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><msub><mi>C</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><msub><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>)</mo></mrow><mo>,</mo><msub><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝐱</mi></mrow><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐮</mi></mrow><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><msub><mi>L</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><msub><mover><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">̂</mo></mover><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThese equations are deliberately stated in a format that equals that of the conventional full-order LQG controller.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Optimal control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Optimal projection equations?",
+   "back": "In control theory, optimal projection equations constitute necessary and sufficient conditions for a locally optimal reduced-order LQG controller. The linear-quadratic-Gaussian (LQG) control problem is one of the most fundamental optimal control problems."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Optimal projection equations",
+   "url": "https://en.wikipedia.org/wiki/Optimal_projection_equations"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Optimal projection equations\" (revision 1310959722), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Optimal_projection_equations",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

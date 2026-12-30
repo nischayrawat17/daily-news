@@ -1,0 +1,94 @@
+{
+ "id": "embedding-machine-learning",
+ "title": "Embedding (machine learning)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T13:49:07+00:00",
+ "tldr": "In machine learning, embedding is a representation learning technique that maps complex, high-dimensional data into a lower-dimensional vector space of numerical vectors.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Technique\n\nIt also denotes the resulting representation, where meaningful patterns or relationships are preserved. As a technique, it learns these vectors from data like words, images, or user interactions, differing from manually designed methods such as one-hot encoding. This process reduces complexity and captures key features without needing prior knowledge of the domain.\n\n### Similarity\n\nIn natural language processing, words or concepts may be represented as feature vectors, where similar concepts are mapped to nearby vectors. The resulting embeddings vary by type, including word embeddings for text (e.g., Word2Vec), image embeddings for visual data, and knowledge graph embeddings for knowledge graphs, each tailored to tasks like natural language processing, computer vision, or recommendation systems. This dual role enhances model efficiency and accuracy by automating feature extraction and revealing latent similarities across diverse applications.\n\nTo measure the distance between two embeddings, a similarity measure can be used to find the overall similarity of the concepts represented by the embeddings.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning",
+  "Reinforcement learning",
+  "Representation learning",
+  "Word embedding",
+  "Feature (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Embedding?",
+   "back": "In machine learning, embedding is a representation learning technique that maps complex, high-dimensional data into a lower-dimensional vector space of numerical vectors."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Locally Linear Embedding and its Variants: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2011.10925",
+   "summary": "This is a tutorial and survey paper for Locally Linear Embedding (LLE) and its variants. The idea of LLE is fitting the local structure of manifold in the embedding space. In this paper, we first cover LLE, kernel LLE, inverse LLE, and feature fusion with LLE. Then, we cover out-of-sample embedding using linear reconstruction, eigenfunctions, and kernel mapping. Incremental LLE is explained for embedding streaming data. Landmark LLE methods using the Nystrom approximation and locally linear landmarks are explained for big data embedding. We introduce the methods for parameter selection of number of neighbors using residual variance, Procrustes statistics, preservation neighborhood error,…",
+   "published": "2020-11-22",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi",
+    "Fakhri Karray",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Stochastic Neighbor Embedding with Gaussian and Student-t Distributions: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2009.10301",
+   "summary": "Stochastic Neighbor Embedding (SNE) is a manifold learning and dimensionality reduction method with a probabilistic approach. In SNE, every point is consider to be the neighbor of all other points with some probability and this probability is tried to be preserved in the embedding space. SNE considers Gaussian distribution for the probability in both the input and embedding spaces. However, t-SNE uses the Student-t and Gaussian distributions in these spaces, respectively. In this tutorial and survey paper, we explain SNE, symmetric SNE, t-SNE (or Cauchy-SNE), and t-SNE with general degrees of freedom. We also cover the out-of-sample extension and acceleration for these methods.",
+   "published": "2020-09-22",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Ali Ghodsi",
+    "Fakhri Karray",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Concept Embedding Analysis: A Review",
+   "url": "https://arxiv.org/abs/2203.13909",
+   "summary": "Deep neural networks (DNNs) have found their way into many applications with potential impact on the safety, security, and fairness of human-machine-systems. Such require basic understanding and sufficient trust by the users. This motivated the research field of explainable artificial intelligence (XAI), i.e. finding methods for opening the \"black-boxes\" DNNs represent. For the computer vision domain in specific, practical assessment of DNNs requires a globally valid association of human interpretable concepts with internals of the model. The research field of concept (embedding) analysis (CA) tackles this problem: CA aims to find global, assessable associations of humanly interpretable…",
+   "published": "2022-03-25",
+   "authors": [
+    "Gesina Schwalbe"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Embedding (machine learning)",
+   "url": "https://en.wikipedia.org/wiki/Embedding_(machine_learning)"
+  },
+  {
+   "title": "Locally Linear Embedding and its Variants: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2011.10925"
+  },
+  {
+   "title": "Stochastic Neighbor Embedding with Gaussian and Student-t Distributions: Tutorial and Survey",
+   "url": "https://arxiv.org/abs/2009.10301"
+  },
+  {
+   "title": "Concept Embedding Analysis: A Review",
+   "url": "https://arxiv.org/abs/2203.13909"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Embedding (machine learning)\" (revision 1375060623), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Embedding_(machine_learning)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

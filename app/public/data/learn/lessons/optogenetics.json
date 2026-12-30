@@ -1,0 +1,102 @@
+{
+ "id": "optogenetics",
+ "title": "Optogenetics",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T13:49:05+00:00",
+ "tldr": "Optogenetics is a biological technique used to characterize and manipulate the activity of neurons or other cell types with light. This is achieved by expression of light-sensitive ion channels, pumps or enzymes in the target brain cells.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A specialization of this field is nano-optogenetics. On the level of individual cells, light-activated enzymes and transcription factors allow precise control of biochemical signaling pathways. In systems neuroscience, the ability to control the activity of a genetically defined set of neurons has been used to understand their contribution to decision making, learning, fear memory, mating, addiction, feeding, and locomotion. In a medical application of optogenetic technology, vision was partially restored in a blind patient with retinitis pigmentosa. Beyond individual cells, optogenetic techniques have been introduced to map the functional connectivity of the brain*.* By altering the activity of neurons and recording the activity of other cells using imaging and electrophysiology techniques, researchers can identify the statistical dependencies between cells and brain regions.\n\n### Description\n\nOptogenetics provides millisecond-scale temporal precision which allows the experimenter to keep pace with fast biological information processing. Optogenetics by definition must operate on the millisecond timescale to allow addition or deletion of precise activity patterns within specific cells in the brains of intact animals (see Figure 1) and keep pace with optical control. This can be done with electrical recordings (\"optrodes\") or with biosensing reporter proteins created through the fusion of fluorescent proteins to detector proteins. Beyond its scientific impact, optogenetics represents an important case study in the value of both ecological conservation and in the importance of pure basic science.\n\n### Technique\n\nThe technique of using optogenetics is flexible and adaptable to the experimenter's needs. Cation-selective channelrhodopsins (e.g. ChR2) are used to excite neurons, anion-conducting channelrhodopsins (e.g. GtACR2) inhibit neuronal activity. Combining these tools into a single construct (e.g. BiPOLES) allows for both inhibition and excitation, depending on the wavelength of illumination.\n\nIntroducing the microbial opsin into a specific subset of cells is challenging. One popular approach is to introduce an engineered viral vector that contains the optogenetic actuator gene attached to a specific promoter, such as CAMKIIα, allowing for some level of specificity.\n\n### Technical challenges and limitations\n\nSelective expression. One of the main problems of optogenetics is that not all the cells in question may express the microbial opsin gene at the same level. Thus, even illumination with a defined light intensity will have variable effects on individual cells. Optogenetic stimulation of neurons in the brain is less controlled as the light intensity drops from the light source. Due to this, it remains difficult to target opsin to defined subcellular compartments. Restricting the opsin to specific regions of the plasma membrane such as dendrites, somata or axon terminals provides a more robust understanding of neuronal circuitry.\n\nMathematical modelling shows that selective expression of opsin in specific cell types can dramatically alter the dynamical behavior of the neural circuitry.",
+ "history": "In 1979, Francis Crick suggested that controlling all cells of one type in the brain, while leaving the others more or less unaltered, is a real challenge for neuroscience. Crick speculated that a technology using light might be useful to control neuronal activity with temporal and spatial precision but at the time there was no technique to make neurons responsive to light.\n\nBy the early 1990s LC Katz and E Callaway had shown that light could uncage glutamate. Heberle and Büldt in 1994 had already shown functional heterologous expression of a bacteriorhodopsin for light-activated ion flow in yeast. In 1995, Georg Nagel, Ernst Bamberg and their colleagues tried the heterologous expression of microbial rhodopsins (also bacteriorhodopsin and also in a non-neural system, Xenopus oocytes) and showed light-induced current.",
+ "researcher_talk": null,
+ "real_world": "The field of optogenetics has furthered the fundamental scientific understanding of how specific cell types contribute to the function of biological tissues such as neural circuits *in vivo*. On the clinical side, optogenetics-driven research has led to insights into restoring with light[1], Parkinson's disease and other neurological and psychiatric disorders such as autism, Schizophrenia, drug abuse, anxiety, and depression. An experimental treatment for blindness involves a channel rhodopsin expressed in ganglion cells, stimulated with light patterns from engineered goggles.\n\nAmygdala. Optogenetic approaches have been used to map neural circuits in the amygdala that contribute to fear conditioning.",
+ "connections": [
+  "Cyborg",
+  "Emerging technologies"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Optogenetics?",
+   "back": "Optogenetics is a biological technique used to characterize and manipulate the activity of neurons or other cell types with light. This is achieved by expression of light-sensitive ion channels, pumps or enzymes in the target brain cells."
+  }
+ ],
+ "figure": {
+  "file": "2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png/960px-2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png",
+  "page": "https://commons.wikimedia.org/wiki/File:2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png",
+  "description": "Optogenetics",
+  "author": "Guido4",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Switching-time bioprocess control with pulse-width-modulated optogenetics",
+   "url": "https://arxiv.org/abs/2511.22893",
+   "summary": "Biotechnology can benefit from dynamic control to improve production efficiency. In this context, optogenetics enables modulation of gene expression using light as an external input, allowing fine-tuning of protein levels to unlock dynamic metabolic control and regulation of cell growth. Optogenetic systems can be actuated by light intensity. However, relying solely on intensity-driven control (i.e., signal amplitude) may fail to properly tune optogenetic bioprocesses when the dose-response relationship (i.e., light intensity versus gene-expression strength) is steep. In these cases, tunability is effectively constrained to either fully active or fully repressed gene expression, with little…",
+   "published": "2025-11-28",
+   "authors": [
+    "Sebastián Espinel-Ríos"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A System-on-Chip for Closed-loop Optogenetic Sleep Modulation",
+   "url": "https://arxiv.org/abs/2108.12261",
+   "summary": "Stimulation of target neuronal populations using optogenetic techniques during specific sleep stages has begun to elucidate the mechanisms and effects of sleep. To conduct closed-loop optogenetic sleep studies in untethered animals, we designed a fully integrated, low-power system-on-chip (SoC) for real-time sleep stage classification and stage-specific optical stimulation. The SoC consists of a 4-channel analog front-end for recording polysomnography signals, a mixed-signal machine-learning (ML) core, and a 16-channel optical stimulation back-end. A novel ML algorithm and innovative circuit design techniques improved the online classification performance while minimizing power consumption.…",
+   "published": "2021-07-17",
+   "authors": [
+    "Xilin Liu",
+    "Andrew G. Richardson"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Active learning of neural population dynamics using two-photon holographic optogenetics",
+   "url": "https://arxiv.org/abs/2412.02529",
+   "summary": "Recent advances in techniques for monitoring and perturbing neural populations have greatly enhanced our ability to study circuits in the brain. In particular, two-photon holographic optogenetics now enables precise photostimulation of experimenter-specified groups of individual neurons, while simultaneous two-photon calcium imaging enables the measurement of ongoing and induced activity across the neural population. Despite the enormous space of potential photostimulation patterns and the time-consuming nature of photostimulation experiments, very little algorithmic work has been done to determine the most effective photostimulation patterns for identifying the neural population dynamics.…",
+   "published": "2024-12-03",
+   "authors": [
+    "Andrew Wagenmaker",
+    "Lu Mi",
+    "Marton Rozsa",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Optogenetics",
+   "url": "https://en.wikipedia.org/wiki/Optogenetics"
+  },
+  {
+   "title": "Wikimedia Commons: 2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png",
+   "url": "https://commons.wikimedia.org/wiki/File:2026-Nobel-Prize-Channelrhodopsin-Hegasy_Illustration.png"
+  },
+  {
+   "title": "Switching-time bioprocess control with pulse-width-modulated optogenetics",
+   "url": "https://arxiv.org/abs/2511.22893"
+  },
+  {
+   "title": "A System-on-Chip for Closed-loop Optogenetic Sleep Modulation",
+   "url": "https://arxiv.org/abs/2108.12261"
+  },
+  {
+   "title": "Active learning of neural population dynamics using two-photon holographic optogenetics",
+   "url": "https://arxiv.org/abs/2412.02529"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Optogenetics\" (revision 1388515185), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Optogenetics",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

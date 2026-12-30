@@ -1,0 +1,108 @@
+{
+ "id": "double-descent",
+ "title": "Double descent",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T13:47:26+00:00",
+ "tldr": "Double descent in statistics and machine learning is the phenomenon where a model's error rate on the test set initially decreases with the number of parameters, then peaks, then decreases again. This phenomenon has been considered surprising, as it contradicts assumptions about overfitting in classical machine learning.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The increase usually occurs near the interpolation threshold, where the number of parameters is the same as the number of training data points (the model is *just* large enough to fit the training data). Or, more precisely, it is the maximum number of samples on which the model/training procedure achieves approximately on average 0 training error.\n\n### Theoretical models\n\nDouble descent occurs in linear regression with isotropic Gaussian covariates and isotropic Gaussian noise.\n\nA model of double descent at the thermodynamic limit has been analyzed using the replica trick, and the result has been confirmed numerically.\n\nA number of works have suggested that double descent can be explained using the concept of effective dimension: While a network may have a large number of parameters, in practice only a subset of those parameters are relevant for generalization performance, as measured by the local Hessian curvature. This explanation is formalized through PAC-Bayes compression-based generalization bounds, which show that less complex models are expected to generalize better under a Solomonoff prior.",
+ "history": "Early observations of what would later be called double descent in specific models date back to 1989.\n\nThe term \"double descent\" was coined by Belkin et al. in 2019, when the phenomenon gained popularity as a broader concept exhibited by many models. The latter development was prompted by a perceived contradiction between the conventional wisdom that too many parameters in the model result in a significant overfitting error (an extrapolation of the bias–variance tradeoff), and the empirical observations in the 2010s that some modern machine learning techniques tend to perform better with larger models.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Double descent?",
+   "back": "Double descent in statistics and machine learning is the phenomenon where a model's error rate on the test set initially decreases with the number of parameters, then peaks, then decreases again. This phenomenon has been considered surprising, as it contradicts assumptions about overfitting in classical machine learning."
+  }
+ ],
+ "figure": {
+  "file": "Double_descent_in_a_two-layer_neural_network_(Figure_3a_from_Rocks_et_al._2022).png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Double_descent_in_a_two-layer_neural_network_%28Figure_3a_from_Rocks_et_al._2022%29.png/960px-Double_descent_in_a_two-layer_neural_network_%28Figure_3a_from_Rocks_et_al._2022%29.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Double_descent_in_a_two-layer_neural_network_(Figure_3a_from_Rocks_et_al._2022).png",
+  "description": "A plot used as an illustration of the double descent phenomenon in deep learning in [1] (\"test error falls, rises, then falls as a ratio of parameters to data\"). From the original publication: \"we plot the training error, test error, bias, and variance as a function of αp=Np/M for fixed αf<1 (more…",
+  "author": "Jason W. Rocks and Pankaj Mehta",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Distilling Double Descent",
+   "url": "https://arxiv.org/abs/2102.06849",
+   "summary": "Distillation is the technique of training a \"student\" model based on examples that are labeled by a separate \"teacher\" model, which itself is trained on a labeled dataset. The most common explanations for why distillation \"works\" are predicated on the assumption that student is provided with \\emph{soft} labels, \\eg probabilities or confidences, from the teacher model. In this work, we show, that, even when the teacher model is highly overparameterized, and provides \\emph{hard} labels, using a very large held-out unlabeled dataset to train the student model can result in a model that outperforms more \"traditional\" approaches. Our explanation for this phenomenon is based on recent work on…",
+   "published": "2021-02-13",
+   "authors": [
+    "Andrew Cotter",
+    "Aditya Krishna Menon",
+    "Harikrishna Narasimhan",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bayesian Double Descent",
+   "url": "https://arxiv.org/abs/2507.07338",
+   "summary": "Double descent is a phenomenon of over-parameterized statistical models such as deep neural networks which have a re-descending property in their risk function. As the complexity of the model increases, risk exhibits a U-shaped region due to the traditional bias-variance trade-off, then as the number of parameters equals the number of observations and the model becomes one of interpolation where the risk can be unbounded and finally, in the over-parameterized region, it re-descends -- the double descent effect. Our goal is to show that this has a natural Bayesian interpretation. We also show that this is not in conflict with the traditional Occam's razor -- simpler models are preferred to…",
+   "published": "2025-07-09",
+   "authors": [
+    "Nick Polson",
+    "Vadim Sokolov"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optimal Regularization Can Mitigate Double Descent",
+   "url": "https://arxiv.org/abs/2003.01897",
+   "summary": "Recent empirical and theoretical studies have shown that many learning algorithms -- from linear regression to neural networks -- can have test performance that is non-monotonic in quantities such the sample size and model size. This striking phenomenon, often referred to as \"double descent\", has raised questions of if we need to re-think our current understanding of generalization. In this work, we study whether the double-descent phenomenon can be avoided by using optimal regularization. Theoretically, we prove that for certain linear regression models with isotropic data distribution, optimally-tuned $\\ell_2$ regularization achieves monotonic test performance as we grow either the sample…",
+   "published": "2020-03-04",
+   "authors": [
+    "Preetum Nakkiran",
+    "Prayaag Venkat",
+    "Sham Kakade",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Double descent",
+   "url": "https://en.wikipedia.org/wiki/Double_descent"
+  },
+  {
+   "title": "Wikimedia Commons: Double_descent_in_a_two-layer_neural_network_(Figure_3a_from_Rocks_et_al._2022).png",
+   "url": "https://commons.wikimedia.org/wiki/File:Double_descent_in_a_two-layer_neural_network_(Figure_3a_from_Rocks_et_al._2022).png"
+  },
+  {
+   "title": "Distilling Double Descent",
+   "url": "https://arxiv.org/abs/2102.06849"
+  },
+  {
+   "title": "Bayesian Double Descent",
+   "url": "https://arxiv.org/abs/2507.07338"
+  },
+  {
+   "title": "Optimal Regularization Can Mitigate Double Descent",
+   "url": "https://arxiv.org/abs/2003.01897"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Double descent\" (revision 1371816298), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Double_descent",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "ancilla-bit",
+ "title": "Ancilla bit",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T13:48:05+00:00",
+ "tldr": "Ancilla bits are extra bits (units of information) used in computing paradigms requiring reversible operations, such as classical reversible computing and quantum computing. Unlike classical computing, where bits can be freely set to 0 or 1, reversible computation requires all operations on computer memory to be invertible.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Ancilla bits, whose initial state is known, provide the necessary \"workspace\" for performing operations that would otherwise erase information. They play a crucial role in implementing complex logic gates and enabling universal computation within these reversible models. In quantum computing, and unless explicitly established otherwise, the values of ancilla (qu)bits require uncomputation, as they may otherwise carry unwanted entanglement and will likely invalidate the result of the computation. Ancilla bits can simplify complex operations. For example, an ancilla bit can be used to control a Toffoli gate, effectively turning it into a simpler gate like a controlled NOT or a NOT gate.\n\n### Number of bits required\n\nFor classical reversible computation, a constant number O(1) of ancilla bits is necessary and sufficient for universal computation. While additional ancilla bits aren't strictly required, they can provide extra working space, leading to simpler circuit constructions using fewer logic gates.\n\n### Ancilla qubits\n\nThe concept of ancilla bit can be extended for quantum computing in terms of ancilla qubits, that can be used for example in quantum error correction. One notable example for the use of ancilla qubits in quantum computing is the Deutsch–Jozsa algorithm.\n\nQuantum catalysis uses ancilla qubits to store entangled states that enable tasks that would not normally be possible with local operations and classical communication (LOCC).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum computing",
+  "Uncomputation",
+  "Quantum entanglement",
+  "Controlled NOT gate",
+  "Quantum error correction"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Ancilla bit?",
+   "back": "Ancilla bits are extra bits (units of information) used in computing paradigms requiring reversible operations, such as classical reversible computing and quantum computing. Unlike classical computing, where bits can be freely set to 0 or 1, reversible computation requires all operations on computer memory to be invertible."
+  }
+ ],
+ "figure": {
+  "file": "NOT_gate_with_5_controls_constructed_from_4_Toffoli_gates_and_3_ancilla_bits.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/NOT_gate_with_5_controls_constructed_from_4_Toffoli_gates_and_3_ancilla_bits.png",
+  "page": "https://commons.wikimedia.org/wiki/File:NOT_gate_with_5_controls_constructed_from_4_Toffoli_gates_and_3_ancilla_bits.png",
+  "description": "An example of ancilla bits being used to construct a large gate out of smaller gates. A NOT gate with 5 controls is created out of 4 Toffoli gates (NOT gates with 2 controls) and 3 ancilla bits. The ancilla bits are trashed in the process (because no uncomputation is done).",
+  "author": "Craig Gidney",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Reversible Logic Synthesis with Minimal Usage of Ancilla Bits",
+   "url": "https://arxiv.org/abs/1506.03777",
+   "summary": "Reversible logic has attracted much research interest over the last few decades, especially due to its application in quantum computing. In the construction of reversible gates from basic gates, ancilla bits are commonly used to remove restrictions on the type of gates that a certain set of basic gates generates. With unlimited ancilla bits, many gates (such as Toffoli and Fredkin) become universal reversible gates. However, ancilla bits can be expensive to implement, thus making the problem of minimizing necessary ancilla bits a practical topic. This thesis explores the problem of reversible logic synthesis using a single base gate and a few ancilla bits. Two base gates are discussed: a…",
+   "published": "2015-06-10",
+   "authors": [
+    "Siyao Xu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Realizing Ternary Quantum Switching Networks without Ancilla Bits",
+   "url": "https://arxiv.org/abs/quant-ph/0509192v1",
+   "summary": "This paper investigates the synthesis of quantum networks built to realize ternary switching circuits in the absence of ancilla bits. The results we established are twofold. The first shows that ternary Swap, ternary Not and ternary Toffoli gates are universal for the realization of arbitrary $n\\times n$ ternary quantum switching networks without ancilla bits. The second result proves that all $n\\times n$ quantum ternary networks can be generated by Not, Controlled-Not, Multiply-Two, and Toffoli gates. Our approach is constructive. key words: ternary quantum logic synthesis, quantum circuit optimization, group theory.",
+   "published": "2005-09-27",
+   "authors": [
+    "Guowu Yang",
+    "Xiaoyu Song",
+    "Marek Perkowski",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "All Optical Cellular Quantum Computer having Ancilla Bits for Operations in Each Cell",
+   "url": "https://arxiv.org/abs/quant-ph/0002004v2",
+   "summary": "A quantum cellular network with a qubit and ancilla bits in each cell is proposed. The whole circuit works only with the help of external optical pulse sequences. In the operation, some of the ancilla bits are activated, and autonomous single- and two-qubit operations are made. In the sleep mode of a cell, the decoherence of the qubit is negligibly small. Since only two cells at most are active at once, the coherence can be maintained for a sufficiently long time for practical purposes. A device structure using a quantum dot array with possible operation and measurement schemes is also proposed.",
+   "published": "2000-02-01",
+   "authors": [
+    "Toshio Ohshima"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Ancilla bit",
+   "url": "https://en.wikipedia.org/wiki/Ancilla_bit"
+  },
+  {
+   "title": "Wikimedia Commons: NOT_gate_with_5_controls_constructed_from_4_Toffoli_gates_and_3_ancilla_bits.png",
+   "url": "https://commons.wikimedia.org/wiki/File:NOT_gate_with_5_controls_constructed_from_4_Toffoli_gates_and_3_ancilla_bits.png"
+  },
+  {
+   "title": "Reversible Logic Synthesis with Minimal Usage of Ancilla Bits",
+   "url": "https://arxiv.org/abs/1506.03777"
+  },
+  {
+   "title": "Realizing Ternary Quantum Switching Networks without Ancilla Bits",
+   "url": "https://arxiv.org/abs/quant-ph/0509192v1"
+  },
+  {
+   "title": "All Optical Cellular Quantum Computer having Ancilla Bits for Operations in Each Cell",
+   "url": "https://arxiv.org/abs/quant-ph/0002004v2"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Ancilla bit\" (revision 1328209212), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Ancilla_bit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
