@@ -1,0 +1,95 @@
+{
+ "id": "empirical-risk-minimization",
+ "title": "Empirical risk minimization",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T21:07:23+00:00",
+ "tldr": "In statistical learning theory, the principle of empirical risk minimization defines a family of learning algorithms based on evaluating performance over a known and fixed dataset. The core idea is based on an application of the law of large numbers; more specifically, we cannot know exactly how well a predictive algorithm will work in practice (i.e. the \"true risk\") because we do not know the true distribution of the data, but we can instead estimate and optimize the performance of the algorithm on a known set of training data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The performance over the known set of training data is referred to as the \"empirical risk\".\n\n### Formal definition\n\nIn general, the risk <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>R</mi><mo stretchy=\"false\">(</mo><mi>h</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> cannot be computed because the distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is unknown to the learning algorithm. However, given a sample of iid training data points, we can compute an estimate, called the *empirical risk*, by computing the average of the loss function over the training set; more formally, computing the expectation with respect to the empirical measure:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mspace width=\"-0.167em\"></mspace><msub><mi>R</mi><mrow><mrow><mtext>emp</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>h</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac></mrow><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mi>L</mi><mo stretchy=\"false\">(</mo><mi>h</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThe empirical risk minimization principle states that the learning algorithm should choose a hypothesis <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>h</mi><mo stretchy=\"false\">̂</mo></mover></mstyle></mrow></math> which minimizes the empirical risk over the hypothesis class <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℋ</mi></mrow></mstyle></mrow></math>:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>h</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">=</mo><mrow><munder><mrow><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">r</mi><mi mathvariant=\"normal\">g</mi><mspace width=\"0.167em\"></mspace><mi mathvariant=\"normal\">m</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">n</mi></mrow><mrow><mi>h</mi><mo stretchy=\"false\">∈</mo><mrow><mi>ℋ</mi></mrow></mrow></munder></mrow><mspace width=\"0.167em\"></mspace><msub><mi>R</mi><mrow><mrow><mtext>emp</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>h</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThus, the learning algorithm defined by the empirical risk minimization principle consists in solving the above optimization problem.\n\n### Properties\n\nGuarantees for the performance of empirical risk minimization depend strongly on the function class selected as well as the distributional assumptions made. In general, distribution-free methods are too coarse, and do not lead to practical bounds. However, they are still useful in deriving asymptotic properties of learning algorithms, such as consistency. In particular, distribution-free bounds on the performance of empirical risk minimization given a fixed function class can be derived using bounds on the VC complexity of the function class.\n\nFor simplicity, considering the case of binary classification tasks, it is possible to bound the probability of the selected classifier, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ϕ</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> being much worse than the best possible classifier <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>ϕ</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup></mstyle></mrow></math>.\n\n### Tilted empirical risk minimization\n\nTilted empirical risk minimization is a machine learning technique used to modify standard loss functions like squared error, by introducing a tilt parameter. This parameter dynamically adjusts the weight of data points during training, allowing the algorithm to focus on specific regions or characteristics of the data distribution. Tilted empirical risk minimization is particularly useful in scenarios with imbalanced data or when there is a need to emphasize errors in certain parts of the prediction space.",
+ "history": "The following situation is a general setting of many supervised learning problems. There are two spaces of objects <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Y</mi></mstyle></mrow></math> and we would like to learn a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mi>h</mi><mo stretchy=\"false\">:</mo><mi>X</mi><mo stretchy=\"false\">→</mo><mi>Y</mi></mstyle></mrow></math> (often called *hypothesis*) which outputs an object <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">∈</mo><mi>Y</mi></mstyle></mrow></math>, given <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mi>X</mi></mstyle></mrow></math>. To do so, there is a *training set* of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> examples <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>X</mi></mstyle></mrow></math> is an input and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mi>Y</mi></mstyle></mrow></math> is the corresponding response that is desired from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\nTo put it more formally, assuming that there is a joint probability distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> over <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Y</mi></mstyle></mrow></math>, and that the training set consists of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math> instances <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtext> </mtext><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">…</mo><mo>,</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>n</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>n</mi></mrow></msub><mo stretchy=\"false\">)</mo></mstyle></mrow></math> drawn i.i.d. from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The assumption of a joint probability distribution allows for the modelling of uncertainty in predictions (e.g. from noise in data) because <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi></mstyle></mrow></math> is not a deterministic function of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>, but rather a random variable with conditional distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for a fixed <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Statistical learning theory",
+  "Active learning (machine learning)",
+  "Apprenticeship learning",
+  "Deep learning",
+  "Few-shot learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Empirical risk minimization?",
+   "back": "In statistical learning theory, the principle of empirical risk minimization defines a family of learning algorithms based on evaluating performance over a known and fixed dataset. The core idea is based on an application of the law of large numbers; more specifically, we cannot know exactly how well a predictive algorithm will work in practice (i.e. the \"true risk\") because we do not know the true distribution of the data, but we can instead estimate and optimize the performance of the algorithm on a known set of training data."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Explainable Empirical Risk Minimization",
+   "url": "https://arxiv.org/abs/2009.01492",
+   "summary": "The successful application of machine learning (ML) methods becomes increasingly dependent on their interpretability or explainability. Designing explainable ML systems is instrumental to ensuring transparency of automated decision-making that targets humans. The explainability of ML methods is also an essential ingredient for trustworthy artificial intelligence. A key challenge in ensuring explainability is its dependence on the specific human user (\"explainee\"). The users of machine learning methods might have vastly different background knowledge about machine learning principles. One user might have a university degree in machine learning or related fields, while another user might have…",
+   "published": "2020-09-03",
+   "authors": [
+    "L. Zhang",
+    "G. Karakasidis",
+    "A. Odnoblyudova",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Tilted Empirical Risk Minimization",
+   "url": "https://arxiv.org/abs/2007.01162",
+   "summary": "Empirical risk minimization (ERM) is typically designed to perform well on the average loss, which can result in estimators that are sensitive to outliers, generalize poorly, or treat subgroups unfairly. While many methods aim to address these problems individually, in this work, we explore them through a unified framework -- tilted empirical risk minimization (TERM). In particular, we show that it is possible to flexibly tune the impact of individual losses through a straightforward extension to ERM using a hyperparameter called the tilt. We provide several interpretations of the resulting framework: We show that TERM can increase or decrease the influence of outliers, respectively, to…",
+   "published": "2020-07-02",
+   "authors": [
+    "Tian Li",
+    "Ahmad Beirami",
+    "Maziar Sanjabi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Universality of empirical risk minimization",
+   "url": "https://arxiv.org/abs/2202.08832",
+   "summary": "We study a general class of optimization problems with decision variable $\\boldsymbolΘ \\in \\mathbb{R}^{p \\times k}$ and cost function which is the sum of $n$ terms, each dependent on $\\boldsymbolΘ$ through the $k$-dimensional projection $\\boldsymbolΘ^\\top \\boldsymbol{x}_i$, where $\\boldsymbol{x}_i$, $i \\leq n$ are i.i.d. random vectors. This setting is general enough to include examples of current interest in statistical physics, high-dimensional statistics, and statistical learning theory. We consider the proportional asymptotics $n, p \\to \\infty$, with $n/p = Θ(1)$, and prove that, whenever there exists a minimizer satisfying a suitable generalization of a \"delocalization\" condition, the…",
+   "published": "2022-02-17",
+   "authors": [
+    "Andrea Montanari",
+    "Basil Saeed"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Empirical risk minimization",
+   "url": "https://en.wikipedia.org/wiki/Empirical_risk_minimization"
+  },
+  {
+   "title": "Explainable Empirical Risk Minimization",
+   "url": "https://arxiv.org/abs/2009.01492"
+  },
+  {
+   "title": "Tilted Empirical Risk Minimization",
+   "url": "https://arxiv.org/abs/2007.01162"
+  },
+  {
+   "title": "Universality of empirical risk minimization",
+   "url": "https://arxiv.org/abs/2202.08832"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Empirical risk minimization\" (revision 1315640497), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Empirical_risk_minimization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

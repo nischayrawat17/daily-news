@@ -1,0 +1,87 @@
+{
+ "id": "perceptual-control-theory",
+ "title": "Perceptual control theory",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T21:08:26+00:00",
+ "tldr": "Perceptual control theory (PCT) is a model of behavior based on the properties of negative feedback control loops. A control loop maintains a sensed variable at or near a reference value by means of the effects of its outputs upon that variable, as mediated by physical properties of the environment.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In engineering control theory, reference values are set by a user outside the system. An example is a thermostat. In a living organism, reference values for controlled perceptual variables are endogenously maintained. Biological homeostasis and reflexes are simple, low-level examples. The discovery of mathematical principles of control introduced a way to model a negative feedback loop closed through the environment (circular causation), which spawned perceptual control theory. It differs fundamentally from some models in behavioral and cognitive psychology that model stimuli as causes of behavior (linear causation). PCT research is published in experimental psychology, neuroscience, ethology, anthropology, linguistics, sociology, robotics, developmental psychology, organizational psychology and management, and a number of other fields.\n\n### Principles and differences from other theories\n\nThe perceptual control theory is deeply rooted in biological cybernetics, systems biology and control theory and the related concept of feedback loops. Unlike some models in behavioral and cognitive psychology it sets out from the concept of circular causality. It shares, therefore, its theoretical foundation with the concept of plant control, but it is distinct from it by emphasizing the control of the internal representation of the physical world.\n\nThe plant control theory focuses on neuro-computational processes of movement generation, once a decision for generating the movement has been taken. PCT spotlights the embeddedness of agents in their environment.\n\n### The methodology of modeling, and PCT as model\n\nThe principal datum in PCT methodology is the controlled variable. The fundamental step of PCT research, the test for controlled variables, begins with the slow and gentle application of disturbing influences to the state of a variable in the environment which the researcher surmises is already under control by the observed organism. It is essential not to overwhelm the organism's ability to control, since that is what is being investigated. If the organism changes its actions just so as to prevent the disturbing influence from having the expected effect on that variable, that is strong evidence that the experimental action disturbed a controlled variable. It is crucially important to distinguish the perceptions and point of view of the observer from those of the observed organism.\n\n### Mathematics\n\nTo illustrate the mathematical calculations employed in a PCT simulation, consider a pursuit tracking task in which the participant keeps a mouse cursor aligned with a moving target on a computer monitor.\n\nThe model assumes that a perceptual signal within the participant represents the magnitude of the input quantity *qi*. (This has been demonstrated to be a rate of firing in a neuron, at least at the lowest levels.) In the tracking task, the input quantity is the vertical distance between the target position *T* and the cursor position *C*, and the random variation of the target position acts as the disturbance *d* of that input quantity. This suggests that the perceptual signal *p* quantitatively represents the cursor position *C* minus the target position T, as expressed in the equation *p*=*C*–*T*.",
+ "history": "PCT has roots in the 19th-century physiological insights of Claude Bernard and Walter Bradford Cannon, and in the fields of control systems engineering and cybernetics. Classical negative feedback control was worked out by engineers in the 1930s and 1940s, and further developed by Wiener, Ashby, and others in the early development of the field of cybernetics. Beginning in the 1950s, William T. Powers applied the concepts and methods of engineered control systems to biological control systems, and developed the experimental methodology of PCT.\n\nA key insight of PCT is that the controlled variable is not the output of the system (the behavioral actions), but its input, that is, a sensed and transformed function of some state of the environment that the control system's output can affect.",
+ "researcher_talk": null,
+ "real_world": "A simple negative feedback control system is a cruise control system for a car. A cruise control system has a sensor which \"perceives\" speed as the rate of spin of the drive shaft directly connected to the wheels. It also has a driver-adjustable 'goal' specifying a particular speed. The sensed speed is continuously compared against the specified speed by a device (called a \"comparator\") which subtracts the currently sensed input value from the stored goal value. The difference (the error signal) determines the throttle setting (the accelerator depression), so that the engine output is continuously varied to prevent the speed of the car from increasing or decreasing from that desired speed as environmental conditions change.",
+ "connections": [
+  "Control theory",
+  "Negative feedback",
+  "Robotics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Perceptual control theory?",
+   "back": "Perceptual control theory (PCT) is a model of behavior based on the properties of negative feedback control loops. A control loop maintains a sensed variable at or near a reference value by means of the effects of its outputs upon that variable, as mediated by physical properties of the environment."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "High Performance Across Two Atari Paddle Games Using the Same Perceptual Control Architecture Without Training",
+   "url": "https://arxiv.org/abs/2108.01895",
+   "summary": "Deep reinforcement learning (DRL) requires large samples and a long training time to operate optimally. Yet humans rarely require long periods training to perform well on novel tasks, such as computer games, once they are provided with an accurate program of instructions. We used perceptual control theory (PCT) to construct a simple closed-loop model which requires no training samples and training time within a video game study using the Arcade Learning Environment (ALE). The model was programmed to parse inputs from the environment into hierarchically organised perceptual signals, and it computed a dynamic error signal by subtracting the incoming signal for each perceptual variable from a…",
+   "published": "2021-08-04",
+   "authors": [
+    "Tauseef Gulrez",
+    "Warren Mansell"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Local Minima Drive Communications in Cooperative Interaction",
+   "url": "https://arxiv.org/abs/2307.09364",
+   "summary": "An important open question in human-robot interaction (HRI) is precisely when an agent should decide to communicate, particularly in a cooperative task. Perceptual Control Theory (PCT) tells us that agents are able to cooperate on a joint task simply by sharing the same 'intention', thereby distributing the effort required to complete the task among the agents. This is even true for agents that do not possess the same abilities, so long as the goal is observable, the combined actions are sufficient to complete the task, and there is no local minimum in the search space. If these conditions hold, then a cooperative task can be accomplished without any communication between the contributing…",
+   "published": "2023-07-18",
+   "authors": [
+    "Roger K. Moore"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "PCT and Beyond: Towards a Computational Framework for `Intelligent' Communicative Systems",
+   "url": "https://arxiv.org/abs/1611.05379",
+   "summary": "Recent years have witnessed increasing interest in the potential benefits of `intelligent' autonomous machines such as robots. Honda's Asimo humanoid robot, iRobot's Roomba robot vacuum cleaner and Google's driverless cars have fired the imagination of the general public, and social media buzz with speculation about a utopian world of helpful robot assistants or the coming robot apocalypse! However, there is a long way to go before autonomous systems reach the level of capabilities required for even the simplest of tasks involving human-robot interaction - especially if it involves communicative behaviour such as speech and language. Of course the field of Artificial Intelligence (AI) has…",
+   "published": "2016-11-16",
+   "authors": [
+    "Prof. Roger K. Moore"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Perceptual control theory",
+   "url": "https://en.wikipedia.org/wiki/Perceptual_control_theory"
+  },
+  {
+   "title": "High Performance Across Two Atari Paddle Games Using the Same Perceptual Control Architecture Without Training",
+   "url": "https://arxiv.org/abs/2108.01895"
+  },
+  {
+   "title": "Local Minima Drive Communications in Cooperative Interaction",
+   "url": "https://arxiv.org/abs/2307.09364"
+  },
+  {
+   "title": "PCT and Beyond: Towards a Computational Framework for `Intelligent' Communicative Systems",
+   "url": "https://arxiv.org/abs/1611.05379"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Perceptual control theory\" (revision 1374508103), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Perceptual_control_theory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

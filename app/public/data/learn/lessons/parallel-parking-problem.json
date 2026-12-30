@@ -1,0 +1,56 @@
+{
+ "id": "parallel-parking-problem",
+ "title": "Parallel parking problem",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T21:07:17+00:00",
+ "tldr": "The parallel parking problem is a motion planning problem in control theory and mechanics to determine the path a car must take to parallel park into a parking space. The front wheels of a car are permitted to turn, but the rear wheels must stay aligned.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "When a car is initially adjacent to a parking space, to move into the space it would need to move in a direction perpendicular to the allowed path of motion of the rear wheels. The admissible motions of the car in its configuration space are an example of a nonholonomic system.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Motion planning",
+  "Control theory",
+  "Bicycle and motorcycle dynamics"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Parallel parking problem?",
+   "back": "The parallel parking problem is a motion planning problem in control theory and mechanics to determine the path a car must take to parallel park into a parking space. The front wheels of a car are permitted to turn, but the rear wheels must stay aligned."
+  }
+ ],
+ "figure": {
+  "file": "ParallelParkingAnimation.gif",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/2/26/ParallelParkingAnimation.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:ParallelParkingAnimation.gif",
+  "description": "Animation for Parallel parking",
+  "author": "Chris 73",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "mime": "image/gif"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Parallel parking problem",
+   "url": "https://en.wikipedia.org/wiki/Parallel_parking_problem"
+  },
+  {
+   "title": "Wikimedia Commons: ParallelParkingAnimation.gif",
+   "url": "https://commons.wikimedia.org/wiki/File:ParallelParkingAnimation.gif"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Parallel parking problem\" (revision 1339996600), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Parallel_parking_problem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

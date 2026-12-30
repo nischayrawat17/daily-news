@@ -1,0 +1,88 @@
+{
+ "id": "energy-based-model",
+ "title": "Energy-based model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T21:08:15+00:00",
+ "tldr": "An energy-based model (EBM), also called Canonical Ensemble Learning (CEL) or Learning via Canonical Ensemble (LCE), is an application of canonical ensemble formulation from statistical physics for learning from data. The approach prominently appears in generative AI.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "EBMs provide a unified framework for many probabilistic and non-probabilistic approaches to such learning, particularly for training graphical and other structured models. An EBM learns the characteristics of a target dataset and generates a similar but larger dataset. EBMs detect the latent variables of a dataset and generate new datasets with a similar distribution. Energy-based generative neural networks is a class of generative models, which aim to learn explicit probability distributions of data in the form of energy-based models, the energy functions of which are parameterized by modern deep neural networks. Boltzmann machines are a special form of energy-based models with a specific parametrization of the energy.\n\n### Description\n\nFor a given input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>, the model describes an energy <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>E</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> such that the Boltzmann distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mfrac><mrow><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>β</mi><msub><mi>E</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup></mrow><mrow><mi>Z</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo></mrow></mfrac></mstyle></mrow></math> is a probability (density), and typically <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>β</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mrow></math>.\n\nSince the normalization constant:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Z</mi><mo stretchy=\"false\">(</mo><mi>θ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">:=</mo><msub><mo stretchy=\"false\">∫</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∈</mo><mi>X</mi></mrow></mrow></msub><msup><mi>e</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>β</mi><msub><mi>E</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></msup><mi>d</mi><mi>x</mi></mstyle></mrow></math>\n\n(also known as the partition function) depends on all the Boltzmann factors of all possible inputs <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math>, it cannot be easily computed or reliably estimated during training simply using standard maximum likelihood estimation.\n\nHowever, for maximizing the likelihood during training, the gradient of the log-likelihood of a single training example <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> is given by using the chain rule:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>∂</mi><mrow><mi>θ</mi></mrow></msub><mi>log</mi><mo>⁡</mo><mrow><mo>(</mo><msub><mi>P</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>)</mo></mrow><mo stretchy=\"false\">=</mo><msub><mrow><mi>𝔼</mi></mrow><mrow><mrow><msup><mi>x</mi><mo>′</mo></msup><mo stretchy=\"false\">∼</mo><msub><mi>P</mi><mrow><mi>θ</mi></mrow></msub></mrow></mrow></msub><mo stretchy=\"false\">[</mo><msub><mi>∂</mi><mrow><mi>θ</mi></mrow></msub><msub><mi>E</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><msup><mi>x</mi><mo>′</mo></msup><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">−</mo><msub><mi>∂</mi><mrow><mi>θ</mi></mrow></msub><msub><mi>E</mi><mrow><mi>θ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">∗</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nThe expectation in the above formula for the gradient can be *approximately estimated* by drawing samples <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup></mstyle></mrow></math> from the distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>P</mi><mrow><mi>θ</mi></mrow></msub></mstyle></mrow></math> using Markov chain Monte Carlo (MCMC).\n\n### Characteristics\n\nEBMs demonstrate useful properties:\n\n- Simplicity and stability. The EBM is the only object that needs to be designed and trained. Separate networks need not be trained to ensure balance.\n- Adaptive computation time. An EBM can generate sharp, diverse samples or (more quickly) coarse, less diverse samples. Given infinite time, this procedure produces true samples.\n- Flexibility. In Variational Autoencoders (VAE) and flow-based models, the generator learns a map from a continuous space to a (possibly) discontinuous space containing different data modes. EBMs can learn to assign low energies to disjoint regions (multiple modes).\n- Adaptive generation.\n\n### Experimental results\n\nOn image datasets such as CIFAR-10 and ImageNet 32x32, an EBM model generated high-quality images relatively quickly. It supported combining features learned from one type of image for generating other types of images. It was able to generalize using out-of-distribution datasets, outperforming flow-based and autoregressive models. EBM was relatively resistant to adversarial perturbations, behaving better than models explicitly trained against them with training for classification.",
+ "history": "The term \"energy-based models\" was first coined in a 2003 JMLR paper where the authors defined a generalisation of independent components analysis to the overcomplete setting using EBMs. Other early work on EBMs proposed models that represented energy as a composition of latent and observable variables.",
+ "researcher_talk": null,
+ "real_world": "Target applications include natural language processing, robotics and computer vision.\n\nThe first energy-based generative neural network is the generative ConvNet proposed in 2016 for image patterns, where the neural network is a convolutional neural network. The model has been generalized to various domains to learn distributions of videos, and 3D voxels. They are made more effective in their variants. They have proven useful for data generation (e.g., image synthesis, video synthesis, 3D shape synthesis, etc.), data recovery (e.g., recovering videos with missing pixels or image frames, 3D super-resolution, etc), data reconstruction (e.g., image reconstruction and linear interpolation ).",
+ "connections": [
+  "Machine learning",
+  "Generative AI",
+  "Chain rule (probability)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Energy-based model?",
+   "back": "An energy-based model (EBM), also called Canonical Ensemble Learning (CEL) or Learning via Canonical Ensemble (LCE), is an application of canonical ensemble formulation from statistical physics for learning from data. The approach prominently appears in generative AI."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to Latent Variable Energy-Based Models: A Path Towards Autonomous Machine Intelligence",
+   "url": "https://arxiv.org/abs/2306.02572",
+   "summary": "Current automated systems have crucial limitations that need to be addressed before artificial intelligence can reach human-like levels and bring new technological revolutions. Among others, our societies still lack Level 5 self-driving cars, domestic robots, and virtual assistants that learn reliable world models, reason, and plan complex action sequences. In these notes, we summarize the main ideas behind the architecture of autonomous intelligence of the future proposed by Yann LeCun. In particular, we introduce energy-based and latent variable models and combine their advantages in the building block of LeCun's proposal, that is, in the hierarchical joint embedding predictive…",
+   "published": "2023-06-05",
+   "authors": [
+    "Anna Dawid",
+    "Yann LeCun"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+   "url": "https://arxiv.org/abs/2612.41656",
+   "summary": "An energy-based model assigns a scalar energy to every configuration, with low energy for plausible ones. Energies can rank configurations and guide a search, and exponentiating and normalizing an energy gives probabilities, although the normalizing constant is intractable for most neural energies. This tutorial is for readers who know calculus and probability but have not studied these models. We separate four model objects from the methods that train them and cover four training routes, with worked examples and common pitfalls. We grade each link to diffusion models and self-supervised learning as an identity, a special case, or an analogy, so that a reader can tell which results carry…",
+   "published": "2026-12-25",
+   "authors": [
+    "Md Mehedi Hasan",
+    "Mehmet Engin Tozal"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Hitchhiker's guide on the relation of Energy-Based Models with other generative models, sampling and statistical physics: a comprehensive review",
+   "url": "https://arxiv.org/abs/2406.13661",
+   "summary": "Energy-Based Models have emerged as a powerful framework in the realm of generative modeling, offering a unique perspective that aligns closely with principles of statistical mechanics. This review aims to provide physicists with a comprehensive understanding of EBMs, delineating their connection to other generative models such as Generative Adversarial Networks, Variational Autoencoders, and Normalizing Flows. We explore the sampling techniques crucial for EBMs, including Markov Chain Monte Carlo (MCMC) methods, and draw parallels between EBM concepts and statistical mechanics, highlighting the significance of energy functions and partition functions. Furthermore, we delve into recent…",
+   "published": "2024-06-19",
+   "authors": [
+    "Davide Carbone"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Energy-based model",
+   "url": "https://en.wikipedia.org/wiki/Energy-based_model"
+  },
+  {
+   "title": "Introduction to Latent Variable Energy-Based Models: A Path Towards Autonomous Machine Intelligence",
+   "url": "https://arxiv.org/abs/2306.02572"
+  },
+  {
+   "title": "Energy-Based Models: A Tutorial from Hopfield Networks to Joint-Embedding Predictive Architectures",
+   "url": "https://arxiv.org/abs/2612.41656"
+  },
+  {
+   "title": "Hitchhiker's guide on the relation of Energy-Based Models with other generative models, sampling and statistical physics: a comprehensive review",
+   "url": "https://arxiv.org/abs/2406.13661"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Energy-based model\" (revision 1381451170), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Energy-based_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

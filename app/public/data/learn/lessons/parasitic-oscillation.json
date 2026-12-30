@@ -1,0 +1,61 @@
+{
+ "id": "parasitic-oscillation",
+ "title": "Parasitic oscillation",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T21:08:12+00:00",
+ "tldr": "Parasitic oscillation is an unintended self-sustaining oscillation in an electronic circuit, typically caused by unintentional feedback combined with sufficient gain and phase shift in an amplifying device. It occurs most commonly in RF and audio amplifiers, but can arise in many types of analog electronic circuits.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is one of the fundamental issues addressed by control theory. Parasitic oscillation is undesirable for several reasons. The oscillations may be coupled into other circuits or radiate as radio waves, causing electromagnetic interference (EMI) to other devices. In audio systems, parasitic oscillations can sometimes be heard as annoying sounds in the speakers or earphones. The oscillations waste power and may cause undesirable heating. For example, an audio power amplifier that goes into parasitic oscillation may generate enough power to damage connected speakers. A circuit that is oscillating will not amplify linearly, so desired signals passing through the stage will be distorted.\n\n### Causes\n\nParasitic oscillation in an amplifier stage occurs when part of the output energy is coupled into the input, with the correct phase and amplitude to provide positive feedback at some frequency. The coupling can occur directly between input and output wiring with stray capacitance or mutual inductance between input and output. In some solid-state or vacuum electron devices there is sufficient internal capacitance to provide a feedback path. Since the ground is common to both input and output, output current flowing through the impedance of the ground connection can also couple signals back to the input.\n\nSimilarly, impedance in the power supply can couple input to output and cause oscillation.\n\n### Conditions\n\nFeedback control theory was developed to address the problem of parasitic oscillation in servo control systems – the systems oscillated rather than performing their intended function, for example velocity control in engines. The Barkhausen stability criterion gives the necessary condition for oscillation; the loop gain around the feedback loop, which is equal to the amplifier gain multiplied by the transfer function of the inadvertent feedback path, must be equal to one, and the phase shift around the loop must be zero or a multiple of 360° (2π radians).\n\nIn practice, feedback may occur over a range of frequencies (for example the operating range of an amplifier); at various frequencies, the phase of the amplifier may be different.\n\n### Mitigation\n\nSeveral measures are used to prevent parasitic oscillation. Amplifier circuits are laid out so that input and output wiring are not adjacent, preventing capacitive or inductive coupling. A metal shield may be placed over sensitive portions of the circuit. Bypass capacitors may be put at power supply connections, to provide a low-impedance path for AC signals and prevent interstage coupling through the power supply. Where printed circuit boards are used, high- and low-power stages are separated and ground return traces are arranged so that heavy currents don't flow in mutually shared portions of the ground trace. In some cases the problem may only be solved by introduction of another feedback *neutralization* network, calculated and adjusted to eliminate the negative feedback within the passband of the amplifying device.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Negative feedback",
+  "Control theory",
+  "Bode plot"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Parasitic oscillation?",
+   "back": "Parasitic oscillation is an unintended self-sustaining oscillation in an electronic circuit, typically caused by unintentional feedback combined with sufficient gain and phase shift in an amplifying device. It occurs most commonly in RF and audio amplifiers, but can arise in many types of analog electronic circuits."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "DC-Assisted Stabilization of Internal Oscillations for Improved Symbol Transitions in a Direct Antenna Modulation Transmitter",
+   "url": "https://arxiv.org/abs/2103.11906",
+   "summary": "Internal oscillations in switched antenna transmitters cause undesirable fluctuations of the stored energy in the system, reducing the effectiveness of time-varying broadbanding methods, such as energy-synchronous direct antenna modulation. To mitigate these parasitic oscillations, a modified direct antenna modulation system with an auxiliary DC source is introduced to stabilize energy storage on the antenna. A detailed circuit model for a direct antenna modulation system is used to identify the origin of the oscillations and to justify the selection of the DC source. Measured phase shift keyed waveforms transmitted by the modified system show significant increases in signal fidelity,…",
+   "published": "2021-02-26",
+   "authors": [
+    "Danyang Huang",
+    "Kurt Schab",
+    "Joseph Dusenbury",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Parasitic oscillation",
+   "url": "https://en.wikipedia.org/wiki/Parasitic_oscillation"
+  },
+  {
+   "title": "DC-Assisted Stabilization of Internal Oscillations for Improved Symbol Transitions in a Direct Antenna Modulation Transmitter",
+   "url": "https://arxiv.org/abs/2103.11906"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Parasitic oscillation\" (revision 1392334243), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Parasitic_oscillation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

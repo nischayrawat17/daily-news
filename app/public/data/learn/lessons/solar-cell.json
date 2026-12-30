@@ -1,0 +1,108 @@
+{
+ "id": "solar-cell",
+ "title": "Solar cell",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-30T21:08:04+00:00",
+ "tldr": "A solar cell, also known as a photovoltaic cell (PV cell), is an electronic device that converts the energy of light (sunlight or artificial) directly into electricity using the photovoltaic effect. It is a type of photoelectric diode whose electrical characteristics (such as current, voltage, or resistance) vary when exposed to light.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Individual solar cells are often the electrical building blocks of photovoltaic modules, known colloquially as \"solar panels\". Solar cell operation requires three basic attributes:\n\n- The absorption of light, generating excitons (bound electron-hole pairs), unbound electron-hole pairs (via excitons), or plasmons.\n- The separation of charge carriers of opposite types.\n- The extraction of those carriers to an external circuit. Multiple input factors affect the output power of solar cells, such as temperature, material properties, weather conditions, solar irradiance and more.\n\n### Material and technology market share\n\nBeginning in 2015, crystalline silicon solar cell commercial market share is over 90% for global solar panel production, while the second most popular technology, thin-film solar cell, accounts for less than 10%; dominated by Cadmium telluride (CdTe), while other available thin-film solar cells include copper indium gallium selenide (CIGS), and amorphous silicon.\n\n### Solar Cell Generations\n\nSolar cells can be broadly classified based on the solar conversion materials into generations:\n\n- First generation solar cells—also called conventional, traditional or wafer-based solar cells—are made of crystalline silicon, while the oldest solar cell generation, in 2026, these solar cells remain the predominant commercial PV technology, that includes materials such as polysilicon and monocrystalline silicon.\n- Second generation solar cells are thin film solar cells, that include amorphous silicon, CdTe and CIGS cells and are commercially significant in utility-scale photovoltaic power stations, building integrated photovoltaics or in small stand-alone power system.\n\n### Cells, modules, panels and systems\n\nMultiple solar cells in an integrated group, all oriented in one plane, constitute a solar photovoltaic (PV) panel or module. Photovoltaic modules often have a sheet of glass on the sun-facing side, designed to allow the most light to pass while protecting the semiconductor wafers from the environment. Solar cells connected in series forming a string that creates an additive higher voltage, while connecting in parallel yields an additive higher current within the module.\n\nWithin the solar module, bypass or shunt diodes are typically installed between parallel solar cell strings to allow current to bypass the shaded or underperforming solar cell string, thereby minimizing power loss and reducing the risk of damage.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Integrated circuit",
+  "Microgrid",
+  "Moore's law"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Solar cell?",
+   "back": "A solar cell, also known as a photovoltaic cell (PV cell), is an electronic device that converts the energy of light (sunlight or artificial) directly into electricity using the photovoltaic effect. It is a type of photoelectric diode whose electrical characteristics (such as current, voltage, or resistance) vary when exposed to light."
+  }
+ ],
+ "figure": {
+  "file": "Solar_cell.png",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/9/90/Solar_cell.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Solar_cell.png",
+  "description": "Solar cell",
+  "author": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Review on physical impedance models in perovskite solar cells",
+   "url": "https://arxiv.org/abs/2405.10855",
+   "summary": "The significant advancements in perovskite solar cell (PSC) research and development have reignited optimism for the practicality of solar energy. A deeper comprehension of the fundamental mechanisms is essential for enhancing the current solar technology. Impedance spectroscopy (IS) characterization, in conjunction with other analytical methods, stands out as the primary approach for gaining insights into the internal workings of solar cells. The continuous analysis and refinement of electrochemical spectroscopy data for PSCs have unveiled intricate operational details. Despite the ongoing improvements, the absence of a centralized repository for this information poses challenges for…",
+   "published": "2024-05-17",
+   "authors": [
+    "Rajat Kumar Goyal",
+    "M. Chandrasekhar"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Persistent double layer formation in kesterite solar cells: a critical review",
+   "url": "https://arxiv.org/abs/2010.08248",
+   "summary": "In kesterite CZTSSe solar cell research, an asymmetric crystallization profile is often obtained after annealing, resulting in a bilayered or double-layered absorber. So far, only segregated pieces of research exist to characterize this double layer, its formation dynamics and its effect on the performance of devices. Here, we review the existing research on double-layered kesterites and evaluate the different mechanisms proposed. Using a cosputtering-based approach, we show that the two layers can differ significantly in morphology, composition and optoelectronic properties, and complement the results with a statistical dataset of over 850 individual CZTS solar cells. By reducing the…",
+   "published": "2020-10-16",
+   "authors": [
+    "Filipe Martinho",
+    "Simon Lopez-Marino",
+    "Moises Espíndola-Rodríguez",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Thermal Degradation Mechanisms and Stability Enhancement Strategies in Perovskite Solar Cells: A Review",
+   "url": "https://arxiv.org/abs/2509.13700",
+   "summary": "Perovskite Solar Cells (PSCs) have garnered global research interest owing to their superior photovoltaic (PV) performance. The future of photovoltaic technology lies in PSCs since they can produce power with performance on par with the best silicon solar cells while being less expensive. PSCs have enormous potential; in just ten years, their efficiency increased from 3.8% to 25.2%, and research into new developments is still ongoing. Thermal instability is PSCs' main disadvantage, despite their high efficiency, flexibility, and lightweight nature. This paper looks at how temperature affects the ways that hole transport layers (HTLs) like spiro-OMeTAD and perovskite layers, especially…",
+   "published": "2025-09-17",
+   "authors": [
+    "Arghya Paul",
+    "Kanak Raj",
+    "Prince Raj Lawrence Raj",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Solar cell",
+   "url": "https://en.wikipedia.org/wiki/Solar_cell"
+  },
+  {
+   "title": "Wikimedia Commons: Solar_cell.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Solar_cell.png"
+  },
+  {
+   "title": "Review on physical impedance models in perovskite solar cells",
+   "url": "https://arxiv.org/abs/2405.10855"
+  },
+  {
+   "title": "Persistent double layer formation in kesterite solar cells: a critical review",
+   "url": "https://arxiv.org/abs/2010.08248"
+  },
+  {
+   "title": "Thermal Degradation Mechanisms and Stability Enhancement Strategies in Perovskite Solar Cells: A Review",
+   "url": "https://arxiv.org/abs/2509.13700"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Solar cell\" (revision 1393325507), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Solar_cell",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

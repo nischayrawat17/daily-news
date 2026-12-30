@@ -1,0 +1,75 @@
+{
+ "id": "atomic-radio-receiver",
+ "title": "Atomic radio receiver",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T21:07:32+00:00",
+ "tldr": "An atomic radio receiver is a quantum sensor technology that uses Rydberg atoms as a radio frequency spectrum antenna. The device may have an advantage over conventional devices in noisy environments.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The sensor has been used to build radios and television.\n\n### Overview\n\nThe large electric dipole moments of Rydberg atoms make them sensitive to electric fields. Since the atom structure can be detected by light, information about the field can be extracted via electromagnetically induced transparency. A laser tuned to a specific frequency is applied to the rydberg atoms. This makes the atoms transparent. A second laser is then used to measure how much light is absorbed. The measurement of the amount of absorption with a photodiode or a photodetector is used to monitor changes in the radio waves which can be converted to audio.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum sensor"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Atomic radio receiver?",
+   "back": "An atomic radio receiver is a quantum sensor technology that uses Rydberg atoms as a radio frequency spectrum antenna. The device may have an advantage over conventional devices in noisy environments."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "An atomic receiver for AM and FM radio communication",
+   "url": "https://arxiv.org/abs/1808.08589",
+   "summary": "Radio reception relies on antennas for the collection of electromagnetic fields carrying information, and receiver elements for demodulation and retrieval of the transmitted information. Here we demonstrate an atom-based receiver for AM and FM microwave communication with a 3-dB bandwidth in the baseband of $\\sim$100~kHz that provides optical circuit-free field pickup, multi-band carrier capability, and inherently high field sensitivity. The quantum receiver exploits field-sensitive cesium Rydberg vapors in a centimeter-sized glass cell, and quantum-optical readout of baseband signals modulated onto carriers with frequencies ranging over four octaves, from C-band to Q-band. Receiver…",
+   "published": "2018-08-26",
+   "authors": [
+    "David A. Anderson",
+    "Rachel E. Sapiro",
+    "Georg Raithel"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum scaling atomic superheterodyne receiver",
+   "url": "https://arxiv.org/abs/2307.15492",
+   "summary": "Measurement sensitivity is one of the critical indicators for Rydberg atomic radio receivers. This work quantitatively studies the relationship between the atomic superheterodyne receiver's sensitivity and the number of atoms involved in the measurement. The atom number is changed by adjusting the length of the interaction area. The results show that for the ideal case, the sensitivity of the atomic superheterodyne receiver exhibits a quantum scaling: the amplitude of its output signal is proportional to the atom number, and the amplitude of its read-out noise is proportional to the square root of the atom number. Hence, its sensitivity is inversely proportional to the square root of the…",
+   "published": "2023-07-28",
+   "authors": [
+    "Peng Zhang",
+    "Mingyong Jing",
+    "Zheng Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Atomic radio receiver",
+   "url": "https://en.wikipedia.org/wiki/Atomic_radio_receiver"
+  },
+  {
+   "title": "An atomic receiver for AM and FM radio communication",
+   "url": "https://arxiv.org/abs/1808.08589"
+  },
+  {
+   "title": "Quantum scaling atomic superheterodyne receiver",
+   "url": "https://arxiv.org/abs/2307.15492"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Atomic radio receiver\" (revision 1360720907), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Atomic_radio_receiver",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
