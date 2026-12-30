@@ -1,0 +1,56 @@
+{
+ "id": "nullor",
+ "title": "Nullor",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T05:15:25+00:00",
+ "tldr": "A nullor is a theoretical two-port network consisting of a nullator at its input and a norator at its output. Nullors represent an ideal amplifier, having infinite current, voltage, transconductance and transimpedance gain.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Its transmission parameters are all zero, that is, its input–output behavior is summarized with the matrix equation\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>(</mo><mtable><mtr><mtd><msub><mi>v</mi><mrow><mn>1</mn></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>i</mi><mrow><mn>1</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><mtable><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mn>0</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow><mrow><mo>(</mo><mtable><mtr><mtd><msub><mi>v</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>i</mi><mrow><mn>2</mn></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow></mstyle></mrow></math>\n\nIn negative-feedback circuits, the circuit surrounding the nullor determines the nullor output in such a way as to force the nullor input to zero. Inserting a nullor in a circuit schematic imposes mathematical constraints on how that circuit must behave, forcing the circuit itself to adopt whatever arrangements are needed to meet the conditions. For example, an ideal operational amplifier can be modeled using a nullor, and the textbook analysis of a feedback circuit using an ideal op-amp uses the mathematical conditions imposed by the nullor to analyze the circuit surrounding the op-amp.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Figure 1 shows a voltage-controlled current sink. The sink is intended to draw the same current *i*OUT regardless of the applied voltage *V*CC at the output. The value of current drawn is to be set by the input voltage *v*IN. Here the sink is to be analyzed by idealizing the op amp as a nullor.\n\nUsing properties of the input nullator portion of the nullor, the input voltage across the op amp input terminals is zero. Consequently, the voltage across reference resistor *R*R is the applied voltage *v*IN, making the current in *R*R simply *v*IN/*R*R. Again using the nullator properties, the input current to the nullor is zero. Consequently, Kirchhoff's current law at the emitter provides an emitter current of *v*IN/*R*R. Using properties of the norator output portion of the nullor, the nullor provides whatever current is demanded of it, regardless of the voltage at its output.",
+ "connections": [
+  "Nullator",
+  "Norator",
+  "Negative feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Nullor?",
+   "back": "A nullor is a theoretical two-port network consisting of a nullator at its input and a norator at its output. Nullors represent an ideal amplifier, having infinite current, voltage, transconductance and transimpedance gain."
+  }
+ ],
+ "figure": {
+  "file": "Nullore_bilanciato.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Nullore_bilanciato.svg/960px-Nullore_bilanciato.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Nullore_bilanciato.svg",
+  "description": "Balanced nullor scheme",
+  "author": "EffeX2",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Nullor",
+   "url": "https://en.wikipedia.org/wiki/Nullor"
+  },
+  {
+   "title": "Wikimedia Commons: Nullore_bilanciato.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Nullore_bilanciato.svg"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Nullor\" (revision 1224571844), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Nullor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

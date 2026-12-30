@@ -1,0 +1,94 @@
+{
+ "id": "distillation-attack",
+ "title": "Distillation attack",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T05:17:16+00:00",
+ "tldr": "A distillation attack, also called adversarial distillation, illicit distillation or malicious distillation, is the training of a machine learning model, usually a large language model, on outputs collected from another developer's model in breach of that developer's terms of service or access restrictions. The term derives from knowledge distillation, a standard technique in which a \"student\" model learns from the outputs of a stronger \"teacher\" model.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Developers routinely distill their own models to produce smaller and cheaper versions. The companies and agencies that use the term \"distillation attack\" apply it to competitors who query a model at scale, typically through fraudulent accounts and resold access, to build a rival system for a fraction of what the original cost to develop. Most of the accusations have come from OpenAI, Anthropic and Google, and most have been aimed at Chinese companies. OpenAI and Microsoft began investigating DeepSeek in January 2025. In February 2026 OpenAI named DeepSeek in a memo to a House committee, Anthropic named DeepSeek, Moonshot AI and MiniMax, and Google reported attacks on its models without naming anyone.\n\n### Methods\n\nAccounts of how distillation attacks are carried out come from Anthropic, Google, OpenAI and the September 2026 joint advisory.\n\nGaining access. Querying at this scale takes a great many accounts. Anthropic put the three campaigns it reported in February 2026 at about 24,000 accounts, most of them opened through its educational, security-research and startup programs. Its September report described accounts created under false identities with stolen credit cards, login credentials and API keys. Among them was a pool of nearly 5,000 accounts it attributed to Alibaba, set up with residential proxies, disposable email addresses and virtual payment cards. The joint advisory describes premium subscriptions bought in bulk and shared among teams of developers.\n\n### Detection and countermeasures\n\nAnthropic and Google say they identify distillation traffic by its pattern rather than its content. Anthropic described \"massive volume concentrated in a few areas, highly repetitive structures, and content that maps directly onto what is most valuable for training an AI model\". It said it had built classifiers and behavioral fingerprinting to detect chain-of-thought elicitation and coordinated activity across accounts. Google advised providers to monitor API access for extraction patterns, though *Computerworld* noted that researchers and prospective customers also collect large samples of a model's reasoning for legitimate purposes.\n\n### Accusations\n\nThe accusations have been made by the developers and, from April 2026, by the United States government, with Chinese companies as the principal targets. Google, which published its findings in February 2026, named no company and said the attempts it had seen came from private companies and researchers around the world. Anthropic counts in \"exchanges\", each a request to Claude and its response; OpenAI counts requests, Google prompts, and the joint advisory tokens. The companies named have for the most part not responded to requests for comment from Reuters, *TechCrunch*, CNBC, Bloomberg and NPR.\n\nDeepSeek. The first accusation followed the release of DeepSeek's R1 model in January 2025.",
+ "history": "Knowledge distillation was described in 2015 by Geoffrey Hinton, Oriol Vinyals and Jeff Dean, who built on earlier work by Rich Caruana and his collaborators. They presented it as a way to compress the knowledge in an ensemble of models into a single model that is easier to deploy. In practice it usually means querying the teacher model on problems in a particular domain and training the student on the results, for example by supervised fine-tuning. The leading developers distill their own models to make smaller versions for customers. Anthropic and the White House Office of Science and Technology Policy have both described the technique as legitimate, and the latter's April 2026 memorandum called it \"a vital part\" of the AI ecosystem.\n\nSecurity researchers had studied copying a model through its outputs before large language models existed.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Knowledge distillation",
+  "Adversarial machine learning",
+  "Machine learning",
+  "Reinforcement learning",
+  "Large language model"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Distillation attack?",
+   "back": "A distillation attack, also called adversarial distillation, illicit distillation or malicious distillation, is the training of a machine learning model, usually a large language model, on outputs collected from another developer's model in breach of that developer's terms of service or access restrictions. The term derives from knowledge distillation, a standard technique in which a \"student\" model learns from the outputs of a stronger \"teacher\" model."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "KDA: A Knowledge-Distilled Attacker for Generating Diverse Prompts to Jailbreak LLMs",
+   "url": "https://arxiv.org/abs/2502.05223",
+   "summary": "Jailbreak attacks exploit specific prompts to bypass LLM safeguards, causing the LLM to generate harmful, inappropriate, and misaligned content. Current jailbreaking methods rely heavily on carefully designed system prompts and numerous queries to achieve a single successful attack, which is costly and impractical for large-scale red-teaming. To address this challenge, we propose to distill the knowledge of an ensemble of SOTA attackers into a single open-source model, called Knowledge-Distilled Attacker (KDA), which is finetuned to automatically generate coherent and diverse attack prompts without the need for meticulous system prompt engineering. Compared to existing attackers, KDA…",
+   "published": "2025-02-05",
+   "authors": [
+    "Buyun Liang",
+    "Kwan Ho Ryan Chan",
+    "Darshan Thaker",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Effectiveness of Distillation Attack and Countermeasure on Neural Network Watermarking",
+   "url": "https://arxiv.org/abs/1906.06046",
+   "summary": "The rise of machine learning as a service and model sharing platforms has raised the need of traitor-tracing the models and proof of authorship. Watermarking technique is the main component of existing methods for protecting copyright of models. In this paper, we show that distillation, a widely used transformation technique, is a quite effective attack to remove watermark embedded by existing algorithms. The fragility is due to the fact that distillation does not retain the watermark embedded in the model that is redundant and independent to the main learning task. We design ingrain in response to the destructive distillation. It regularizes a neural network with an ingrainer model, which…",
+   "published": "2019-06-14",
+   "authors": [
+    "Ziqi Yang",
+    "Hung Dang",
+    "Ee-Chien Chang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Customized Watermarking for Deep Neural Networks via Label Distribution Perturbation",
+   "url": "https://arxiv.org/abs/2208.05477",
+   "summary": "With the increasing application value of machine learning, the intellectual property (IP) rights of deep neural networks (DNN) are getting more and more attention. With our analysis, most of the existing DNN watermarking methods can resist fine-tuning and pruning attack, but distillation attack. To address these problem, we propose a new DNN watermarking framework, Unified Soft-label Perturbation (USP), having a detector paired with the model to be watermarked, and Customized Soft-label Perturbation (CSP), embedding watermark via adding perturbation into the model output probability distribution. Experimental results show that our methods can resist all watermark removal attacks and…",
+   "published": "2022-08-10",
+   "authors": [
+    "Tzu-Yun Chien",
+    "Chih-Ya Shen"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Distillation attack",
+   "url": "https://en.wikipedia.org/wiki/Distillation_attack"
+  },
+  {
+   "title": "KDA: A Knowledge-Distilled Attacker for Generating Diverse Prompts to Jailbreak LLMs",
+   "url": "https://arxiv.org/abs/2502.05223"
+  },
+  {
+   "title": "Effectiveness of Distillation Attack and Countermeasure on Neural Network Watermarking",
+   "url": "https://arxiv.org/abs/1906.06046"
+  },
+  {
+   "title": "Customized Watermarking for Deep Neural Networks via Label Distribution Perturbation",
+   "url": "https://arxiv.org/abs/2208.05477"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Distillation attack\" (revision 1392392855), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Distillation_attack",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

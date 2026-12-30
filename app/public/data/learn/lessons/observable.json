@@ -1,0 +1,92 @@
+{
+ "id": "observable",
+ "title": "Observable",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T05:20:50+00:00",
+ "tldr": "In physics, an observable is a physical property or physical quantity that can be measured. In classical mechanics, an observable is a real-valued \"function\" on the set of all possible system states, e.g., position and momentum.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In quantum mechanics, an observable is described by a linear operator. For example, these operators might represent submitting the system to various electromagnetic fields and eventually reading a value. Physically meaningful observables must also satisfy transformation laws that relate observations performed by different observers in different frames of reference. These transformation laws are automorphisms of the state space, that is bijective transformations that preserve certain mathematical properties of the space in question.\n\n### Quantum mechanics\n\nEvery observable quantity in a quantum system is represented by a linear operator. John Archibald Wheeler used the analogy of a machine to describe operators: a quantum state goes in to the machine and the result state comes out. The result state will be one of the eigenstates of the operator. If the input was an eigenstate, the output will also be that eigenstate. In all other cases the output will be non-deterministic: one of the eigenstates will result with a probability depending on the operator and input.\n\nIn quantum mechanics, observables correspond to linear self-adjoint operators on a separable complex Hilbert space representing the quantum state space. Observables assign values to outcomes of *particular measurements*, corresponding to the eigenvalue of the operator.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum mechanics",
+  "Measurement in quantum mechanics",
+  "Bra–ket notation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Observable?",
+   "back": "In physics, an observable is a physical property or physical quantity that can be measured. In classical mechanics, an observable is a real-valued \"function\" on the set of all possible system states, e.g., position and momentum."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Partially Observable Markov Decision Processes in Robotics: A Survey",
+   "url": "https://arxiv.org/abs/2209.10342",
+   "summary": "Noisy sensing, imperfect control, and environment changes are defining characteristics of many real-world robot tasks. The partially observable Markov decision process (POMDP) provides a principled mathematical framework for modeling and solving robot decision and control tasks under uncertainty. Over the last decade, it has seen many successful applications, spanning localization and navigation, search and tracking, autonomous driving, multi-robot systems, manipulation, and human-robot interaction. This survey aims to bridge the gap between the development of POMDP models and algorithms at one end and application to diverse robot decision tasks at the other. It analyzes the characteristics…",
+   "published": "2022-09-21",
+   "authors": [
+    "Mikko Lauri",
+    "David Hsu",
+    "Joni Pajarinen"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Observers Design for Inertial Navigation Systems: A Brief Tutorial",
+   "url": "https://arxiv.org/abs/2009.08569",
+   "summary": "The design of navigation observers able to simultaneously estimate the position, linear velocity and orientation of a vehicle in a three-dimensional space is crucial in many robotics and aerospace applications. This problem was mainly dealt with using the extended Kalman filter and its variants which proved to be instrumental in many practical applications. Although practically efficient, the lack of strong stability guarantees of these algorithms motivated the emergence of a new class of geometric navigation observers relying on Riemannian geometry tools, leading to provable strong stability properties. The objective of this brief tutorial is to provide an overview of the existing…",
+   "published": "2020-09-18",
+   "authors": [
+    "Miaomiao Wang",
+    "Abdelhamid Tayebi"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Advancing Earth Observation Through Machine Learning: A TorchGeo Tutorial",
+   "url": "https://arxiv.org/abs/2603.02386",
+   "summary": "Earth observation machine learning pipelines differ fundamentally from standard computer vision workflows. Imagery is typically delivered as large, georeferenced scenes, labels may be raster masks or vector geometries in distinct coordinate reference systems, and both training and evaluation often require spatially aware sampling and splitting strategies. TorchGeo is a PyTorch-based domain library that provides datasets, samplers, transforms and pre-trained models with the goal of making it easy to use geospatial data in machine learning pipelines. In this paper, we introduce a tutorial that demonstrates 1.) the core TorchGeo abstractions through code examples, and 2.) an end-to-end case…",
+   "published": "2026-03-02",
+   "authors": [
+    "Caleb Robinson",
+    "Nils Lehmann",
+    "Adam J. Stewart",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Observable",
+   "url": "https://en.wikipedia.org/wiki/Observable"
+  },
+  {
+   "title": "Partially Observable Markov Decision Processes in Robotics: A Survey",
+   "url": "https://arxiv.org/abs/2209.10342"
+  },
+  {
+   "title": "Observers Design for Inertial Navigation Systems: A Brief Tutorial",
+   "url": "https://arxiv.org/abs/2009.08569"
+  },
+  {
+   "title": "Advancing Earth Observation Through Machine Learning: A TorchGeo Tutorial",
+   "url": "https://arxiv.org/abs/2603.02386"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Observable\" (revision 1373773974), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Observable",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

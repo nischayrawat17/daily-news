@@ -1,0 +1,91 @@
+{
+ "id": "obstacle-avoidance",
+ "title": "Obstacle avoidance",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T05:21:25+00:00",
+ "tldr": "Obstacle avoidance, in robotics, is a critical aspect of autonomous navigation and control systems. It is the capability of a robot or an autonomous system/machine to detect and circumvent obstacles in its path to reach a predefined destination.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This technology plays a pivotal role in various fields, including industrial automation, self-driving cars, drones, and even space exploration. Obstacle avoidance enables robots to operate safely and efficiently in dynamic and complex environments, reducing the risk of collisions and damage. For a robot or autonomous system to successfully navigate through obstacles, it must be able to detect such obstacles. This is most commonly done through the use of sensors, which allow the robot to process its environment, make a decision on what it must do to avoid an obstacle, and carry out that decision with the use of its effectors, or tools that allow a robot to interact with its environment.\n\n### Approaches\n\nThere are several methods for robots or autonomous machines to carry out their decisions in real-time. Some of these methods include sensor-based approaches, path planning algorithms, and machine learning techniques.\n\nSensor-based. One of the most common approaches to obstacle avoidance is the use of various sensors, such as ultrasonic, LiDAR, radar, sonar, and cameras. These sensors allow an autonomous machine to do a simple 3 step process: sense, think, and act. They take in inputs of distances in objects and provide the robot with data about its surroundings enabling it to detect obstacles and calculate their distances. The robot can then adjust its trajectory to navigate around these obstacles while maintaining its intended path.\n\n### Challenges\n\nAlthough these strategies for incorporating obstacle avoidance work, there are challenges to them that still require further development and planning. For one, it's difficult for sensors to quickly take in information on their environment, have the machine process the information, and make a decision about what it has to do to avoid an obstacle when it's moving too fast. This problem is very difficult to fix and if the machine can't act quickly enough, it can lead to the danger or destruction of the machine and any people around it. It is also incredibly difficult to account for every possible obstacle that can get in the way of an autonomous machine.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Obstacle avoidance can be found in a variety of different fields, including but not limited to:\n\nAutonomous vehicles\nVehicles with the ability to drive themselves have been around since the 1980s and have been especially popularized in modern culture due to companies such as Tesla and Nvidia. Satellites\nDue to there being debris around Earth's orbit, satellites must be able to avoid such debris. They can do this by detecting and calculating if and when an object will hit the satellite. Once that is done, the satellite can use drag to decelerate and change its trajectory to avoid impact. Drones\nDrones can be used autonomously for a variety of reasons, some of which include mail, military, mapping, agriculture, and much more.",
+ "connections": [
+  "Robotics",
+  "Robot",
+  "Machine learning",
+  "Lidar"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Obstacle avoidance?",
+   "back": "Obstacle avoidance, in robotics, is a critical aspect of autonomous navigation and control systems. It is the capability of a robot or an autonomous system/machine to detect and circumvent obstacles in its path to reach a predefined destination."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Review of Autonomous Road Vehicle Integrated Approaches to an Emergency Obstacle Avoidance Maneuver",
+   "url": "https://arxiv.org/abs/2105.09446",
+   "summary": "As passenger vehicle technologies have advanced, so have their capabilities to avoid obstacles, especially with developments in tires, suspensions, steering, as well as safety technologies like ABS, ESC, and more recently, ADAS systems. However, environments around passenger vehicles have also become more complex, and dangerous. There have previously been studies that outline driver tendencies and performance capabilities when attempting to avoid obstacles while driving passenger vehicles. Now that autonomous vehicles are being developed with obstacle avoidance capabilities, it is important to target performance that meets or exceeds that of human drivers. This manuscript highlights systems…",
+   "published": "2021-05-20",
+   "authors": [
+    "Evan Lowe",
+    "Levent Guvenç"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Obstacle Avoidance via Hybrid Feedback",
+   "url": "https://arxiv.org/abs/2102.02883",
+   "summary": "In this paper we present a hybrid feedback approach to solve the navigation problem of a point mass in the n-dimensional space containing an arbitrary number of ellipsoidal shape obstacles. The proposed hybrid control algorithm guarantees both global asymptotic stabilization to a reference and avoidance of the obstacles. The intuitive idea of the proposed hybrid feedback is to switch between two modes of control: stabilization and avoidance. The geometric construction of the flow and jump sets of the proposed hybrid controller, exploiting hysteresis regions, guarantees Zeno-free switching between the stabilization and the avoidance modes. Simulation results illustrate the performance of the…",
+   "published": "2021-02-04",
+   "authors": [
+    "Soulaimane Berkane",
+    "Andrea Bisoffi",
+    "Dimos V. Dimarogonas"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Convex Obstacle Avoidance Formulation",
+   "url": "https://arxiv.org/abs/2512.13836",
+   "summary": "Autonomous driving requires reliable collision avoidance in dynamic environments. Nonlinear Model Predictive Controllers (NMPCs) are suitable for this task, but struggle in time-critical scenarios requiring high frequency. To meet this demand, optimization problems are often simplified via linearization, narrowing the horizon window, or reduced temporal nodes, each compromising accuracy or reliability. This work presents the first general convex obstacle avoidance formulation, enabled by a novel approach to integrating logic. This facilitates the incorporation of an obstacle avoidance formulation into convex MPC schemes, enabling a convex optimization framework with substantially improved…",
+   "published": "2025-12-15",
+   "authors": [
+    "Ricardo Tapia",
+    "Iman Soltani"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Obstacle avoidance",
+   "url": "https://en.wikipedia.org/wiki/Obstacle_avoidance"
+  },
+  {
+   "title": "A Review of Autonomous Road Vehicle Integrated Approaches to an Emergency Obstacle Avoidance Maneuver",
+   "url": "https://arxiv.org/abs/2105.09446"
+  },
+  {
+   "title": "Obstacle Avoidance via Hybrid Feedback",
+   "url": "https://arxiv.org/abs/2102.02883"
+  },
+  {
+   "title": "A Convex Obstacle Avoidance Formulation",
+   "url": "https://arxiv.org/abs/2512.13836"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Obstacle avoidance\" (revision 1344718079), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Obstacle_avoidance",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

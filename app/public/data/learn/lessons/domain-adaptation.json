@@ -1,0 +1,106 @@
+{
+ "id": "domain-adaptation",
+ "title": "Domain adaptation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T05:21:39+00:00",
+ "tldr": "Domain adaptation is a field associated with machine learning and transfer learning. It addresses the challenge of training a model on one data distribution (the source domain) and applying it to a related but different data distribution (the target domain).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A common example is spam filtering, where a model trained on emails from one user (source domain) is adapted to handle emails for another user with significantly different patterns (target domain). Domain adaptation techniques can also leverage unrelated data sources to improve learning. When multiple source distributions are involved, the problem extends to multi-source domain adaptation. Domain adaptation is a specific type of transfer learning. According to the taxonomy laid out by Pan and Yang (2010), it falls into the category of transductive transfer learning. In this setting, the source and target tasks are the same (e.g., both are object recognition), but the domains differ (different marginal distributions). This distinguishes it from *inductive transfer learning* (where labeled data is available for the target task) and *unsupervised transfer learning* (where labels are unavailable in both domains).\n\n### Classification of domain adaptation problems\n\nDomain adaptation setups are classified in two different ways: according to the distribution shift between the domains, and according to the available data from the target domain.\n\nDistribution shifts. Common distribution shifts are classified as follows:\n\n- Covariate Shift occurs when the input distributions of the source and destination change, but the relationship between inputs and labels remains unchanged. The above-mentioned spam filtering example typically falls in this category. Namely, the distributions (patterns) of emails may differ between the domains, but emails labeled as spam in the one domain should similarly be labeled in another.\n\n### Formalization\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math> be the input space (or description space) and let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Y</mi></mstyle></mrow></math> be the output space (or label space). The objective of a machine learning algorithm is to learn a mathematical model (a hypothesis) <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi><mo stretchy=\"false\">:</mo><mi>X</mi><mo stretchy=\"false\">→</mo><mi>Y</mi></mstyle></mrow></math> able to attach a label from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>Y</mi></mstyle></mrow></math> to an example from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>. This model is learned from a learning sample <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">×</mo><mi>Y</mi><mo stretchy=\"false\">)</mo><msubsup><mo stretchy=\"false\">}</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>m</mi></mrow></msubsup></mstyle></mrow></math>.\n\nUsually in supervised learning (without domain adaptation), we suppose that the examples <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo>,</mo><msub><mi>y</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∈</mo><mi>S</mi></mstyle></mrow></math> are drawn i.i.d. from a distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mi>S</mi></mrow></msub></mstyle></mrow></math> of support <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo stretchy=\"false\">×</mo><mi>Y</mi></mstyle></mrow></math> (unknown and fixed). The objective is then to learn <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math> (from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math>) such that it commits the least error possible for labelling new examples coming from the distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mi>S</mi></mrow></msub></mstyle></mrow></math>.\n\nThe main difference between supervised learning and domain adaptation is that in the latter situation we study two different (but related) distributions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mi>S</mi></mrow></msub></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mi>T</mi></mrow></msub></mstyle></mrow></math> on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo stretchy=\"false\">×</mo><mi>Y</mi></mstyle></mrow></math>.\n\n### Four algorithmic principles\n\nReweighting algorithms. The objective is to reweight the source labeled sample such that it \"looks like\" the target sample (in terms of the error measure considered).\n\nIterative algorithms. A method for adapting consists in iteratively \"auto-labeling\" the target examples. The principle is simple:\n\n- a model <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math> is learned from the labeled examples;\n- <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>h</mi></mstyle></mrow></math> automatically labels some target examples;\n- a new model is learned from the new labeled examples.\n\nNote that there exist other iterative approaches, but they usually need target labeled examples.\n\nSearch of a common representation space. The goal is to find or construct a common representation space for the two domains. The objective is to obtain a space in which the domains are close to each other while keeping good performances on the source labeling task.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Machine learning",
+  "Supervised learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Domain adaptation?",
+   "back": "Domain adaptation is a field associated with machine learning and transfer learning. It addresses the challenge of training a model on one data distribution (the source domain) and applying it to a related but different data distribution (the target domain)."
+  }
+ ],
+ "figure": {
+  "file": "Transfer_learning_taxonomy_Pan_Yang_2010.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Transfer_learning_taxonomy_Pan_Yang_2010.png/960px-Transfer_learning_taxonomy_Pan_Yang_2010.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Transfer_learning_taxonomy_Pan_Yang_2010.png",
+  "description": "This diagram illustrates the hierarchy of Transfer Learning techniques, distinguishing between Inductive, Transductive, and Unsupervised transfer learning based on the availability of labels and the identity of tasks/domains. Source: Based on the taxonomy defined in: Pan, S. J., & Yang, Q. (2010).…",
+  "author": "Softscore",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "An introduction to domain adaptation and transfer learning",
+   "url": "https://arxiv.org/abs/1812.11806",
+   "summary": "In machine learning, if the training data is an unbiased sample of an underlying distribution, then the learned classification function will make accurate predictions for new samples. However, if the training data is not an unbiased sample, then there will be differences between how the training data is distributed and how the test data is distributed. Standard classifiers cannot cope with changes in data distributions between training and test phases, and will not perform well. Domain adaptation and transfer learning are sub-fields within machine learning that are concerned with accounting for these types of changes. Here, we present an introduction to these fields, guided by the question:…",
+   "published": "2018-12-31",
+   "authors": [
+    "Wouter M. Kouw",
+    "Marco Loog"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Brief Review of Domain Adaptation",
+   "url": "https://arxiv.org/abs/2010.03978",
+   "summary": "Classical machine learning assumes that the training and test sets come from the same distributions. Therefore, a model learned from the labeled training data is expected to perform well on the test data. However, This assumption may not always hold in real-world applications where the training and the test data fall from different distributions, due to many factors, e.g., collecting the training and test sets from different sources, or having an out-dated training set due to the change of data over time. In this case, there would be a discrepancy across domain distributions, and naively applying the trained model on the new dataset may cause degradation in the performance. Domain…",
+   "published": "2020-10-07",
+   "authors": [
+    "Abolfazl Farahani",
+    "Sahar Voghoei",
+    "Khaled Rasheed",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Source-Free Unsupervised Domain Adaptation: A Survey",
+   "url": "https://arxiv.org/abs/2301.00265",
+   "summary": "Unsupervised domain adaptation (UDA) via deep learning has attracted appealing attention for tackling domain-shift problems caused by distribution discrepancy across different domains. Existing UDA approaches highly depend on the accessibility of source domain data, which is usually limited in practical scenarios due to privacy protection, data storage and transmission cost, and computation burden. To tackle this issue, many source-free unsupervised domain adaptation (SFUDA) methods have been proposed recently, which perform knowledge transfer from a pre-trained source model to unlabeled target domain with source data inaccessible. A comprehensive review of these works on SFUDA is of great…",
+   "published": "2022-12-31",
+   "authors": [
+    "Yuqi Fang",
+    "Pew-Thian Yap",
+    "Weili Lin",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Domain adaptation",
+   "url": "https://en.wikipedia.org/wiki/Domain_adaptation"
+  },
+  {
+   "title": "Wikimedia Commons: Transfer_learning_taxonomy_Pan_Yang_2010.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Transfer_learning_taxonomy_Pan_Yang_2010.png"
+  },
+  {
+   "title": "An introduction to domain adaptation and transfer learning",
+   "url": "https://arxiv.org/abs/1812.11806"
+  },
+  {
+   "title": "A Brief Review of Domain Adaptation",
+   "url": "https://arxiv.org/abs/2010.03978"
+  },
+  {
+   "title": "Source-Free Unsupervised Domain Adaptation: A Survey",
+   "url": "https://arxiv.org/abs/2301.00265"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Domain adaptation\" (revision 1367087267), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Domain_adaptation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

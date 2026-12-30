@@ -1,0 +1,90 @@
+{
+ "id": "document-classification",
+ "title": "Document classification",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T05:21:03+00:00",
+ "tldr": "Document classification or document categorization is a problem in library science, information science and computer science. The task is to assign a document to one or more classes or categories.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This may be done \"manually\" (or \"intellectually\") or algorithmically. The intellectual classification of documents has mostly been the province of library science, while the algorithmic classification of documents is mainly in information science and computer science. The problems are overlapping, however, and there is therefore interdisciplinary research on document classification. The documents to be classified may be texts, images, music, etc. Each kind of document possesses its special classification problems. When not otherwise specified, text classification is implied. Documents may be classified according to their subjects or according to other attributes (such as document type, author, printing year etc.). In the rest of this article only subject classification is considered. There are two main philosophies of subject classification of documents: the content-based approach and the request-based approach.\n\n### \"Content-based\" versus \"request-based\" classification\n\nContent-based classification is classification in which the weight given to particular subjects in a document determines the class to which the document is assigned. It is, for example, a common rule for classification in libraries, that at least 20% of the content of a book should be about the class to which the book is assigned. In automatic classification it could be the number of times given words appears in a document.\n\nRequest-oriented classification (or -indexing) is classification in which the anticipated request from users is influencing how documents are being classified. The classifier asks themself: “Under which descriptors should this entity be found?” and “think of all the possible queries and decide for which ones the entity at hand is relevant” (Soergel, 1985, p. 230).\n\n### Classification versus indexing\n\nSometimes a distinction is made between assigning documents to classes (\"classification\") versus assigning subjects to documents (\"subject indexing\") but as Frederick Wilfrid Lancaster has argued, this distinction is not fruitful. \"These terminological distinctions,” he writes, “are quite meaningless and only serve to cause confusion” (Lancaster, 2003, p. 21). The view that this distinction is purely superficial is also supported by the fact that a classification system may be transformed into a thesaurus and vice versa (cf., Aitchison, 1986, 2004; Broughton, 2008; Riesthuis &amp; Bliedung, 1991).\n\n### Automatic document classification (ADC)\n\nAutomatic document classification tasks can be divided into three sorts: supervised document classification where some external mechanism (such as human feedback) provides information on the correct classification for documents, unsupervised document classification (also known as document clustering), where the classification must be done entirely without reference to external information, and semi-supervised document classification, where parts of the documents are labeled by the external mechanism. There are several software products under various license models available.\n\nTechniques.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Classification techniques have been applied to\n\n- spam filtering, a process which tries to discern E-mail spam messages from legitimate emails\n- email routing, sending an email sent to a general address to a specific address or mailbox depending on topic\n- language identification, automatically determining the language of a text\n- genre classification, automatically determining the genre of a text\n- readability assessment, automatically determining the degree of readability of a text, either to find suitable materials for different age groups or reader types or as part of a larger text simplification system\n- sentiment analysis, determining the attitude of a speaker or a writer with respect to some topic or the overall contextual polarity of a document.",
+ "connections": [
+  "Computer science",
+  "AI-complete",
+  "Automatic image annotation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Document classification?",
+   "back": "Document classification or document categorization is a problem in library science, information science and computer science. The task is to assign a document to one or more classes or categories."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Automating Document Classification with Distant Supervision to Increase the Efficiency of Systematic Reviews",
+   "url": "https://arxiv.org/abs/2012.07565",
+   "summary": "Objective: Systematic reviews of scholarly documents often provide complete and exhaustive summaries of literature relevant to a research question. However, well-done systematic reviews are expensive, time-demanding, and labor-intensive. Here, we propose an automatic document classification approach to significantly reduce the effort in reviewing documents. Methods: We first describe a manual document classification procedure that is used to curate a pertinent training dataset and then propose three classifiers: a keyword-guided method, a cluster analysis-based refined method, and a random forest approach that utilizes a large set of feature tokens. As an example, this approach is used to…",
+   "published": "2020-12-09",
+   "authors": [
+    "Xiaoxiao Li",
+    "Rabah Al-Zaidy",
+    "Amy Zhang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey of Naïve Bayes Machine Learning approach in Text Document Classification",
+   "url": "https://arxiv.org/abs/1003.1795",
+   "summary": "Text Document classification aims in associating one or more predefined categories based on the likelihood suggested by the training set of labeled documents. Many machine learning algorithms play a vital role in training the system with predefined categories among which Naïve Bayes has some intriguing facts that it is simple, easy to implement and draws better accuracy in large datasets in spite of the naïve dependence. The importance of Naïve Bayes Machine learning approach has felt hence the study has been taken up for text document classification and the statistical event models available. This survey the various feature selection methods has been discussed and compared along with the…",
+   "published": "2010-03-09",
+   "authors": [
+    "Vidhya. K. A",
+    "G. Aghila"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Document Classification Pattern Recognition via Information Fusion: A Systematic Review of Multimodal and Multiview Representation Approaches",
+   "url": "https://arxiv.org/abs/2605.23910",
+   "summary": "Information fusion is used widely to improve document classification by the integration of multiple data sources (multimodal) or representations (multiview). However, the field lacks a unified framework, a quantitative synthesis of its effectiveness, and clear guidance for practitioners. This systematic review addresses these gaps by analysing 139 primary studies. It introduces a formal framework to structure the field, presents the results of a qualitative analysis to identify key trends, and performs a random-effects meta-analysis (to our knowledge, the first focused on document classification) to quantify performance gains. Our meta-analysis reveals that multimodal fusion improves…",
+   "published": "2026-04-07",
+   "authors": [
+    "Marcin Michał Mirończuk"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Document classification",
+   "url": "https://en.wikipedia.org/wiki/Document_classification"
+  },
+  {
+   "title": "Automating Document Classification with Distant Supervision to Increase the Efficiency of Systematic Reviews",
+   "url": "https://arxiv.org/abs/2012.07565"
+  },
+  {
+   "title": "A Survey of Naïve Bayes Machine Learning approach in Text Document Classification",
+   "url": "https://arxiv.org/abs/1003.1795"
+  },
+  {
+   "title": "Document Classification Pattern Recognition via Information Fusion: A Systematic Review of Multimodal and Multiview Representation Approaches",
+   "url": "https://arxiv.org/abs/2605.23910"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Document classification\" (revision 1375604814), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Document_classification",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

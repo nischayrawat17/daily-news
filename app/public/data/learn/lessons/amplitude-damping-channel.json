@@ -1,0 +1,89 @@
+{
+ "id": "amplitude-damping-channel",
+ "title": "Amplitude damping channel",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-30T05:18:33+00:00",
+ "tldr": "In the theory of quantum communication, an amplitude damping channel is a quantum channel that models physical processes such as spontaneous emission. A natural process by which this channel can occur is a spin chain through which a number of spin states, coupled by a time independent Hamiltonian, can be used to send a quantum state from one location to another.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The resulting quantum channel ends up being identical to an amplitude damping channel, for which the quantum capacity, the classical capacity and the entanglement assisted classical capacity of the quantum channel can be evaluated.\n\n### Qubit channel\n\nWe consider here the amplitude damping channel in the case of a single qubit.\n\nAny quantum channel can be defined in several equivalent ways. For example, via Stinespring's dilation theorem, a channel <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒟</mi></mrow></mstyle></mrow></math> can be represented via an isometry <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒟</mi></mrow><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msub><mi mathvariant=\"normal\">tr</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">[</mo><mi>V</mi><mi>ρ</mi><msup><mi>V</mi><mrow><mo stretchy=\"false\">†</mo></mrow></msup><mo stretchy=\"false\">]</mo></mstyle></mrow></math>, and we say in this case that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> is the Stinespring representation of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒟</mi></mrow></mstyle></mrow></math>. In particular, the single-qubit amplitude damping channel has Stinespring representation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> given by<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi><mo stretchy=\"false\">|</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">|</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo>,</mo><mspace width=\"2em\"></mspace><mi>V</mi><mo stretchy=\"false\">|</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">=</mo><mrow><msqrt><mrow><mn>1</mn><mo stretchy=\"false\">−</mo><mi>p</mi></mrow></msqrt></mrow><mo stretchy=\"false\">|</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">+</mo><mrow><msqrt><mi>p</mi></msqrt></mrow><mo stretchy=\"false\">|</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>An alternative equivalent representation is given via Kraus operators. This means to represent the action of the channel in the form<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒩</mi></mrow><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><msub><mi>K</mi><mrow><mi>j</mi></mrow></msub><mi>ρ</mi><msubsup><mi>K</mi><mrow><mi>j</mi></mrow><mrow><mo stretchy=\"false\">†</mo></mrow></msubsup></mstyle></mrow></math>for some set of operators <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>K</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>j</mi></mrow></munder><msubsup><mi>K</mi><mrow><mi>j</mi></mrow><mrow><mo stretchy=\"false\">†</mo></mrow></msubsup><msub><mi>K</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">=</mo><mi>I</mi></mstyle></mrow></math>.\n\n### Model for a spin chain quantum channel\n\nThe main construct of the quantum channel based on spin chain correlations is to have a collection of N coupled spins. At either side of the quantum channel, there are two groups of spins and we refer to these as quantum registers, A and B. A message is sent by having the sender of the message encode some information on register A, and then, after letting it propagate over some time t, having the receiver later retrieve it from B. The state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ρ</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> is prepared on A by first decoupling the spins on A from those on the remainder of the chain. After preparation, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ρ</mi><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math> is allowed to interact with the state on the remainder of the chain, which initially has the state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>σ</mi><mrow><mn>0</mn></mrow></msub></mstyle></mrow></math>. The state of the spin chain as time progresses can be described by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>R</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>U</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mi>A</mi></mrow></msub><mo stretchy=\"false\">⊗</mo><msub><mi>σ</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">)</mo><msup><mi>U</mi><mrow><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">†</mo></mrow></msup><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>.\n\n### Capacities of the amplitude damping channel\n\nBy describing the spin-chain as an amplitude damping channel, it is possible to calculate the various capacities associated with the channel. One useful property of this channel, which is used to find these capacities, is the fact that two amplitude damping channels with efficiencies <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>η</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>η</mi><mo>′</mo></msup></mstyle></mrow></math> can be concatenated. Such a concatenation gives a new channel of efficiency <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>η</mi></mstyle></mrow></math><math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>η</mi><mo>′</mo></msup></mstyle></mrow></math>.\n\nQuantum capacity. In order to calculate the quantum capacity, the map <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>η</mi></mrow></msub></mstyle></mrow></math> is represented as follows:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>𝒟</mi></mrow><mrow><mi>η</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≡</mo><msub><mrow><mtext>Tr</mtext></mrow><mrow><mi>C</mi></mrow></msub><mo stretchy=\"false\">[</mo><mi>V</mi><mrow><mo>(</mo><mi>ρ</mi><mo stretchy=\"false\">⊗</mo><mo stretchy=\"false\">|</mo><mn>0</mn><msub><mo stretchy=\"false\">⟩</mo><mrow><mi>C</mi></mrow></msub><mo stretchy=\"false\">⟨</mo><mn>0</mn><mo stretchy=\"false\">|</mo><mo>)</mo></mrow><msup><mi>V</mi><mrow><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">†</mo></mrow></msup><mo stretchy=\"false\">]</mo><mspace width=\"0.278em\"></mspace><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThis representation of the map is obtained by adding an auxiliary Hilbert space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℋ</mi></mrow><mrow><mi>C</mi></mrow></msub></mstyle></mrow></math> to that of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mrow><mi>ℋ</mi></mrow><mrow><mi>A</mi></mrow></msub></mstyle></mrow></math>. and introducing an operator V which operates on A and C. A complementary channel, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mover><mrow><mi>𝒟</mi></mrow><mo>~</mo></mover><mrow><mi>η</mi></mrow></msub></mstyle></mrow></math> is also defined, where instead of tracing over C, we trace over A. A swapping operation S which transforms A into C is defined.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum capacity",
+  "Qubit",
+  "Adiabatic quantum computation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Amplitude damping channel?",
+   "back": "In the theory of quantum communication, an amplitude damping channel is a quantum channel that models physical processes such as spontaneous emission. A natural process by which this channel can occur is a spin chain through which a number of spin states, coupled by a time independent Hamiltonian, can be used to send a quantum state from one location to another."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Bounds on amplitude damping channel discrimination",
+   "url": "https://arxiv.org/abs/2009.04783",
+   "summary": "Amplitude damping (AD) channels are good models for many physical scenarios, and so the development of protocols to discriminate between them is an important task in quantum information science. It is therefore important to bound the performance of such protocols. Since adaptivity has been shown to improve the performance of discrimination protocols, bounds on the distinguishability of AD channels must take this into account. In this paper, we use both channel simulation and a bound based on the diamond norm to significantly tighten the upper bound on the trace norm between the possible outputs of binary channel discrimination protocols acting on AD channels (and hence the lower bound on…",
+   "published": "2020-09-10",
+   "authors": [
+    "Jason L. Pereira",
+    "Stefano Pirandola"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The squeezed generalized amplitude damping channel",
+   "url": "https://arxiv.org/abs/0707.0059",
+   "summary": "Squeezing of a thermal bath introduces new features absent in an open quantum system interacting with an uncorrelated (zero squeezing) thermal bath. The resulting dynamics, governed by a Lindblad-type evolution, extends the concept of a generalized amplitude damping channel, which corresponds to a dissipative interaction with a purely thermal bath. Here we present the Kraus representation of this map, which we call the squeezed generalized amplitude damping channel. As an application of this channel to quantum information, we study the classical capacity of this channel.",
+   "published": "2007-06-30",
+   "authors": [
+    "R. Srikanth",
+    "Subhashish Banerjee"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Time correlated quantum amplitude damping channel",
+   "url": "https://arxiv.org/abs/quant-ph/0212032v1",
+   "summary": "We analyze the problem of sending classical information through qubit channels where successive uses of the channel are correlated. This work extends the analysis of C. Macchiavello and G. M. Palma to the case of a non-Pauli channel - the amplitude damping channel. Using the channel description outlined in S. Daffer, et al, we derive the correlated amplitude damping channel. We obtain a similar result to C. Macchiavello and G. M. Palma, that is, that under certain conditions on the degree of channel memory, the use of entangled input signals may enhance the information transmission compared to the use of product input signals.",
+   "published": "2002-12-05",
+   "authors": [
+    "Ye Yeo",
+    "Andrew Skeen"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Amplitude damping channel",
+   "url": "https://en.wikipedia.org/wiki/Amplitude_damping_channel"
+  },
+  {
+   "title": "Bounds on amplitude damping channel discrimination",
+   "url": "https://arxiv.org/abs/2009.04783"
+  },
+  {
+   "title": "The squeezed generalized amplitude damping channel",
+   "url": "https://arxiv.org/abs/0707.0059"
+  },
+  {
+   "title": "Time correlated quantum amplitude damping channel",
+   "url": "https://arxiv.org/abs/quant-ph/0212032v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Amplitude damping channel\" (revision 1344412885), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Amplitude_damping_channel",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

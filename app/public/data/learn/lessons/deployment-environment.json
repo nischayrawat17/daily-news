@@ -1,0 +1,96 @@
+{
+ "id": "deployment-environment",
+ "title": "Deployment environment",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2026-12-30T05:20:33+00:00",
+ "tldr": "In software deployment, an environment or tier is a computer system or set of systems in which a computer program or software component is deployed and executed. In simple cases, such as developing and immediately executing a program on the same machine, there may be a single environment, but in industrial use, the *development* environment (where changes are originally made) and *production* environment (what end users use) are separated, often with several stages in between.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "This structured release management process allows phased deployment (rollout), testing, and rollback in case of problems. Environments may vary significantly in size: the development environment is typically an individual developer's workstation, while the production environment may be a network of many geographically distributed machines in data centers, or virtual machines in cloud computing. Code, data, and configuration may be deployed in parallel, and need not connect to the corresponding tier—for example, pre-production code might connect to a production database.\n\n### Architectures\n\nDeployment architectures vary significantly, but, broadly, the tiers are bookended by starting at *development* (DEV) and ending at *production* (PROD). A common 4-tier architecture is *development, testing, model, production* (DEV, TEST, MODL, PROD), with software being deployed to each in order. Other common environments include Quality Control (QC), for acceptance testing; sandbox or experimental (EXP), for experiments that are not intended to proceed to production; and Disaster Recovery, to provide an immediate fallback in case of problems with production. Another common architecture is development, testing, acceptance and production (DTAP).\n\n### Environments\n\nThe table below describes a finely-divided list of tiers.\n\nDevelopment. The development environment (dev) is the environment in which changes to software are developed, most simply an individual developer's workstation. This differs from the ultimate target environment in various ways – the target may not be a desktop computer (it may be a smartphone, embedded system, headless machine in a data center, etc.), and even if otherwise similar, the developer's environment will include development tools like a compiler, integrated development environment, different or additional versions of libraries and support software, etc., which are not present in a user's environment.\n\n### Frameworks integration\n\nDevelopment, Staging and Production are known and documented environment variables in ASP.NET Core. Depending on the defined variable, different code is executed and content rendered, and different security and debug settings are applied.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Computer program",
+  "Cloud computing",
+  "Data center",
+  "Compiler"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Deployment environment?",
+   "back": "In software deployment, an environment or tier is a computer system or set of systems in which a computer program or software component is deployed and executed. In simple cases, such as developing and immediately executing a program on the same machine, there may be a single environment, but in industrial use, the *development* environment (where changes are originally made) and *production* environment (what end users use) are separated, often with several stages in between."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration",
+   "url": "https://arxiv.org/abs/2609.27571",
+   "summary": "Deployment requires an agent to turn application code into a running system whose services connect, become ready, and remain observable. FDE-Bench evaluates this capability with 136 deployment-configuration tasks spanning Docker images, multi-service Compose stacks, and Kubernetes, in greenfield and diagnose-and-repair modes. Agents submit declarative artifacts that are collected, rebuilt, and redeployed in a pristine environment. Four gated binary check layers measure build, readiness, behavior, and conformance to the deployment specification, using programmatic checks without an LLM judge. A four-arm release gate requires a resolving reference solution and rejects tasks solved by…",
+   "published": "2026-09-23",
+   "authors": [
+    "Weihang Ding",
+    "Junfei Zhan",
+    "Yueting Li",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Robust Node Localization for Rough and Extreme Deployment Environments",
+   "url": "https://arxiv.org/abs/2507.03856",
+   "summary": "Many applications have been identified which require the deployment of large-scale low-power wireless sensor networks. Some of the deployment environments, however, impose harsh operation conditions due to intense cross-technology interference, extreme weather conditions (heavy rainfall, excessive heat, etc.), or rough motion, thereby affecting the quality and predictability of the wireless links the nodes establish. In localization tasks, these conditions often lead to significant errors in estimating the position of target nodes. Motivated by the practical deployments of sensors on the surface of different water bodies, we address the problem of identifying susceptible nodes and robustly…",
+   "published": "2025-07-05",
+   "authors": [
+    "Abiy Tasissa",
+    "Waltenegus Dargie"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Novel Design for Advanced 5G Deployment Environments with Virtualized Resources at Vehicular and MEC Nodes",
+   "url": "https://arxiv.org/abs/2303.15836",
+   "summary": "IoT and edge computing are profoundly changing the information era, bringing a hyper-connected and context-aware computing environment to reality. Connected vehicles are a critical outcome of this synergy, allowing for the seamless interconnection of autonomous mobile/fixed objects, giving rise to a decentralized vehicle-to-everything (V2X) paradigm. On this front, the European Telecommunications Standards Institute (ETSI) proposed the Multi-Access Edge Computing (MEC) standard, addressing the execution of cloud-like services at the very edge of the infrastructure, thus facilitating the support of low-latency services at the far-edge. In this article, we go a step further and propose a…",
+   "published": "2023-03-28",
+   "authors": [
+    "Angelo Feraudo",
+    "Alessando Calvio",
+    "Armir Bujari",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Deployment environment",
+   "url": "https://en.wikipedia.org/wiki/Deployment_environment"
+  },
+  {
+   "title": "FDE-Bench: Evaluating LLM Agents for Deployment Environment Configuration",
+   "url": "https://arxiv.org/abs/2609.27571"
+  },
+  {
+   "title": "Robust Node Localization for Rough and Extreme Deployment Environments",
+   "url": "https://arxiv.org/abs/2507.03856"
+  },
+  {
+   "title": "A Novel Design for Advanced 5G Deployment Environments with Virtualized Resources at Vehicular and MEC Nodes",
+   "url": "https://arxiv.org/abs/2303.15836"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Deployment environment\" (revision 1358513015), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Deployment_environment",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
