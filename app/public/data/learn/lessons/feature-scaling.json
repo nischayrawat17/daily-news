@@ -1,0 +1,93 @@
+{
+ "id": "feature-scaling",
+ "title": "Feature scaling",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T21:16:12+00:00",
+ "tldr": "Feature scaling is a method used to normalize the range of independent variables or features of data. In data processing, it is also known as data normalization and is generally performed during the data preprocessing step.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Motivation\n\nSince the range of values of raw data varies widely, in some machine learning algorithms, objective functions will not work properly without normalization. For example, many classifiers calculate the distance between two points by the Euclidean distance. If one of the features has a broad range of values, the distance will be governed by this particular feature. Therefore, the range of all features should be normalized so that each feature contributes approximately proportionately to the final distance.\n\nAnother reason why feature scaling is applied is that gradient descent converges much faster with feature scaling than without it.\n\nIt's also important to apply feature scaling if regularization is used as part of the loss function (so that coefficients are penalized appropriately).\n\n### Methods\n\nRescaling (min-max normalization). Also known as min-max scaling or min-max normalization, rescaling is the simplest method and consists in rescaling the range of features to scale the range in [0, 1] or [−1, 1]. Selecting the target range depends on the nature of the data. The general formula for a min-max of [0, 1] is given as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>x</mi><mo stretchy=\"false\">−</mo><mrow><mtext>min</mtext></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mrow><mtext>max</mtext></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">−</mo><mrow><mtext>min</mtext></mrow><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> is an original value, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mo>′</mo></msup></mstyle></mrow></math> is the normalized value. For example, suppose that we have the students' weight data, and the students' weights span [160 pounds, 200 pounds]. To rescale this data, we first subtract 160 from each student's weight and divide the result by 40 (the difference between the maximum and minimum weights).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Normalization (machine learning)",
+  "Data preprocessing",
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Feature scaling?",
+   "back": "Feature scaling is a method used to normalize the range of independent variables or features of data. In data processing, it is also known as data normalization and is generally performed during the data preprocessing step."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "On Feature Scaling of Recursive Feature Machines",
+   "url": "https://arxiv.org/abs/2303.15745",
+   "summary": "In this technical report, we explore the behavior of Recursive Feature Machines (RFMs), a type of novel kernel machine that recursively learns features via the average gradient outer product, through a series of experiments on regression datasets. When successively adding random noise features to a dataset, we observe intriguing patterns in the Mean Squared Error (MSE) curves with the test MSE exhibiting a decrease-increase-decrease pattern. This behavior is consistent across different dataset sizes, noise parameters, and target functions. Interestingly, the observed MSE curves show similarities to the \"double descent\" phenomenon observed in deep neural networks, hinting at new connection…",
+   "published": "2023-03-28",
+   "authors": [
+    "Arunav Gupta",
+    "Rohit Mishra",
+    "William Luu",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Dynamic Feature Scaling for K-Nearest Neighbor Algorithm",
+   "url": "https://arxiv.org/abs/1811.05062",
+   "summary": "Nearest Neighbors Algorithm is a Lazy Learning Algorithm, in which the algorithm tries to approximate the predictions with the help of similar existing vectors in the training dataset. The predictions made by the K-Nearest Neighbors algorithm is based on averaging the target values of the spatial neighbors. The selection process for neighbors in the Hermitian space is done with the help of distance metrics such as Euclidean distance, Minkowski distance, Mahalanobis distance etc. A majority of the metrics such as Euclidean distance are scale variant, meaning that the results could vary for different range of values used for the features. Standard techniques used for the normalization of…",
+   "published": "2018-11-13",
+   "authors": [
+    "Chandrasekaran Anirudh Bhardwaj",
+    "Megha Mishra",
+    "Kalyani Desikan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "DTization: A New Method for Supervised Feature Scaling",
+   "url": "https://arxiv.org/abs/2404.17937",
+   "summary": "Artificial intelligence is currently a dominant force in shaping various aspects of the world. Machine learning is a sub-field in artificial intelligence. Feature scaling is one of the data pre-processing techniques that improves the performance of machine learning algorithms. The traditional feature scaling techniques are unsupervised where they do not have influence of the dependent variable in the scaling process. In this paper, we have presented a novel feature scaling technique named DTization that employs decision tree and robust scaler for supervised feature scaling. The proposed method utilizes decision tree to measure the feature importance and based on the importance, different…",
+   "published": "2024-04-27",
+   "authors": [
+    "Niful Islam"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Feature scaling",
+   "url": "https://en.wikipedia.org/wiki/Feature_scaling"
+  },
+  {
+   "title": "On Feature Scaling of Recursive Feature Machines",
+   "url": "https://arxiv.org/abs/2303.15745"
+  },
+  {
+   "title": "Dynamic Feature Scaling for K-Nearest Neighbor Algorithm",
+   "url": "https://arxiv.org/abs/1811.05062"
+  },
+  {
+   "title": "DTization: A New Method for Supervised Feature Scaling",
+   "url": "https://arxiv.org/abs/2404.17937"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Feature scaling\" (revision 1304314661), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Feature_scaling",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

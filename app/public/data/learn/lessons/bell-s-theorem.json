@@ -1,0 +1,87 @@
+{
+ "id": "bell-s-theorem",
+ "title": "Bell's theorem",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T21:15:26+00:00",
+ "tldr": "Bell's theorem is a term encompassing a number of closely related results in physics, all of which determine that quantum mechanics is incompatible with local hidden-variable theories, given some basic assumptions about the nature of measurement. The first such result was introduced by John Stewart Bell in 1964, building upon the Einstein–Podolsky–Rosen paradox, which had called attention to the phenomenon of quantum entanglement.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In the context of Bell's theorem, *local* refers to the principle of locality, the idea that a particle can only be influenced by its immediate surroundings, and that interactions mediated by physical fields cannot propagate faster than the speed of light. *Hidden variables* are supposed properties of quantum particles that are not included in quantum theory but nevertheless affect the outcome of experiments. In the words of Bell, \"If [a hidden-variable theory] is local it will not agree with quantum mechanics, and if it agrees with quantum mechanics it will not be local.\"\n\nIn his original paper, Bell analyzed independent measurements on two spatially separated particles of an entangled pair, assuming that each outcome must be determined locally.\n\n### Theorem\n\nThere are many variations on the basic idea, some employing stronger mathematical assumptions than others. Significantly, Bell-type theorems do not refer to any particular theory of local hidden variables, but instead show that quantum physics violates general assumptions behind classical pictures of nature. The original theorem proved by Bell in 1964 is not the most amenable to experiment, and it is convenient to introduce the genre of Bell-type inequalities with a later example.\n\nHypothetical characters Alice and Bob stand in widely separated locations. Their colleague Victor prepares a pair of entangled particles, sending one to Alice and the other to Bob. When Alice receives her particle, she chooses to perform one of two possible measurements (perhaps by flipping a coin to decide which).\n\n### Variations and related results\n\nBell (1964). Bell's 1964 paper shows that a very simple local hidden-variable model can in restricted circumstances reproduce the predictions of quantum mechanics, but then he demonstrates that, in general, such models give different predictions. Bell considers a refinement by David Bohm of the Einstein–Podolsky–Rosen (EPR) thought experiment. In this scenario, a pair of particles are formed together in such a way that they are described by a spin singlet state (which is an example of an entangled state). The particles then move apart in opposite directions. Each particle is measured by a Stern–Gerlach device, a measuring instrument that can be oriented in different directions and that reports one of two possible outcomes, representable by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">+</mo><mn>1</mn></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>.\n\n### Experiments\n\nIn 1967, the unusual title *Physics Physique Физика* caught the attention of John Clauser, who then discovered Bell's paper and began to consider how to perform a Bell test in the laboratory. Clauser and Stuart Freedman would go on to perform a Bell test in 1972. This was only a limited test, because the choice of detector settings was made before the photons had left the source. In 1982, Alain Aspect and collaborators performed the first Bell test to remove this limitation. This began a trend of progressively more stringent Bell tests. The GHZ thought experiment was implemented in practice, using entangled triplets of photons, in 2000. By 2002, testing the CHSH inequality was feasible in undergraduate laboratory courses.",
+ "history": "Background. The question of whether quantum mechanics can be \"completed\" by hidden variables dates to the early years of quantum theory. In his 1932 textbook on quantum mechanics, the Hungarian-born polymath John von Neumann presented what he claimed to be a proof that there could be no \"hidden parameters\". The validity and definitiveness of von Neumann's proof were questioned by Hans Reichenbach, in more detail by Grete Hermann, and possibly in conversation though not in print by Albert Einstein. (Simon Kochen and Ernst Specker rejected von Neumann's key assumption as early as 1961, but did not publish a criticism of it until 1967.)\n\nEinstein argued persistently that quantum mechanics could not be a complete theory.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum mechanics",
+  "Quantum entanglement",
+  "Leggett inequality"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bell's theorem?",
+   "back": "Bell's theorem is a term encompassing a number of closely related results in physics, all of which determine that quantum mechanics is incompatible with local hidden-variable theories, given some basic assumptions about the nature of measurement. The first such result was introduced by John Stewart Bell in 1964, building upon the Einstein–Podolsky–Rosen paradox, which had called attention to the phenomenon of quantum entanglement."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Review of Nelson's analysis of Bell's theorem",
+   "url": "https://arxiv.org/abs/1302.4180",
+   "summary": "This article contains a review of Nelson's analysis of Bell's theorem. It shows that Bell's inequalities can be violated with a theory of local random variables if one accepts that the outcomes of these variables are not predetermined prior to measurement. The article describes the relation between Bell's theorem and the Strong Free Will theorem of Conway and Kochen. Then, the original articles of Bell are analyzed in detail. Following an article of Faris, it is explained that Bell's work on the hidden variable question in fact describes two separate theorems. Bell's first theorem says that there can be no model for the singlet state where an outcome does not depend locally on the settings…",
+   "published": "2013-02-18",
+   "authors": [
+    "Benjamin Schulz"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Quantum Foundations Beyond Bell's Theorem: A Topical Review",
+   "url": "https://arxiv.org/abs/2610.37854",
+   "summary": "We review a series of recent no-go theorems that extend the methodological and conceptual framework introduced by Bell's theorem to more sophisticated operational scenarios involving independent sources, quantum networks, joint measurements, and multiple observers. Many of these results were originally developed within quantum information science and are scattered across the literature, where their technical and application-driven success has partly obscured their broader foundational significance. We organize them around a common Bell-inspired methodology that extends beyond quantum nonlocality, and emphasize how increasingly rich operational structures change which physical assumptions…",
+   "published": "2026-10-27",
+   "authors": [
+    "Flavio Del Santo",
+    "Nicolas Gisin"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Against Bell's Theorem",
+   "url": "https://arxiv.org/abs/2406.03028",
+   "summary": "Bell's theorem supposedly demonstrates an irreconcilable conflict between quantum mechanics and local, realistic hidden variable theories. In this paper we show that all experiments that aim to prove Bell's theorem do not actually achieve this goal. Our conclusions are based on a straightforward statistical analysis of the outcomes of these experiments. The key tool in our study is probability theory and, in particular, the concept of sample space for the dichotomic random variables that quantifies the outcomes of such experiments. We also show that an experimental proof of Bell's theorem is not, in principle, impossible, but it would require a completely different experimental apparatus…",
+   "published": "2024-06-05",
+   "authors": [
+    "Andrea Aiello"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bell's theorem",
+   "url": "https://en.wikipedia.org/wiki/Bell%27s_theorem"
+  },
+  {
+   "title": "Review of Nelson's analysis of Bell's theorem",
+   "url": "https://arxiv.org/abs/1302.4180"
+  },
+  {
+   "title": "Quantum Foundations Beyond Bell's Theorem: A Topical Review",
+   "url": "https://arxiv.org/abs/2610.37854"
+  },
+  {
+   "title": "Against Bell's Theorem",
+   "url": "https://arxiv.org/abs/2406.03028"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bell's theorem\" (revision 1393754528), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bell%27s_theorem",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": "reed-receiver",
+ "title": "Reed receiver",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T21:15:13+00:00",
+ "tldr": "A reed receiver or tuned reed receiver (US) was a form of multi-channel signal decoder used for early radio control systems. It uses a simple electromechanical device or * 'resonant reed' * to demodulate the signal, in effect a receive-only modem.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The encoding used is a simple form of frequency-shift keying. These decoders appeared in the 1950s and were used into the early 1970s. Early transistor systems were in use in parallel to them, but they were finally displaced by the appearance of affordable digital proportional systems, based on early integrated circuits. These had the advantage of proportional control.\n\n### Operation\n\nThe decoder of the reed receiver is based on the 'resonant reed' unit. This comprises a number of vibrating metal reeds, each one having a tuned vibration frequency like a tuning fork. These reeds are manufactured from a single tapered sheet of iron or steel, giving a comb of reeds of varying length. This resembles the comb used to sound musical notes in a music box. Like a music box, the length of each reed affects its resonant frequency. The reeds are powered magnetically, by a single solenoid coil and an iron core wrapped between the ends of the reeds.\n\nA reed's resonant frequency is a mid-range audible frequency of perhaps 300 Hz. The solenoid is driven by the output of the radio control receiver, which is an audio tone or tones.\n\n### Number of channels\n\nTo avoid potential problems with harmonic frequencies simultaneously activating multiple reeds, the reed frequencies were kept within an octave of each other. The number of distinct frequencies usable within this range depends on the selectivity or Q factor of each reed. Typical radio control reed units used six reeds, sometimes four or eight on simpler or more sophisticated systems.\n\nThe sensitivity of each reed is controlled by mechanically adjusting the contact screw above each reed. This adjustment is critical and temperamental, so a system where reed resonance is pronounced and separate from the other reeds is easiest to adjust. If adjacent reeds also vibrate (at a lesser amplitude) for the same tone, the contact adjustment must not be too sensitive, or else it could be false-triggered by an adjacent channel.\n\n### Transmitters\n\nA suitable transmitter need only generate a number of audio tones. Most had a single oscillator, that generated different tones as control buttons were pressed one-by-one. As the control actuators on the model were usually escapements at this time, this limitation was relatively minor. To keep the channels fully independent and *simultaneously* triggerable, would have required a separate oscillator for each channel, not merely a single tunable oscillator. In the valve era before transistors, that would have been unusually expensive. Many period transmitters merely used a number of push-button switches on their case, although some combined these into joystick or wheel controls.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Integrated circuit",
+  "Pulse-width modulation",
+  "Servo (radio control)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Reed receiver?",
+   "back": "A reed receiver or tuned reed receiver (US) was a form of multi-channel signal decoder used for early radio control systems. It uses a simple electromechanical device or * 'resonant reed' * to demodulate the signal, in effect a receive-only modem."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Reed receiver",
+   "url": "https://en.wikipedia.org/wiki/Reed_receiver"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Reed receiver\" (revision 1371160206), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Reed_receiver",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

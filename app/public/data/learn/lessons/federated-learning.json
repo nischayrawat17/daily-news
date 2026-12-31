@@ -1,0 +1,108 @@
+{
+ "id": "federated-learning",
+ "title": "Federated learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T21:17:00+00:00",
+ "tldr": "Federated learning (also known as collaborative learning) is a machine learning technique in a setting where multiple entities (often called clients) collaboratively train a model while keeping their data decentralized, rather than centrally stored. A defining characteristic of federated learning is data heterogeneity.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Because client data is decentralized, data samples held by each client may not be independently and identically distributed. Federated learning is generally concerned with and motivated by issues such as data privacy, data minimization, and data access rights. Its applications involve a variety of research areas including defence, telecommunications, the Internet of things, and pharmaceuticals.\n\n### Definition\n\nFederated learning aims at training a machine learning algorithm, for instance deep neural networks, on multiple local datasets contained in local nodes without explicitly exchanging data samples. The general principle consists in training local models on local data samples and exchanging parameters (e.g. the weights and biases of a deep neural network) between these local nodes at some frequency to generate a global model shared by all nodes.\n\nThe main difference between federated learning and distributed learning lies in the assumptions made on the properties of the local datasets, as distributed learning originally aims at parallelizing computing power where federated learning originally aims at training on heterogeneous datasets.\n\n### Main features\n\nIterative learning. The iterative process of federated learning is composed of a series of fundamental client-server interactions, each of which is known as a federated learning round. Each round of this process consists in transmitting the current global model state to participating nodes, training local models on these local nodes to produce a set of potential model updates at each node, and then aggregating and processing these local updates into a single global update and applying it to the global model.\n\nIn the methodology below, a central server is used for aggregation, while local nodes perform local training depending on the central server's orders. However, other strategies lead to the same results without central servers, in a peer-to-peer approach, using gossip or consensus methodologies.\n\n### Algorithmic hyper-parameters\n\nNetwork topology. The way the statistical local outputs are pooled and the way the nodes communicate with each other can change from the centralized model explained in the previous section. This leads to a variety of federated learning approaches: for instance no central orchestrating server, or stochastic communication.\n\nIn particular, orchestrator-less distributed networks are one important variation. In this case, there is no central server dispatching queries to local nodes and aggregating local models. Each local node sends its outputs to several randomly-selected others, which aggregate their results locally. This restrains the number of transactions, thereby sometimes reducing training time and computing cost.\n\nFederated learning parameters.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Federated learning typically applies when individual actors need to train models on larger datasets than their own, but cannot afford to share the data in itself with others (e.g., for legal, strategic or economic reasons). The technology yet requires good connections between local servers and minimum computational power for each node.\n\nTransportation: self-driving cars. Self-driving cars encapsulate many machine learning technologies to function: computer vision for analyzing obstacles, machine learning for adapting their pace to the environment (e.g., bumpiness of the road). Due to the potential high number of self-driving cars and the need for them to quickly respond to real world situations, traditional cloud approach may generate safety risks. Federated learning can represent a solution for limiting volume of data transfer and accelerating learning processes.",
+ "connections": [
+  "Deep learning",
+  "Machine learning",
+  "Neural network (machine learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Federated learning?",
+   "back": "Federated learning (also known as collaborative learning) is a machine learning technique in a setting where multiple entities (often called clients) collaboratively train a model while keeping their data decentralized, rather than centrally stored. A defining characteristic of federated learning is data heterogeneity."
+  }
+ ],
+ "figure": {
+  "file": "Centralized_federated_learning_protocol.png",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Centralized_federated_learning_protocol.png/960px-Centralized_federated_learning_protocol.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Centralized_federated_learning_protocol.png",
+  "description": "Simple diagram (in English) of a centralized Federated Learning protocol",
+  "author": "MarcT0K",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/png"
+ },
+ "further_reading": [
+  {
+   "title": "Federated Learning for Metaverse: A Survey",
+   "url": "https://arxiv.org/abs/2303.17987",
+   "summary": "The metaverse, which is at the stage of innovation and exploration, faces the dilemma of data collection and the problem of private data leakage in the process of development. This can seriously hinder the widespread deployment of the metaverse. Fortunately, federated learning (FL) is a solution to the above problems. FL is a distributed machine learning paradigm with privacy-preserving features designed for a large number of edge devices. Federated learning for metaverse (FL4M) will be a powerful tool. Because FL allows edge devices to participate in training tasks locally using their own data, computational power, and model-building capabilities. Applying FL to the metaverse not only…",
+   "published": "2023-03-23",
+   "authors": [
+    "Yao Chen",
+    "Shan Huang",
+    "Wensheng Gan",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Bayesian Federated Learning: A Survey",
+   "url": "https://arxiv.org/abs/2304.13267",
+   "summary": "Federated learning (FL) demonstrates its advantages in integrating distributed infrastructure, communication, computing and learning in a privacy-preserving manner. However, the robustness and capabilities of existing FL methods are challenged by limited and dynamic data and conditions, complexities including heterogeneities and uncertainties, and analytical explainability. Bayesian federated learning (BFL) has emerged as a promising approach to address these issues. This survey presents a critical overview of BFL, including its basic concepts, its relations to Bayesian learning in the context of FL, and a taxonomy of BFL from both Bayesian and federated perspectives. We categorize and…",
+   "published": "2023-04-26",
+   "authors": [
+    "Longbing Cao",
+    "Hui Chen",
+    "Xuhui Fan",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Multimodal Federated Learning in Healthcare: a Review",
+   "url": "https://arxiv.org/abs/2310.09650",
+   "summary": "Recent advancements in multimodal machine learning have empowered the development of accurate and robust AI systems in the medical domain, especially within centralized database systems. Simultaneously, Federated Learning (FL) has progressed, providing a decentralized mechanism where data need not be consolidated, thereby enhancing the privacy and security of sensitive healthcare data. The integration of these two concepts supports the ongoing progress of multimodal learning in healthcare while ensuring the security and privacy of patient records within local data-holding agencies. This paper offers a concise overview of the significance of FL in healthcare and outlines the current…",
+   "published": "2023-10-14",
+   "authors": [
+    "Jacob Thrasher",
+    "Alina Devkota",
+    "Prasiddha Siwakotai",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Federated learning",
+   "url": "https://en.wikipedia.org/wiki/Federated_learning"
+  },
+  {
+   "title": "Wikimedia Commons: Centralized_federated_learning_protocol.png",
+   "url": "https://commons.wikimedia.org/wiki/File:Centralized_federated_learning_protocol.png"
+  },
+  {
+   "title": "Federated Learning for Metaverse: A Survey",
+   "url": "https://arxiv.org/abs/2303.17987"
+  },
+  {
+   "title": "Bayesian Federated Learning: A Survey",
+   "url": "https://arxiv.org/abs/2304.13267"
+  },
+  {
+   "title": "Multimodal Federated Learning in Healthcare: a Review",
+   "url": "https://arxiv.org/abs/2310.09650"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Federated learning\" (revision 1388272095), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Federated_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

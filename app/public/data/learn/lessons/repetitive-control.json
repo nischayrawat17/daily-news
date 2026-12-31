@@ -1,0 +1,92 @@
+{
+ "id": "repetitive-control",
+ "title": "Repetitive control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T21:16:18+00:00",
+ "tldr": "Repetitive Control is a control method developed by a group of Japanese scholars in 1980s. It is based on the Internal Model Principle and used specifically in dealing with periodic signals, for example, tracking periodic reference or rejecting periodic disturbances.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The repetitive control system has been proven to be a very effective and practical method dealing with periodic signals. Repetitive control has some similarities with iterative learning control. The differences between these two methods can be found in [Wang, Gao, and Doyle. 2009].",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Iterative learning control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Repetitive control?",
+   "back": "Repetitive Control is a control method developed by a group of Japanese scholars in 1980s. It is based on the Internal Model Principle and used specifically in dealing with periodic signals, for example, tracking periodic reference or rejecting periodic disturbances."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Data-enabled Predictive Repetitive Control",
+   "url": "https://arxiv.org/abs/2408.15210",
+   "summary": "Many systems are subject to periodic disturbances and exhibit repetitive behaviour. Model-based repetitive control employs knowledge of such periodicity to attenuate periodic disturbances and has seen a wide range of successful industrial implementations. The aim of this paper is to develop a data-driven repetitive control method. In the developed framework, linear periodically time-varying (LPTV) behaviour is lifted to linear time-invariant (LTI) behaviour. Periodic disturbance mitigation is enabled by developing an extension of Willems' fundamental lemma for systems with exogenous disturbances. The resulting Data-enabled Predictive Repetitive Control (DeePRC) technique accounts for…",
+   "published": "2024-08-27",
+   "authors": [
+    "Rogier Dinkla",
+    "Tom Oomen",
+    "Sebastiaan Mulders",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Gaussian Process Repetitive Control for Suppressing Spatial Disturbances",
+   "url": "https://arxiv.org/abs/2006.16719",
+   "summary": "Motion systems are often subject to disturbances such as cogging, commutation errors, and imbalances, that vary with velocity and appear periodic in time for constant operating velocities. The aim of this paper is to develop a repetitive controller (RC) for disturbances that are not periodic in the time domain, yet occur due to an identical position-domain disturbance. A new spatial RC framework is developed, allowing to attenuate disturbances that are periodic in the position domain but manifest a-periodic in the time domain. A Gaussian process (GP) based memory is employed with a suitable periodic kernel that can effectively deal with the intermittent observations inherent to the position…",
+   "published": "2020-06-30",
+   "authors": [
+    "Noud Mooren",
+    "Gert Witvoet",
+    "Tom Oomen"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Intermittent Sampling in Repetitive Control: Exploiting Time-Varying Measurements",
+   "url": "https://arxiv.org/abs/2111.13008",
+   "summary": "The performance increase up to the sensor resolution in repetitive control (RC) invalidates the standard assumption in RC that data is available at equidistant time instances, e.g., in systems with package loss or when exploiting timestamped data from optical encoders. The aim of this paper is to develop an intermittent sampling RC framework for non-equidistant measurements. Sufficient stability conditions are derived that can be verified using non-parametric frequency response function data. This results in a frequency domain design procedure to explicitly address uncertainty. The RC framework is validated on an industrial printbelt setup for which exact non-equidistant measurement data is…",
+   "published": "2021-11-25",
+   "authors": [
+    "Johan Kon",
+    "Nard Strijbosch",
+    "Sjirk Koekebakker",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Repetitive control",
+   "url": "https://en.wikipedia.org/wiki/Repetitive_control"
+  },
+  {
+   "title": "Data-enabled Predictive Repetitive Control",
+   "url": "https://arxiv.org/abs/2408.15210"
+  },
+  {
+   "title": "Gaussian Process Repetitive Control for Suppressing Spatial Disturbances",
+   "url": "https://arxiv.org/abs/2006.16719"
+  },
+  {
+   "title": "Intermittent Sampling in Repetitive Control: Exploiting Time-Varying Measurements",
+   "url": "https://arxiv.org/abs/2111.13008"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Repetitive control\" (revision 1087779210), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Repetitive_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

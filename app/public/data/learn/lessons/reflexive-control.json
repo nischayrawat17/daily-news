@@ -1,0 +1,89 @@
+{
+ "id": "reflexive-control",
+ "title": "Reflexive control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T21:16:06+00:00",
+ "tldr": "Reflexive control is control someone has over their opponent's decisions by imposing on them assumptions that change the way they act. Methods of *reflexive control* are widely used in a variety of fields: advertising, public relations, military art, etc. Examples of the strategy are card shark deliberately losing the first hands in the game or systematic diversionary attacks on an unimportant area of combat.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Introduction\n\nAs defined by Soviet scholar Vladimir Lefebvre *reflexive control* is *a process in which one adversary hands over to the other the basis for decision-making*. In other words, there is a substitution of motivation factors of the enemy in order to encourage him to take disadvantageous decisions.\n\nProfessor G. Smolyan believes that the key point of reflexive control is implicitly forcing a subject to choose a desired result. As an aphoristic example of reflexive manipulation we can recall an episode from \"Uncle Remus's Tales\" in which Brother Rabbit eludes Brother Fox by asking:\n\nWhatever you do don't throw me into the briar patch\n\nThe oldest of those literary villains who specialized in reflexive control is considered to be the biblical serpent who provoked Eve to taste the forbidden fruit.\n\n### Military application\n\nGeneral provisions. A formally approved terminology of reflexive control did not exist in the military art in the past; nevertheless, its tools were intuitively recognized and were actively used in attempts to calculate the actions of an adversary or to create an erroneous impression of him/herself.\n\nAccording to some Russian military experts, applied aspects of reflexive control, having geopolitical significance, are an effective tool for conducting information warfare and can have significant advantages over traditional methods of using military means.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Reflexive control?",
+   "back": "Reflexive control is control someone has over their opponent's decisions by imposing on them assumptions that change the way they act. Methods of *reflexive control* are widely used in a variety of fields: advertising, public relations, military art, etc. Examples of the strategy are card shark deliberately losing the first hands in the game or systematic diversionary attacks on an unimportant area of combat."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Bionic Reflex Control Strategy for Robotic Finger with Kinematic Constraints",
+   "url": "https://arxiv.org/abs/1808.02000",
+   "summary": "This paper presents a bionic reflex control strategy for a kinematically constrained robotic finger. Here, the bionic reflex is achieved through a force tracking impedance control strategy. The dynamic model of the finger is reduced subject to kinematic constraints. Thereafter, an impedance control strategy that allows exact tracking of forces is discussed. Simulation results for a single finger holding a rectangular object against a flat surface are presented. Bionic reflex response time is of the order of milliseconds.",
+   "published": "2018-08-06",
+   "authors": [
+    "Narkhede Kunal Sanjay",
+    "Shyamanta M. Hazarika"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "TactileReflex: Noise-Statistics-Driven Vision-Tactile Reflex Control for Force-Sensitive Manipulation",
+   "url": "https://arxiv.org/abs/2605.23568",
+   "summary": "Manipulating fragile deformable containers, such as disposable plastic cups filled with liquid, demands real-time grip-force adaptation within an extremely narrow force margin: insufficient force causes slip, while excessive force irreversibly deforms the thin wall. Existing approaches struggle to achieve such force-sensitive manipulation tasks. We propose a noise-statistics-based calibration-driven reflex control paradigm with vision-based tactile sensing: by analyzing the sensor's intrinsic noise characteristics (via a brief static-hold-and-unload protocol), we directly derive all controller thresholds, eliminating external force calibration, trial-and-error manual tuning, or…",
+   "published": "2026-05-22",
+   "authors": [
+    "Ziyan Feng",
+    "Yulong Fu",
+    "Zheng Li",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Reinforcement Learning-Based Bionic Reflex Control for Anthropomorphic Robotic Grasping exploiting Domain Randomization",
+   "url": "https://arxiv.org/abs/2312.05023",
+   "summary": "Achieving human-level dexterity in robotic grasping remains a challenging endeavor. Robotic hands frequently encounter slippage and deformation during object manipulation, issues rarely encountered by humans due to their sensory receptors, experiential learning, and motor memory. The emulation of the human grasping reflex within robotic hands is referred to as the ``bionic reflex\". Past endeavors in the realm of bionic reflex control predominantly relied on model-based and supervised learning approaches, necessitating human intervention during thresholding and labeling tasks. In this study, we introduce an innovative bionic reflex control pipeline, leveraging reinforcement learning (RL);…",
+   "published": "2023-12-08",
+   "authors": [
+    "Hirakjyoti Basumatary",
+    "Daksh Adhar",
+    "Atharva Shrawge",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Reflexive control",
+   "url": "https://en.wikipedia.org/wiki/Reflexive_control"
+  },
+  {
+   "title": "Bionic Reflex Control Strategy for Robotic Finger with Kinematic Constraints",
+   "url": "https://arxiv.org/abs/1808.02000"
+  },
+  {
+   "title": "TactileReflex: Noise-Statistics-Driven Vision-Tactile Reflex Control for Force-Sensitive Manipulation",
+   "url": "https://arxiv.org/abs/2605.23568"
+  },
+  {
+   "title": "Reinforcement Learning-Based Bionic Reflex Control for Anthropomorphic Robotic Grasping exploiting Domain Randomization",
+   "url": "https://arxiv.org/abs/2312.05023"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Reflexive control\" (revision 1374568897), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Reflexive_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
