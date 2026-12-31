@@ -1,0 +1,96 @@
+{
+ "id": "feature-machine-learning",
+ "title": "Feature (machine learning)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T14:00:19+00:00",
+ "tldr": "In machine learning and pattern recognition, a feature is an individual measurable property or characteristic of a data set. Choosing informative, discriminating, and independent features is crucial to producing effective algorithms for pattern recognition, classification, and regression tasks.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Features are usually numeric, but other types such as strings and graphs are used in syntactic pattern recognition, after some pre-processing step such as one-hot encoding. The concept of \"features\" is related to that of explanatory variables used in statistical techniques such as linear regression.\n\n### Feature types\n\nIn feature engineering, two types of features are commonly used: numerical and categorical.\n\nNumerical features are continuous values that can be measured on a scale. Examples of numerical features include age, height, weight, and income. Numerical features can be used in machine learning algorithms directly.\n\nCategorical features are discrete values that can be grouped into categories. Examples of categorical features include gender, color, and zip code. Categorical features typically need to be converted to numerical features before they can be used in machine learning algorithms. This can be done using a variety of techniques, such as one-hot encoding, label encoding, and ordinal encoding.\n\nThe type of feature that is used in feature engineering depends on the specific machine learning algorithm that is being used.\n\n### Classification\n\nA numeric feature can be conveniently described by a feature vector. One way to achieve binary classification is using a linear predictor function (related to the perceptron) with a feature vector as input. The method consists of calculating the scalar product between the feature vector and a vector of weights, qualifying those observations whose result exceeds a threshold.\n\nAlgorithms for classification from a feature vector include nearest neighbor classification, neural networks, and statistical techniques such as Bayesian approaches.\n\n### Feature vectors\n\nIn pattern recognition and machine learning, a feature vector is an n-dimensional vector of numerical features that represent some object. Many algorithms in machine learning require a numerical representation of objects, since such representations facilitate processing and statistical analysis. When representing images, the feature values might correspond to the pixels of an image, while when representing texts the features might be the frequencies of occurrence of textual terms. Feature vectors are equivalent to the vectors of explanatory variables used in statistical procedures such as linear regression. Feature vectors are often combined with weights using a dot product in order to construct a linear predictor function that is used to determine a score for making a prediction.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "In character recognition, features may include histograms counting the number of black pixels along horizontal and vertical directions, number of internal holes, stroke detection and many others.\n\nIn speech recognition, features for recognizing phonemes can include noise ratios, length of sounds, relative power, filter matches, logarithmic Mel-scale spectral vectors and Mel-frequency cepstral coefficients, which represent the frequency characteristics of audio signals.\n\nIn spam detection algorithms, features may include the presence or absence of certain email headers, the email structure, the language, the frequency of specific terms, the grammatical correctness of the text.\n\nIn computer vision, there are a large number of possible features, such as edges and objects.",
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Feature?",
+   "back": "In machine learning and pattern recognition, a feature is an individual measurable property or characteristic of a data set. Choosing informative, discriminating, and independent features is crucial to producing effective algorithms for pattern recognition, classification, and regression tasks."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Relief-Based Feature Selection: Introduction and Review",
+   "url": "https://arxiv.org/abs/1711.08421",
+   "summary": "Feature selection plays a critical role in biomedical data mining, driven by increasing feature dimensionality in target problems and growing interest in advanced but computationally expensive methodologies able to model complex associations. Specifically, there is a need for feature selection methods that are computationally efficient, yet sensitive to complex patterns of association, e.g. interactions, so that informative features are not mistakenly eliminated prior to downstream modeling. This paper focuses on Relief-based algorithms (RBAs), a unique family of filter-style feature selection algorithms that have gained appeal by striking an effective balance between these objectives while…",
+   "published": "2017-11-22",
+   "authors": [
+    "Ryan J. Urbanowicz",
+    "Melissa Meeker",
+    "William LaCava",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Feature Selection and Feature Extraction in Pattern Analysis: A Literature Review",
+   "url": "https://arxiv.org/abs/1905.02845",
+   "summary": "Pattern analysis often requires a pre-processing stage for extracting or selecting features in order to help the classification, prediction, or clustering stage discriminate or represent the data in a better way. The reason for this requirement is that the raw data are complex and difficult to process without extracting or selecting appropriate features beforehand. This paper reviews theory and motivation of different common methods of feature selection and extraction and introduces some of their applications. Some numerical implementations are also shown for these methods. Finally, the methods in feature selection and extraction are compared.",
+   "published": "2019-05-07",
+   "authors": [
+    "Benyamin Ghojogh",
+    "Maria N. Samad",
+    "Sayema Asif Mashhadi",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Feature Selection Tutorial with Python Examples",
+   "url": "https://arxiv.org/abs/2106.06437",
+   "summary": "In Machine Learning, feature selection entails selecting a subset of the available features in a dataset to use for model development. There are many motivations for feature selection, it may result in better models, it may provide insight into the data and it may deliver economies in data gathering or data processing. For these reasons feature selection has received a lot of attention in data analytics research. In this paper we provide an overview of the main methods and present practical examples with Python implementations. While the main focus is on supervised feature selection techniques, we also cover some feature transformation methods.",
+   "published": "2021-06-11",
+   "authors": [
+    "Padraig Cunningham",
+    "Bahavathy Kathirgamanathan",
+    "Sarah Jane Delany"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Feature (machine learning)",
+   "url": "https://en.wikipedia.org/wiki/Feature_(machine_learning)"
+  },
+  {
+   "title": "Relief-Based Feature Selection: Introduction and Review",
+   "url": "https://arxiv.org/abs/1711.08421"
+  },
+  {
+   "title": "Feature Selection and Feature Extraction in Pattern Analysis: A Literature Review",
+   "url": "https://arxiv.org/abs/1905.02845"
+  },
+  {
+   "title": "Feature Selection Tutorial with Python Examples",
+   "url": "https://arxiv.org/abs/2106.06437"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Feature (machine learning)\" (revision 1390091438), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Feature_(machine_learning)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

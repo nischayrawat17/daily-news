@@ -1,0 +1,88 @@
+{
+ "id": "eigenvalues-and-eigenvectors",
+ "title": "Eigenvalues and eigenvectors",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T14:00:01+00:00",
+ "tldr": "In linear algebra, an eigenvector ( *EYE-gən-*) or characteristic vector is a (nonzero) vector that has its direction unchanged (or reversed) by a given linear transformation. More precisely, an eigenvector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math> of a linear transformation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math> is scaled by a constant factor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math> when the linear transformation is applied to it: ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">=</mo><mi>λ</mi><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math>⁠.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The corresponding eigenvalue, characteristic value, or characteristic root is the multiplying factor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math> (possibly a negative or complex number). Geometrically, vectors are multi-dimensional quantities with magnitude and direction, often pictured as arrows. A linear transformation rotates, stretches, or shears the vectors upon which it acts. A linear transformation's eigenvectors are those vectors that are only stretched or shrunk, with neither rotation nor shear. The corresponding eigenvalue is the factor by which an eigenvector is stretched or shrunk. If the eigenvalue is negative, then the eigenvector's direction is reversed. The eigenvectors and eigenvalues of a linear transformation serve to characterize it, and so they play important roles in all areas where linear algebra is applied, from geology to quantum mechanics.\n\n### Matrices\n\nFor an <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\" lspace=\"0\" rspace=\"0\">×</mo><mi>n</mi></mstyle></mrow></math> matrix ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math>⁠ and a nonzero ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>⁠-vector ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math>⁠, if multiplying ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math>⁠ by <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math> (denoted ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math>⁠) simply scales <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math> by a factor ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math>⁠, where ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math>⁠ is a scalar, then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math> is called an eigenvector of ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi></mstyle></mrow></math>⁠, and ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math>⁠ is the corresponding eigenvalue. This relationship can be expressed as: ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>A</mi><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">=</mo><mi>λ</mi><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math>⁠.\n\nGiven an ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>⁠-dimensional vector space and a choice of basis, there is a direct correspondence between linear transformations from the vector space into itself and ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mo stretchy=\"false\">×</mo><mi>n</mi></mstyle></mrow></math>⁠ square matrices. Hence, in a finite-dimensional vector space, it is equivalent to define eigenvalues and eigenvectors using either the language of linear transformations, or the language of matrices.\n\n### Overview\n\nEigenvalues and eigenvectors feature prominently in the analysis of linear transformations. The prefix *eigen-* is adopted from the German *eigen* (cognate with the English word *own*) for 'proper', 'characteristic', 'own'. Originally used to study principal axes of the rotational motion of rigid bodies, eigenvalues and eigenvectors have a wide range of applications, for example in stability analysis, vibration analysis, atomic orbitals, facial recognition, and matrix diagonalization.\n\nIn essence, an eigenvector v of a linear transformation T is a nonzero vector that, when T is applied to it, does not change direction. Applying T to the eigenvector only scales the eigenvector by the scalar value λ, called an eigenvalue.\n\n### Eigenvalues and eigenvectors of a matrix\n\nEigenvalues and eigenvectors are often introduced to students in the context of linear algebra courses focused on matrices. Furthermore, linear transformations over a finite-dimensional vector space can be represented using matrices, which is especially common in numerical and computational applications.\n\nConsider two ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>⁠-dimensional vectors that are formed as a list of ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi></mstyle></mrow></math>⁠ scalars, such as the three-dimensional vectors <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mn>1</mn></mtd></mtr><mtr><mtd><mo stretchy=\"false\">−</mo><mn>3</mn></mtd></mtr><mtr><mtd><mn>4</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mspace width=\"1em\"></mspace><mrow><mtext>and</mtext></mrow><mspace width=\"1em\"></mspace><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mo stretchy=\"false\">−</mo><mn>20</mn></mtd></mtr><mtr><mtd><mn>60</mn></mtd></mtr><mtr><mtd><mo stretchy=\"false\">−</mo><mn>80</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math> These vectors are said to be scalar multiples of each other, or parallel, or collinear, if there is a scalar ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math>⁠ such that <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐲</mi></mrow><mo stretchy=\"false\">=</mo><mi>λ</mi><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math> In this example, ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mn>20</mn></mstyle></mrow></math>⁠.",
+ "history": "Eigenvalues are often introduced in the context of linear algebra or matrix theory. Historically, however, they arose in the study of quadratic forms and differential equations.\n\nIn the 18th century, Leonhard Euler studied the rotational motion of a rigid body, and discovered the importance of the principal axes. Joseph-Louis Lagrange realized that the principal axes are the eigenvectors of the inertia matrix.\n\nIn the early 19th century, Augustin-Louis Cauchy saw how their work could be used to classify the quadric surfaces, and generalized it to arbitrary dimensions. Cauchy also coined the term *racine caractéristique* (characteristic root), for what is now called *eigenvalue*; his term survives in *characteristic equation*.",
+ "researcher_talk": null,
+ "real_world": "Geometric transformations. Eigenvectors and eigenvalues can be useful for understanding linear transformations of geometric shapes. The following table presents some example transformations in the plane along with their 2 × 2 matrices, eigenvalues, and eigenvectors.\n\nThe characteristic equation for a rotation is a quadratic equation with discriminant *D* = −4(sin *θ*)2, which is a negative number whenever θ is not an integer multiple of π (180°). Therefore, except for these special cases, the two eigenvalues are complex numbers, cos *θ* ± *i*sin *θ*; and all eigenvectors have non-real entries. Indeed, except for those special cases, a rotation changes the direction of every nonzero vector in the plane.\n\nA linear transformation that takes a square to a rectangle of the same area (a squeeze mapping) has reciprocal eigenvalues.\n\nPrincipal component analysis.",
+ "connections": [
+  "Quantum mechanics",
+  "Bra–ket notation",
+  "Computer science"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Eigenvalues and eigenvectors?",
+   "back": "In linear algebra, an eigenvector ( *EYE-gən-*) or characteristic vector is a (nonzero) vector that has its direction unchanged (or reversed) by a given linear transformation. More precisely, an eigenvector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math> of a linear transformation <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math> is scaled by a constant factor <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>λ</mi></mstyle></mrow></math> when the linear transformation is applied to it: ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mrow><mi>𝐯</mi></mrow><mo stretchy=\"false\">=</mo><mi>λ</mi><mrow><mi>𝐯</mi></mrow></mstyle></mrow></math>⁠."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Differentiating Generalized Eigenvalues and Eigenvectors",
+   "url": "https://arxiv.org/abs/2508.09355",
+   "summary": "We give formulae for first and second derivatives of generalized eigenvalues/eigenvectors of symmetric matrices and generalized singular values/singular vectors of rectangular matrices when the matrices are linear or nonlinear functions of a vector of parameters. In addition we provide functions in R to compute these derivatives, both in the general case and in various special cases. Formulae are checked against Jacobians and Hessians computed by numerical differentiation. Some applications to multivariate data analysis are discussed.",
+   "published": "2025-08-12",
+   "authors": [
+    "Jan de Leeuw"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Differentiable roots, eigenvalues, and eigenvectors",
+   "url": "https://arxiv.org/abs/1211.4124",
+   "summary": "We determine the conditions for the existence of $C^p$-roots of curves of monic complex polynomials as well as for the existence of $C^p$-eigenvalues and $C^p$-eigenvectors of curves of normal complex matrices.",
+   "published": "2012-11-17",
+   "authors": [
+    "Armin Rainer"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Sparse random graphs: Eigenvalues and Eigenvectors",
+   "url": "https://arxiv.org/abs/1011.6646",
+   "summary": "In this paper we prove the semi-circular law for the eigenvalues of regular random graph $G_{n,d}$ in the case $d\\rightarrow \\infty$, complementing a previous result of McKay for fixed $d$. We also obtain a upper bound on the infinity norm of eigenvectors of Erdős-Rényi random graph $G(n,p)$, answering a question raised by Dekel-Lee-Linial.",
+   "published": "2010-11-30",
+   "authors": [
+    "Linh Tran",
+    "Van Vu",
+    "Ke Wang"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Eigenvalues and eigenvectors",
+   "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors"
+  },
+  {
+   "title": "Differentiating Generalized Eigenvalues and Eigenvectors",
+   "url": "https://arxiv.org/abs/2508.09355"
+  },
+  {
+   "title": "Differentiable roots, eigenvalues, and eigenvectors",
+   "url": "https://arxiv.org/abs/1211.4124"
+  },
+  {
+   "title": "Sparse random graphs: Eigenvalues and Eigenvectors",
+   "url": "https://arxiv.org/abs/1011.6646"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Eigenvalues and eigenvectors\" (revision 1391556562), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Eigenvalues_and_eigenvectors",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

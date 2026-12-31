@@ -1,0 +1,90 @@
+{
+ "id": "quantitative-feedback-theory",
+ "title": "Quantitative feedback theory",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T14:00:30+00:00",
+ "tldr": "In control theory, quantitative feedback theory (QFT), developed by Isaac Horowitz (Horowitz, 1963; Horowitz and Sidi, 1972), is a frequency domain technique utilising the Nichols chart (NC) in order to achieve a desired robust design over a specified region of plant uncertainty. Desired time-domain responses are translated into frequency domain tolerances, which lead to bounds (or constraints) on the loop transmission function.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The design process is highly transparent, allowing a designer to see what trade-offs are necessary to achieve a desired performance level.\n\n### Plant templates\n\nUsually any system can be represented by its Transfer Function (Laplace in continuous time domain), after getting the model of a system.\n\nAs a result of experimental measurement, values of coefficients in the Transfer Function have a range of uncertainty. Therefore, in QFT every parameter of this function is included into an interval of possible values, and the system may be represented by a family of plants rather than by a standalone expression.\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒫</mi></mrow><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><msub><mo movablelimits=\"false\" stretchy=\"false\">∏</mo><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">+</mo><msub><mi>z</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><msub><mo movablelimits=\"false\" stretchy=\"false\">∏</mo><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">+</mo><msub><mi>p</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow><mo>,</mo><mi mathvariant=\"normal\">∀</mi><msub><mi>z</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">[</mo><msub><mi>z</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>m</mi><mi>i</mi><mi>n</mi></mrow></mrow></msub><mo>,</mo><msub><mi>z</mi><mrow><mrow><mi>i</mi><mo>,</mo><mi>m</mi><mi>a</mi><mi>x</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo>,</mo><msub><mi>p</mi><mrow><mi>j</mi></mrow></msub><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">[</mo><msub><mi>p</mi><mrow><mrow><mi>j</mi><mo>,</mo><mi>m</mi><mi>i</mi><mi>n</mi></mrow></mrow></msub><mo>,</mo><msub><mi>p</mi><mrow><mrow><mi>j</mi><mo>,</mo><mi>m</mi><mi>a</mi><mi>x</mi></mrow></mrow></msub><mo stretchy=\"false\">]</mo><mo>}</mo></mrow></mstyle></mrow></math>\n\nA frequency analysis is performed for a finite number of representative frequencies and a set of *templates* are obtained in the NC diagram which encloses the behaviour of the open loop system at each frequency.\n\n### Frequency bounds\n\nUsually system performance is described as robustness to instability (phase and gain margins), rejection to input and output noise disturbances and reference tracking. In the QFT design methodology these requirements on the system are represented as frequency constraints, conditions that the compensated system loop (controller and plant) could not break.\n\nWith these considerations and the selection of the same set of frequencies used for the templates, the frequency constraints for the behaviour of the system loop are computed and represented on the Nichols Chart (NC) as curves.\n\nTo achieve the problem requirements, a set of rules on the Open Loop Transfer Function, for the nominal plant <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><msub><mi>P</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> may be found.\n\n### Loop shaping\n\nThe controller design is undertaken on the NC considering the frequency constraints and the *nominal loop* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mn>0</mn></mrow></msub><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of the system. At this point, the designer begins to introduce controller functions (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>) and tune their parameters, a process called Loop Shaping, until the best possible controller is reached without violation of the frequency constraints.\n\nThe experience of the designer is an important factor in finding a satisfactory controller that not only complies with the frequency restrictions but with the possible realization, complexity, and quality.\n\nFor this stage there currently exist different CAD (*Computer Aided Design*) packages to make the controller tuning easier.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Feedback",
+  "Adaptive control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Quantitative feedback theory?",
+   "back": "In control theory, quantitative feedback theory (QFT), developed by Isaac Horowitz (Horowitz, 1963; Horowitz and Sidi, 1972), is a frequency domain technique utilising the Nichols chart (NC) in order to achieve a desired robust design over a specified region of plant uncertainty. Desired time-domain responses are translated into frequency domain tolerances, which lead to bounds (or constraints) on the loop transmission function."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Design and Analysis of a Controller Using Quantitative Feedback Theory for a Vehicle Air Suspension System",
+   "url": "https://arxiv.org/abs/1710.10636",
+   "summary": "This paper presents the design of a robust controller for a vehicle air suspension system using Quantitative Feedback Theory (QFT). This study is primarily focused on control of linearized active air suspension system. For the purpose of simplicity, the dynamics of the air suspension system is modeled using a simple 2-DOF quarter car model. Uncertain dynamic system with different working condition has been considered for the vehicle air suspension system.",
+   "published": "2017-10-29",
+   "authors": [
+    "Ali Shafiekhani",
+    "Seyed Mehdi Mirsadeghi",
+    "Keivan Torabi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A QFT approach to robust dual-rate control systems",
+   "url": "https://arxiv.org/abs/2002.03718",
+   "summary": "A dual-rate control system is a hybrid system composed of continuous-time and discrete-time elements with two sampling frequencies. In this work, a new frequency domain analysis and design approach, based on the Quantitative Feedback Theory (QFT) is developed, to cope with robust stability and tracking specifications. Tracking specifications are considered not only in the discrete-time but also in continuous-time, that allow a precise description of the intersample behavior (ripples), and characterization of frequencies below and beyond the Nyquist frequency. Several illustrative examples and a case study has been developed.",
+   "published": "2020-02-10",
+   "authors": [
+    "Alfonso Baños",
+    "Julián Salt",
+    "Vicente Casanova"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Generic Tracking Specifications Translation from Time Domain to Frequency Domain",
+   "url": "https://arxiv.org/abs/1601.00346",
+   "summary": "In certain types of robust control techniques, it is common having to deal with control problems where the specifications, described in the time domain, need to be translated to the frequency domain. This usually happens in techniques, such as Quantitative Feedback Theory, where the control problem is developed in the frequency domain. Therefore, not only process plants and disturbances should be specified in this domain, but also the limits and restrictions initially imposed in time. The question is important if we consider that any deviation in the parameters transfer from one domain to another will decisively influence in the development of the problem and, above all, in the finally…",
+   "published": "2016-01-03",
+   "authors": [
+    "Javier Joglar-Alcubilla"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Quantitative feedback theory",
+   "url": "https://en.wikipedia.org/wiki/Quantitative_feedback_theory"
+  },
+  {
+   "title": "Design and Analysis of a Controller Using Quantitative Feedback Theory for a Vehicle Air Suspension System",
+   "url": "https://arxiv.org/abs/1710.10636"
+  },
+  {
+   "title": "A QFT approach to robust dual-rate control systems",
+   "url": "https://arxiv.org/abs/2002.03718"
+  },
+  {
+   "title": "Generic Tracking Specifications Translation from Time Domain to Frequency Domain",
+   "url": "https://arxiv.org/abs/1601.00346"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Quantitative feedback theory\" (revision 1347133793), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Quantitative_feedback_theory",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

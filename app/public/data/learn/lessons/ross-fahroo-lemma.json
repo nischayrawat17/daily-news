@@ -1,0 +1,43 @@
+{
+ "id": "ross-fahroo-lemma",
+ "title": "Ross–Fahroo lemma",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T14:00:15+00:00",
+ "tldr": "Named after I. Michael Ross and F. Fahroo, the Ross–Fahroo lemma is a fundamental result in optimal control theory. It states that dualization and discretization are, in general, non-commutative operations.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The operations can be made commutative by an application of the covector mapping principle.\n\n### Description of the theory\n\nA continuous-time optimal control problem is information rich. A number of interesting properties of a given problem can be derived by applying the Pontryagin's minimum principle or the Hamilton–Jacobi–Bellman equations. These theories implicitly use the continuity of time in their derivation. When an optimal control problem is discretized, the Ross–Fahroo lemma asserts that there is a fundamental loss of information. This loss of information can be in the primal variables as in the value of the control at one or both of the boundary points or in the dual variables as in the value of the Hamiltonian over the time horizon. To address the information loss, Ross and Fahroo introduced the concept of closure conditions which allow the known information loss to be put back in.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "When pseudospectral methods are applied to discretize optimal control problems, the implications of the Ross–Fahroo lemma appear in the form of the discrete covectors seemingly being discretized by the transpose of the differentiation matrix.\n\nWhen the covector mapping principle is applied, it reveals the proper transformation for the adjoints. Application of the transformation generates the Ross–Fahroo pseudospectral methods.",
+ "connections": [
+  "Optimal control",
+  "Discretization",
+  "Ross' π lemma"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Ross–Fahroo lemma?",
+   "back": "Named after I. Michael Ross and F. Fahroo, the Ross–Fahroo lemma is a fundamental result in optimal control theory. It states that dualization and discretization are, in general, non-commutative operations."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Ross–Fahroo lemma",
+   "url": "https://en.wikipedia.org/wiki/Ross%E2%80%93Fahroo_lemma"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Ross–Fahroo lemma\" (revision 1387315827), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Ross%E2%80%93Fahroo_lemma",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

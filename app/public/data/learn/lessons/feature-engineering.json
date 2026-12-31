@@ -1,0 +1,93 @@
+{
+ "id": "feature-engineering",
+ "title": "Feature engineering",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T14:00:37+00:00",
+ "tldr": "In supervised machine learning and statistical modeling, feature engineering is a preprocessing step which transforms raw data into a more effective set of inputs. Each input comprises several attributes, known as features.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "By providing models with relevant information, feature engineering significantly enhances their predictive accuracy and decision-making capability. Beyond machine learning, the principles of feature engineering are applied in various scientific fields, including physics. For example, physicists construct dimensionless numbers such as the Reynolds number in fluid dynamics, the Nusselt number in heat transfer, and the Archimedes number in sedimentation. They also develop first approximations of solutions, such as analytical solutions for the strength of materials in mechanics.\n\n### Clustering\n\nOne of the applications of feature engineering has been clustering of feature-objects or sample-objects in a dataset. Especially, feature engineering based on matrix decomposition has been extensively used for data clustering under non-negativity constraints on the feature coefficients. These include *Non-Negative Matrix Factorization* (NMF), *Non-Negative Matrix-Tri Factorization* (NMTF), *Non-Negative Tensor Decomposition/Factorization* (NTF/NTD), etc. The non-negativity constraints on coefficients of the feature vectors mined by the above-stated algorithms yields a part-based representation, and different factor matrices exhibit natural clustering properties.\n\n### Predictive modelling\n\nFeature engineering in machine learning and statistical modeling involves selecting, creating, transforming, and extracting data features. Key components include feature creation from existing data, transforming and imputing missing or invalid features, reducing data dimensionality through methods like Principal Components Analysis (PCA), Independent Component Analysis (ICA), and Linear Discriminant Analysis (LDA), and selecting the most relevant features for model training based on importance scores and correlation matrices.\n\nFeatures vary in significance. Even relatively insignificant features may contribute to a model. Feature selection can reduce the number of features to prevent a model from becoming too specific to the training data set (overfitting).\n\n### Feature template\n\nFeature templates (abstract specifications of features) are used to automatically populate the set of features from every instance in the training and test set. Feature templates allow us to automatically generate large numbers of specific features from a training set.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Feature engineering?",
+   "back": "In supervised machine learning and statistical modeling, feature engineering is a preprocessing step which transforms raw data into a more effective set of inputs. Each input comprises several attributes, known as features."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Automated data processing and feature engineering for deep learning and big data applications: a survey",
+   "url": "https://arxiv.org/abs/2403.11395",
+   "summary": "Modern approach to artificial intelligence (AI) aims to design algorithms that learn directly from data. This approach has achieved impressive results and has contributed significantly to the progress of AI, particularly in the sphere of supervised deep learning. It has also simplified the design of machine learning systems as the learning process is highly automated. However, not all data processing tasks in conventional deep learning pipelines have been automated. In most cases data has to be manually collected, preprocessed and further extended through data augmentation before they can be effective for training. Recently, special techniques for automating these tasks have emerged. The…",
+   "published": "2024-03-18",
+   "authors": [
+    "Alhassan Mumuni",
+    "Fuseini Mumuni"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "LLM Genetic Feature Engineering",
+   "url": "https://arxiv.org/abs/2611.31277",
+   "summary": "Feature Engineering is the (traditionally manual) process of constructing derived variables from an existing dataset by combining, transforming, or otherwise manipulating the original data fields to reduce statistical noise and extract meaningful, domain-specific quantities of interest from the raw dataset. Recent work demonstrates promising progress toward the au tomation of this process through the integration of large language models (LLMs) and various metaheuristics to guide the search for useful features. We build on this approach by introducing a novel genetic algorithm that implements selection, crossover, and mutation at the individual feature level, rather than at the level of the…",
+   "published": "2026-11-17",
+   "authors": [
+    "Jonathan Thompson",
+    "Razvan Stefanescu",
+    "Manoj Varma Namburi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Federated Automated Feature Engineering",
+   "url": "https://arxiv.org/abs/2412.04404",
+   "summary": "Automated feature engineering (AutoFE) is used to automatically create new features from original features to improve predictive performance without needing significant human intervention and domain expertise. Many algorithms exist for AutoFE, but very few approaches exist for the federated learning (FL) setting where data is gathered across many clients and is not shared between clients or a central server. We introduce AutoFE algorithms for the horizontal, vertical, and hybrid FL settings, which differ in how the data is gathered across clients. To the best of our knowledge, we are the first to develop AutoFE algorithms for the horizontal and hybrid FL cases, and we show that the…",
+   "published": "2024-12-05",
+   "authors": [
+    "Tom Overman",
+    "Diego Klabjan"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Feature engineering",
+   "url": "https://en.wikipedia.org/wiki/Feature_engineering"
+  },
+  {
+   "title": "Automated data processing and feature engineering for deep learning and big data applications: a survey",
+   "url": "https://arxiv.org/abs/2403.11395"
+  },
+  {
+   "title": "LLM Genetic Feature Engineering",
+   "url": "https://arxiv.org/abs/2611.31277"
+  },
+  {
+   "title": "Federated Automated Feature Engineering",
+   "url": "https://arxiv.org/abs/2412.04404"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Feature engineering\" (revision 1381695647), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Feature_engineering",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
