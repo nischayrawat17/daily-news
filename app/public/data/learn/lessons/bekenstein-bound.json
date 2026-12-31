@@ -1,0 +1,105 @@
+{
+ "id": "bekenstein-bound",
+ "title": "Bekenstein bound",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T05:20:40+00:00",
+ "tldr": "In physics, the Bekenstein bound (named after Jacob Bekenstein) is an upper limit on the thermodynamic entropy *S*, or Shannon entropy *H*, that can be contained within a given finite region of space which has a finite amount of energy—or equivalently, the maximum amount of information that is required to perfectly describe a given physical system down to the quantum level. It implies that the information of a physical system, or the information necessary to perfectly describe that system, must be finite if the region of space and the energy are finite.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Equations\n\nThe universal form of the bound was originally found by Jacob Bekenstein in 1981 as the inequality <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">≤</mo><mrow><mfrac><mrow><mrow><mn>2</mn><mi>π</mi><mi>k</mi><mi>R</mi><mi>E</mi></mrow></mrow><mrow><mrow><mi>ℏ</mi><mi>c</mi></mrow></mrow></mfrac></mrow><mo>,</mo></mstyle></mrow></math> where *S* is the entropy, *k* is the Boltzmann constant, *R* is the radius of a sphere that can enclose the given system, *E* is the total mass–energy including any rest masses, *ħ* is the reduced Planck constant, and *c* is the speed of light. Note that while gravity sometimes plays a significant role in its enforcement (e.g., in a black hole), the expression for the bound does not contain the gravitational constant *G*, so the bound ought to apply to quantum field theory in curved spacetime.\n\nThe Bekenstein–Hawking boundary entropy of three-dimensional black holes exactly saturates the bound.\n\n### Proof in quantum field theory\n\nA proof of the Bekenstein bound in the framework of quantum field theory was given in 2008 by Casini. One of the crucial insights of the proof was to find a proper interpretation of the quantities appearing on both sides of the bound.\n\nNaive definitions of entropy and energy density in Quantum Field Theory suffer from ultraviolet divergences. In the case of the Bekenstein bound, ultraviolet divergences can be avoided by taking differences between quantities computed in an excited state and the same quantities computed in the vacuum state.",
+ "history": "Bekenstein derived the bound from heuristic arguments involving black holes. If a system exists that violates the bound, i.e., by having too much entropy, Bekenstein argued that it would be possible to violate the second law of thermodynamics by lowering it into a black hole. In 1995, Ted Jacobson demonstrated that the Einstein field equations (i.e., general relativity) can be derived by assuming that the Bekenstein bound and the laws of thermodynamics are true. However, while a number of arguments were devised which show that some form of the bound must exist in order for the laws of thermodynamics and general relativity to be mutually consistent, the precise formulation of the bound was a matter of debate until Horacio Casini's work in 2008.\n\nThe following is a heuristic derivation that shows <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">≤</mo><mi>K</mi><mrow><mi>k</mi><mi>R</mi><mi>E</mi></mrow><mo lspace=\"0\" rspace=\"0\">/</mo><mrow><mi>ℏ</mi><mi>c</mi></mrow></mstyle></mrow></math> for some constant ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi></mstyle></mrow></math>⁠. Showing that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>K</mi><mo stretchy=\"false\">=</mo><mn>2</mn><mi>π</mi></mstyle></mrow></math> requires a more technical analysis.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Entropy (information theory)",
+  "Quantum field theory",
+  "Density matrix"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bekenstein bound?",
+   "back": "In physics, the Bekenstein bound (named after Jacob Bekenstein) is an upper limit on the thermodynamic entropy *S*, or Shannon entropy *H*, that can be contained within a given finite region of space which has a finite amount of energy—or equivalently, the maximum amount of information that is required to perfectly describe a given physical system down to the quantum level. It implies that the information of a physical system, or the information necessary to perfectly describe that system, must be finite if the region of space and the energy are finite."
+  }
+ ],
+ "figure": {
+  "file": "Bekenstein-Hawking_entropy_of_a_black_hole.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bekenstein-Hawking_entropy_of_a_black_hole.svg/960px-Bekenstein-Hawking_entropy_of_a_black_hole.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Bekenstein-Hawking_entropy_of_a_black_hole.svg",
+  "description": "The Bekenstein-Hawking entropy of a black hole is proportional to the surface area of the black hole as expressed in Planck units. Subdivided isocahedron generated using icosphere Python package (nu=3).",
+  "author": "Tristanevanslee",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Bekenstein bound and uncertainty relations",
+   "url": "https://arxiv.org/abs/2009.12530",
+   "summary": "The non zero value of Planck constant $h$ underlies the emergence of several inequalities that must be satisfied in the quantum realm, the most prominent one being Heisenberg Uncertainty Principle. Among these inequalities, Bekenstein bound provides a universal limit on the entropy that can be contained in a localized quantum system of given size and total energy. In this Letter, we explore how Bekenstein bound is affected when Heisenberg uncertainty relation is deformed so as to accommodate gravitational effects close to Planck scale (Generalized Uncertainty Principle). By resorting to general thermodynamic arguments, and in regimes where the equipartition theorem still holds, we derive in…",
+   "published": "2020-09-26",
+   "authors": [
+    "Luca Buoninfante",
+    "Giuseppe Gaetano Luciano",
+    "Luciano Petruzziello",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "What exactly does Bekenstein bound?",
+   "url": "https://arxiv.org/abs/2309.07436",
+   "summary": "The Bekenstein bound posits a maximum entropy for matter with finite energy confined to a spatial region. It is often interpreted as a fundamental limit on the information that can be stored by physical objects. In this work, we test this interpretation by asking whether the Bekenstein bound imposes constraints on a channel's communication capacity, a context in which information can be given a mathematically rigorous and operationally meaningful definition. We study specifically the \\emph{Unruh channel} that describes a stationary Alice exciting different species of free scalar fields to send information to an accelerating Bob, who is confined to a Rindler wedge and exposed to the noise of…",
+   "published": "2023-09-14",
+   "authors": [
+    "Patrick Hayden",
+    "Jinzhao Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Bekenstein bound from the Pauli principle",
+   "url": "https://arxiv.org/abs/2005.13973",
+   "summary": "Assuming that the degrees of freedom of a black hole are finite in number and of fermionic nature, we naturally obtain, within a second-quantized toy model of the evaporation, that the Bekenstein bound is a consequence of the Pauli exclusion principle for these fundamental degrees of freedom. We show that entanglement, Bekenstein and thermodynamic entropies of the black hole all stem from the same approach, based on the entropy operator whose structure is the one typical of Takahashi and Umezawa's Thermofield Dynamics. We then evaluate the von Neumann black hole--environment entropy and noticeably obtain a Page-like evolution. We finally show that this is a consequence of a duality between…",
+   "published": "2020-05-28",
+   "authors": [
+    "Giovanni Acquaviva",
+    "Alfredo Iorio",
+    "Luca Smaldone"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bekenstein bound",
+   "url": "https://en.wikipedia.org/wiki/Bekenstein_bound"
+  },
+  {
+   "title": "Wikimedia Commons: Bekenstein-Hawking_entropy_of_a_black_hole.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Bekenstein-Hawking_entropy_of_a_black_hole.svg"
+  },
+  {
+   "title": "Bekenstein bound and uncertainty relations",
+   "url": "https://arxiv.org/abs/2009.12530"
+  },
+  {
+   "title": "What exactly does Bekenstein bound?",
+   "url": "https://arxiv.org/abs/2309.07436"
+  },
+  {
+   "title": "Bekenstein bound from the Pauli principle",
+   "url": "https://arxiv.org/abs/2005.13973"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bekenstein bound\" (revision 1386605786), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bekenstein_bound",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

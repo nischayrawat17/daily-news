@@ -1,0 +1,93 @@
+{
+ "id": "process-variable",
+ "title": "Process variable",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T05:22:31+00:00",
+ "tldr": "In control theory, a process variable (PV; also process value or process parameter) is the current measured value of a particular part of a process which is being monitored or controlled. An example of this would be the temperature of a furnace.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The current temperature is the process variable, while the desired temperature is known as the setpoint (SP).\n\n### Control system use\n\nMeasurement of process variables is essential in control systems to controlling a process. The value of the process variable is continuously monitored so that control may be exerted.\n\nFour commonly measured variables that affect chemical and physical processes are: pressure, temperature, level and flow, but there are in fact a large number of measurement quantities which, for international purposes, use the International System of Units (SI)\n\nThe SP-PV error is used to exert control on a process so that the value of PV equals the value of the SP. A classic use of this is in the PID controller.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Control system",
+  "PID controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Process variable?",
+   "back": "In control theory, a process variable (PV; also process value or process parameter) is the current measured value of a particular part of a process which is being monitored or controlled. An example of this would be the temperature of a furnace."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Application of Neural Network in the Prediction of NOx Emissions from Degrading Gas Turbine",
+   "url": "https://arxiv.org/abs/2209.09168",
+   "summary": "This paper is aiming to apply neural network algorithm for predicting the process response (NOx emissions) from degrading natural gas turbines. Nine different process variables, or predictors, are considered in the predictive modelling. It is found out that the model trained by neural network algorithm should use part of recent data in the training and validation sets accounting for the impact of the system degradation. R-Square values of the training and validation sets demonstrate the validity of the model. The residue plot, without any clear pattern, shows the model is appropriate. The ranking of the importance of the process variables are demonstrated and the prediction profile confirms…",
+   "published": "2022-09-19",
+   "authors": [
+    "Zhenkun Zheng",
+    "Alan Rezazadeh"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Semi-supervised Approach to Soft Sensor Modeling for Fault Detection in Industrial Systems with Multiple Operation Modes",
+   "url": "https://arxiv.org/abs/1902.09426",
+   "summary": "In industrial systems, certain process variables that need to be monitored for detecting faults are often difficult or impossible to measure. Soft sensor techniques are widely used to estimate such difficult-to-measure process variables from easy-to-measure ones. Soft sensor modeling requires training datasets including the information of various states such as operation modes, but the fault dataset with the target variable is insufficient as the training dataset. This paper describes a semi-supervised approach to soft sensor modeling to incorporate an incomplete dataset without the target variable in the training dataset. To incorporate the incomplete dataset, we consider the properties of…",
+   "published": "2019-02-22",
+   "authors": [
+    "Shun Takeuchi",
+    "Takuya Nishino",
+    "Takahiro Saito",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Analytical Derivation and Comparison of Alarm Similarity Measures",
+   "url": "https://arxiv.org/abs/2003.10600",
+   "summary": "An industrial process includes many devices, variables, and sub-processes that are physically or electronically interconnected. These interconnections imply some level of correlation between different process variables. Since most of the alarms in a process plant are defined on process variables, alarms are also correlated. However, this can be a nuisance to operators, for one fault might trigger a, sometimes large, number of alarms. So, it is essential to find and correct correlated alarms. In this paper, we study different methods and techniques proposed to measure correlation or similarity between alarms. The similarity indices are first analytically calculated and then studied and…",
+   "published": "2020-03-24",
+   "authors": [
+    "Amir Hossein Kargaran",
+    "Amir Neshastegaran",
+    "Iman Izadi",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Process variable",
+   "url": "https://en.wikipedia.org/wiki/Process_variable"
+  },
+  {
+   "title": "Application of Neural Network in the Prediction of NOx Emissions from Degrading Gas Turbine",
+   "url": "https://arxiv.org/abs/2209.09168"
+  },
+  {
+   "title": "Semi-supervised Approach to Soft Sensor Modeling for Fault Detection in Industrial Systems with Multiple Operation Modes",
+   "url": "https://arxiv.org/abs/1902.09426"
+  },
+  {
+   "title": "Analytical Derivation and Comparison of Alarm Similarity Measures",
+   "url": "https://arxiv.org/abs/2003.10600"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Process variable\" (revision 1380193741), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Process_variable",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

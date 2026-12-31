@@ -1,0 +1,89 @@
+{
+ "id": "entropy-information-theory",
+ "title": "Entropy (information theory)",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T05:20:54+00:00",
+ "tldr": "In information theory, the entropy of a random variable quantifies the average level of uncertainty or information associated with the variable's potential states or possible outcomes. This measures the expected amount of information needed to describe the state of the variable, considering the distribution of probabilities across all potential states.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Given a discrete random variable <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>, which may be any member <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> within the set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math> and is distributed according to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">:</mo><mrow><mi>𝒳</mi></mrow><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math>, the entropy is <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi mathvariant=\"normal\">H</mi></mrow><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">:=</mo><mo stretchy=\"false\">−</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒳</mi></mrow></mrow></mrow></munder><mi>p</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mi>log</mi><mo>⁡</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Σ</mi></mstyle></mrow></math> denotes the sum over the variable's possible values. The choice of base for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>log</mi></mstyle></mrow></math>, the logarithm, varies for different applications. Base 2 gives the unit of bits (or \"shannons\"), while base *e* gives \"natural units\" nat, and base 10 gives units of \"dits\", \"bans\", or \"hartleys\". An equivalent definition of entropy is the expected value of the self-information of a variable. The concept of information entropy was introduced by Claude Shannon in his 1948 paper \"A Mathematical Theory of Communication\", and is also referred to as Shannon entropy.\n\n### Principle\n\nThe core idea of information theory is that the \"informational value\" of a communicated message depends on the degree to which the content of the message is surprising. If a highly likely event occurs, the message carries very little information. On the other hand, if a highly unlikely event occurs, the message is much more informative. For instance, the knowledge that some particular number *will not* be the winning number of a lottery provides very little information, because any particular chosen number will almost certainly not win. However, knowledge that a particular number *will* win a lottery has high informational value because it communicates the occurrence of a very low probability event.\n\n### Definition\n\nNamed after Boltzmann's Η-theorem, Shannon defined the entropy Η (Greek capital letter eta) of a discrete random variable <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>X</mi></mstyle></mrow></math>, which takes values in the set <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒳</mi></mrow></mstyle></mrow></math> and is distributed according to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">:</mo><mrow><mi>𝒳</mi></mrow><mo stretchy=\"false\">→</mo><mo stretchy=\"false\">[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">]</mo></mstyle></mrow></math> such that <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">:=</mo><mrow><mi>ℙ</mi></mrow><mo stretchy=\"false\">[</mo><mi>X</mi><mo stretchy=\"false\">=</mo><mi>x</mi><mo stretchy=\"false\">]</mo></mstyle></mrow></math>:\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi mathvariant=\"normal\">H</mi></mrow><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝔼</mi></mrow><mo stretchy=\"false\">[</mo><mi mathvariant=\"normal\">I</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">=</mo><mrow><mi>𝔼</mi></mrow><mo stretchy=\"false\">[</mo><mo stretchy=\"false\">−</mo><mi>log</mi><mo>⁡</mo><mi>p</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">]</mo><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nHere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝔼</mi></mrow></mstyle></mrow></math> is the expected value operator, and I is the information content of *X*. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">I</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is itself a random variable.\n\nThe entropy can explicitly be written as: <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi mathvariant=\"normal\">H</mi></mrow><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>x</mi><mo stretchy=\"false\">∈</mo><mrow><mi>𝒳</mi></mrow></mrow></mrow></munder><mi>p</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><msub><mi>log</mi><mrow><mi>b</mi></mrow></msub><mi>p</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math> where *b* is the base of the logarithm used. Common values of *b* are 2, Euler's number *e*, and 10, and the corresponding units of entropy are the bits for *b* = 2, nats for *b* = *e*, and bans for *b* = 10.\n\n### Characterization\n\nTo understand the meaning of −Σ *pi* log(*pi*), first define an information function I in terms of an event *i* with probability *pi*. The amount of information acquired due to the observation of event *i* follows from Shannon's solution of the fundamental properties of information:\n\n- I(*p*) is monotonically decreasing in *p*: an increase in the probability of an event decreases the information from an observed event, and vice versa.\n- I(1) = 0: events that always occur do not communicate information.\n- I(*p*1·*p*2) = I(*p*1) + I(*p*2): the information learned from independent events is the sum of the information learned from each event.\n- I(*p*) is a twice continuously differentiable function of p.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Consider tossing a coin with known, not necessarily fair, probabilities of coming up heads or tails; this can be modeled as a Bernoulli process.\n\nThe entropy of the unknown result of the next toss of the coin is maximized if the coin is fair (that is, if heads and tails both have equal probability 1/2). This is the situation of maximum uncertainty as it is most difficult to predict the outcome of the next toss; the result of each toss of the coin delivers one full bit of information. This is because <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mrow><mi mathvariant=\"normal\">H</mi></mrow><mo stretchy=\"false\">(</mo><mi>X</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mi>n</mi></mrow></munderover><mrow><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo><msub><mi>log</mi><mrow><mi>b</mi></mrow></msub><mi>p</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">)</mo></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mn>2</mn></mrow></munderover><mrow><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><msub><mi>log</mi><mrow><mn>2</mn></mrow></msub><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></mrow></mtd></mtr><mtr><mtd></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><munderover><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn></mrow></mrow><mrow><mn>2</mn></mrow></munderover><mrow><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mrow><mo stretchy=\"false\">=</mo><mn>1.</mn></mtd></mtr></mtable></mstyle></mrow></math>\n\nHowever, if we know the coin is not fair, but comes up heads or tails with probabilities *p* and *q*, where *p* ≠ *q*, then there is less uncertainty. Every time it is tossed, one side is more likely to come up than the other.",
+ "connections": [
+  "Probability distribution",
+  "Computer program",
+  "Cryptanalysis"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Entropy?",
+   "back": "In information theory, the entropy of a random variable quantifies the average level of uncertainty or information associated with the variable's potential states or possible outcomes. This measures the expected amount of information needed to describe the state of the variable, considering the distribution of probabilities across all potential states."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Three tutorial lectures on entropy and counting",
+   "url": "https://arxiv.org/abs/1406.7872",
+   "summary": "We explain the notion of the {\\em entropy} of a discrete random variable, and derive some of its basic properties. We then show through examples how entropy can be useful as a combinatorial enumeration tool. We end with a few open questions.",
+   "published": "2014-06-30",
+   "authors": [
+    "David Galvin"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A brief introduction to observational entropy",
+   "url": "https://arxiv.org/abs/2008.04409",
+   "summary": "In the past several years, observational entropy has been developed as both a (time-dependent) quantum generalization of Boltzmann entropy, and as a rather general framework to encompass classical and quantum equilibrium and non-equilibrium coarse-grained entropy. In this paper we review the construction, interpretation, most important properties, and some applications of this framework. The treatment is self-contained and relatively pedagogical, aimed at a broad class of researchers.",
+   "published": "2020-08-10",
+   "authors": [
+    "Dominik Šafránek",
+    "Anthony Aguirre",
+    "Joseph Schindler",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Introduction to Logical Entropy and its Relationship to Shannon Entropy",
+   "url": "https://arxiv.org/abs/2112.01966",
+   "summary": "We live in the information age. Claude Shannon, as the father of the information age, gave us a theory of communications that quantified an \"amount of information,\" but, as he pointed out, \"no concept of information itself was defined.\" Logical entropy provides that definition. Logical entropy is the natural measure of the notion of information based on distinctions, differences, distinguishability, and diversity. It is the (normalized) quantitative measure of the distinctions of a partition on a set--just as the Boole-Laplace logical probability is the normalized quantitative measure of the elements of a subset of a set. And partitions and subsets are mathematically dual concepts--so the…",
+   "published": "2021-12-03",
+   "authors": [
+    "David Ellerman"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Entropy (information theory)",
+   "url": "https://en.wikipedia.org/wiki/Entropy_(information_theory)"
+  },
+  {
+   "title": "Three tutorial lectures on entropy and counting",
+   "url": "https://arxiv.org/abs/1406.7872"
+  },
+  {
+   "title": "A brief introduction to observational entropy",
+   "url": "https://arxiv.org/abs/2008.04409"
+  },
+  {
+   "title": "Introduction to Logical Entropy and its Relationship to Shannon Entropy",
+   "url": "https://arxiv.org/abs/2112.01966"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Entropy (information theory)\" (revision 1393897803), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Entropy_(information_theory)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

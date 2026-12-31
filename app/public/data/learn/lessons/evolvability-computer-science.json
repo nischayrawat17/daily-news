@@ -1,0 +1,93 @@
+{
+ "id": "evolvability-computer-science",
+ "title": "Evolvability (computer science)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T05:18:54+00:00",
+ "tldr": "The term evolvability is a framework of computational learning introduced by Leslie Valiant in his paper of the same name. The aim of this theory is to model biological evolution and categorize which types of mechanisms are evolvable.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Evolution is an extension of PAC learning and learning from statistical queries.\n\n### General framework\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>F</mi><mrow><mi>n</mi></mrow></msub><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>R</mi><mrow><mi>n</mi></mrow></msub><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> be collections of functions on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>n</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> variables. Given an *ideal function* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">∈</mo><msub><mi>F</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>, the goal is to find by local search a *representation* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">∈</mo><msub><mi>R</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math> that closely approximates <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>. This closeness is measured by the *performance* <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Perf</mi><mo>⁡</mo><mo stretchy=\"false\">(</mo><mi>f</mi><mo>,</mo><mi>r</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> with respect to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>.\n\nAs is the case in the biological world, there is a difference between genotype and phenotype. In general, there can be multiple representations (genotypes) that correspond to the same function (phenotype). That is, for some <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo>,</mo><msup><mi>r</mi><mo>′</mo></msup><mo stretchy=\"false\">∈</mo><msub><mi>R</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>, with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">≠</mo><msup><mi>r</mi><mo>′</mo></msup><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>, still <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>r</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><msup><mi>r</mi><mo>′</mo></msup><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace></mstyle></mrow></math> for all <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><msub><mi>X</mi><mrow><mi>n</mi></mrow></msub></mstyle></mrow></math>. However, this need not be the case. The goal then, is to find a representation that closely matches the phenotype of the ideal function, and the spirit of the local search is to allow only small changes in the genotype.\n\n### Results\n\nThe class of conjunctions and the class of disjunctions are evolvable over the uniform distribution for short conjunctions and disjunctions, respectively.\n\nThe class of parity functions (which evaluate to the parity of the number of true literals in a given subset of literals) are not evolvable, even for the uniform distribution.\n\nEvolvability implies PAC learnability.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Probability distribution"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Evolvability?",
+   "back": "The term evolvability is a framework of computational learning introduced by Leslie Valiant in his paper of the same name. The aim of this theory is to model biological evolution and categorize which types of mechanisms are evolvable."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "ProofPatch: Reviewing Lean Statements and Keeping the Reviews Valid as Formalizations Evolve",
+   "url": "https://arxiv.org/abs/2611.01357",
+   "summary": "The kernel of the Lean proof assistant checks that a proof establishes its statement. Whether the statement says what was intended is left to human reviewers. This is the old problem of validating a specification, and it grows more pressing as language models write formal statements in bulk and agents edit formal developments continuously. We present ProofPatch, a tool that helps reviewers judge Lean statements and keeps their judgments valid while the development changes. A reviewer can ask the kernel targeted questions about a statement, such as whether a hypothesis is needed or whether a counterexample exists. Each decision is stored with fingerprints of the statement as Lean elaborated…",
+   "published": "2026-10-31",
+   "authors": [
+    "Xujun Che",
+    "Depeng Xu",
+    "Jian Xiang",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "An Introduction to the Summarization of Evolving Events: Linear and Non-linear Evolution",
+   "url": "https://arxiv.org/abs/cs/0503033v1",
+   "summary": "This paper examines the summarization of events that evolve through time. It discusses different types of evolution taking into account the time in which the incidents of an event are happening and the different sources reporting on the specific event. It proposes an approach for multi-document summarization which employs ``messages'' for representing the incidents of an event and cross-document relations that hold between messages according to certain conditions. The paper also outlines the current version of the summarization system we are implementing to realize this approach.",
+   "published": "2005-03-15",
+   "authors": [
+    "Stergos D. Afantenos",
+    "Konstantina Liontou",
+    "Maria Salapata",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Safety in Self-Evolving Agents: A Survey",
+   "url": "https://arxiv.org/abs/2610.00093",
+   "summary": "Large language models (LLMs) exhibit strong general capabilities, yet their parameters typically remain fixed after deployment, limiting learning from new interactions. In open-ended environments, this motivates self-evolving agents that continually update reusable state-including model parameters, memories, tool definitions, skills, and workflows-from data, feedback, and accumulated experience. This shift changes the safety problem: once experience becomes reusable state, past events become future causes, and information harmless in one context may later influence decisions with greater persistence, authority, or scope. Self-evolving agent safety therefore asks not only whether a response…",
+   "published": "2026-09-08",
+   "authors": [
+    "Jiahao Chen",
+    "Zhou Feng",
+    "Oubo Ma",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Evolvability (computer science)",
+   "url": "https://en.wikipedia.org/wiki/Evolvability_(computer_science)"
+  },
+  {
+   "title": "ProofPatch: Reviewing Lean Statements and Keeping the Reviews Valid as Formalizations Evolve",
+   "url": "https://arxiv.org/abs/2611.01357"
+  },
+  {
+   "title": "An Introduction to the Summarization of Evolving Events: Linear and Non-linear Evolution",
+   "url": "https://arxiv.org/abs/cs/0503033v1"
+  },
+  {
+   "title": "Safety in Self-Evolving Agents: A Survey",
+   "url": "https://arxiv.org/abs/2610.00093"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Evolvability (computer science)\" (revision 1364900833), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Evolvability_(computer_science)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

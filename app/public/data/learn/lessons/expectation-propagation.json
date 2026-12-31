@@ -1,0 +1,91 @@
+{
+ "id": "expectation-propagation",
+ "title": "Expectation propagation",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2026-12-31T05:25:19+00:00",
+ "tldr": "Expectation propagation (EP) is a technique in Bayesian machine learning. EP finds approximations to a probability distribution.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It uses an iterative approach that uses the factorization structure of the target distribution. It differs from other Bayesian approximation approaches such as variational Bayesian methods. More specifically, suppose we wish to approximate an intractable probability distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> with a tractable distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Expectation propagation achieves this approximation by minimizing the Kullback–Leibler divergence <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">K</mi><mi mathvariant=\"normal\">L</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>p</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. Variational Bayesian methods minimize <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">K</mi><mi mathvariant=\"normal\">L</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>q</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><mi>p</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> instead. If <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>q</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is a Gaussian <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒩</mi></mrow><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">|</mo><mi>μ</mi><mo>,</mo><mi mathvariant=\"normal\">Σ</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, then <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mrow><mi mathvariant=\"normal\">K</mi><mi mathvariant=\"normal\">L</mi></mrow></mrow><mo stretchy=\"false\">(</mo><mi>p</mi><mo stretchy=\"false\">|</mo><mo stretchy=\"false\">|</mo><mi>q</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> is minimized with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>μ</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi mathvariant=\"normal\">Σ</mi></mstyle></mrow></math> being equal to the mean of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and the covariance of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mrow><mi>𝐱</mi></mrow><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, respectively; this is called moment matching.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Expectation propagation via moment matching plays a vital role in approximation for indicator functions that appear when deriving the message passing equations for TrueSkill.",
+ "connections": [
+  "Machine learning",
+  "Probability distribution",
+  "Bayes' theorem"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Expectation propagation?",
+   "back": "Expectation propagation (EP) is a technique in Bayesian machine learning. EP finds approximations to a probability distribution."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Expectation Propagation",
+   "url": "https://arxiv.org/abs/1409.6179",
+   "summary": "Variational inference is a powerful concept that underlies many iterative approximation algorithms; expectation propagation, mean-field methods and belief propagations were all central themes at the school that can be perceived from this unifying framework. The lectures of Manfred Opper introduce the archetypal example of Expectation Propagation, before establishing the connection with the other approximation methods. Corrections by expansion about the expectation propagation are then explained. Finally some advanced inference topics and applications are explored in the final sections.",
+   "published": "2014-09-22",
+   "authors": [
+    "Jack Raymond",
+    "Andre Manoel",
+    "Manfred Opper"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Stochastic Expectation Propagation",
+   "url": "https://arxiv.org/abs/1506.04132",
+   "summary": "Expectation propagation (EP) is a deterministic approximation algorithm that is often used to perform approximate Bayesian parameter learning. EP approximates the full intractable posterior distribution through a set of local approximations that are iteratively refined for each datapoint. EP can offer analytic and computational advantages over other approximations, such as Variational Inference (VI), and is the method of choice for a number of models. The local nature of EP appears to make it an ideal candidate for performing Bayesian learning on large models in large-scale dataset settings. However, EP has a crucial limitation in this context: the number of approximating factors needs to…",
+   "published": "2015-06-12",
+   "authors": [
+    "Yingzhen Li",
+    "Jose Miguel Hernandez-Lobato",
+    "Richard E. Turner"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Conditional Expectation Propagation",
+   "url": "https://arxiv.org/abs/1910.12360",
+   "summary": "Expectation propagation (EP) is a powerful approximate inference algorithm. However, a critical barrier in applying EP is that the moment matching in message updates can be intractable. Handcrafting approximations is usually tricky, and lacks generalizability. Importance sampling is very expensive. While Laplace propagation provides a good solution, it has to run numerical optimizations to find Laplace approximations in every update, which is still quite inefficient. To overcome these practical barriers, we propose conditional expectation propagation (CEP) that performs conditional moment matching given the variables outside each message, and then takes expectation w.r.t the approximate…",
+   "published": "2019-10-27",
+   "authors": [
+    "Zheng Wang",
+    "Shandian Zhe"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Expectation propagation",
+   "url": "https://en.wikipedia.org/wiki/Expectation_propagation"
+  },
+  {
+   "title": "Expectation Propagation",
+   "url": "https://arxiv.org/abs/1409.6179"
+  },
+  {
+   "title": "Stochastic Expectation Propagation",
+   "url": "https://arxiv.org/abs/1506.04132"
+  },
+  {
+   "title": "Conditional Expectation Propagation",
+   "url": "https://arxiv.org/abs/1910.12360"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Expectation propagation\" (revision 1391938017), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Expectation_propagation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
