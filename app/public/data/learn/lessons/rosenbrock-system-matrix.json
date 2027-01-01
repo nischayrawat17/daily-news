@@ -1,0 +1,59 @@
+{
+ "id": "rosenbrock-system-matrix",
+ "title": "Rosenbrock system matrix",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T14:38:16+00:00",
+ "tldr": "In applied mathematics, the Rosenbrock system matrix or Rosenbrock's system matrix of a linear time-invariant system is a useful representation bridging state-space representation and transfer function matrix form. It was proposed in 1967 by Howard H. Rosenbrock.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Definition\n\nConsider the dynamic system <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mover><mi>x</mi><mo>˙</mo></mover></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mo>,</mo></mtd></mtr><mtr><mtd><mi>y</mi></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mo stretchy=\"false\">+</mo><mi>D</mi><mi>u</mi><mo stretchy=\"false\">.</mo></mtd></mtr></mtable></mstyle></mrow></math> The Rosenbrock system matrix is given by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>(</mo><mtable><mtr><mtd><mi>s</mi><mi>I</mi><mo stretchy=\"false\">−</mo><mi>A</mi></mtd><mtd><mo stretchy=\"false\">−</mo><mi>B</mi></mtd></mtr><mtr><mtd><mi>C</mi></mtd><mtd><mi>D</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math> In the original work by Rosenbrock, the constant matrix <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>D</mi></mstyle></mrow></math> is allowed to be a polynomial in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>s</mi></mstyle></mrow></math>.\n\nThe transfer function between the input <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> and output <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> is given by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>g</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mo>|</mo><mtable><mtr><mtd><mi>s</mi><mi>I</mi><mo stretchy=\"false\">−</mo><mi>A</mi></mtd><mtd><mo stretchy=\"false\">−</mo><msub><mi>b</mi><mrow><mi>i</mi></mrow></msub></mtd></mtr><mtr><mtd><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub></mtd><mtd><msub><mi>d</mi><mrow><mrow><mi>i</mi><mi>j</mi></mrow></mrow></msub></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">|</mo></mrow></mrow><mrow><mrow><mo stretchy=\"false\">|</mo><mi>s</mi><mi>I</mi><mo stretchy=\"false\">−</mo><mi>A</mi><mo stretchy=\"false\">|</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math> where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>b</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> is the column <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>i</mi></mstyle></mrow></math> of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>B</mi></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>c</mi><mrow><mi>j</mi></mrow></msub></mstyle></mrow></math> is the row <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>j</mi></mstyle></mrow></math> of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi></mstyle></mrow></math>.\n\nBased in this representation, Rosenbrock developed his version of the PBH test.\n\n### Short form\n\nFor computational purposes, a short form of the Rosenbrock system matrix is more appropriate and given by <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">∼</mo><mrow><mo>(</mo><mtable><mtr><mtd><mi>A</mi></mtd><mtd><mi>B</mi></mtd></mtr><mtr><mtd><mi>C</mi></mtd><mtd><mi>D</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">)</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math> The short form of the Rosenbrock system matrix has been widely used in H-infinity methods in control theory, where it is also referred to as packed form; see command pck in MATLAB. An interpretation of the Rosenbrock System Matrix as a Linear Fractional Transformation can be found in.\n\nOne of the first applications of the Rosenbrock form was the development of an efficient computational method for Kalman decomposition, which is based on the pivot element method. A variant of Rosenbrock’s method is implemented in the minreal command of Matlab and GNU Octave.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Transfer function matrix",
+  "H-infinity methods in control theory",
+  "Kalman decomposition"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Rosenbrock system matrix?",
+   "back": "In applied mathematics, the Rosenbrock system matrix or Rosenbrock's system matrix of a linear time-invariant system is a useful representation bridging state-space representation and transfer function matrix form. It was proposed in 1967 by Howard H. Rosenbrock."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Rosenbrock framework for tangential interpolation of port-Hamiltonian descriptor systems",
+   "url": "https://arxiv.org/abs/2210.16071",
+   "summary": "We present a new structure-preserving model order reduction (MOR) framework for large-scale port-Hamiltonian descriptor systems (pH-DAEs). Our method exploits the structural properties of the Rosenbrock system matrix for this system class and utilizes condensed forms which often arise in applications and reveal the solution behaviour of a system. Provided that the original system has such a form, our method produces reduced-order models (ROMs) of minimal dimension, which tangentially interpolate the original model's transfer function and are guaranteed to be again in pH-DAE form. This allows the ROM to be safely coupled with other dynamical systems when modelling large system networks,…",
+   "published": "2022-10-28",
+   "authors": [
+    "Tim Moser",
+    "Boris Lohmann"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Rosenbrock system matrix",
+   "url": "https://en.wikipedia.org/wiki/Rosenbrock_system_matrix"
+  },
+  {
+   "title": "A Rosenbrock framework for tangential interpolation of port-Hamiltonian descriptor systems",
+   "url": "https://arxiv.org/abs/2210.16071"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Rosenbrock system matrix\" (revision 1371252760), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Rosenbrock_system_matrix",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

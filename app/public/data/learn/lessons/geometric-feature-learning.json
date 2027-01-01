@@ -1,0 +1,93 @@
+{
+ "id": "geometric-feature-learning",
+ "title": "Geometric feature learning",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T14:40:10+00:00",
+ "tldr": "Geometric feature learning is a technique combining machine learning and computer vision to solve visual tasks. The main goal of this method is to find a set of representative features of geometric form to represent an object by collecting geometric features from images and learning them using efficient machine learning methods.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Humans solve visual tasks and can give fast response to the environment by extracting perceptual information from what they see. Researchers simulate humans' ability of recognizing objects to solve computer vision problems. For example, M. Mata et al.(2002) applied feature learning techniques to the mobile robot navigation tasks in order to avoid obstacles. They used genetic algorithms for learning features and recognizing objects (figures). Geometric feature learning methods can not only solve recognition problems but also predict subsequent actions by analyzing a set of sequential input sensory images, usually some extracting features of images. Through learning, some hypothesis of the next action are given and according to the probability of each hypothesis give a most probable action. This technique is widely used in the area of artificial intelligence.\n\n### Introduction\n\nGeometric feature learning methods extract distinctive geometric features from images. Geometric features are features of objects constructed by a set of geometric elements like points, lines, curves or surfaces. These features can be corner features, edge features, Blobs, Ridges, salient points image texture and so on, which can be detected by feature detection methods.\n\nGeometric features. Primitive features\n\n- Corners: Corners are a very simple but significant feature of objects. Especially, Complex objects usually have different corner features with each other. Corners of an object can be extracted through Corner detection. Cho and Dunn used a different way to define a corner by the distance and angle between two straight line segments.\n\n### Feature learning algorithm\n\n1.Acquire a new training image \"I\".\n\n2.According to the recognition algorithm, evaluate the result. If the result is true, new object classes are recognised.\n\n- recognition algorithm\n\nThe key point of recognition algorithm is to find the most distinctive features among all features of all classes.\n\n### PAC model based feature learning algorithm\n\nLearning framework. The probably approximately correct (PAC) model was applied by D. Roth (2002) to solve computer vision problem by developing a distribution-free learning theory based on this model. This theory heavily relied on the development of feature-efficient learning approach. The goal of this algorithm is to learn an object represented by some geometric features in an image. The input is a feature vector and the output is 1 which means successfully detect the object or 0 otherwise. The main point of this learning approach is collecting representative elements which can represent the object through a function and testing by recognising an object from image to find the representation with high probability.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- Landmarks learning for topological navigation\n- Simulation of detecting object process of human vision behaviour\n- Learning self-generated action\n- Vehicle tracking",
+ "connections": [
+  "Machine learning",
+  "Computer vision",
+  "Artificial intelligence"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Geometric feature learning?",
+   "back": "Geometric feature learning is a technique combining machine learning and computer vision to solve visual tasks. The main goal of this method is to find a set of representative features of geometric form to represent an object by collecting geometric features from images and learning them using efficient machine learning methods."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "CVRecon: Rethinking 3D Geometric Feature Learning For Neural Reconstruction",
+   "url": "https://arxiv.org/abs/2304.14633",
+   "summary": "Recent advances in neural reconstruction using posed image sequences have made remarkable progress. However, due to the lack of depth information, existing volumetric-based techniques simply duplicate 2D image features of the object surface along the entire camera ray. We contend this duplication introduces noise in empty and occluded spaces, posing challenges for producing high-quality 3D geometry. Drawing inspiration from traditional multi-view stereo methods, we propose an end-to-end 3D neural reconstruction framework CVRecon, designed to exploit the rich geometric embedding in the cost volumes to facilitate 3D geometric feature learning. Furthermore, we present Ray-contextual…",
+   "published": "2023-04-28",
+   "authors": [
+    "Ziyue Feng",
+    "Liang Yang",
+    "Pengsheng Guo",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Holistic Geometric Feature Learning for Structured Reconstruction",
+   "url": "https://arxiv.org/abs/2309.09622",
+   "summary": "The inference of topological principles is a key problem in structured reconstruction. We observe that wrongly predicted topological relationships are often incurred by the lack of holistic geometry clues in low-level features. Inspired by the fact that massive signals can be compactly described with frequency analysis, we experimentally explore the efficiency and tendency of learning structure geometry in the frequency domain. Accordingly, we propose a frequency-domain feature learning strategy (F-Learn) to fuse scattered geometric fragments holistically for topology-intact structure reasoning. Benefiting from the parsimonious design, the F-Learn strategy can be easily deployed into a deep…",
+   "published": "2023-09-18",
+   "authors": [
+    "Ziqiong Lu",
+    "Linxi Huan",
+    "Qiyuan Ma",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Geometric Feature Learning for Functional Data Valued on the Symmetric Positive Definite Manifold",
+   "url": "https://arxiv.org/abs/2609.30487",
+   "summary": "We here develop a functional neural network, termed MatFAE, for learning trajectories on the Riemannian manifold of symmetric positive definite (SPD) matrices. MatFAE features intrinsic layers that map manifold-valued functions to Euclidean vector-valued functions, followed by a functional layer that projects them into a finite-dimensional Euclidean space. Unlike most neural networks for discrete-time sequences, MatFAE treats each sequence as a continuous function and can therefore encode trajectory dynamics (e.g., first-order derivatives) in its latent representations. Additionally, the morphology of the functional weights in the functional layer offers interpretability by revealing the…",
+   "published": "2026-09-24",
+   "authors": [
+    "Samuel V. Singh",
+    "Mimi Zhang"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Geometric feature learning",
+   "url": "https://en.wikipedia.org/wiki/Geometric_feature_learning"
+  },
+  {
+   "title": "CVRecon: Rethinking 3D Geometric Feature Learning For Neural Reconstruction",
+   "url": "https://arxiv.org/abs/2304.14633"
+  },
+  {
+   "title": "Holistic Geometric Feature Learning for Structured Reconstruction",
+   "url": "https://arxiv.org/abs/2309.09622"
+  },
+  {
+   "title": "Geometric Feature Learning for Functional Data Valued on the Symmetric Positive Definite Manifold",
+   "url": "https://arxiv.org/abs/2609.30487"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Geometric feature learning\" (revision 1390200603), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Geometric_feature_learning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

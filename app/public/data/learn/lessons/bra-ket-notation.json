@@ -1,0 +1,91 @@
+{
+ "id": "bra-ket-notation",
+ "title": "Bra–ket notation",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T14:39:00+00:00",
+ "tldr": "Bra–ket notation or Dirac notation is a mathematical notation for linear algebra and linear operators on complex vector spaces together with their dual spaces both in the finite- and infinite-dimensional cases. It is specifically designed to ease the types of calculations that frequently arise in quantum mechanics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is now of ubiquitous usage in that subject. Bra–ket notation was created by Paul Dirac in his monograph, \"The Principles of Quantum Mechanics\" published by Oxford University 1930. The name comes from the English word *bracket*.\n\n### Quantum mechanics\n\nIn quantum mechanics and quantum computing, bra–ket notation is used ubiquitously to denote quantum states. The notation uses angle brackets, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>, and a vertical bar <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo></mstyle></mrow></math>, to construct \"bras\" and \"kets\".\n\nA ket is of the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>v</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math>. Mathematically it denotes a vector, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝒗</mi></mrow></mstyle></mrow></math>, in an abstract (complex) vector space <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math>, and physically it represents a state of some quantum system.\n\nA bra is of the form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mi>f</mi><mo stretchy=\"false\">|</mo></mstyle></mrow></math>. Mathematically it denotes a linear form <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>f</mi><mo stretchy=\"false\">:</mo><mi>V</mi><mo stretchy=\"false\">→</mo><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math>, i.e. a linear map that maps each vector in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> to a number in the complex plane <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math>. Letting the linear functional <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mi>f</mi><mo stretchy=\"false\">|</mo></mstyle></mrow></math> act on a vector <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>v</mi><mo stretchy=\"false\">⟩</mo></mstyle></mrow></math> is written as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">⟨</mo><mi>f</mi><mo stretchy=\"false\">|</mo><mi>v</mi><mo stretchy=\"false\">⟩</mo><mo stretchy=\"false\">∈</mo><mrow><mi>ℂ</mi></mrow></mstyle></mrow></math>.\n\nAssume that on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> there exists an inner product <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> with antilinear first argument, which makes <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>V</mi></mstyle></mrow></math> an inner product space.\n\n### Vector spaces\n\nVectors vs kets. In mathematics, the term \"vector\" is used for an element of any vector space. In physics, however, the term \"vector\" tends to refer almost exclusively to quantities like displacement or velocity, which have components that relate directly to the three dimensions of space, or relativistically, to the four of spacetime. Such vectors are typically denoted with over arrows (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>r</mi><mo stretchy=\"false\">→</mo></mover></mstyle></mrow></math>), boldface (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝐩</mi></mrow></mstyle></mrow></math>) or indices (<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>v</mi><mrow><mi>μ</mi></mrow></msup></mstyle></mrow></math>).\n\nIn quantum mechanics, a quantum state is typically represented as an element of a complex Hilbert space, for example, the infinite-dimensional vector space of all possible wavefunctions (square integrable functions mapping each point of 3D space to a complex number) or some more abstract Hilbert space constructed more algebraically.\n\n### Pitfalls and ambiguous uses\n\nThere are some conventions and uses of notation that may be confusing or ambiguous for the non-initiated or early student.\n\nSeparation of inner product and vectors. A cause for confusion is that the notation does not separate the inner-product operation from the notation for a (bra) vector. If a (dual space) bra-vector is constructed as a linear combination of other bra-vectors (for instance when expressing it in some basis) the notation creates some ambiguity and hides mathematical details. We can compare bra–ket notation to using bold for vectors, such as <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>𝝍</mi></mrow></mstyle></mrow></math>, and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mo stretchy=\"false\">⋅</mo><mo>,</mo><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for the inner product.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The mathematical structure of quantum mechanics is based in large part on linear algebra:\n\n- Wave functions and other quantum states can be represented as vectors in a separable complex Hilbert space. (The exact structure of this Hilbert space depends on the situation.) In bra–ket notation, for example, an electron might be in the \"state\" |*ψ*⟩. (Technically, the quantum states are *rays* of vectors in the Hilbert space, as *c*|*ψ*⟩ corresponds to the same state for any nonzero complex number *c*.)\n- Quantum superpositions can be described as vector sums of the constituent states. For example, an electron in the state ⁠1/√2⁠|1⟩ + ⁠*i*/√2⁠|2⟩ is in a quantum superposition of the states |1⟩ and |2⟩.\n- Measurements are associated with linear operators (called observables) on the Hilbert space of quantum states.\n- Dynamics are also described by linear operators on the Hilbert space.",
+ "connections": [
+  "Measurement in quantum mechanics",
+  "Quantum mechanics",
+  "Quantum computing"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bra–ket notation?",
+   "back": "Bra–ket notation or Dirac notation is a mathematical notation for linear algebra and linear operators on complex vector spaces together with their dual spaces both in the finite- and infinite-dimensional cases. It is specifically designed to ease the types of calculations that frequently arise in quantum mechanics."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "What are kets?",
+   "url": "https://arxiv.org/abs/2405.10055",
+   "summary": "According to Dirac's bra-ket notation, in an inner-product space, the inner product $\\langle x\\,|\\,y\\rangle$ of vectors $x,y$ can be viewed as an application of the bra $\\langle x|$ to the ket $|y\\rangle$. Here $\\langle x|$ is the linear functional $|y\\rangle \\mapsto \\langle x\\,|\\,y\\rangle$ and $|y\\rangle$ is the vector $y$. But often -- though not always -- there are advantages in seeing $|y\\rangle$ as the function $a \\mapsto a\\cdot y$ where $a$ ranges over the scalars. For example, the outer product $|y\\rangle\\langle x|$ becomes simply the composition $|y\\rangle \\circ \\langle x|$. It would be most convenient to view kets sometimes as vectors and sometimes as functions, depending on the…",
+   "published": "2024-05-16",
+   "authors": [
+    "Yuri Gurevich",
+    "Andreas Blass"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "On the Generalized Bloch Precession Equations",
+   "url": "https://arxiv.org/abs/1302.4923",
+   "summary": "The Bloch equations, which describe spin precession and relaxation in external magnetic fields, can be generalized to include the evolution of polarization tensors of various ranks in arbitrary multipole fields. The derivation of these generalized Bloch equations can be considerably simplified by using a particular bra-ket notation for irreducible tensors.",
+   "published": "2013-02-20",
+   "authors": [
+    "Hans-Juergen Stoeckmann",
+    "Dirk Dubbers"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "An improved formalism for the Grover search algorithm",
+   "url": "https://arxiv.org/abs/1201.1707",
+   "summary": "The Grover search algorithm is one of the two key algorithms in the field of quantum computing, and hence it is of significant interest to describe it in the most efficient mathematical formalism. We show firstly, that Clifford's formalism of geometric algebra, provides a significantly more efficient representation than the conventional Bra-ket notation, and secondly, that the basis defined by the states of maximum and minimum weight in the Grover search space, allows a simple visualization of the Grover search as the precession of a spin-1/2 particle. Using this formalism we efficiently solve the exact search problem, as well as easily representing more general search situations.",
+   "published": "2012-01-09",
+   "authors": [
+    "James M. Chappell",
+    "M. A. Lohe",
+    "Lorenz von Smekal",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bra–ket notation",
+   "url": "https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation"
+  },
+  {
+   "title": "What are kets?",
+   "url": "https://arxiv.org/abs/2405.10055"
+  },
+  {
+   "title": "On the Generalized Bloch Precession Equations",
+   "url": "https://arxiv.org/abs/1302.4923"
+  },
+  {
+   "title": "An improved formalism for the Grover search algorithm",
+   "url": "https://arxiv.org/abs/1201.1707"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bra–ket notation\" (revision 1385363907), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bra%E2%80%93ket_notation",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "generative-model",
+ "title": "Generative model",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T14:39:24+00:00",
+ "tldr": "Generative models are a class of computational models frequently used for classification. In machine learning, it typically models the joint distribution of inputs and outputs, such as P(X,Y), or it models how inputs are distributed within each class, such as P(X∣Y) together with a class prior P(Y).",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Because it describes a full data-generating process, a generative model can be used to draw new samples that resemble the observed data, a process often referred to as *synthetic data generation*. Generative models are used for density estimation, simulation, and learning with missing or partially labeled data. In classification, they can predict labels by combining P(X∣Y) and P(Y) and applying Bayes' rule. Generative models are often contrasted with *discriminative models*, which focus on predicting outputs from inputs directly. Generative model approaches which use a joint probability distribution instead, include naive Bayes classifiers, Gaussian mixture models, variational autoencoders, generative adversarial networks and others.\n\n### Definition\n\nIn statistical classification, two main approaches are called the generative approach and the discriminative approach. These compute classifiers by different approaches, differing in the degree of statistical modelling. Terminology is inconsistent, but three major types can be distinguished:\n\n- A generative model is a statistical model of the joint probability distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> on a given observable variable *X* and target variable *Y*; A generative model can be used to \"generate\" random instances (outcomes) of an observation *x*.\n- A discriminative model is a model of the conditional probability <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>P</mi><mo stretchy=\"false\">(</mo><mi>Y</mi><mo stretchy=\"false\">∣</mo><mi>X</mi><mo stretchy=\"false\">=</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> of the target *Y*, given an observation *x*. It can be used to \"discriminate\" the value of the target variable *Y*, given an observation *x*.\n\n### Families and types\n\nGenerative models. Types of generative models are:\n\n- Gaussian mixture model (and other types of mixture model)\n- Hidden Markov model\n- Probabilistic context-free grammar\n- Bayesian network (e.g. Naive bayes, Autoregressive model)\n- Generative adversarial network\n- Generative AI\n- Averaged one-dependence estimators\n- Latent Dirichlet allocation\n- Boltzmann machine (e.g. Restricted Boltzmann machine, Deep belief network)\n- Variational autoencoder\n- Flow-based generative model\n- Energy based model\n- Diffusion model\n- Linear discriminant analysis\n\nIf the observed data are truly sampled from the generative model, then fitting the parameters of the generative model to maximize the data likelihood is a common method.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "- *Sampling / simulation*\n- *Classification*\n- *Density estimation and likelihood*\n- *Missing data and imputation*\n- *Anomaly detection*\n- *Semi-supervised learning*\n\nSimple example. Suppose the input data is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>1</mn><mo>,</mo><mn>2</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, the set of labels for <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> is <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">∈</mo><mo stretchy=\"false\">{</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">}</mo></mstyle></mrow></math>, and there are the following 4 data points: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo>,</mo><mn>0</mn><mo stretchy=\"false\">)</mo><mo>,</mo><mo stretchy=\"false\">(</mo><mn>2</mn><mo>,</mo><mn>1</mn><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">}</mo></mstyle></mrow></math>\n\nFor the above data, estimating the joint probability distribution <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> from the empirical measure will be the following:\n\nwhile <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo stretchy=\"false\">(</mo><mi>y</mi><mo stretchy=\"false\">|</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> will be following:\n\nText generation. Shannon (1948) gives an example in which a table of frequencies of English word pairs is used to generate a sentence beginning with \"representing and speedily is an good\"; which is not proper English but which will increasingly approximate it as the table is moved from word pairs to word triplets etc.",
+ "connections": [
+  "Automated machine learning",
+  "Machine learning",
+  "Quantum machine learning",
+  "Active learning (machine learning)",
+  "Apprenticeship learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Generative model?",
+   "back": "Generative models are a class of computational models frequently used for classification. In machine learning, it typically models the joint distribution of inputs and outputs, such as P(X,Y), or it models how inputs are distributed within each class, such as P(X∣Y) together with a class prior P(Y)."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "A Gentle Introduction and Tutorial on Deep Generative Models in Transportation Research",
+   "url": "https://arxiv.org/abs/2410.07066",
+   "summary": "Deep Generative Models (DGMs) have rapidly advanced in recent years, becoming essential tools in various fields due to their ability to learn complex data distributions and generate synthetic data. Their importance in transportation research is increasingly recognized, particularly for applications like traffic data generation, prediction, and feature extraction. This paper offers a comprehensive introduction and tutorial on DGMs, with a focus on their applications in transportation. It begins with an overview of generative models, followed by detailed explanations of fundamental models, a systematic review of the literature, and practical tutorial code to aid implementation. The paper also…",
+   "published": "2024-10-09",
+   "authors": [
+    "Seongjin Choi",
+    "Zhixiong Jin",
+    "Seung Woo Ham",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Deep Generative Models for Offline Policy Learning: Tutorial, Survey, and Perspectives on Future Directions",
+   "url": "https://arxiv.org/abs/2402.13777",
+   "summary": "Deep generative models (DGMs) have demonstrated great success across various domains, particularly in generating texts, images, and videos using models trained from offline data. Similarly, data-driven decision-making and robotic control also necessitate learning a generator function from the offline data to serve as the strategy or policy. In this case, applying deep generative models in offline policy learning exhibits great potential, and numerous studies have explored in this direction. However, this field still lacks a comprehensive review and so developments of different branches are relatively independent. In this paper, we provide the first systematic review on the applications of…",
+   "published": "2024-02-21",
+   "authors": [
+    "Jiayu Chen",
+    "Bhargav Ganguly",
+    "Yang Xu",
+    "et al."
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Tutorial on Generative Models for Music Audio",
+   "url": "https://arxiv.org/abs/2610.38252",
+   "summary": "Music audio generation spans instrumental clips, full songs with vocals, edits of existing recordings, and systems that play alongside a musician in real time. This monograph explains the methods behind these systems for readers familiar with neural-network training who are new to music generation. It introduces neural audio codecs and autoencoders, autoregressive and masked token models, diffusion and flow matching, sampling acceleration, and preference optimization in a shared notation. Worked examples connect training objectives and sampling procedures to published systems. The application sections relate the musical requirements of instrumental generation, songs, editing, and live…",
+   "published": "2026-10-28",
+   "authors": [
+    "Mateusz Modrzejewski",
+    "Joanna Kurkowska",
+    "Dorien Herremans"
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Generative model",
+   "url": "https://en.wikipedia.org/wiki/Generative_model"
+  },
+  {
+   "title": "A Gentle Introduction and Tutorial on Deep Generative Models in Transportation Research",
+   "url": "https://arxiv.org/abs/2410.07066"
+  },
+  {
+   "title": "Deep Generative Models for Offline Policy Learning: Tutorial, Survey, and Perspectives on Future Directions",
+   "url": "https://arxiv.org/abs/2402.13777"
+  },
+  {
+   "title": "A Tutorial on Generative Models for Music Audio",
+   "url": "https://arxiv.org/abs/2610.38252"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Generative model\" (revision 1389882190), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Generative_model",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

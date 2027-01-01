@@ -1,0 +1,93 @@
+{
+ "id": "sampled-data-system",
+ "title": "Sampled data system",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T14:40:03+00:00",
+ "tldr": "In systems science, a sampled-data system is a control system in which a continuous-time plant is controlled with a digital device. Under periodic sampling, the sampled-data system is time-varying but also periodic; thus, it may be modeled by a simplified discrete-time system obtained by discretizing the plant.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "However, this discrete model does not capture the inter-sample behavior of the real system, which may be critical in a number of applications. The analysis of sampled-data systems incorporating full-time information leads to challenging control problems with a rich mathematical structure. Many of these problems have only been solved recently.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control system",
+  "Sampling (signal processing)",
+  "Digital control"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Sampled data system?",
+   "back": "In systems science, a sampled-data system is a control system in which a continuous-time plant is controlled with a digital device. Under periodic sampling, the sampled-data system is time-varying but also periodic; thus, it may be modeled by a simplified discrete-time system obtained by discretizing the plant."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Controllability of Networked Sampled-data Systems",
+   "url": "https://arxiv.org/abs/2202.09060",
+   "summary": "The controllability of networked sampled-data systems with zero-order holders on the control and transmission channels is explored, where single- and multi-rate sampling patterns are considered, respectively. The effects of sampling on the controllability of networked systems are analyzed, with some necessary and/or sufficient controllability conditions derived. Different from the sampling control of single systems, the pathological sampling of node systems could be eliminated by an appropriate design of network structure and inner couplings. While for singular topology matrices, the pathological sampling of single nodes will cause the entire system to lose controllability. Moreover, any…",
+   "published": "2022-02-18",
+   "authors": [
+    "Zixuan Yang",
+    "Xiaofan Wang",
+    "Lin Wang"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Exponential stability of a PI plus reset integrator controller by a sampled-data system approach",
+   "url": "https://arxiv.org/abs/1603.02458",
+   "summary": "The paper deals with the stability analysis of time-delay reset control systems, for which the resetting law is assumed to satisfy a time-dependent condition. A stability analysis of the closed-loop system is performed based on an appropriate sampled-data system. New linear matrix inequality (LMI) conditions are proposed to ensure the exponential stability of the closed-loop resulting of the connection of a plant with a proportional and integral controller together with a reset integrator (PI+RI).",
+   "published": "2016-03-08",
+   "authors": [
+    "M. A. Davó",
+    "F. Gouaisbaut",
+    "A. Baños",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Control Barrier Functions in Sampled-Data Systems",
+   "url": "https://arxiv.org/abs/2103.03677",
+   "summary": "This paper presents conditions for ensuring forward invariance of safe sets under sampled-data system dynamics with piecewise-constant controllers and fixed time-steps. First, we introduce two different metrics to compare the conservativeness of sufficient conditions on forward invariance under piecewise-constant controllers. Then, we propose three approaches for guaranteeing forward invariance, two motivated by continuous-time barrier functions, and one motivated by discrete-time barrier functions. All proposed conditions are control affine, and thus can be incorporated into quadratic programs for control synthesis. We show that the proposed conditions are less conservative than those in…",
+   "published": "2021-03-05",
+   "authors": [
+    "Joseph Breeden",
+    "Kunal Garg",
+    "Dimitra Panagou"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Sampled data system",
+   "url": "https://en.wikipedia.org/wiki/Sampled_data_system"
+  },
+  {
+   "title": "Controllability of Networked Sampled-data Systems",
+   "url": "https://arxiv.org/abs/2202.09060"
+  },
+  {
+   "title": "Exponential stability of a PI plus reset integrator controller by a sampled-data system approach",
+   "url": "https://arxiv.org/abs/1603.02458"
+  },
+  {
+   "title": "Control Barrier Functions in Sampled-Data Systems",
+   "url": "https://arxiv.org/abs/2103.03677"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Sampled data system\" (revision 1150291915), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Sampled_data_system",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
