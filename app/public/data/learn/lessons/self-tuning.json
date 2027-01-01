@@ -1,0 +1,94 @@
+{
+ "id": "self-tuning",
+ "title": "Self-tuning",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T21:39:07+00:00",
+ "tldr": "In control theory a self-tuning system is capable of optimizing its own internal running parameters in order to maximize or minimize the fulfilment of an objective function; typically the maximization of efficiency or error minimization. Self-tuning and auto-tuning often refer to the same concept.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Many software research groups consider auto-tuning the proper nomenclature. Self-tuning systems typically exhibit non-linear adaptive control. Self-tuning systems have been a hallmark of the aerospace industry for decades, as this sort of feedback is necessary to generate optimal multi-variable control for non-linear processes. In the telecommunications industry, adaptive communications are often used to dynamically modify operational system parameters to maximize efficiency and robustness.\n\n### Architecture\n\nSelf-tuning systems are typically composed of four components: expectations, measurement, analysis, and actions. The expectations describe how the system should behave given exogenous conditions.\n\nMeasurements gather data about the conditions and behaviour. Analysis helps determine whether the expectations are being met- and which subsequent actions should be performed. Common actions are gathering more data and performing dynamic reconfiguration of the system.\n\nSelf-tuning (self-adapting) systems of automatic control are systems whereby adaptation to randomly changing conditions is performed by means of automatically changing parameters or via automatically determining their optimum configuration.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Examples of self-tuning systems in computing include:\n\n- TCP (Transmission Control Protocol)\n- Microsoft SQL Server (Newer implementations only)\n- FFTW (Fastest Fourier Transform in the West)\n- ATLAS (Automatically Tuned Linear Algebra Software)\n- libtune (Tunables library for Linux)\n- PhiPAC (Self Tuning Linear Algebra Software for RISC)\n- MILEPOST GCC (Machine learning based self-tuning compiler)\n\nPerformance benefits can be substantial. Professor Jack Dongarra, an American computer scientist, claims self-tuning boosts performance, often on the order of 300%.\n\nDigital self-tuning controllers are an example of self-tuning systems at the hardware level.",
+ "connections": [
+  "Control theory",
+  "Adaptive control",
+  "Multi-objective optimization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Self-tuning?",
+   "back": "In control theory a self-tuning system is capable of optimizing its own internal running parameters in order to maximize or minimize the fulfilment of an objective function; typically the maximization of efficiency or error minimization. Self-tuning and auto-tuning often refer to the same concept."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Self-Tuning Self-Supervised Image Anomaly Detection",
+   "url": "https://arxiv.org/abs/2306.12033",
+   "summary": "Self-supervised learning (SSL) has emerged as a promising paradigm that presents supervisory signals to real-world problems, bypassing the extensive cost of manual labeling. Consequently, self-supervised anomaly detection (SSAD) has seen a recent surge of interest, since SSL is especially attractive for unsupervised tasks. However, recent works have reported that the choice of a data augmentation function has significant impact on the accuracy of SSAD, posing augmentation search as an essential but nontrivial problem due to lack of labeled validation data. In this paper, we introduce ST-SSAD, the first unsupervised approach to end-to-end augmentation tuning for SSAD. To this end, our work…",
+   "published": "2023-06-21",
+   "authors": [
+    "Jaemin Yoo",
+    "Lingxiao Zhao",
+    "Leman Akoglu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Self-Tuned Deep Super Resolution",
+   "url": "https://arxiv.org/abs/1504.05632",
+   "summary": "Deep learning has been successfully applied to image super resolution (SR). In this paper, we propose a deep joint super resolution (DJSR) model to exploit both external and self similarities for SR. A Stacked Denoising Convolutional Auto Encoder (SDCAE) is first pre-trained on external examples with proper data augmentations. It is then fine-tuned with multi-scale self examples from each input, where the reliability of self examples is explicitly taken into account. We also enhance the model performance by sub-model training and selection. The DJSR model is extensively evaluated and compared with state-of-the-arts, and show noticeable performance improvements both quantitatively and…",
+   "published": "2015-04-22",
+   "authors": [
+    "Zhangyang Wang",
+    "Yingzhen Yang",
+    "Zhaowen Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A Self-Tuning Actor-Critic Algorithm",
+   "url": "https://arxiv.org/abs/2002.12928",
+   "summary": "Reinforcement learning algorithms are highly sensitive to the choice of hyperparameters, typically requiring significant manual effort to identify hyperparameters that perform well on a new domain. In this paper, we take a step towards addressing this issue by using metagradients to automatically adapt hyperparameters online by meta-gradient descent (Xu et al., 2018). We apply our algorithm, Self-Tuning Actor-Critic (STAC), to self-tune all the differentiable hyperparameters of an actor-critic loss function, to discover auxiliary tasks, and to improve off-policy learning using a novel leaky V-trace operator. STAC is simple to use, sample efficient and does not require a significant increase…",
+   "published": "2020-02-28",
+   "authors": [
+    "Tom Zahavy",
+    "Zhongwen Xu",
+    "Vivek Veeriah",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Self-tuning",
+   "url": "https://en.wikipedia.org/wiki/Self-tuning"
+  },
+  {
+   "title": "Self-Tuning Self-Supervised Image Anomaly Detection",
+   "url": "https://arxiv.org/abs/2306.12033"
+  },
+  {
+   "title": "Self-Tuned Deep Super Resolution",
+   "url": "https://arxiv.org/abs/1504.05632"
+  },
+  {
+   "title": "A Self-Tuning Actor-Critic Algorithm",
+   "url": "https://arxiv.org/abs/2002.12928"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Self-tuning\" (revision 1354922233), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Self-tuning",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

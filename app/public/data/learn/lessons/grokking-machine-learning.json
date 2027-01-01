@@ -1,0 +1,107 @@
+{
+ "id": "grokking-machine-learning",
+ "title": "Grokking (machine learning)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T21:40:02+00:00",
+ "tldr": "In machine learning, grokking, or delayed generalization, is a phenomenon observed in some settings where a model abruptly transitions from overfitting (performing well only on training data) to generalizing (performing well on both training and test data), after many training iterations with little or no improvement on the held-out data. This contrasts with what is typically observed in machine learning, where generalization occurs gradually alongside improved performance on training data.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Interpretations\n\nGrokking can be understood as a phase transition during the training process. In particular, recent work has shown that grokking may be due to a complexity phase transition in the model during training. While grokking has been thought of as largely a phenomenon of relatively shallow models, grokking has been observed in deep neural networks and non-neural models and is the subject of active research.\n\nOne potential explanation is that the weight decay (a component of the loss function that penalizes higher values of the neural network parameters, also called regularization) slightly favors the general solution that is simpler (in that it involves lower weight values) but that is also harder to find.",
+ "history": "The term *grokking* was introduced by OpenAI researcher Alethea Power and colleagues in the January 2022 paper \"Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets\". It is derived from the word *grok* coined by Robert Heinlein in his novel *Stranger in a Strange Land*. In ML research, \"grokking\" is *not* used as a synonym for \"generalization\"; rather, it names a sometimes-observed delayed‑generalization training phenomenon in which training and held‑out performance do not improve in tandem, and in which held‑out performance rises abruptly after a long period in which test performance has reached what appears to be a maximum value. Authors also analyze the \"grokking time\", the epoch or step at which this transition occurs in those scenarios.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning",
+  "Overfitting",
+  "Regularization (mathematics)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Grokking?",
+   "back": "In machine learning, grokking, or delayed generalization, is a phenomenon observed in some settings where a model abruptly transitions from overfitting (performing well only on training data) to generalizing (performing well on both training and test data), after many training iterations with little or no improvement on the held-out data. This contrasts with what is typically observed in machine learning, where generalization occurs gradually alongside improved performance on training data."
+  }
+ ],
+ "figure": {
+  "file": "Grokking_modular_addition.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Grokking_modular_addition.jpg/960px-Grokking_modular_addition.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Grokking_modular_addition.jpg",
+  "description": "Training and test loss curves from multiple runs showing the sudden emergence of generalization (\"grokking\") in a neural network learning modular addition. Created in the context of a paper replication walkthrough of \"Progress measures for grokking via mechanistic interpretability\".",
+  "author": "Neel Nanda",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
+   "url": "https://arxiv.org/abs/2601.19791",
+   "summary": "We study grokking, the onset of generalization long after overfitting, in a classical ridge regression setting. We prove end-to-end grokking results for learning over-parameterized linear regression models using gradient descent with weight decay. Specifically, we prove that the following stages occur: (i) the model overfits the training data early during training; (ii) poor generalization persists long after overfitting has manifested; and (iii) the generalization error eventually becomes arbitrarily small. Moreover, we show, both theoretically and empirically, that grokking can be amplified or eliminated in a principled manner through proper hyperparameter tuning. To the best of our…",
+   "published": "2026-01-27",
+   "authors": [
+    "Mingyue Xu",
+    "Gal Vardi",
+    "Itay Safran"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Topological Signatures of Grokking",
+   "url": "https://arxiv.org/abs/2605.06352",
+   "summary": "We study the grokking phenomenon through the lens of topology. Using persistent homology on point clouds derived from the embedding matrices of a range of models trained on modular arithmetic with varying primes, we identify a clear and consistent topological signature of grokking: a sharp increase in both the maximum and total persistence of first homology ($H_1$). Persistence diagrams reveal the emergence of a dominant long-lived topological feature together with increasingly structured secondary features, reflecting the underlying cyclic structure of the task. Compared to existing spectral and geometric diagnostics -- specifically, Fourier analysis and local intrinsic dimension --…",
+   "published": "2026-05-07",
+   "authors": [
+    "Yifan Tang",
+    "Qiquan Wang",
+    "Inés García-Redondo",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Grokking at the Edge of Numerical Stability",
+   "url": "https://arxiv.org/abs/2501.04697",
+   "summary": "Grokking, the sudden generalization that occurs after prolonged overfitting, is a surprising phenomenon challenging our understanding of deep learning. Although significant progress has been made in understanding grokking, the reasons behind the delayed generalization and its dependence on regularization remain unclear. In this work, we argue that without regularization, grokking tasks push models to the edge of numerical stability, introducing floating point errors in the Softmax function, which we refer to as Softmax Collapse (SC). We demonstrate that SC prevents grokking and that mitigating SC enables grokking without regularization. Investigating the root cause of SC, we find that…",
+   "published": "2025-01-08",
+   "authors": [
+    "Lucas Prieto",
+    "Melih Barsbey",
+    "Pedro A. M. Mediano",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Grokking (machine learning)",
+   "url": "https://en.wikipedia.org/wiki/Grokking_(machine_learning)"
+  },
+  {
+   "title": "Wikimedia Commons: Grokking_modular_addition.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Grokking_modular_addition.jpg"
+  },
+  {
+   "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
+   "url": "https://arxiv.org/abs/2601.19791"
+  },
+  {
+   "title": "Topological Signatures of Grokking",
+   "url": "https://arxiv.org/abs/2605.06352"
+  },
+  {
+   "title": "Grokking at the Edge of Numerical Stability",
+   "url": "https://arxiv.org/abs/2501.04697"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Grokking (machine learning)\" (revision 1378643739), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Grokking_(machine_learning)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

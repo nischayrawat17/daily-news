@@ -1,0 +1,91 @@
+{
+ "id": "scenario-optimization",
+ "title": "Scenario optimization",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T21:38:09+00:00",
+ "tldr": "The scenario approach or scenario optimization approach is a technique for obtaining solutions to robust optimization and chance-constrained optimization problems based on a sample of the constraints. It also relates to inductive reasoning in modeling and decision-making.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The technique has existed for decades as a heuristic approach and has more recently been given a systematic theoretical foundation. In optimization, robustness features translate into constraints that are parameterized by the uncertain elements of the problem. In the scenario method, a solution is obtained by only looking at a random sample of constraints (heuristic approach) called *scenarios* and a deeply-grounded theory tells the user how “robust” the corresponding solution is related to other constraints. This theory justifies the use of randomization in robust and chance-constrained optimization.\n\n### Data-driven optimization\n\nAt times, scenarios are obtained as random extractions from a model. More often, however, scenarios are instances of the uncertain constraints that are obtained as observations (data-driven science). In this latter case, no model of uncertainty is needed to generate scenarios. Moreover, most remarkably, also in this case scenario optimization comes accompanied by a full-fledged theory because all scenario optimization results are distribution-free and can therefore be applied even when a model of uncertainty is not available.\n\n### Theoretical results\n\nFor constraints that are convex (e.g. in semidefinite problems, involving LMIs (Linear Matrix Inequalities)), a deep theoretical analysis has been established which shows that the probability that a new constraint is not satisfied follows a distribution that is dominated by a Beta distribution. This result is tight since it is exact for a whole class of convex problems. More generally, various empirical levels have been shown to follow a Dirichlet distribution, whose marginals are beta distribution. The scenario approach with <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>L</mi><mrow><mn>1</mn></mrow></msub></mstyle></mrow></math> regularization has also been considered, and handy algorithms with reduced computational complexity are available. Extensions to more complex, non-convex, set-ups are still objects of active investigation.\n\nAlong the scenario approach, it is also possible to pursue a risk-return trade-off.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "Consider a function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>R</mi><mrow><mi>δ</mi></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> which represents the return of an investment; it depends on our vector of investment choices <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> and on the market state <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>δ</mi></mstyle></mrow></math> which will be experienced at the end of the investment period.\n\nGiven a stochastic model for the market conditions, we consider <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>N</mi></mstyle></mrow></math> of the possible states <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>δ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mo>,</mo><msub><mi>δ</mi><mrow><mi>N</mi></mrow></msub></mstyle></mrow></math> (randomization of uncertainty). Alternatively, the scenarios <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>δ</mi><mrow><mi>i</mi></mrow></msub></mstyle></mrow></math> can be obtained from a record of observations.\n\nWe set out to solve the scenario optimization program\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo>max</mo><mrow><mi>x</mi></mrow></munder><munder><mo>min</mo><mrow><mrow><mi>i</mi><mo stretchy=\"false\">=</mo><mn>1</mn><mo>,</mo><mo>…</mo><mo>,</mo><mi>N</mi></mrow></mrow></munder><msub><mi>R</mi><mrow><msub><mi>δ</mi><mrow><mi>i</mi></mrow></msub></mrow></msub><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">.</mo><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mtext> </mtext><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nThis corresponds to choosing a portfolio vector *x* so as to obtain the best possible return in the worst-case scenario.\n\nAfter solving (1), an optimal investment strategy <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>x</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup></mstyle></mrow></math> is achieved along with the corresponding optimal return <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>R</mi><mrow><mo stretchy=\"false\">∗</mo></mrow></msup></mstyle></mrow></math>.",
+ "connections": [
+  "Convex optimization",
+  "Robust optimization",
+  "Constraint (mathematics)",
+  "Sample complexity"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Scenario optimization?",
+   "back": "The scenario approach or scenario optimization approach is a technique for obtaining solutions to robust optimization and chance-constrained optimization problems based on a sample of the constraints. It also relates to inductive reasoning in modeling and decision-making."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Bridging conformal prediction and scenario optimization",
+   "url": "https://arxiv.org/abs/2503.23561",
+   "summary": "Conformal prediction and scenario optimization constitute two important classes of statistical learning frameworks to certify decisions made using data. They have found numerous applications in control theory, machine learning and robotics. Despite intense research in both areas, and apparently similar results, a clear connection between these two frameworks has not been established. By focusing on the so-called vanilla conformal prediction, we show rigorously how to choose appropriate score functions and set predictor map to recover well-known bounds on the probability of constraint violation associated with scenario programs. We also show how to treat ranking of nonconformity scores as a…",
+   "published": "2025-03-30",
+   "authors": [
+    "Niall O'Sullivan",
+    "Licio Romao",
+    "Kostas Margellos"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Verification of Neural Reachable Tubes via Scenario Optimization and Conformal Prediction",
+   "url": "https://arxiv.org/abs/2312.08604",
+   "summary": "Learning-based approaches for controlling safety-critical systems are rapidly growing in popularity; thus, it is important to assure their performance and safety. Hamilton-Jacobi (HJ) reachability analysis is a popular formal verification tool for providing such guarantees, since it can handle general nonlinear system dynamics, bounded adversarial system disturbances, and state and input constraints. However, its computational and memory complexity scales exponentially with the state dimension, making it intractable for large-scale systems. To overcome this challenge, neural approaches, such as DeepReach, have been used to synthesize reachable tubes and safety controllers for…",
+   "published": "2023-12-14",
+   "authors": [
+    "Albert Lin",
+    "Somil Bansal"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Robust Model Predictive Control via Scenario Optimization",
+   "url": "https://arxiv.org/abs/1206.0038",
+   "summary": "This paper discusses a novel probabilistic approach for the design of robust model predictive control (MPC) laws for discrete-time linear systems affected by parametric uncertainty and additive disturbances. The proposed technique is based on the iterated solution, at each step, of a finite-horizon optimal control problem (FHOCP) that takes into account a suitable number of randomly extracted scenarios of uncertainty and disturbances, followed by a specific command selection rule implemented in a receding horizon fashion. The scenario FHOCP is always convex, also when the uncertain parameters and disturbance belong to non-convex sets, and irrespective of how the model uncertainty influences…",
+   "published": "2012-05-31",
+   "authors": [
+    "Giuseppe C. Calafiore",
+    "Lorenzo Fagiano"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Scenario optimization",
+   "url": "https://en.wikipedia.org/wiki/Scenario_optimization"
+  },
+  {
+   "title": "Bridging conformal prediction and scenario optimization",
+   "url": "https://arxiv.org/abs/2503.23561"
+  },
+  {
+   "title": "Verification of Neural Reachable Tubes via Scenario Optimization and Conformal Prediction",
+   "url": "https://arxiv.org/abs/2312.08604"
+  },
+  {
+   "title": "Robust Model Predictive Control via Scenario Optimization",
+   "url": "https://arxiv.org/abs/1206.0038"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Scenario optimization\" (revision 1384660929), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Scenario_optimization",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "bures-metric",
+ "title": "Bures metric",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T21:38:22+00:00",
+ "tldr": "In mathematics, in the area of quantum information geometry, the Bures metric (named after Donald Bures) or Helstrom metric (named after Carl W. Helstrom) defines an infinitesimal distance between density matrix operators defining quantum states. It is a quantum generalization of the Fisher information metric, and is identical to the Fubini–Study metric when restricted to the pure states alone.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "### Definition\n\nThe Bures metric may be defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">[</mo><msub><mi>D</mi><mrow><mrow><mtext>B</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><mi>ρ</mi><mo>,</mo><mi>ρ</mi><mo stretchy=\"false\">+</mo><mi>d</mi><mi>ρ</mi><mo stretchy=\"false\">)</mo><msup><mo stretchy=\"false\">]</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><mrow><mtext>tr</mtext></mrow><mo stretchy=\"false\">(</mo><mi>d</mi><mi>ρ</mi><mi>G</mi><mo stretchy=\"false\">)</mo><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> is the Hermitian 1-form operator implicitly given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ρ</mi><mi>G</mi><mo stretchy=\"false\">+</mo><mi>G</mi><mi>ρ</mi><mo stretchy=\"false\">=</mo><mi>d</mi><mi>ρ</mi><mo>,</mo></mstyle></mrow></math>\n\nwhich is a special case of a continuous Lyapunov equation.\n\nSome of the applications of the Bures metric include that given a target error, it allows the calculation of the minimum number of measurements to distinguish two different states and the use of the volume element as a candidate for the Jeffreys prior probability density for mixed quantum states.\n\n### Bures distance\n\nThe Bures distance is the finite version of the infinitesimal square distance described above and is given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mrow><mtext>B</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>ρ</mi><mrow><mn>2</mn></mrow></msub><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mn>2</mn><mrow><mo>[</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mrow><msqrt><mrow><mi>F</mi><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>ρ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo></mrow></msqrt></mrow><mo>]</mo></mrow><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi></mstyle></mrow></math> is the fidelity, and it is defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>F</mi><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>ρ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo maxsize=\"1.624em\" minsize=\"1.624em\">[</mo><mrow><mtext>tr</mtext></mrow><mo maxsize=\"1.624em\" minsize=\"1.624em\">(</mo><mrow><msqrt><mrow><mrow><msqrt><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub></msqrt></mrow><msub><mi>ρ</mi><mrow><mn>2</mn></mrow></msub><mrow><msqrt><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub></msqrt></mrow></mrow></msqrt></mrow><mo maxsize=\"1.624em\" minsize=\"1.624em\">)</mo><msup><mo maxsize=\"1.624em\" minsize=\"1.624em\">]</mo><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nAnother associated function is the Bures arc also known as Bures angle, Bures length or quantum angle, defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>D</mi><mrow><mrow><mtext>A</mtext></mrow></mrow></msub><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>ρ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>arccos</mi><mo>⁡</mo><mrow><msqrt><mrow><mi>F</mi><mo stretchy=\"false\">(</mo><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>ρ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo></mrow></msqrt></mrow><mo>,</mo></mstyle></mrow></math>\n\nwhich is a measure of the statistical distance between quantum states.\n\n### Wootters distance\n\nWhen both density operators are diagonal (so that they are just classical probability distributions), then let <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ρ</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mrow><mi mathvariant=\"normal\">d</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">g</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msub><mi>p</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and similarly ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>ρ</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">=</mo><mrow><mrow><mi mathvariant=\"normal\">d</mi><mi mathvariant=\"normal\">i</mi><mi mathvariant=\"normal\">a</mi><mi mathvariant=\"normal\">g</mi></mrow></mrow><mo stretchy=\"false\">(</mo><msub><mi>q</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><mo>…</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">)</mo></mstyle></mrow></math>⁠, then the fidelity is <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><msqrt><mi>F</mi></msqrt></mrow><mo stretchy=\"false\">=</mo><munder><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></munder><mrow><msqrt><mrow><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><msub><mi>q</mi><mrow><mi>i</mi></mrow></msub></mrow></msqrt></mrow></mstyle></mrow></math> with the Bures length becoming the Wootters distance ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>arccos</mi><mo>⁡</mo><mrow><mo>(</mo><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></msub><mrow><msqrt><mrow><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><msub><mi>q</mi><mrow><mi>i</mi></mrow></msub></mrow></msqrt></mrow><mo>)</mo></mrow></mstyle></mstyle></mrow></math>⁠. The Wootters distance is the geodesic distance between the probability distributions <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>p</mi><mo>,</mo><mi>q</mi></mstyle></mrow></math> under the chi-squared metric ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>d</mi><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></msub><mrow><mfrac><mrow><mrow><mi>d</mi><msubsup><mi>p</mi><mrow><mi>i</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mrow></mrow><mrow><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub></mrow></mfrac></mrow></mstyle></mstyle></mrow></math>⁠.\n\nPerform a change of variables with ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>x</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">:=</mo><mrow><msqrt><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub></msqrt></mrow></mstyle></mrow></math>⁠, then the chi-squared metric becomes ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>d</mi><msup><mi>s</mi><mrow><mn>2</mn></mrow></msup><mo stretchy=\"false\">=</mo><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></msub><mi>d</mi><msubsup><mi>x</mi><mrow><mi>i</mi></mrow><mrow><mn>2</mn></mrow></msubsup></mstyle></mstyle></mrow></math>⁠. Since ⁠<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></msub><msubsup><mi>x</mi><mrow><mi>i</mi></mrow><mrow><mn>2</mn></mrow></msubsup><mo stretchy=\"false\">=</mo><msub><mo movablelimits=\"false\" stretchy=\"false\">∑</mo><mrow><mi>i</mi></mrow></msub><msub><mi>p</mi><mrow><mi>i</mi></mrow></msub><mo stretchy=\"false\">=</mo><mn>1</mn></mstyle></mstyle></mrow></math>⁠, the points <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi></mstyle></mrow></math> are restricted to move on the positive quadrant of a unit hypersphere. So, the geodesics are just the great circles on the hypersphere, and we also obtain the Wootters distance formula.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Mathematics",
+  "Density matrix",
+  "Lyapunov equation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bures metric?",
+   "back": "In mathematics, in the area of quantum information geometry, the Bures metric (named after Donald Bures) or Helstrom metric (named after Carl W. Helstrom) defines an infinitesimal distance between density matrix operators defining quantum states. It is a quantum generalization of the Fisher information metric, and is identical to the Fubini–Study metric when restricted to the pure states alone."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Yang-Mills Equation and Bures Metric",
+   "url": "https://arxiv.org/abs/quant-ph/9806018v1",
+   "summary": "It is shown that the connection form (gauge field) related to the generalization of the Berry phase to mixed states proposed by Uhlmann satisfies the source-free Yang-Mills equation *D*Dw=0, where the Hodge star is taken with respect to the Bures metric on the space of finite dimensional nondegenerate density matrices.",
+   "published": "1998-06-05",
+   "authors": [
+    "J. Dittmann"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Note on Explicit Formulae for the Bures Metric",
+   "url": "https://arxiv.org/abs/quant-ph/9808044v1",
+   "summary": "The aim of this paper is to derive explicit formulae for the Riemannian Bures metric on the manifold of (finite dimensional) nondegenerate density matrices. The computation of the Bures metric using the presented equations does not require any diagonalization procedure and uses matrix products, determinants and traces, only.",
+   "published": "1998-08-24",
+   "authors": [
+    "J. Dittmann"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Holographic dual of Bures metric and subregion complexity",
+   "url": "https://arxiv.org/abs/2412.08707",
+   "summary": "Within the AdS/CFT correspondence, computational complexity for reduced density matrices of holographic conformal field theories has been conjectured to be related to certain geometric observables in the dual gravity theory. We study this conjecture from both the gravity and field theory point of view. Specifically, we consider a measure of complexity associated to the Bures metric on the space of density matrices. We compute this complexity measure for mixed states associated to single intervals in descendant states of the vacuum in 2d CFTs. Moreover, we derive from first principles a geometric observable dual to the Bures metric which is localized in the entanglement wedge of the AdS…",
+   "published": "2024-12-11",
+   "authors": [
+    "Marius Gerbershagen",
+    "Juan Hernandez",
+    "Mikhail Khramtsov",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bures metric",
+   "url": "https://en.wikipedia.org/wiki/Bures_metric"
+  },
+  {
+   "title": "Yang-Mills Equation and Bures Metric",
+   "url": "https://arxiv.org/abs/quant-ph/9806018v1"
+  },
+  {
+   "title": "Note on Explicit Formulae for the Bures Metric",
+   "url": "https://arxiv.org/abs/quant-ph/9808044v1"
+  },
+  {
+   "title": "Holographic dual of Bures metric and subregion complexity",
+   "url": "https://arxiv.org/abs/2412.08707"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bures metric\" (revision 1343780054), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bures_metric",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

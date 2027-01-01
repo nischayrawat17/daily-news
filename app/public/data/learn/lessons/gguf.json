@@ -1,0 +1,95 @@
+{
+ "id": "gguf",
+ "title": "GGUF",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T21:38:15+00:00",
+ "tldr": "The GGUF (GGML Universal File) file format is a binary file format that stores both tensors and metadata in a single file and is designed for fast saving and loading of model data. Georgi Gerganov introduced it in August 2023 via the llama.cpp project to better maintain backward compatibility as support was added for other model architectures.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It superseded previous formats used by the project such as GGML and is typically produced by converting models developed with a different machine-learning library such as PyTorch. GGUF has become the standard format for distributing quantized large language models for local inference and is natively supported by tools such as llama.cpp, Ollama, LM Studio, GPT4All, Jan, and koboldcpp. As of 2026, tens of thousands of GGUF checkpoints are hosted on Hugging Face, which provides integration, including a metadata viewer, an inference endpoint service, and a JavaScript parser library.\n\n### Design\n\nGGUF focuses on quantization, the act of reducing precision in the model weights. This can lead to reduced memory usage and increased speed, albeit at the cost of reduced model accuracy.\n\nThe format is designed to be:\n\n- Self-contained: a single file holds the tensors, the tokenizer and all metadata needed to load and run the model, eliminating the need for accompanying configuration files.\n- Memory-mappable: tensor data are aligned (by default to a 32-byte boundary) so that weights can be accessed directly through pointers without loading the entire file into RAM, allowing models larger than available memory to be served through operating-system paging.\n- Extensible: the key–value metadata block lets new fields be added without breaking compatibility with older readers.\n\n### File structure\n\nA GGUF file consists of four sequential sections: a fixed-size header, a key–value metadata block, a tensor information block, and the tensor data itself.\n\nByte-level structure (little-endian). Prior to version 3, files were implicitly little-endian; version 3 permits big-endian storage but does not include a flag indicating endianness, so it must be inferred from context.\n\nMetadata block. The metadata block is a sequence of typed key–value pairs. Keys are namespaced strings (for example general.*, tokenizer.*, or an architecture-specific prefix such as llama.*), and values may be scalars, strings, or arrays — including multi-dimensional arrays.\n\nTensors info block. For each tensor, the info block stores its name, number of dimensions, shape, data type and byte offset within the subsequent tensor_data[] region.\n\n### Tooling\n\nModels stored in other frameworks are typically converted to GGUF using the convert_hf_to_gguf.py script bundled with llama.cpp, which reads Hugging Face checkpoints (commonly in safetensors form) and emits a GGUF file in a chosen base precision such as f16 or bf16. The resulting file can then be re-quantized to one of the GGUF integer formats with the llama-quantize utility, and very large models can be sharded across multiple files with llama-gguf-split.\n\nThe llama.cpp project also exposes a C/C++ API (declared in ggml/include/gguf.h) and a Python package, gguf-py, for reading and writing GGUF files programmatically.",
+ "history": "The model file formats used by the llama.cpp project evolved through four named stages: GGML, GGMF, GGJT, and GGUF. The original GGML format was a thin tensor container that hard-coded model hyperparameters and tokenizer information inside the loader; adding support for a new model architecture or quantization scheme typically required code changes that broke compatibility with existing files.\n\nAs llama.cpp grew during 2023 to support additional architectures beyond Llama — including Mistral, Falcon, and others — these limitations became increasingly difficult to manage. GGUF was introduced on 21 August 2023 as a backward-incompatible successor, with the specification formalized through pull request #302 in the ggerganov/ggml repository.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Machine learning",
+  "Tensor (machine learning)",
+  "Large language model"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is GGUF?",
+   "back": "The GGUF (GGML Universal File) file format is a binary file format that stores both tensors and metadata in a single file and is designed for fast saving and loading of model data. Georgi Gerganov introduced it in August 2023 via the llama.cpp project to better maintain backward compatibility as support was added for other model architectures."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Mind the Gap: A Practical Attack on GGUF Quantization",
+   "url": "https://arxiv.org/abs/2505.23786",
+   "summary": "With the increasing size of frontier LLMs, post-training quantization has become the standard for memory-efficient deployment. Recent work has shown that basic rounding-based quantization schemes pose security risks, as they can be exploited to inject malicious behaviors into quantized models that remain hidden in full precision. However, existing attacks cannot be applied to more complex quantization methods, such as the GGUF family used in the popular ollama and llama$.$cpp frameworks. In this work, we address this gap by introducing the first attack on GGUF. Our key insight is that the quantization error -- the difference between the full-precision weights and their (de-)quantized…",
+   "published": "2025-05-24",
+   "authors": [
+    "Kazuki Egashira",
+    "Robin Staab",
+    "Mark Vero",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "GGUF-Metadata Prediction of Single-Sequence llama.cpp Throughput Across Three Systems",
+   "url": "https://arxiv.org/abs/2609.14864",
+   "summary": "We predict single-sequence model throughput from GGUF metadata using roofline-shaped predictors with quantization-specific scale factors fitted on reference models. The scored cohort comprises 318 phase-depth measurements from 53 host-file configurations on two Apple M4 Max systems and an NVIDIA RTX 5080. On host-specific held-out sets of four, five, and two configurations, an active-parameter decode model obtains 13.1%, 14.4%, and 36.1% mean absolute percentage error (MAPE), versus 49.4%, 55.3%, and 51.9% when charging total parameters. Leave-one-host-out coefficients fitted on the other two systems yield 11.6%, 16.8%, and 36.0% test MAPE. A low-bit model ladder changes ordering across…",
+   "published": "2026-09-14",
+   "authors": [
+    "Xinyu Qiu",
+    "Chuhong Xu",
+    "Bo Su",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "MemVanta: Memory-Efficient CPU Inference for Quantized GGUF Language Models",
+   "url": "https://arxiv.org/abs/2611.27997",
+   "summary": "Deploying large language models on commodity CPUs is often constrained not only by computational throughput but also by the resident memory required to execute quantized models within fixed system budgets. We present MemVanta, an experimental C++20 inference runtime for quantized GGUF language models that treats memory residency as a first-class systems objective. MemVanta combines memory-mapped model access, bounded tensor caching, quantized execution paths, paged key-value state, and explicit memory-pressure validation. We evaluate MemVanta against a pinned llama.cpp baseline using the same OpenLLaMA 7B v2 Q4_0 GGUF under CPU-only execution. Across five measured runs following warm-up,…",
+   "published": "2026-08-25",
+   "authors": [
+    "Saurav Singla",
+    "Aarav Singla",
+    "Advik Gupta",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: GGUF",
+   "url": "https://en.wikipedia.org/wiki/GGUF"
+  },
+  {
+   "title": "Mind the Gap: A Practical Attack on GGUF Quantization",
+   "url": "https://arxiv.org/abs/2505.23786"
+  },
+  {
+   "title": "GGUF-Metadata Prediction of Single-Sequence llama.cpp Throughput Across Three Systems",
+   "url": "https://arxiv.org/abs/2609.14864"
+  },
+  {
+   "title": "MemVanta: Memory-Efficient CPU Inference for Quantized GGUF Language Models",
+   "url": "https://arxiv.org/abs/2611.27997"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"GGUF\" (revision 1392845064), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/GGUF",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

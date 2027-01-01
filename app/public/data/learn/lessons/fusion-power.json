@@ -1,0 +1,105 @@
+{
+ "id": "fusion-power",
+ "title": "Fusion power",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2027-01-01T21:39:02+00:00",
+ "tldr": "Fusion power is a potential method of electric power generation from heat released by nuclear fusion reactions. In fusion, two light atomic nuclei combine to form a heavier nucleus and release energy.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Devices that use this process are known as fusion reactors. Research on fusion reactors began in the 1940s. As of 2025, the National Ignition Facility (NIF) in the United States is the only laboratory to have demonstrated a fusion energy gain factor above one, but efficiencies orders of magnitude higher are required to reach engineering breakeven (a net electricity-producing plant) or economic breakeven (where the net electricity pays for the plant's whole-life cost). Thermonuclear fusion reactions require fuel in a plasma state and a confined environment with high temperature, pressure, and sufficient confinement time. The relationship between these parameters is expressed by the Lawson criterion. In stars, gravity provides the conditions for fusing hydrogen isotopes. Experimental reactors use deuterium and tritium, heavier isotopes of hydrogen, in a process known as DT fusion. This reaction forms a helium nucleus and an energetic neutron.\n\n### Terminology\n\nThe terms \"fusion experiment\" and \"fusion device\" refer to the collection of technologies used for scientific investigation of plasma, and technical advancement. Not all are capable of, or routinely used for, producing thermonuclear reactions i.e. fusion.\n\nThe term \"fusion reactor\" is used interchangeably to mean the above experiments, or to mean a hypothetical power-producing version, at the center of a commercial power plant, requiring additions such as a breeding blanket and heat engine.\n\n### Plasma behavior\n\nPlasma is an ionized gas that conducts electricity. In bulk, it is modeled using magnetohydrodynamics, which is a combination of the Navier–Stokes equations governing fluids and Maxwell's equations governing how magnetic and electric fields behave. Fusion exploits several plasma properties, including:\n\n- Self-organizing plasma conducts electric and magnetic fields. Its motions generate fields that can in turn contain it.\n- Diamagnetic plasma can generate its own internal magnetic field. This can reject an externally applied magnetic field, making it diamagnetic.\n- Magnetic mirrors can reflect plasma when it moves from a low to high density field.:24\n\n### Methods\n\nMagnetic confinement. - Tokamak: The most well-developed and well-funded approach. This method drives hot plasma around in a magnetically confined torus, with an internal electric current. When completed, ITER will become the world's largest tokamak. As of September 2018 an estimated 226 experimental tokamaks were either planned, decommissioned or operating (50) worldwide.\n\n- Spherical tokamak: Also known as spherical torus. A variation on the tokamak with a spherical shape.\n- Stellarator: Twisted rings of hot plasma. The stellarator attempts to create a natural twisted plasma path, using external magnets. Stellarators were developed by Lyman Spitzer in 1950 and evolved into four designs: Torsatron, Heliotron, Heliac and Helias. One example is Wendelstein 7-X, a German device. It is the world's largest stellarator.",
+ "history": "Mechanism. Fusion reactions occur when two or more atomic nuclei come close enough for long enough that the nuclear force pulling them together exceeds the electrostatic force pushing them apart, fusing them into heavier nuclei. For nuclei heavier than iron-56, the reaction is endothermic, requiring an input of energy. The heavy nuclei bigger than iron have many more protons resulting in a greater repulsive force. For nuclei lighter than iron-56, the reaction is exothermic, releasing energy when they fuse. Since hydrogen has a single proton in its nucleus, it requires the least effort to attain fusion, and yields the most net energy output. Also, since it has one electron, hydrogen is the easiest fuel to fully ionize.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Emerging technologies",
+  "Deep reinforcement learning",
+  "Probability distribution"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Fusion power?",
+   "back": "Fusion power is a potential method of electric power generation from heat released by nuclear fusion reactions. In fusion, two light atomic nuclei combine to form a heavier nucleus and release energy."
+  }
+ ],
+ "figure": {
+  "file": "EAST_Tokamak_plasma_image3.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1a/EAST_Tokamak_plasma_image3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_image3.jpg",
+  "description": "A fast CCD camera (visible wavelength) image of plasma in the EAST Tokamak. Fast camera images of EAST#56943, (c) t = 4.5 s, where (c) shows impurity behavior after t = 4.5 s.",
+  "author": "Xiang Gao, Yao Yang, Tao Zhang, Haiqing Liu, Guoqiang Li, Tingfeng Ming, Zixi Liu, Yumin Wang, Long Zeng, Xiang Han et al.",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Nonproliferation and fusion power plants",
+   "url": "https://arxiv.org/abs/2207.14348",
+   "summary": "This is an abridged abstract; please see the full paper. This paper evaluates whether the nuclear nonproliferation regime applies to fusion power plants and finds that, legally, the regime does not apply. The paper then examines whether the nonproliferation regime should apply to fusion based on a technical evaluation. The paper concludes that fusion should continue to fall outside the nonproliferation regime and that the global, dual-use export control regime, including potentially developing a \"controls by design\" usage-based control regime, is better suited for commercial fusion energy.",
+   "published": "2022-07-28",
+   "authors": [
+    "Michael Y. Hua",
+    "Sachin S. Desai",
+    "Amy C. Roma",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A costing framework for fusion power plants",
+   "url": "https://arxiv.org/abs/2601.21724",
+   "summary": "This paper summarizes and consolidates fusion power-plant costing work performed in support of ARPA-E from 2017 through 2024, and documents the evolution of the associated analysis framework from early capital-cost-focused studies to a standards-aligned, auditable costing capability. Early efforts applied ARIES-style cost-scaling relations to generate Nth-of-a-kind (NOAK) estimates and were calibrated through a pilot study with Bechtel and Decysive Systems to benchmark balance-of-plant (BOP) costs and validate plant-level reasonableness from an engineering, procurement, and construction (EPC) perspective. Subsequent work, informed by Lucid Catalyst studies of nuclear cost drivers, expanded…",
+   "published": "2026-01-29",
+   "authors": [
+    "Simon Woodruff"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Fusion-power amplification by compressive hydrodynamic fluctuations",
+   "url": "https://arxiv.org/abs/2606.30155",
+   "summary": "Compressive fluctuations in hot plasma, including acoustic waves and compressible turbulence, increase the rate of fusion reactions. This power amplification comprises hydrodynamic, ``two-temperature,'' and kinetic components, the first resulting from the clumping of hot ions in the peaks of the fluctuations, the second from the unequal heating of ions and electrons as fluctuations dissipate, and the third from the long mean free paths of fast ions near the Gamow peak, which allow these ions to stream across gradients in fluctuating hydrodynamic fields before colliding. In many cases, the increase in fusion power produced by waves exceeds that produced if the wave energy were instead used…",
+   "published": "2026-06-29",
+   "authors": [
+    "Henry Fetsch",
+    "Nathaniel J. Fisch"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Fusion power",
+   "url": "https://en.wikipedia.org/wiki/Fusion_power"
+  },
+  {
+   "title": "Wikimedia Commons: EAST_Tokamak_plasma_image3.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:EAST_Tokamak_plasma_image3.jpg"
+  },
+  {
+   "title": "Nonproliferation and fusion power plants",
+   "url": "https://arxiv.org/abs/2207.14348"
+  },
+  {
+   "title": "A costing framework for fusion power plants",
+   "url": "https://arxiv.org/abs/2601.21724"
+  },
+  {
+   "title": "Fusion-power amplification by compressive hydrodynamic fluctuations",
+   "url": "https://arxiv.org/abs/2606.30155"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Fusion power\" (revision 1394355832), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Fusion_power",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

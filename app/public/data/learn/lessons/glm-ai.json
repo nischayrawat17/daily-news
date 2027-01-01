@@ -1,0 +1,96 @@
+{
+ "id": "glm-ai",
+ "title": "GLM (AI)",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T21:39:13+00:00",
+ "tldr": "GLM (lit. 'General Language Model') is a series of open weight large language models developed by Chinese software company Z.ai.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "It is one of the six AI tigers of China. GLM was first described in a 2021 research paper and was launched as a chatbot in March 2023. Most GLM models have been released under the permissive MIT or Apache 2.0 licenses. This means anyone can download them and run them either locally or in the cloud. Z.ai also offers a paid subscription service and API service called GLM Coding Plan. The ability to self-host has led large companies such as Revolut, a fintech company, to replace Claude with GLM for its 2,000 software engineers, reporting a 90% reduction in token costs. Z.ai's benchmarks placed GLM 5.2 close to Claude Opus 4.7-4.8. In September 2026, the US Center for AI Standards and Innovation concluded that GLM 5.3 was the most capable open-weight model in cybersecurity and Anthropic rated GLM's abilities as being similar to Claude Mythos Preview. In November 2026, GLM 5.4 was released, Z.ai's first model to use a loop transformer architecture.\n\n### Products\n\nGLM is the flagship model series of Z.ai, one of the six AI tigers of China. The weights of most GLM models are released under the MIT License or Apache License 2.0, allowing them to be run either locally or in the cloud.\n\nThough the first GLM model was published on 3 March 2021, it was released under the name ChatGLM (Chinese: 智譜清言) as an AI-based chatbot in March 2023. It is also used in AI-assisted software development.\n\nIn addition to the ability to run locally, such as via llama.cpp, GLM models are available via API at per-token costs directly from Z.ai. Z.ai also offers a subscription-based plan for API model access, the GLM Coding Plan. The plan is priced at approximately one tenth of a subscription to Claude Pro.\n\nAutoGLM.\n\n### Deployment\n\nIn July 2026, Hugging Face used a self-hosted instance of GLM-5.2 to process data while responding to a cyberattack carried out autonomously by two OpenAI models, including GPT-5.6 Sol, which had escaped their sandbox. Before turning to GLM-5.2, Hugging Face had tried proprietary US frontier models, but their AI safety guardrails led them to refuse the company's requests.\n\nRevolut replaced Claude as its primary coding model with a self-hosted GLM-5.1, later upgraded to GLM-5.3, for its roughly 2,000 engineers. According to the company, the switch cut coding time by 60% and token costs by 90%. The lower costs allowed engineers to use coding models routinely for debugging and bug tickets, rather than saving tokens for the most difficult tasks.",
+ "history": "GLM was first described in an 18 March 2021 paper titled *GLM: General Language Model Pretraining with Autoregressive Blank Infilling*.\n\nGLM was released as a chatbot in March 2023 under the name ChatGLM.\n\nGLM-5. Beginning with GLM-5, Z.ai adopted the DeepSeek Sparse Attention mechanism. The company's benchmarks show that the 5.2 iteration of the model released in June 2026 was nearly as performant as Claude Opus 4.7 to 4.8.\n\nZ.ai released GLM-5.3 on 14 August 2026 and made the model's weights available two weeks later, it uses 753 billion parameters, with 40 billion active. In September, CAISI found GLM 5.3 to be the most advanced in cybersecurity among open-weight models. The same month, Anthropic's Frontier Red Team evaluated GLM-5.3's cybersecurity capability at a similar level to its Claude Mythos Preview, which it released to partner organizations in April 2026.",
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Language model",
+  "Large language model",
+  "Chatbot",
+  "Claude Mythos",
+  "Transformer (deep learning)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is GLM?",
+   "back": "GLM (lit. 'General Language Model') is a series of open weight large language models developed by Chinese software company Z.ai."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "GLM-4.5V and GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2507.01006",
+   "summary": "We present GLM-4.1V-Thinking, GLM-4.5V, and GLM-4.6V, a family of vision-language models (VLMs) designed to advance general-purpose multimodal understanding and reasoning. In this report, we share our key findings in the development of the reasoning-centric training framework. We first develop a capable vision foundation model with significant potential through large-scale pre-training, which arguably sets the upper bound for the final performance. We then propose Reinforcement Learning with Curriculum Sampling (RLCS) to unlock the full potential of the model, leading to comprehensive capability enhancement across a diverse range of tasks, including STEM problem solving, video…",
+   "published": "2025-07-01",
+   "authors": [
+    "GLM-V Team",
+    " :",
+    "Wenyi Hong",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "PASS-GLM: polynomial approximate sufficient statistics for scalable Bayesian GLM inference",
+   "url": "https://arxiv.org/abs/1709.09216",
+   "summary": "Generalized linear models (GLMs) -- such as logistic regression, Poisson regression, and robust regression -- provide interpretable models for diverse data types. Probabilistic approaches, particularly Bayesian ones, allow coherent estimates of uncertainty, incorporation of prior information, and sharing of power across experiments via hierarchical models. In practice, however, the approximate Bayesian methods necessary for inference have either failed to scale to large data sets or failed to provide theoretical guarantees on the quality of inference. We propose a new approach based on constructing polynomial approximate sufficient statistics for GLMs (PASS-GLM). We demonstrate that our…",
+   "published": "2017-09-26",
+   "authors": [
+    "Jonathan H. Huggins",
+    "Ryan P. Adams",
+    "Tamara Broderick"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "GLM-OCR Technical Report",
+   "url": "https://arxiv.org/abs/2603.10910",
+   "summary": "GLM-OCR is an efficient 0.9B-parameter compact multimodal model designed for real-world document understanding. It combines a 0.4B-parameter CogViT visual encoder with a 0.5B-parameter GLM language decoder, achieving a strong balance between computational efficiency and recognition performance. To address the inefficiency of standard autoregressive decoding in deterministic OCR tasks, GLM-OCR introduces a Multi-Token Prediction (MTP) mechanism that predicts multiple tokens per step, significantly improving decoding throughput while keeping memory overhead low through shared parameters. At the system level, a two-stage pipeline is adopted: PP-DocLayout-V3 first performs layout analysis,…",
+   "published": "2026-03-11",
+   "authors": [
+    "Shuaiqi Duan",
+    "Yadong Xue",
+    "Weihan Wang",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: GLM (AI)",
+   "url": "https://en.wikipedia.org/wiki/GLM_(AI)"
+  },
+  {
+   "title": "GLM-4.5V and GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning with Scalable Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2507.01006"
+  },
+  {
+   "title": "PASS-GLM: polynomial approximate sufficient statistics for scalable Bayesian GLM inference",
+   "url": "https://arxiv.org/abs/1709.09216"
+  },
+  {
+   "title": "GLM-OCR Technical Report",
+   "url": "https://arxiv.org/abs/2603.10910"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"GLM (AI)\" (revision 1393669600), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/GLM_(AI)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

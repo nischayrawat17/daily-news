@@ -1,0 +1,90 @@
+{
+ "id": "sensitivity-control-systems",
+ "title": "Sensitivity (control systems)",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T21:39:16+00:00",
+ "tldr": "In control engineering, the sensitivity (or more precisely, the sensitivity function) of a control system measures how variations in the plant parameters affect the closed-loop transfer function. Since the controller parameters are typically matched to the process characteristics and the process may change, it is important that the controller parameters are chosen in such a way that the closed loop system is not sensitive to variations in process dynamics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Moreover, the sensitivity function is also important to analyse how disturbances affects the system.\n\n### Sensitivity function\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> denote the plant and controller's transfer function in a basic closed loop control system written in the Laplace domain using unity negative feedback.\n\nSensitivity function as a measure of robustness to parameter variation. The closed-loop transfer function is given by\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nDifferentiating <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi></mstyle></mrow></math> with respect to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math> yields\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mi>d</mi><mi>T</mi></mrow></mrow><mrow><mrow><mi>d</mi><mi>G</mi></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mi>d</mi></mrow><mrow><mrow><mi>d</mi><mi>G</mi></mrow></mrow></mfrac></mrow><mrow><mo>[</mo><mrow><mfrac><mrow><mrow><mi>G</mi><mi>C</mi></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>G</mi><mi>C</mi></mrow></mrow></mfrac></mrow><mo>]</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mi>C</mi></mrow><mrow><mrow><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">+</mo><mi>C</mi><mi>G</mi><msup><mo stretchy=\"false\">)</mo><mrow><mn>2</mn></mrow></msup></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><mi>S</mi><mrow><mfrac><mrow><mi>T</mi></mrow><mrow><mi>G</mi></mrow></mfrac></mrow><mo>,</mo></mstyle></mrow></math>\n\nwhere <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi></mstyle></mrow></math> is defined as the function\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>S</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>s</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>\n\nand is known as the sensitivity function. Lower values of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">|</mo><mi>S</mi><mo stretchy=\"false\">|</mo></mstyle></mrow></math> implies that relative errors in the plant parameters has less effects in the relative error of the closed-loop transfer function.\n\nSensitivity function as a measure of disturbance attenuation. The sensitivity function also describes the transfer function from external disturbance to process output.\n\n### Sensitivity peak and sensitivity circle\n\nSensitivity peak. It is important that the largest value of the sensitivity function be limited for a control system. The nominal sensitivity peak <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mi>s</mi></mrow></msub></mstyle></mrow></math> is defined as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mi>s</mi></mrow></msub><mo stretchy=\"false\">=</mo><munder><mo>max</mo><mrow><mrow><mn>0</mn><mo stretchy=\"false\">≤</mo><mi>ω</mi><mo>&lt;</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow></munder><mrow><mo>|</mo><mi>S</mi><mo stretchy=\"false\">(</mo><mi>j</mi><mi>ω</mi><mo stretchy=\"false\">)</mo><mo>|</mo></mrow><mo stretchy=\"false\">=</mo><munder><mo>max</mo><mrow><mrow><mn>0</mn><mo stretchy=\"false\">≤</mo><mi>ω</mi><mo>&lt;</mo><mi mathvariant=\"normal\">∞</mi></mrow></mrow></munder><mrow><mo>|</mo><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>j</mi><mi>ω</mi><mo stretchy=\"false\">)</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>j</mi><mi>ω</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow><mo>|</mo></mrow></mstyle></mrow></math>\n\nand it is common to require that the maximum value of the sensitivity function, <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mi>s</mi></mrow></msub></mstyle></mrow></math>, be in a range of 1.3 to 2.\n\nSensitivity circle. The quantity <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mi>s</mi></mrow></msub></mstyle></mrow></math> is the inverse of the shortest distance from the Nyquist curve of the loop transfer function to the critical point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">−</mo><mn>1</mn></mstyle></mrow></math>. A sensitivity <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>M</mi><mrow><mi>s</mi></mrow></msub></mstyle></mrow></math> guarantees that the distance from the critical point to the Nyquist curve is always greater than <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>M</mi><mrow><mi>s</mi></mrow></msub></mrow></mfrac></mrow></mstyle></mrow></math> and the Nyquist curve of the loop transfer function is always outside a circle around the critical point <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mo stretchy=\"false\">−</mo><mn>1</mn><mo stretchy=\"false\">+</mo><mn>0</mn><mi>j</mi></mstyle></mrow></math> with the radius <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><msub><mi>M</mi><mrow><mi>s</mi></mrow></msub></mrow></mfrac></mrow></mstyle></mrow></math>, known as the sensitivity circle.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control system",
+  "PID controller",
+  "Negative feedback"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Sensitivity?",
+   "back": "In control engineering, the sensitivity (or more precisely, the sensitivity function) of a control system measures how variations in the plant parameters affect the closed-loop transfer function. Since the controller parameters are typically matched to the process characteristics and the process may change, it is important that the controller parameters are chosen in such a way that the closed loop system is not sensitive to variations in process dynamics."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Management of Context-Sensitive Features: A Review of Strategies",
+   "url": "https://arxiv.org/abs/cs/0212037v1",
+   "summary": "In this paper, we review five heuristic strategies for handling context-sensitive features in supervised machine learning from examples. We discuss two methods for recovering lost (implicit) contextual information. We mention some evidence that hybrid strategies can have a synergetic effect. We then show how the work of several machine learning researchers fits into this framework. While we do not claim that these strategies exhaust the possibilities, it appears that the framework includes all of the techniques that can be found in the published literature on contextsensitive learning.",
+   "published": "2002-12-12",
+   "authors": [
+    "Peter D. Turney"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Review-Period Sensitivity in Multiclass Queue Scheduling",
+   "url": "https://arxiv.org/abs/2608.29398",
+   "summary": "Optimal control of queueing networks is typically studied under continuous-time control. In many service settings, however, managers can adjust decisions only at discrete and potentially infrequent review epochs. We study a multiclass queue scheduling problem in which server assignments can be changed only at the beginning of discrete review periods, and examine how performance depends on the review-period length. We analyze a family of associated fluid control problems parameterized by the review-period length and characterize the first- and second-order sensitivity of the value function. For the two-class case, we derive explicit expressions for these derivatives and characterize their…",
+   "published": "2026-08-29",
+   "authors": [
+    "Mir Mikdad Talpur",
+    "Vahid Sarhangian"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "Sampling from Gaussian Processes: A Tutorial and Applications in Global Sensitivity Analysis and Optimization",
+   "url": "https://arxiv.org/abs/2507.14746",
+   "summary": "High-fidelity simulations and physical experiments are essential for engineering analysis and design, yet their high cost often makes two critical tasks--global sensitivity analysis (GSA) and optimization--prohibitively expensive. This limitation motivates the common use of Gaussian processes (GPs) as proxy regression models that provide uncertainty-aware predictions from a limited number of high-quality observations. GPs naturally enable efficient sampling strategies that support informed decision-making under uncertainty by extracting information from a subset of possible functions for the model of interest. However, direct sampling from GPs is inefficient due to their…",
+   "published": "2025-07-19",
+   "authors": [
+    "Bach Do",
+    "Nafeezat A. Ajenifuja",
+    "Taiwo A. Adebiyi",
+    "et al."
+   ],
+   "kind": "survey"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Sensitivity (control systems)",
+   "url": "https://en.wikipedia.org/wiki/Sensitivity_(control_systems)"
+  },
+  {
+   "title": "The Management of Context-Sensitive Features: A Review of Strategies",
+   "url": "https://arxiv.org/abs/cs/0212037v1"
+  },
+  {
+   "title": "Review-Period Sensitivity in Multiclass Queue Scheduling",
+   "url": "https://arxiv.org/abs/2608.29398"
+  },
+  {
+   "title": "Sampling from Gaussian Processes: A Tutorial and Applications in Global Sensitivity Analysis and Optimization",
+   "url": "https://arxiv.org/abs/2507.14746"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Sensitivity (control systems)\" (revision 1368736146), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Sensitivity_(control_systems)",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
