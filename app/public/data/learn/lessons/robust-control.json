@@ -1,0 +1,45 @@
+{
+ "id": "robust-control",
+ "title": "Robust control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T05:53:32+00:00",
+ "tldr": "A central theme of control theory is feedback regulation — the design of a feedback controller to achieve stability and a level of performance for a given dynamical system. Tolerance to modeling uncertainty is an essential part of any feedback control scheme, that is, the ability to maintain a satisfactory level of performance when the system dynamics deviate from the nominal value used in the design.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The ability of a feedback control system to maintain stability and performance under uncertainty is referred to as robustness. The term robust control refers to the study of feedback regulation that began taking shape in the late 1970s and onwards, where modeling uncertainty is explicitly acknowledged, modeled, and taken into account in control design. Modeling uncertainty is typically quantified, as is performance, and together are sought to be optimized by casting control design as a suitable optimization problem. The ability of feedback to cope with uncertainty has been the main reason behind the emergence of the field of control, from its inception in antiquity for Ctesibius' mechanisms, onto Watt's centrifugal governor, and Harold Black's negative-feedback amplifier.\n\n### Loop gain and the quality of regulation\n\nThe idea of high-gain feedback as a means to regulate amplifier transmission gain was already at the heart of Harold Black's 1927 invention that revolutionized long distance communications. Black, Bode, Nyquist and many of the early founders of the field of control, soon realized the potential tradeoffs between performance in feedback regulation and robustness of stability; high loop gain typically suppresses the effect of external disturbances while at the same time it may destabilize the feedback inter-connection of plant and controller. This realization set the stage for the development of the theory of the so-called classical control; it mainly entails frequency response methods to navigate between such tradeoffs.\n\n### Criteria for robustness\n\nInformally, a controller designed for a particular set of model parameters is said to be robust if it also works well for values of the parameters near the nominal. High-gain feedback is a simple example of a robust control method; with sufficiently high gain, the effect of any parameter variations will be negligible. From the closed-loop transfer function perspective, high open-loop gain leads to substantial disturbance rejection in the face of system parameter uncertainty. Other examples of robust control include sliding mode and terminal sliding mode control.\n\nThe major obstacle to achieving high loop gains is the need to maintain system closed-loop stability. Loop shaping which allows stable closed-loop operation can be a technical challenge.\n\n### The modern theory of robust control\n\nThe theory of robust control system began in the late 1970s and through the 1980s developed a number of techniques for dealing with system uncertainty. The principal aim of the theory has been to establish guarantees for feedback systems to maintain a satisfactory level of performance in the presence of quantitative levels of modeling error for the constituent components of the control feedback loop. Thence, the design of feedback control systems focuses on optimizing performance guarantees and tolerance to modeling errors.\n\nThe first control design to achieve maximal tolerance to uncertain values of a parameter in the model was obtained by Allen Tannenbaum.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Perceptual control theory",
+  "Negative feedback",
+  "Closed-loop controller",
+  "PID controller"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Robust control?",
+   "back": "A central theme of control theory is feedback regulation — the design of a feedback controller to achieve stability and a level of performance for a given dynamical system. Tolerance to modeling uncertainty is an essential part of any feedback control scheme, that is, the ability to maintain a satisfactory level of performance when the system dynamics deviate from the nominal value used in the design."
+  }
+ ],
+ "figure": null,
+ "further_reading": [],
+ "sources": [
+  {
+   "title": "Wikipedia: Robust control",
+   "url": "https://en.wikipedia.org/wiki/Robust_control"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Robust control\" (revision 1379022431), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Robust_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "formal-concept-analysis",
+ "title": "Formal concept analysis",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T05:59:42+00:00",
+ "tldr": "In information science, formal concept analysis (FCA) is a principled way of deriving a *concept hierarchy* or formal ontology from a collection of objects and their properties. Each concept in the hierarchy represents the objects sharing some set of properties; and each sub-concept in the hierarchy represents a subset of the objects (as well as a superset of the properties) in the concepts above it.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The term was introduced by Rudolf Wille in 1981, and builds on the mathematical theory of lattices and ordered sets that was developed by Garrett Birkhoff and others in the 1930s. Formal concept analysis finds practical application in fields including data mining, text mining, machine learning, knowledge management, semantic web, software development, chemistry and biology.\n\n### Overview and history\n\nThe original motivation of formal concept analysis was the search for real-world meaning of mathematical order theory. One such possibility of very general nature is that data tables can be transformed into algebraic structures called *complete lattices*, and that these can be utilized for data visualization and interpretation. A data table that represents a heterogeneous relation between objects and attributes, tabulating pairs of the form \"object *g* has attribute *m*\", is considered as a basic data type. It is referred to as a *formal context*.\n\n### Motivation and philosophical background\n\nIn his article \"Restructuring Lattice Theory\" (1982), initiating formal concept analysis as a mathematical discipline, Wille starts from a discontent with the current lattice theory and pure mathematics in general: The production of theoretical results—often achieved by \"elaborate mental gymnastics\"—were impressive, but the connections between neighboring domains, even parts of a theory were getting weaker.\n\n### Formal contexts and concepts\n\nA formal context is a triple *K* = (*G*, *M*, *I*), where *G* is a set of *objects*, *M* is a set of *attributes*, and *I* ⊆ *G* × *M* is a binary relation called *incidence* that expresses which objects *have* which attributes. For subsets *A* ⊆ *G* of objects and subsets *B* ⊆ *M* of attributes, one defines two *derivation operators* as follows:\n\n*A′* = {*m* ∈ *M* | ∀ *g* ∈ *A* . (*g,m*) ∈ *I*}, i.e., a set of all attributes shared by all objects from A, and dually\n\n*B′* = {*g* ∈ *G* | ∀ *m* ∈ *B* . (*g,m*) ∈ *I*}, i.e., a set of all objects sharing all attributes from B.\n\nApplying either derivation operator and then the other constitutes two closure operators:\n\n*A* ↦ *A′*′ = (*A′*)′ for *A* ⊆ G (extent closure), and\n\n*B* ↦ *B′*′ = (*B′*)′ for *B* ⊆ M (intent closure).",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The data in the example is taken from a semantic field study, where different kinds of bodies of water were systematically categorized by their attributes. For the purpose here it has been simplified.\n\nThe data table represents a *formal context*, the *line diagram* next to it shows its *concept lattice*. Formal definitions follow below.\n\nThe above line diagram consists of circles, connecting line segments, and labels. Circles represent *formal concepts*. The lines allow to read off the subconcept-superconcept hierarchy. Each object and attribute name is used as a label exactly once in the diagram, with objects below and attributes above concept circles. This is done in a way that an attribute can be reached from an object via an ascending path if and only if the object has the attribute.\n\nIn the diagram shown, e.g.",
+ "connections": [
+  "Machine learning",
+  "Description logic",
+  "Pattern theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Formal concept analysis?",
+   "back": "In information science, formal concept analysis (FCA) is a principled way of deriving a *concept hierarchy* or formal ontology from a collection of objects and their properties. Each concept in the hierarchy represents the objects sharing some set of properties; and each sub-concept in the hierarchy represents a subset of the objects (as well as a superset of the properties) in the concepts above it."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Introduction to Formal Concept Analysis and Its Applications in Information Retrieval and Related Fields",
+   "url": "https://arxiv.org/abs/1703.02819",
+   "summary": "This paper is a tutorial on Formal Concept Analysis (FCA) and its applications. FCA is an applied branch of Lattice Theory, a mathematical discipline which enables formalisation of concepts as basic units of human thinking and analysing data in the object-attribute form. Originated in early 80s, during the last three decades, it became a popular human-centred tool for knowledge representation and data analysis with numerous applications. Since the tutorial was specially prepared for RuSSIR 2014, the covered FCA topics include Information Retrieval with a focus on visualisation aspects, Machine Learning, Data Mining and Knowledge Discovery, Text Mining and several others.",
+   "published": "2017-03-08",
+   "authors": [
+    "Dmitry I. Ignatov"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A Survey on how Description Logic Ontologies Benefit from Formal Concept Analysis",
+   "url": "https://arxiv.org/abs/1107.2822",
+   "summary": "Although the notion of a concept as a collection of objects sharing certain properties, and the notion of a conceptual hierarchy are fundamental to both Formal Concept Analysis and Description Logics, the ways concepts are described and obtained differ significantly between these two research areas. Despite these differences, there have been several attempts to bridge the gap between these two formalisms, and attempts to apply methods from one field in the other. The present work aims to give an overview on the research done in combining Description Logics and Formal Concept Analysis.",
+   "published": "2011-07-14",
+   "authors": [
+    "Baris Sertkaya"
+   ],
+   "kind": "survey"
+  },
+  {
+   "title": "A note on the connectedness property of union-free generic sets of partial orders",
+   "url": "https://arxiv.org/abs/2304.10549",
+   "summary": "This short note describes and proves a connectedness property which was introduced in Blocher et al. [2023] in the context of data depth functions for partial orders. The connectedness property gives a structural insight into union-free generic sets. These sets, presented in Blocher et al. [2023], are defined by using a closure operator on the set of all partial orders which naturally appears within the theory of formal concept analysis. In the language of formal concept analysis, the property of connectedness can be vividly proven. However, since within Blocher et al. [2023] we did not discuss formal concept analysis, we outsourced the proof to this note.",
+   "published": "2023-04-19",
+   "authors": [
+    "Georg Schollmeyer",
+    "Hannah Blocher"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Formal concept analysis",
+   "url": "https://en.wikipedia.org/wiki/Formal_concept_analysis"
+  },
+  {
+   "title": "Introduction to Formal Concept Analysis and Its Applications in Information Retrieval and Related Fields",
+   "url": "https://arxiv.org/abs/1703.02819"
+  },
+  {
+   "title": "A Survey on how Description Logic Ontologies Benefit from Formal Concept Analysis",
+   "url": "https://arxiv.org/abs/1107.2822"
+  },
+  {
+   "title": "A note on the connectedness property of union-free generic sets of partial orders",
+   "url": "https://arxiv.org/abs/2304.10549"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Formal concept analysis\" (revision 1373169148), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Formal_concept_analysis",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

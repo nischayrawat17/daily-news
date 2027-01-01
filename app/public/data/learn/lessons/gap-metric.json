@@ -1,0 +1,90 @@
+{
+ "id": "gap-metric",
+ "title": "Gap metric",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T06:01:42+00:00",
+ "tldr": "The gap metric is a mathematical concept used to quantify the distance between linear operators on a Hilbert space. It was introduced independently by Mark Krein and Mark Krasnoselsky (1947), and Béla Szőkefalvi-Nagy (1946), in their work on invertibility of differential operators.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The gap metric has since found applications in perturbation theory, robust control, and feedback system analysis.\n\n### Definition\n\nLet *H*1 and *H*2 be Hilbert spaces, and let *P*: *D*p ⊆ *H*1 → *H*2 be a (possibly unbounded) linear operator with domain *D*p. The graph of *P* is defined as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>G</mi><mrow><mi>P</mi></mrow></msub><mo stretchy=\"false\">:=</mo><mo stretchy=\"false\">{</mo><mo stretchy=\"false\">(</mo><mi>u</mi><mo>,</mo><mi>y</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">∣</mo><mi>u</mi><mo stretchy=\"false\">∈</mo><msub><mi>D</mi><mrow><mi>P</mi></mrow></msub><mo>,</mo><mi>y</mi><mo stretchy=\"false\">=</mo><mi>P</mi><mi>u</mi><mo stretchy=\"false\">}</mo><mo stretchy=\"false\">⊆</mo><msub><mi>H</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">⊕</mo><msub><mi>H</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math>\n\nLet <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi mathvariant=\"normal\">Π</mi><mrow><msub><mi>G</mi><mrow><mi>P</mi></mrow></msub></mrow></msub></mstyle></mrow></math> denote the orthogonal projection from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>H</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">⊕</mo><msub><mi>H</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> onto the graph of *P*. Then, for two operators *P*1 and *P*2, the gap metric is defined as:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>d</mi><mo stretchy=\"false\">(</mo><msub><mi>P</mi><mrow><mn>1</mn></mrow></msub><mo>,</mo><msub><mi>P</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">:=</mo><mo stretchy=\"false\">‖</mo><msub><mi mathvariant=\"normal\">Π</mi><mrow><msub><mi>G</mi><mrow><msub><mi>P</mi><mrow><mn>1</mn></mrow></msub></mrow></msub></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi mathvariant=\"normal\">Π</mi><mrow><msub><mi>G</mi><mrow><msub><mi>P</mi><mrow><mn>2</mn></mrow></msub></mrow></msub></mrow></msub><mo stretchy=\"false\">‖</mo></mstyle></mrow></math>\n\nThis metric takes values in [0, 1] and quantifies the angular separation between the graphs of the two operators.\n\nWhen the operators are scalar multiplications on <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mi>ℝ</mi></mrow></mstyle></mrow></math>, their graphs correspond to lines in <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mrow><mi>ℝ</mi></mrow><mrow><mn>2</mn></mrow></msup></mstyle></mrow></math>, and the gap equals the sine of the angle between them. The concept applies to subspaces in finite- and infinite-dimensional Hilbert spaces and serves as a measure of proximity between dynamical systems or operators.\n\n### Feedback control applications\n\nThe gap metric gained prominence in control theory through the work of George Zames and Ahmed El-Sakkary (1979), and the subsequent work by Tryphon T. Georgiou (1988), who showed that the gap metric between linear dynamical systems can be computed via <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>H</mi><mrow><mi mathvariant=\"normal\">∞</mi></mrow></msup></mstyle></mrow></math>-optimization. The metric is used to quantify how much a plant (a system that is part of a control feedback loop) can deviate from a nominal model while input-output stability of the feedback loop is maintained.\n\n### Robust stability and the graph topology\n\nThe gap metric induces the graph topology, the weakest topology for which closed-loop stability is a robust property, studied by Mathukumalli Vidyasagar et al. (1982). That is, if a feedback system is stable, then any sufficiently small perturbation (in gap metric) of the plant still results in a stable feedback system.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "The gap metric is central in the perturbation theory of linear operators. Foundational work on this topic is presented in the classical treatise by Tosio Kato on the *Perturbation Theory for Linear Operators* (1966). Extensions to broader contexts include generalizations to normed vector spaces and manifolds.",
+ "connections": [
+  "Robust control",
+  "Negative feedback",
+  "Control theory"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Gap metric?",
+   "back": "The gap metric is a mathematical concept used to quantify the distance between linear operators on a Hilbert space. It was introduced independently by Mark Krein and Mark Krasnoselsky (1947), and Béla Szőkefalvi-Nagy (1946), in their work on invertibility of differential operators."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Probabilistic Robustness in the Gap Metric",
+   "url": "https://arxiv.org/abs/2507.10010",
+   "summary": "Uncertainties influencing the dynamical systems pose a significant challenge in estimating the achievable performance of a controller aiming to control such uncertain systems. When the uncertainties are of stochastic nature, obtaining hard guarantees for the robustness of a controller aiming to hedge against the uncertainty is not possible. This issue set the platform for the development of probabilistic robust control approaches. In this work, we utilise the gap metric between the known nominal model and the unknown perturbed model of the uncertain system as a tool to gauge the robustness of a controller and formulate the gap as a random variable in the setting with stochastic…",
+   "published": "2025-07-14",
+   "authors": [
+    "Venkatraman Renganathan"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Balanced truncation model reduction for symmetric second order systems -- A passivity-based approach",
+   "url": "https://arxiv.org/abs/2006.09170",
+   "summary": "We introduce a model reduction approach for linear time-invariant second order systems based on positive real balanced truncation. Our method guarantees asymptotic stability and passivity of the reduced order model as well as the positive definiteness of the mass and stiffness matrices. Moreover, we receive an a priori gap metric error bound. Finally, we show that our method based on positive real balanced truncation preserves the structure of overdamped second order systems.",
+   "published": "2020-06-16",
+   "authors": [
+    "Ines Dorschky",
+    "Timo Reis",
+    "Matthias Voigt"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Experience Selection Using Dynamics Similarity for Efficient Multi-Source Transfer Learning Between Robots",
+   "url": "https://arxiv.org/abs/2003.13150",
+   "summary": "In the robotics literature, different knowledge transfer approaches have been proposed to leverage the experience from a source task or robot -- real or virtual -- to accelerate the learning process on a new task or robot. A commonly made but infrequently examined assumption is that incorporating experience from a source task or robot will be beneficial. In practice, inappropriate knowledge transfer can result in negative transfer or unsafe behaviour. In this work, inspired by a system gap metric from robust control theory, the $ν$-gap, we present a data-efficient algorithm for estimating the similarity between pairs of robot systems. In a multi-source inter-robot transfer learning setup,…",
+   "published": "2020-03-29",
+   "authors": [
+    "Michael J. Sorocky",
+    "Siqi Zhou",
+    "Angela P. Schoellig"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Gap metric",
+   "url": "https://en.wikipedia.org/wiki/Gap_metric"
+  },
+  {
+   "title": "Probabilistic Robustness in the Gap Metric",
+   "url": "https://arxiv.org/abs/2507.10010"
+  },
+  {
+   "title": "Balanced truncation model reduction for symmetric second order systems -- A passivity-based approach",
+   "url": "https://arxiv.org/abs/2006.09170"
+  },
+  {
+   "title": "Experience Selection Using Dynamics Similarity for Efficient Multi-Source Transfer Learning Between Robots",
+   "url": "https://arxiv.org/abs/2003.13150"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Gap metric\" (revision 1337884076), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Gap_metric",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

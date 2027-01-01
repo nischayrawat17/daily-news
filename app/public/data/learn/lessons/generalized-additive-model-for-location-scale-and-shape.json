@@ -1,0 +1,92 @@
+{
+ "id": "generalized-additive-model-for-location-scale-and-shape",
+ "title": "Generalized additive model for location, scale and shape",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T06:02:53+00:00",
+ "tldr": "The generalized additive model for location, scale and shape (GAMLSS) is a distributional regression model in which a parametric statistical distribution is assumed for the response (target) variable but the parameters of this distribution can vary according to explanatory variables. Therefore the shape of this distribution for the target variable can change with explanatory variables.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "GAMLSS is an input output model, i.e. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo stretchy=\"false\">→</mo><mi>Y</mi></mstyle></mrow></math> but differs from the classical model in that the input X affects the distribution of the target variable as a whole not just the mean, i.e. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>X</mi><mo stretchy=\"false\">→</mo><mi>D</mi><mo stretchy=\"false\">(</mo><mi>Y</mi><mo stretchy=\"false\">|</mo><mi>X</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. GAMLSS allows flexible regression by using smoothing or machine learning techniques to model the parameters of the target variable (response). GAMLSS assumes the response variable could follows any theoretical parametric distribution, which might be heavy or light-tailed, and positively or negatively skewed. In addition, all the parameters of the distribution which often are location (e.g., mean), scale (e.g., variance) and shape (skewness and kurtosis) – can be modelled as linear, nonlinear or using algorithm modelling functions of the explanatory variables.\n\n### Overview of the model\n\nThe generalized additive model for location, scale and shape (GAMLSS) is a statistical model introduced by Rigby and Stasinopoulos (2005) to overcome some of the limitations associated with the popular generalized linear models (GLMs) of Nelder and Wedderburn (1972) and generalized additive models (GAMs) of Hastie and Tibshirani. Most of the limitations arise from the limited choice of distributions for the response. Both GLM and GAM assumed that the response comes from the exponential family a family rich enough to allow continuous and discrete responses (and very good for modelling the mean of the distribution as a function of the explanatory variables) but not very flexible enough to model other characteristics of the distribution, i.e, tails.\n\n### What distributions can be used\n\nThe form of the distribution assumed for the response variable y, is very general. For example, an implementation of GAMLSS in R has around 100 different distributions available. Such implementations also allow use of truncated distributions and censored (or interval) response variables.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": "For centile estimation, the WHO Multicentre Growth Reference Study Group have recommended GAMLSS and the Box–Cox power exponential (BCPE) distributions for the construction of the WHO Child Growth Standards. Recent studies have used GAMLSS to predict the probability of cyanobacterial toxins exceeding critical health thresholds in lakes, as well as in applications related to remote sensing, biogeochemical modeling and medicine.",
+ "connections": [
+  "Probability distribution",
+  "Machine learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Generalized additive model for location, scale and shape?",
+   "back": "The generalized additive model for location, scale and shape (GAMLSS) is a distributional regression model in which a parametric statistical distribution is assumed for the response (target) variable but the parameters of this distribution can vary according to explanatory variables. Therefore the shape of this distribution for the target variable can change with explanatory variables."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Assessing dengue fever risk in Costa Rica by using climate variables and machine learning techniques",
+   "url": "https://arxiv.org/abs/2204.01483",
+   "summary": "Dengue fever is a vector-borne disease mostly endemic to tropical and subtropical countries that affect millions every year and is considered a significant burden for public health. Its geographic distribution makes it highly sensitive to climate conditions. Here, we explore the effect of climate variables using the Generalized Additive Model for location, scale, and shape (GAMLSS) and Random Forest (RF) machine learning algorithms. Using the reported number of dengue cases, we obtained reliable predictions. The uncertainty of the predictions was also measured. These predictions will serve as input to health officials to further improve and optimize the allocation of resources prior to…",
+   "published": "2022-03-23",
+   "authors": [
+    "Luis A. Barboza",
+    "Shu-Wei Chou",
+    "Paola Vásquez",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "A review of predictive uncertainty estimation with machine learning",
+   "url": "https://arxiv.org/abs/2209.08307",
+   "summary": "Predictions and forecasts of machine learning models should take the form of probability distributions, aiming to increase the quantity of information communicated to end users. Although applications of probabilistic prediction and forecasting with machine learning models in academia and industry are becoming more frequent, related concepts and methods have not been formalized and structured under a holistic view of the entire field. Here, we review the topic of predictive uncertainty estimation with machine learning algorithms, as well as the related metrics (consistent scoring functions and proper scoring rules) for assessing probabilistic predictions. The review covers a time period…",
+   "published": "2022-09-17",
+   "authors": [
+    "Hristos Tyralis",
+    "Georgia Papacharalampous"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Stability selection for component-wise gradient boosting in multiple dimensions",
+   "url": "https://arxiv.org/abs/1611.10171",
+   "summary": "We present a new algorithm for boosting generalized additive models for location, scale and shape (GAMLSS) that allows to incorporate stability selection, an increasingly popular way to obtain stable sets of covariates while controlling the per-family error rate (PFER). The model is fitted repeatedly to subsampled data and variables with high selection frequencies are extracted. To apply stability selection to boosted GAMLSS, we develop a new \"noncyclical\" fitting algorithm that incorporates an additional selection step of the best-fitting distribution parameter in each iteration. This new algorithms has the additional advantage that optimizing the tuning parameters of boosting is reduced…",
+   "published": "2016-11-30",
+   "authors": [
+    "Janek Thomas",
+    "Andreas Mayr",
+    "Bernd Bischl",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Generalized additive model for location, scale and shape",
+   "url": "https://en.wikipedia.org/wiki/Generalized_additive_model_for_location,_scale_and_shape"
+  },
+  {
+   "title": "Assessing dengue fever risk in Costa Rica by using climate variables and machine learning techniques",
+   "url": "https://arxiv.org/abs/2204.01483"
+  },
+  {
+   "title": "A review of predictive uncertainty estimation with machine learning",
+   "url": "https://arxiv.org/abs/2209.08307"
+  },
+  {
+   "title": "Stability selection for component-wise gradient boosting in multiple dimensions",
+   "url": "https://arxiv.org/abs/1611.10171"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Generalized additive model for location, scale and shape\" (revision 1381179110), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Generalized_additive_model_for_location,_scale_and_shape",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "id": "rise-time",
+ "title": "Rise time",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T05:43:47+00:00",
+ "tldr": "In electronics, when describing a voltage or current step function, rise time is the time taken by a signal to change from a specified low value to a specified high value. These values may be expressed as ratios or, equivalently, as percentages with respect to a given reference value.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "In analog electronics and digital electronics, these percentages are commonly the 10% and 90% (or equivalently 0.1 and 0.9) of the output step height: however, other values are commonly used. For applications in control theory, according to Levine (1996, p. 158), rise time is defined as \"*the time required for the response to rise from x% to y% of its final value*\", with 0% to 100% rise time common for underdamped second order systems, 5% to 95% for critically damped and 10% to 90% for overdamped ones. Similarly, fall time (pulse decay time) <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>t</mi><mrow><mi>f</mi></mrow></msub></mstyle></mrow></math> is the time taken for the amplitude of a pulse to decrease (fall) from a specified value (usually 90% of the peak value exclusive of overshoot or undershoot) to another specified value (usually 10% of the maximum value exclusive of overshoot or undershoot).\n\n### Overview\n\nRise time is an analog parameter of fundamental importance in high speed electronics, since it is a measure of the ability of a circuit to respond to fast input signals. There have been many efforts to reduce the rise times of circuits, generators, and data measuring and transmission equipment. These reductions tend to stem from research on faster electron devices and from techniques of reduction in stray circuit parameters (mainly capacitances and inductances).\n\n### Rise time of model systems\n\nNotation. All notations and assumptions required for the analysis are listed here.\n\n- Following Levine (1996, p. 158, 2011, 9-3 (313)), we define *x%* as the percentage low value and *y%* the percentage high value respect to a reference value of the signal whose rise time is to be estimated.\n- *t*1 is the time at which the output of the system under analysis is at the *x%* of the steady-state value, while *t*2 the one at which it is at the *y%*, both measured in seconds.\n- *tr* is the rise time of the analysed system, measured in seconds. By definition, <math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>t</mi><mrow><mi>r</mi></mrow></msub><mo stretchy=\"false\">=</mo><msub><mi>t</mi><mrow><mn>2</mn></mrow></msub><mo stretchy=\"false\">−</mo><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n- *fL* is the lower cutoff frequency (-3 dB point) of the analysed system, measured in hertz.\n- *fH* is higher cutoff frequency (-3 dB point) of the analysed system, measured in hertz.\n- *h*(*t*) is the impulse response of the analysed system in the time domain.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Signal",
+  "Frequency response",
+  "Impulse response",
+  "Step response",
+  "Pulse (signal processing)"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Rise time?",
+   "back": "In electronics, when describing a voltage or current step function, rise time is the time taken by a signal to change from a specified low value to a specified high value. These values may be expressed as ratios or, equivalently, as percentages with respect to a given reference value."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Electrical Breakdown in Nonuniform Air Gaps Under Repetitive Fast-Rise Pulses: A Review of Reduced-Pressure Evidence for Electric Aircraft",
+   "url": "https://arxiv.org/abs/2612.17663",
+   "summary": "Air clearances in wide-body all-electric aircraft can combine strongly nonuniform electric fields, absolute pressures from approximately 100 kPa down to 18.8 kPa, and repetitive, high-slew-rate bipolar square waves at tens to hundreds of kilohertz. This review compares DC, sinusoidal, impulse, and repetitive-pulse studies and distinguishes complete breakdown from corona inception and streamer propagation. The atmospheric square-wave data show that the measured frequency dependence of breakdown voltage varies with rise time. Reduced-pressure AC, DC, and single-impulse tests provide reference data for specific electrode geometries and waveforms. The reviewed literature provides neither…",
+   "published": "2026-12-10",
+   "authors": [
+    "Babak Porkar",
+    "Mona Ghassemi"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Optical Network Design for 4G LTE",
+   "url": "https://arxiv.org/abs/2203.12309",
+   "summary": "The number of mobile users is increasing rapidly, 3GPP initiated a new technology 4G Long Term Evolution (LTE). LTE is an enabling technology as a solution to the problem of network capacity and quality in areas that have a high demand like Sleman. The quality of LTE networks are supported by backbone and distribution network. This paper describes the designing of fiber optic network as the LTE backbone network in Sleman. The backbone network requires G-652 optical cable along 85 km with a ring topology and WDM-STM64 technology. The distribution network uses GPON technology and the type of G984 optical cable along 61.35 km. The minimum of power received at the end-point in the optisystem…",
+   "published": "2022-03-23",
+   "authors": [
+    " Firdaus",
+    "Rifa Atul Izza Asyari",
+    "Eka Indarto"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Performance Analysis of PID, PD and Fuzzy Controllers for Position Control of 3-Dof Robot Manipulator",
+   "url": "https://arxiv.org/abs/1910.12076",
+   "summary": "Robot manipulators are extensively used in industrial applications because of their immense importance such as in constructions automation. Therefore, designing controllers to suit the intensive purpose of the application is one of the major challenges for control researchers. This paper presents comparative analysis of three controllers on a 3-DOF robot manipulator. The proportional integral derivative (PID), proportional derivative (PD) and fuzzy logic (FL) controllers were designed and applied to each of the link of the robot by simulation. The performance of each control method was assessed using the transient and steady state response characteristics. Comparisons of the results…",
+   "published": "2019-10-26",
+   "authors": [
+    "Usman Kabir",
+    "Mukhtar Fatihu Hamza",
+    "Ado Haruna",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Rise time",
+   "url": "https://en.wikipedia.org/wiki/Rise_time"
+  },
+  {
+   "title": "Electrical Breakdown in Nonuniform Air Gaps Under Repetitive Fast-Rise Pulses: A Review of Reduced-Pressure Evidence for Electric Aircraft",
+   "url": "https://arxiv.org/abs/2612.17663"
+  },
+  {
+   "title": "Optical Network Design for 4G LTE",
+   "url": "https://arxiv.org/abs/2203.12309"
+  },
+  {
+   "title": "Performance Analysis of PID, PD and Fuzzy Controllers for Position Control of 3-Dof Robot Manipulator",
+   "url": "https://arxiv.org/abs/1910.12076"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Rise time\" (revision 1384794100), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Rise_time",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

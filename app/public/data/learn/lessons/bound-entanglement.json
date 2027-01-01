@@ -1,0 +1,88 @@
+{
+ "id": "bound-entanglement",
+ "title": "Bound entanglement",
+ "field": "quantum",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-01T05:47:11+00:00",
+ "tldr": "Bound entanglement is a weak form of quantum entanglement, from which no singlets can be distilled with local operations and classical communication (LOCC). Bound entanglement was discovered by M. Horodecki, P. Horodecki, and R. Horodecki.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Bipartite entangled states that have a non-negative partial transpose are all bound-entangled. Moreover, a particular quantum state for 2x4 systems has been presented. Such states are not detected by the Peres–Horodecki criterion as entangled, thus other entanglement criteria are needed for their detection. There are a number of examples for such states. There are also multipartite entangled states that have a negative partial transpose with respect to some bipartitions, while they have a positive partial transpose to the other partitions, nevertheless, they are undistillable. The possible existence of bipartite bound entangled states with a negative partial transpose is still under intensive study.\n\n### Properties of bound entangled states with a positive partial transpose\n\nBipartite bound entangled states do not exist in 2×2 or 2×3 systems, only in larger ones.\n\nRank-2 bound entangled states do not exist.\n\nBipartite bound entangled states with a positive partial transpose are useless for teleportation, as they cannot lead to a larger fidelity than the classical limit.\n\nBound entangled states with a positive partial transpose in 3×3 systems have a Schmidt number 2. The Schmidt number of bound entangled states has also been studied in larger systems.\n\nIt has been shown that bipartite bound entangled states with a positive partial transpose exist in symmetric systems. It has also been shown that in symmetric systems multipartite bound entangled states exists for which all partial transposes are non-negative.\n\n### Properties of the set of states with a positive partial transpose\n\nIf we mix two quantum states with a positive partial transpose, then we obtain another state with a positive partial transpose. Thus, such states form a convex set, similarly to separable states. Extremal states states cannot be decomposed as the convex combination of other elements of the set. The properties of such states have been intensively studied, and some of them have been identified explicitly.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Quantum entanglement",
+  "LOCC",
+  "Entanglement distillation"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Bound entanglement?",
+   "back": "Bound entanglement is a weak form of quantum entanglement, from which no singlets can be distilled with local operations and classical communication (LOCC). Bound entanglement was discovered by M. Horodecki, P. Horodecki, and R. Horodecki."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Bipartite Bound Entanglement",
+   "url": "https://arxiv.org/abs/2406.13491",
+   "summary": "Bound entanglement is a special form of quantum entanglement that cannot be used for distillation, i.e., the local transformation of copies of arbitrarily entangled states into a smaller number of approximately maximally entangled states. Implying an inherent irreversibility of quantum resources, this phenomenon highlights the gaps in our current theory of entanglement. This review provides a comprehensive exploration of the key findings on bipartite bound entanglement. We focus on systems of finite dimensions, an area of high relevance for many quantum information processing tasks. We elucidate the properties of bound entanglement and its interconnections with various facets of quantum…",
+   "published": "2024-06-19",
+   "authors": [
+    "Beatrix C. Hiesmayr",
+    "Christopher Popp",
+    "Tobias C. Sutter"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Arboreal Bound Entanglement",
+   "url": "https://arxiv.org/abs/1008.2316",
+   "summary": "In this paper, we discuss the entanglement properties of graph-diagonal states, with particular emphasis on calculating the threshold for the transition between the presence and absence of entanglement (i.e. the separability point). Special consideration is made of the thermal states of trees, including the linear cluster state. We characterise the type of entanglement present, and describe the optimal entanglement witnesses and their implementation on a quantum computer, up to an additive approximation. In the case of general graphs, we invoke a relation with the partition function of the classical Ising model, thereby intimating a connection to computational complexity theoretic tasks.…",
+   "published": "2010-08-13",
+   "authors": [
+    "Alastair Kay"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "NPPT Bound Entanglement Exists",
+   "url": "https://arxiv.org/abs/quant-ph/0608250v1",
+   "summary": "Every dXd bipartite system is shown to have a large family of undistillable states with nonpositive partial transpose (NPPT). This family subsumes the family of conjectured NPPT bound entangled Werner states. In particular, all one-copy undistillable NPPT Werner states are shown to be bound entangled.",
+   "published": "2006-08-31",
+   "authors": [
+    "Rajiah Simon"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Bound entanglement",
+   "url": "https://en.wikipedia.org/wiki/Bound_entanglement"
+  },
+  {
+   "title": "Bipartite Bound Entanglement",
+   "url": "https://arxiv.org/abs/2406.13491"
+  },
+  {
+   "title": "Arboreal Bound Entanglement",
+   "url": "https://arxiv.org/abs/1008.2316"
+  },
+  {
+   "title": "NPPT Bound Entanglement Exists",
+   "url": "https://arxiv.org/abs/quant-ph/0608250v1"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Bound entanglement\" (revision 1387264997), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Bound_entanglement",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
