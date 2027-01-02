@@ -1,0 +1,100 @@
+{
+ "id": "smith-predictor",
+ "title": "Smith predictor",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-02T05:13:00+00:00",
+ "tldr": "The Smith predictor (invented by O. J. M. Smith in 1957) is a type of predictive controller designed to control systems with a significant feedback time delay. The idea can be illustrated as follows.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Suppose the plant consists of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> followed by a pure time delay <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msup></mstyle></mrow></math>. <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>z</mi></mstyle></mrow></math> refers to the Z-transform of the transfer function relating the inputs and outputs of the plant <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi></mstyle></mrow></math>. As a first step, suppose we only consider <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> (the plant without a delay) and design a controller <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> with a closed-loop transfer function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mrow><mi>C</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><mi>G</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math> that we consider satisfactory. Next, our objective is to design a controller <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>C</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> for the plant <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msup></mstyle></mrow></math> so that the closed loop transfer function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>H</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> equals <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msup></mstyle></mrow></math>. Solving <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mfrac><mrow><mrow><mover><mi>C</mi><mo stretchy=\"false\">¯</mo></mover><mi>G</mi><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msup></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mover><mi>C</mi><mo stretchy=\"false\">¯</mo></mover><mi>G</mi><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msup></mrow></mrow></mfrac></mrow><mo stretchy=\"false\">=</mo><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msup><mrow><mfrac><mrow><mrow><mi>C</mi><mi>G</mi></mrow></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>C</mi><mi>G</mi></mrow></mrow></mfrac></mrow></mstyle></mrow></math>, we obtain <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>C</mi><mo stretchy=\"false\">¯</mo></mover><mo stretchy=\"false\">=</mo><mrow><mfrac><mrow><mi>C</mi></mrow><mrow><mrow><mn>1</mn><mo stretchy=\"false\">+</mo><mi>C</mi><mi>G</mi><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><msup><mi>z</mi><mrow><mrow><mo stretchy=\"false\">−</mo><mi>k</mi></mrow></mrow></msup><mo stretchy=\"false\">)</mo></mrow></mrow></mfrac></mrow></mstyle></mrow></math>. The controller is implemented as shown in the following figure, where <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>G</mi><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> has been changed to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>G</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">(</mo><mi>z</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> to indicate that it is a model used by the controller. Note that there are two feedback loops. The outer control loop feeds the output back to the input, as usual. However, this loop alone would not provide satisfactory control, because of the delay; this loop is feeding back outdated information.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Minimum phase"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Smith predictor?",
+   "back": "The Smith predictor (invented by O. J. M. Smith in 1957) is a type of predictive controller designed to control systems with a significant feedback time delay. The idea can be illustrated as follows."
+  }
+ ],
+ "figure": {
+  "file": "Smith_predictor_1.svg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Smith_predictor_1.svg/960px-Smith_predictor_1.svg.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Smith_predictor_1.svg",
+  "description": "Diagram of smith predictor",
+  "author": "Lambertch at English Wikipedia",
+  "license": "Public domain",
+  "license_url": null,
+  "mime": "image/svg+xml"
+ },
+ "further_reading": [
+  {
+   "title": "Modified Smith predictor for unstable linear systems",
+   "url": "https://arxiv.org/abs/2507.22243",
+   "summary": "The paper presents a new control algorithm for unstable linear systems with input delay. In comparison with known analogues, the control law has been designed, which is a modification of the Smith predictor, and is the simplest one to implement without requiring complex integration methods. At the same time, the problem of stabilization of a closed system is effectively solved, ensuring the boundedness of all state variables and the exponential stability of the equilibrium point.",
+   "published": "2025-07-29",
+   "authors": [
+    "Anton Pyrkin",
+    "Konstantin Kalinin"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "SRPT vs Smith Predictor for Vehicle Teleoperation",
+   "url": "https://arxiv.org/abs/2305.00911",
+   "summary": "Vehicle teleoperation has potential applications in fallback solutions for autonomous vehicles, remote delivery services, and hazardous operations. However, network delays and limited situational awareness can compromise teleoperation performance and increase the cognitive workload of human operators. To address these issues, we previously introduced the novel successive reference pose tracking (SRPT) approach, which transmits successive reference poses to the vehicle instead of steering commands. This paper compares the stability and performance of SRPT with Smith predictor-based approaches for direct vehicle teleoperation in challenging scenarios. The Smith predictor approach is further…",
+   "published": "2023-04-27",
+   "authors": [
+    "Jai Prakash",
+    "Michele Vignati",
+    "Edoardo Sabbioni"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Deep Reinforcement Learning with Smith-Predictor Delay Compensation",
+   "url": "https://arxiv.org/abs/2611.00668",
+   "summary": "Time delays can degrade feedback performance and destabilize a closed loop that is stable without delay. This paper studies Smith-predictor-assisted reinforcement learning for systems with constant input delays. A deep deterministic policy gradient (DDPG) actor is trained on a nominal delay-free environment and deployed with a Smith predictor using a fixed nominal delay. For linear controllers, we derive exact closed-loop maps under plant and delay mismatch and provide small-gain and $ν$-gap robustness conditions. A separate delay-independent Razumikhin condition gives a sufficient stability test for a fixed Lipschitz state-feedback policy. We also study output-error delay identification…",
+   "published": "2026-10-31",
+   "authors": [
+    "Moh Kamalul Wafi"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Smith predictor",
+   "url": "https://en.wikipedia.org/wiki/Smith_predictor"
+  },
+  {
+   "title": "Wikimedia Commons: Smith_predictor_1.svg",
+   "url": "https://commons.wikimedia.org/wiki/File:Smith_predictor_1.svg"
+  },
+  {
+   "title": "Modified Smith predictor for unstable linear systems",
+   "url": "https://arxiv.org/abs/2507.22243"
+  },
+  {
+   "title": "SRPT vs Smith Predictor for Vehicle Teleoperation",
+   "url": "https://arxiv.org/abs/2305.00911"
+  },
+  {
+   "title": "Deep Reinforcement Learning with Smith-Predictor Delay Compensation",
+   "url": "https://arxiv.org/abs/2611.00668"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Smith predictor\" (revision 1281236868), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Smith_predictor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "id": "singular-control",
+ "title": "Singular control",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-02T05:11:59+00:00",
+ "tldr": "In optimal control, problems of singular control are problems that are difficult to solve because a straightforward application of Pontryagin's minimum principle fails to yield a complete solution. Only a few such problems have been solved, such as Merton's portfolio problem in financial economics or trajectory optimization in aeronautics.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "A more technical explanation follows. The most common difficulty in applying Pontryagin's principle arises when the Hamiltonian depends linearly on the control <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi></mstyle></mrow></math>, i.e., is of the form: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mi>ϕ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>λ</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mi>u</mi><mo stretchy=\"false\">+</mo><mo stretchy=\"false\">⋯</mo></mstyle></mrow></math> and the control is restricted to being between an upper and a lower bound: <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi><mo stretchy=\"false\">≤</mo><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">≤</mo><mi>b</mi></mstyle></mrow></math>. To minimize <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><mi>u</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, we need to make <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi></mstyle></mrow></math> as big or as small as possible, depending on the sign of <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>λ</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>, specifically:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mrow><mo>{</mo><mtable><mtr><mtd><mi>b</mi><mo>,</mo></mtd><mtd><mi>ϕ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>λ</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>&lt;</mo><mn>0</mn></mtd></mtr><mtr><mtd><mo stretchy=\"false\">?</mo><mo>,</mo></mtd><mtd><mi>ϕ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>λ</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>0</mn></mtd></mtr><mtr><mtd><mi>a</mi><mo>,</mo></mtd><mtd><mi>ϕ</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><mi>λ</mi><mo>,</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo>&gt;</mo><mn>0.</mn></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\"></mo></mrow></mstyle></mrow></math>\n\nIf <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> is positive at some times, negative at others and is only zero instantaneously, then the solution is straightforward and is a bang-bang control that switches from <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>b</mi></mstyle></mrow></math> to <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>a</mi></mstyle></mrow></math> at times when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> switches from negative to positive. The case when <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>ϕ</mi></mstyle></mrow></math> remains at zero for a finite length of time <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><msub><mi>t</mi><mrow><mn>1</mn></mrow></msub><mo stretchy=\"false\">≤</mo><mi>t</mi><mo stretchy=\"false\">≤</mo><msub><mi>t</mi><mrow><mn>2</mn></mrow></msub></mstyle></mrow></math> is called the singular control case.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Optimal control",
+  "Trajectory optimization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Singular control?",
+   "back": "In optimal control, problems of singular control are problems that are difficult to solve because a straightforward application of Pontryagin's minimum principle fails to yield a complete solution. Only a few such problems have been solved, such as Merton's portfolio problem in financial economics or trajectory optimization in aeronautics."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Exploratory Optimal Stopping: A Singular Control Formulation",
+   "url": "https://arxiv.org/abs/2408.09335",
+   "summary": "This paper explores continuous-time and state-space optimal stopping problems from a reinforcement learning perspective. We begin by formulating the stopping problem using randomized stopping times, where the decision maker's control is represented by the probability of stopping within a given time-specifically, a bounded, non-decreasing, càdlàg control process. To encourage exploration and facilitate learning, we introduce a regularized version of the problem by penalizing the performance criterion with the cumulative residual entropy of the randomized stopping time. The regularized problem takes the form of an (n+1)-dimensional degenerate singular stochastic control with finite-fuel,…",
+   "published": "2024-08-18",
+   "authors": [
+    "Jodi Dianetti",
+    "Giorgio Ferrari",
+    "Renyuan Xu"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Stabilizing Controllers for Multi-Input, Singular Control Gain Systems",
+   "url": "https://arxiv.org/abs/1410.4408",
+   "summary": "This paper proposes a new methodology for design of a stabilizing control law for multi-input linear systems with time-varying, singular gains on the control. The results presented here assume the control gain to satisfy persistence of excitation which is a necessary condition for existence of stabilizing controllers in the presence of unstable drift. This work involves a novel persistence filter construction and provides a significant extension to the authors' previous result on stabilization of single-input linear systems with time-varying singular gains. An application to underactuated spacecraft stabilization is shown which illustrates the interesting features of the time-varying…",
+   "published": "2014-10-16",
+   "authors": [
+    "Srikant Sukumar",
+    "Maruthi R. Akella"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Singular Control of (Reflected) Brownian Motion: A Computational Method Suitable for Queueing Applications",
+   "url": "https://arxiv.org/abs/2312.11823",
+   "summary": "Motivated by applications in queueing theory, we consider a class of singular stochastic control problems whose state space is the d-dimensional positive orthant. The original problem is approximated by a drift control problem, to which we apply a recently developed computational method that is feasible for dimensions up to d=30 or more. To show that nearly optimal solutions are obtainable using this method, we present computational results for a variety of examples, including queueing network examples that have appeared previously in the literature.",
+   "published": "2023-12-19",
+   "authors": [
+    "Baris Ata",
+    "J. Michael Harrison",
+    "Nian Si"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Singular control",
+   "url": "https://en.wikipedia.org/wiki/Singular_control"
+  },
+  {
+   "title": "Exploratory Optimal Stopping: A Singular Control Formulation",
+   "url": "https://arxiv.org/abs/2408.09335"
+  },
+  {
+   "title": "Stabilizing Controllers for Multi-Input, Singular Control Gain Systems",
+   "url": "https://arxiv.org/abs/1410.4408"
+  },
+  {
+   "title": "Singular Control of (Reflected) Brownian Motion: A Computational Method Suitable for Queueing Applications",
+   "url": "https://arxiv.org/abs/2312.11823"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Singular control\" (revision 1184427375), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Singular_control",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

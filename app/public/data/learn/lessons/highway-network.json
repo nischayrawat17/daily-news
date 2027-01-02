@@ -1,0 +1,96 @@
+{
+ "id": "highway-network",
+ "title": "Highway network",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-02T05:13:30+00:00",
+ "tldr": "In machine learning, the Highway Network was a feedforward neural network that uses *skip connections* modulated by learned gating mechanisms to regulate information flow, inspired by long short-term memory (LSTM) recurrent neural networks. It uses gating mechanisms to facilitate information flow across the many layers (\"information highways\").",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "Highway Networks have found use in text sequence labeling and speech recognition tasks. In 2014, the state of the art was training deep neural networks with 20 to 30 layers. Stacking too many layers led to a steep reduction in training accuracy, known as the \"degradation\" problem. In 2015, two techniques were developed to train such networks: the Highway Network and the residual neural network, or ResNet. ResNet behaves like Highway Net without gating. Conversely, a Highway Net behaves as a ResNet with gating.\n\n### Model\n\nThe model has two gates in addition to the <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>H</mi></mrow></msub><mo>,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> gate: the transform gate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>T</mi><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>T</mi></mrow></msub><mo>,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> and the carry gate <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>C</mi></mrow></msub><mo>,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>. The latter two gates are non-linear transfer functions (specifically sigmoid by convention). The function <math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>H</mi></mstyle></mrow></math> can be any desired transfer function.\n\nThe carry gate is defined as:\n\n<math display=\"block\"><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>C</mi><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>C</mi></mrow></msub><mo>,</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>T</mi><mo stretchy=\"false\">(</mo><msub><mi>W</mi><mrow><mi>T</mi></mrow></msub><mo>,</mo><mi>x</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math>\n\nwhile the transform gate is just a gate with a sigmoid transfer function.\n\n### Structure\n\nThe structure of a hidden layer in the Highway Network follows the equation:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mi>y</mi><mo stretchy=\"false\">=</mo><mi>H</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>H</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⋅</mo><mi>T</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>T</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>x</mi><mo stretchy=\"false\">⋅</mo><mi>C</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>C</mi></mrow></msub><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><mo stretchy=\"false\">=</mo><mi>H</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>H</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">⋅</mo><mi>T</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>T</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>x</mi><mo stretchy=\"false\">⋅</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo stretchy=\"false\">−</mo><mi>T</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo>,</mo><msub><mi>W</mi><mrow><mi>T</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\n### Related work\n\nSepp Hochreiter analyzed the vanishing gradient problem in 1991 and attributed to it the reason why deep learning did not work well. To overcome this problem, Long Short-Term Memory (LSTM) recurrent neural networks have residual connections with a weight of 1.0 in every LSTM cell (called the constant error carrousel) to compute <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><msub><mi>y</mi><mrow><mrow><mi>t</mi><mo stretchy=\"false\">+</mo><mn>1</mn></mrow></mrow></msub><mo stretchy=\"false\">=</mo><mi>F</mi><mo stretchy=\"false\">(</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><msub><mi>x</mi><mrow><mi>t</mi></mrow></msub></mstyle></mrow></math>. During backpropagation through time, this becomes the residual formula <math><mrow><mstyle displaystyle=\"false\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">=</mo><mi>F</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>x</mi></mstyle></mrow></math> for feedforward neural networks. This enables training very deep recurrent neural networks with a very long time span t. A later LSTM version published in 2000 modulates the identity LSTM connections by so-called \"forget gates\" such that their weights are not fixed to 1.0 but can be learned.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Adversarial machine learning",
+  "Machine learning",
+  "Deep learning",
+  "Imitation learning",
+  "Reinforcement learning"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Highway network?",
+   "back": "In machine learning, the Highway Network was a feedforward neural network that uses *skip connections* modulated by learned gating mechanisms to regulate information flow, inspired by long short-term memory (LSTM) recurrent neural networks. It uses gating mechanisms to facilitate information flow across the many layers (\"information highways\")."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Highway Networks",
+   "url": "https://arxiv.org/abs/1505.00387",
+   "summary": "There is plenty of theoretical and empirical evidence that depth of neural networks is a crucial ingredient for their success. However, network training becomes more difficult with increasing depth and training of very deep networks remains an open problem. In this extended abstract, we introduce a new architecture designed to ease gradient-based training of very deep networks. We refer to networks with this architecture as highway networks, since they allow unimpeded information flow across several layers on \"information highways\". The architecture is characterized by the use of gating units which learn to regulate the flow of information through a network. Highway networks with hundreds…",
+   "published": "2015-05-03",
+   "authors": [
+    "Rupesh Kumar Srivastava",
+    "Klaus Greff",
+    "Jürgen Schmidhuber"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Recurrent Highway Networks",
+   "url": "https://arxiv.org/abs/1607.03474",
+   "summary": "Many sequential processing tasks require complex nonlinear transition functions from one step to the next. However, recurrent neural networks with 'deep' transition functions remain difficult to train, even when using Long Short-Term Memory (LSTM) networks. We introduce a novel theoretical analysis of recurrent networks based on Gersgorin's circle theorem that illuminates several modeling and optimization issues and improves our understanding of the LSTM cell. Based on this analysis we propose Recurrent Highway Networks, which extend the LSTM architecture to allow step-to-step transition depths larger than one. Several language modeling experiments demonstrate that the proposed architecture…",
+   "published": "2016-07-12",
+   "authors": [
+    "Julian Georg Zilly",
+    "Rupesh Kumar Srivastava",
+    "Jan Koutník",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Graph Highway Networks",
+   "url": "https://arxiv.org/abs/2004.04635",
+   "summary": "Graph Convolution Networks (GCN) are widely used in learning graph representations due to their effectiveness and efficiency. However, they suffer from the notorious over-smoothing problem, in which the learned representations of densely connected nodes converge to alike vectors when many (>3) graph convolutional layers are stacked. In this paper, we argue that there-normalization trick used in GCN leads to overly homogeneous information propagation, which is the source of over-smoothing. To address this problem, we propose Graph Highway Networks(GHNet) which utilize gating units to automatically balance the trade-off between homogeneity and heterogeneity in the GCN learning process. The…",
+   "published": "2020-04-09",
+   "authors": [
+    "Xin Xin",
+    "Alexandros Karatzoglou",
+    "Ioannis Arapakis",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Highway network",
+   "url": "https://en.wikipedia.org/wiki/Highway_network"
+  },
+  {
+   "title": "Highway Networks",
+   "url": "https://arxiv.org/abs/1505.00387"
+  },
+  {
+   "title": "Recurrent Highway Networks",
+   "url": "https://arxiv.org/abs/1607.03474"
+  },
+  {
+   "title": "Graph Highway Networks",
+   "url": "https://arxiv.org/abs/2004.04635"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Highway network\" (revision 1388375198), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Highway_network",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

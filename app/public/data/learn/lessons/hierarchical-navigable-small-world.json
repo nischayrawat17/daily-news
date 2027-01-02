@@ -1,0 +1,106 @@
+{
+ "id": "hierarchical-navigable-small-world",
+ "title": "Hierarchical navigable small world",
+ "field": "ai-ml",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-02T05:12:35+00:00",
+ "tldr": "Hierarchical navigable small world (HNSW) is an algorithm for approximate nearest neighbor search. It is used to find items that are similar to a query item in a large collection, without comparing the query with every item one by one.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The algorithm is commonly used for searching vector data. In these systems, an item such as a document, image, song, or user profile is represented by a list of numbers called a vector. Items with similar vectors are treated as similar according to the model that produced the vectors. HNSW provides a way to search these vectors quickly, especially in large datasets. HNSW stores vectors in a graph. Each vector is a node, and links connect it to some nearby vectors. The graph has several layers: upper layers contain fewer nodes and act like a rough map, while the bottom layer contains all nodes and gives a more detailed view. A search starts in an upper layer, follows links toward nodes that are closer to the query, and then repeats the process in lower layers until it finds a set of likely nearest neighbors.\n\n### Algorithm\n\nHNSW is based on a proximity graph. In this graph, nearby vectors are connected by edges. The algorithm uses these edges to move through the dataset, rather than scanning every vector.\n\nThe graph is hierarchical. Every vector appears in the bottom layer. Some vectors are also placed in higher layers, with fewer vectors appearing as the layers go upward. The upper layers allow long-range movement across the dataset, while the lower layers allow a more detailed search near promising candidates.\n\nA typical search proceeds as follows:\n\n- The search begins from an entry point in the highest layer.\n- At each step, the algorithm looks at neighboring nodes and moves to a neighbor that is closer to the query.\n- When it cannot find a closer neighbor in that layer, it moves down to the next layer.\n\n### Construction and parameters\n\nThe HNSW graph is built incrementally. When a new vector is inserted, the algorithm assigns it a maximum layer, searches for nearby existing nodes, and connects the new node to selected neighbors in each layer where it appears.\n\nImplementations usually expose parameters that control the trade-off between speed, accuracy, memory use, and construction time. A higher number of graph connections can improve recall but requires more memory. A larger search candidate list can improve accuracy but makes queries slower. A larger construction candidate list can improve the quality of the graph but makes index building slower.\n\nBecause HNSW is approximate, its results are not always identical to a full exact search. Its practical performance depends on the dataset, distance measure, implementation, and parameter settings.",
+ "history": "The nearest neighbor search problem asks which items in a dataset are closest to a query item. A direct search can compare the query with every item in the dataset, but this becomes slow when the dataset is large. Exact search methods based on spatial trees, such as the k-d tree and R-tree, can also become less effective for high-dimensional data, a problem often associated with the curse of dimensionality.\n\nApproximate nearest neighbor methods trade some exactness for speed or lower resource use. Instead of always guaranteeing the exact closest item, they try to return close items quickly. Other approximate methods include locality-sensitive hashing and product quantization.\n\nHNSW builds on research into small-world networks and navigable graphs. In a small-world graph, most nodes can be reached from other nodes through a short chain of links.",
+ "researcher_talk": null,
+ "real_world": "HNSW is used as an index in systems that store and search high-dimensional vectors. These systems include vector databases, search engines, and database extensions. Typical uses include semantic search, recommender systems, image similarity search, and retrieval-augmented generation.\n\nSeveral software projects implement or support HNSW. Libraries include hnswlib, which is associated with the original HNSW authors, and FAISS. Database and search systems that document HNSW support include Apache Lucene, Chroma, ClickHouse, DuckDB, MariaDB, Milvus, pgvector, Qdrant, and Redis.",
+ "connections": [
+  "Nearest neighbor search",
+  "Cognitive network",
+  "Combinatorial optimization"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Hierarchical navigable small world?",
+   "back": "Hierarchical navigable small world (HNSW) is an algorithm for approximate nearest neighbor search. It is used to find items that are similar to a query item in a large collection, without comparing the query with every item one by one."
+  }
+ ],
+ "figure": {
+  "file": "Internet_map_1024.jpg",
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Internet_map_1024.jpg/960px-Internet_map_1024.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg",
+  "description": "Partial map of the Internet based on the January 15, 2005 data found on opte.org. Each line is drawn between two nodes, representing two IP addresses. The length of the lines are indicative of the delay between those two nodes. This graph represents less than 30% of the Class C networks reachable…",
+  "author": "The Opte Project",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "mime": "image/jpeg"
+ },
+ "further_reading": [
+  {
+   "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+   "url": "https://arxiv.org/abs/1603.09320",
+   "summary": "We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW). The proposed solution is fully graph-based, without any need for additional search structures, which are typically used at the coarse search stage of the most proximity graph techniques. Hierarchical NSW incrementally builds a multi-layer structure consisting from hierarchical set of proximity graphs (layers) for nested subsets of the stored elements. The maximum layer in which an element is present is selected randomly with an exponentially decaying probability distribution. This allows producing graphs similar to the previously…",
+   "published": "2016-03-30",
+   "authors": [
+    "Yu. A. Malkov",
+    "D. A. Yashunin"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Refnd: Preventing Data Leakage in Relational Datasets",
+   "url": "https://arxiv.org/abs/2607.19376",
+   "summary": "Machine learning models trained on biochemical data are routinely evaluated using splits that fail to account for relational structure, causing information leakage and over-optimistic performance estimates. Existing splitting methods lack theoretical grounding and scale at best quadratically. We introduce the Relational Generative Process (RGP), a mathematical formalization explaining why relational structure arises in biochemical datasets, and Refnd, a splitting algorithm that leverages a proximity graph computed in loglinear time using Hierarchical Navigable Small World (HNSW). We validate on an antimicrobial peptide dataset, showing that Refnd splits yield lower but more realistic…",
+   "published": "2026-06-30",
+   "authors": [
+    "Anthony Lavertu",
+    "Jacob Cote",
+    "Jacques Corbeil",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Efficient Quantum Approximate $k$NN Algorithm via Granular-Ball Computing",
+   "url": "https://arxiv.org/abs/2505.23066",
+   "summary": "High time complexity is one of the biggest challenges faced by $k$-Nearest Neighbors ($k$NN). Although current classical and quantum $k$NN algorithms have made some improvements, they still have a speed bottleneck when facing large amounts of data. To address this issue, we propose an innovative algorithm called Granular-Ball based Quantum $k$NN(GB-Q$k$NN). This approach achieves higher efficiency by first employing granular-balls, which reduces the data size needed to processed. The search process is then accelerated by adopting a Hierarchical Navigable Small World (HNSW) method. Moreover, we optimize the time-consuming steps, such as distance calculation, of the HNSW via quantization,…",
+   "published": "2025-05-29",
+   "authors": [
+    "Shuyin Xia",
+    "Xiaojiang Tian",
+    "Suzhen Yuan",
+    "et al."
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Hierarchical navigable small world",
+   "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world"
+  },
+  {
+   "title": "Wikimedia Commons: Internet_map_1024.jpg",
+   "url": "https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg"
+  },
+  {
+   "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+   "url": "https://arxiv.org/abs/1603.09320"
+  },
+  {
+   "title": "Refnd: Preventing Data Leakage in Relational Datasets",
+   "url": "https://arxiv.org/abs/2607.19376"
+  },
+  {
+   "title": "Efficient Quantum Approximate $k$NN Algorithm via Granular-Ball Computing",
+   "url": "https://arxiv.org/abs/2505.23066"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Hierarchical navigable small world\" (revision 1389042993), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Hierarchical_navigable_small_world",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

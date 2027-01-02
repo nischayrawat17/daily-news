@@ -1,0 +1,93 @@
+{
+ "id": "key-distribution",
+ "title": "Key distribution",
+ "field": "general-tech",
+ "level": "intermediate",
+ "tags": [
+  "trending"
+ ],
+ "mode": "extractive",
+ "created": "2027-01-02T05:10:06+00:00",
+ "tldr": "In symmetric key cryptography, both parties must possess a secret key which they must exchange prior to using any encryption. Distribution of secret keys has been problematic until recently, because it involved face-to-face meeting, use of a trusted courier, or sending the key through an existing encryption channel.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The first two are often impractical and unsafe, while the third depends on the security of a previous key exchange. In public key cryptography, the key distribution of public keys is done through public key servers. When a person creates a key-pair, they keep one key private and the other, known as the *public-key*, is uploaded to a server where it can be accessed by anyone to send the user a private, encrypted, message. Secure Sockets Layer (SSL) uses Diffie–Hellman key exchange if the client does not have a public-private key pair and a published certificate in the public key infrastructure, and Public Key Cryptography if the user does have both the keys and the credential. Key distribution is an important issue in wireless sensor network (WSN) design.\n\n### Storage of keys in the cloud\n\nKey distribution and key storage are more problematic in the cloud due to the transitory nature of the agents on it. Secret sharing can be used to store keys at many different servers on the cloud. In secret sharing, a secret is used as a seed to generate a number of distinct secrets, and the pieces are distributed so that some subset of the recipients can jointly authenticate themselves and use the secret information without learning what it is. But rather than store files on different servers, the key is parceled out and its secret shares stored at multiple locations in a manner that a subset of the shares can regenerate the key.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Public-key cryptography"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Key distribution?",
+   "back": "In symmetric key cryptography, both parties must possess a secret key which they must exchange prior to using any encryption. Distribution of secret keys has been problematic until recently, because it involved face-to-face meeting, use of a trusted courier, or sending the key through an existing encryption channel."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "Quantum Key Distribution",
+   "url": "https://arxiv.org/abs/1111.4501",
+   "summary": "This chapter describes the application of lasers, specifically diode lasers, in the area of quantum key distribution (QKD). First, we motivate the distribution of cryptographic keys based on quantum physical properties of light, give a brief introduction to QKD assuming the reader has no or very little knowledge about cryptography, and briefly present the state-of-the-art of QKD. In the second half of the chapter we describe, as an example of a real-world QKD system, the system deployed between the University of Calgary and SAIT Polytechnic. We conclude the chapter with a brief discussion of quantum networks and future steps.",
+   "published": "2011-11-18",
+   "authors": [
+    "Philip Chan",
+    "Itzel Lucio-Martínez",
+    "Xiaofan Mo",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Quantum Key Distribution",
+   "url": "https://arxiv.org/abs/2507.23192",
+   "summary": "Quantum Key Distribution (QKD) is a technology that ensures secure communication by leveraging the principles of quantum mechanics, such as the no-cloning theorem and quantum uncertainty. This chapter provides an overview of this quantum technology's maturity and trends. It highlights significant advancements in single-photon sources and detection technologies that have brought QKD closer to widespread adoption, including real-world deployments by industry leaders. While addressing challenges such as cost, integration, standardization, and the need for quantum repeaters, the chapter emphasizes the growing importance of QKD in securing mission-critical communications against future quantum…",
+   "published": "2025-07-31",
+   "authors": [
+    "Sebastian Kish",
+    "Josef Pieprzyk",
+    "Seyit Camtepe"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Efficient semiquantum key distribution",
+   "url": "https://arxiv.org/abs/1811.03190",
+   "summary": "Quantum cryptography has attracted much attention in recent years. In most existing quantum cryptographic protocols, players usually need the full quantum power of generating, manipulating or measuring quantum states. Semiquantum cryptography was proposed to deal with the issue that some players require only partial quantum power, such as preparing or measuring quantum states in the classical basis, which simplifies the implementations of quantum cryptography. However, the efficiency of the existing semiquantum cryptographic protocols was relatively low from a practical point of view. In this paper, we devise some new semiquantum key distribution (SQKD) protocols which highly improve the…",
+   "published": "2018-11-07",
+   "authors": [
+    "Ming-Ming Wang",
+    "Lin-Ming Gong",
+    "Lian-He Shao"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Key distribution",
+   "url": "https://en.wikipedia.org/wiki/Key_distribution"
+  },
+  {
+   "title": "Quantum Key Distribution",
+   "url": "https://arxiv.org/abs/1111.4501"
+  },
+  {
+   "title": "Quantum Key Distribution",
+   "url": "https://arxiv.org/abs/2507.23192"
+  },
+  {
+   "title": "Efficient semiquantum key distribution",
+   "url": "https://arxiv.org/abs/1811.03190"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Key distribution\" (revision 1377216805), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Key_distribution",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}

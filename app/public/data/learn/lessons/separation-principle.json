@@ -1,0 +1,91 @@
+{
+ "id": "separation-principle",
+ "title": "Separation principle",
+ "field": "robotics",
+ "level": "intermediate",
+ "tags": [],
+ "mode": "extractive",
+ "created": "2027-01-02T05:04:35+00:00",
+ "tldr": "In control theory, a separation principle, more formally known as a principle of separation of estimation and control, states that under some assumptions the problem of designing an optimal feedback controller for a stochastic system can be solved by designing an optimal observer for the state of the system, which feeds into an optimal deterministic controller for the system. Thus the problem can be broken into two separate parts, which facilitates the design.",
+ "intuition": null,
+ "diagram": null,
+ "diagram_caption": null,
+ "deeper": "The first instance of such a principle is in the setting of deterministic linear systems, namely that if a stable observer and a stable state feedback are designed for a linear time-invariant system (LTI system hereafter), then the combined observer and feedback is stable. The separation principle does not hold in general for nonlinear systems. Another instance of the separation principle arises in the setting of linear stochastic systems, namely that state estimation (possibly nonlinear) together with an optimal state feedback controller designed to minimize a quadratic cost, is optimal for the stochastic control problem with output measurements.\n\n### Proof of separation principle for deterministic LTI systems\n\nConsider a deterministic LTI system:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mtable displaystyle=\"true\"><mtr><mtd><mover><mi>x</mi><mo>˙</mo></mover><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mi>A</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd></mtr><mtr><mtd><mi>y</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd><mtd><mrow></mrow><mo stretchy=\"false\">=</mo><mi>C</mi><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mtd></mtr></mtable></mstyle></mrow></math>\n\nwhere\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> represents the input signal,\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>y</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> represents the output signal, and\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>x</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo></mstyle></mrow></math> represents the internal state of the system.\n\nWe can design an observer of the form\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">−</mo><mi>L</mi><mi>C</mi><mo stretchy=\"false\">)</mo><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mo stretchy=\"false\">+</mo><mi>B</mi><mi>u</mi><mo stretchy=\"false\">+</mo><mi>L</mi><mi>y</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\nand state feedback\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi>K</mi><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nDefine the error *e*:\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>e</mi><mo stretchy=\"false\">=</mo><mi>x</mi><mo stretchy=\"false\">−</mo><mover><mi>x</mi><mo stretchy=\"false\">̂</mo></mover><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nThen\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mover><mi>e</mi><mo>˙</mo></mover><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">(</mo><mi>A</mi><mo stretchy=\"false\">−</mo><mi>L</mi><mi>C</mi><mo stretchy=\"false\">)</mo><mi>e</mi><mspace width=\"0.167em\"></mspace></mstyle></mrow></math>\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mi>u</mi><mo stretchy=\"false\">(</mo><mi>t</mi><mo stretchy=\"false\">)</mo><mo stretchy=\"false\">=</mo><mo stretchy=\"false\">−</mo><mi>K</mi><mo stretchy=\"false\">(</mo><mi>x</mi><mo stretchy=\"false\">−</mo><mi>e</mi><mo stretchy=\"false\">)</mo><mspace width=\"0.167em\"></mspace><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nNow we can write the closed-loop dynamics as\n\n<math><mrow><mstyle displaystyle=\"true\" scriptlevel=\"0\"><mrow><mo>[</mo><mtable><mtr><mtd><mover><mi>x</mi><mo>˙</mo></mover></mtd></mtr><mtr><mtd><mover><mi>e</mi><mo>˙</mo></mover></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">=</mo><mrow><mo>[</mo><mtable><mtr><mtd><mi>A</mi><mo stretchy=\"false\">−</mo><mi>B</mi><mi>K</mi></mtd><mtd><mi>B</mi><mi>K</mi></mtd></mtr><mtr><mtd><mn>0</mn></mtd><mtd><mi>A</mi><mo stretchy=\"false\">−</mo><mi>L</mi><mi>C</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mrow><mo>[</mo><mtable><mtr><mtd><mi>x</mi></mtd></mtr><mtr><mtd><mi>e</mi></mtd></mtr></mtable><mo stretchy=\"true\" symmetric=\"true\">]</mo></mrow><mo stretchy=\"false\">.</mo></mstyle></mrow></math>\n\nSince this is a triangular matrix, the eigenvalues are just those of *A* − *BK* together with those of *A* − *LC*. Thus the stability of the observer and feedback are independent.",
+ "history": null,
+ "researcher_talk": null,
+ "real_world": null,
+ "connections": [
+  "Control theory",
+  "Feedback",
+  "BIBO stability"
+ ],
+ "quiz": [],
+ "cards": [
+  {
+   "front": "What is Separation principle?",
+   "back": "In control theory, a separation principle, more formally known as a principle of separation of estimation and control, states that under some assumptions the problem of designing an optimal feedback controller for a stochastic system can be solved by designing an optimal observer for the state of the system, which feeds into an optimal deterministic controller for the system. Thus the problem can be broken into two separate parts, which facilitates the design."
+  }
+ ],
+ "figure": null,
+ "further_reading": [
+  {
+   "title": "The Separation Principle in Stochastic Control, Redux",
+   "url": "https://arxiv.org/abs/1103.3005",
+   "summary": "Over the last 50 years a steady stream of accounts have been written on the separation principle of stochastic control. Even in the context of the linear-quadratic regulator in continuous time with Gaussian white noise, subtle difficulties arise, unexpected by many, that are often overlooked. In this paper we propose a new framework for establishing the separation principle. This approach takes the viewpoint that stochastic systems are well-defined maps between sample paths rather than stochastic processes per se and allows us to extend the separation principle to systems driven by martingales with possible jumps. While the approach is more in line with \"real-life\" engineering thinking…",
+   "published": "2011-03-15",
+   "authors": [
+    "Tryphon T. Georgiou",
+    "Anders Lindquist"
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "The Bayesian Separation Principle for Data-driven Control",
+   "url": "https://arxiv.org/abs/2409.16717",
+   "summary": "In this paper we investigate the existence of a separation principle between model identification and control design in the context of model predictive control. First, we clarify that such a separation principle holds asymptotically in the number of data in a Fisherian context, and show that it holds universally, i.e. regardless of the data size, in a Bayesian context. Then, by formulating model predictive control within a Gaussian regression framework, we describe how the Bayesian separation principle can be used to derive computable, uncertainty-aware expressions for the control cost and optimal input sequence, thereby bridging direct and indirect data-driven approaches. Numerical results…",
+   "published": "2024-09-25",
+   "authors": [
+    "Giacomo Baggio",
+    "Ruggero Carli",
+    "Riccardo Alessandro Grimaldi",
+    "et al."
+   ],
+   "kind": "paper"
+  },
+  {
+   "title": "Functional Controllability, Functional Stabilizability, and the Generalized Separation Principle",
+   "url": "https://arxiv.org/abs/2505.14176",
+   "summary": "This paper introduces the new concepts of Functional Controllability and Functional Stabilizability, and establishes their duality with Functional Observability and Functional Detectability, respectively. A Generalized Separation Principle is presented, under which the classical Separation Principle emerges as a special case. Conditions for the existence of functional controllers of a specified order are derived. Notably, the proposed design framework does not require full controllability. In addition, a functional observer-based controller design is developed for systems that may be both uncontrollable and unobservable. The results presented extend and generalize the classical full-state…",
+   "published": "2025-05-20",
+   "authors": [
+    "Tyrone Fernando",
+    "Mohamed Darouach"
+   ],
+   "kind": "paper"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wikipedia: Separation principle",
+   "url": "https://en.wikipedia.org/wiki/Separation_principle"
+  },
+  {
+   "title": "The Separation Principle in Stochastic Control, Redux",
+   "url": "https://arxiv.org/abs/1103.3005"
+  },
+  {
+   "title": "The Bayesian Separation Principle for Data-driven Control",
+   "url": "https://arxiv.org/abs/2409.16717"
+  },
+  {
+   "title": "Functional Controllability, Functional Stabilizability, and the Generalized Separation Principle",
+   "url": "https://arxiv.org/abs/2505.14176"
+  }
+ ],
+ "attribution": {
+  "text": "Text excerpted and trimmed from the Wikipedia article \"Separation principle\" (revision 1167059949), licensed CC BY-SA 4.0.",
+  "url": "https://en.wikipedia.org/wiki/Separation_principle",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+ }
+}
